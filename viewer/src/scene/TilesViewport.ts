@@ -1,33 +1,49 @@
 import * as THREE from "three";
 import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
+import { KTX2Loader } from "three/examples/jsm/loaders/KTX2Loader.js";
 import { TilesRenderer } from "3d-tiles-renderer";
-import type { PilotManifest, TileExtras } from "../types";
+import type { HistoricalSnapshot, PilotManifest, TileExtras, WeatherState } from "../types";
+import { buildOffAxisWebGLProjectionMatrix, createArchivalPlateTexture } from "./ProjectiveShader";
 import {
-  buildOffAxisWebGLProjectionMatrix,
-  createArchivalPlateTexture,
-  createProjectiveBuildingMaterial,
-} from "./ProjectiveShader";
+  ChronoSharedUniforms,
+  PbrMaterialSpec,
+  createChronoPbrMaterial,
+  normalizeBuildingGeometryAttributes,
+} from "./PbrHistoricalMaterial";
+import { MapLayerEngine } from "./MapLayerEngine";
+import { InstancedOrnaments } from "./InstancedOrnaments";
+import { UrbanPhenologyTrees } from "./UrbanPhenologyTrees";
+import { SeasonalWeatherEngine, computeSolarPosition, doyToMonthDay } from "./SeasonalWeatherEngine";
 
 interface LoadedTileRecord {
   extras: TileExtras;
   rootObject: THREE.Object3D;
-  materials: THREE.ShaderMaterial[];
+  materials: THREE.MeshStandardMaterial[];
   meshes: THREE.Mesh[];
+}
+
+interface MaterialsManifestEntry {
+  material_id: string;
+  base_color_hex: string;
+  roughness: number;
+  metallic: number;
+  albedo_url: string;
+  normal_url: string;
+  orm_url: string;
+}
+
+interface MaterialsManifestDoc {
+  interior_atlas_url: string;
+  materials: MaterialsManifestEntry[];
 }
 
 export interface ViewportCallbacks {
   onSelectBuilding: (extras: TileExtras) => void;
-  onStatsUpdate: (loaded: number, visible: number) => void;
+  onClearInspector: () => void;
+  onStatsUpdate: (loaded: number, visible: number, drawCalls: number, triangles: number) => void;
+  onWeatherUpdate: (state: WeatherState) => void;
   onSplatStatus: (msg: string) => void;
 }
-
-const CONDITION_COLORS: Record<string, string> = {
-  intact: "#94a3b8",
-  ruin: "#b45349",
-  rebuilt: "#6ee7b7",
-  damaged: "#fbbf24",
-  vacant_lot: "#475569",
-};
 
 export class TilesViewport {
   private canvas: HTMLCanvasElement;
@@ -36,34 +52,39 @@ export class TilesViewport {
   private camera: THREE.PerspectiveCamera;
   private controls: OrbitControls;
   private callbacks: ViewportCallbacks;
+  private ktx2Loader: KTX2Loader;
+  private pmremGenerator: THREE.PMREMGenerator;
+  private sunLight: THREE.DirectionalLight;
+  private ambLight: THREE.HemisphereLight;
+  private fog: THREE.FogExp2;
+
+  private mapEngine: MapLayerEngine;
+  private ornaments: InstancedOrnaments;
+  private trees: UrbanPhenologyTrees;
+  private weatherEngine: SeasonalWeatherEngine;
+
+  private pbrSpecs = new Map<string, PbrMaterialSpec>();
+  private fallbackPbrSpec: PbrMaterialSpec;
+  private materialsLoaded = false;
 
   private tilesRenderer: TilesRenderer | null = null;
   private tileRecords = new Map<string, LoadedTileRecord>();
   private meshToExtras = new Map<THREE.Mesh, TileExtras>();
   private selectedUid: string | null = null;
 
-  private orthoPlane: THREE.Mesh | null = null;
-  private orthoTextureCache = new Map<string, THREE.Texture>();
-  private texLoader = new THREE.TextureLoader();
-
   private frustumHelper: THREE.LineSegments | null = null;
   private histCam = new THREE.PerspectiveCamera(48, 1.5, 1.0, 420.0);
   private depthRT: THREE.WebGLRenderTarget;
   private depthOverrideMat = new THREE.MeshDepthMaterial();
-  private sharedUniforms: {
-    uHistView: THREE.IUniform<THREE.Matrix4>;
-    uHistProj: THREE.IUniform<THREE.Matrix4>;
-    uHistForward: THREE.IUniform<THREE.Vector3>;
-    uHistPhotoTex: THREE.IUniform<THREE.Texture>;
-    uHistDepthTex: THREE.IUniform<THREE.Texture>;
-    uPhotoBlend: THREE.IUniform<number>;
-    uProvenanceLens: THREE.IUniform<number>;
-  };
+  private sharedUniforms: ChronoSharedUniforms;
 
   private activeManifest: PilotManifest | null = null;
   private activeYear = 1977;
-  private orthoYear = 1951;
-  private orthoOpacity = 0.92;
+  private activeDoy = 278; // Oct 5
+  private activeSolarHour = 11.5;
+  private primaryOrtho = 1951;
+  private compareOrtho = 2024;
+  private orthoOpacity = 0.96;
   private cxShiftFrac = 0.04;
   private showFrustum = true;
   private depthDirty = true;
@@ -72,6 +93,7 @@ export class TilesViewport {
   private raycaster = new THREE.Raycaster();
   private pointerDownPos = new THREE.Vector2();
   private rafId = 0;
+  private frameCounter = 0;
   private resizeObserver: ResizeObserver;
   private disposed = false;
 
@@ -82,13 +104,18 @@ export class TilesViewport {
     this.renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: "high-performance" });
     this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
     this.renderer.outputColorSpace = THREE.SRGBColorSpace;
+    this.renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    this.renderer.toneMappingExposure = 1.08;
+    this.renderer.shadowMap.enabled = true;
+    this.renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 
     this.scene = new THREE.Scene();
-    this.scene.background = new THREE.Color("#070b14");
-    this.scene.fog = new THREE.FogExp2("#070b14", 0.0012);
+    this.scene.background = new THREE.Color("#0f172a");
+    this.fog = new THREE.FogExp2("#0f172a", 0.0009);
+    this.scene.fog = this.fog;
 
     this.camera = new THREE.PerspectiveCamera(46, 16 / 9, 0.5, 4000);
-    this.camera.position.set(-140, 125, 165);
+    this.camera.position.set(-145, 118, 170);
 
     this.controls = new OrbitControls(this.camera, canvas);
     this.controls.enableDamping = true;
@@ -97,17 +124,66 @@ export class TilesViewport {
     this.controls.target.set(0, 8, 0);
     this.controls.update();
 
-    // Subtle ground reference grid beneath ortho plane
+    // Procedural PMREM environment sky (zero external HDR fetch, zero licensing risk)
+    this.pmremGenerator = new THREE.PMREMGenerator(this.renderer);
+    const envScene = new THREE.Scene();
+    envScene.background = new THREE.Color("#6b8fb5");
+    const envGround = new THREE.Mesh(
+      new THREE.PlaneGeometry(40, 40).rotateX(-Math.PI / 2),
+      new THREE.MeshBasicMaterial({ color: "#3d3a36" }),
+    );
+    envGround.position.y = -3;
+    const envSun = new THREE.Mesh(
+      new THREE.SphereGeometry(2, 8, 8),
+      new THREE.MeshBasicMaterial({ color: "#fff3d1" }),
+    );
+    envSun.position.set(-10, 14, 10);
+    envScene.add(envGround, envSun);
+    this.scene.environment = this.pmremGenerator.fromScene(envScene, 0.04).texture;
+
+    // Ground grid subtle reference beneath terrain
     const grid = new THREE.GridHelper(900, 45, 0x1e293b, 0x0f172a);
-    grid.position.y = -0.3;
+    grid.position.y = -2.2;
     this.scene.add(grid);
 
-    const amb = new THREE.AmbientLight(0xdbeafe, 0.65);
-    const dir = new THREE.DirectionalLight(0xfffbeb, 0.9);
-    dir.position.set(-120, 220, 140);
-    this.scene.add(amb, dir);
+    this.ambLight = new THREE.HemisphereLight(0xdbeafe, 0x334155, 0.65);
+    this.sunLight = new THREE.DirectionalLight(0xfffbeb, 1.85);
+    this.sunLight.position.set(-140, 220, 130);
+    this.sunLight.castShadow = true;
+    this.sunLight.shadow.mapSize.set(1024, 1024);
+    this.sunLight.shadow.camera.near = 20;
+    this.sunLight.shadow.camera.far = 900;
+    const s = 320;
+    this.sunLight.shadow.camera.left = -s;
+    this.sunLight.shadow.camera.right = s;
+    this.sunLight.shadow.camera.top = s;
+    this.sunLight.shadow.camera.bottom = -s;
+    this.sunLight.shadow.bias = -0.0005;
+    this.scene.add(this.ambLight, this.sunLight);
 
-    // Off-screen depth render target for Pass 1 (shadow-map depth occlusion)
+    // KTX2 transcoder pointing to local public/basis/
+    this.ktx2Loader = new KTX2Loader();
+    this.ktx2Loader.setTranscoderPath("./basis/");
+    this.ktx2Loader.detectSupport(this.renderer);
+
+    // Fallback safe PBR DataTextures (1x1)
+    const fbAlb = new THREE.DataTexture(new Uint8Array([190, 180, 168, 255]), 1, 1, THREE.RGBAFormat);
+    fbAlb.colorSpace = THREE.SRGBColorSpace;
+    fbAlb.needsUpdate = true;
+    const fbNrm = new THREE.DataTexture(new Uint8Array([128, 128, 255, 255]), 1, 1, THREE.RGBAFormat);
+    fbNrm.needsUpdate = true;
+    const fbOrm = new THREE.DataTexture(new Uint8Array([255, 215, 0, 255]), 1, 1, THREE.RGBAFormat);
+    fbOrm.needsUpdate = true;
+    this.fallbackPbrSpec = {
+      albedo: fbAlb,
+      normal: fbNrm,
+      orm: fbOrm,
+      tintHex: "#ffffff",
+      roughness: 0.85,
+      metalness: 0.0,
+    };
+
+    // Off-screen depth render target for Pass 1 (shadow-map historical depth occlusion)
     const depthTex = new THREE.DepthTexture(512, 512, THREE.UnsignedIntType);
     depthTex.format = THREE.DepthFormat;
     depthTex.minFilter = THREE.NearestFilter;
@@ -120,9 +196,13 @@ export class TilesViewport {
 
     const fallbackPlate = createArchivalPlateTexture(
       "CHRONONYC 4D CALIBRATION PLATE",
-      "Two-pass depth-occluded projective shader (Green-tier)",
+      "Two-pass depth-occluded PBR projective shader (Green-tier)",
       "#38bdf8",
     );
+
+    const fbAtlas = new THREE.DataTexture(new Uint8Array([210, 185, 145, 255]), 1, 1, THREE.RGBAFormat);
+    fbAtlas.colorSpace = THREE.SRGBColorSpace;
+    fbAtlas.needsUpdate = true;
 
     this.sharedUniforms = {
       uHistView: { value: new THREE.Matrix4() },
@@ -130,9 +210,24 @@ export class TilesViewport {
       uHistForward: { value: new THREE.Vector3(0, 0, -1) },
       uHistPhotoTex: { value: fallbackPlate },
       uHistDepthTex: { value: this.depthRT.depthTexture! },
-      uPhotoBlend: { value: 0.65 },
-      uProvenanceLens: { value: 0.35 },
+      uInteriorAtlasTex: { value: fbAtlas },
+      uPhotoBlend: { value: 0.25 },
+      uProvenanceLens: { value: 0.0 },
+      uColorProvLens: { value: 0.0 },
+      uColorizeMix: { value: 1.0 },
+      uSnowCover: { value: 0.0 },
+      uRainWetness: { value: 0.0 },
+      uNightWindowIntensity: { value: 0.0 },
+      uVacancyRate: { value: 0.08 },
+      uEraYear: { value: 1977.0 },
+      uSelectedUidHash: { value: 0.0 },
+      uPartyWallActive: { value: 1.0 },
     };
+
+    this.mapEngine = new MapLayerEngine(this.scene, this.ktx2Loader);
+    this.ornaments = new InstancedOrnaments(this.scene);
+    this.trees = new UrbanPhenologyTrees(this.scene);
+    this.weatherEngine = new SeasonalWeatherEngine(this.scene);
 
     this.resizeObserver = new ResizeObserver(() => this.handleResize());
     this.resizeObserver.observe(canvas.parentElement ?? canvas);
@@ -148,6 +243,75 @@ export class TilesViewport {
     this.animate();
   }
 
+  public async initSharedResources(): Promise<HistoricalSnapshot[]> {
+    const [, snapshots] = await Promise.all([
+      this.loadPbrMaterials(),
+      this.weatherEngine.loadWeatherRollup("./data/usw00094728_daily_1869_2026.json.gz"),
+    ]);
+    return snapshots;
+  }
+
+  private async loadPbrMaterials(): Promise<void> {
+    if (this.materialsLoaded) return;
+    try {
+      const res = await fetch("./materials_ktx2_1k/materials_manifest.json");
+      if (!res.ok) return;
+      const doc = (await res.json()) as MaterialsManifestDoc;
+
+      // Load shared 4x4 interior room atlas
+      try {
+        const atlas = await this.ktx2Loader.loadAsync(doc.interior_atlas_url);
+        atlas.colorSpace = THREE.SRGBColorSpace;
+        atlas.wrapS = THREE.ClampToEdgeWrapping;
+        atlas.wrapT = THREE.ClampToEdgeWrapping;
+        atlas.needsUpdate = true;
+        this.sharedUniforms.uInteriorAtlasTex.value = atlas;
+      } catch {
+        // fallback stays active
+      }
+
+      // Load 12 PBR material sets (packed R=AO, G=Roughness, B=Metalness)
+      await Promise.all(
+        doc.materials.map(async (m) => {
+          try {
+            const [albedo, normal, orm] = await Promise.all([
+              this.ktx2Loader.loadAsync(m.albedo_url),
+              this.ktx2Loader.loadAsync(m.normal_url),
+              this.ktx2Loader.loadAsync(m.orm_url),
+            ]);
+            albedo.colorSpace = THREE.SRGBColorSpace;
+            normal.colorSpace = THREE.NoColorSpace;
+            orm.colorSpace = THREE.NoColorSpace;
+            for (const tex of [albedo, normal, orm]) {
+              tex.wrapS = THREE.RepeatWrapping;
+              tex.wrapT = THREE.RepeatWrapping;
+              tex.anisotropy = 4;
+              tex.needsUpdate = true;
+            }
+            this.pbrSpecs.set(m.material_id, {
+              albedo,
+              normal,
+              orm,
+              tintHex: "#ffffff",
+              roughness: m.roughness,
+              metalness: m.metallic,
+            });
+          } catch {
+            this.pbrSpecs.set(m.material_id, {
+              ...this.fallbackPbrSpec,
+              tintHex: m.base_color_hex,
+              roughness: m.roughness,
+              metalness: m.metallic,
+            });
+          }
+        }),
+      );
+      this.materialsLoaded = true;
+    } catch {
+      this.materialsLoaded = true;
+    }
+  }
+
   private handleResize(): void {
     const parent = this.canvas.parentElement;
     if (!parent) return;
@@ -161,60 +325,73 @@ export class TilesViewport {
     }
   }
 
-  public async loadPilot(manifest: PilotManifest, year: number, orthoYear: number): Promise<void> {
+  public async loadPilot(
+    manifest: PilotManifest,
+    year: number,
+    orthoYear: number,
+    doy?: number,
+    solarHour?: number,
+  ): Promise<void> {
     this.activeManifest = manifest;
     this.activeYear = year;
-    this.orthoYear = orthoYear;
+    if (typeof doy === "number") this.activeDoy = doy;
+    if (typeof solarHour === "number") this.activeSolarHour = solarHour;
+    this.primaryOrtho = orthoYear;
     this.selectedUid = null;
+    // RT-07 Fix: Always clear #inspector-body when switching pilots
+    this.callbacks.onClearInspector();
 
-    // Tear down prior TilesRenderer
+    await this.loadPbrMaterials();
+
     if (this.tilesRenderer) {
       this.scene.remove(this.tilesRenderer.group);
       this.tilesRenderer.dispose();
       this.tilesRenderer = null;
     }
+    this.tileRecords.forEach((rec) => {
+      rec.materials.forEach((m) => m.dispose());
+    });
     this.tileRecords.clear();
     this.meshToExtras.clear();
 
-    if (this.orthoPlane) {
-      this.scene.remove(this.orthoPlane);
-      this.orthoPlane.geometry.dispose();
-      (this.orthoPlane.material as THREE.Material).dispose();
-      this.orthoPlane = null;
-    }
-
-    // Update synthetic archival plate for the active historical frustum
     const f = manifest.sample_frustum;
     const oldTex = this.sharedUniforms.uHistPhotoTex.value;
-    if (oldTex instanceof THREE.CanvasTexture) {
-      oldTex.dispose();
-    }
+    if (oldTex instanceof THREE.CanvasTexture) oldTex.dispose();
     this.sharedUniforms.uHistPhotoTex.value = createArchivalPlateTexture(
-      manifest.pilot_slug === "charlotte_st" ? "NARA NAID 176392 PROXY (1977-10-05)" : "GRAND ARMY PLAZA PROXY (1941-02-01)",
-      manifest.pilot_slug === "charlotte_st" ? "Charlotte St Block 2966 — Federal PD Calibration Grid" : "Eastern Pkwy / Central Library — Open Gov Calibration Grid",
+      manifest.pilot_slug === "charlotte_st"
+        ? "NARA NAID 176392 PROXY (1977-10-05)"
+        : "GRAND ARMY PLAZA PROXY (1941-02-01)",
+      manifest.pilot_slug === "charlotte_st"
+        ? "Charlotte St Block 2966 — Federal PD Calibration Grid"
+        : "Eastern Pkwy / Central Library — Open Gov Calibration Grid",
       manifest.pilot_slug === "charlotte_st" ? "#f43f5e" : "#10b981",
     );
 
     this.cxShiftFrac = f.principal_point_shift_xy[0];
     this.updateHistoricalCamera();
 
-    // Position OrbitControls nicely for each pilot slice
     if (manifest.pilot_slug === "charlotte_st") {
-      this.camera.position.set(-145, 118, 170);
+      this.camera.position.set(-148, 114, 165);
       this.controls.target.set(0, 8, 0);
     } else {
-      this.camera.position.set(-220, 175, -180);
+      this.camera.position.set(-225, 168, -175);
       this.controls.target.set(10, 10, 60);
     }
     this.controls.update();
 
-    // Build real OGC 3D Tiles 1.1 streaming renderer via 3DTilesRendererJS 0.5.5
+    // Load ground/terrain, ornaments, trees & streetlights concurrently
+    await Promise.all([
+      this.mapEngine.loadPilot(manifest),
+      this.ornaments.load(manifest.ornaments_url),
+      this.trees.load(manifest),
+      this.weatherEngine.loadPilotProps(manifest),
+    ]);
+
     const tiles = new TilesRenderer(manifest.tileset_url);
     tiles.errorTarget = 2;
     tiles.setCamera(this.camera);
     tiles.setResolutionFromRenderer(this.camera, this.renderer);
 
-    // Cancel root.transform (EPSG:4978 ECEF) -> local Three.js Y-up (X=East, Y=Up, Z=-North)
     let aligned = false;
     tiles.addEventListener("load-tileset", () => {
       const rootNode = tiles.root as {
@@ -245,15 +422,20 @@ export class TilesViewport {
       const extras = e.tile?.extras;
       if (!extras || !extras.building_uid) return;
 
-      const baseHex = CONDITION_COLORS[extras.condition_state] ?? "#94a3b8";
-      const mats: THREE.ShaderMaterial[] = [];
+      const matId = extras.material_id ?? "mat_bronx_buff_ironspot_tapestry_brick";
+      const spec = this.pbrSpecs.get(matId) ?? this.fallbackPbrSpec;
+      const isRuin = extras.condition_state === "ruin";
+      const seed = (extras.building_uid.length * 13.7 + (extras.height_m || 10)) % 97;
+      const mats: THREE.MeshStandardMaterial[] = [];
       const meshes: THREE.Mesh[] = [];
 
       e.scene.traverse((obj) => {
         if (obj instanceof THREE.Mesh) {
-          const hasColor = Boolean(obj.geometry.getAttribute("color"));
-          const mat = createProjectiveBuildingMaterial(baseHex, this.sharedUniforms, hasColor);
+          normalizeBuildingGeometryAttributes(obj.geometry);
+          const mat = createChronoPbrMaterial(spec, this.sharedUniforms, isRuin, false, seed);
           obj.material = mat;
+          obj.castShadow = true;
+          obj.receiveShadow = true;
           mats.push(mat);
           meshes.push(obj);
           this.meshToExtras.set(obj, extras);
@@ -271,88 +453,162 @@ export class TilesViewport {
       this.depthDirty = true;
     });
 
+    // RT-07 Lifecycle Cleanup: dispose cloned materials/geometries on evicted tiles
+    tiles.addEventListener("dispose-model", (evt: unknown) => {
+      const e = evt as { scene?: THREE.Object3D; tile?: { extras?: TileExtras } };
+      if (e.scene) {
+        e.scene.traverse((obj) => {
+          if (obj instanceof THREE.Mesh) {
+            this.meshToExtras.delete(obj);
+            if (Array.isArray(obj.material)) obj.material.forEach((m) => m.dispose());
+            else if (obj.material) (obj.material as THREE.Material).dispose();
+            obj.geometry?.dispose();
+          }
+        });
+      }
+      const uid = e.tile?.extras?.building_uid;
+      if (uid) this.tileRecords.delete(uid);
+    });
+
     this.tilesRenderer = tiles;
     this.scene.add(tiles.group);
 
-    this.setOrtho(orthoYear, this.orthoOpacity);
+    this.setDateTime(year, this.activeDoy, this.activeSolarHour);
   }
 
-  public setYear(year: number): void {
+  public setDateTime(year: number, doy: number, solarHour: number): void {
     this.activeYear = year;
+    this.activeDoy = doy;
+    this.activeSolarHour = solarHour;
+    this.sharedUniforms.uEraYear.value = year;
+    // Party-wall scars visible during post-fire demolition window 1973-1985
+    this.sharedUniforms.uPartyWallActive.value = year >= 1973 && year <= 1988 ? 1.0 : 0.0;
+    // Census-weighted vacancy dimming for 1974-1983 South Bronx night windows
+    const isBronxCrisis = this.activeManifest?.pilot_slug === "charlotte_st" && year >= 1974 && year <= 1983;
+    this.sharedUniforms.uVacancyRate.value = isBronxCrisis ? 0.68 : 0.08;
+
     this.applyTemporalFilter();
+    this.mapEngine.setYear(year);
+
+    const [lon, lat] = this.activeManifest?.center_wgs84 ?? [-73.93, 40.75];
+    const wState = this.weatherEngine.evaluate(
+      year,
+      doy,
+      solarHour,
+      lat,
+      lon,
+      this.activeManifest?.pilot_slug ?? "charlotte_st",
+      this.ornaments.getChimneyAnchors(year),
+    );
+    const { month } = doyToMonthDay(year, doy);
+    this.ornaments.update(year, month, wState.isBlackout);
+    this.trees.update(year, doy, wState.gdd10Cum, wState.tminC, wState.snowCover);
+
+    const solar = computeSolarPosition(lat, lon, doy, solarHour);
+    this.sunLight.position.copy(solar.dir).multiplyScalar(280);
+    const elev01 = Math.max(0, Math.min(1, solar.elevationDeg / 45));
+    const isNight = wState.nightFactor;
+
+    // Sky & fog color response across diurnal & blackout / blizzard states
+    if (wState.isBlackout) {
+      this.scene.background = new THREE.Color("#04060b");
+      this.fog.color.set("#04060b");
+      this.fog.density = 0.0014;
+      this.sunLight.intensity = 0.06;
+      this.ambLight.intensity = 0.14;
+      this.sharedUniforms.uNightWindowIntensity.value = 0.0;
+    } else if (isNight > 0.65) {
+      this.scene.background = new THREE.Color("#070d1a");
+      this.fog.color.set("#070d1a");
+      this.fog.density = 0.0012 + wState.coalHaze * 0.0012;
+      this.sunLight.intensity = 0.16;
+      this.ambLight.intensity = 0.34;
+      this.ambLight.color.set(wState.lampColorHex);
+      this.sharedUniforms.uNightWindowIntensity.value = isNight;
+    } else {
+      const skyDay = new THREE.Color("#8fb2d6");
+      const skyGolden = new THREE.Color("#d9a373");
+      const skyStorm = new THREE.Color("#9aa8b8");
+      const skyCol = skyGolden.clone().lerp(skyDay, elev01);
+      if (wState.rainWetness > 0.25 || wState.snowCover > 0.2) skyCol.lerp(skyStorm, 0.55);
+      this.scene.background = skyCol;
+      this.fog.color.copy(skyCol);
+      this.fog.density = 0.00055 + wState.coalHaze * 0.0011 + wState.rainWetness * 0.0005;
+      this.sunLight.color.set(elev01 < 0.3 ? "#ffd6a0" : "#fffaf0");
+      this.sunLight.intensity = 0.9 + elev01 * 1.15;
+      this.ambLight.color.set("#dbeafe");
+      this.ambLight.intensity = 0.55 + elev01 * 0.25;
+      this.sharedUniforms.uNightWindowIntensity.value = isNight;
+    }
+
+    this.sharedUniforms.uSnowCover.value = wState.snowCover;
+    this.sharedUniforms.uRainWetness.value = wState.rainWetness;
+    const autumnLeaf = doy >= 270 && doy <= 335 ? Math.sin(((doy - 270) / 65) * Math.PI) : 0.0;
+    this.mapEngine.updateWeather(
+      wState.snowCover,
+      wState.rainWetness,
+      autumnLeaf,
+      solar.dir,
+      this.sunLight.color,
+      isNight,
+    );
+
+    this.callbacks.onWeatherUpdate(wState);
     this.depthDirty = true;
   }
 
   private applyTemporalFilter(): void {
-    const queryDate = `${String(this.activeYear).padStart(4, "0")}-07-01`;
+    const { iso } = doyToMonthDay(this.activeYear, this.activeDoy);
     let visibleCount = 0;
     for (const rec of this.tileRecords.values()) {
       const from = rec.extras.valid_from_iso || "1800-01-01";
       const to = rec.extras.valid_to_iso || "2026-12-31";
-      const show = queryDate >= from && queryDate <= to;
-      for (const m of rec.meshes) {
-        m.visible = show;
-      }
+      const show = iso >= from && iso <= to;
+      for (const m of rec.meshes) m.visible = show;
       if (show) visibleCount += 1;
     }
-    this.callbacks.onStatsUpdate(this.tileRecords.size, visibleCount);
+    this.callbacks.onStatsUpdate(
+      this.tileRecords.size,
+      visibleCount,
+      this.renderer.info.render.calls,
+      this.renderer.info.render.triangles,
+    );
   }
 
-  public setOrtho(year: number, opacity: number): void {
-    this.orthoYear = year;
-    this.orthoOpacity = opacity;
-    if (!this.activeManifest) return;
-
-    if (this.orthoPlane) {
-      this.orthoPlane.visible = year > 0 && opacity > 0.001;
+  public async setOrtho(year: number, opacity: number, compareYear?: number): Promise<void> {
+    this.primaryOrtho = year > 0 ? year : this.primaryOrtho;
+    if (typeof compareYear === "number") this.compareOrtho = compareYear;
+    this.orthoOpacity = year <= 0 ? 0.0 : opacity;
+    this.mapEngine.setOpacity(this.orthoOpacity);
+    if (year > 0 && this.activeManifest) {
+      await this.mapEngine.setOrthoLayers(this.primaryOrtho, this.compareOrtho, this.activeManifest);
     }
-    if (year <= 0) return;
+  }
 
-    const entry = this.activeManifest.orthos.find((o) => o.year === year) ?? this.activeManifest.orthos[0];
-    if (!entry) return;
-
-    const applyTex = (tex: THREE.Texture) => {
-      tex.colorSpace = THREE.SRGBColorSpace;
-      const r = entry.enu_rect;
-      const w = r.east_m - r.west_m;
-      const d = r.north_m - r.south_m;
-      const cx = 0.5 * (r.east_m + r.west_m);
-      const cz = -0.5 * (r.north_m + r.south_m);
-
-      if (this.orthoPlane) {
-        this.scene.remove(this.orthoPlane);
-        this.orthoPlane.geometry.dispose();
-        (this.orthoPlane.material as THREE.Material).dispose();
-      }
-      const geo = new THREE.PlaneGeometry(w, d);
-      geo.rotateX(-Math.PI / 2);
-      const mat = new THREE.MeshBasicMaterial({
-        map: tex,
-        transparent: true,
-        opacity: this.orthoOpacity,
-        depthWrite: false,
-      });
-      this.orthoPlane = new THREE.Mesh(geo, mat);
-      this.orthoPlane.position.set(cx, -0.05, cz);
-      this.orthoPlane.renderOrder = -1;
-      this.scene.add(this.orthoPlane);
-    };
-
-    const cached = this.orthoTextureCache.get(entry.url);
-    if (cached) {
-      applyTex(cached);
-    } else {
-      this.texLoader.load(entry.url, (loaded) => {
-        this.orthoTextureCache.set(entry.url, loaded);
-        if (this.orthoYear === entry.year) {
-          applyTex(loaded);
-        }
-      });
-    }
+  public setColorizeMix(value01: number): void {
+    this.sharedUniforms.uColorizeMix.value = value01;
+    this.mapEngine.setColorizeMix(value01);
   }
 
   public setProvenanceLens(value01: number): void {
     this.sharedUniforms.uProvenanceLens.value = value01;
+  }
+
+  public setColorProvLens(value01: number): void {
+    this.sharedUniforms.uColorProvLens.value = value01;
+    this.mapEngine.setColorProvLens(value01);
+  }
+
+  public setSwipe(pos: number, loupe: boolean): void {
+    this.mapEngine.setSwipe(pos, loupe);
+  }
+
+  public setStreetscapeMix(value01: number): void {
+    this.mapEngine.setStreetscapeMix(value01);
+  }
+
+  public setPolicyOverlay(visible: boolean): void {
+    this.mapEngine.setPolicyOverlayVisible(visible);
   }
 
   public setPhotoBlend(value01: number): void {
@@ -376,11 +632,9 @@ export class TilesViewport {
     for (const [key, rec] of this.tileRecords.entries()) {
       const sel = key === uid ? 1.0 : 0.0;
       for (const m of rec.materials) {
-        m.uniforms.uSelected.value = sel;
+        if (m.userData.uIsSelected) m.userData.uIsSelected.value = sel;
       }
-      if (key === uid) {
-        this.callbacks.onSelectBuilding(rec.extras);
-      }
+      if (key === uid) this.callbacks.onSelectBuilding(rec.extras);
     }
   }
 
@@ -445,7 +699,6 @@ export class TilesViewport {
   public async loadSplatUrl(url: string, label: string): Promise<void> {
     this.callbacks.onSplatStatus(`Loading ${label}…`);
     try {
-      // Lazy-load Spark.js 2.x only when user supplies a .spz/.ply hero splat
       const sparkMod = await import("@sparkjsdev/spark");
       if (this.splatObject) {
         this.scene.remove(this.splatObject);
@@ -456,8 +709,7 @@ export class TilesViewport {
       this.scene.add(splat);
       this.callbacks.onSplatStatus(`Loaded: ${label}`);
     } catch (err) {
-      const msg = err instanceof Error ? err.message : String(err);
-      this.callbacks.onSplatStatus(`Splat error: ${msg}`);
+      this.callbacks.onSplatStatus(`Splat error: ${err instanceof Error ? err.message : String(err)}`);
     }
   }
 
@@ -467,7 +719,7 @@ export class TilesViewport {
 
   private onPointerUp = (e: PointerEvent): void => {
     const moveDist = Math.hypot(e.clientX - this.pointerDownPos.x, e.clientY - this.pointerDownPos.y);
-    if (moveDist > 5) return; // Ignore orbit drags
+    if (moveDist > 5) return;
     const rect = this.canvas.getBoundingClientRect();
     const ndc = new THREE.Vector2(
       ((e.clientX - rect.left) / rect.width) * 2 - 1,
@@ -476,16 +728,12 @@ export class TilesViewport {
     this.raycaster.setFromCamera(ndc, this.camera);
     const pickable: THREE.Mesh[] = [];
     for (const rec of this.tileRecords.values()) {
-      for (const m of rec.meshes) {
-        if (m.visible) pickable.push(m);
-      }
+      for (const m of rec.meshes) if (m.visible) pickable.push(m);
     }
     const hits = this.raycaster.intersectObjects(pickable, false);
     if (hits.length > 0 && hits[0].object instanceof THREE.Mesh) {
       const extras = this.meshToExtras.get(hits[0].object);
-      if (extras) {
-        this.selectByUid(extras.building_uid);
-      }
+      if (extras) this.selectByUid(extras.building_uid);
     }
   };
 
@@ -494,10 +742,8 @@ export class TilesViewport {
     const prevOverride = this.scene.overrideMaterial;
     const prevBg = this.scene.background;
     const prevFrustumVis = this.frustumHelper?.visible ?? false;
-    const prevOrthoVis = this.orthoPlane?.visible ?? false;
 
     if (this.frustumHelper) this.frustumHelper.visible = false;
-    if (this.orthoPlane) this.orthoPlane.visible = false;
     this.scene.background = null;
     this.scene.overrideMaterial = this.depthOverrideMat;
 
@@ -509,7 +755,6 @@ export class TilesViewport {
     this.scene.overrideMaterial = prevOverride;
     this.scene.background = prevBg;
     if (this.frustumHelper) this.frustumHelper.visible = prevFrustumVis;
-    if (this.orthoPlane) this.orthoPlane.visible = prevOrthoVis;
     this.depthDirty = false;
   }
 
@@ -525,6 +770,17 @@ export class TilesViewport {
       this.renderPass1Depth();
     }
     this.renderer.render(this.scene, this.camera);
+    this.frameCounter++;
+    if (this.frameCounter % 20 === 0) {
+      let vis = 0;
+      for (const rec of this.tileRecords.values()) if (rec.meshes.some((m) => m.visible)) vis++;
+      this.callbacks.onStatsUpdate(
+        this.tileRecords.size,
+        vis,
+        this.renderer.info.render.calls,
+        this.renderer.info.render.triangles,
+      );
+    }
   };
 
   public getSelectedUid(): string | null {
@@ -537,6 +793,12 @@ export class TilesViewport {
     this.resizeObserver.disconnect();
     this.canvas.removeEventListener("pointerdown", this.onPointerDown);
     this.canvas.removeEventListener("pointerup", this.onPointerUp);
+    this.mapEngine.dispose();
+    this.ornaments.dispose();
+    this.trees.dispose();
+    this.weatherEngine.dispose();
+    this.ktx2Loader.dispose();
+    this.pmremGenerator.dispose();
     this.depthRT.dispose();
     this.renderer.dispose();
   }

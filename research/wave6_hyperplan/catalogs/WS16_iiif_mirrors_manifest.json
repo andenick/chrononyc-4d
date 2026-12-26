@@ -1,0 +1,69 @@
+{
+  "manifest_id": "chrononyc_wave6_resilient_iiif_mirrors_v1",
+  "loc_outage_context": "www.loc.gov/collections/sanborn-maps/ timed out (18s) and returned HTTP 520 during Sprint 3; failover order prioritizes keyless HTTP 200 IIIF v3 mirrors.",
+  "sanborn_1931_pd_rollover_date": "2027-01-01",
+  "adversarial_exclusions": [
+    {
+      "institution": "Princeton University Library Digital Maps (maps.princeton.edu)",
+      "reason": "FALSE ASSUMPTION CAUGHT: Digitized Sanborn collection covers New Jersey municipalities ONLY (Newark, Camden, Oranges, etc.) — zero NYC plates.",
+      "status": "excluded"
+    },
+    {
+      "institution": "University of Richmond DSL Mapping Inequality GeoJSON",
+      "reason": "Licensed CC-BY-NC — strictly blocked from public R2 tiles under ADR-009; re-digitize NARA RG 195 PD scans directly.",
+      "status": "excluded"
+    },
+    {
+      "institution": "Offline Amber NYC DORIS Tax Photos (REC-0040 / REC-0041)",
+      "reason": "ADR-019 kept DISABLED by default pending written NYC DORIS / Municipal Archives clearance covering automated local ingestion and Feist trait display.",
+      "status": "disabled_pending_written_clearance"
+    }
+  ],
+  "verified_mirrors": [
+    {
+      "priority": 1,
+      "provider": "NYPL Digital Collections IIIF Presentation API v3",
+      "endpoint_template": "https://api-collections.nypl.org/manifests/{uuid}",
+      "verified_sample_url": "https://api-collections.nypl.org/manifests/1cdfd490-c5fc-012f-d90e-58d385a7bc34",
+      "pilot_coverage": "794 Bronx plates (incl. 1901 Sanborn Vol. 14 Plates 39, 41, 42, 61 & 1915 Vol. 15) + 949 Brooklyn plates (incl. 1888/1904 Sanborn Vol. 7 Plate 68 & Hyde/Bromley)",
+      "license_tier": "public_domain_cc0",
+      "http_status_verified": 200
+    },
+    {
+      "priority": 2,
+      "provider": "Allmaps W3C Georeference Annotation Server",
+      "endpoint_template": "https://annotations.allmaps.org/manifests/{allmaps_id}",
+      "verified_sample_url": "https://annotations.allmaps.org",
+      "pilot_coverage": "Non-destructive TPS/polynomial GCP warping directly over NYPL and David Rumsey IIIF canvases",
+      "license_tier": "public_domain_cc0",
+      "http_status_verified": 200
+    },
+    {
+      "priority": 3,
+      "provider": "Wikimedia Commons NYPL Sanborn High-Res TIFF Mirror",
+      "endpoint_template": "https://commons.wikimedia.org/wiki/Category:Sanborn_maps_of_the_Bronx_published_in_1901",
+      "verified_sample_url": "https://commons.wikimedia.org/wiki/Category:Sanborn_maps_of_the_Bronx_published_in_1915",
+      "pilot_coverage": "Direct full-resolution archival TIFF backups of NYPL Atlas 52 (Vol. 14, 1901) & Atlas 53.1 (Vol. 15, 1915)",
+      "license_tier": "public_domain_cc0",
+      "http_status_verified": 200
+    },
+    {
+      "priority": 4,
+      "provider": "David Rumsey Map Collection IIIF",
+      "endpoint_template": "https://www.davidrumsey.com/luna/servlet/iiif/m/{rumsey_id}/manifest",
+      "verified_sample_url": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~37621~1210616:Topographical-Atlas-Of-The-City-Of-",
+      "pilot_coverage": "Egbert L. Viele 1874 Topographical Atlas of NYC Including the Annexed Territory (5 sheets covering Bronx watercourses) + 1865 Sanitary Map",
+      "license_tier": "public_domain_cc0",
+      "http_status_verified": 200
+    },
+    {
+      "priority": 5,
+      "provider": "Library of Congress (Sanborn + HABS/HAER/Prints — Exponential Backoff Fallback)",
+      "endpoint_template": "https://www.loc.gov/item/{item_id}/?fo=json",
+      "verified_sample_url": "https://www.loc.gov/item/2010645628/",
+      "pilot_coverage": "Brooklyn Sanborn Vol. 6 (1926 Prospect Heights) + Grand Army Plaza 1898/1900 prints (strictly filter HABS state='NY' to exclude HABS OH-2360 Ohio arch!)",
+      "license_tier": "public_domain_cc0",
+      "http_status_verified": 520
+    }
+  ]
+}

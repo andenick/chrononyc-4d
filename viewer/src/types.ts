@@ -1,27 +1,15 @@
-export interface EnuRect {
-  west_m: number;
-  south_m: number;
-  east_m: number;
-  north_m: number;
-}
-
-export interface OrthoEntry {
+export interface OrthoManifest {
   pilot_slug: string;
   year: number;
   filename: string;
-  url: string;
   width_px: number;
   height_px: number;
   tiles_fetched: number;
   tiles_expected: number;
   zoom: number;
-  bounds_wgs84: {
-    west: number;
-    south: number;
-    east: number;
-    north: number;
-  };
-  enu_rect: EnuRect;
+  bounds_wgs84: { west: number; east: number; north: number; south: number };
+  enu_rect: { west_m: number; east_m: number; south_m: number; north_m: number };
+  url: string;
   license_tier: string;
   license_note: string;
 }
@@ -32,7 +20,7 @@ export interface EraPreset {
   ortho: number;
 }
 
-export interface FrustumSpec {
+export interface SampleFrustum {
   id: string;
   label: string;
   license_tier: string;
@@ -44,6 +32,13 @@ export interface FrustumSpec {
   principal_point_shift_xy: [number, number];
 }
 
+export interface DetailReadinessSummary {
+  total: number;
+  pct_t1_t2_facade: number;
+  pct_c1_c2_color: number;
+  pct_lod25_or_lod3: number;
+}
+
 export interface PilotManifest {
   pilot_slug: string;
   r2_subdir: string;
@@ -53,29 +48,32 @@ export interface PilotManifest {
   origin_navd88_ft: number;
   tileset_url: string;
   geojson_url: string;
+  trees_url?: string;
+  terrain_meta_url?: string;
+  maps_manifest_url?: string;
+  ornaments_url?: string;
+  streetlights_url?: string;
   mesh_count: number;
   total_glb_bytes: number;
   loc_pd_sanborn_count: number;
-  orthos: OrthoEntry[];
+  detail_readiness?: DetailReadinessSummary;
+  orthos: OrthoManifest[];
   era_presets: EraPreset[];
-  sample_frustum: FrustumSpec;
-}
-
-export interface NaraCitation {
-  naid: string;
-  title: string;
-  license_tier: string;
-  url: string;
+  sample_frustum: SampleFrustum;
 }
 
 export interface PilotsManifest {
   pilots: PilotManifest[];
-  nara_citations: NaraCitation[];
+  nara_citations: Array<{ naid: string; title: string; license_tier: string; url: string }>;
 }
 
 export interface TileExtras {
   building_uid: string;
   condition_state: string;
+  typology?: string;
+  lod_target?: string;
+  material_id?: string;
+  color_epistemic_tier?: number;
   edtf_raw: string;
   valid_from_iso: string;
   valid_to_iso: string;
@@ -84,7 +82,7 @@ export interface TileExtras {
   surface_epistemic_tiers?: Record<string, number>;
   license_tier: string;
   export_allowed_public_tiles: boolean;
-  height_m?: number;
+  height_m: number;
   narrative?: string;
   bbl?: string;
   bin?: string;
@@ -93,7 +91,61 @@ export interface TileExtras {
   bldgclass?: string;
   year_built?: number;
   stories?: number | null;
-  evidence_refs?: string[];
+  has_hero_geometry?: boolean;
   is_curated_historical?: boolean;
   is_showcase_block?: boolean;
+}
+
+export interface HistoricalSnapshot {
+  snapshot_id: string;
+  pilot_slug: string;
+  date: string;
+  iso_datetime: string;
+  year: number;
+  doy: number;
+  solar_hour: number;
+  label: string;
+  title: string;
+  weather: {
+    obs_date: string;
+    tmax_c: number | null;
+    tmin_c: number | null;
+    prcp_mm: number;
+    snow_mm: number;
+    snwd_observed_mm: number | null;
+    snwd_effective_mm: number;
+    snwd_is_synthesized: boolean;
+    gdd_base10c_cum_ytd: number;
+  } | null;
+}
+
+export interface WeatherRollup {
+  station_id: string;
+  station_name: string;
+  total_days: number;
+  coverage_start: string;
+  coverage_end: string;
+  snapshots: HistoricalSnapshot[];
+  days: Record<string, [number | null, number | null, number, number, number, number, number]>;
+}
+
+export interface WeatherState {
+  isoDate: string;
+  tmaxC: number;
+  tminC: number;
+  prcpMm: number;
+  snowMm: number;
+  snwdEffMm: number;
+  snwdSynthesized: boolean;
+  gdd10Cum: number;
+  snowCover: number;
+  rainWetness: number;
+  coalHaze: number;
+  solarAzimuthDeg: number;
+  solarElevationDeg: number;
+  lampEraLabel: string;
+  lampColorHex: string;
+  lampKelvin: number;
+  nightFactor: number;
+  isBlackout: boolean;
 }

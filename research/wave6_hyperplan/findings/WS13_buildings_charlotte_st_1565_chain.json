@@ -1,0 +1,189 @@
+{
+  "building_uid": "bldg_bx_charlotte_1565_tenement_1924",
+  "pilot_slug": "charlotte_st",
+  "bbl": "2029770020",
+  "typology": "ruin_shell",
+  "states": [
+    {
+      "state_id": "state_1912_1973_tenement_intact",
+      "edtf_start": "1912",
+      "edtf_end": "1973",
+      "condition_state": "intact",
+      "lod_target": "lod2_5_grammar",
+      "fenestration": {
+        "front_bays_horizontal": 5,
+        "side_bays_horizontal": 3,
+        "window_rows_vertical": 5,
+        "sash_type": "double_hung_2_over_2",
+        "recess_depth_m": 0.15,
+        "lintel_style": "pedimented_sheet_metal",
+        "sill_style": "projecting_stone",
+        "shutter_style": "none",
+        "interior_mapping_preset": "tenement_warm_parlor"
+      },
+      "facade_elements": {
+        "cornice": "pressed_tin_bracketed",
+        "parapet": "flat_masonry",
+        "fire_escape": true,
+        "stoop": "box_stoop_limestone",
+        "storefront": false,
+        "awning": "none",
+        "roof_superstructures": [
+          "bulkhead",
+          "brick_chimney",
+          "skylight"
+        ],
+        "party_wall_scars": false
+      },
+      "materials": [
+        {
+          "surface_zone": "primary_facade",
+          "material_name": "mat_hudson_river_common_red_brick",
+          "base_color_hex": "#8E4739",
+          "roughness": 0.86,
+          "metallic": 0.0,
+          "normal_preset": "common_bond_brick_1k_uastc",
+          "archival_anchor_ref": "NYPL Sanborn Bronx Vol. 14 pink=brick construction code",
+          "color_epistemic_tier": 3
+        }
+      ],
+      "weathering": {
+        "soot_intensity": 0.25,
+        "boardup_ratio": 0.0,
+        "patina_age_years": 39.0
+      },
+      "per_surface_epistemic_tiers": {
+        "street_facade": 2,
+        "side_rear": 3,
+        "roof": 2,
+        "ornament": 3,
+        "color": 3
+      },
+      "license_tier": "public_domain_cc0",
+      "export_allowed_public_tiles": true
+    },
+    {
+      "state_id": "state_1974_1979_hollow_punched_ruin_shell",
+      "edtf_start": "1974",
+      "edtf_end": "1979",
+      "condition_state": "ruin",
+      "lod_target": "lod2_5_grammar",
+      "fenestration": {
+        "front_bays_horizontal": 5,
+        "side_bays_horizontal": 3,
+        "window_rows_vertical": 5,
+        "sash_type": "punched_void_ruin",
+        "recess_depth_m": 0.4,
+        "lintel_style": "segmental_brick_arch",
+        "sill_style": "projecting_stone",
+        "shutter_style": "tin_sealed",
+        "interior_mapping_preset": "gutted_black_cavity"
+      },
+      "facade_elements": {
+        "cornice": "none",
+        "parapet": "collapsed_jagged",
+        "fire_escape": true,
+        "stoop": "box_stoop_limestone",
+        "storefront": false,
+        "awning": "none",
+        "roof_superstructures": [
+          "brick_chimney"
+        ],
+        "party_wall_scars": true
+      },
+      "materials": [
+        {
+          "surface_zone": "primary_facade",
+          "material_name": "mat_hudson_river_common_red_brick",
+          "base_color_hex": "#72392E",
+          "roughness": 0.94,
+          "metallic": 0.0,
+          "normal_preset": "common_bond_brick_1k_uastc",
+          "archival_anchor_ref": "NARA NAID 176392 Carter walk Oct 5, 1977",
+          "color_epistemic_tier": 1
+        },
+        {
+          "surface_zone": "party_wall_scar",
+          "material_name": "mat_party_wall_lime_plaster_scar",
+          "base_color_hex": "#786C61",
+          "roughness": 0.93,
+          "metallic": 0.0,
+          "normal_preset": "party_wall_flue_scar_1k_uastc",
+          "archival_anchor_ref": "NARA NAID 176392 exposed chimney flues on surviving flank",
+          "color_epistemic_tier": 1
+        }
+      ],
+      "weathering": {
+        "soot_intensity": 0.88,
+        "boardup_ratio": 0.65,
+        "patina_age_years": 65.0,
+        "char_stain_height_m": 2.4
+      },
+      "per_surface_epistemic_tiers": {
+        "street_facade": 1,
+        "side_rear": 2,
+        "roof": 2,
+        "ornament": 2,
+        "color": 1
+      },
+      "license_tier": "public_domain_cc0",
+      "export_allowed_public_tiles": true
+    },
+    {
+      "state_id": "state_1985_2026_hud3954_raised_ranch",
+      "edtf_start": "1985",
+      "edtf_end": "2026-12",
+      "condition_state": "rebuilt",
+      "lod_target": "lod2_5_grammar",
+      "fenestration": {
+        "front_bays_horizontal": 3,
+        "side_bays_horizontal": 2,
+        "window_rows_vertical": 2,
+        "sash_type": "double_hung_1_over_1",
+        "recess_depth_m": 0.1,
+        "lintel_style": "none",
+        "sill_style": "projecting_stone",
+        "shutter_style": "louvered_wood",
+        "interior_mapping_preset": "tenement_warm_parlor"
+      },
+      "facade_elements": {
+        "cornice": "none",
+        "parapet": "none",
+        "fire_escape": false,
+        "stoop": "flush_grade_entry",
+        "storefront": false,
+        "awning": "none",
+        "roof_superstructures": [
+          "vent_pipe"
+        ],
+        "party_wall_scars": false
+      },
+      "materials": [
+        {
+          "surface_zone": "primary_facade",
+          "material_name": "mat_charlotte_gardens_vinyl_clapboard",
+          "base_color_hex": "#D8D0C0",
+          "roughness": 0.64,
+          "metallic": 0.0,
+          "normal_preset": "horizontal_lap_siding_1k_uastc",
+          "archival_anchor_ref": "HUD-3954 (1984) 24x48 ft 3-BR raised ranch w/ full brick-veneer basement",
+          "color_epistemic_tier": 1
+        }
+      ],
+      "weathering": {
+        "soot_intensity": 0.05,
+        "boardup_ratio": 0.0,
+        "patina_age_years": 41.0
+      },
+      "per_surface_epistemic_tiers": {
+        "street_facade": 1,
+        "side_rear": 1,
+        "roof": 1,
+        "ornament": 1,
+        "color": 1
+      },
+      "license_tier": "public_domain_cc0",
+      "export_allowed_public_tiles": true
+    }
+  ]
+}

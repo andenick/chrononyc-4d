@@ -1,0 +1,131 @@
+{
+  "extraction_batch_id": "batch_bx_wave6_archival_verified_001",
+  "pilot_slug": "charlotte_st",
+  "sources": [
+    {
+      "source_id": "src_nara_naid_176392",
+      "source_type": "visual_archive",
+      "title": "White House Photographic Office: President Jimmy Carter Touring Charlotte Street, South Bronx (Oct 5, 1977)",
+      "publication_year": 1977,
+      "url": "https://catalog.archives.gov/id/176392",
+      "license_tier": "public_domain_cc0",
+      "feist_facts_only": false,
+      "verification_status": "verified_live"
+    },
+    {
+      "source_id": "src_hud_3954_1984",
+      "source_type": "census_policy",
+      "title": "HUD-3954: Affordable Homes in the South Bronx — Charlotte Gardens Demonstration Report",
+      "publication_year": 1984,
+      "url": "https://www.huduser.gov/portal/sites/default/files/publications/pdf/HUD%20-%203954.pdf",
+      "license_tier": "public_domain_cc0",
+      "feist_facts_only": false,
+      "verification_status": "verified_live"
+    },
+    {
+      "source_id": "src_nypl_sanborn_bx_1901_v14",
+      "source_type": "sanborn_atlas",
+      "title": "Insurance Maps of the City of New York, Borough of the Bronx, Vol. 14 (Sanborn-Perris 1901, NYPL IIIF v3)",
+      "publication_year": 1901,
+      "url": "https://api-collections.nypl.org/manifests/1cdfd490-c5fc-012f-d90e-58d385a7bc34",
+      "license_tier": "public_domain_cc0",
+      "feist_facts_only": false,
+      "verification_status": "verified_live"
+    },
+    {
+      "source_id": "src_nyc_dob_ic3t_wcy2",
+      "source_type": "municipal_api",
+      "title": "NYC Open Data DOB Job Application Filings (ic3t-wcy2) & Local Law 87 Municipal Building Energy Benchmark",
+      "publication_year": 2026,
+      "url": "https://data.cityofnewyork.us/Housing-Development/DOB-Job-Application-Filings/ic3t-wcy2",
+      "license_tier": "open_gov_terms",
+      "feist_facts_only": true,
+      "verification_status": "verified_live"
+    },
+    {
+      "source_id": "src_wpa_nyc_guide_1939",
+      "source_type": "old_book",
+      "title": "New York City Guide (Guilds' Committee for Federal Writers' Publications, Inc. / Random House, 1939)",
+      "publication_year": 1939,
+      "url": "https://archive.org/details/newyorkcityguide00federich",
+      "license_tier": "copyrighted_reference_only",
+      "feist_facts_only": true,
+      "verification_status": "needs_verification"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "clm_bx_hud3954_full_basement_ranch",
+      "source_id": "src_hud_3954_1984",
+      "target_building_uid": "bldg_bx_charlotte_1565_tenement_1924",
+      "target_bbl": "2029770020",
+      "target_block": "2977",
+      "citation_locator": "HUD-3954 Construction Specifications pp. 4-9",
+      "edtf_date": "1984/1986",
+      "claim_domain": "geometry_stories",
+      "extracted_facts": {
+        "typology": "3-bedroom raised ranch single-family manufactured/modular home",
+        "footprint_ft": "24x48",
+        "foundation": "full brick-veneer basement including integral garage (NOT slab-on-grade)",
+        "total_planned_units": 90
+      },
+      "epistemic_tier": 1,
+      "defamation_checked": true,
+      "license_tier": "public_domain_cc0",
+      "export_allowed_public_tiles": true
+    },
+    {
+      "claim_id": "clm_bx_carter_1977_rubble_and_scars",
+      "source_id": "src_nara_naid_176392",
+      "target_block": "2977",
+      "citation_locator": "NARA NAID 176392 White House Color Contact Sheet Oct 5, 1977",
+      "edtf_date": "1977-10-05",
+      "claim_domain": "material_color",
+      "extracted_facts": {
+        "rubble_composition": "crushed red common Hudson River brick and lime mortar mounds across cleared Charlotte St lots",
+        "party_wall_scars": "exposed lime-plaster floor outlines and vertical chimney flue soot channels on surviving flank walls",
+        "causal_guardrail": "official structural vacancy/demolition state only; zero unattributed arson labels"
+      },
+      "epistemic_tier": 1,
+      "defamation_checked": true,
+      "license_tier": "public_domain_cc0",
+      "export_allowed_public_tiles": true
+    },
+    {
+      "claim_id": "clm_bx_ps61_block_2939_boundary_fix",
+      "source_id": "src_nyc_dob_ic3t_wcy2",
+      "target_bbl": "2029390045",
+      "target_block": "2939",
+      "citation_locator": "BIN 2009865 / BBL 2029390045 / DOE 12X061",
+      "edtf_date": "1921",
+      "claim_domain": "geometry_stories",
+      "extracted_facts": {
+        "official_name": "P.S. 061 Francisco Oller (1550 Crotona Park East)",
+        "year_built": 1921,
+        "stories": 5,
+        "gross_floor_area_sqft": 92500,
+        "adversarial_boundary_fix": "Sits on Bronx Tax Block 2939 (outside Pilot A Blocks 2965-2978); do not conflate with C.B.J. Snyder's Manhattan P.S. 61 (610 E 12th St, 1911-1913)"
+      },
+      "epistemic_tier": 1,
+      "defamation_checked": true,
+      "license_tier": "open_gov_terms",
+      "export_allowed_public_tiles": true
+    },
+    {
+      "claim_id": "clm_bx_wpa_1939_private_copyright_guard",
+      "source_id": "src_wpa_nyc_guide_1939",
+      "target_block": "2966",
+      "citation_locator": "Title verso copyright notice (1939 Random House 1st ed.)",
+      "edtf_date": "1939",
+      "claim_domain": "landscape_streetscape",
+      "extracted_facts": {
+        "copyright_claimant": "The Guilds' Committee for Federal Writers' Publications, Inc.",
+        "firewall_handling": "Feist non-expressive historical facts only; zero verbatim prose on public R2 tiles pending 1966/1967 CCE renewal check"
+      },
+      "epistemic_tier": 2,
+      "defamation_checked": true,
+      "license_tier": "copyrighted_reference_only",
+      "export_allowed_public_tiles": false
+    }
+  ]
+}

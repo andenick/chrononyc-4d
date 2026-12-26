@@ -56,6 +56,8 @@ class PilotSliceConfig:
     loc_query: str
     ortho_zoom: int = 17
     ortho_grid_radius: int = 1  # 3x3 tiles (~900m x 900m at z=17)
+    extra_bbls: tuple[str, ...] = ()
+    showcase_bbls: tuple[str, ...] = ()
 
 
 PILOT_ZONES: dict[str, PilotSliceConfig] = {
@@ -69,10 +71,12 @@ PILOT_ZONES: dict[str, PilotSliceConfig] = {
         center_lat=40.8357,
         default_navd88_ft=73.0,
         loc_query="Bronx New York",
+        extra_bbls=("2029390045",),
+        showcase_bbls=("2029390045",),
     ),
     "eastern_pkwy": PilotSliceConfig(
         slug="eastern_pkwy",
-        label="Pilot Zone B — Brooklyn: Grand Army Plaza / Mount Prospect / 35 Eastern Pkwy",
+        label="Pilot Zone B — Brooklyn: Grand Army Plaza / Mount Prospect / 35 & 135 Eastern Pkwy",
         borough_code="BK",
         blocks=("1171", "1172", "1179", "1183", "1184"),
         showcase_blocks=("1172", "1183"),
@@ -80,6 +84,7 @@ PILOT_ZONES: dict[str, PilotSliceConfig] = {
         center_lat=40.6735,
         default_navd88_ft=134.0,
         loc_query="Brooklyn New York",
+        showcase_bbls=("3011790047",),
     ),
 }
 
@@ -126,7 +131,21 @@ def fetch_socrata_buildings(session: requests.Session, cfg: PilotSliceConfig) ->
     url = build_socrata_footprints_query(prefixes, limit=5000)
     resp = session.get(url, timeout=HTTP_TIMEOUT)
     resp.raise_for_status()
-    return resp.json()
+    fc = resp.json()
+    if cfg.extra_bbls:
+        bbl_list = ",".join(f"'{b}'" for b in cfg.extra_bbls)
+        extra_resp = session.get(
+            "https://data.cityofnewyork.us/resource/5zhs-2jue.geojson",
+            params={"$where": f"mappluto_bbl in ({bbl_list}) OR base_bbl in ({bbl_list})", "$limit": 500},
+            timeout=HTTP_TIMEOUT,
+        )
+        if extra_resp.status_code == 200:
+            extra_fc = extra_resp.json()
+            existing = {f.get("properties", {}).get("bin") for f in fc.get("features", [])}
+            for feat in extra_fc.get("features", []):
+                if feat.get("properties", {}).get("bin") not in existing:
+                    fc.setdefault("features", []).append(feat)
+    return fc
 
 
 def fetch_socrata_mappluto(session: requests.Session, cfg: PilotSliceConfig) -> list[dict[str, Any]]:
@@ -138,7 +157,20 @@ def fetch_socrata_mappluto(session: requests.Session, cfg: PilotSliceConfig) -> 
         timeout=HTTP_TIMEOUT,
     )
     resp.raise_for_status()
-    return resp.json()
+    rows = resp.json()
+    if cfg.extra_bbls:
+        bbl_list = ",".join(f"'{b}'" for b in cfg.extra_bbls)
+        extra_resp = session.get(
+            "https://data.cityofnewyork.us/resource/64uk-42ks.json",
+            params={"$where": f"bbl in ({bbl_list})", "$limit": 200},
+            timeout=HTTP_TIMEOUT,
+        )
+        if extra_resp.status_code == 200:
+            existing = {_normalize_bbl(r.get("bbl")) for r in rows}
+            for r in extra_resp.json():
+                if _normalize_bbl(r.get("bbl")) not in existing:
+                    rows.append(r)
+    return rows
 
 
 ARCGIS_ORTHO_SERVICES: dict[int, str] = {
@@ -391,8 +423,30 @@ def join_and_save_duckdb(
             height_m = 6.0
         elev_m = round((rec["ground_elevation_ft"] or cfg.default_navd88_ft) * FTUS_TO_M, 2)
         year_built = rec["year_built"] or 1940
+        stories = rec["numfloors"]
+        address = rec["address"]
+        bbl_norm = str(rec["bbl"] or "")
+        is_showcase = (block_clean in cfg.showcase_blocks) or (bbl_norm in cfg.showcase_bbls)
         uid_suffix = re.sub(r"[^a-z0-9]", "", (rec["bin"] or rec["doitt_id"] or rec["bbl"]).lower())
         building_uid = f"bldg_{cfg.borough_code.lower()}_b{block_clean}_{uid_suffix}"
+        if bbl_norm == "3011720001":
+            # Adversarial Correction: 35 Eastern Pkwy is postwar 1961 6-story co-op (NOT Turner Towers)
+            year_built = 1961
+            stories = 6
+            address = "35 EASTERN PARKWAY"
+            is_showcase = True
+        elif bbl_norm == "3011790047":
+            # Adversarial Correction: Turner Towers is 135 Eastern Pkwy (Block 1179 Lot 47, 1926-27, 15 fl)
+            year_built = 1927
+            stories = 15
+            address = "135 EASTERN PARKWAY"
+            is_showcase = True
+        elif bbl_norm == "2029390045" or str(rec["bin"] or "") == "2009865":
+            # Hero #4: P.S. 061 Francisco Oller (Bronx Block 2939 Lot 45, 1921, 5 fl)
+            year_built = 1921
+            stories = 5
+            address = "1550 CROTONA PARK EAST"
+            is_showcase = True
         props = {
             "building_uid": building_uid,
             "pilot_slug": cfg.slug,
@@ -401,14 +455,14 @@ def join_and_save_duckdb(
             "lot": str(rec["lot"] or "").lstrip("0") or "0",
             "bbl": rec["bbl"],
             "bin": rec["bin"],
-            "address": rec["address"],
+            "address": address,
             "bldgclass": rec["bldgclass"],
             "year_built": int(year_built),
-            "stories": rec["numfloors"],
+            "stories": stories,
             "units_res": rec["unitsres"],
             "height_m": height_m,
             "ground_elevation_m": elev_m,
-            "is_showcase_block": block_clean in cfg.showcase_blocks,
+            "is_showcase_block": is_showcase,
             "condition_state": "rebuilt" if int(year_built) >= 1983 and cfg.slug == "charlotte_st" else "intact",
             "epistemic_tier": 1 if rec["geom_source"] == "Photogrammetric" else 2,
             "license_tier": "open_gov_terms",
@@ -507,16 +561,16 @@ def curated_historical_states() -> tuple[list[dict[str, Any]], list[dict[str, An
         },
         {
             "building_uid": "bldg_bk_mt_prospect_reservoir_1856",
-            "edtf_span": "1856/1935",
+            "edtf_span": "1856/1940",
             "condition_state": "intact",
             "stories": 1,
             "height_m": 12.2,
             "epistemic_tier": 2,
             "surface_epistemic_tiers": {"street_facade": 2, "side_rear": 2, "roof": 2},
             "license_tier": "public_domain_cc0",
-            "narrative_text": "Historic Mount Prospect Reservoir embankment and basin atop Mount Prospect Ridge (maps.nyc.gov 1924 CC BY 4.0; LOC PD Sanborns).",
+            "narrative_text": "Historic Mount Prospect Reservoir embankment and basin atop Mount Prospect Ridge (1856-1940 transfer to NYC Parks; NYPL Sanborn PD & 1924 Ortho).",
             "geom": _rect_poly_wgs84(-73.96725, 40.67195, 42.0, 32.0),
-            "paradata": {"pilot_slug": "eastern_pkwy", "address": "Mount Prospect Reservoir (historical)", "block": "1179", "evidence_refs": ["maps.nyc.gov 1924", "LOC Sanborn PD"]},
+            "paradata": {"pilot_slug": "eastern_pkwy", "address": "Mount Prospect Reservoir (historical)", "block": "1179", "evidence_refs": ["NYC OTI 1924", "NYPL Sanborn Vol. 7 PD", "NYC Parks 1940 transfer"]},
         },
         {
             "building_uid": "bldg_bk_gap_arch_1892",
@@ -663,6 +717,8 @@ def load_into_postgis(
                         %s::jsonb
                     )
                     ON CONFLICT (building_uid) DO UPDATE SET
+                        edtf_end = EXCLUDED.edtf_end,
+                        valid_range = EXCLUDED.valid_range,
                         condition_state = EXCLUDED.condition_state,
                         paradata_json = EXCLUDED.paradata_json
                     """,

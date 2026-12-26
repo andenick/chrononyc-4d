@@ -1,0 +1,366 @@
+{
+  "weather_station": {
+    "station_id": "USW00094728",
+    "station_name": "NY CITY CENTRAL PARK, NY US (Belvedere Castle Observatory, 57,693 daily rows verified live)",
+    "coverage_start_year": 1869,
+    "coverage_end_year": 2026,
+    "license_tier": "public_domain_cc0",
+    "source_url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/USW00094728.csv.gz"
+  },
+  "historical_snapshots": [
+    {
+      "snapshot_id": "snap_1888_03_13_blizzard",
+      "pilot_slug": "eastern_pkwy",
+      "iso_datetime": "1888-03-13T09:00:00-05:00",
+      "label": "Great Blizzard of 1888 Peak Morning (Synthesized SNWD=330 mm from Mar 12 254 mm + Mar 13 76 mm SNOW; raw NOAA SNWD is NULL pre-1912 except Mar 12)",
+      "weather_metrics": {
+        "tmax_c": -11.1,
+        "tmin_c": -14.4,
+        "prcp_mm": 0.0,
+        "snow_mm": 76.0,
+        "snwd_mm": 330.0
+      },
+      "solar_params": {
+        "azimuth_deg": 123.8,
+        "elevation_deg": 29.6
+      },
+      "expected_visual_state": "Frozen Mount Prospect Reservoir ice sheet, 0.33 m wind-drifted snowpack (531 mm 3-day storm total), bare American elms, heavy coal-smoke winter haze and chimney steam plumes"
+    },
+    {
+      "snapshot_id": "snap_1924_06_15_summer_reservoir",
+      "pilot_slug": "eastern_pkwy",
+      "iso_datetime": "1924-06-15T14:00:00-04:00",
+      "label": "Mid-June 1924 Pre-Library Grand Army Plaza & Open Mount Prospect Reservoir",
+      "weather_metrics": {
+        "tmax_c": 28.3,
+        "tmin_c": 13.3,
+        "prcp_mm": 0.0,
+        "snow_mm": 0.0,
+        "snwd_mm": 0.0
+      },
+      "solar_params": {
+        "azimuth_deg": 222.5,
+        "elevation_deg": 68.1
+      },
+      "expected_visual_state": "Full summer Ulmus americana triple-allee canopy, open rippling reservoir water, extended striped canvas storefront awnings, crisp high-sun shadows"
+    },
+    {
+      "snapshot_id": "snap_1941_02_01_library_opening",
+      "pilot_slug": "eastern_pkwy",
+      "iso_datetime": "1941-02-01T12:00:00-05:00",
+      "label": "Brooklyn Public Library Central Library Public Opening Day (2-inch Residual Snow Cover)",
+      "weather_metrics": {
+        "tmax_c": 2.2,
+        "tmin_c": -6.1,
+        "prcp_mm": 0.0,
+        "snow_mm": 0.0,
+        "snwd_mm": 51.0
+      },
+      "solar_params": {
+        "azimuth_deg": 177.3,
+        "elevation_deg": 32.2
+      },
+      "expected_visual_state": "Pristine buff Indiana limestone concave wing, gilded bronze portal catching winter noon sun, 51 mm snow cover on Mt. Prospect Park lawns, bare oak/elm branches, dry winterized Bailey Fountain"
+    },
+    {
+      "snapshot_id": "snap_1977_07_13_blackout_2136",
+      "pilot_slug": "dual_pilot",
+      "iso_datetime": "1977-07-13T21:36:00-04:00",
+      "label": "1977 NYC Blackout Grid Collapse (Timestamp Corrected from 21:34 to FERC-Verified 21:36 EDT Total Collapse; First Lightning Strike 20:37 EDT)",
+      "weather_metrics": {
+        "tmax_c": 33.9,
+        "tmin_c": 22.8,
+        "prcp_mm": 0.0,
+        "snow_mm": 0.0,
+        "snwd_mm": 0.0
+      },
+      "solar_params": {
+        "azimuth_deg": 312.3,
+        "elevation_deg": -11.4
+      },
+      "expected_visual_state": "Hot, humid night after 33.9C heatwave; 2100K High-Pressure Sodium street halos and interior rooms extinguish across cascading ConEd feeder sectors at 21:36 EDT"
+    },
+    {
+      "snapshot_id": "snap_1977_10_05_carter_walk",
+      "pilot_slug": "charlotte_st",
+      "iso_datetime": "1977-10-05T11:30:00-04:00",
+      "label": "President Jimmy Carter Charlotte Street Inspection (NARA NAID 176392 Exact Solar & NOAA Match)",
+      "weather_metrics": {
+        "tmax_c": 20.0,
+        "tmin_c": 11.7,
+        "prcp_mm": 0.0,
+        "snow_mm": 0.0,
+        "snwd_mm": 0.0
+      },
+      "solar_params": {
+        "azimuth_deg": 155.1,
+        "elevation_deg": 41.3
+      },
+      "expected_visual_state": "Mild, dry 20.0C early-autumn morning; crisp shadows through hollow punched-window tenement shells onto dry red-brick rubble; early turning foliage in Crotona Park"
+    },
+    {
+      "snapshot_id": "snap_1996_10_20_autumn_rain",
+      "pilot_slug": "dual_pilot",
+      "iso_datetime": "1996-10-20T15:30:00-04:00",
+      "label": "Mid-October 1996 Autumn Foliage & Wet Pavement (Adversarial Catch: NOAA Recorded 3.8 mm Rain from Coastal Storm/Lili)",
+      "weather_metrics": {
+        "tmax_c": 15.0,
+        "tmin_c": 8.3,
+        "prcp_mm": 3.8,
+        "snow_mm": 0.0,
+        "snwd_mm": 0.0
+      },
+      "solar_params": {
+        "azimuth_deg": 227.2,
+        "elevation_deg": 25.5
+      },
+      "expected_visual_state": "Peak autumn red/amber/gold canopy across Eastern Pkwy and Charlotte Gardens lawns, wet asphalt specular reflections (roughness 0.14) and fallen leaf litter from 3.8 mm rainfall"
+    }
+  ],
+  "tree_phenology_profiles": [
+    {
+      "species_common": "American Elm",
+      "species_latin": "Ulmus americana",
+      "pilot_zones": [
+        "charlotte_st",
+        "eastern_pkwy"
+      ],
+      "gdd_budburst": 118.0,
+      "gdd_full_leaf": 340.0,
+      "autumn_peak_doy": 295,
+      "autumn_rgb_hex": "#D49B2A",
+      "winter_bare": true
+    },
+    {
+      "species_common": "London Planetree",
+      "species_latin": "Platanus x acerifolia",
+      "pilot_zones": [
+        "charlotte_st",
+        "eastern_pkwy"
+      ],
+      "gdd_budburst": 145.0,
+      "gdd_full_leaf": 395.0,
+      "autumn_peak_doy": 304,
+      "autumn_rgb_hex": "#B88433",
+      "winter_bare": true
+    },
+    {
+      "species_common": "Red Maple",
+      "species_latin": "Acer rubrum",
+      "pilot_zones": [
+        "charlotte_st",
+        "eastern_pkwy"
+      ],
+      "gdd_budburst": 75.0,
+      "gdd_full_leaf": 290.0,
+      "autumn_peak_doy": 288,
+      "autumn_rgb_hex": "#B91C1C",
+      "winter_bare": true
+    },
+    {
+      "species_common": "Pin Oak",
+      "species_latin": "Quercus palustris",
+      "pilot_zones": [
+        "charlotte_st",
+        "eastern_pkwy"
+      ],
+      "gdd_budburst": 165.0,
+      "gdd_full_leaf": 430.0,
+      "autumn_peak_doy": 308,
+      "autumn_rgb_hex": "#9A3412",
+      "winter_bare": true
+    },
+    {
+      "species_common": "Maidenhair Tree (Ginkgo)",
+      "species_latin": "Ginkgo biloba",
+      "pilot_zones": [
+        "charlotte_st",
+        "eastern_pkwy"
+      ],
+      "gdd_budburst": 160.0,
+      "gdd_full_leaf": 420.0,
+      "autumn_peak_doy": 314,
+      "autumn_rgb_hex": "#EAB308",
+      "winter_bare": true
+    },
+    {
+      "species_common": "Thornless Honey Locust",
+      "species_latin": "Gleditsia triacanthos",
+      "pilot_zones": [
+        "charlotte_st",
+        "eastern_pkwy"
+      ],
+      "gdd_budburst": 180.0,
+      "gdd_full_leaf": 450.0,
+      "autumn_peak_doy": 292,
+      "autumn_rgb_hex": "#CA8A04",
+      "winter_bare": true
+    }
+  ],
+  "hydrography_features": [
+    {
+      "feature_id": "hyd_bk_mt_prospect_reservoir",
+      "label": "Mount Prospect Reservoir Open Basin (1856-1938)",
+      "edtf_start": "1856",
+      "edtf_end": "1938",
+      "freeze_threshold_c": -2.5,
+      "active_fountain_months": []
+    },
+    {
+      "feature_id": "hyd_bk_bailey_fountain",
+      "label": "Bailey Fountain at Grand Army Plaza (Eugene Savage / Egerton Swartwout, 1932)",
+      "edtf_start": "1932",
+      "edtf_end": "2026",
+      "freeze_threshold_c": 0.0,
+      "active_fountain_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "feature_id": "hyd_bx_crotona_indian_lake",
+      "label": "Crotona Park Indian Lake (3.3-Acre Historic Skating & Boating Pond)",
+      "edtf_start": "1888",
+      "edtf_end": "2026",
+      "freeze_threshold_c": -2.0,
+      "active_fountain_months": []
+    }
+  ],
+  "street_lighting_eras": [
+    {
+      "era_id": "lgt_gas_mantle_1856_1907",
+      "edtf_start": "1856",
+      "edtf_end": "1907",
+      "lamp_type": "gas_mantle",
+      "color_temp_k": 2100,
+      "intensity_scale": 0.45,
+      "source_ref": "Brooklyn & Bronx municipal gaslight posts (open-flame -> Welsbach gas mantle ~1890s)"
+    },
+    {
+      "era_id": "lgt_carbon_arc_1880_1914",
+      "edtf_start": "1880",
+      "edtf_end": "1914",
+      "lamp_type": "carbon_arc",
+      "color_temp_k": 4500,
+      "intensity_scale": 0.95,
+      "source_ref": "Brush Electric carbon-arc mast lighting on major NYC plazas & avenues (Grand Army Plaza / Boston Rd)"
+    },
+    {
+      "era_id": "lgt_tungsten_incandescent_1912_1954",
+      "edtf_start": "1912",
+      "edtf_end": "1954",
+      "lamp_type": "incandescent_tungsten",
+      "color_temp_k": 2700,
+      "intensity_scale": 0.8,
+      "source_ref": "NYC Edison / cast-iron Bishop's Crook & mast-arm tungsten incandescent fixtures"
+    },
+    {
+      "era_id": "lgt_mercury_vapor_1952_1974",
+      "edtf_start": "1952",
+      "edtf_end": "1974",
+      "lamp_type": "mercury_vapor",
+      "color_temp_k": 4100,
+      "intensity_scale": 1.05,
+      "source_ref": "Post-WWII NYC Department of Water Supply, Gas & Electricity mercury-vapor cobrahead rollout"
+    },
+    {
+      "era_id": "lgt_hps_1973_2014",
+      "edtf_start": "1973",
+      "edtf_end": "2014",
+      "lamp_type": "high_pressure_sodium",
+      "color_temp_k": 2100,
+      "intensity_scale": 1.2,
+      "source_ref": "1970s NYC High-Pressure Sodium (HPS) orange retrofit documented in ACEEE & ConEd era records"
+    },
+    {
+      "era_id": "lgt_led_cobrahead_2013_2026",
+      "edtf_start": "2013",
+      "edtf_end": "2026",
+      "lamp_type": "led_cobrahead",
+      "color_temp_k": 3000,
+      "intensity_scale": 1.15,
+      "source_ref": "NYC DOT 250,000-streetlight LED retrofit (2013-2019) + NYC Council Int. 0822-2015 <=3000K warm-LED cap & Eastern Pkwy DOT pr12_19"
+    }
+  ],
+  "seasonal_micro_props": [
+    {
+      "prop_id": "prop_summer_striped_awning",
+      "prop_kind": "striped_awning",
+      "active_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "trigger_temp_c_max": null,
+      "note": "Deployed on Boston Rd, Southern Blvd, Flatbush Ave & Vanderbilt Ave retail storefronts above 18C daytime highs"
+    },
+    {
+      "prop_id": "prop_winter_chimney_steam",
+      "prop_kind": "chimney_steam",
+      "active_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "trigger_temp_c_max": 4.0,
+      "note": "Coal/oil boiler plume particles scaled by heating degree days and building occupancy (0.0 on ruined shells)"
+    },
+    {
+      "prop_id": "prop_curb_snowbank_mound",
+      "prop_kind": "curb_snowbank",
+      "active_months": [
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "trigger_temp_c_max": 3.0,
+      "note": "Activated when synthesized or observed SNWD > 50 mm along curb lines"
+    },
+    {
+      "prop_id": "prop_bailey_fountain_plume",
+      "prop_kind": "fountain_plume",
+      "active_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "trigger_temp_c_max": null,
+      "note": "Active Apr-Oct when TMIN > 1.0C; shut off and winterized Nov-Mar"
+    },
+    {
+      "prop_id": "prop_autumn_fallen_leaves",
+      "prop_kind": "fallen_leaf_litter",
+      "active_months": [
+        10,
+        11
+      ],
+      "trigger_temp_c_max": 18.0,
+      "note": "Gutter & park-path leaf decals including synchronized late-Oct/Nov Ginkgo biloba golden carpet"
+    },
+    {
+      "prop_id": "prop_summer_hydrant_spray",
+      "prop_kind": "hydrant_spray_cap",
+      "active_months": [
+        7,
+        8
+      ],
+      "trigger_temp_c_max": null,
+      "note": "Optional historic heatwave street-life detail when TMAX >= 32.2C (90F) on occupied tenement blocks"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "postgis_001": {
+    "live_buildings_upserted": 682,
+    "curated_states_upserted": 6,
+    "lineage_edges_inserted": 3
+  },
+  "postgis_002": {
+    "crosswalk_rows": 4,
+    "archival_sources": 9,
+    "archival_claims": 7,
+    "hyperdetail_states": 10
+  },
+  "weather": {
+    "total_days": 57693,
+    "coverage_start": "1869-01-01",
+    "coverage_end": "2026-12-16",
+    "pre_1912_snwd_observed_days": 1,
+    "gz_bytes": 474389
+  },
+  "weather_snapshots": {
+    "1888-03-13": {
+      "obs_date": "1888-03-13",
+      "tmax_c": -11.1,
+      "tmin_c": -14.4,
+      "prcp_mm": 0.0,
+      "snow_mm": 76.0,
+      "snwd_observed_mm": null,
+      "snwd_effective_mm": 330.0,
+      "snwd_is_synthesized": true,
+      "gdd_base10c_cum_ytd": 0.0
+    },
+    "1924-06-15": {
+      "obs_date": "1924-06-15",
+      "tmax_c": 28.3,
+      "tmin_c": 13.3,
+      "prcp_mm": 0.0,
+      "snow_mm": 0.0,
+      "snwd_observed_mm": 0.0,
+      "snwd_effective_mm": 0.0,
+      "snwd_is_synthesized": false,
+      "gdd_base10c_cum_ytd": 269.3
+    },
+    "1941-02-01": {
+      "obs_date": "1941-02-01",
+      "tmax_c": 2.2,
+      "tmin_c": -6.1,
+      "prcp_mm": 0.0,
+      "snow_mm": 0.0,
+      "snwd_observed_mm": 51.0,
+      "snwd_effective_mm": 51.0,
+      "snwd_is_synthesized": false,
+      "gdd_base10c_cum_ytd": 0.0
+    },
+    "1977-07-13": {
+      "obs_date": "1977-07-13",
+      "tmax_c": 33.9,
+      "tmin_c": 22.8,
+      "prcp_mm": 0.0,
+      "snow_mm": 0.0,
+      "snwd_observed_mm": 0.0,
+      "snwd_effective_mm": 0.0,
+      "snwd_is_synthesized": false,
+      "gdd_base10c_cum_ytd": 948.6
+    },
+    "1977-10-05": {
+      "obs_date": "1977-10-05",
+      "tmax_c": 20.0,
+      "tmin_c": 11.7,
+      "prcp_mm": 0.0,
+      "snow_mm": 0.0,
+      "snwd_observed_mm": 0.0,
+      "snwd_effective_mm": 0.0,
+      "snwd_is_synthesized": false,
+      "gdd_base10c_cum_ytd": 2020.2
+    },
+    "1996-10-20": {
+      "obs_date": "1996-10-20",
+      "tmax_c": 15.0,
+      "tmin_c": 8.3,
+      "prcp_mm": 3.8,
+      "snow_mm": 0.0,
+      "snwd_observed_mm": 0.0,
+      "snwd_effective_mm": 0.0,
+      "snwd_is_synthesized": false,
+      "gdd_base10c_cum_ytd": 1830.5
+    }
+  },
+  "trees": {
+    "charlotte_st": {
+      "pilot_slug": "charlotte_st",
+      "api_status": "ok",
+      "live_count": 400,
+      "kept_live_count": 220,
+      "historic_anchor_count": 22,
+      "license_tier": "open_gov_terms"
+    },
+    "eastern_pkwy": {
+      "pilot_slug": "eastern_pkwy",
+      "api_status": "ok",
+      "live_count": 400,
+      "kept_live_count": 220,
+      "historic_anchor_count": 52,
+      "license_tier": "open_gov_terms"
+    }
+  },
+  "iiif_mirrors_count": 5,
+  "adr019_doris_enabled": false,
+  "princeton_excluded": true
+}

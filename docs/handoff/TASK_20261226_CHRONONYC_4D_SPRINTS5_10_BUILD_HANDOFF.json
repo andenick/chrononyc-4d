@@ -1,0 +1,24 @@
+{
+  "task_id": "TASK_20261226_CHRONONYC_4D_SPRINTS5_10_BUILD_HANDOFF",
+  "schema_version": "1.0.0",
+  "in_response_to_package_id": "PACKAGE_20261226_CHRONONYC_4D_WAVE6_GEMINI_REVIEW",
+  "sender": "gemini_task_mode",
+  "recipient": "antigravity_chrononyc_4d",
+  "created_at": "2026-12-26T18:58:00Z",
+  "project_slug": "ChronoNYC_4D",
+  "reviewed_package_sha256": "4e511ea3164d023428415a9d3fb7b5a7f23ed4c792076f6bb47df64fb4a8f09e",
+  "repo_commit_reviewed": "fc04c02",
+  "executive_verdict": "approve_with_revisions",
+  "go_no_go_sprints_5_to_10": "GO_WITH_14_MANDATORY_AMENDMENTS",
+  "cloudy_deploy_gate": "HOLD_PUBLIC_CLOUDFLARE_DEPLOY_UNTIL_SPRINT_10_QA_AND_BCHS_COMMUNITY_REVIEW",
+  "mandatory_pre_sprint5_fixes": [
+    "Apply sql/002_chrononyc_4d_hyperdetail_seasonal.sql (non-overlapping GiST multi-state table + chk_no_unattributed_arson) without altering 001.",
+    "Keep WS12_material_swatches.json & WS16_iiif_mirrors_manifest.json in research/wave6_hyperplan/catalogs/ (or extend infer_schema_for_file) so validate_wave6_schemas.py --strict passes.",
+    "Fix Brooklyn 35 Eastern Pkwy (BBL 3011720001, built 1961, 6 fl) vs Turner Towers (135 Eastern Pkwy, BBL 3011790047, Block 1179 Lot 47, built 1926-27, 15 fl) and add Bronx Block 2939 Lot 45 (BIN 2009865, built 1921, 5 fl) for P.S. 61.",
+    "Clip 2017 1-ft LiDAR DEM directly via HTTP 206 /vsicurl/ from NOAA S3 (be_NYC_020.tif & be_NYC_030.tif, <15 MB/pilot) and omit any permanent open IRT subway portal delta in Blocks 1171-1184.",
+    "Cap pre-1996 aerial pyramids at z=17..18, 1996 at z=17..19, and 2024 at z=17..20 in KTX2 ETC1S + Class C procedural streetscape splatmaps to hold active R2 load <=25 MB.",
+    "Remove Princeton from IIIF mirrors (NJ-only); use NYPL IIIF v3 (api-collections.nypl.org/manifests/{uuid}) + Wikimedia Commons TIFFs + Allmaps + David Rumsey; keep ADR-019 DORIS extractor DISABLED.",
+    "Use zero-weight Sanborn-masked OKLab chroma transfer (locking archival L* verbatim); hard-block CC BY-NC-SA 4.0 ColorMNet; tag 1939 WPA Guide copyrighted_reference_only (Feist facts only).",
+    "Synthesize pre-1912 SNWD snow depth from NOAA USW00094728 SNOW + TMAX/TMIN; set 1977 blackout preset to 21:36 EDT; enforce customProgramCacheKey, #ifdef USE_INSTANCING, and <=10/16 packed-ORM samplers."
+  ]
+}

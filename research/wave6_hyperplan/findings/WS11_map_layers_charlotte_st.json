@@ -1,0 +1,252 @@
+{
+  "manifest_id": "manifest_bx_charlotte_st_wave6_v1",
+  "pilot_slug": "charlotte_st",
+  "terrain_dem": {
+    "source_crs": "EPSG:2263+6360",
+    "target_crs": "EPSG:4978",
+    "geoid_grid": "us_noaa_g2018u0.tif",
+    "resolution_m": 0.3048,
+    "vertical_accuracy_m": 0.061,
+    "dataset_id": "NYC_topobathy_BE_DEM_2017_9307/be_NYC_030.tif (Socrata 7sc8-jtbz)",
+    "license_tier": "open_gov_terms",
+    "export_allowed_public_tiles": true,
+    "source_url": "https://noaa-nos-coastal-lidar-pds.s3.us-east-1.amazonaws.com/dem/NYC_topobathy_BE_DEM_2017_9307/be_NYC_030.tif",
+    "verification_status": "verified_live"
+  },
+  "terrain_deltas": [
+    {
+      "delta_id": "td_bx_charlotte_rubble_grading_1975_1984",
+      "delta_kind": "rubble_mound",
+      "label": "Demolished Tenement Cellar Depressions & Brick Rubble Mounds (Blocks 2966, 2967, 2977)",
+      "edtf_start": "1975",
+      "edtf_end": "1984",
+      "max_elevation_change_m": 1.85,
+      "footprint_geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.8952,
+              40.8348
+            ],
+            [
+              -73.8926,
+              40.8348
+            ],
+            [
+              -73.8926,
+              40.8369
+            ],
+            [
+              -73.8952,
+              40.8369
+            ],
+            [
+              -73.8952,
+              40.8348
+            ]
+          ]
+        ]
+      },
+      "epistemic_tier": 2,
+      "license_tier": "public_domain_cc0",
+      "export_allowed_public_tiles": true,
+      "evidence_ref": "NARA NAID 176392 (Oct 5, 1977 Carter inspection) + EPA DOCUMERICA NAID 542493"
+    },
+    {
+      "delta_id": "td_bx_charlotte_gardens_regrade_1984_2026",
+      "delta_kind": "lot_clearance",
+      "label": "HUD-3954 Charlotte Gardens Full-Basement Raised-Ranch Regrading & Setback Lawns",
+      "edtf_start": "1984",
+      "edtf_end": "2026",
+      "max_elevation_change_m": 0.75,
+      "footprint_geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.8952,
+              40.8348
+            ],
+            [
+              -73.8926,
+              40.8348
+            ],
+            [
+              -73.8926,
+              40.8369
+            ],
+            [
+              -73.8952,
+              40.8369
+            ],
+            [
+              -73.8952,
+              40.8348
+            ]
+          ]
+        ]
+      },
+      "epistemic_tier": 1,
+      "license_tier": "public_domain_cc0",
+      "export_allowed_public_tiles": true,
+      "evidence_ref": "HUD-3954 (1984) Affordable Homes in the South Bronx: full brick-veneer basement raised ranches"
+    }
+  ],
+  "map_layers": [
+    {
+      "layer_id": "map_bx_viele_1874_iiif",
+      "label": "Egbert L. Viele 1874 Topographical Atlas (Annexed Bronx Watercourses & Marshes)",
+      "layer_kind": "historical_atlas_iiif",
+      "edtf_start": "1874",
+      "edtf_end": "1899",
+      "zoom_range": [
+        14,
+        18
+      ],
+      "tile_format": "iiif_allmaps",
+      "color_mode": "cartographic",
+      "color_epistemic_tier": 1,
+      "estimated_size_mb": 0.05,
+      "license_tier": "public_domain_cc0",
+      "export_allowed_public_tiles": true,
+      "source_url": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~37621~1210616:Topographical-Atlas-Of-The-City-Of-",
+      "verification_status": "verified_live"
+    },
+    {
+      "layer_id": "map_bx_nypl_sanborn_1901_vol14",
+      "label": "NYPL IIIF v3 Sanborn Bronx Vol. 14 (1901, Plates 39/41/42/61 Crotona Park East)",
+      "layer_kind": "historical_atlas_iiif",
+      "edtf_start": "1901",
+      "edtf_end": "1914",
+      "zoom_range": [
+        16,
+        20
+      ],
+      "tile_format": "iiif_allmaps",
+      "color_mode": "cartographic",
+      "color_epistemic_tier": 1,
+      "estimated_size_mb": 0.08,
+      "license_tier": "public_domain_cc0",
+      "export_allowed_public_tiles": true,
+      "source_url": "https://api-collections.nypl.org/manifests/1cdfd490-c5fc-012f-d90e-58d385a7bc34",
+      "verification_status": "verified_live"
+    },
+    {
+      "layer_id": "map_bx_ortho_1924_ktx2",
+      "label": "NYC OTI 1924 Orthophoto Mosaic (Capped z=17..18 due to Optical Falloff Past z=18)",
+      "layer_kind": "aerial_ortho_pyramid",
+      "edtf_start": "1924",
+      "edtf_end": "1939",
+      "zoom_range": [
+        17,
+        18
+      ],
+      "tile_format": "ktx2_etc1s",
+      "color_mode": "material_guided_colorized",
+      "color_epistemic_tier": 3,
+      "colorization_model_ref": "oklab_masked_reinhard_sanborn_v1",
+      "estimated_size_mb": 0.92,
+      "license_tier": "open_gov_terms",
+      "export_allowed_public_tiles": true,
+      "source_url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer",
+      "verification_status": "verified_live"
+    },
+    {
+      "layer_id": "map_bx_ortho_1951_ktx2",
+      "label": "NYC OTI 1951 Orthophoto Mosaic (Converted from PNG to KTX2 ETC1S, z=17..18)",
+      "layer_kind": "aerial_ortho_pyramid",
+      "edtf_start": "1951",
+      "edtf_end": "1974",
+      "zoom_range": [
+        17,
+        18
+      ],
+      "tile_format": "ktx2_etc1s",
+      "color_mode": "material_guided_colorized",
+      "color_epistemic_tier": 3,
+      "colorization_model_ref": "oklab_masked_reinhard_sanborn_v1",
+      "estimated_size_mb": 1.05,
+      "license_tier": "open_gov_terms",
+      "export_allowed_public_tiles": true,
+      "source_url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer",
+      "verification_status": "verified_live"
+    },
+    {
+      "layer_id": "map_bx_ortho_1996_ktx2",
+      "label": "NYC OTI 1996 1-ft Native Color Orthophoto Mosaic (z=17..19)",
+      "layer_kind": "aerial_ortho_pyramid",
+      "edtf_start": "1996",
+      "edtf_end": "2003",
+      "zoom_range": [
+        17,
+        19
+      ],
+      "tile_format": "ktx2_etc1s",
+      "color_mode": "native_color",
+      "color_epistemic_tier": 1,
+      "estimated_size_mb": 3.25,
+      "license_tier": "open_gov_terms",
+      "export_allowed_public_tiles": true,
+      "source_url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer",
+      "verification_status": "verified_live"
+    },
+    {
+      "layer_id": "map_bx_ortho_2024_ktx2",
+      "label": "NYC OTI 2024 0.5-ft Native Color Orthophoto Reference Pyramid (z=17..20)",
+      "layer_kind": "aerial_ortho_pyramid",
+      "edtf_start": "2024",
+      "edtf_end": "2026",
+      "zoom_range": [
+        17,
+        20
+      ],
+      "tile_format": "ktx2_etc1s",
+      "color_mode": "native_color",
+      "color_epistemic_tier": 1,
+      "estimated_size_mb": 12.3,
+      "license_tier": "open_gov_terms",
+      "export_allowed_public_tiles": true,
+      "source_url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "verification_status": "verified_live"
+    },
+    {
+      "layer_id": "map_bx_procedural_streetscape_1893_2026",
+      "label": "World-Space Procedural Vector Streetscape Splatmap (Boston Rd Trolley Belgian Block -> Asphalt -> Rubble)",
+      "layer_kind": "procedural_vector_streetscape",
+      "edtf_start": "1893",
+      "edtf_end": "2026",
+      "zoom_range": [
+        18,
+        22
+      ],
+      "tile_format": "procedural_splatmap",
+      "color_mode": "native_color",
+      "color_epistemic_tier": 2,
+      "estimated_size_mb": 1.15,
+      "license_tier": "open_gov_terms",
+      "export_allowed_public_tiles": true,
+      "source_url": "https://data.cityofnewyork.us/City-Government/NYC-Planimetric-Database-Roadbed/xgwd-7vhd",
+      "verification_status": "verified_live"
+    },
+    {
+      "layer_id": "map_bx_nara_rg195_holc_1938",
+      "label": "Clean-Room Re-Digitized NARA RG 195 1938 HOLC Residential Security Map (Zero CC-BY-NC Contamination)",
+      "layer_kind": "policy_overlay",
+      "edtf_start": "1938",
+      "edtf_end": "1968",
+      "zoom_range": [
+        13,
+        18
+      ],
+      "tile_format": "pmtiles",
+      "color_mode": "cartographic",
+      "color_epistemic_tier": 1,
+      "estimated_size_mb": 0.18,
+      "license_tier": "public_domain_cc0",
+      "export_allowed_public_tiles": true,
+      "source_url": "https://catalog.archives.gov/id/720357",
+      "verification_status": "verified_live"
+    }
+  ]
+}

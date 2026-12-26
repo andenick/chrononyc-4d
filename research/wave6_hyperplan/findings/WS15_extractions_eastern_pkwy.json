@@ -1,0 +1,106 @@
+{
+  "extraction_batch_id": "batch_bk_wave6_archival_verified_001",
+  "pilot_slug": "eastern_pkwy",
+  "sources": [
+    {
+      "source_id": "src_nyc_parks_mt_prospect",
+      "source_type": "municipal_api",
+      "title": "NYC Parks Historical Signs: Mount Prospect Park & Underhill Playground + Socrata Forestry hn5i-inap",
+      "publication_year": 2026,
+      "url": "https://www.nycgovparks.org/parks/mount-prospect-park/history",
+      "license_tier": "open_gov_terms",
+      "feist_facts_only": false,
+      "verification_status": "verified_live"
+    },
+    {
+      "source_id": "src_hdc_turner_towers_prop_portal",
+      "source_type": "municipal_api",
+      "title": "NYC DOF Property Information Portal (BBL 3011790047 & BBL 3011720001) + HDC Prospect Heights Architectural Survey",
+      "publication_year": 2026,
+      "url": "https://propertyinformationportal.nyc.gov/parcels/parcel/3011790047",
+      "license_tier": "open_gov_terms",
+      "feist_facts_only": true,
+      "verification_status": "verified_live"
+    },
+    {
+      "source_id": "src_columbia_real_estate_record",
+      "source_type": "real_estate_record",
+      "title": "Real Estate Record and Builders' Guide (1868-1922, Columbia University Avery Library / Internet Archive PD)",
+      "publication_year": 1922,
+      "url": "https://archive.org/details/realestaterecord104newy",
+      "license_tier": "public_domain_cc0",
+      "feist_facts_only": false,
+      "verification_status": "verified_live"
+    },
+    {
+      "source_id": "src_brooklyn_daily_eagle_cce",
+      "source_type": "newspaper",
+      "title": "Brooklyn Daily Eagle (1841-1955; UPenn CCE Periodical Renewal Audit: 0 Issue Renewals Found)",
+      "publication_year": 1941,
+      "url": "https://onlinebooks.library.upenn.edu/cce/firstperiod.html",
+      "license_tier": "public_domain_cc0",
+      "feist_facts_only": true,
+      "verification_status": "verified_live"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "clm_bk_35_vs_135_eastern_pkwy_fix",
+      "source_id": "src_hdc_turner_towers_prop_portal",
+      "target_building_uid": "bldg_bk_b1179_3029628",
+      "target_bbl": "3011790047",
+      "target_block": "1179",
+      "citation_locator": "NYC DOF BBL 3011790047 vs BBL 3011720001",
+      "edtf_date": "1927/2026",
+      "claim_domain": "geometry_stories",
+      "extracted_facts": {
+        "turner_towers_address": "135 Eastern Parkway (Block 1179, Lot 47; built 1926-1927, 15 stories, 186 units, Sugarman & Berger)",
+        "35_eastern_pkwy_address": "35 Eastern Parkway (Block 1172, Lot 1; built 1961, 6 stories, 70 units)",
+        "adversarial_fix": "Add Block 1179 Lot 47 to Pilot B showcase filter; prevent Art Deco Grammar 4 from rendering on 35 Eastern Pkwy"
+      },
+      "epistemic_tier": 1,
+      "defamation_checked": true,
+      "license_tier": "open_gov_terms",
+      "export_allowed_public_tiles": true
+    },
+    {
+      "claim_id": "clm_bk_mt_prospect_reservoir_specs",
+      "source_id": "src_nyc_parks_mt_prospect",
+      "target_building_uid": "bldg_bk_mt_prospect_reservoir_1856",
+      "target_block": "1183",
+      "citation_locator": "Mount Prospect Park & Underhill Playground History",
+      "edtf_date": "1856/1940",
+      "claim_domain": "landscape_streetscape",
+      "extracted_facts": {
+        "crest_elevation_ft": 198,
+        "basin_area_acres": 3.5,
+        "capacity_gallons": 20000000,
+        "water_depth_ft": 20,
+        "decommission_and_park_transfer": "Reservoir torn down 1935-1938; 7.79-acre Mount Prospect Park transferred to NYC Parks in 1940"
+      },
+      "epistemic_tier": 1,
+      "defamation_checked": true,
+      "license_tier": "open_gov_terms",
+      "export_allowed_public_tiles": true
+    },
+    {
+      "claim_id": "clm_bk_central_library_opening_1941",
+      "source_id": "src_brooklyn_daily_eagle_cce",
+      "target_building_uid": "bldg_bk_central_library_1941",
+      "target_bbl": "3011830002",
+      "target_block": "1183",
+      "citation_locator": "Feb 1, 1941 Central Library Public Opening + CCE Renewal Check",
+      "edtf_date": "1941-02-01",
+      "claim_domain": "facade_detail",
+      "extracted_facts": {
+        "architects_1938_redesign": "Alfred Morton Githens and Francis Keally",
+        "sculptors_bronze_screen": "Thomas Hudson Jones and C. Paul Jennewein",
+        "scraping_guardrail": "Never bulk-scrape bklyn.newspapers.com (Newspapers.com ToS); extract facts from PD microfilm/Chronicling America/LPC reports"
+      },
+      "epistemic_tier": 1,
+      "defamation_checked": true,
+      "license_tier": "public_domain_cc0",
+      "export_allowed_public_tiles": true
+    }
+  ]
+}

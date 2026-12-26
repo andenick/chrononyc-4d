@@ -1,0 +1,292 @@
+{
+  "manifest_id": "manifest_bk_eastern_pkwy_wave6_v1",
+  "pilot_slug": "eastern_pkwy",
+  "terrain_dem": {
+    "source_crs": "EPSG:2263+6360",
+    "target_crs": "EPSG:4978",
+    "geoid_grid": "us_noaa_g2018u0.tif",
+    "resolution_m": 0.3048,
+    "vertical_accuracy_m": 0.061,
+    "dataset_id": "NYC_topobathy_BE_DEM_2017_9307/be_NYC_020.tif (Socrata 7sc8-jtbz)",
+    "license_tier": "open_gov_terms",
+    "export_allowed_public_tiles": true,
+    "source_url": "https://noaa-nos-coastal-lidar-pds.s3.us-east-1.amazonaws.com/dem/NYC_topobathy_BE_DEM_2017_9307/be_NYC_020.tif",
+    "verification_status": "verified_live"
+  },
+  "terrain_deltas": [
+    {
+      "delta_id": "td_bk_mt_prospect_reservoir_embankment_1856_1938",
+      "delta_kind": "embankment_fill",
+      "label": "Mount Prospect Reservoir Earthen & Masonry Perimeter Embankment (~198 ft Crest)",
+      "edtf_start": "1856",
+      "edtf_end": "1938",
+      "max_elevation_change_m": 6.4,
+      "footprint_geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.9672,
+              40.6716
+            ],
+            [
+              -73.9648,
+              40.6716
+            ],
+            [
+              -73.9648,
+              40.6734
+            ],
+            [
+              -73.9672,
+              40.6734
+            ],
+            [
+              -73.9672,
+              40.6716
+            ]
+          ]
+        ]
+      },
+      "epistemic_tier": 1,
+      "license_tier": "public_domain_cc0",
+      "export_allowed_public_tiles": true,
+      "evidence_ref": "Brooklyn Water Works Reports (1856-1879) + NYC OTI 1924 Orthophoto + NYC Parks Mt. Prospect Park History"
+    },
+    {
+      "delta_id": "td_bk_mt_prospect_reservoir_basin_1856_1938",
+      "delta_kind": "reservoir_basin",
+      "label": "Mount Prospect Reservoir ~3.5-Acre, 20M-Gallon, 20-ft Deep Sunken Water Basin",
+      "edtf_start": "1856",
+      "edtf_end": "1938",
+      "max_elevation_change_m": -6.1,
+      "footprint_geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.9669,
+              40.6719
+            ],
+            [
+              -73.9651,
+              40.6719
+            ],
+            [
+              -73.9651,
+              40.6731
+            ],
+            [
+              -73.9669,
+              40.6731
+            ],
+            [
+              -73.9669,
+              40.6719
+            ]
+          ]
+        ]
+      },
+      "epistemic_tier": 1,
+      "license_tier": "public_domain_cc0",
+      "export_allowed_public_tiles": true,
+      "evidence_ref": "American Cyclopaedia (1879) + NYC Parks Mount Prospect Park / Underhill Playground transfer (1935-1940)"
+    },
+    {
+      "delta_id": "td_bk_irt_cut_and_cover_temp_1915_1920",
+      "delta_kind": "subway_cut",
+      "label": "Temporary Cut-and-Cover Trenching Only (Adversarial Correction: Zero Permanent Open Portal in Blocks 1171-1184; Opened 1920-10-10)",
+      "edtf_start": "1915",
+      "edtf_end": "1920-10",
+      "max_elevation_change_m": -3.5,
+      "footprint_geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.9708,
+              40.6722
+            ],
+            [
+              -73.9642,
+              40.6712
+            ],
+            [
+              -73.9641,
+              40.6715
+            ],
+            [
+              -73.9707,
+              40.6725
+            ],
+            [
+              -73.9708,
+              40.6722
+            ]
+          ]
+        ]
+      },
+      "epistemic_tier": 2,
+      "license_tier": "public_domain_cc0",
+      "export_allowed_public_tiles": true,
+      "evidence_ref": "NYC Public Service Commission Dual Contracts IRT Eastern Parkway Two-Level Underground Tunnel (opened Oct 10, 1920)"
+    },
+    {
+      "delta_id": "td_bk_mt_prospect_park_grading_1939_2026",
+      "delta_kind": "park_grading",
+      "label": "WPA Mount Prospect Park Lawn Grading & Central Library Podium Regrade (Opened 1940-1941)",
+      "edtf_start": "1939",
+      "edtf_end": "2026",
+      "max_elevation_change_m": 0.0,
+      "footprint_geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.9672,
+              40.6716
+            ],
+            [
+              -73.9648,
+              40.6716
+            ],
+            [
+              -73.9648,
+              40.6734
+            ],
+            [
+              -73.9672,
+              40.6734
+            ],
+            [
+              -73.9672,
+              40.6716
+            ]
+          ]
+        ]
+      },
+      "epistemic_tier": 1,
+      "license_tier": "open_gov_terms",
+      "export_allowed_public_tiles": true,
+      "evidence_ref": "NYC Parks Mount Prospect Park (7.79 acres transferred 1940) + 2017 LiDAR Baseline"
+    }
+  ],
+  "map_layers": [
+    {
+      "layer_id": "map_bk_nypl_sanborn_1904_vol7",
+      "label": "NYPL IIIF v3 Sanborn Brooklyn Vol. 7 (1904 Plate 68 Eastern Parkway) & Vol. 6 (1926 Prospect Heights)",
+      "layer_kind": "historical_atlas_iiif",
+      "edtf_start": "1888",
+      "edtf_end": "1930",
+      "zoom_range": [
+        16,
+        20
+      ],
+      "tile_format": "iiif_allmaps",
+      "color_mode": "cartographic",
+      "color_epistemic_tier": 1,
+      "estimated_size_mb": 0.09,
+      "license_tier": "public_domain_cc0",
+      "export_allowed_public_tiles": true,
+      "source_url": "https://digitalcollections.nypl.org/items/f4c91a30-c5fd-012f-7b21-58d385a7bc34",
+      "verification_status": "verified_live"
+    },
+    {
+      "layer_id": "map_bk_ortho_1924_ktx2",
+      "label": "NYC OTI 1924 Orthophoto Mosaic Showing Intact Mount Prospect Reservoir (z=17..18)",
+      "layer_kind": "aerial_ortho_pyramid",
+      "edtf_start": "1924",
+      "edtf_end": "1938",
+      "zoom_range": [
+        17,
+        18
+      ],
+      "tile_format": "ktx2_etc1s",
+      "color_mode": "material_guided_colorized",
+      "color_epistemic_tier": 3,
+      "colorization_model_ref": "oklab_masked_reinhard_sanborn_v1",
+      "estimated_size_mb": 1.02,
+      "license_tier": "open_gov_terms",
+      "export_allowed_public_tiles": true,
+      "source_url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer",
+      "verification_status": "verified_live"
+    },
+    {
+      "layer_id": "map_bk_ortho_1951_ktx2",
+      "label": "NYC OTI 1951 Orthophoto Mosaic Showing Completed Central Library & Mt. Prospect Park (z=17..18)",
+      "layer_kind": "aerial_ortho_pyramid",
+      "edtf_start": "1951",
+      "edtf_end": "1976",
+      "zoom_range": [
+        17,
+        18
+      ],
+      "tile_format": "ktx2_etc1s",
+      "color_mode": "material_guided_colorized",
+      "color_epistemic_tier": 3,
+      "colorization_model_ref": "oklab_masked_reinhard_sanborn_v1",
+      "estimated_size_mb": 1.12,
+      "license_tier": "open_gov_terms",
+      "export_allowed_public_tiles": true,
+      "source_url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer",
+      "verification_status": "verified_live"
+    },
+    {
+      "layer_id": "map_bk_ortho_1996_ktx2",
+      "label": "NYC OTI 1996 1-ft Native Color Orthophoto Mosaic (z=17..19)",
+      "layer_kind": "aerial_ortho_pyramid",
+      "edtf_start": "1996",
+      "edtf_end": "2003",
+      "zoom_range": [
+        17,
+        19
+      ],
+      "tile_format": "ktx2_etc1s",
+      "color_mode": "native_color",
+      "color_epistemic_tier": 1,
+      "estimated_size_mb": 3.88,
+      "license_tier": "open_gov_terms",
+      "export_allowed_public_tiles": true,
+      "source_url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer",
+      "verification_status": "verified_live"
+    },
+    {
+      "layer_id": "map_bk_ortho_2024_ktx2",
+      "label": "NYC OTI 2024 0.5-ft Native Color Orthophoto Reference Pyramid (z=17..20)",
+      "layer_kind": "aerial_ortho_pyramid",
+      "edtf_start": "2024",
+      "edtf_end": "2026",
+      "zoom_range": [
+        17,
+        20
+      ],
+      "tile_format": "ktx2_etc1s",
+      "color_mode": "native_color",
+      "color_epistemic_tier": 1,
+      "estimated_size_mb": 14.8,
+      "license_tier": "open_gov_terms",
+      "export_allowed_public_tiles": true,
+      "source_url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "verification_status": "verified_live"
+    },
+    {
+      "layer_id": "map_bk_procedural_streetscape_1856_2026",
+      "label": "Olmsted & Vaux Eastern Parkway Triple-Allee Bridle Path, Bluestone Sidewalk & Grand Army Plaza Belgian Block Splatmap",
+      "layer_kind": "procedural_vector_streetscape",
+      "edtf_start": "1856",
+      "edtf_end": "2026",
+      "zoom_range": [
+        18,
+        22
+      ],
+      "tile_format": "procedural_splatmap",
+      "color_mode": "native_color",
+      "color_epistemic_tier": 2,
+      "estimated_size_mb": 1.35,
+      "license_tier": "open_gov_terms",
+      "export_allowed_public_tiles": true,
+      "source_url": "https://data.cityofnewyork.us/City-Government/NYC-PlanMetrics-Sidewalk/vfx9-tbb6",
+      "verification_status": "verified_live"
+    }
+  ]
+}

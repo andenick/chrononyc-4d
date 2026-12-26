@@ -1,0 +1,27 @@
+# WS13 — Parametric NYC Architectural Grammars, Adversarial Landmark Fixes & Ruin Geometry
+
+## 1. Critical Adversarial Landmark & Tax-Block Corrections
+Cross-checking Hyperplan §2.2 and §3.3 against live NYC DOF Property Information Portal, MapPLUTO, LL87, and LPC records uncovered **two major building-identity/boundary bugs** that must be corrected before Sprint 5/8:
+
+1. **Brooklyn `35 Eastern Parkway` vs. `135 Eastern Parkway` (Turner Towers)**:
+   - **`35 Eastern Parkway`** (`BBL 3011720001`, `BIN 3029351`, **Block `1172`, Lot `1`** — inside showcase Block `1172`) is a **post-war 6-story, 70-unit brick apartment building built in `1961`** (`R8X`). Applying 1920s Art Deco `12–16` story Grammar 4 to `35 Eastern Parkway` would fabricate a non-existent pre-war skyscraper from `1927` to `1960`!
+   - **`135 Eastern Parkway` (Turner Towers)** (`BBL 3011790047`, `BIN 3029628`, **Block `1179`, Lot `47`**) is the actual **`1926–1927` 15-story, 186-unit Art Deco/Neo-Classical limestone landmark by Sugarman & Berger** (`201 ft × 170 ft` through to Lincoln Pl), alongside **`125 Eastern Parkway`** (`BBL 3011790061`, Block `1179`, Lot `61`). Both sit in Pilot Zone B (`1179`) but **outside** the current showcase block filter (`1172, 1183`).
+   - **Action**: Add `Block 1179, Lot 47` (`135 Eastern Pkwy`) to the Pilot B showcase set (`Grammar 4`), and assign post-war 1961 elevator grammar (`edtf_start: "1961"`) to `35 Eastern Pkwy`.
+2. **Bronx Hero Landmark #4 — P.S. 61 (`1550 Crotona Park East`)**:
+   - Verified as **P.S. 061 Francisco Oller (`12X061`)**, `1550 Crotona Park East`, **`BIN 2009865`**, **`BBL 2029390045`**, built **`1921`**, **`5` stories**, `92,500` sq ft.
+   - **Two bugs caught**: (a) Block **`2939`** lies **outside** Pilot Zone A's `Blocks 2965–2978` Socrata query filter — `run_dual_slice_ingestion.py` must explicitly include `BBL 2029390045`; (b) do **not** conflate C.B.J. Snyder's Manhattan Gothic Revival P.S. 61 (`610 E 12th St`, 1911–1913) with Bronx P.S. 61 (`1550 Crotona Park East`, 1921) — keep individual architect attribution `"needs_verification"` pending NYC DOB / Board of Education 1920–1921 docket pull.
+
+## 2. Parametric Rules for the 6 NYC Grammars (`<= 1,500` Triangles/Building LoD2.5)
+| Grammar | Footprint / Era | Vertical Split (`Base / Shaft / Crown`) | Recessed Bays & Instanced Props |
+| :--- | :--- | :--- | :--- |
+| **G1. Old-Law Tenement** | `25×85 ft`, `1879–1901`, `5–6 fl` | `3.6 m` brownstone/cast-iron storefront base; `3.05 m/fl` Hudson red-brick shaft; `0.95 m` bracketed pressed-tin cornice | `4–5` front bays (`0.15 m` reveal), `2-over-2` sash, instanced wrought-iron front fire-escape flights |
+| **G2. New-Law Courtyard** | `50–100 ft` U/H court, `1901–1933`, `5–6 fl` | `3.8 m` limestone/brick base; `3.1 m/fl` buff/ochre ironspot brick shaft; `1.1 m` corbeled brick parapet + limestone coping | `8–16` bays (`0.16 m` reveal), keystoned lintels, rooftop brick bulkhead, skylights, chimneys, `6+ fl` cedar water tank |
+| **G3. Prospect Hts Rowhouse** | `18–22×45–55 ft`, `1870–1910`, `3.5–4.5 fl` | `2.6 m` rusticated English basement + `1.8 m` high brownstone/box limestone stoop; `3.7 m` parlor fl + `3.1 m` upper fls; deep bracketed cornice | `3` bays or `2`-bay angled/curved oriel (`0.18 m` reveal), cast-iron balustrade instances |
+| **G4. Prewar/Postwar Elevator** | `100–200 ft`, `1920s` (`15 fl`) vs `1961` (`6 fl`) | **Prewar (`135 EPkwy`)**: `2-fl` limestone base, `11-fl` shaft, `2-fl` terracotta setback crown + twin water towers. **Postwar (`35 EPkwy`, 1961)**: flush brick/concrete coping | Steel casement (`0.18 m`) prewar vs flush `1-over-1` (`0.12 m`) postwar |
+| **G5. Crisis Ruin & `HUD-3954` Ranch** | `1974–1984` shells -> `1985+` `24×48 ft` (`7.32×14.63 m`) ranches | **Ruin**: `0.40 m` double-sided perimeter wall, punched window voids (`sash_type: punched_void_ruin`), jagged collapsed parapet (`<=1,200` tris). **Ranch**: `2.4 m` brick-veneer full basement/garage + `2.7 m` main story + `22°` gable shingle roof | Tin/plywood board-up shader mask (`boardup_ratio`), gutted black interior cavity (`0.0` night emissive) |
+| **G6. 4 Bespoke Hero LoD3s** | `1856–2026` (`15k–35k` tris each) | **1. Central Library** (`1941`, concave Indiana limestone wing + 15 fluted piers + Jones/Jennewein `50-ft` gilded bronze screen); **2. Soldiers' & Sailors' Arch** (`1892`, granite coffered barrel vault + MacMonnies bronze *Quadriga*); **3. Mt. Prospect Reservoir & Tower** (`1856–1938`); **4. P.S. 61 Bronx** (`1921`, `5-fl` brick/limestone wings) | Clean-room Python/Blender glTF 2.0 export |
+
+## 3. Clean Geometry Rules for Party-Wall Scars (`RT-09`)
+Compute a planar adjacency graph over `chrononyc_building_state` footprints in `EPSG:2263`:
+1. Classify an exterior wall segment $e_i$ of building $B$ at keyframe $t$ as `party_wall_scar = true` **if and only if**: (a) $	ext{dist}(e_i, B_{	ext{adj}}) \le 0.15	ext{ m}$ at $t_0 < t$, (b) $e_i$ has zero street-centerline frontage and zero window bays, and (c) $B_{	ext{adj}}.	ext{condition\_state} \in \{	ext{'demolished'}, 	ext{'vacant\_lot'}\}$ at $t$.
+2. Composite lime-plaster floor bands, vertical chimney-flue soot channels, and tarred base flashing **directly inside the single-pass `onBeforeCompile` wall fragment shader** via world-space UV procedural masks — adding **zero** coplanar decal polygons and completely eliminating depth-buffer z-fighting.

@@ -1,0 +1,42 @@
+{
+  "pilot_slug": "eastern_pkwy",
+  "source_dem_url": "https://noaa-nos-coastal-lidar-pds.s3.us-east-1.amazonaws.com/dem/NYC_topobathy_BE_DEM_2017_9307/be_NYC_020.tif",
+  "clipped_raw_tif_mb": 0.214,
+  "geoid_grid": "us_noaa_g2018u0.tif",
+  "origin_ecef_4978_m": [
+    1337831.943,
+    -4655912.119,
+    4134997.117
+  ],
+  "origin_navd88_m": 40.843,
+  "grid_res": 129,
+  "dem_url": "./terrain/eastern_pkwy/dem_2017_modern.png",
+  "dem_min_rel_m": -13.0,
+  "dem_max_rel_m": 21.0,
+  "enu_rect": {
+    "west_m": -438.5117781301994,
+    "east_m": 257.16240217961894,
+    "south_m": -362.2622067256444,
+    "north_m": 328.5390843937006
+  },
+  "bounds_wgs84": {
+    "west": -73.97369384765625,
+    "east": -73.9654541015625,
+    "north": 40.67647212850003,
+    "south": 40.670222795307346
+  },
+  "irt_open_portal_omitted": true,
+  "deltas": [
+    {
+      "delta_id": "td_bk_mt_prospect_reservoir_1856_1940",
+      "filename": "delta_mt_prospect_reservoir_1856_1940.png",
+      "url": "./terrain/eastern_pkwy/delta_mt_prospect_reservoir_1856_1940.png",
+      "edtf_start": 1856,
+      "edtf_end": 1940,
+      "min_m": -6.5,
+      "max_m": 6.5,
+      "label": "Mount Prospect Reservoir Embankment (+6.4 m) & Basin (-6.1 m), 1856-1940"
+    }
+  ],
+  "license_tier": "public_domain_cc0"
+}

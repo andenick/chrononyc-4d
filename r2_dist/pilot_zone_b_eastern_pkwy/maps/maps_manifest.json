@@ -1,0 +1,82 @@
+{
+  "pilot_slug": "eastern_pkwy",
+  "bounds_wgs84": {
+    "west": -73.97369384765625,
+    "east": -73.9654541015625,
+    "north": 40.67647212850003,
+    "south": 40.670222795307346
+  },
+  "splatmap_url": "./maps/eastern_pkwy/streetscape_splat.png",
+  "splatmap_bytes": 37622,
+  "z20_patch": {
+    "year": 2024,
+    "zoom": 20,
+    "url": "./maps/eastern_pkwy/ortho_2024_z20_patch.ktx2",
+    "bytes": 211348,
+    "bounds_wgs84": {
+      "west": -73.96923065185547,
+      "east": -73.96785736083984,
+      "north": 40.67412869719398,
+      "south": 40.67308714572936
+    },
+    "tiles_fetched": 16
+  },
+  "colorization_method": "oklab_masked_reinhard_sanborn_v1",
+  "max_delta_L": 0.0,
+  "zoom_cap_policy": {
+    "1924": 18,
+    "1951": 18,
+    "1996": 19,
+    "2024": 20
+  },
+  "layers": [
+    {
+      "year": 1924,
+      "max_zoom": 18,
+      "color_mode": "material_guided_colorized",
+      "color_epistemic_tier": 3,
+      "max_delta_L": 0.0,
+      "bw_url": "./maps/eastern_pkwy/ortho_1924_bw.ktx2",
+      "color_url": "./maps/eastern_pkwy/ortho_1924_color.ktx2",
+      "bytes_bw": 191840,
+      "bytes_color": 212866,
+      "tiles_fetched": 36
+    },
+    {
+      "year": 1951,
+      "max_zoom": 18,
+      "color_mode": "material_guided_colorized",
+      "color_epistemic_tier": 3,
+      "max_delta_L": 0.0,
+      "bw_url": "./maps/eastern_pkwy/ortho_1951_bw.ktx2",
+      "color_url": "./maps/eastern_pkwy/ortho_1951_color.ktx2",
+      "bytes_bw": 186726,
+      "bytes_color": 205653,
+      "tiles_fetched": 36
+    },
+    {
+      "year": 1996,
+      "max_zoom": 19,
+      "color_mode": "native_color",
+      "color_epistemic_tier": 1,
+      "max_delta_L": 0.0,
+      "bw_url": "./maps/eastern_pkwy/ortho_1996_native.ktx2",
+      "color_url": "./maps/eastern_pkwy/ortho_1996_native.ktx2",
+      "bytes_bw": 236383,
+      "bytes_color": 236383,
+      "tiles_fetched": 144
+    },
+    {
+      "year": 2024,
+      "max_zoom": 18,
+      "color_mode": "native_color",
+      "color_epistemic_tier": 1,
+      "max_delta_L": 0.0,
+      "bw_url": "./maps/eastern_pkwy/ortho_2024_native.ktx2",
+      "color_url": "./maps/eastern_pkwy/ortho_2024_native.ktx2",
+      "bytes_bw": 235687,
+      "bytes_color": 235687,
+      "tiles_fetched": 36
+    }
+  ]
+}

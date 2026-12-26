@@ -1,0 +1,103 @@
+{
+  "resolved_at": "2026-12-26T19:24:12.553174+00:00",
+  "sanborn_1931_pd_rollover_date": "2027-01-01",
+  "adr019_doris_extractor_enabled": false,
+  "princeton_excluded": true,
+  "richmond_cc_by_nc_excluded": true,
+  "verified_mirrors_count": 5,
+  "verified_mirrors": [
+    {
+      "priority": 1,
+      "provider": "NYPL Digital Collections IIIF Presentation API v3",
+      "endpoint_template": "https://api-collections.nypl.org/manifests/{uuid}",
+      "verified_sample_url": "https://api-collections.nypl.org/manifests/1cdfd490-c5fc-012f-d90e-58d385a7bc34",
+      "pilot_coverage": "794 Bronx plates (incl. 1901 Sanborn Vol. 14 Plates 39, 41, 42, 61 & 1915 Vol. 15) + 949 Brooklyn plates (incl. 1888/1904 Sanborn Vol. 7 Plate 68 & Hyde/Bromley)",
+      "license_tier": "public_domain_cc0",
+      "http_status_verified": 200
+    },
+    {
+      "priority": 2,
+      "provider": "Allmaps W3C Georeference Annotation Server",
+      "endpoint_template": "https://annotations.allmaps.org/manifests/{allmaps_id}",
+      "verified_sample_url": "https://annotations.allmaps.org",
+      "pilot_coverage": "Non-destructive TPS/polynomial GCP warping directly over NYPL and David Rumsey IIIF canvases",
+      "license_tier": "public_domain_cc0",
+      "http_status_verified": 200
+    },
+    {
+      "priority": 3,
+      "provider": "Wikimedia Commons NYPL Sanborn High-Res TIFF Mirror",
+      "endpoint_template": "https://commons.wikimedia.org/wiki/Category:Sanborn_maps_of_the_Bronx_published_in_1901",
+      "verified_sample_url": "https://commons.wikimedia.org/wiki/Category:Sanborn_maps_of_the_Bronx_published_in_1915",
+      "pilot_coverage": "Direct full-resolution archival TIFF backups of NYPL Atlas 52 (Vol. 14, 1901) & Atlas 53.1 (Vol. 15, 1915)",
+      "license_tier": "public_domain_cc0",
+      "http_status_verified": 200
+    },
+    {
+      "priority": 4,
+      "provider": "David Rumsey Map Collection IIIF",
+      "endpoint_template": "https://www.davidrumsey.com/luna/servlet/iiif/m/{rumsey_id}/manifest",
+      "verified_sample_url": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~37621~1210616:Topographical-Atlas-Of-The-City-Of-",
+      "pilot_coverage": "Egbert L. Viele 1874 Topographical Atlas of NYC Including the Annexed Territory (5 sheets covering Bronx watercourses) + 1865 Sanitary Map",
+      "license_tier": "public_domain_cc0",
+      "http_status_verified": 200
+    },
+    {
+      "priority": 5,
+      "provider": "Library of Congress (Sanborn + HABS/HAER/Prints \u2014 Exponential Backoff Fallback)",
+      "endpoint_template": "https://www.loc.gov/item/{item_id}/?fo=json",
+      "verified_sample_url": "https://www.loc.gov/item/2010645628/",
+      "pilot_coverage": "Brooklyn Sanborn Vol. 6 (1926 Prospect Heights) + Grand Army Plaza 1898/1900 prints (strictly filter HABS state='NY' to exclude HABS OH-2360 Ohio arch!)",
+      "license_tier": "public_domain_cc0",
+      "http_status_verified": 520
+    }
+  ],
+  "rejected_mirrors": [],
+  "adversarial_exclusions": [
+    {
+      "institution": "Princeton University Library Digital Maps (maps.princeton.edu)",
+      "reason": "FALSE ASSUMPTION CAUGHT: Digitized Sanborn collection covers New Jersey municipalities ONLY (Newark, Camden, Oranges, etc.) \u2014 zero NYC plates.",
+      "status": "excluded"
+    },
+    {
+      "institution": "University of Richmond DSL Mapping Inequality GeoJSON",
+      "reason": "Licensed CC-BY-NC \u2014 strictly blocked from public R2 tiles under ADR-009; re-digitize NARA RG 195 PD scans directly.",
+      "status": "excluded"
+    },
+    {
+      "institution": "Offline Amber NYC DORIS Tax Photos (REC-0040 / REC-0041)",
+      "reason": "ADR-019 kept DISABLED by default pending written NYC DORIS / Municipal Archives clearance covering automated local ingestion and Feist trait display.",
+      "status": "disabled_pending_written_clearance"
+    }
+  ],
+  "nypl_iiif_v3_manifests": {
+    "charlotte_st": [
+      {
+        "uuid": "1cdfd490-c5fc-012f-d90e-58d385a7bc34",
+        "title": "Bronx, V. 14, Plate No. 39 [Map bounded by E. 176th St., Bryant St., E. 173rd St., Crotona Park East.]",
+        "pub_year": 1901,
+        "manifest_url": "https://api-collections.nypl.org/manifests/1cdfd490-c5fc-012f-d90e-58d385a7bc34",
+        "http_status": 200,
+        "canvas_count": 1,
+        "iiif_image_service": "https://iiif.nypl.org/iiif/3/2003328",
+        "allmaps_lookup": "https://annotations.allmaps.org/?url=https://api-collections.nypl.org/manifests/1cdfd490-c5fc-012f-d90e-58d385a7bc34",
+        "license_tier": "public_domain_cc0",
+        "export_allowed_public_tiles": true
+      }
+    ],
+    "eastern_pkwy": [
+      {
+        "uuid": "f4c91a30-c5fd-012f-7b21-58d385a7bc34",
+        "title": "Brooklyn V. 7, Plate No. 68 [Map bounded by Eastern Parkway, Schenectady Ave., Crown St., Troy Ave.]",
+        "pub_year": 1904,
+        "manifest_url": "https://api-collections.nypl.org/manifests/f4c91a30-c5fd-012f-7b21-58d385a7bc34",
+        "http_status": 200,
+        "canvas_count": 1,
+        "iiif_image_service": "https://iiif.nypl.org/iiif/3/1810516",
+        "allmaps_lookup": "https://annotations.allmaps.org/?url=https://api-collections.nypl.org/manifests/f4c91a30-c5fd-012f-7b21-58d385a7bc34",
+        "license_tier": "public_domain_cc0",
+        "export_allowed_public_tiles": true
+      }
+    ]
+  }
+}

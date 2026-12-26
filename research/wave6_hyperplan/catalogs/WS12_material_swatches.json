@@ -1,0 +1,168 @@
+{
+  "catalog_id": "chrononyc_wave6_historic_pbr_swatches_v1",
+  "color_workflow": "glTF 2.0 sRGB baseColorTexture + Linear Non-Color Normal (UASTC) + Packed ORM (R=AO, G=Roughness, B=Metallic, UASTC)",
+  "primary_colorization_pipeline": {
+    "primary_method": "oklab_masked_reinhard_sanborn_v1",
+    "license_tier": "public_domain_cc0",
+    "neural_weights_required": false,
+    "luminance_lock": "Archival L* channel locked verbatim (delta_L_star == 0.0); only a*, b* chrominance synthesized inside Sanborn/Parks polygon masks",
+    "secondary_offline_option": {
+      "model": "piddnad/DDColor (ddcolor_paper.pth)",
+      "code_license": "Apache-2.0",
+      "weights_license": "Apache-2.0 (Hugging Face piddnad/DDColor-models; caveat: ImageNet training corpus)",
+      "blocked_models": [
+        "yyang181/ColorMNet (CC BY-NC-SA 4.0 - RED BLOCKED)"
+      ],
+      "amber_models": [
+        "jantic/DeOldify (unverified standalone .pth license)",
+        "KIMGEONUNG/BigColor (MIT code, BigGAN-DGP ImageNet weights)"
+      ]
+    }
+  },
+  "materials": [
+    {
+      "material_id": "mat_hudson_river_common_red_brick",
+      "display_name": "Hudson River Common Red Brick (1880-1915 Old-Law Tenement & Rear Walls)",
+      "munsell_approx": "2.5YR 4.5/6 to 10R 4/6",
+      "base_color_hex": "#8E4739",
+      "roughness": 0.86,
+      "metallic": 0.0,
+      "wet_roughness": 0.28,
+      "normal_preset": "common_bond_brick_1k_uastc",
+      "default_color_epistemic_tier": 2,
+      "reference_url": "https://www.altftool.com/tools/all/pbr-material-value-cheatsheet"
+    },
+    {
+      "material_id": "mat_bronx_buff_ironspot_tapestry_brick",
+      "display_name": "1910s-1930s Bronx Buff / Ochre Ironspot Tapestry Brick (1500 Boston Rd / New-Law Courtyard)",
+      "munsell_approx": "10YR 6/4 to 7.5YR 6/4",
+      "base_color_hex": "#A9896B",
+      "roughness": 0.84,
+      "metallic": 0.0,
+      "wet_roughness": 0.26,
+      "normal_preset": "flemish_tapestry_brick_1k_uastc",
+      "default_color_epistemic_tier": 2,
+      "reference_url": "https://data.cityofnewyork.us/Housing-Development/Individual-Landmark-and-Historic-District-Building/gpmc-yuvp"
+    },
+    {
+      "material_id": "mat_belleville_portland_brownstone",
+      "display_name": "Belleville NJ / Portland CT Triassic Arkose Brownstone (Prospect Heights Rowhouses)",
+      "munsell_approx": "5YR 4/3 to 5YR 3.5/2",
+      "base_color_hex": "#6E4E42",
+      "roughness": 0.88,
+      "metallic": 0.0,
+      "wet_roughness": 0.3,
+      "normal_preset": "dressed_ashlar_sandstone_1k_uastc",
+      "default_color_epistemic_tier": 1,
+      "reference_url": "https://s-media.nyc.gov/agencies/lpc/lp/2315.pdf"
+    },
+    {
+      "material_id": "mat_indiana_oolitic_limestone_buff",
+      "display_name": "Indiana Oolitic Limestone - Buff/Gray Blend (BPL Central Library & Turner Towers)",
+      "munsell_approx": "10YR 7.5/2 to 2.5Y 8/2",
+      "base_color_hex": "#CFC8B8",
+      "roughness": 0.78,
+      "metallic": 0.0,
+      "wet_roughness": 0.24,
+      "normal_preset": "fluted_limestone_ashlar_1k_uastc",
+      "default_color_epistemic_tier": 1,
+      "reference_url": "https://www.portlandstoneware.com/products/stone-products/indiana-limestone/"
+    },
+    {
+      "material_id": "mat_glazed_architectural_terracotta",
+      "display_name": "Cream Glazed Architectural Terracotta (1920s Art Deco / Neo-Classical Crowns)",
+      "munsell_approx": "10YR 8/3",
+      "base_color_hex": "#DBD0BA",
+      "roughness": 0.34,
+      "metallic": 0.0,
+      "wet_roughness": 0.12,
+      "normal_preset": "molded_terracotta_relief_1k_uastc",
+      "default_color_epistemic_tier": 2,
+      "reference_url": "https://6tocelebrate.org/site/turner-towers/"
+    },
+    {
+      "material_id": "mat_pressed_galvanized_tin_cornice",
+      "display_name": "Pressed Galvanized Sheet-Iron / Tin Bracketed Cornice (Olive-Brown / Stone Paint)",
+      "munsell_approx": "5Y 4/2",
+      "base_color_hex": "#585A4B",
+      "roughness": 0.56,
+      "metallic": 0.15,
+      "wet_roughness": 0.18,
+      "normal_preset": "stamped_sheet_metal_cornice_1k_uastc",
+      "default_color_epistemic_tier": 3,
+      "reference_url": "https://www.altftool.com/tools/all/pbr-material-value-cheatsheet"
+    },
+    {
+      "material_id": "mat_oxidized_statuary_bronze_verdigris",
+      "display_name": "Weathered Statuary Bronze & Verdigris Patina (Soldiers' & Sailors' Arch Quadriga)",
+      "munsell_approx": "5G 4.5/3 over 10YR 3/2",
+      "base_color_hex": "#4E6B5C",
+      "roughness": 0.48,
+      "metallic": 0.65,
+      "wet_roughness": 0.16,
+      "normal_preset": "cast_bronze_patina_1k_uastc",
+      "default_color_epistemic_tier": 1,
+      "reference_url": "https://www.nycgovparks.org/parks/grand-army-plaza/monuments/1462"
+    },
+    {
+      "material_id": "mat_gilded_carved_portal_bronze",
+      "display_name": "Gilded Bronze Entry Screen (Central Library Jones & Jennewein Literary Figures)",
+      "munsell_approx": "10YR 6.5/8",
+      "base_color_hex": "#C59B43",
+      "roughness": 0.32,
+      "metallic": 0.88,
+      "wet_roughness": 0.14,
+      "normal_preset": "cast_bronze_relief_1k_uastc",
+      "default_color_epistemic_tier": 1,
+      "reference_url": "https://www.nyc.gov/assets/dcas/downloads/pdf/cityrecord/2026/cityrecord-06-22-26.pdf"
+    },
+    {
+      "material_id": "mat_belgian_block_granite_paver",
+      "display_name": "Historic NYC Belgian Block Granite Street Pavers & Trolley Strip",
+      "munsell_approx": "N 5.5/ to 5Y 5/1",
+      "base_color_hex": "#7D7F82",
+      "roughness": 0.82,
+      "metallic": 0.0,
+      "wet_roughness": 0.14,
+      "normal_preset": "belgian_block_cobble_1k_uastc",
+      "default_color_epistemic_tier": 1,
+      "reference_url": "https://www.altftool.com/tools/all/pbr-material-value-cheatsheet"
+    },
+    {
+      "material_id": "mat_ny_bluestone_sidewalk_flag",
+      "display_name": "Catskill / Hudson Valley Bluestone Sidewalk Flagging (19th-c Prospect Heights)",
+      "munsell_approx": "5B 5/1",
+      "base_color_hex": "#6E767C",
+      "roughness": 0.79,
+      "metallic": 0.0,
+      "wet_roughness": 0.16,
+      "normal_preset": "bluestone_flag_joints_1k_uastc",
+      "default_color_epistemic_tier": 1,
+      "reference_url": "https://s-media.nyc.gov/agencies/lpc/lp/2315.pdf"
+    },
+    {
+      "material_id": "mat_party_wall_lime_plaster_scar",
+      "display_name": "Exposed Party-Wall Lime-Plaster Scar, Ghost Chimney Flue & Tar Waterproofing",
+      "munsell_approx": "10YR 5/2 + N 2.5/",
+      "base_color_hex": "#786C61",
+      "roughness": 0.93,
+      "metallic": 0.0,
+      "wet_roughness": 0.38,
+      "normal_preset": "party_wall_flue_scar_1k_uastc",
+      "default_color_epistemic_tier": 1,
+      "reference_url": "https://catalog.archives.gov/id/176392"
+    },
+    {
+      "material_id": "mat_charlotte_gardens_vinyl_clapboard",
+      "display_name": "HUD-3954 Charlotte Gardens Raised-Ranch Light Beige Siding & Brick-Veneer Basement",
+      "munsell_approx": "10YR 8/2",
+      "base_color_hex": "#D8D0C0",
+      "roughness": 0.64,
+      "metallic": 0.0,
+      "wet_roughness": 0.2,
+      "normal_preset": "horizontal_lap_siding_1k_uastc",
+      "default_color_epistemic_tier": 1,
+      "reference_url": "https://www.huduser.gov/portal/sites/default/files/publications/pdf/HUD%20-%203954.pdf"
+    }
+  ]
+}

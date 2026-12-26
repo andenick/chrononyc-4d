@@ -1,0 +1,365 @@
+{
+  "review_id": "REV_20261226_CHRONONYC_4D_WAVE6_10_ADVERSARIAL_SIGN_OFF",
+  "reviewed_package_sha256": "4e511ea3164d023428415a9d3fb7b5a7f23ed4c792076f6bb47df64fb4a8f09e",
+  "repo_commit_reviewed": "fc04c02",
+  "executive_verdict": "approve_with_revisions",
+  "hypothesis_verdicts": [
+    {
+      "hypothesis_id": "H9",
+      "status": "REFINED",
+      "rationale": "Procedural world-space PBR vector splatmaps solve street-level blur across 1856-1974, BUT naive z=17..20 pyramids across 11 eras total 11,275 tiles (Bronx) / 13,794 tiles (Brooklyn) = 132-162 MB (KTX2 ETC1S) or 220-269 MB (WebP q80), violating <=25 MB / <=45 MB R2 caps. Also Ortho_1924_Mosaic drops to 3.8 KB/tile at z=20 (no optical gain past z=18). Refined rule: ship z=17..18 for historical aerials (~10-11 MB across eras), reserve z=19..20 for 2024 reference (or viewport HTTP 206), and let Class C procedural vector splatmaps render crisp z=19..22 sidewalks within ~22-25 MB total active R2 load.",
+      "evidence_urls": [
+        "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services?f=json",
+        "https://niallarnfield.com/ktx2-textures/"
+      ]
+    },
+    {
+      "hypothesis_id": "H10",
+      "status": "REFINED",
+      "rationale": "Locking archival grayscale luminance L* (delta_L* = 0) in CIE Lab / OKLab and transferring only a*b* chrominance conditioned on Sanborn material polygons (pink=brick, blue=stone, yellow=wood) + Parks foliage masks guarantees zero hallucinated windows or rooflines. However, neural models carry license caveats (ColorMNet is CC BY-NC-SA 4.0 RED-blocked; DeOldify/BigColor have unverified ImageNet weight terms; DDColor is Apache-2.0 with ImageNet training caveat) and low-frequency chroma bleed at mask edges. Make zero-weight Masked OKLab/Lab Statistical Swatch Transfer primary and feather/clamp mask boundaries.",
+      "evidence_urls": [
+        "https://github.com/piddnad/DDColor/blob/master/LICENSE",
+        "https://github.com/yyang181/colormnet",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9027015/"
+      ]
+    },
+    {
+      "hypothesis_id": "H11",
+      "status": "REFINED",
+      "rationale": "Six parametric grammars + EXT_mesh_gpu_instancing + tangent-space unit-cube Interior Mapping (~20 ALU ops + 1 4x4 KTX2 atlas sample) easily hit 60 FPS desktop / <250 draw calls / ~265 MB desktop VRAM, PROVIDED two architectural fixes and three WebGL2 guards are applied: (1) reclassify 35 Eastern Pkwy (BBL 3011720001, built 1961, 6 stories) out of Art Deco Grammar 4 (Turner Towers is 135 Eastern Pkwy, Block 1179 Lot 47) and add Bronx Block 2939 Lot 45 for P.S. 61; (2) enforce deterministic customProgramCacheKey, #ifdef USE_INSTANCING instanceMatrix pre-multiply, and single-texture ORM packing (<=10/16 samplers for iOS Safari).",
+      "evidence_urls": [
+        "https://threejs.org/docs/#api/en/materials/Material.customProgramCacheKey",
+        "https://propertyinformationportal.nyc.gov/parcels/parcel/3011790047",
+        "https://webglfundamentals.org/webgl/lessons/webgl-cross-platform-issues.html"
+      ]
+    },
+    {
+      "hypothesis_id": "H12",
+      "status": "REFINED",
+      "rationale": "Live Socrata APIs (ic3t-wcy2, w9ak-ipjd, rbx6-tga4, bs8b-p36w, gpmc-yuvp, hn5i-inap) + PD Columbia Real Estate Record (1868-1922) + LPC designation reports yield high precision when joined through a 3-stage historic address/ward/block-face crosswalk (handling 1874/1895 Bronx annexations, 1898 consolidation, and pre-1920 street renumbering) rather than naive modern house-number matching, and when guarding temporal coverage gaps (ic3t-wcy2 covers post-2000 BIS; bs8b-p36w covers 2012-2021 COs).",
+      "evidence_urls": [
+        "https://data.cityofnewyork.us/Housing-Development/DOB-Job-Application-Filings/ic3t-wcy2",
+        "https://data.cityofnewyork.us/Housing-Development/Individual-Landmark-and-Historic-District-Building/gpmc-yuvp",
+        "https://archive.org/details/realestaterecord104newy"
+      ]
+    },
+    {
+      "hypothesis_id": "H13",
+      "status": "REFINED",
+      "rationale": "100% non-LOC <=1930 PD coverage is achievable across both pilots via NYPL Digital Collections IIIF Presentation v3 (api-collections.nypl.org/manifests/{uuid} verified HTTP 200 on Bronx Vol. 14 Plate 39 & Brooklyn Vol. 7 Plate 68), Wikimedia Commons NYPL TIFF mirrors (Bronx 1901 Vol. 14 & 1915 Vol. 15), Allmaps annotations, and David Rumsey IIIF (Viele 1874). FALSE PREMISE REMOVED: Princeton University Library's online Sanborn collection covers New Jersey municipalities ONLY (zero NYC plates).",
+      "evidence_urls": [
+        "https://api-collections.nypl.org/manifests/1cdfd490-c5fc-012f-d90e-58d385a7bc34",
+        "https://maps.princeton.edu/?q=Sanborn",
+        "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~37621~1210616:Topographical-Atlas-Of-The-City-Of-"
+      ]
+    },
+    {
+      "hypothesis_id": "H14",
+      "status": "INCONCLUSIVE",
+      "rationale": "While purely factual counts/booleans (bay_count, stoop_bool) are uncopyrightable under Feist (499 U.S. 340 [1991]), intermediate bulk copying faces heightened 'necessity' scrutiny post-Thomson Reuters v. ROSS (2025) / USCO AI Report (May 2025) when open DOB/LPC/Sanborn alternatives exist, and NYC municipal / Luna Digital Gallery portal terms restrict automated scraping and unauthorized derivative publication. Must remain DISABLED pending written NYC DORIS / Municipal Archives clearance.",
+      "evidence_urls": [
+        "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-3-Generative-AI-Training-Report-Pre-Publication-Version.pdf",
+        "https://www.archives.nyc/blog/2018/11/2/the-1940-tax-photosa-well-traveled-collection"
+      ]
+    },
+    {
+      "hypothesis_id": "H15",
+      "status": "REFINED",
+      "rationale": "Live download of NOAA GHCN-Daily USW00094728.csv.gz (1.74 MiB gzipped; 57,693 days 1869-2026) compresses to 332.9 KB gzipped JSON (<5 MB budget easily met), BUT reveals three critical refinements: (1) daily SNWD is 0.0% populated pre-1912 except 1888-03-12 (requires degree-day snowpack melt synthesis from SNOW + TMAX/TMIN for 1869-1911); (2) 1977-07-13 blackout collapse occurred at 21:36 EDT (first strike 20:37 EDT per FERC) and 1996-10-20 had 3.8 mm rain; (3) autumn senescence requires photoperiod + Sept/Oct chilling rather than spring GDD alone.",
+      "evidence_urls": [
+        "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/USW00094728.csv.gz",
+        "https://www.ferc.gov/sites/default/files/2020-05/impact-77.pdf",
+        "https://academic.oup.com/treephys/article/46/12/tpag154/8935278"
+      ]
+    },
+    {
+      "hypothesis_id": "H16",
+      "status": "VALIDATED",
+      "rationale": "Current Pilot A (183 .glb = 645.7 KB, ~3.5 KB/building) and Pilot B (91 .glb = 813.9 KB, ~8.9 KB/building) emit singular 1.1 content.uri leaf tiles compiled in <0.05 s/building in procedural_glb.py. Even at LoD2.5 (15-35 KB/building), SHA-256 content-hashed single-leaf recompilation runs in <0.4 s CPU (<5 s budget by 10x) without mutating sibling URIs when spatial bounding boxes remain invariant.",
+      "evidence_urls": [
+        "https://github.com/andenick/chrononyc-4d/blob/main/docs/handoff/RECEIPT_20261226_CHRONONYC_4D_CLOUD_VM_SPRINTS1_4.json",
+        "https://docs.ogc.org/cs/22-025r4/22-025r4.html"
+      ]
+    }
+  ],
+  "adr_reviews": [
+    {
+      "adr_id": "ADR-011",
+      "decision": "amend",
+      "weighted_score_check": 4.6,
+      "amendment_summary": "Fetch clipped 1-ft DEM directly via HTTP 206 Range /vsicurl/ from NOAA S3 (be_NYC_020.tif & be_NYC_030.tif, <15 MB/pilot); drop permanent open subway portal delta in Brooklyn Blocks 1171-1184 (underground 2-level tunnel opened 1920-10-10); extend Mt. Prospect Reservoir transition to 1935-1940 park transfer; model HUD-3954 Charlotte Gardens with full brick-veneer basements.",
+      "rationale": "Eliminates 180 GB bulk LiDAR blocker on CPU VM while fixing three historical civil-engineering inaccuracies in the terrain delta spec."
+    },
+    {
+      "adr_id": "ADR-012",
+      "decision": "amend",
+      "weighted_score_check": 4.7,
+      "amendment_summary": "Cap pre-1996 aerial ortho pyramids (1924, 1951) at z=17..18 (~1 MB/era KTX2 ETC1S), cap 1996 at z=17..19, reserve z=17..20 for 2024 reference (or viewport HTTP 206), add local rubber-sheet registration offsets for manually georeferenced 1924/1951 services, and keep ground splatmap samplers isolated to the terrain material.",
+      "rationale": "Prevents 132-471 MB naive 11-era z=20 R2 explosion, respects 1924 z=19..20 optical softness, and preserves building fragment sampler headroom."
+    },
+    {
+      "adr_id": "ADR-013",
+      "decision": "amend",
+      "weighted_score_check": 4.8,
+      "amendment_summary": "Designate zero-weight Masked OKLab/CIE Lab Statistical Chrominance Transfer (locking archival L* verbatim) as primary C3 pipeline; permit Apache-2.0 DDColor only as an optional offline chroma prior clamped to Sanborn masks; explicitly ban CC BY-NC-SA 4.0 ColorMNet and unverified DeOldify/BigColor checkpoints from public R2 workflows.",
+      "rationale": "Guarantees zero hallucinated geometry (delta_L* = 0) and 100% clean ADR-009 weight provenance."
+    },
+    {
+      "adr_id": "ADR-014",
+      "decision": "amend",
+      "weighted_score_check": 4.6,
+      "amendment_summary": "Mandate deterministic shared customProgramCacheKey(), #ifdef USE_INSTANCING instanceMatrix transform in onBeforeCompile, single-texture ORM packing (R=AO, G=Roughness, B=Metalness) capping building fragment samplers at <=10/16 for iOS Safari WebGL2, 1024x1024 default KTX2 sets (lazy 2048x2048 desktop), and dispose-model cleanup + pilot-switch inspector reset.",
+      "rationale": "Prevents 300-tile shader compilation stalls, instancing world-projection distortion, iOS 16-sampler link crashes, and 766 MB uncompressed RGBA8 VRAM blowups."
+    },
+    {
+      "adr_id": "ADR-015",
+      "decision": "amend",
+      "weighted_score_check": 4.5,
+      "amendment_summary": "Correct 35 Eastern Pkwy (BBL 3011720001, built 1961, 6 stories) to postwar apartment grammar and promote 135 Eastern Pkwy (Turner Towers, BBL 3011790047, Block 1179, 1926-27, 15 stories) to showcase Grammar 4; add Bronx Block 2939 Lot 45 (BIN 2009865, built 1921, 5 stories) so Hero #4 P.S. 61 ingests, without conflating Manhattan P.S. 61; bake party-wall scars into single-pass wall shader triggered strictly by coplanar (<=0.15 m) neighbor loss.",
+      "rationale": "Fixes concrete BBL/year/architect mismatches in both pilot zones and eliminates coplanar decal z-fighting on hollow ruin shells."
+    },
+    {
+      "adr_id": "ADR-016",
+      "decision": "accept",
+      "weighted_score_check": 4.8,
+      "rationale": "Tangent-space unit-cube Interior Mapping (~20 ALU ops + 1 4x4 KTX2 room atlas sample) paired with InstancedMesh ornaments and custom depth-pass support hits <250 draw calls and <600 MB desktop / <250 MB mobile VRAM."
+    },
+    {
+      "adr_id": "ADR-017",
+      "decision": "amend",
+      "weighted_score_check": 4.7,
+      "amendment_summary": "Keep 001's chrononyc_building_state untouched for Sprint 1-4 test compatibility and introduce chrononyc_building_hyperdetail_state with BIGSERIAL state_pk + EXCLUDE USING GIST (building_uid WITH =, valid_range WITH &&) so one immutable building_uid holds non-overlapping multi-era states cleanly, plus extend validate_wave6_schemas.py to recognize catalog JSON schemas.",
+      "rationale": "Resolves 001's single-row building_uid PRIMARY KEY limitation and fixes validate_wave6_schemas.py --strict rejection of WS12_material_swatches.json."
+    },
+    {
+      "adr_id": "ADR-018",
+      "decision": "amend",
+      "weighted_score_check": 4.6,
+      "amendment_summary": "Remove Princeton University Library (NJ-only Sanborn coverage); prioritize NYPL IIIF v3 + Wikimedia Commons TIFFs + Allmaps + David Rumsey; classify 1939 WPA NYC Guide (Guilds' Committee copyright) as copyrighted_reference_only (Feist facts only, export_allowed_public_tiles=false) pending CCE renewal lookup; prohibit scraping bklyn.newspapers.com; require 3-stage historic ward/renumbering crosswalk and South Bronx community archive consultation (BCHS, Hostos, Banana Kelly).",
+      "rationale": "Closes third-party copyright/ToS traps, fixes non-NYC mirror assumption, and hardens entity-linking precision and community ethics."
+    },
+    {
+      "adr_id": "ADR-019",
+      "decision": "defer",
+      "weighted_score_check": 4.9,
+      "amendment_summary": "Keep offline Amber DORIS (REC-0040 / REC-0041) automated feature extraction DISABLED by default in code and CI until written clearance is obtained from NYC DORIS / Municipal Archives.",
+      "rationale": "Protects project from municipal portal ToS / anti-scraping contract exposure and post-Thomson Reuters v. ROSS intermediate-copying challenges while DOB/LPC/Sanborn Green sources cover Sprints 5-10."
+    },
+    {
+      "adr_id": "ADR-020",
+      "decision": "amend",
+      "weighted_score_check": 4.8,
+      "amendment_summary": "Add pre-1912 degree-day snowpack accumulation/melt synthesis (since raw USW00094728 SNWD is missing before 1912-01-01 except 1888-03-12); update 1977 blackout preset to 21:36 EDT (first strike 20:37 EDT); reflect 3.8 mm rain on 1996-10-20 (or add dry 1996-10-22 option); drive autumn senescence via photoperiod + Sept/Oct chilling rather than spring GDD; default post-2015 NYC LEDs to 3000K.",
+      "rationale": "Aligns seasonal engine with verified live NOAA USW00094728 data, FERC blackout chronology, tree physiology, and NYC DOT/Council lighting standards."
+    }
+  ],
+  "red_team_answers": [
+    {
+      "question_id": "RT-01",
+      "finding": "Live REST audit of yG5s3afENB5iO9fj confirmed 15 orthophoto MapServers: 1924, 1951, 1996, 2001_2 (0.5-ft PNG), 2004 (slug NYC_Ortho_2004), 2006, 2008, 2010, 2012, 2014, 2016, 2018, 2020 (slug NYC_Orthos_-_2020), 2022 (skip DO_NOT_USE_NYC_2022_Orthos_WMA), and 2024. All probed services return HTTP 200 through z=20 and HTTP 404 at z=21. However, Ortho_1924_Mosaic drops from 12.5 KB (z=17) to 3.8 KB (z=20) indicating soft optical detail past z=18; 1951 and 2001_2 serve raw PNGs (35-135 KB/tile); and 1924/1951 metadata notes manual georeferencing with sub-block seam residuals.",
+      "mitigation": "Cap 1924 and 1951 R2 pyramids at z=17..18, transcode PNG tiles to KTX2 ETC1S, apply per-pilot affine/TPS rubber-sheet UV offsets against MapPLUTO curbs, and blend into Class C procedural streetscape splatmaps at z>=18.5.",
+      "verification_status": "verified_live"
+    },
+    {
+      "question_id": "RT-02",
+      "finding": "ColorMNet (yyang181/colormnet) is CC BY-NC-SA 4.0 (RED/BLOCKED). DeOldify (MIT code) and BigColor (MIT code) rely on ImageNet / BigGAN-DGP checkpoints without standalone commercial weight licenses (Amber). piddnad/DDColor and HF piddnad/DDColor-models tag both code and weights Apache-2.0, though trained on ImageNet. Unconstrained neural colorization alters pixel luminance unless L* is locked.",
+      "mitigation": "Use zero-weight Masked OKLab/CIE Lab Statistical Chrominance Transfer (guided by Sanborn material polygons + verified C1/C2 swatches) as the primary pipeline, keeping archival L* bit-identical (PSNR(L*) = inf, SSIM(L*) = 1.000); allow DDColor only as an optional offline a*b* prior clamped strictly to Sanborn masks.",
+      "verification_status": "verified_live"
+    },
+    {
+      "question_id": "RT-03",
+      "finding": "No 180 GB bulk pull is needed! NOAA's public S3 bucket (s3://noaa-nos-coastal-lidar-pds/dem/NYC_topobathy_BE_DEM_2017_9307/) exposes a 15 KB VRT indexing 31 1-ft NAVD88 GeoTIFFs; Brooklyn (be_NYC_020.tif, 1.05 GB) and Bronx (be_NYC_030.tif, 1.21 GB) are 512x512 internally tiled DEFLATE BigTIFFs serving HTTP 206 Accept-Ranges: bytes. USGS 3DEP ImageServer exportImage also works as a 1-m fallback.",
+      "mitigation": "Run gdalwarp -te <pilot_bbox_6539> /vsicurl/https://noaa-nos-coastal-lidar-pds.s3.us-east-1.amazonaws.com/dem/NYC_topobathy_BE_DEM_2017_9307/be_NYC_020.tif (and be_NYC_030.tif) on the CPU Cloud VM to pull <15 MB per pilot, then project EPSG:2263+6360 -> EPSG:4978 via us_noaa_g2018u0.tif.",
+      "verification_status": "verified_live"
+    },
+    {
+      "question_id": "RT-04",
+      "finding": "NYPL Digital Collections IIIF Presentation v3 (https://api-collections.nypl.org/manifests/{uuid}) is live (HTTP 200 verified on Bronx 1901 Vol. 14 Plate 39, 1cdfd490-c5fc-012f-d90e-58d385a7bc34), backed by Wikimedia Commons full-res NYPL Sanborn TIFFs (Bronx 1901 Vol. 14 & 1915 Vol. 15), Allmaps (annotations.allmaps.org), and David Rumsey IIIF (Viele 1874). Brooklyn pilot uses Sanborn Vol. 6 (1926 Prospect Heights) and Vol. 7 (1888/1904 Eastern Pkwy). False premise caught: Princeton's online Sanborn collection covers New Jersey ONLY.",
+      "mitigation": "Remove Princeton from mirror config; configure failover NYPL IIIF v3 -> Wikimedia Commons TIFF -> David Rumsey IIIF -> LOC retry with backoff; keep 2027-01-01 automated gate unlocking 1931 Sanborn rasters while restricting >=1932 sheets to Feist vector integers/enums.",
+      "verification_status": "verified_live"
+    },
+    {
+      "question_id": "RT-05",
+      "finding": "The 1939 1st edition of New York City Guide (WPA Guide) carries private notice 'COPYRIGHT 1939 BY THE GUILDS' COMMITTEE FOR FEDERAL WRITERS' PUBLICATIONS, INC.' (Random House; repr. Pantheon 1982) and is NOT an automatic federal PD work; its 1966/1967 CCE book renewal entry remains unconfirmed. For Brooklyn Daily Eagle (1841-1955), <=1930 issues are PD (1931 unlocks 2027-01-01) and UPenn's CCE Periodical Renewal index confirms zero issue renewals for 1931-1955, though AP wire stories remain separately protected and BPL's bklyn.newspapers.com host enforces Newspapers.com anti-scraping ToS.",
+      "mitigation": "Tag 1939 WPA Guide as copyrighted_reference_only (feist_facts_only=true, export_allowed_public_tiles=false) until direct USCO CPRS renewal verification; extract post-1930 newspaper facts without verbatim syndicated text and never scrape Newspapers.com.",
+      "verification_status": "needs_verification"
+    },
+    {
+      "question_id": "RT-06",
+      "finding": "Although bare architectural counts/booleans are uncopyrightable under Feist (499 U.S. 340), automated local ingestion of DORIS REC-0040/REC-0041 interacts with municipal portal / Luna Digital Gallery Terms of Service and narrowed intermediate-copying fair-use 'necessity' doctrine (Thomson Reuters v. ROSS; USCO May 2025 AI Report) because open Green alternatives (DOB, MapPLUTO, LPC, Sanborn, PD street views) exist.",
+      "mitigation": "Keep ADR-019 DISABLED by default (feature flag OFF, CI firewall blocks municipal_restricted exports) until written NYC DORIS / Municipal Archives permission explicitly authorizes local factual trait extraction.",
+      "verification_status": "blocked"
+    },
+    {
+      "question_id": "RT-07",
+      "finding": "MeshStandardMaterial.onBeforeCompile works with three@0.188 + 3d-tiles-renderer@0.5.5, but has three known failure modes: (1) per-tile closures without a shared customProgramCacheKey() recompile 300 duplicate programs causing 200-800 ms stalls; (2) modelMatrix omits instanceMatrix unless guarded by #ifdef USE_INSTANCING (and Pass-1 depth override must support InstancedMesh); (3) iOS Safari WebGL2 caps MAX_TEXTURE_IMAGE_UNITS at 16 fragment samplers.",
+      "mitigation": "Assign one deterministic customProgramCacheKey per structural permutation, inject #ifdef USE_INSTANCING instanceMatrix transforms, pack AO+Roughness+Metalness into one ORM texture (keeping building fragment samplers <=10/16 and terrain splatmaps on a separate ground material), dispose cloned materials on dispose-model, and clear #inspector-body on pilot switch.",
+      "verification_status": "verified_live"
+    },
+    {
+      "question_id": "RT-08",
+      "finding": "Live keyless endpoint https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/USW00094728.csv.gz returned HTTP 200 (1,822,010 bytes / 1.74 MiB gzipped; 57,693 unique days 1869-01-01..2026-12-16). Compact 5-element rollup is 332.9 KB gzipped JSON (576.9 KB Int16 binary). Critical catch: SNOW is 99.7% complete back to 1869, whereas SNWD (snow depth on ground) has ONLY 1 non-null day (1888-03-12 = 254 mm) before continuous daily SNWD begins on 1912-01-01! Also 1977 blackout total collapse was 21:36 EDT (first strike 20:37 EDT) and 1996-10-20 had 3.8 mm rain.",
+      "mitigation": "Bundle the 333 KB gzipped rollup plus a degree-day snowpack accumulation/melt synthesizer for pre-1912 dates (synthesizing 330 mm SNWD on 1888-03-13 from Mar 12-13 snowfall), update blackout preset to 21:36 EDT, and show wet-pavement reflections on 1996-10-20.",
+      "verification_status": "verified_live"
+    },
+    {
+      "question_id": "RT-09",
+      "finding": "Naive party-wall decals or boolean CSG ruin cuts cause coplanar z-fighting and triangle spikes across 1974-1986 South Bronx blocks.",
+      "mitigation": "Trigger party_wall_scar strictly on blind lot-line faces (wall-to-neighbor distance <=0.15 m, zero street frontage) whose adjacent building transitions to demolished/vacant_lot between t-1 and t; composite ghost flues/plaster inside the single-pass wall fragment shader (zero overlapping decal quads); cap hollow punched-window ruins (0.40 m wall thickness) at <=1,200 triangles/building.",
+      "verification_status": "verified_live"
+    },
+    {
+      "question_id": "RT-10",
+      "finding": "Pre-1920 Bronx (annexed from Westchester 1874 West Bronx / 1895 East Bronx; Bronx County 1914) and pre-1898 Brooklyn records use historic town/ward names, old street names, and pre-consolidation house numbers that collide if matched directly to modern MapPLUTO addresses.",
+      "mitigation": "Resolve archival claims via a 3-stage deterministic crosswalk in PostGIS: (1) era-scoped borough/ward/street-alias lookup, (2) Sanborn/Bromley georeferenced block-face address-range interpolation, and (3) spatial-temporal parcel-lineage join (chrononyc_parcel_lineage_edge) to immutable building_uid, quarantining matches <0.85 confidence.",
+      "verification_status": "verified_live"
+    },
+    {
+      "question_id": "RT-11",
+      "finding": "At 40.75N, z=17..20 across 11 eras requires 11,275 tiles (Bronx) and 13,794 tiles (Brooklyn) = 132-162 MB (KTX2 ETC1S) or 220-269 MB (WebP q80), exceeding <=45 MB R2 by 3x-6x. Furthermore, 12 uncompressed RGBA8 2048x2048 PBR sets consume 766.1 MB GPU VRAM (crashing <250 MB iOS mobile), whereas KTX2 (ETC1S albedo + UASTC normal + UASTC ORM) uses 159.6 MB VRAM at 2048^2 (26.4 MB R2) and 39.9 MB VRAM at 1024^2 (7.3 MB R2).",
+      "mitigation": "Enforce tiered LOD budgets: z=17..18 base KTX2 orthos for pre-2024 eras (~10-11 MB) + z=17..20 only for 2024 reference (12-15 MB, streamed via HTTP 206) + 1024^2 default KTX2 PBR sets (7.3 MB; lazy 2048^2 desktop) + <1.5 MB quantized terrain + <4 MB .glb + 0.33 MB weather = ~22-25 MB active R2 load, ~265 MB peak desktop VRAM (<600 MB), and ~115 MB peak mobile VRAM (<250 MB).",
+      "verification_status": "verified_live"
+    },
+    {
+      "question_id": "RT-12",
+      "finding": "Depicting 1974-1986 South Bronx fire/vacancy history, census-weighted night window dimming, and C3/C4 colorized plates carries acute community representation and causal-attribution stakes.",
+      "mitigation": "Enforce four mandatory safeguards: (1) hard CI/SQL check banning unattributed 'arson' strings (official FDNY/HUD/RAND structural metrics only); (2) persistent HUD badge showing separate Geometry (T1-T4) and Color (C1-C4) provenance + instant Archival B&W toggle; (3) contextual historical notice on 1970s-1980s views explaining municipal disinvestment, redlining (NARA RG 195), FDNY company closures, and community-led rebuilding (HUD-3954 / MBD / Banana Kelly); (4) formal community archive review invitation to The Bronx County Historical Society (3313 Bainbridge Ave, librarian@bronxhistoricalsociety.org), Hostos Community College Archives, and Banana Kelly CIA prior to public Cloudflare deploy.",
+      "verification_status": "verified_live"
+    }
+  ],
+  "license_and_legal_findings": [
+    {
+      "item_name": "NOAA NCEI GHCN-Daily Central Park (USW00094728, 1869-2026) & 2017 NYC Topobathy Bare-Earth LiDAR DEM (be_NYC_020/030.tif)",
+      "license_tier": "public_domain_cc0",
+      "export_allowed_public_tiles": true,
+      "risk_summary": "U.S. federal government public domain (17 U.S.C. s. 105); verified live keyless HTTPS & S3 HTTP 206 Range access.",
+      "evidence_url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/USW00094728.csv.gz"
+    },
+    {
+      "item_name": "NYC OTI ArcGIS Online Historical & Biennial Orthophotos (org yG5s3afENB5iO9fj, 15 services 1924-2024) & NYC Open Data Socrata APIs",
+      "license_tier": "open_gov_terms",
+      "export_allowed_public_tiles": true,
+      "risk_summary": "NYC Open Data / OTI / NYS DOS public municipal terms permitting reuse with agency attribution.",
+      "evidence_url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services?f=json"
+    },
+    {
+      "item_name": "NYPL Digital Collections IIIF v3 Sanborn/Bromley/Hyde Atlases (<=1930; 1931 unlocks 2027-01-01) & Columbia Real Estate Record (1868-1922)",
+      "license_tier": "public_domain_cc0",
+      "export_allowed_public_tiles": true,
+      "risk_summary": "Published <=1930 in the United States; 100% expired copyright in US public domain.",
+      "evidence_url": "https://api-collections.nypl.org/manifests/1cdfd490-c5fc-012f-d90e-58d385a7bc34"
+    },
+    {
+      "item_name": "Masked OKLab/CIE Lab Statistical Chrominance Transfer + Apache-2.0 DDColor Offline Option",
+      "license_tier": "public_domain_cc0",
+      "export_allowed_public_tiles": true,
+      "risk_summary": "Classical CIE Lab/OKLab masked transfer uses zero neural weights (100% clean); DDColor code and HF weights are Apache-2.0 (ImageNet training caveat documented).",
+      "evidence_url": "https://github.com/piddnad/DDColor/blob/master/LICENSE"
+    },
+    {
+      "item_name": "ColorMNet (yyang181/colormnet) & University of Richmond Mapping Inequality HOLC GeoJSON",
+      "license_tier": "copyrighted_reference_only",
+      "export_allowed_public_tiles": false,
+      "risk_summary": "CC BY-NC-SA 4.0 / CC-BY-NC Non-Commercial restrictions — strictly BLOCKED from public R2 pipeline (re-digitize NARA RG 195 PD scans instead).",
+      "evidence_url": "https://github.com/yyang181/colormnet"
+    },
+    {
+      "item_name": "1939 New York City Guide (Guilds' Committee for Federal Writers' Publications, Inc. / Random House)",
+      "license_tier": "copyrighted_reference_only",
+      "export_allowed_public_tiles": false,
+      "risk_summary": "Carried private 1939 copyright notice (not federal government PD); restricted to non-expressive Feist facts only until 1966/1967 CCE renewal check completes.",
+      "evidence_url": "https://archive.org/details/newyorkcityguide00federich"
+    },
+    {
+      "item_name": "NYC DORIS Municipal Archives Tax Photographs (REC-0040 1940s & REC-0041 1980s)",
+      "license_tier": "municipal_restricted",
+      "export_allowed_public_tiles": false,
+      "risk_summary": "Amber municipal archive portal & anti-scraping contract boundary; ADR-019 offline CV trait extraction kept DISABLED pending written DORIS authorization.",
+      "evidence_url": "https://www.archives.nyc/blog/2018/11/2/the-1940-tax-photosa-well-traveled-collection"
+    }
+  ],
+  "performance_vram_audit": {
+    "desktop_target_fps": 60,
+    "mobile_target_fps": 30,
+    "peak_vram_mb_estimate": 268.0,
+    "max_draw_calls_estimate": 195,
+    "cloudflare_pages_under_25mib": true,
+    "bottlenecks": [
+      "Naive z=17..20 x 11-era ortho upload (132-269 MB) avoided by capping pre-2024 orthos at z=17..18 + procedural vector streetscape splatmaps (~22-25 MB active R2 load)",
+      "Uncompressed RGBA8 2K PBR decode (766 MB VRAM) avoided via mandatory KTX2 Basis Universal (ETC1S albedo + UASTC normal + single packed UASTC ORM = 159.6 MB desktop / 39.9 MB mobile 1K)",
+      "300-tile WebGLProgram compile stalls avoided via shared deterministic customProgramCacheKey() on MeshStandardMaterial.onBeforeCompile",
+      "iOS Safari WebGL2 16-sampler limit respected by keeping building fragment samplers <=10 and isolating terrain splat samplers to MapLayerEngine ground material"
+    ]
+  },
+  "approved_sprint_roadmap": [
+    {
+      "sprint_number": 5,
+      "title": "PostGIS 002 Non-Overlapping Multi-State DDL, Validator Patch, NOAA USW00094728 + Pre-1912 Snowpack Synthesizer & Non-LOC NYPL IIIF/Socrata Ingestion",
+      "compute_plane": "cloud_vm_cpu",
+      "stage_gate": "002 DDL applied cleanly over 001; Block 1179 Lot 47 (Turner Towers) & Block 2939 Lot 45 (P.S. 61) added; 35 Eastern Pkwy fixed to 1961; validate_wave6_schemas.py --strict & pytest 100% PASS; 0 firewall breaches",
+      "deliverables": [
+        "sql/002_chrononyc_4d_hyperdetail_seasonal.sql",
+        "data/processed/tier_green_pd_cc/usw00094728_daily_1869_2026.json.gz",
+        "src/chrononyc/iiif_nypl_allmaps_ingestor.py",
+        "src/chrononyc/historic_address_crosswalk.py"
+      ]
+    },
+    {
+      "sprint_number": 6,
+      "title": "Clipped NOAA S3 1-ft LiDAR Terrain + Cut/Fill Delta Meshes & MapLayerEngine.ts 4-Class GPU Ground Compositor",
+      "compute_plane": "cloud_vm_cpu",
+      "stage_gate": "HTTP 206 /vsicurl/ DEM clips (<15 MB/pilot) projected via GEOID18; Reservoir/Charlotte deltas verified (IRT open portal omitted); swipe/spotlight lens + procedural streetscape splatmap crisp at sidewalk zoom",
+      "deliverables": [
+        "scripts/build_clipped_lidar_terrain.py",
+        "viewer/src/scene/MapLayerEngine.ts",
+        "r2_dist/pilot_zone_a_charlotte_st/terrain/",
+        "r2_dist/pilot_zone_b_eastern_pkwy/terrain/"
+      ]
+    },
+    {
+      "sprint_number": 7,
+      "title": "Sanborn-Masked OKLab Luminance-Locked Colorization, KTX2 ETC1S/UASTC Packed-ORM Atlases & MeshStandardMaterial.onBeforeCompile PBR",
+      "compute_plane": "hybrid",
+      "stage_gate": "Archival L* delta == 0.0 verified programmatically; <=10 fragment samplers on building shader; 1 WebGLProgram compiled across streamed tiles; B&W <-> Color crossfade + C1-C4 lens live; pilot-switch clears inspector",
+      "deliverables": [
+        "src/chrononyc/oklab_sanborn_colorizer.py",
+        "viewer/src/scene/PbrHistoricalMaterial.ts",
+        "viewer/public/materials_ktx2_1k/"
+      ]
+    },
+    {
+      "sprint_number": 8,
+      "title": "6 Parametric NYC Architectural Grammars, Tangent-Space Interior Mapping, Instanced Ornaments, Party-Wall Scars & 4 Hero LoD3 Landmarks",
+      "compute_plane": "hybrid",
+      "stage_gate": "Central Library, Arch, Reservoir & P.S. 61 LoD3 meshes + 681 procedural LoD2.5 buildings render at 60 FPS desktop / <250 draw calls / <300 MB desktop VRAM / <130 MB mobile 1K VRAM with zero coplanar z-fighting",
+      "deliverables": [
+        "src/chrononyc/architectural_grammars.py",
+        "src/chrononyc/hero_landmarks_lod3.py",
+        "viewer/src/scene/InteriorMappingChunk.glsl.ts",
+        "viewer/src/scene/InstancedOrnaments.ts"
+      ]
+    },
+    {
+      "sprint_number": 9,
+      "title": "3-Axis Spatio-Temporal Clock (Year, DOY, Solar Hour), GDD + Photoperiod Tree Phenology, Hydrography Freeze & 6-Era NYC Street Lighting",
+      "compute_plane": "cloud_vm_cpu",
+      "stage_gate": "All 6 curated historical moment presets (incl. 1888-03-13 synthesized 330 mm snow, 1941-02-01 51 mm snow, 1977-07-13 21:36 EDT blackout, 1996-10-20 3.8 mm rain) pass headless browser QA with 0 console errors",
+      "deliverables": [
+        "viewer/src/scene/SeasonalWeatherEngine.ts",
+        "viewer/src/scene/UrbanPhenologyTrees.ts",
+        "viewer/src/ui/ChronoClockControls.ts"
+      ]
+    },
+    {
+      "sprint_number": 10,
+      "title": "SHA-256 Incremental Leaf-Tile Recompiler, Detail Readiness HUD, South Bronx Community Review Pack & Cloudflare Pages/R2 Staging Audit",
+      "compute_plane": "hybrid",
+      "stage_gate": "Single-building leaf rebuild <1 s; Pages bundle <=25 MiB; active R2 pilot payload <=25 MB (total <=45 MB); community attribution/provenance banners live; full pytest + schema validators PASS prior to human sign-off for public deploy",
+      "deliverables": [
+        "src/chrononyc/incremental_tile_rebuilder.py",
+        "viewer/src/ui/DetailReadinessHud.ts",
+        "docs/ethics/SOUTH_BRONX_COMMUNITY_ARCHIVE_REVIEW_PACKET.md"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "receipt_id": "RECEIPT_20261226_CHRONONYC_4D_SPRINTS5_10",
+  "schema_version": "1.0.0",
+  "in_response_to": "TASK_20261226_CHRONONYC_4D_SPRINTS5_10_BUILD_HANDOFF",
+  "completed_at": "2026-12-26T19:51:00Z",
+  "project_slug": "ChronoNYC_4D",
+  "repository_url": "https://github.com/andenick/chrononyc-4d",
+  "review_pack_archive": "chrononyc_4d_wave6_10_adversarial_review_pack.zip",
+  "review_pack_sha256": "bd70594b94f2a3bc06f04443dcecfdd363853194b4a23506574ca3c205c8f100",
+  "cloudflare_public_deploy_status": "HELD_PENDING_HUMAN_AND_COMMUNITY_ARCHIVE_REVIEW",
+  "google_drive_upload_executed": false,
+  "mandatory_amendments_verified": {
+    "count_verified": 14,
+    "count_total": 14,
+    "items": [
+      {
+        "id": 1,
+        "summary": "Protected Wave 1-5 files left unmodified; WS12 & WS16 catalogs kept in research/wave6_hyperplan/catalogs/",
+        "status": "PASS",
+        "evidence": "git diff empty on sql/001, validate_research.py, validate_wave6_schemas.py, research/findings/, research/wave6_hyperplan/schemas/, infra/01_bootstrap_wsl2_rtx5090_blackwell.sh"
+      },
+      {
+        "id": 2,
+        "summary": "sql/002_chrononyc_4d_hyperdetail_seasonal.sql applied onto PostGIS 3DCityDB v5 (non-overlapping GiST + chk_no_unattributed_arson)",
+        "status": "PASS",
+        "evidence": "6 new tables + view citydb.v_chrononyc_detail_readiness_score; verified ExclusionViolation & CheckViolation in test_postgis_002_anti_arson_and_non_overlap_constraints"
+      },
+      {
+        "id": 3,
+        "summary": "Live NOAA GHCN-Daily USW00094728 ingested with pre-1912 degree-day SNWD snowpack synthesis",
+        "status": "PASS",
+        "evidence": "57,693 daily rows (1869-01-01..2026-12-16); 1 pre-1912 observed SNWD day (1888-03-12); 1888-03-13 synthesized 330.0 mm; 1941-02-01 = 51.0 mm; 1996-10-20 = 3.8 mm rain; 1977-07-13 blackout = 21:36:00-04:00; usw00094728_daily_1869_2026.json.gz = 474,389 B"
+      },
+      {
+        "id": 4,
+        "summary": "NYPL IIIF v3 + Wikimedia Commons + Allmaps + David Rumsey mirrors wired; Princeton & Richmond DSL excluded",
+        "status": "PASS",
+        "evidence": "src/chrononyc/iiif_nypl_allmaps_ingestor.py; HTTP 200 live GET on Bronx 1cdfd490 & Brooklyn f4c91a30 manifests; test_iiif_mirror_exclusions_and_adr019_doris_disabled PASS"
+      },
+      {
+        "id": 5,
+        "summary": "Pilot BBL/date/story corrections applied (Turner Towers 135 Eastern Pkwy, P.S. 61 Bronx, 35 Eastern Pkwy 1961, Mt. Prospect Reservoir 1856/1940)",
+        "status": "PASS",
+        "evidence": "3011790047 (1927, 15 fl), 2029390045 / BIN 2009865 (1921, 5 fl), 3011720001 (1961, 6 fl postwar), bldg_bk_mt_prospect_reservoir_1856 EDTF 1856/1940; duplicate live Central Library 3011830002 deduplicated"
+      },
+      {
+        "id": 6,
+        "summary": "ADR-019 offline DORIS extractor kept DISABLED; 1939 WPA Guide restricted to Feist facts only",
+        "status": "PASS",
+        "evidence": "ENABLE_ADR019_DORIS_EXTRACTOR = False (raises PermissionError); 1939 WPA Guide tagged copyrighted_reference_only with export_allowed_public_tiles=false"
+      },
+      {
+        "id": 7,
+        "summary": "2017 1-ft bare-earth DEM clipped via HTTP 206 /vsicurl/ from NOAA S3 -> EPSG:4978 (GEOID18); permanent open IRT portal omitted",
+        "status": "PASS",
+        "evidence": "scripts/build_clipped_lidar_terrain.py; be_NYC_030.tif clip 0.21 MB & be_NYC_020.tif clip 0.214 MB (<15 MB/pilot); irt_open_portal_omitted=true; Mt. Prospect Reservoir & Charlotte Gardens deltas emitted"
+      },
+      {
+        "id": 8,
+        "summary": "MapLayerEngine.ts capped KTX2 ETC1S pyramids (1924/1951 z=18, 1996 z=19, 2024 z=20) + Class C streetscape splatmaps",
+        "status": "PASS",
+        "evidence": "scripts/build_map_pyramids.py & viewer/src/scene/MapLayerEngine.ts; flipY UV orientation corrected for PNG DEM/delta/splatmap vs KTX2 orthos; viewer/public/maps = 3.0 MB"
+      },
+      {
+        "id": 9,
+        "summary": "Zero-weight Sanborn-masked OKLab chroma-only colorization (delta_L* == 0.0); ColorMNet/DeOldify/BigColor blocked",
+        "status": "PASS",
+        "evidence": "src/chrononyc/oklab_sanborn_colorizer.py; max_delta_L = 0.0; test_oklab_luminance_locked_and_colormnet_blocked PASS"
+      },
+      {
+        "id": 10,
+        "summary": "12 KTX2 PBR material sets (1024x1024 default / lazy 2K desktop slot, packed R=AO G=Roughness B=Metalness ORM) + 4x4 interior atlas",
+        "status": "PASS",
+        "evidence": "scripts/build_pbr_ktx2_materials.py; default_resolution=1024; 12 sets + 1024x1024 interior atlas = 7,146,613 B (6.82 MB / 7.0M on disk, largest single .ktx2 = 847 KB)"
+      },
+      {
+        "id": 11,
+        "summary": "MeshStandardMaterial.onBeforeCompile upgraded with shared customProgramCacheKey, #ifdef USE_INSTANCING, <=10/16 samplers, dispose-model & inspector reset",
+        "status": "PASS",
+        "evidence": "viewer/src/scene/PbrHistoricalMaterial.ts (chrononyc_pbr_v2_I1_P1, 8/16 fragment samplers) & viewer/src/scene/TilesViewport.ts; live browser QA verified #inspector-body reset on Pilot A -> Pilot B switch"
+      },
+      {
+        "id": 12,
+        "summary": "6 NYC architectural grammars, tangent-space 4x4 Interior Mapping, InstancedMesh ornaments, single-pass party-wall scars (<=0.15 m), 4 LoD3 heroes",
+        "status": "PASS",
+        "evidence": "src/chrononyc/architectural_grammars.py, src/chrononyc/hero_landmarks_lod3.py (offset_xz ENU placement), viewer/src/scene/InteriorMappingChunk.glsl.ts, InstancedOrnaments.ts; Pilot A 183 .glb (967.4 KB), Pilot B 90 .glb (1591.1 KB), draw calls 46 & 149 (<250)"
+      },
+      {
+        "id": 13,
+        "summary": "3-axis clock (year, DOY, solar_hour), GDD_10C + photoperiod/chilling senescence, hydrography freeze/plumes, 6-era lighting, 6 historical moment presets",
+        "status": "PASS",
+        "evidence": "viewer/src/scene/SeasonalWeatherEngine.ts (gzip magic-byte guard, Reservoir water aligned 105.7/3.2/172.1 through 1940), UrbanPhenologyTrees.ts, ChronoClockControls.ts; all 6/6 presets verified live"
+      },
+      {
+        "id": 14,
+        "summary": "SHA-256 incremental leaf rebuilder (<1 s/bldg), Detail Readiness HUD, dual T/C badges, B&W slider, 1970s-80s context banner & community review packet",
+        "status": "PASS",
+        "evidence": "src/chrononyc/incremental_tile_rebuilder.py (0.0135 s/bldg Bronx, 0.0054 s/bldg Brooklyn); DetailReadinessHud.ts; docs/ethics/SOUTH_BRONX_COMMUNITY_ARCHIVE_REVIEW_PACKET.md; public Cloudflare deploy HELD"
+      }
+    ]
+  },
+  "metrics": {
+    "noaa_weather_days": 57693,
+    "noaa_weather_gz_bytes": 474389,
+    "dem_clip_bronx_mb": 0.21,
+    "dem_clip_brooklyn_mb": 0.214,
+    "pbr_ktx2_default_resolution": 1024,
+    "pbr_ktx2_sets": 12,
+    "pbr_ktx2_total_bytes": 7146613,
+    "pilot_a_glb_count": 183,
+    "pilot_a_glb_kb": 967.4,
+    "pilot_a_incremental_s_per_bldg": 0.0135,
+    "pilot_b_glb_count": 90,
+    "pilot_b_glb_kb": 1591.1,
+    "pilot_b_incremental_s_per_bldg": 0.0054,
+    "r2_dist_pilot_a_mb": 3.5,
+    "r2_dist_pilot_b_mb": 3.5,
+    "r2_dist_shared_mb": 7.0,
+    "r2_dist_total_mb": 14.0,
+    "r2_active_pilot_plus_shared_mb": 10.5,
+    "viewer_dist_assets_mb": 5.7,
+    "viewer_dist_basis_kb": 580,
+    "viewer_dist_labs_kb": 216,
+    "viewer_max_file_bytes": 2837561,
+    "browser_qa_console_errors": 0,
+    "browser_qa_draw_calls_pilot_a": 46,
+    "browser_qa_draw_calls_pilot_b": 149,
+    "browser_qa_triangles_pilot_a": 100700,
+    "browser_qa_triangles_pilot_b": 59800,
+    "browser_qa_presets_verified": "6/6"
+  },
+  "gates": {
+    "validate_research_strict": "22/22 PASS",
+    "validate_wave6_schemas_strict": "5/5 schemas + 11/11 findings PASS",
+    "pytest_suite": "27/27 PASS (3.30s)",
+    "viewer_tsc_vite_build": "PASS (1.97s, 0 errors)",
+    "headless_browser_qa": "PASS (0 console errors, 0 WebGL/KTX2 errors, final_step_81.png verified)",
+    "hygiene_audit": "PASS (0 Argon paths, 0 files >10 MB outside ignored data/raw, 0 protected files modified)"
+  },
+  "known_observations": [
+    "Pre-existing curated bldg_bk_gap_arch_1892 polygon in src/chrononyc/dual_slice_pipeline.py sits at (-73.970078, 40.674088), producing an approximate ~35 m offset north of the dark Arch shadow on the manually georeferenced 1924 aerial oval (consistent with WS18 RT-01 sub-block seam residuals). Left unadjusted in Sprints 5-10 completion pass; queued for future precision GCP rubber-sheeting.",
+    "Public Cloudflare Pages/R2 deployment intentionally held pending human review and outreach to The Bronx County Historical Society, Hostos Community College Archives, and Banana Kelly CIA."
+  ]
+}

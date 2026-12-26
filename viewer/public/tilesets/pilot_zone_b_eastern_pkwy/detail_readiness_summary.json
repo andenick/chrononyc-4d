@@ -1,0 +1,20 @@
+{
+  "readiness": {
+    "total": 90,
+    "pct_t1_t2_facade": 100.0,
+    "pct_c1_c2_color": 72.2,
+    "pct_lod25_or_lod3": 100.0
+  },
+  "rebuild": {
+    "total_buildings": 90,
+    "rebuilt_count": 3,
+    "skipped_unchanged": 87,
+    "rebuilt_uids": [
+      "bldg_bk_mt_prospect_reservoir_1856",
+      "bldg_bk_gap_arch_1892",
+      "bldg_bk_central_library_1941"
+    ],
+    "elapsed_seconds": 0.0163,
+    "seconds_per_rebuilt_building": 0.0054
+  }
+}

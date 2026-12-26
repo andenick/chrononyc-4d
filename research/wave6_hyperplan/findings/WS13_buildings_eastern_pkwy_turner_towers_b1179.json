@@ -1,0 +1,66 @@
+{
+  "building_uid": "bldg_bk_b1179_3029628",
+  "pilot_slug": "eastern_pkwy",
+  "bbl": "3011790047",
+  "bin": "3029628",
+  "typology": "elevator_apartment",
+  "states": [
+    {
+      "state_id": "state_1927_2026_turner_towers_135_epkwy",
+      "edtf_start": "1927",
+      "edtf_end": "2026-12",
+      "condition_state": "intact",
+      "lod_target": "lod2_5_grammar",
+      "fenestration": {
+        "front_bays_horizontal": 18,
+        "side_bays_horizontal": 12,
+        "window_rows_vertical": 15,
+        "sash_type": "casement_steel",
+        "recess_depth_m": 0.18,
+        "lintel_style": "terracotta_hood",
+        "sill_style": "projecting_stone",
+        "shutter_style": "none",
+        "interior_mapping_preset": "brownstone_library_loft"
+      },
+      "facade_elements": {
+        "cornice": "terracotta_dentil",
+        "parapet": "balustrade",
+        "fire_escape": false,
+        "stoop": "flush_grade_entry",
+        "storefront": false,
+        "awning": "metal_marquee",
+        "roof_superstructures": [
+          "bulkhead",
+          "cedar_water_tower"
+        ],
+        "party_wall_scars": false
+      },
+      "materials": [
+        {
+          "surface_zone": "primary_facade",
+          "material_name": "mat_indiana_oolitic_limestone_buff",
+          "base_color_hex": "#CFC8B8",
+          "roughness": 0.78,
+          "metallic": 0.0,
+          "normal_preset": "fluted_limestone_ashlar_1k_uastc",
+          "archival_anchor_ref": "Adversarial Fix: Turner Towers is 135 Eastern Pkwy (BBL 3011790047, Block 1179, Sugarman & Berger 1926-27, 15 stories), NOT 35 Eastern Pkwy (1961 6-story)!",
+          "color_epistemic_tier": 1
+        }
+      ],
+      "weathering": {
+        "soot_intensity": 0.12,
+        "boardup_ratio": 0.0,
+        "patina_age_years": 99.0
+      },
+      "per_surface_epistemic_tiers": {
+        "street_facade": 1,
+        "side_rear": 2,
+        "roof": 1,
+        "ornament": 2,
+        "color": 1
+      },
+      "license_tier": "open_gov_terms",
+      "export_allowed_public_tiles": true
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "pilot_slug": "charlotte_st",
+  "bounds_wgs84": {
+    "west": -73.89678955078125,
+    "east": -73.8885498046875,
+    "north": 40.838749137964584,
+    "south": 40.83251504043272
+  },
+  "splatmap_url": "./maps/charlotte_st/streetscape_splat.png",
+  "splatmap_bytes": 68203,
+  "z20_patch": {
+    "year": 2024,
+    "zoom": 20,
+    "url": "./maps/charlotte_st/ortho_2024_z20_patch.ktx2",
+    "bytes": 224636,
+    "bounds_wgs84": {
+      "west": -73.8943862915039,
+      "east": -73.89301300048828,
+      "north": 40.83641142008941,
+      "south": 40.83537240790504
+    },
+    "tiles_fetched": 16
+  },
+  "colorization_method": "oklab_masked_reinhard_sanborn_v1",
+  "max_delta_L": 0.0,
+  "zoom_cap_policy": {
+    "1924": 18,
+    "1951": 18,
+    "1996": 19,
+    "2024": 20
+  },
+  "layers": [
+    {
+      "year": 1924,
+      "max_zoom": 18,
+      "color_mode": "material_guided_colorized",
+      "color_epistemic_tier": 3,
+      "max_delta_L": 0.0,
+      "bw_url": "./maps/charlotte_st/ortho_1924_bw.ktx2",
+      "color_url": "./maps/charlotte_st/ortho_1924_color.ktx2",
+      "bytes_bw": 186931,
+      "bytes_color": 203938,
+      "tiles_fetched": 36
+    },
+    {
+      "year": 1951,
+      "max_zoom": 18,
+      "color_mode": "material_guided_colorized",
+      "color_epistemic_tier": 3,
+      "max_delta_L": 0.0,
+      "bw_url": "./maps/charlotte_st/ortho_1951_bw.ktx2",
+      "color_url": "./maps/charlotte_st/ortho_1951_color.ktx2",
+      "bytes_bw": 190291,
+      "bytes_color": 208794,
+      "tiles_fetched": 36
+    },
+    {
+      "year": 1996,
+      "max_zoom": 19,
+      "color_mode": "native_color",
+      "color_epistemic_tier": 1,
+      "max_delta_L": 0.0,
+      "bw_url": "./maps/charlotte_st/ortho_1996_native.ktx2",
+      "color_url": "./maps/charlotte_st/ortho_1996_native.ktx2",
+      "bytes_bw": 236198,
+      "bytes_color": 236198,
+      "tiles_fetched": 144
+    },
+    {
+      "year": 2024,
+      "max_zoom": 18,
+      "color_mode": "native_color",
+      "color_epistemic_tier": 1,
+      "max_delta_L": 0.0,
+      "bw_url": "./maps/charlotte_st/ortho_2024_native.ktx2",
+      "color_url": "./maps/charlotte_st/ortho_2024_native.ktx2",
+      "bytes_bw": 235942,
+      "bytes_color": 235942,
+      "tiles_fetched": 36
+    }
+  ]
+}

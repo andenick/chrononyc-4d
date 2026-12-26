@@ -1,0 +1,66 @@
+{
+  "building_uid": "bldg_bk_b1172_3029351",
+  "pilot_slug": "eastern_pkwy",
+  "bbl": "3011720001",
+  "bin": "3029351",
+  "typology": "elevator_apartment",
+  "states": [
+    {
+      "state_id": "state_1961_2026_postwar_6story_coop",
+      "edtf_start": "1961",
+      "edtf_end": "2026-12",
+      "condition_state": "intact",
+      "lod_target": "lod2_procedural",
+      "fenestration": {
+        "front_bays_horizontal": 10,
+        "side_bays_horizontal": 8,
+        "window_rows_vertical": 6,
+        "sash_type": "double_hung_1_over_1",
+        "recess_depth_m": 0.12,
+        "lintel_style": "concrete_flush",
+        "sill_style": "brick_rowlock",
+        "shutter_style": "none",
+        "interior_mapping_preset": "brownstone_library_loft"
+      },
+      "facade_elements": {
+        "cornice": "modern_coping",
+        "parapet": "flat_masonry",
+        "fire_escape": true,
+        "stoop": "flush_grade_entry",
+        "storefront": false,
+        "awning": "canvas_solid",
+        "roof_superstructures": [
+          "bulkhead",
+          "vent_pipe"
+        ],
+        "party_wall_scars": false
+      },
+      "materials": [
+        {
+          "surface_zone": "primary_facade",
+          "material_name": "mat_bronx_buff_ironspot_tapestry_brick",
+          "base_color_hex": "#B59A7B",
+          "roughness": 0.82,
+          "metallic": 0.0,
+          "normal_preset": "common_bond_brick_1k_uastc",
+          "archival_anchor_ref": "Adversarial Correction: 35 Eastern Pkwy (BBL 3011720001, Block 1172 Lot 1) built 1961, 6 stories, 70 units (must NOT render pre-1961 or use Art Deco Grammar 4)",
+          "color_epistemic_tier": 1
+        }
+      ],
+      "weathering": {
+        "soot_intensity": 0.09,
+        "boardup_ratio": 0.0,
+        "patina_age_years": 65.0
+      },
+      "per_surface_epistemic_tiers": {
+        "street_facade": 1,
+        "side_rear": 2,
+        "roof": 1,
+        "ornament": 2,
+        "color": 1
+      },
+      "license_tier": "open_gov_terms",
+      "export_allowed_public_tiles": true
+    }
+  ]
+}

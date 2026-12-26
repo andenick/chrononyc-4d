@@ -1,0 +1,153 @@
+{
+  "catalog_id": "chrononyc_wave6_historic_pbr_swatches_v1",
+  "packing": "R=AO, G=Roughness, B=Metalness (UASTC linear)",
+  "default_resolution": 1024,
+  "interior_atlas_url": "./materials_ktx2_1k/interior_rooms_4x4.ktx2",
+  "total_bytes": 7146613,
+  "materials": [
+    {
+      "material_id": "mat_hudson_river_common_red_brick",
+      "base_color_hex": "#8E4739",
+      "roughness": 0.86,
+      "metallic": 0.0,
+      "wet_roughness": 0.28,
+      "default_color_epistemic_tier": 2,
+      "albedo_url": "./materials_ktx2_1k/mat_hudson_river_common_red_brick_albedo.ktx2",
+      "normal_url": "./materials_ktx2_1k/mat_hudson_river_common_red_brick_normal.ktx2",
+      "orm_url": "./materials_ktx2_1k/mat_hudson_river_common_red_brick_orm.ktx2",
+      "desktop_2k_upgrade_slot": "materials_ktx2_2k/mat_hudson_river_common_red_brick_*.ktx2"
+    },
+    {
+      "material_id": "mat_bronx_buff_ironspot_tapestry_brick",
+      "base_color_hex": "#A9896B",
+      "roughness": 0.84,
+      "metallic": 0.0,
+      "wet_roughness": 0.26,
+      "default_color_epistemic_tier": 2,
+      "albedo_url": "./materials_ktx2_1k/mat_bronx_buff_ironspot_tapestry_brick_albedo.ktx2",
+      "normal_url": "./materials_ktx2_1k/mat_bronx_buff_ironspot_tapestry_brick_normal.ktx2",
+      "orm_url": "./materials_ktx2_1k/mat_bronx_buff_ironspot_tapestry_brick_orm.ktx2",
+      "desktop_2k_upgrade_slot": "materials_ktx2_2k/mat_bronx_buff_ironspot_tapestry_brick_*.ktx2"
+    },
+    {
+      "material_id": "mat_belleville_portland_brownstone",
+      "base_color_hex": "#6E4E42",
+      "roughness": 0.88,
+      "metallic": 0.0,
+      "wet_roughness": 0.3,
+      "default_color_epistemic_tier": 1,
+      "albedo_url": "./materials_ktx2_1k/mat_belleville_portland_brownstone_albedo.ktx2",
+      "normal_url": "./materials_ktx2_1k/mat_belleville_portland_brownstone_normal.ktx2",
+      "orm_url": "./materials_ktx2_1k/mat_belleville_portland_brownstone_orm.ktx2",
+      "desktop_2k_upgrade_slot": "materials_ktx2_2k/mat_belleville_portland_brownstone_*.ktx2"
+    },
+    {
+      "material_id": "mat_indiana_oolitic_limestone_buff",
+      "base_color_hex": "#CFC8B8",
+      "roughness": 0.78,
+      "metallic": 0.0,
+      "wet_roughness": 0.24,
+      "default_color_epistemic_tier": 1,
+      "albedo_url": "./materials_ktx2_1k/mat_indiana_oolitic_limestone_buff_albedo.ktx2",
+      "normal_url": "./materials_ktx2_1k/mat_indiana_oolitic_limestone_buff_normal.ktx2",
+      "orm_url": "./materials_ktx2_1k/mat_indiana_oolitic_limestone_buff_orm.ktx2",
+      "desktop_2k_upgrade_slot": "materials_ktx2_2k/mat_indiana_oolitic_limestone_buff_*.ktx2"
+    },
+    {
+      "material_id": "mat_glazed_architectural_terracotta",
+      "base_color_hex": "#DBD0BA",
+      "roughness": 0.34,
+      "metallic": 0.0,
+      "wet_roughness": 0.12,
+      "default_color_epistemic_tier": 2,
+      "albedo_url": "./materials_ktx2_1k/mat_glazed_architectural_terracotta_albedo.ktx2",
+      "normal_url": "./materials_ktx2_1k/mat_glazed_architectural_terracotta_normal.ktx2",
+      "orm_url": "./materials_ktx2_1k/mat_glazed_architectural_terracotta_orm.ktx2",
+      "desktop_2k_upgrade_slot": "materials_ktx2_2k/mat_glazed_architectural_terracotta_*.ktx2"
+    },
+    {
+      "material_id": "mat_pressed_galvanized_tin_cornice",
+      "base_color_hex": "#585A4B",
+      "roughness": 0.56,
+      "metallic": 0.15,
+      "wet_roughness": 0.18,
+      "default_color_epistemic_tier": 3,
+      "albedo_url": "./materials_ktx2_1k/mat_pressed_galvanized_tin_cornice_albedo.ktx2",
+      "normal_url": "./materials_ktx2_1k/mat_pressed_galvanized_tin_cornice_normal.ktx2",
+      "orm_url": "./materials_ktx2_1k/mat_pressed_galvanized_tin_cornice_orm.ktx2",
+      "desktop_2k_upgrade_slot": "materials_ktx2_2k/mat_pressed_galvanized_tin_cornice_*.ktx2"
+    },
+    {
+      "material_id": "mat_oxidized_statuary_bronze_verdigris",
+      "base_color_hex": "#4E6B5C",
+      "roughness": 0.48,
+      "metallic": 0.65,
+      "wet_roughness": 0.16,
+      "default_color_epistemic_tier": 1,
+      "albedo_url": "./materials_ktx2_1k/mat_oxidized_statuary_bronze_verdigris_albedo.ktx2",
+      "normal_url": "./materials_ktx2_1k/mat_oxidized_statuary_bronze_verdigris_normal.ktx2",
+      "orm_url": "./materials_ktx2_1k/mat_oxidized_statuary_bronze_verdigris_orm.ktx2",
+      "desktop_2k_upgrade_slot": "materials_ktx2_2k/mat_oxidized_statuary_bronze_verdigris_*.ktx2"
+    },
+    {
+      "material_id": "mat_gilded_carved_portal_bronze",
+      "base_color_hex": "#C59B43",
+      "roughness": 0.32,
+      "metallic": 0.88,
+      "wet_roughness": 0.14,
+      "default_color_epistemic_tier": 1,
+      "albedo_url": "./materials_ktx2_1k/mat_gilded_carved_portal_bronze_albedo.ktx2",
+      "normal_url": "./materials_ktx2_1k/mat_gilded_carved_portal_bronze_normal.ktx2",
+      "orm_url": "./materials_ktx2_1k/mat_gilded_carved_portal_bronze_orm.ktx2",
+      "desktop_2k_upgrade_slot": "materials_ktx2_2k/mat_gilded_carved_portal_bronze_*.ktx2"
+    },
+    {
+      "material_id": "mat_belgian_block_granite_paver",
+      "base_color_hex": "#7D7F82",
+      "roughness": 0.82,
+      "metallic": 0.0,
+      "wet_roughness": 0.14,
+      "default_color_epistemic_tier": 1,
+      "albedo_url": "./materials_ktx2_1k/mat_belgian_block_granite_paver_albedo.ktx2",
+      "normal_url": "./materials_ktx2_1k/mat_belgian_block_granite_paver_normal.ktx2",
+      "orm_url": "./materials_ktx2_1k/mat_belgian_block_granite_paver_orm.ktx2",
+      "desktop_2k_upgrade_slot": "materials_ktx2_2k/mat_belgian_block_granite_paver_*.ktx2"
+    },
+    {
+      "material_id": "mat_ny_bluestone_sidewalk_flag",
+      "base_color_hex": "#6E767C",
+      "roughness": 0.79,
+      "metallic": 0.0,
+      "wet_roughness": 0.16,
+      "default_color_epistemic_tier": 1,
+      "albedo_url": "./materials_ktx2_1k/mat_ny_bluestone_sidewalk_flag_albedo.ktx2",
+      "normal_url": "./materials_ktx2_1k/mat_ny_bluestone_sidewalk_flag_normal.ktx2",
+      "orm_url": "./materials_ktx2_1k/mat_ny_bluestone_sidewalk_flag_orm.ktx2",
+      "desktop_2k_upgrade_slot": "materials_ktx2_2k/mat_ny_bluestone_sidewalk_flag_*.ktx2"
+    },
+    {
+      "material_id": "mat_party_wall_lime_plaster_scar",
+      "base_color_hex": "#786C61",
+      "roughness": 0.93,
+      "metallic": 0.0,
+      "wet_roughness": 0.38,
+      "default_color_epistemic_tier": 1,
+      "albedo_url": "./materials_ktx2_1k/mat_party_wall_lime_plaster_scar_albedo.ktx2",
+      "normal_url": "./materials_ktx2_1k/mat_party_wall_lime_plaster_scar_normal.ktx2",
+      "orm_url": "./materials_ktx2_1k/mat_party_wall_lime_plaster_scar_orm.ktx2",
+      "desktop_2k_upgrade_slot": "materials_ktx2_2k/mat_party_wall_lime_plaster_scar_*.ktx2"
+    },
+    {
+      "material_id": "mat_charlotte_gardens_vinyl_clapboard",
+      "base_color_hex": "#D8D0C0",
+      "roughness": 0.64,
+      "metallic": 0.0,
+      "wet_roughness": 0.2,
+      "default_color_epistemic_tier": 1,
+      "albedo_url": "./materials_ktx2_1k/mat_charlotte_gardens_vinyl_clapboard_albedo.ktx2",
+      "normal_url": "./materials_ktx2_1k/mat_charlotte_gardens_vinyl_clapboard_normal.ktx2",
+      "orm_url": "./materials_ktx2_1k/mat_charlotte_gardens_vinyl_clapboard_orm.ktx2",
+      "desktop_2k_upgrade_slot": "materials_ktx2_2k/mat_charlotte_gardens_vinyl_clapboard_*.ktx2"
+    }
+  ]
+}

@@ -1,15 +1,16 @@
 import "./style.css";
-import type { PilotManifest, PilotsManifest, TileExtras } from "./types";
+import type { HistoricalSnapshot, PilotManifest, PilotsManifest, TileExtras } from "./types";
 import { TilesViewport } from "./scene/TilesViewport";
 import { MinimapPanel } from "./scene/MinimapPanel";
+import { doyToMonthDay } from "./scene/SeasonalWeatherEngine";
+import { renderMomentPresets, updateWeatherBadge } from "./ui/ChronoClockControls";
+import { renderDetailReadiness } from "./ui/DetailReadinessHud";
 
 function syncSlider(el: HTMLInputElement, valueText?: string): void {
   el.style.setProperty("--attr-min", el.min || "0");
   el.style.setProperty("--attr-max", el.max || "100");
   el.style.setProperty("--control-value", el.value);
-  if (valueText) {
-    el.setAttribute("aria-valuetext", valueText);
-  }
+  if (valueText) el.setAttribute("aria-valuetext", valueText);
 }
 
 function escapeHtml(raw: string): string {
@@ -22,25 +23,39 @@ function escapeHtml(raw: string): string {
 
 async function bootstrap(): Promise<void> {
   const res = await fetch("./data/pilots_manifest.json");
-  if (!res.ok) {
-    throw new Error(`Failed to fetch pilots_manifest.json: HTTP ${res.status}`);
-  }
+  if (!res.ok) throw new Error(`Failed to fetch pilots_manifest.json: HTTP ${res.status}`);
   const manifestDoc = (await res.json()) as PilotsManifest;
-  const pilotsBySlug = new Map<string, PilotManifest>(
-    manifestDoc.pilots.map((p) => [p.pilot_slug, p]),
-  );
+  const pilotsBySlug = new Map<string, PilotManifest>(manifestDoc.pilots.map((p) => [p.pilot_slug, p]));
 
   const canvas = document.getElementById("viewport-canvas") as HTMLCanvasElement;
   const hudYear = document.getElementById("hud-year")!;
   const hudPilotLabel = document.getElementById("hud-pilot-label")!;
   const hudStats = document.getElementById("hud-tiles-stats")!;
+  const hudWeather = document.getElementById("hud-weather")!;
+  const contextBanner = document.getElementById("context-banner")!;
   const yearReadout = document.getElementById("year-readout")!;
+  const doyReadout = document.getElementById("doy-readout")!;
+  const hourReadout = document.getElementById("hour-readout")!;
   const eraSlider = document.getElementById("era-slider") as HTMLInputElement;
+  const doySlider = document.getElementById("doy-slider") as HTMLInputElement;
+  const hourSlider = document.getElementById("hour-slider") as HTMLInputElement;
   const eraPresetsEl = document.getElementById("era-presets")!;
+  const momentPresetsEl = document.getElementById("moment-presets")!;
+  const readinessBody = document.getElementById("readiness-body")!;
   const orthoOpacitySlider = document.getElementById("ortho-opacity") as HTMLInputElement;
   const orthoOpacityVal = document.getElementById("ortho-opacity-val")!;
+  const colorizeSlider = document.getElementById("colorize-slider") as HTMLInputElement;
+  const colorizeVal = document.getElementById("colorize-val")!;
+  const swipeSlider = document.getElementById("swipe-slider") as HTMLInputElement;
+  const swipeVal = document.getElementById("swipe-val")!;
+  const loupeToggle = document.getElementById("toggle-loupe") as HTMLInputElement;
+  const streetscapeSlider = document.getElementById("streetscape-slider") as HTMLInputElement;
+  const streetscapeVal = document.getElementById("streetscape-val")!;
+  const policyToggle = document.getElementById("toggle-policy") as HTMLInputElement;
   const provSlider = document.getElementById("prov-slider") as HTMLInputElement;
   const provVal = document.getElementById("prov-val")!;
+  const cprovSlider = document.getElementById("cprov-slider") as HTMLInputElement;
+  const cprovVal = document.getElementById("cprov-val")!;
   const projSlider = document.getElementById("proj-slider") as HTMLInputElement;
   const projVal = document.getElementById("proj-val")!;
   const cxSlider = document.getElementById("cx-shift") as HTMLInputElement;
@@ -52,11 +67,20 @@ async function bootstrap(): Promise<void> {
   const splatStatus = document.getElementById("splat-status")!;
   const spzFile = document.getElementById("spz-file") as HTMLInputElement;
 
+  const clearInspector = (): void => {
+    inspectorBadge.textContent = "Click mesh";
+    inspectorBody.textContent =
+      "Click any 3D building tile or 2D minimap footprint to inspect its EDTF span, grammar, PBR material, dual T/C provenance tiers, and license firewall decision.";
+  };
+
   const renderInspector = (ex: TileExtras): void => {
-    inspectorBadge.textContent = `TIER ${ex.epistemic_tier}`;
+    const cTier = ex.color_epistemic_tier ?? 3;
+    inspectorBadge.textContent = `T${ex.epistemic_tier} · C${cTier}`;
     const tiers = ex.surface_epistemic_tiers ?? {};
     const rows: [string, string][] = [
       ["building_uid", ex.building_uid],
+      ["Typology / LoD", `${ex.typology ?? "-"} / ${ex.lod_target ?? "lod2_5"}`],
+      ["Material", ex.material_id ?? "-"],
       ["condition_state", ex.condition_state],
       ["EDTF Span", ex.edtf_raw],
       ["PG daterange", ex.pg_daterange_half_open],
@@ -64,7 +88,7 @@ async function bootstrap(): Promise<void> {
       ["BIN", ex.bin || "historical"],
       ["Address", ex.address || "—"],
       ["Height / Floors", `${ex.height_m ?? "-"} m / ${ex.stories ?? "-"}`],
-      ["Surface Tiers", `F:${tiers.street_facade ?? "-"} S:${tiers.side_rear ?? "-"} R:${tiers.roof ?? "-"}`],
+      ["Surface Tiers", `F:${tiers.street_facade ?? "-"} S:${tiers.side_rear ?? "-"} R:${tiers.roof ?? "-"} · C:${cTier}`],
       ["License Tier", ex.license_tier],
     ];
     inspectorBody.innerHTML = `
@@ -81,10 +105,21 @@ async function bootstrap(): Promise<void> {
     `;
   };
 
+  let activePilot = pilotsBySlug.get("charlotte_st") ?? manifestDoc.pilots[0];
+  let activeYear = 1977;
+  let activeDoy = 278;
+  let activeHour = 11.5;
+  let activeOrthoYear = 1951;
+
   const viewport = new TilesViewport(canvas, {
     onSelectBuilding: renderInspector,
-    onStatsUpdate: (loaded, visible) => {
-      hudStats.textContent = `Tiles: ${loaded} loaded / ${visible} visible`;
+    onClearInspector: clearInspector,
+    onStatsUpdate: (loaded, visible, drawCalls, triangles) => {
+      hudStats.textContent = `Tiles: ${loaded} loaded / ${visible} visible · Calls: ${drawCalls}`;
+      renderDetailReadiness(readinessBody, activePilot.detail_readiness, drawCalls, triangles);
+    },
+    onWeatherUpdate: (wState) => {
+      updateWeatherBadge(hudWeather, wState);
     },
     onSplatStatus: (msg) => {
       splatStatus.textContent = msg;
@@ -95,9 +130,10 @@ async function bootstrap(): Promise<void> {
     viewport.selectByUid(uid);
   });
 
-  let activePilot = pilotsBySlug.get("charlotte_st") ?? manifestDoc.pilots[0];
-  let activeYear = 1977;
-  let activeOrthoYear = 1951;
+  const updateContextBanner = (): void => {
+    const showBronxContext = activePilot.pilot_slug === "charlotte_st" && activeYear >= 1970 && activeYear <= 1988;
+    contextBanner.hidden = !showBronxContext;
+  };
 
   const setActiveOrthoButton = (yr: number) => {
     document.querySelectorAll<HTMLButtonElement>("#ortho-buttons button").forEach((b) => {
@@ -105,22 +141,36 @@ async function bootstrap(): Promise<void> {
     });
   };
 
-  const setYear = (yr: number, orthoOverride?: number) => {
+  const applyClock = (yr: number, doy: number, hour: number, orthoOverride?: number) => {
     activeYear = yr;
+    activeDoy = doy;
+    activeHour = hour;
     eraSlider.value = String(yr);
+    doySlider.value = String(doy);
+    hourSlider.value = String(hour);
+    const { month, day } = doyToMonthDay(yr, doy);
+    const hh = Math.floor(hour);
+    const mm = Math.round((hour - hh) * 60);
     syncSlider(eraSlider, `Year ${yr}`);
+    syncSlider(doySlider, `Month ${month} day ${day}`);
+    syncSlider(hourSlider, `${hh}:${String(mm).padStart(2, "0")}`);
     hudYear.textContent = String(yr);
     yearReadout.textContent = String(yr);
-    viewport.setYear(yr);
+    doyReadout.textContent = `${String(month).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
+    hourReadout.textContent = `${String(hh).padStart(2, "0")}:${String(mm).padStart(2, "0")}`;
+
+    viewport.setDateTime(yr, doy, hour);
     minimap.setYear(yr);
+    updateContextBanner();
+
     if (typeof orthoOverride === "number") {
       activeOrthoYear = orthoOverride;
       setActiveOrthoButton(orthoOverride);
-      viewport.setOrtho(activeOrthoYear, Number(orthoOpacitySlider.value) / 100);
+      void viewport.setOrtho(activeOrthoYear, Number(orthoOpacitySlider.value) / 100, 2024);
     }
   };
 
-  const activatePilot = async (slug: string) => {
+  const activatePilot = async (slug: string, initClock?: { year: number; doy: number; hour: number; ortho: number }) => {
     const pilot = pilotsBySlug.get(slug);
     if (!pilot) return;
     activePilot = pilot;
@@ -129,12 +179,16 @@ async function bootstrap(): Promise<void> {
       btn.classList.toggle("active", btn.dataset.pilot === slug);
     });
 
-    hudPilotLabel.textContent = `${pilot.label} · ${pilot.mesh_count} .glb tiles`;
+    hudPilotLabel.textContent = `${pilot.label} · ${pilot.mesh_count} LoD2.5/3 tiles`;
     frustumCaption.textContent = pilot.sample_frustum.label;
 
-    const defaultYr = slug === "charlotte_st" ? 1977 : 1941;
-    const defaultOrtho = 1951;
+    const defaultYr = initClock?.year ?? (slug === "charlotte_st" ? 1977 : 1941);
+    const defaultDoy = initClock?.doy ?? (slug === "charlotte_st" ? 278 : 32);
+    const defaultHour = initClock?.hour ?? (slug === "charlotte_st" ? 11.5 : 12.0);
+    const defaultOrtho = initClock?.ortho ?? 1951;
     activeYear = defaultYr;
+    activeDoy = defaultDoy;
+    activeHour = defaultHour;
     activeOrthoYear = defaultOrtho;
     setActiveOrthoButton(defaultOrtho);
 
@@ -144,7 +198,7 @@ async function bootstrap(): Promise<void> {
       btn.type = "button";
       btn.className = "btn";
       btn.textContent = preset.label;
-      btn.addEventListener("click", () => setYear(preset.year, preset.ortho));
+      btn.addEventListener("click", () => applyClock(preset.year, defaultDoy, defaultHour, preset.ortho));
       eraPresetsEl.appendChild(btn);
     }
 
@@ -153,90 +207,127 @@ async function bootstrap(): Promise<void> {
     cxVal.textContent = `${cxPct >= 0 ? "+" : ""}${cxPct}%`;
     syncSlider(cxSlider, `${cxPct} percent shift`);
 
-    await viewport.loadPilot(pilot, defaultYr, defaultOrtho);
-    setYear(defaultYr, defaultOrtho);
+    await viewport.loadPilot(pilot, defaultYr, defaultOrtho, defaultDoy, defaultHour);
+    applyClock(defaultYr, defaultDoy, defaultHour, defaultOrtho);
 
     const gjRes = await fetch(pilot.geojson_url);
     if (gjRes.ok) {
-      const gj = (await gjRes.json()) as GeoJSON.FeatureCollection;
+      const gj = await gjRes.json();
       minimap.setPilot(pilot, gj, defaultYr);
     }
   };
 
+  // Load shared KTX2 PBR sets & NOAA weather rollup first
+  const snapshots = await viewport.initSharedResources();
+  renderMomentPresets(momentPresetsEl, snapshots, (snap: HistoricalSnapshot) => {
+    const targetSlug = snap.pilot_slug === "dual_pilot" ? activePilot.pilot_slug : snap.pilot_slug;
+    const ortho = snap.year < 1945 ? 1924 : snap.year < 1990 ? 1951 : 1996;
+    if (targetSlug !== activePilot.pilot_slug) {
+      void activatePilot(targetSlug, { year: snap.year, doy: snap.doy, hour: snap.solar_hour, ortho });
+    } else {
+      applyClock(snap.year, snap.doy, snap.solar_hour, ortho);
+    }
+  });
+
+  // Wire controls
   document.querySelectorAll<HTMLButtonElement>(".pilot-switcher button").forEach((btn) => {
     btn.addEventListener("click", () => {
-      const slug = btn.dataset.pilot;
-      if (slug && slug !== activePilot.pilot_slug) {
-        void activatePilot(slug);
-      }
+      if (btn.dataset.pilot) void activatePilot(btn.dataset.pilot);
     });
   });
 
-  eraSlider.addEventListener("input", () => setYear(Number(eraSlider.value)));
+  eraSlider.addEventListener("input", () => applyClock(Number(eraSlider.value), activeDoy, activeHour));
+  doySlider.addEventListener("input", () => applyClock(activeYear, Number(doySlider.value), activeHour));
+  hourSlider.addEventListener("input", () => applyClock(activeYear, activeDoy, Number(hourSlider.value)));
 
   document.querySelectorAll<HTMLButtonElement>("#ortho-buttons button").forEach((btn) => {
     btn.addEventListener("click", () => {
-      const yr = Number(btn.dataset.ortho);
+      const yr = Number(btn.dataset.ortho ?? 0);
       activeOrthoYear = yr;
       setActiveOrthoButton(yr);
-      viewport.setOrtho(yr, Number(orthoOpacitySlider.value) / 100);
+      void viewport.setOrtho(yr, Number(orthoOpacitySlider.value) / 100, 2024);
     });
   });
 
   orthoOpacitySlider.addEventListener("input", () => {
-    const pct = Number(orthoOpacitySlider.value);
-    orthoOpacityVal.textContent = `${pct}%`;
-    syncSlider(orthoOpacitySlider, `${pct} percent`);
-    viewport.setOrtho(activeOrthoYear, pct / 100);
+    const v = Number(orthoOpacitySlider.value);
+    orthoOpacityVal.textContent = `${v}%`;
+    syncSlider(orthoOpacitySlider, `${v} percent`);
+    void viewport.setOrtho(activeOrthoYear, v / 100, 2024);
   });
 
+  colorizeSlider.addEventListener("input", () => {
+    const v = Number(colorizeSlider.value);
+    colorizeVal.textContent = `${v}%`;
+    syncSlider(colorizeSlider, `${v} percent realistic color`);
+    viewport.setColorizeMix(v / 100);
+  });
+
+  const syncSwipeControl = () => {
+    const v = Number(swipeSlider.value);
+    swipeVal.textContent = v >= 100 && !loupeToggle.checked ? "Off" : `${v}%`;
+    syncSlider(swipeSlider, `${v} percent swipe`);
+    viewport.setSwipe(v / 100, loupeToggle.checked);
+  };
+  swipeSlider.addEventListener("input", syncSwipeControl);
+  loupeToggle.addEventListener("change", syncSwipeControl);
+
+  streetscapeSlider.addEventListener("input", () => {
+    const v = Number(streetscapeSlider.value);
+    streetscapeVal.textContent = `${v}%`;
+    syncSlider(streetscapeSlider, `${v} percent streetscape detail`);
+    viewport.setStreetscapeMix(v / 100);
+  });
+
+  policyToggle.addEventListener("change", () => viewport.setPolicyOverlay(policyToggle.checked));
+
   provSlider.addEventListener("input", () => {
-    const pct = Number(provSlider.value);
-    provVal.textContent = `${pct}%`;
-    syncSlider(provSlider, `${pct} percent`);
-    viewport.setProvenanceLens(pct / 100);
+    const v = Number(provSlider.value);
+    provVal.textContent = `${v}%`;
+    syncSlider(provSlider, `${v} percent geometry lens`);
+    viewport.setProvenanceLens(v / 100);
+  });
+
+  cprovSlider.addEventListener("input", () => {
+    const v = Number(cprovSlider.value);
+    cprovVal.textContent = `${v}%`;
+    syncSlider(cprovSlider, `${v} percent color lens`);
+    viewport.setColorProvLens(v / 100);
   });
 
   projSlider.addEventListener("input", () => {
-    const pct = Number(projSlider.value);
-    projVal.textContent = `${pct}%`;
-    syncSlider(projSlider, `${pct} percent`);
-    viewport.setPhotoBlend(pct / 100);
+    const v = Number(projSlider.value);
+    projVal.textContent = `${v}%`;
+    syncSlider(projSlider, `${v} percent projection`);
+    viewport.setPhotoBlend(v / 100);
   });
 
   cxSlider.addEventListener("input", () => {
-    const pct = Number(cxSlider.value);
-    cxVal.textContent = `${pct >= 0 ? "+" : ""}${pct}%`;
-    syncSlider(cxSlider, `${pct} percent shift`);
-    viewport.setPrincipalPointShift(pct / 100);
+    const v = Number(cxSlider.value);
+    cxVal.textContent = `${v >= 0 ? "+" : ""}${v}%`;
+    syncSlider(cxSlider, `${v} percent shift`);
+    viewport.setPrincipalPointShift(v / 100);
   });
 
-  frustumToggle.addEventListener("change", () => {
-    viewport.setShowFrustum(frustumToggle.checked);
-  });
+  frustumToggle.addEventListener("change", () => viewport.setShowFrustum(frustumToggle.checked));
 
   spzFile.addEventListener("change", () => {
-    const file = spzFile.files?.[0];
-    if (!file) return;
-    const blobUrl = URL.createObjectURL(file);
-    void viewport.loadSplatUrl(blobUrl, file.name);
+    const f = spzFile.files?.[0];
+    if (f) void viewport.loadSplatUrl(URL.createObjectURL(f), f.name);
   });
 
-  // Initial range slider CSS progress sync
-  syncSlider(eraSlider, `Year ${activeYear}`);
-  syncSlider(orthoOpacitySlider, "92 percent");
-  syncSlider(provSlider, "35 percent");
-  syncSlider(projSlider, "65 percent");
-  syncSlider(cxSlider, "4 percent shift");
+  for (const s of [eraSlider, doySlider, hourSlider, orthoOpacitySlider, colorizeSlider, swipeSlider, streetscapeSlider, provSlider, cprovSlider, projSlider, cxSlider]) {
+    syncSlider(s);
+  }
 
   await activatePilot("charlotte_st");
 
-  // Optional URL query hook: ?splat=<url>
-  const params = new URLSearchParams(window.location.search);
-  const splatParam = params.get("splat");
-  if (splatParam) {
-    void viewport.loadSplatUrl(splatParam, "URL splat");
-  }
+  const splatParam = new URLSearchParams(window.location.search).get("splat");
+  if (splatParam) void viewport.loadSplatUrl(splatParam, splatParam.split("/").pop() ?? "remote.spz");
 }
 
-void bootstrap();
+bootstrap().catch((err) => {
+  console.error(err);
+  const el = document.getElementById("hud-pilot-label");
+  if (el) el.textContent = `Startup error: ${err instanceof Error ? err.message : String(err)}`;
+});

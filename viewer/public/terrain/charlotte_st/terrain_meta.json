@@ -1,0 +1,52 @@
+{
+  "pilot_slug": "charlotte_st",
+  "source_dem_url": "https://noaa-nos-coastal-lidar-pds.s3.us-east-1.amazonaws.com/dem/NYC_topobathy_BE_DEM_2017_9307/be_NYC_030.tif",
+  "clipped_raw_tif_mb": 0.21,
+  "geoid_grid": "us_noaa_g2018u0.tif",
+  "origin_ecef_4978_m": [
+    1340659.411,
+    -4642846.549,
+    4148629.715
+  ],
+  "origin_navd88_m": 22.25,
+  "grid_res": 129,
+  "dem_url": "./terrain/charlotte_st/dem_2017_modern.png",
+  "dem_min_rel_m": -9.0,
+  "dem_max_rel_m": 18.0,
+  "enu_rect": {
+    "west_m": -277.0569899995653,
+    "east_m": 416.92203720052777,
+    "south_m": -352.06543056771284,
+    "north_m": 337.05171060477824
+  },
+  "bounds_wgs84": {
+    "west": -73.89678955078125,
+    "east": -73.8885498046875,
+    "north": 40.838749137964584,
+    "south": 40.83251504043272
+  },
+  "irt_open_portal_omitted": true,
+  "deltas": [
+    {
+      "delta_id": "td_bx_charlotte_rubble_1975_1984",
+      "filename": "delta_charlotte_rubble_1975_1984.png",
+      "url": "./terrain/charlotte_st/delta_charlotte_rubble_1975_1984.png",
+      "edtf_start": 1975,
+      "edtf_end": 1984,
+      "min_m": -1.0,
+      "max_m": 2.0,
+      "label": "Charlotte St Cellar Depressions & Brick Rubble Mounds (1975-1984)"
+    },
+    {
+      "delta_id": "td_bx_charlotte_gardens_1984_2026",
+      "filename": "delta_charlotte_gardens_1984_2026.png",
+      "url": "./terrain/charlotte_st/delta_charlotte_gardens_1984_2026.png",
+      "edtf_start": 1984,
+      "edtf_end": 2026,
+      "min_m": 0.0,
+      "max_m": 1.0,
+      "label": "HUD-3954 Charlotte Gardens Full-Basement Raised-Ranch Regrade (1984-2026)"
+    }
+  ],
+  "license_tier": "public_domain_cc0"
+}

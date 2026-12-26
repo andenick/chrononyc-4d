@@ -1,0 +1,204 @@
+{
+  "building_uid": "bldg_bx_b2966_2010278",
+  "pilot_slug": "charlotte_st",
+  "bbl": "2029660001",
+  "bin": "2010278",
+  "typology": "new_law_tenement",
+  "states": [
+    {
+      "state_id": "state_1933_1972_intact_retail_corner",
+      "edtf_start": "1933",
+      "edtf_end": "1972",
+      "condition_state": "intact",
+      "lod_target": "lod2_5_grammar",
+      "fenestration": {
+        "front_bays_horizontal": 12,
+        "side_bays_horizontal": 8,
+        "window_rows_vertical": 6,
+        "sash_type": "double_hung_1_over_1",
+        "recess_depth_m": 0.16,
+        "lintel_style": "keystoned_limestone",
+        "sill_style": "projecting_stone",
+        "shutter_style": "none",
+        "interior_mapping_preset": "tenement_warm_parlor"
+      },
+      "facade_elements": {
+        "cornice": "brick_corbel",
+        "parapet": "flat_masonry",
+        "fire_escape": true,
+        "stoop": "flush_grade_entry",
+        "storefront": true,
+        "awning": "canvas_striped_retractable",
+        "roof_superstructures": [
+          "bulkhead",
+          "brick_chimney",
+          "skylight",
+          "vent_pipe"
+        ],
+        "party_wall_scars": false
+      },
+      "materials": [
+        {
+          "surface_zone": "primary_facade",
+          "material_name": "mat_bronx_buff_ironspot_tapestry_brick",
+          "base_color_hex": "#A9896B",
+          "roughness": 0.84,
+          "metallic": 0.0,
+          "normal_preset": "flemish_tapestry_brick_1k_uastc",
+          "archival_anchor_ref": "MapPLUTO BBL 2029660001 + NYC OTI 1951 Ortho",
+          "color_epistemic_tier": 3
+        },
+        {
+          "surface_zone": "base_rustication",
+          "material_name": "mat_indiana_oolitic_limestone_buff",
+          "base_color_hex": "#CFC8B8",
+          "roughness": 0.78,
+          "metallic": 0.0,
+          "normal_preset": "fluted_limestone_ashlar_1k_uastc",
+          "archival_anchor_ref": "BIN 2010278 ground-floor commercial beltcourse",
+          "color_epistemic_tier": 3
+        }
+      ],
+      "weathering": {
+        "soot_intensity": 0.22,
+        "boardup_ratio": 0.0,
+        "patina_age_years": 25.0
+      },
+      "per_surface_epistemic_tiers": {
+        "street_facade": 2,
+        "side_rear": 3,
+        "roof": 2,
+        "ornament": 3,
+        "color": 3
+      },
+      "license_tier": "open_gov_terms",
+      "export_allowed_public_tiles": true
+    },
+    {
+      "state_id": "state_1973_1985_surviving_corner_with_party_scar",
+      "edtf_start": "1973",
+      "edtf_end": "1985",
+      "condition_state": "damaged",
+      "lod_target": "lod2_5_grammar",
+      "fenestration": {
+        "front_bays_horizontal": 12,
+        "side_bays_horizontal": 8,
+        "window_rows_vertical": 6,
+        "sash_type": "double_hung_1_over_1",
+        "recess_depth_m": 0.16,
+        "lintel_style": "keystoned_limestone",
+        "sill_style": "projecting_stone",
+        "shutter_style": "rolled_steel_grate",
+        "interior_mapping_preset": "tenement_dim_utility"
+      },
+      "facade_elements": {
+        "cornice": "brick_corbel",
+        "parapet": "flat_masonry",
+        "fire_escape": true,
+        "stoop": "flush_grade_entry",
+        "storefront": true,
+        "awning": "none",
+        "roof_superstructures": [
+          "bulkhead",
+          "brick_chimney",
+          "tv_antenna"
+        ],
+        "party_wall_scars": true
+      },
+      "materials": [
+        {
+          "surface_zone": "primary_facade",
+          "material_name": "mat_bronx_buff_ironspot_tapestry_brick",
+          "base_color_hex": "#9A7C60",
+          "roughness": 0.88,
+          "metallic": 0.0,
+          "normal_preset": "flemish_tapestry_brick_1k_uastc",
+          "archival_anchor_ref": "NARA NAID 176392 Oct 5 1977 Kodachrome street view",
+          "color_epistemic_tier": 1
+        },
+        {
+          "surface_zone": "party_wall_scar",
+          "material_name": "mat_party_wall_lime_plaster_scar",
+          "base_color_hex": "#786C61",
+          "roughness": 0.93,
+          "metallic": 0.0,
+          "normal_preset": "party_wall_flue_scar_1k_uastc",
+          "archival_anchor_ref": "Coplanar neighbor loss delta (d <= 0.15m) verified in 1977-1980 aerials",
+          "color_epistemic_tier": 2
+        }
+      ],
+      "weathering": {
+        "soot_intensity": 0.58,
+        "boardup_ratio": 0.25,
+        "patina_age_years": 47.0
+      },
+      "per_surface_epistemic_tiers": {
+        "street_facade": 1,
+        "side_rear": 2,
+        "roof": 2,
+        "ornament": 2,
+        "color": 1
+      },
+      "license_tier": "public_domain_cc0",
+      "export_allowed_public_tiles": true
+    },
+    {
+      "state_id": "state_1986_2026_rehabilitated",
+      "edtf_start": "1986",
+      "edtf_end": "2026-12",
+      "condition_state": "intact",
+      "lod_target": "lod2_5_grammar",
+      "fenestration": {
+        "front_bays_horizontal": 12,
+        "side_bays_horizontal": 8,
+        "window_rows_vertical": 6,
+        "sash_type": "double_hung_1_over_1",
+        "recess_depth_m": 0.16,
+        "lintel_style": "keystoned_limestone",
+        "sill_style": "projecting_stone",
+        "shutter_style": "none",
+        "interior_mapping_preset": "tenement_warm_parlor"
+      },
+      "facade_elements": {
+        "cornice": "modern_coping",
+        "parapet": "flat_masonry",
+        "fire_escape": true,
+        "stoop": "flush_grade_entry",
+        "storefront": true,
+        "awning": "metal_marquee",
+        "roof_superstructures": [
+          "bulkhead",
+          "brick_chimney",
+          "hvac_modern"
+        ],
+        "party_wall_scars": false
+      },
+      "materials": [
+        {
+          "surface_zone": "primary_facade",
+          "material_name": "mat_bronx_buff_ironspot_tapestry_brick",
+          "base_color_hex": "#A9896B",
+          "roughness": 0.82,
+          "metallic": 0.0,
+          "normal_preset": "flemish_tapestry_brick_1k_uastc",
+          "archival_anchor_ref": "NYC OTI 1996/2024 Native Color Orthophotos + DOB BIS ic3t-wcy2",
+          "color_epistemic_tier": 1
+        }
+      ],
+      "weathering": {
+        "soot_intensity": 0.14,
+        "boardup_ratio": 0.0,
+        "patina_age_years": 93.0
+      },
+      "per_surface_epistemic_tiers": {
+        "street_facade": 1,
+        "side_rear": 2,
+        "roof": 1,
+        "ornament": 2,
+        "color": 1
+      },
+      "license_tier": "open_gov_terms",
+      "export_allowed_public_tiles": true
+    }
+  ]
+}
