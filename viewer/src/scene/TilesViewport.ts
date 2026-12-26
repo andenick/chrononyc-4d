@@ -1,4 +1,5 @@
 import * as THREE from "three";
+import { mergeGeometries } from "three/examples/jsm/utils/BufferGeometryUtils.js";
 import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
 import { KTX2Loader } from "three/examples/jsm/loaders/KTX2Loader.js";
 import { TilesRenderer } from "3d-tiles-renderer";
@@ -20,6 +21,7 @@ interface LoadedTileRecord {
   rootObject: THREE.Object3D;
   materials: THREE.MeshStandardMaterial[];
   meshes: THREE.Mesh[];
+  overview?: THREE.Mesh;
 }
 
 interface MaterialsManifestEntry {
@@ -447,12 +449,13 @@ export class TilesViewport {
           const spec = this.pbrSpecs.get(resolvedMatId) ?? this.fallbackPbrSpec;
           const mat = createChronoPbrMaterial(spec, this.sharedUniforms, {
             isRuin,
-            isSelected: false,
+            isSelected: this.selectedUid === extras.building_uid,
             cellSeed: seed,
             allowWindows,
             floorHeightM,
             bayWidthM,
           });
+          mat.name = resolvedMatId;
           obj.material = mat;
           obj.castShadow = meshIdx === 0 || Boolean(extras.has_hero_geometry);
           obj.receiveShadow = true;
@@ -474,6 +477,11 @@ export class TilesViewport {
       this.applyTemporalFilter();
       this.renderer.shadowMap.needsUpdate = true;
       this.depthDirty = true;
+    });
+
+    tiles.addEventListener("tile-visibility-change", ({ tile, visible }) => {
+      const uid = (tile.extras as TileExtras | undefined)?.building_uid;
+      if (uid) this.ornaments.setAttached(uid, visible);
     });
 
     // RT-07 Lifecycle Cleanup: dispose cloned materials/geometries on evicted tiles
@@ -588,7 +596,7 @@ export class TilesViewport {
       const from = rec.extras.valid_from_iso || "1800-01-01";
       const to = rec.extras.valid_to_iso || "2026-12-31";
       const show = iso >= from && iso <= to;
-      for (const m of rec.meshes) m.visible = show;
+      rec.rootObject.visible = show;
       if (show) visibleCount += 1;
     }
     this.renderer.shadowMap.needsUpdate = true;
@@ -659,8 +667,11 @@ export class TilesViewport {
       for (const m of rec.materials) {
         if (m.userData.uIsSelected) m.userData.uIsSelected.value = sel;
       }
-      if (key === uid) this.callbacks.onSelectBuilding(rec.extras);
     }
+    // Minimap selections may be outside the current 3D frustum.
+    const children = this.tilesRenderer?.root?.children as { extras?: TileExtras }[] | undefined;
+    const extras = this.tileRecords.get(uid)?.extras ?? children?.find(c => c.extras?.building_uid === uid)?.extras;
+    if (extras) this.callbacks.onSelectBuilding(extras);
   }
 
   private updateHistoricalCamera(): void {
@@ -746,19 +757,30 @@ export class TilesViewport {
     const moveDist = Math.hypot(e.clientX - this.pointerDownPos.x, e.clientY - this.pointerDownPos.y);
     if (moveDist > 5) return;
     const rect = this.canvas.getBoundingClientRect();
-    const ndc = new THREE.Vector2(
-      ((e.clientX - rect.left) / rect.width) * 2 - 1,
-      -((e.clientY - rect.top) / rect.height) * 2 + 1,
-    );
-    this.raycaster.setFromCamera(ndc, this.camera);
+    const group = this.tilesRenderer?.group;
+    if (!group || !e.isPrimary || e.button !== 0) return;
+    this.camera.updateMatrixWorld();
+    group.updateMatrixWorld(true);
+    // TilesGroup skips child updates when the ECEF root is unchanged. Refresh
+    // attached scenes explicitly and exclude cached, detached and out-of-era meshes.
+    for (const child of group.children) child.updateMatrixWorld(true);
     const pickable: THREE.Mesh[] = [];
-    for (const rec of this.tileRecords.values()) {
-      for (const m of rec.meshes) if (m.visible) pickable.push(m);
-    }
-    const hits = this.raycaster.intersectObjects(pickable, false);
-    if (hits.length > 0 && hits[0].object instanceof THREE.Mesh) {
-      const extras = this.meshToExtras.get(hits[0].object);
-      if (extras) this.selectByUid(extras.building_uid);
+    group.traverseVisible(obj => {
+      if (obj instanceof THREE.Mesh && this.meshToExtras.has(obj)) pickable.push(obj);
+    });
+    // Prefer the nearest actual triangle. Only retry missed clicks at the edges
+    // of thin piers, without covering the entire open arch with a hit box.
+    for (const [dx, dy] of [[0, 0], [-3, 0], [3, 0], [0, -3], [0, 3]]) {
+      const ndc = new THREE.Vector2(
+        ((e.clientX + dx - rect.left) / rect.width) * 2 - 1,
+        1 - ((e.clientY + dy - rect.top) / rect.height) * 2,
+      );
+      this.raycaster.setFromCamera(ndc, this.camera);
+      const hit = this.raycaster.intersectObjects(pickable, false)[0];
+      if (hit) {
+        this.selectByUid(this.meshToExtras.get(hit.object as THREE.Mesh)!.building_uid);
+        return;
+      }
     }
   };
 
@@ -783,6 +805,56 @@ export class TilesViewport {
     this.depthDirty = false;
   }
 
+  // Leave room under 250 for terrain, foliage, weather and instanced details.
+  // GLB primitives for one building share local coordinates and face metadata.
+  // In wide views only, shade distant ordinary buildings with their primary
+  // material in one pass. Keep every triangle and the same selection target.
+  private budgetBuildingPasses(group: THREE.Group): void {
+    const attached = new Set(group.children);
+    let passes = 0;
+    const candidates: { record: LoadedTileRecord; distance: number }[] = [];
+    for (const record of this.tileRecords.values()) {
+      const { rootObject, meshes, extras } = record;
+      if (!rootObject.visible || !attached.has(rootObject)) continue;
+      passes += meshes.length;
+      if (meshes.length < 2 || extras.has_hero_geometry || extras.condition_state === "ruin" ||
+          !extras.allow_shader_windows || extras.building_uid === this.selectedUid) {
+        if (record.overview?.visible) {
+          record.overview.visible = false;
+          for (const mesh of meshes) mesh.visible = true;
+        }
+        continue;
+      }
+      const first = meshes[0];
+      const center = first.geometry.boundingSphere!.center.clone().applyMatrix4(first.matrixWorld);
+      candidates.push({ record, distance: center.distanceToSquared(this.camera.position) });
+    }
+    if (passes > 218) candidates.sort((a, b) => b.distance - a.distance);
+    for (const { record } of candidates) {
+      const { meshes, extras, materials } = record;
+      const simplify = passes > 218;
+      if (simplify && !record.overview) {
+        const first = meshes[0];
+        if (!meshes.every(m => m.parent === first.parent && m.matrix.equals(first.matrix))) continue;
+        const geometry = mergeGeometries(meshes.map(m => m.geometry));
+        if (!geometry) continue;
+        const primary = materials.find(m => m.name === extras.primary_material_id) ?? materials[0];
+        const mesh = new THREE.Mesh(geometry, primary);
+        mesh.applyMatrix4(first.matrix);
+        mesh.castShadow = mesh.receiveShadow = true;
+        first.parent!.add(mesh);
+        mesh.updateMatrixWorld(true);
+        this.meshToExtras.set(mesh, extras);
+        record.overview = mesh;
+      }
+      if (simplify) passes -= meshes.length - 1;
+      if (record.overview) {
+        record.overview.visible = simplify;
+        for (const mesh of meshes) mesh.visible = !simplify;
+      }
+    }
+  }
+
   private animate = (): void => {
     if (this.disposed) return;
     this.rafId = requestAnimationFrame(this.animate);
@@ -790,6 +862,8 @@ export class TilesViewport {
     if (this.tilesRenderer) {
       this.camera.updateMatrixWorld();
       this.tilesRenderer.update();
+      this.budgetBuildingPasses(this.tilesRenderer.group);
+      this.ornaments.flush();
     }
     if (this.depthDirty && this.sharedUniforms.uPhotoBlend.value > 0.001) {
       this.renderPass1Depth();
@@ -798,7 +872,7 @@ export class TilesViewport {
     this.frameCounter++;
     if (this.frameCounter % 20 === 0) {
       let vis = 0;
-      for (const rec of this.tileRecords.values()) if (rec.meshes.some((m) => m.visible)) vis++;
+      for (const rec of this.tileRecords.values()) if (rec.rootObject.visible) vis++;
       this.callbacks.onStatsUpdate(
         this.tileRecords.size,
         vis,

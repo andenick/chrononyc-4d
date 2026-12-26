@@ -21,7 +21,7 @@ const DARK_STYLE: maplibregl.StyleSpecification = {
 export class MinimapPanel {
   private map: maplibregl.Map;
   private ready = false;
-  private pendingPilot: { manifest: PilotManifest; geojson: GeoJSON.FeatureCollection; year: number } | null = null;
+  private pendingPilot: { manifest: PilotManifest; geojson: GeoJSON.FeatureCollection; iso: string } | null = null;
   private onSelect: MinimapSelectionHandler;
 
   constructor(container: HTMLElement, onSelect: MinimapSelectionHandler) {
@@ -36,25 +36,38 @@ export class MinimapPanel {
       interactive: true,
     });
 
+    this.map.on("click", "footprints-fill", (e: maplibregl.MapLayerMouseEvent) => {
+      const uid = e.features?.[0]?.properties?.building_uid;
+      if (typeof uid === "string") {
+        this.onSelect(uid);
+      }
+    });
+    this.map.on("mouseenter", "footprints-fill", () => {
+      this.map.getCanvas().style.cursor = "pointer";
+    });
+    this.map.on("mouseleave", "footprints-fill", () => {
+      this.map.getCanvas().style.cursor = "";
+    });
+
     this.map.on("load", () => {
       this.ready = true;
       if (this.pendingPilot) {
         const p = this.pendingPilot;
         this.pendingPilot = null;
-        this.applyPilot(p.manifest, p.geojson, p.year);
+        this.applyPilot(p.manifest, p.geojson, p.iso);
       }
     });
   }
 
-  public setPilot(manifest: PilotManifest, geojson: GeoJSON.FeatureCollection, year: number): void {
+  public setPilot(manifest: PilotManifest, geojson: GeoJSON.FeatureCollection, iso: string): void {
     if (!this.ready) {
-      this.pendingPilot = { manifest, geojson, year };
+      this.pendingPilot = { manifest, geojson, iso };
       return;
     }
-    this.applyPilot(manifest, geojson, year);
+    this.applyPilot(manifest, geojson, iso);
   }
 
-  private applyPilot(manifest: PilotManifest, geojson: GeoJSON.FeatureCollection, year: number): void {
+  private applyPilot(manifest: PilotManifest, geojson: GeoJSON.FeatureCollection, iso: string): void {
     if (this.map.getLayer("footprints-fill")) this.map.removeLayer("footprints-fill");
     if (this.map.getLayer("footprints-line")) this.map.removeLayer("footprints-line");
     if (this.map.getSource("footprints")) this.map.removeSource("footprints");
@@ -77,7 +90,7 @@ export class MinimapPanel {
           "intact", "#38bdf8",
           "#64748b",
         ],
-        "fill-opacity": 0.65,
+        "fill-opacity": ["case", ["get", "has_hero_geometry"], 1, 0.65],
       },
     });
 
@@ -96,29 +109,20 @@ export class MinimapPanel {
       },
     });
 
-    this.map.on("click", "footprints-fill", (e: maplibregl.MapLayerMouseEvent) => {
-      const uid = e.features?.[0]?.properties?.building_uid;
-      if (typeof uid === "string") {
-        this.onSelect(uid);
-      }
-    });
-    this.map.on("mouseenter", "footprints-fill", () => {
-      this.map.getCanvas().style.cursor = "pointer";
-    });
-    this.map.on("mouseleave", "footprints-fill", () => {
-      this.map.getCanvas().style.cursor = "";
-    });
-
     this.map.jumpTo({
-      center: manifest.center_wgs84,
-      zoom: manifest.pilot_slug === "charlotte_st" ? 16.0 : 15.2,
+      // Center the Brooklyn map between the fountain and southern reservoir edge.
+      center: manifest.pilot_slug === "eastern_pkwy" ? [-73.9689, 40.6728] : manifest.center_wgs84,
+      zoom: manifest.pilot_slug === "charlotte_st" ? 16.0 : 15.05,
     });
-    this.setYear(year);
+    this.setDate(iso);
   }
 
-  public setYear(year: number): void {
+  public setDate(iso: string): void {
+    if (this.pendingPilot) this.pendingPilot.iso = iso;
     if (!this.ready || !this.map.getLayer("footprints-fill")) return;
-    const filter: maplibregl.FilterSpecification = ["<=", ["coalesce", ["get", "year_built"], 1900], year];
+    const filter: maplibregl.FilterSpecification = [
+      "all", ["<=", ["get", "valid_from_iso"], iso], [">=", ["get", "valid_to_iso"], iso],
+    ];
     this.map.setFilter("footprints-fill", filter);
     this.map.setFilter("footprints-line", filter);
   }

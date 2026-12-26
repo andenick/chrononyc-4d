@@ -97,7 +97,7 @@ def detect_party_wall_edges(
         if seg.length < 2.0:
             continue
         for npoly in neighbor_polys:
-            if seg.distance(npoly.boundary) <= max_dist_m:
+            if seg.interpolate(.5, normalized=True).distance(npoly.boundary) <= max_dist_m:
                 flags[i] = True
                 break
     return flags
@@ -575,7 +575,21 @@ def build_lod25_building_glb(
                         continue
                     px0, py0 = x0 + ux * s0, y0 + uy * s0
                     px1, py1 = x0 + ux * s1, y0 + uy * s1
-                    ph = 0.5 * (h0 + h1)
+                    # Irregular breaks, blackened reveals, and surviving floor bands.
+                    ph = max(3.2, h0 + (h1-h0)*b/n_bays - .65*abs(math.sin(4*i+2*b)))
+                    for px, py in ((px0, py0), (px1, py1)):
+                        inner = (px + nx_in, py + ny_in)
+                        mb.add_quad(to_3d(px, py, 3), to_3d(*inner, 3), to_3d(*inner, ph),
+                                    to_3d(px, py, ph), 0, 0, .4, ph-3, st, color_tier,
+                                    soot=.98, win_style=0, material_id=prim_mat)
+                    if b < n_bays:
+                        end = (b+1)*bay_step - pier_w*.5
+                        for level in range(1, int((min(ph,h1)-.4)/f2f_m)+1):
+                            y = level*f2f_m
+                            a, c = (x0+ux*s1, y0+uy*s1), (x0+ux*end, y0+uy*end)
+                            mb.add_quad(to_3d(*a,y), to_3d(*c,y), to_3d(*c,y+.38),
+                                        to_3d(*a,y+.38), 0, 0, end-s1, .38, st, color_tier,
+                                        soot=.95, win_style=0, material_id=prim_mat)
                     mb.add_quad(to_3d(px0, py0, 3.0), to_3d(px1, py1, 3.0), to_3d(px1, py1, ph), to_3d(px0, py0, ph), 0, 0.75, (s1 - s0) * 0.25, ph * 0.25, ft, color_tier, pw, 0.74, win_style=0, material_id=prim_mat)
                     mb.add_quad(to_3d(px1 + nx_in, py1 + ny_in, 3.0), to_3d(px0 + nx_in, py0 + ny_in, 3.0), to_3d(px0 + nx_in, py0 + ny_in, ph), to_3d(px1 + nx_in, py1 + ny_in, ph), 0, 0.75, (s1 - s0) * 0.25, ph * 0.25, st, color_tier, 0.0, 0.86, win_style=0, material_id=prim_mat)
                     mb.add_quad(to_3d(px0, py0, ph), to_3d(px1, py1, ph), to_3d(px1 + nx_in, py1 + ny_in, ph), to_3d(px0 + nx_in, py0 + ny_in, ph), 0, 0, (s1 - s0) * 0.25, 0.15, st, color_tier, 0.0, 0.82, win_style=0, material_id=prim_mat)

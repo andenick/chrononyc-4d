@@ -1,6 +1,10 @@
 import * as THREE from "three";
 
+import { mergeGeometries } from "three/examples/jsm/utils/BufferGeometryUtils.js";
+
 interface OrnamentAnchor {
+  building_uid: string;
+  scale_x?: number;
   x: number;
   y: number;
   z: number;
@@ -12,6 +16,7 @@ interface OrnamentAnchor {
 
 interface OrnamentsDoc {
   fire_escapes: OrnamentAnchor[];
+  window_trim: OrnamentAnchor[];
   water_towers: OrnamentAnchor[];
   stoops: OrnamentAnchor[];
   chimneys: OrnamentAnchor[];
@@ -21,9 +26,23 @@ interface OrnamentsDoc {
 /**
  * GPU-Instanced NYC Architectural Ornaments (Sprint 8 / ADR-016).
  * Keeps fire escapes, cedar water towers, brownstone stoops, chimneys, and
- * May-Sep striped retail awnings inside <= 5 WebGL draw calls total.
+ * May-Sep striped retail awnings and masonry trim inside <= 6 WebGL draw calls total.
  */
 export class InstancedOrnaments {
+  private attached = new Set<string>();
+  private clock = { year: 1977, month: 10, isBlackout: false };
+  private dirty = false;
+
+  setAttached(uid: string, visible: boolean): void {
+    if (visible) this.attached.add(uid);
+    else this.attached.delete(uid);
+    this.dirty = true;
+  }
+
+  flush(): void {
+    if (this.dirty) this.update(this.clock.year, this.clock.month, this.clock.isBlackout);
+  }
+
   private group = new THREE.Group();
   private data: OrnamentsDoc | null = null;
   private meshes = new Map<keyof OrnamentsDoc, THREE.InstancedMesh>();
@@ -34,8 +53,11 @@ export class InstancedOrnaments {
   }
 
   private clear(): void {
+    this.attached.clear();
+    this.data = null;
     this.meshes.forEach((m) => {
       this.group.remove(m);
+      m.dispose();
       m.geometry.dispose();
       (m.material as THREE.Material).dispose();
     });
@@ -51,11 +73,32 @@ export class InstancedOrnaments {
 
     // 1. Wrought-iron fire escapes
     if (this.data.fire_escapes.length) {
-      const g = new THREE.BoxGeometry(2.6, 1.0, 0.9);
+      // One merged landing, guardrail and connecting ladder per floor.
+      const parts: THREE.BoxGeometry[] = [];
+      const bar = (x: number, y: number, z: number, w: number, h: number, d: number) =>
+        parts.push(new THREE.BoxGeometry(w, h, d).translate(x, y, z));
+      bar(0, 0, 0, 2.85, .09, 1.1);
+      bar(0, .96, .5, 2.85, .06, .06);
+      for (let i = -7; i <= 7; i++) bar(i*.2, .48, .5, .035, .96, .035);
+      for (const side of [-1, 1]) {
+        bar(side*1.4, .96, 0, .06, .06, 1.05);
+        bar(-.75 + side*.24, -1.65, .57, .055, 3.3, .055);
+      }
+      for (let i = 1; i <= 10; i++) bar(-.75, -.30*i, .57, .48, .04, .04);
+      const g = mergeGeometries(parts);
+      parts.forEach(part => part.dispose());
       const m = new THREE.MeshStandardMaterial({ color: 0x26292e, roughness: 0.55, metalness: 0.65 });
       const im = new THREE.InstancedMesh(g, m, this.data.fire_escapes.length);
       im.castShadow = true;
       this.meshes.set("fire_escapes", im);
+      this.group.add(im);
+    }
+
+    if (this.data.window_trim.length) {
+      const stone = new THREE.MeshStandardMaterial({ color: 0xb8aa91, roughness: .88 });
+      const im = new THREE.InstancedMesh(new THREE.BoxGeometry(1, .16, .27), stone, this.data.window_trim.length);
+      im.receiveShadow = true;
+      this.meshes.set("window_trim", im);
       this.group.add(im);
     }
 
@@ -103,6 +146,8 @@ export class InstancedOrnaments {
 
   update(year: number, month: number, isBlackout: boolean): void {
     if (!this.data) return;
+    this.clock = { year, month, isBlackout };
+    this.dirty = false;
     const isWarmAwningSeason = month >= 5 && month <= 9 && !isBlackout;
 
     (Object.keys(this.data) as Array<keyof OrnamentsDoc>).forEach((key) => {
@@ -113,14 +158,16 @@ export class InstancedOrnaments {
       for (let i = 0; i < items.length; i++) {
         const it = items[i];
         const active = year >= it.edtf_start && year <= it.edtf_end && (key !== "striped_awnings" || isWarmAwningSeason);
-        if (!active) continue;
+        if (!active || !this.attached.has(it.building_uid)) continue;
         this.dummy.position.set(it.x, it.y, it.z);
         this.dummy.rotation.set(0, it.yaw, 0);
-        this.dummy.scale.set(1, key === "fire_escapes" ? it.scale_y : 1, 1);
+        this.dummy.scale.set(it.scale_x ?? 1, key === "fire_escapes" ? it.scale_y : 1, 1);
         this.dummy.updateMatrix();
         im.setMatrixAt(visibleCount++, this.dummy.matrix);
       }
       im.count = visibleCount;
+      im.visible = visibleCount > 0;
+      im.boundingSphere = null;
       im.instanceMatrix.needsUpdate = true;
     });
   }

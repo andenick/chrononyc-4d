@@ -7,7 +7,7 @@
     "south": 40.670222795307346
   },
   "splatmap_url": "./maps/eastern_pkwy/streetscape_splat.png",
-  "splatmap_bytes": 37622,
+  "splatmap_bytes": 74332,
   "z20_patch": {
     "year": 2024,
     "zoom": 20,
@@ -38,9 +38,28 @@
       "max_delta_L": 0.0,
       "bw_url": "./maps/eastern_pkwy/ortho_1924_bw.ktx2",
       "color_url": "./maps/eastern_pkwy/ortho_1924_color.ktx2",
-      "bytes_bw": 191840,
-      "bytes_color": 212866,
-      "tiles_fetched": 36
+      "bytes_bw": 190439,
+      "bytes_color": 211455,
+      "tiles_fetched": 36,
+      "registration": {
+        "method": "affine",
+        "reference": "NYC Planimetric Curbs 5xvt-8cbk",
+        "control_count": 16,
+        "raw_rmse_m": 4.44,
+        "leave_one_out_rmse_m": 1.54,
+        "inverse_affine_px": [
+          [
+            0.995195,
+            -0.0199435,
+            11.0948088
+          ],
+          [
+            0.0114502,
+            1.0145435,
+            -8.4316158
+          ]
+        ]
+      }
     },
     {
       "year": 1951,
@@ -50,9 +69,28 @@
       "max_delta_L": 0.0,
       "bw_url": "./maps/eastern_pkwy/ortho_1951_bw.ktx2",
       "color_url": "./maps/eastern_pkwy/ortho_1951_color.ktx2",
-      "bytes_bw": 186726,
-      "bytes_color": 205653,
-      "tiles_fetched": 36
+      "bytes_bw": 185371,
+      "bytes_color": 204429,
+      "tiles_fetched": 36,
+      "registration": {
+        "method": "affine",
+        "reference": "NYC Planimetric Curbs 5xvt-8cbk",
+        "control_count": 16,
+        "raw_rmse_m": 4.94,
+        "leave_one_out_rmse_m": 2.02,
+        "inverse_affine_px": [
+          [
+            0.9985992,
+            -0.0039716,
+            -1.1800371
+          ],
+          [
+            0.0057978,
+            1.0056764,
+            0.6700158
+          ]
+        ]
+      }
     },
     {
       "year": 1996,

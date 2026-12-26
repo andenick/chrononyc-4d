@@ -19,6 +19,7 @@ import numpy as np
 import requests
 from PIL import Image, ImageDraw, ImageFilter
 
+from chrononyc.aerial_registration import register_aerial
 from chrononyc.dual_slice_pipeline import ARCGIS_ORTHO_SERVICES, PILOT_ZONES, xyz_tile_bounds_wgs84
 from chrononyc.nyc_ingestor import lonlat_to_xyz_tile
 from chrononyc.oklab_sanborn_colorizer import colorize_archival_oklab_locked
@@ -27,7 +28,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = REPO_ROOT / "data" / "processed" / "tier_green_pd_cc"
 R2_DIST = REPO_ROOT / "r2_dist"
 VIEWER_MAPS = REPO_ROOT / "viewer" / "public" / "maps"
-TOKTX = "/home/antigravity/.local/ktx/bin/toktx"
+TOKTX = "toktx"
 USER_AGENT = "ChronoNYC-4D-Research/0.6 (NYC OTI ArcGIS Online KTX2 pyramid)"
 
 PILOT_R2_SUBDIR = {
@@ -203,6 +204,9 @@ def build_pilot_maps(slug: str) -> dict:
             img_hi = Image.open(fallback_png).convert("RGB").resize((px_cap, px_cap), Image.Resampling.LANCZOS)
 
         if year in (1924, 1951):
+            if fetched != (zx1-zx0+1)*(zy1-zy0+1):
+                raise RuntimeError(f"Incomplete z18 mosaic for {slug} {year}")
+            img_hi, registration = register_aerial(img_hi, slug, year, bounds)
             # Archival BW KTX2
             bw_png = tmp_dir / f"{slug}_{year}_bw.png"
             bw_ktx = out_r2 / f"ortho_{year}_bw.ktx2"
@@ -227,6 +231,7 @@ def build_pilot_maps(slug: str) -> dict:
                 "color_mode": "material_guided_colorized",
                 "color_epistemic_tier": 3,
                 "max_delta_L": delta_L,
+                "registration": registration,
                 "bw_url": f"./maps/{slug}/{bw_ktx.name}",
                 "color_url": f"./maps/{slug}/{col_ktx.name}",
                 "bytes_bw": bw_ktx.stat().st_size,

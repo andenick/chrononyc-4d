@@ -21,7 +21,8 @@ from typing import Any
 import psycopg
 import requests
 
-from chrononyc.dual_slice_pipeline import curated_historical_states
+from chrononyc.archival_enrichment import add_archival_evidence
+from chrononyc.dual_slice_pipeline import PILOT_ZONES, curated_historical_states
 from chrononyc.edtf_parser import parse_edtf
 from chrononyc.reconstruction_policy import (
     load_curated_dossiers,
@@ -35,6 +36,10 @@ PG_DSN = os.environ.get(
     "postgresql://chrononyc:change_me_local_only@127.0.0.1:5439/chrononyc_4d",
 )
 USER_AGENT = "ChronoNYC-4D-Policy-v2/1.0 (open-gov architectural dossier enrichment)"
+
+
+BK_BLOCKS = ",".join(f"'{b}'" for b in PILOT_ZONES["eastern_pkwy"].blocks)
+DOB_BK_BLOCKS = ",".join(f"'{b.zfill(5)}'" for b in PILOT_ZONES["eastern_pkwy"].blocks)
 
 
 def _norm_bbl(val: Any) -> str:
@@ -54,7 +59,7 @@ def _safe_int(val: Any) -> int | None:
 
 def _harvest_pluto_rich(session: requests.Session) -> dict[str, dict[str, Any]]:
     where = (
-        "(borough='BK' AND block in ('1171','1172','1179','1183','1184')) "
+        f"(borough='BK' AND block in ({BK_BLOCKS})) "
         "OR (borough='BX' AND block between '2965' and '2978') "
         "OR bbl in ('2029390045','3011790047','3011830002')"
     )
@@ -80,39 +85,39 @@ def _harvest_lpc(session: requests.Session) -> tuple[list[dict[str, Any]], dict[
     r1 = session.get(
         "https://data.cityofnewyork.us/resource/gpmc-yuvp.json",
         params={
-            "$where": "(borough='BK' AND block in ('1171','1172','1179','1183','1184')) OR (borough='BX' AND block in ('2939','2965','2966','2967','2977'))",
+            "$where": f"(borough='BK' AND block in ({BK_BLOCKS})) OR (borough='BX' AND block in ('2939','2965','2966','2967','2977'))",
             "$limit": 1000,
         },
         timeout=30,
     )
-    if r1.status_code == 200:
-        for row in r1.json():
-            bbl = _norm_bbl(row.get("bbl"))
-            bin_id = str(row.get("bin") or "").strip()
-            rec_id = f"gpmc_{bin_id or bbl}_{len(records)}"
-            item = {
-                "record_id": rec_id,
-                "dataset_source": "gpmc-yuvp",
-                "bbl": bbl if len(bbl) == 10 else None,
-                "bin": bin_id if len(bin_id) == 7 else None,
-                "lpc_name": row.get("build_nme") or row.get("des_addres"),
-                "lpc_lp_number": None,
-                "historic_district": row.get("hist_dist"),
-                "style_primary": row.get("style_prim"),
-                "material_primary": row.get("mat_prim"),
-                "material_secondary": row.get("mat_sec"),
-                "architect_builder": row.get("arch_build"),
-                "date_low": _safe_int(row.get("date_low")),
-                "date_high": _safe_int(row.get("date_high")),
-                "build_type": row.get("build_type"),
-                "report_url": None,
-                "raw_json": {k: v for k, v in row.items() if k != "the_geom"},
-            }
-            records.append(item)
-            if bbl and (bbl not in by_key or row.get("style_prim") not in (None, "Not determined")):
-                by_key[bbl] = row
-            if bin_id:
-                by_key[f"bin:{bin_id}"] = row
+    r1.raise_for_status()
+    for row in r1.json():
+        bbl = _norm_bbl(row.get("bbl"))
+        bin_id = str(row.get("bin") or "").strip()
+        rec_id = f"gpmc_{bin_id or bbl}_{len(records)}"
+        item = {
+            "record_id": rec_id,
+            "dataset_source": "gpmc-yuvp",
+            "bbl": bbl if len(bbl) == 10 else None,
+            "bin": bin_id if len(bin_id) == 7 else None,
+            "lpc_name": row.get("build_nme") or row.get("des_addres"),
+            "lpc_lp_number": None,
+            "historic_district": row.get("hist_dist"),
+            "style_primary": row.get("style_prim"),
+            "material_primary": row.get("mat_prim"),
+            "material_secondary": row.get("mat_sec"),
+            "architect_builder": row.get("arch_build"),
+            "date_low": _safe_int(row.get("date_low")),
+            "date_high": _safe_int(row.get("date_high")),
+            "build_type": row.get("build_type"),
+            "report_url": None,
+            "raw_json": {k: v for k, v in row.items() if k != "the_geom"},
+        }
+        records.append(item)
+        if bbl and (bbl not in by_key or row.get("style_prim") not in (None, "Not determined")):
+            by_key[bbl] = row
+        if bin_id:
+            by_key[f"bin:{bin_id}"] = row
 
     # 2. Individual Landmarks (buis-pvji): Soldiers' & Sailors' Arch + Central Library
     for q in ("Grand Army", "Central Building"):
@@ -121,8 +126,7 @@ def _harvest_lpc(session: requests.Session) -> tuple[list[dict[str, Any]], dict[
             params={"$q": q, "$limit": 20},
             timeout=20,
         )
-        if r2.status_code != 200:
-            continue
+        r2.raise_for_status()
         for row in r2.json():
             lp = str(row.get("lpc_lpnumb") or "").strip()
             if lp not in ("LP-00821", "LP-01963"):
@@ -158,25 +162,34 @@ def _harvest_lpc(session: requests.Session) -> tuple[list[dict[str, Any]], dict[
 
 def _harvest_dob(session: requests.Session) -> dict[str, dict[str, Any]]:
     where = (
-        "(borough='BROOKLYN' AND block in ('01171','01172','01179','01183','01184')) "
+        f"(borough='BROOKLYN' AND block in ({DOB_BK_BLOCKS})) "
         "OR (borough='BRONX' AND block in ('02939','02965','02966','02967','02977'))"
     )
-    r = session.get(
-        "https://data.cityofnewyork.us/resource/ic3t-wcy2.json",
-        params={"$where": where, "$limit": 2500},
-        timeout=30,
-    )
+    # A single page can omit entire blocks when the pilot grows.
+    rows = []
+    while True:
+        r = session.get(
+            "https://data.cityofnewyork.us/resource/ic3t-wcy2.json",
+            params={"$where": where, "$order": ":id", "$limit": 2500, "$offset": len(rows),
+                    "$select": "borough,block,lot,job_type,pre__filing_date,latest_action_date,job_description"},
+            timeout=45,
+        )
+        r.raise_for_status()
+        page = r.json()
+        rows.extend(page)
+        if len(page) < 2500:
+            break
     out: dict[str, dict[str, Any]] = {}
-    if r.status_code != 200:
-        return out
     boro_digit = {"MANHATTAN": "1", "BRONX": "2", "BROOKLYN": "3", "QUEENS": "4", "STATEN ISLAND": "5"}
     grouped: dict[str, dict[str, Any]] = {}
-    for row in r.json():
+    for row in rows:
         b_code = boro_digit.get(str(row.get("borough") or "").upper())
-        blk = str(row.get("block") or "").zfill(5)
-        lot = str(row.get("lot") or "").zfill(4)
-        if not b_code or not blk.isdigit() or not lot.isdigit():
+        blk = str(row.get("block") or "").strip()
+        # DOB pads to five digits. Never truncate a significant digit into another parcel.
+        lot = str(row.get("lot") or "").strip().lstrip("0")
+        if not b_code or not (blk.isascii() and lot.isascii() and blk.isdecimal() and len(blk) <= 5 and lot.isdecimal() and len(lot) <= 4):
             continue
+        blk, lot = blk.zfill(5), lot.zfill(4)
         bbl = f"{b_code}{blk}{lot}"
         entry = grouped.setdefault(bbl, {
             "bbl_key": bbl,
@@ -481,6 +494,7 @@ def main() -> int:
                     """,
                     (*row[:11], geom_json, row[11]),
                 )
+        print("  Evidence:", add_archival_evidence(conn, {d["building_uid"]: d for d in all_dossiers}, lpc_records))
         conn.commit()
 
         # Print SQL compliance audit

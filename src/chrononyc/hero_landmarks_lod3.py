@@ -9,8 +9,12 @@
 """
 from __future__ import annotations
 
+import json
 import math
 from pathlib import Path
+
+from pyproj import Transformer
+from shapely import Polygon, constrained_delaunay_triangles
 
 from chrononyc.architectural_grammars import GlbMeshBuilder
 
@@ -188,66 +192,73 @@ def build_central_library_lod3(
     out_path: Path,
     offset_xz: tuple[float, float] = (0.0, 0.0),
     yaw_rad: float = 1.02,
+    *,
+    footprint_xz: list[tuple[float, float]] | None = None,
 ) -> Path:
-    """
-    Brooklyn Public Library Central Library (Githens & Keally, 1941; LP-01963 / BIN 3029665).
-    - Stepped granite plaza terrace facing Grand Army Plaza (-Z front)
-    - Blank sweeping concave Indiana limestone monument facade (win_style=0 — ZERO apartment windows!)
-    - 50-ft tall gilded-bronze sculptural portal screen (mat_gilded_carved_portal_bronze)
-    - Splayed Flatbush Ave & Eastern Pkwy open-book wings with 3D limestone fins (win_style=0)
-      framing recessed vertical civic glass bays (win_style=6)
-    """
+    """BIN 3029665. Work in the entrance frame, then restore the surveyed orientation."""
+    if footprint_xz is None:
+        # Standalone builds use the same survey, centered at its bounding box.
+        survey = Path(__file__).resolve().parents[2] / "data/processed/tier_green_pd_cc/surveyed_heroes.json"
+        coords = json.loads(survey.read_text())["3029665"]["geometry"]["coordinates"][0][0]
+        proj = Transformer.from_crs(4326, "+proj=aeqd +lat_0=40.672141 +lon_0=-73.968090 +datum=WGS84", always_xy=True)
+        points = [proj.transform(lon, lat) for lon, lat in coords]
+        x0, y0, x1, y1 = Polygon(points).bounds
+        footprint_xz = [(x - (x0+x1)/2, (y0+y1)/2 - y) for x, y in points]
+
+    c, s = math.cos(1.02), math.sin(1.02)
+    poly = Polygon([(c*x - s*z, s*x + c*z) for x, z in footprint_xz])
+    if not poly.is_valid or poly.area < 1000:
+        raise ValueError("Invalid Central Library footprint")
+    ring = list(poly.exterior.coords)
+    # The plaza-facing concavity is between the two long wing elevations.
+    # Locate its center in the local frame, independent of survey winding/start.
+    arc = [(x, z) for x, z in ring if z < -40 and -5 < x < 44]
+    px, pz = max(arc, key=lambda pt: pt[1])
     mb = GlbMeshBuilder(default_material=MAT_LIMESTONE)
 
-    # 1. Stepped granite podium terrace & wide ceremonial entry steps facing -Z
-    mb.add_box(-40.0, 40.0, -28.0, 26.0, 0.0, 1.9, 1, 1, 0.06, win_style=0, material_id=MAT_GRANITE)
-    for st in range(3):
-        mb.add_box(-16.0, 16.0, -30.8 + st * 0.9, -28.0, 0.0, 0.65 * (st + 1), 1, 1, 0.07, win_style=0, material_id=MAT_GRANITE)
+    def portal(x0, x1, z0, z1, y0, y1, mat):
+        mb.add_box(px+x0, px+x1, pz+z0, pz+z1, y0, y1, 1, 1, 0.04, win_style=0, material_id=mat)
 
-    # 2. Sweeping concave monumental limestone entrance curve (skip center opening bay i in 4..7 so gilded portal is unoccluded!)
-    n_seg = 12
-    r_in, r_out = 26.0, 39.0
-    z_ctr = 2.0
-    for i in range(n_seg):
-        if i in (4, 5, 6, 7):
+    # LP-1963 pp. 5–7: fifty-foot entry, forty-foot screen of fifteen panels.
+    base = 1.9
+    top = base + 50 * 0.3048
+    bottom = top - 40 * 0.3048
+    for x in (-8, -8/3, 8/3, 8):
+        portal(x-.22, x+.22, -1.85, -1.35, base, top, MAT_GILDED)
+    for i in range(6):
+        y = bottom + (top-bottom)*i/5
+        portal(-8, 8, -1.88, -1.4, y-.12, y+.12, MAT_GILDED)
+    portal(-8, 8, -1.32, .1, base, top, MAT_DARK)
+    for x in (-10, 10):
+        portal(x-2, x+2, -3.2, .3, base, 23.5, MAT_LIMESTONE)
+    portal(-12, 12, -3.2, .3, top, 23.5, MAT_LIMESTONE)
+    for i in range(4):
+        portal(-15, 15, -8+i, .3, 0, base*(i+1)/4, MAT_GRANITE)
+
+    # Keep every surveyed edge, including sub-decimetre arc segments. Only
+    # vertical slots on the long wing walls receive style 6.
+    for (x,z), (u,v) in zip(ring, ring[1:]):
+        length = math.hypot(u-x, v-z)
+        for low, high, mat in ((0, base, MAT_GRANITE), (base, 20.5, MAT_LIMESTONE)):
+            mb.add_quad((x,low,z), (u,low,v), (u,high,v), (x,high,z),
+                        0, low, length, high, 1, 1, soot=.06, material_id=mat)
+        if length < 8 or (-5 < (x+u)/2 < 44 and (z+v)/2 < -40):
             continue
-        a0 = math.radians(-145.0 + i * (110.0 / n_seg))
-        a1 = math.radians(-145.0 + (i + 1) * (110.0 / n_seg))
-        ix0, iz0 = r_in * math.cos(a0), z_ctr + r_in * math.sin(a0)
-        ix1, iz1 = r_in * math.cos(a1), z_ctr + r_in * math.sin(a1)
-        ox0, oz0 = r_out * math.cos(a0), z_ctr + r_out * math.sin(a0)
-        ox1, oz1 = r_out * math.cos(a1), z_ctr + r_out * math.sin(a1)
-        mb.add_quad((ix0, 1.9, iz0), (ix1, 1.9, iz1), (ix1, 20.5, iz1), (ix0, 20.5, iz0), 0, 0, 2.5, 4.5, 1, 1, 0.0, 0.05, 0, material_id=MAT_LIMESTONE)
-        mb.add_quad((ox1, 1.9, oz1), (ox0, 1.9, oz0), (ox0, 20.5, oz0), (ox1, 20.5, oz1), 0, 0, 3.0, 4.5, 1, 1, 0.0, 0.06, 0, material_id=MAT_LIMESTONE)
-        mb.add_quad((ix0, 20.5, iz0), (ix1, 20.5, iz1), (ox1, 20.5, oz1), (ox0, 20.5, oz0), 0, 0, 2.5, 2.5, 1, 1, 0.0, 0.05, 0, material_id=MAT_ROOF)
-
-    # 3. Monumental Gilded-Bronze Portal Screen & Flanking Carved Limestone Pylons (ZERO apartment windows!)
-    mb.add_box(-12.5, -8.5, -26.8, -21.0, 1.9, 25.0, 1, 1, 0.04, win_style=0, material_id=MAT_LIMESTONE)
-    mb.add_box(8.5, 12.5, -26.8, -21.0, 1.9, 25.0, 1, 1, 0.04, win_style=0, material_id=MAT_LIMESTONE)
-    mb.add_box(-12.8, 12.8, -27.2, -20.6, 22.8, 25.8, 1, 1, 0.05, win_style=0, material_id=MAT_LIMESTONE)
-    # Recessed dark vestibule backdrop behind bronze screen
-    mb.add_box(-8.8, 8.8, -24.4, -21.5, 1.9, 22.8, 1, 1, 0.05, win_style=0, material_id=MAT_DARK)
-    # 7 Tall vertical gilded-bronze sculptural relief piers + horizontal transom bands (proudly visible!)
-    for x_off in (-7.2, -4.8, -2.4, 0.0, 2.4, 4.8, 7.2):
-        mb.add_box(x_off - 0.42, x_off + 0.42, -25.6, -24.5, 1.9, 22.6, 1, 1, 0.03, win_style=0, material_id=MAT_GILDED)
-    for y_band in (6.5, 11.2, 15.9, 20.6):
-        mb.add_box(-8.5, 8.5, -25.7, -24.6, y_band, y_band + 0.62, 1, 1, 0.03, win_style=0, material_id=MAT_GILDED)
-
-    # 4. Two Splayed Open-Book Reading Wings (Flatbush Ave & Eastern Pkwy arms)
-    # Recessed dark civic glass window core (win_style=6!) framed by blank limestone piers/fins (win_style=0!)
-    mb.add_box(-37.0, -13.0, -18.5, 22.0, 1.9, 19.6, 1, 1, 0.05, win_style=6, include_roof=True, material_id=MAT_DARK)
-    mb.add_box(13.0, 37.0, -18.5, 22.0, 1.9, 19.6, 1, 1, 0.05, win_style=6, include_roof=True, material_id=MAT_DARK)
-    # Solid limestone wing bases, parapets & rhythmic vertical fluted piers
-    for wx0, wx1 in ((-37.4, -12.6), (12.6, 37.4)):
-        mb.add_box(wx0, wx1, -18.9, 22.4, 1.9, 4.4, 1, 1, 0.06, win_style=0, include_roof=False, material_id=MAT_LIMESTONE)
-        mb.add_box(wx0, wx1, -18.9, 22.4, 18.0, 20.4, 1, 1, 0.06, win_style=0, include_roof=True, material_id=MAT_ROOF)
-        for z_fin in (-18.0, -11.5, -5.0, 1.5, 8.0, 14.5, 21.0):
-            mb.add_box(wx0 - 0.35, wx0 + 0.9, z_fin - 0.65, z_fin + 0.65, 4.4, 18.0, 1, 1, 0.05, win_style=0, material_id=MAT_LIMESTONE)
-            mb.add_box(wx1 - 0.9, wx1 + 0.35, z_fin - 0.65, z_fin + 0.65, 4.4, 18.0, 1, 1, 0.05, win_style=0, material_id=MAT_LIMESTONE)
-    # Central rear stacks mass & recessed rooftop clerestory drum (win_style=0)
-    mb.add_box(-16.0, 16.0, -2.0, 24.0, 1.9, 22.5, 1, 1, 0.06, win_style=0, material_id=MAT_LIMESTONE)
-    mb.add_box(-16.5, 16.5, -2.5, 24.5, 22.5, 23.4, 1, 1, 0.07, win_style=0, material_id=MAT_ROOF)
-    mb.add_cylinder(0.0, 10.0, 23.4, 29.2, 8.2, 8.0, n_sides=14, t_tier=1, c_tier=1, soot=0.05, material_id=MAT_LIMESTONE)
+        dx, dz = (u-x)/length, (v-z)/length
+        sign = 1 if poly.exterior.is_ccw else -1
+        def slot(t, h):
+            return x + dx*t + sign*dz*.12, h, z + dz*t - sign*dx*.12
+        count = int(length / 4)
+        for i in range(count):
+            t = (i+.5)*length/count
+            mb.add_quad(slot(t-1,4), slot(t+1,4), slot(t+1,17), slot(t-1,17),
+                        0, 0, 2.6, 13, 1, 1, win_style=6, material_id=MAT_DARK)
+    for tri in constrained_delaunay_triangles(poly).geoms:
+        pts = list(tri.exterior.coords)[:3]
+        mb.add_tri(*[(x,20.5,z) for x,z in pts], *[(x*.15,z*.15) for x,z in pts],
+                   1, 1, material_id=MAT_ROOF)
+    mb.add_cylinder(16, -17, 20.5, 29.3, 8.2, 8, n_sides=24, t_tier=1, c_tier=1,
+                    soot=.05, material_id=MAT_LIMESTONE)
 
     return mb.write_glb(
         out_path,

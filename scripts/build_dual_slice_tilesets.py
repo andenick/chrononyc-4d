@@ -29,7 +29,7 @@ from chrononyc.architectural_grammars import (
     classify_nyc_grammar,
     detect_party_wall_edges,
 )
-from chrononyc.dual_slice_pipeline import PILOT_ZONES, curated_historical_states
+from chrononyc.dual_slice_pipeline import PILOT_ZONES, PLAZA_RIM_BLOCKS, curated_historical_states
 from chrononyc.edtf_parser import parse_edtf
 from chrononyc.hero_landmarks_lod3 import (
     build_bailey_fountain_lod3,
@@ -100,6 +100,55 @@ def _generate_streetlight_anchors(pilot_slug: str) -> list[dict[str, Any]]:
     return lamps
 
 
+def _facade_ornaments(rec: dict[str, Any], ornaments: dict[str, list]) -> None:
+    """Match the shaft UV origin and bay fractions in InteriorMappingChunk."""
+    d = rec["dossier"] or {}
+    style = d.get("fenestration_style")
+    if (not d.get("allow_shader_windows") or style not in (1, 2, 3)
+            or rec["condition_state"] != "intact" or rec["hero_builder"]):
+        return
+    meta = rec["extra_meta"]
+    interval = parse_edtf(rec["edtf_span"])
+    life = dict(building_uid=rec["building_uid"], edtf_start=interval.earliest_possible.year,
+                edtf_end=interval.latest_possible.year)
+    h = rec["height_m"]
+    floor = max(2.6, d["floor_to_floor_m"])
+    bay = max({1: 1.6, 2: 2.2, 3: 3.0}[style], d["bay_spacing_m"])
+    width, sill, lintel = {1: (.56, .19, .80), 2: (.48, .14, .84), 3: (.80, .28, .76)}[style]
+    low = (3.5 if d["has_ground_storefront"] else min(2.4, h * .16)) + .34
+    high = h * .72 if d["has_setbacks"] and h >= 24 else h
+    ring = rec["ring_enu"]
+    for i, label in enumerate(rec["edge_labels"]):
+        if label != "street_front" or (rec["party_wall_flags"] and rec["party_wall_flags"][i]):
+            continue
+        x, y = ring[i]
+        dx, dy = ring[i+1][0]-x, ring[i+1][1]-y
+        length = math.hypot(dx, dy)
+        if length < bay:
+            continue
+        ux, uy = dx/length, dy/length
+
+        def anchor(t, level, depth, scale_x=1, scale_y=1):
+            return dict(**life, x=round(x + ux*t + uy*depth, 3), y=round(level, 3),
+                        z=round(-y - uy*t + ux*depth, 3), yaw=round(math.atan2(dy, dx), 5),
+                        scale_x=round(scale_x, 3), scale_y=round(scale_y, 3))
+
+        if d["has_ground_storefront"] and length >= 4.2:
+            ornaments["striped_awnings"].append(anchor(length/2, 3.2, .9))
+        if not meta.get("is_showcase_block"):
+            continue
+        for row in range(1, math.ceil(high/floor)):
+            bottom, top = (row+sill)*floor, (row+lintel)*floor
+            if bottom < low or top > high-.15:
+                continue
+            for col in range(int(length/bay)):
+                for level in (bottom-.08, top+.08):
+                    ornaments["window_trim"].append(anchor((col+.5)*bay, level, .105, width*bay+.28))
+            if (meta["block"] in ("2966", "2967", "2977") and style == 1 and length >= 3.2
+                    and life["edtf_start"] < 1941 and not meta.get("bldgclass", "").startswith("E")):
+                ornaments["fire_escapes"].append(anchor(length/2, row*floor, .55, scale_y=floor/3.3))
+
+
 def _compile_pilot(
     repo_root: Path,
     pilot_slug: str,
@@ -130,6 +179,12 @@ def _compile_pilot(
         p = feat["properties"]
         if pilot_slug == "eastern_pkwy":
             bbl = str(p.get("bbl") or "")
+            # Stream the plaza frontage and corner returns, not entire back streets.
+            if p["block"] in PLAZA_RIM_BLOCKS:
+                return "PLAZA ST " in p["address"] or p["address"] in {
+                    "937 UNION STREET", "916 UNION STREET", "920 UNION STREET",
+                    "1 PROSPECT PARK WEST", "397 FLATBUSH AVENUE", "399 FLATBUSH AVENUE",
+                }
             if bbl == "3011830002":
                 return False  # Replaced by curated LoD3 Central Library hero
             ring = _extract_outer_ring_lonlat(feat["geometry"])
@@ -151,6 +206,7 @@ def _compile_pilot(
 
     selected_feats = sorted((f for f in fc["features"] if _keep_live_feature(f)), key=_sort_key)[:MAX_LIVE_BUILDINGS_PER_PILOT]
 
+    footprints = {f["properties"]["building_uid"]: f["geometry"] for f in selected_feats}
     proj_polys: list[tuple[str, Polygon]] = []
     for feat in selected_feats:
         ring = _extract_outer_ring_lonlat(feat["geometry"])
@@ -165,6 +221,7 @@ def _compile_pilot(
     build_records: list[dict[str, Any]] = []
     ornaments: dict[str, list[dict[str, Any]]] = {
         "fire_escapes": [],
+        "window_trim": [],
         "water_towers": [],
         "stoops": [],
         "chimneys": [],
@@ -188,6 +245,9 @@ def _compile_pilot(
         is_ps61 = str(p.get("bbl") or "") == "2029390045" or str(p.get("bin") or "") == "2009865"
         lod_target = "lod3_hero" if is_ps61 else "lod2_5_grammar"
 
+        # The extrusion code walks CCW. Keep per-edge masks and anchors in that order.
+        if not Polygon(ring_enu).exterior.is_ccw:
+            ring_enu.reverse()
         neighbors = [poly for n_uid, poly in proj_polys if n_uid != uid]
         is_scar_candidate = pilot_slug == "charlotte_st" and uid == "bldg_bx_b2966_2010278"
         pw_flags = detect_party_wall_edges(ring_enu, neighbors, max_dist_m=0.15, is_post_demolition_era=is_scar_candidate)
@@ -232,18 +292,10 @@ def _compile_pilot(
         xs = [pt[0] for pt in ring_enu]
         ys = [pt[1] for pt in ring_enu]
         cx_enu, cy_enu = 0.5 * (min(xs) + max(xs)), 0.5 * (min(ys) + max(ys))
-        front_x, front_y = ring_enu[0][0], ring_enu[0][1]
-        dx_f = ring_enu[1][0] - front_x
-        dy_f = ring_enu[1][1] - front_y
-        yaw = -math.atan2(dy_f, dx_f)
-        if typology in ("old_law_tenement", "new_law_tenement") and height_m >= 10.0:
-            ornaments["fire_escapes"].append({"x": round(front_x + dx_f * 0.5, 2), "y": round(height_m * 0.45, 2), "z": round(-(front_y + dy_f * 0.5), 2), "yaw": round(yaw, 3), "scale_y": round(height_m * 0.72, 2), "edtf_start": yb, "edtf_end": 2026})
-            if height_m >= 15.0:
-                ornaments["striped_awnings"].append({"x": round(front_x + dx_f * 0.5, 2), "y": 3.2, "z": round(-(front_y + dy_f * 0.5), 2), "yaw": round(yaw, 3), "scale_y": 1.0, "edtf_start": yb, "edtf_end": 2026})
         if typology == "elevator_apartment" and height_m >= 18.0:
-            ornaments["water_towers"].append({"x": round(cx_enu, 2), "y": round(height_m + 0.2, 2), "z": round(-cy_enu, 2), "yaw": 0.0, "scale_y": 1.0, "edtf_start": yb, "edtf_end": 2026})
+            ornaments["water_towers"].append({"building_uid": uid, "x": round(cx_enu, 2), "y": round(height_m + 0.2, 2), "z": round(-cy_enu, 2), "yaw": 0.0, "scale_y": 1.0, "edtf_start": yb, "edtf_end": 2026})
         if height_m >= 8.0 and typology != "ranch_infill":
-            ornaments["chimneys"].append({"x": round(cx_enu + 1.5, 2), "y": round(height_m + 0.1, 2), "z": round(-(cy_enu + 1.5), 2), "yaw": 0.0, "scale_y": 1.0, "edtf_start": yb, "edtf_end": 2026})
+            ornaments["chimneys"].append({"building_uid": uid, "x": round(cx_enu + 1.5, 2), "y": round(height_m + 0.1, 2), "z": round(-(cy_enu + 1.5), 2), "yaw": 0.0, "scale_y": 1.0, "edtf_start": yb, "edtf_end": 2026})
 
     # Curated historical states + 6 LoD3 heroes & plaza monuments
     hero_map = {
@@ -263,8 +315,11 @@ def _compile_pilot(
         elif uid == "bldg_bk_central_library_1941" and "3029665" in surveyed_heroes:
             geom_obj = surveyed_heroes["3029665"]["geometry"]
 
+        footprints[uid] = geom_obj
         ring_ll = _extract_outer_ring_lonlat(geom_obj)
         ring_enu = [(project_ll(lon, lat)[0], project_ll(lon, lat)[1]) for lon, lat in ring_ll]
+        if not Polygon(ring_enu).exterior.is_ccw:
+            ring_enu.reverse()
         hero_key = hero_map.get(uid)
         dossier = dossiers_map.get(uid)
         typ = "ruin_shell" if st["condition_state"] == "ruin" else ("ranch_infill" if st["condition_state"] == "rebuilt" and pilot_slug == "charlotte_st" else "civic_landmark" if hero_key else "new_law_tenement")
@@ -304,7 +359,12 @@ def _compile_pilot(
 
     # Attach exact ENU centroid offset & yaw to all LoD3 hero/monument records
     for rec in build_records:
+        _facade_ornaments(rec, ornaments)
+        if rec["condition_state"] == "ruin":
+            rec["geometry_revision"] = "charred_masonry_v1"
         if rec.get("hero_builder"):
+            if rec["hero_builder"] == "central_library":
+                rec["geometry_revision"] = "doitt_3029665_v1"
             r_enu = rec["ring_enu"]
             xs_h = [pt[0] for pt in r_enu]
             ys_h = [pt[1] for pt in r_enu]
@@ -328,7 +388,10 @@ def _compile_pilot(
         off = (float(off_raw[0]), float(off_raw[1]))
         yaw_r = float(rec.get("hero_yaw_rad", 0.0))
         if hb == "central_library":
-            return build_central_library_lod3(out_glb, offset_xz=off, yaw_rad=yaw_r)
+            return build_central_library_lod3(
+                out_glb, offset_xz=off, yaw_rad=yaw_r,
+                footprint_xz=[(e - off[0], -n - off[1]) for e, n in rec["ring_enu"]],
+            )
         if hb == "gap_arch":
             return build_soldiers_sailors_arch_lod3(out_glb, offset_xz=off, yaw_rad=yaw_r)
         if hb == "bailey_fountain":
@@ -428,7 +491,18 @@ def _compile_pilot(
             },
         })
 
-    (out_dir / "ornaments.json").write_text(json.dumps(ornaments, indent=2) + "\n", encoding="utf-8")
+    # The minimap and streamed tiles must agree on IDs, geometry and lifetimes.
+    features = []
+    for child in children:
+        ex = child["extras"]
+        props = {k: ex[k] for k in ("building_uid", "condition_state", "is_showcase_block", "has_hero_geometry", "valid_from_iso", "valid_to_iso")}
+        props.update(year_built=int(ex["valid_from_iso"][:4]), year_end=int(ex["valid_to_iso"][:4]))
+        features.append({"type": "Feature", "properties": props, "geometry": footprints[ex["building_uid"]]})
+    minimap = repo_root / "viewer" / "public" / "data" / f"{pilot_slug}_buildings.geojson"
+    minimap.parent.mkdir(parents=True, exist_ok=True)
+    minimap.write_text(json.dumps({"type": "FeatureCollection", "features": features}, separators=(",", ":")) + "\n")
+
+    (out_dir / "ornaments.json").write_text(json.dumps(ornaments, separators=(",", ":")) + "\n", encoding="utf-8")
     (out_dir / "streetlights.json").write_text(json.dumps(_generate_streetlight_anchors(pilot_slug), indent=2) + "\n", encoding="utf-8")
     (out_dir / "detail_readiness_summary.json").write_text(json.dumps({"readiness": readiness, "rebuild": rebuild_stats}, indent=2) + "\n", encoding="utf-8")
 
@@ -581,10 +655,6 @@ def main() -> None:
             else:
                 shutil.copy2(item, dst_ts / item.name)
 
-        shutil.copy2(
-            data_dir / f"{m['pilot_slug']}_buildings.geojson",
-            pub_dir / "data" / f"{m['pilot_slug']}_buildings.geojson",
-        )
         for om in m["orthos"]:
             shutil.copy2(
                 data_dir / "orthos" / om["filename"],

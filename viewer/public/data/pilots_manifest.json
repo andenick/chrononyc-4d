@@ -18,7 +18,7 @@
       "ornaments_url": "./tilesets/pilot_zone_a_charlotte_st/ornaments.json",
       "streetlights_url": "./tilesets/pilot_zone_a_charlotte_st/streetlights.json",
       "mesh_count": 183,
-      "total_glb_bytes": 2280572,
+      "total_glb_bytes": 2297712,
       "loc_pd_sanborn_count": 0,
       "detail_readiness": {
         "total": 183,
@@ -31,7 +31,7 @@
         "rebuilt_count": 0,
         "skipped_unchanged": 183,
         "rebuilt_uids": [],
-        "elapsed_seconds": 0.0313,
+        "elapsed_seconds": 0.0081,
         "seconds_per_rebuilt_building": 0.0
       },
       "orthos": [
@@ -208,24 +208,22 @@
       "maps_manifest_url": "./maps/eastern_pkwy/maps_manifest.json",
       "ornaments_url": "./tilesets/pilot_zone_b_eastern_pkwy/ornaments.json",
       "streetlights_url": "./tilesets/pilot_zone_b_eastern_pkwy/streetlights.json",
-      "mesh_count": 76,
-      "total_glb_bytes": 3951800,
+      "mesh_count": 96,
+      "total_glb_bytes": 5008256,
       "loc_pd_sanborn_count": 0,
       "detail_readiness": {
-        "total": 76,
+        "total": 96,
         "pct_t1_t2_facade": 100.0,
-        "pct_c1_c2_color": 68.4,
+        "pct_c1_c2_color": 70.8,
         "pct_lod25_or_lod3": 100.0
       },
       "incremental_rebuild": {
-        "total_buildings": 76,
-        "rebuilt_count": 1,
-        "skipped_unchanged": 75,
-        "rebuilt_uids": [
-          "bldg_bk_central_library_1941"
-        ],
-        "elapsed_seconds": 0.0253,
-        "seconds_per_rebuilt_building": 0.0253
+        "total_buildings": 96,
+        "rebuilt_count": 0,
+        "skipped_unchanged": 96,
+        "rebuilt_uids": [],
+        "elapsed_seconds": 0.0057,
+        "seconds_per_rebuilt_building": 0.0
       },
       "orthos": [
         {

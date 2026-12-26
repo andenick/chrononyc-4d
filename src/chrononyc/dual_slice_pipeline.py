@@ -2,7 +2,7 @@
 Live Green-Tier Dual-Slice Spatial Ingestion & DuckDB/PostGIS Loader (Sprint 3).
 
 Pilot Zone A (South Bronx): Blocks 2965-2978 (focus showcase: 2966, 2967, 2977 — Charlotte St / Crotona Park East)
-Pilot Zone B (Brooklyn):    Blocks 1171, 1172, 1179, 1183, 1184 (Grand Army Plaza / Mount Prospect Ridge / 35 Eastern Pkwy)
+Pilot Zone B (Brooklyn):    Blocks 1060, 1062, 1064, 1066, 1169–1171, 1172, 1179, 1183, 1184 (Grand Army Plaza / Mount Prospect Ridge / 35 Eastern Pkwy)
 
 Strictly gated by src/chrononyc/license_firewall.py:
 - Keyless CC BY 4.0 orthophotos (1924, 1951, 1996) from maps.nyc.gov
@@ -60,6 +60,8 @@ class PilotSliceConfig:
     showcase_bbls: tuple[str, ...] = ()
 
 
+PLAZA_RIM_BLOCKS = ("1060", "1062", "1064", "1066", "1169", "1170")
+
 PILOT_ZONES: dict[str, PilotSliceConfig] = {
     "charlotte_st": PilotSliceConfig(
         slug="charlotte_st",
@@ -78,7 +80,7 @@ PILOT_ZONES: dict[str, PilotSliceConfig] = {
         slug="eastern_pkwy",
         label="Pilot Zone B — Brooklyn: Grand Army Plaza / Mount Prospect / 35 & 135 Eastern Pkwy",
         borough_code="BK",
-        blocks=("1171", "1172", "1179", "1183", "1184"),
+        blocks=(*PLAZA_RIM_BLOCKS, "1171", "1172", "1179", "1183", "1184"),
         showcase_blocks=("1172", "1183"),
         center_lon=-73.9685,
         center_lat=40.6735,
@@ -792,7 +794,7 @@ def load_into_postgis(
     }
 
 
-def run_dual_slice_ingestion(repo_root: Path, pg_dsn: str) -> dict[str, Any]:
+def run_dual_slice_ingestion(repo_root: Path, pg_dsn: str, *, buildings_only: bool = False) -> dict[str, Any]:
     out_root = repo_root / "data" / "processed" / "tier_green_pd_cc"
     ortho_dir = out_root / "orthos"
     duckdb_path = out_root / "chrononyc_dual_slice.duckdb"
@@ -821,6 +823,8 @@ def run_dual_slice_ingestion(repo_root: Path, pg_dsn: str) -> dict[str, Any]:
     features_by_pilot: dict[str, list[dict[str, Any]]] = {}
     all_ortho_manifests: list[dict[str, Any]] = []
 
+    if buildings_only:
+        cached = json.loads((out_root / "ingestion_summary.json").read_text())["pilots"]
     for slug, cfg in PILOT_ZONES.items():
         print(f"\n=== Ingesting {cfg.label} ===")
         bldg_fc = fetch_socrata_buildings(session, cfg)
@@ -831,14 +835,14 @@ def run_dual_slice_ingestion(repo_root: Path, pg_dsn: str) -> dict[str, Any]:
         joined_feats = join_and_save_duckdb(cfg, bldg_fc, pluto_rows, out_geojson, duckdb_path)
         features_by_pilot[slug] = joined_feats
 
-        ortho_manifests = fetch_stitched_orthos(session, cfg, ortho_dir)
+        ortho_manifests = cached[slug]["orthos"] if buildings_only else fetch_stitched_orthos(session, cfg, ortho_dir)
         all_ortho_manifests.extend(ortho_manifests)
         ortho_status = [f"{m['year']}({m['tiles_fetched']}/{m['tiles_expected']})" for m in ortho_manifests]
         print(f"  Orthophotos stitched: {ortho_status}")
 
         sanborn_file = out_root / f"loc_sanborn_pd_{cfg.borough_code.lower()}.json"
-        pd_items = fetch_loc_sanborn_pd(session, cfg, sanborn_file)
-        print(f"  LOC Sanborn <=1930 PD items retained: {len(pd_items)}")
+        pd_count = cached[slug]["loc_pd_sanborn_count"] if buildings_only else len(fetch_loc_sanborn_pd(session, cfg, sanborn_file))
+        print(f"  LOC Sanborn <=1930 PD items retained: {pd_count}")
 
         summary["pilots"][slug] = {
             "blocks": list(cfg.blocks),
@@ -846,7 +850,7 @@ def run_dual_slice_ingestion(repo_root: Path, pg_dsn: str) -> dict[str, Any]:
             "building_count": len(joined_feats),
             "showcase_building_count": sum(1 for f in joined_feats if f["properties"]["is_showcase_block"]),
             "pluto_rows": len(pluto_rows),
-            "loc_pd_sanborn_count": len(pd_items),
+            "loc_pd_sanborn_count": pd_count,
             "orthos": ortho_manifests,
             "center_wgs84": [cfg.center_lon, cfg.center_lat],
             "default_navd88_ft": cfg.default_navd88_ft,

@@ -414,9 +414,11 @@ def classify_facade_edges(
         lengths.append(seg_len)
         if seg_len < 1.2:
             continue
+        # A shared endpoint alone does not make the street facade a party wall.
         is_party = False
+        midpoint = seg.interpolate(0.5, normalized=True)
         for npoly in neighbor_polys:
-            if seg.distance(npoly.boundary) <= party_dist_m:
+            if midpoint.distance(npoly.boundary) <= party_dist_m:
                 is_party = True
                 break
         if is_party:

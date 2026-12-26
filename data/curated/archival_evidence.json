@@ -1,0 +1,52 @@
+{
+  "sources": {
+    "lpc_inventory": ["municipal_api", "LPC Historic District Buildings", 2026, "https://data.cityofnewyork.us/resource/gpmc-yuvp.json", "open_gov_terms"],
+    "lpc_0821": ["lpc_report", "Soldiers' and Sailors' Memorial Arch", 1973, "https://s-media.nyc.gov/agencies/lpc/lp/0821.pdf", "open_gov_terms"],
+    "lpc_1963": ["lpc_report", "Brooklyn Public Library, Central Building", 1997, "https://s-media.nyc.gov/agencies/lpc/lp/1963.pdf", "open_gov_terms"],
+    "lpc_2314": ["lpc_report", "Prospect Heights Historic District", 2009, "https://s-media.nyc.gov/agencies/lpc/lp/2314.pdf", "open_gov_terms"],
+    "nypl_vol14_39": ["sanborn_atlas", "Sanborn-Perris, Bronx, volume 14, plate 39", 1901, "https://api-collections.nypl.org/manifests/1cdfd490-c5fc-012f-d90e-58d385a7bc34", "public_domain_cc0"],
+    "record_104": ["real_estate_record", "Real Estate Record and Builders’ Guide, volume 104", 1919, "https://archive.org/details/realestaterecord104newy", "public_domain_cc0"]
+  },
+  "claims": [
+    {
+      "id": "arch_stone", "source": "lpc_0821", "locator": "p. 1, Description and Analysis", "date": "1892",
+      "uid": "bldg_bk_gap_arch_1892", "domain": "facade_detail",
+      "facts": {"opening_ft": [35, 50], "base": "dark polished granite", "body": "light granite", "capitals": "Composite", "soffit": "coffered"}
+    },
+    {
+      "id": "library_entry", "source": "lpc_1963", "locator": "Summary and Description, Grand Army Plaza elevation", "date": "1941",
+      "uid": "bldg_bk_central_library_1941", "domain": "facade_detail",
+      "facts": {"entry_ft": 50, "bronze_screen_ft": 40, "panels": 15, "cladding": "limestone", "stairs": "granite"}
+    },
+    {
+      "id": "sterling_row", "source": "lpc_2314", "locator": "268–288 Sterling Place, block 1170 lots 18–28", "date": "1899~",
+      "block": "1170", "domain": "material_color",
+      "facts": {"architect": "Benjamin Driesler", "facade": "brownstone", "cornice": "galvanized iron", "stories_above_basement": 3}
+    },
+    {
+      "id": "underhill_flats", "source": "lpc_2314", "locator": "180–200 Underhill Avenue, block 1171, building profiles", "date": "1915~",
+      "block": "1171", "domain": "facade_detail",
+      "facts": {"stories": 3, "use": "stores and flats", "style": "Renaissance Revival", "facade": "brick", "trim": "terra cotta"}
+    },
+    {
+      "id": "boston_road", "source": "nypl_vol14_39", "locator": "NYPL image 2003328, lower left, block 2978", "date": "1901",
+      "block": "2978", "domain": "landscape_streetscape",
+      "facts": {"streets": ["Boston Road", "Southern Boulevard", "E. 173rd Street"], "building_outlines_on_mapped_portion": 0}
+    },
+    {
+      "id": "charlotte_1443", "source": "record_104", "locator": "Bronx conveyances, Aug 1919, 11:2977, 1443 Charlotte St, OCR lines 84043–84048", "date": "1919-08",
+      "block": "2977", "domain": "geometry_stories",
+      "facts": {"historic_address": "1443 Charlotte St", "stories": 5, "material": "brick", "type": "tenement"}
+    },
+    {
+      "id": "charlotte_1516", "source": "record_104", "locator": "Bronx conveyances, Sept 1919, 11:2966, 1516 Charlotte St, OCR lines 107612–107617", "date": "1919-09",
+      "block": "2966", "domain": "geometry_stories",
+      "facts": {"historic_address": "1516 Charlotte St", "stories": 5, "material": "brick", "type": "tenement", "lot_ft": [50, 100]}
+    },
+    {
+      "id": "crotona_school", "source": "record_104", "locator": "Schools and Colleges, plan 470, OCR lines 140833–140836", "date": "1919",
+      "block": "2939", "domain": "facade_detail",
+      "facts": {"location": "Crotona Park East at Charlotte St", "proposal": "brick school", "roof": "slag", "architect": "C B J Snyder"}
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "ingested_at": "2026-12-26T16:35:21.305726+00:00",
+  "ingested_at": "2026-12-26T20:40:29.954604+00:00",
   "pilots": {
     "charlotte_st": {
       "blocks": [
@@ -23,9 +23,9 @@
         "2967",
         "2977"
       ],
-      "building_count": 593,
-      "showcase_building_count": 136,
-      "pluto_rows": 583,
+      "building_count": 594,
+      "showcase_building_count": 137,
+      "pluto_rows": 584,
       "loc_pd_sanborn_count": 0,
       "orthos": [
         {
@@ -109,6 +109,12 @@
     },
     "eastern_pkwy": {
       "blocks": [
+        "1060",
+        "1062",
+        "1064",
+        "1066",
+        "1169",
+        "1170",
         "1171",
         "1172",
         "1179",
@@ -119,9 +125,9 @@
         "1172",
         "1183"
       ],
-      "building_count": 88,
-      "showcase_building_count": 37,
-      "pluto_rows": 71,
+      "building_count": 193,
+      "showcase_building_count": 38,
+      "pluto_rows": 185,
       "loc_pd_sanborn_count": 0,
       "orthos": [
         {
@@ -219,8 +225,8 @@
     }
   ],
   "postgis": {
-    "live_buildings_upserted": 681,
-    "curated_states_upserted": 6,
+    "live_buildings_upserted": 787,
+    "curated_states_upserted": 8,
     "lineage_edges_inserted": 3
   }
 }

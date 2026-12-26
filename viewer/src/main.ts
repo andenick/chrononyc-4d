@@ -89,6 +89,7 @@ async function bootstrap(): Promise<void> {
       ["building_uid", ex.building_uid],
       ["Category", ex.structure_category ?? ex.typology ?? "-"],
       ["Fenestration", winLabel],
+      ["allow_shader_windows", String(ex.allow_shader_windows === true)],
       ["Architect / Style", `${ex.architect_name ?? "—"} / ${ex.architectural_style ?? "—"}`],
       ["LPC / District", `${ex.lpc_landmark_id ?? "—"} / ${ex.historic_district ?? "—"}`],
       ["Materials", matStack || "-"],
@@ -162,7 +163,7 @@ async function bootstrap(): Promise<void> {
     eraSlider.value = String(yr);
     doySlider.value = String(doy);
     hourSlider.value = String(hour);
-    const { month, day } = doyToMonthDay(yr, doy);
+    const { month, day, iso } = doyToMonthDay(yr, doy);
     const hh = Math.floor(hour);
     const mm = Math.round((hour - hh) * 60);
     syncSlider(eraSlider, `Year ${yr}`);
@@ -174,7 +175,7 @@ async function bootstrap(): Promise<void> {
     hourReadout.textContent = `${String(hh).padStart(2, "0")}:${String(mm).padStart(2, "0")}`;
 
     viewport.setDateTime(yr, doy, hour);
-    minimap.setYear(yr);
+    minimap.setDate(iso);
     updateContextBanner();
 
     if (typeof orthoOverride === "number") {
@@ -227,7 +228,7 @@ async function bootstrap(): Promise<void> {
     const gjRes = await fetch(pilot.geojson_url);
     if (gjRes.ok) {
       const gj = await gjRes.json();
-      minimap.setPilot(pilot, gj, defaultYr);
+      if (activePilot === pilot) minimap.setPilot(pilot, gj, doyToMonthDay(activeYear, activeDoy).iso);
     }
   };
 

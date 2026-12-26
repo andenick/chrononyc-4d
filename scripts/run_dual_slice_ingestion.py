@@ -2,6 +2,7 @@
 """CLI entrypoint for Sprint 3 live dual-slice Green-tier spatial ingestion."""
 from __future__ import annotations
 
+import argparse
 import os
 from pathlib import Path
 
@@ -14,7 +15,9 @@ def main() -> None:
         "CHRONONYC_PG_DSN",
         "host=127.0.0.1 port=5439 dbname=chrononyc_4d user=chrononyc password=change_me_local_only",
     )
-    summary = run_dual_slice_ingestion(repo_root, pg_dsn)
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--buildings-only", action="store_true", help="Refresh DOITT and MapPLUTO, reusing cached imagery and LOC counts")
+    summary = run_dual_slice_ingestion(repo_root, pg_dsn, buildings_only=parser.parse_args().buildings_only)
     print("\n=== INGESTION COMPLETE ===")
     for slug, info in summary["pilots"].items():
         print(

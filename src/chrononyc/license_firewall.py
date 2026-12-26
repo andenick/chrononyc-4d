@@ -7,6 +7,8 @@ from dataclasses import dataclass
 from datetime import date
 
 BLOCKED_NC_COMPONENTS = {
+    "colormnet",
+    "yyang181/colormnet",
     "superpoint",
     "perspectivefields",
     "efficientloftr_prl",

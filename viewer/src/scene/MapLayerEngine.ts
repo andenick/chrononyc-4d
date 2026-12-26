@@ -104,6 +104,7 @@ export class MapLayerEngine {
         uSwipePos: { value: 1.0 },
         uLoupeMode: { value: 0.0 },
         uStreetscapeMix: { value: 0.38 },
+        uTrack: { value: [] },
         uEraYear: { value: 1977.0 },
         uSnowCover: { value: 0.0 },
         uRainWetness: { value: 0.0 },
@@ -160,6 +161,7 @@ export class MapLayerEngine {
         uniform float uSwipePos;
         uniform float uLoupeMode;
         uniform float uStreetscapeMix;
+        uniform vec2 uTrack[10];
         uniform float uEraYear;
         uniform float uSnowCover;
         uniform float uRainWetness;
@@ -219,15 +221,28 @@ export class MapLayerEngine {
           vec2 wp = vWorldPos.xz;
           float cobble = sin(wp.x * 16.0) * sin(wp.y * 12.0);
           float fineNoise = hash21(floor(wp * 4.5));
-          float rail = step(0.96, abs(sin(wp.x * 0.45))) * step(uEraYear, 1952.0);
+          // Paired embedded rails follow the displaced terrain, at standard gauge.
+          float rail = 0.0;
+          float pixel = max(.025, .5 * length(fwidth(wp)));
+          if (uEraYear >= 1900.0 && uEraYear < 1951.0) {
+            float dist = 1e4;
+            for (int i = 0; i < 9; i++) {
+              vec2 a = uTrack[i], delta = uTrack[i+1] - a;
+              float t = clamp(dot(wp-a, delta) / dot(delta, delta), 0.0, 1.0);
+              dist = min(dist, length(wp - a - t*delta));
+            }
+            float head = abs(abs(dist - 1.65) - .7175);
+            rail = (1.0 - smoothstep(.055, .055 + pixel, head)) * min(1.0, .22 / pixel);
+          }
           vec3 roadDetail = uEraYear < 1925.0
             ? mix(vec3(0.42, 0.41, 0.39), vec3(0.55, 0.53, 0.50), 0.5 + 0.5 * cobble)
             : mix(vec3(0.19, 0.20, 0.22), vec3(0.27, 0.28, 0.30), fineNoise);
-          roadDetail = mix(roadDetail, vec3(0.62, 0.63, 0.65), rail * 0.7);
+
           vec3 parkDetail = mix(vec3(0.22, 0.32, 0.16), vec3(0.32, 0.40, 0.20), fineNoise);
           // Autumn fallen leaf litter over parks and curbs
           parkDetail = mix(parkDetail, vec3(0.56, 0.34, 0.12), uAutumnLeaf * 0.55 * fineNoise);
           vec3 procRgb = mix(base, roadDetail, wRoad * uStreetscapeMix * 0.48);
+          procRgb = mix(procRgb, vec3(.57,.59,.60), rail * uStreetscapeMix);
           procRgb = mix(procRgb, parkDetail, wPark * uStreetscapeMix * 0.42);
           // Soft water sheen where Mt. Prospect Reservoir / Indian Lake exist
           float showWater = wWater * (uEraYear < 1940.0 ? 1.0 : 0.35);
@@ -350,6 +365,14 @@ export class MapLayerEngine {
         this.mapsManifest = null;
       }
     }
+
+    // Class C route estimates traced on the registered 1024px OTI mosaic.
+    // Boston Road (SW→NE) and Eastern Parkway (west→east).
+    const route = manifest.pilot_slug === "charlotte_st"
+      ? [[0,886],[152,790],[254,721],[330,633],[395,553],[467,509],[680,490],[779,470],[870,428],[1024,305]]
+      : [[610,577],[645,577],[690,579],[735,582],[780,589],[825,598],[870,609],[922,622],[975,635],[1024,647]];
+    this.material.uniforms.uTrack.value = route.map(([x, y]) =>
+      new THREE.Vector2(cx + w*(x/1024 - .5), cz + d*(y/1024 - .5)));
 
     const segs = 96;
     const geom = new THREE.PlaneGeometry(w, d, segs, segs);

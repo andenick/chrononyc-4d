@@ -38,9 +38,28 @@
       "max_delta_L": 0.0,
       "bw_url": "./maps/charlotte_st/ortho_1924_bw.ktx2",
       "color_url": "./maps/charlotte_st/ortho_1924_color.ktx2",
-      "bytes_bw": 186931,
-      "bytes_color": 203938,
-      "tiles_fetched": 36
+      "bytes_bw": 185666,
+      "bytes_color": 202623,
+      "tiles_fetched": 36,
+      "registration": {
+        "method": "affine",
+        "reference": "NYC Planimetric Curbs 5xvt-8cbk",
+        "control_count": 16,
+        "raw_rmse_m": 4.71,
+        "leave_one_out_rmse_m": 3.56,
+        "inverse_affine_px": [
+          [
+            0.9947385,
+            -0.0133439,
+            10.3652452
+          ],
+          [
+            0.0063881,
+            1.0082132,
+            -13.4535746
+          ]
+        ]
+      }
     },
     {
       "year": 1951,
@@ -50,9 +69,28 @@
       "max_delta_L": 0.0,
       "bw_url": "./maps/charlotte_st/ortho_1951_bw.ktx2",
       "color_url": "./maps/charlotte_st/ortho_1951_color.ktx2",
-      "bytes_bw": 190291,
-      "bytes_color": 208794,
-      "tiles_fetched": 36
+      "bytes_bw": 188692,
+      "bytes_color": 206981,
+      "tiles_fetched": 36,
+      "registration": {
+        "method": "affine",
+        "reference": "NYC Planimetric Curbs 5xvt-8cbk",
+        "control_count": 16,
+        "raw_rmse_m": 3.81,
+        "leave_one_out_rmse_m": 3.32,
+        "inverse_affine_px": [
+          [
+            0.9960281,
+            0.0018717,
+            -1.8940843
+          ],
+          [
+            0.0018489,
+            1.012814,
+            -9.0294018
+          ]
+        ]
+      }
     },
     {
       "year": 1996,
