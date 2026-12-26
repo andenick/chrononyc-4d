@@ -1,0 +1,2680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ChronoNYC 4D — Eastern Parkway, Grand Army Plaza &amp; South Bronx Time Machine</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tone@14.8.49/build/Tone.js"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap');
+    :root {
+      color-scheme: dark;
+    }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #0b0f17;
+      color: #f1f5f9;
+      overflow-x: hidden;
+    }
+    .serif-title {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+    #viewport-container {
+      position: relative;
+      width: 100%;
+      height: 460px;
+      background: radial-gradient(circle at 50% 25%, #1e293b 0%, #090d16 80%);
+      overflow: hidden;
+      touch-action: none;
+      user-select: none;
+    }
+    @media (min-width: 1024px) {
+      #viewport-container {
+        height: 540px;
+      }
+    }
+    .era-node {
+      transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .era-node.active {
+      background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+      color: #090d16;
+      font-weight: 700;
+      box-shadow: 0 0 18px rgba(245, 158, 11, 0.45);
+      transform: translateY(-1px);
+    }
+    .glass-panel {
+      background: rgba(15, 23, 42, 0.84);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+    }
+    .label-3d {
+      position: absolute;
+      transform: translate(-50%, -100%);
+      pointer-events: auto;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: opacity 0.15s ease, transform 0.15s ease;
+    }
+    .label-3d:hover {
+      z-index: 30;
+      transform: translate(-50%, -106%) scale(1.04);
+    }
+    input[type="range"] {
+      accent-color: #f59e0b;
+    }
+    .note-pill.playing {
+      background-color: #f59e0b;
+      color: #090d16;
+      box-shadow: 0 0 12px rgba(245, 158, 11, 0.6);
+      transform: scale(1.06);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+  <!-- Top Header -->
+  <header class="border-b border-slate-800/80 bg-slate-950/90 px-4 py-3 sticky top-0 z-40 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-xl bg-amber-500/15 border border-amber-400/40 flex items-center justify-center text-amber-400 shrink-0">
+          <i data-lucide="compass" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <div class="flex items-center gap-2 flex-wrap">
+            <h1 class="serif-title text-lg sm:text-xl font-bold tracking-tight text-slate-100">ChronoNYC 4D</h1>
+            <span id="header-era-pill" class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-amber-500/20 text-amber-300 border border-amber-400/30">1961 · 35 Eastern Pkwy Opens</span>
+          </div>
+          <p id="header-subtitle" class="text-xs text-slate-400">Grand Army Plaza, Mount Prospect Ridge &amp; Eastern Parkway (1856–2026)</p>
+        </div>
+      </div>
+
+      <!-- Site Switcher & Audio Control -->
+      <div class="flex items-center gap-2 flex-wrap">
+        <div class="inline-flex rounded-xl bg-slate-900 p-1 border border-slate-800" role="group" aria-label="Site Switcher">
+          <button id="btn-site-brooklyn" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold transition bg-amber-500 text-slate-950">
+            Brooklyn · Eastern Pkwy
+          </button>
+          <button id="btn-site-bronx" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold transition text-slate-300 hover:text-white">
+            Prototype 0 · Charlotte St
+          </button>
+        </div>
+
+        <button id="btn-audio-toggle" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700/80 transition">
+          <i data-lucide="music" class="w-3.5 h-3.5 text-amber-400"></i>
+          <span id="audio-label">Play K. 626 Chords</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Grid -->
+  <main class="max-w-7xl w-full mx-auto px-3 sm:px-4 py-3 flex-1 flex flex-col gap-3">
+    <!-- 3D Viewport + Floating Overlays -->
+    <section class="rounded-2xl border border-slate-800 overflow-hidden shadow-2xl bg-slate-950 relative">
+      <div id="viewport-container" aria-label="Interactive 3D Historical Neighborhood Viewport">
+        <canvas id="three-canvas" class="w-full h-full block"></canvas>
+        <!-- Projected 3D Pin Labels Container -->
+        <div id="labels-layer" class="absolute inset-0 pointer-events-none overflow-hidden"></div>
+
+        <!-- Top-Left Viewport HUD: Era Banner -->
+        <div class="absolute top-3 left-3 max-w-xs sm:max-w-sm glass-panel rounded-xl px-3.5 py-2.5 pointer-events-auto shadow-lg">
+          <div class="flex items-center gap-2 text-[11px] uppercase tracking-wider text-amber-400 font-semibold">
+            <span id="hud-year" class="text-base font-bold text-white">1961</span>
+            <span>·</span>
+            <span id="hud-era-title">Post-War Infill &amp; 35 Eastern Pkwy</span>
+          </div>
+          <p id="hud-era-summary" class="text-xs text-slate-300 mt-1 leading-relaxed">
+            35 Eastern Parkway (6 stories, 70 units) opens at Underhill Ave facing Central Library, one year after Ebbets Field is demolished.
+          </p>
+        </div>
+
+        <!-- Top-Right Viewport HUD: Visual Lenses & Layer Toggles -->
+        <div class="absolute top-3 right-3 flex flex-col items-end gap-1.5 pointer-events-auto">
+          <div class="glass-panel rounded-xl p-1.5 flex flex-wrap justify-end gap-1">
+            <button id="btn-lens-archival" type="button" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-amber-500 text-slate-950 transition">
+              Architectural
+            </button>
+            <button id="btn-lens-provenance" type="button" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold text-slate-300 hover:text-white transition">
+              Provenance Lens
+            </button>
+          </div>
+          <div class="glass-panel rounded-xl p-1.5 flex flex-wrap justify-end gap-1">
+            <button id="btn-toggle-ghost" type="button" class="px-2.5 py-1 rounded-lg text-[11px] font-medium bg-pink-500/20 text-pink-200 border border-pink-400/40 transition">
+              Ghost Master Plans: ON
+            </button>
+            <button id="btn-toggle-subway" type="button" class="px-2.5 py-1 rounded-lg text-[11px] font-medium bg-sky-500/20 text-sky-200 border border-sky-400/40 transition">
+              1920 IRT Subway: ON
+            </button>
+            <button id="btn-toggle-labels" type="button" class="px-2.5 py-1 rounded-lg text-[11px] font-medium bg-slate-800 text-slate-200 border border-slate-700 transition">
+              Pins: ON
+            </button>
+          </div>
+        </div>
+
+        <!-- Bottom-Left Camera Presets -->
+        <div class="absolute bottom-3 left-3 glass-panel rounded-xl p-1.5 flex flex-wrap items-center gap-1 pointer-events-auto">
+          <span class="text-[10px] uppercase tracking-wider text-slate-400 px-1.5 font-semibold">Vantage</span>
+          <button type="button" data-cam="overview" class="cam-preset-btn px-2 py-1 rounded-lg text-[11px] font-medium bg-slate-800 hover:bg-slate-700 text-white transition">Overview</button>
+          <button type="button" data-cam="home" class="cam-preset-btn px-2 py-1 rounded-lg text-[11px] font-medium bg-slate-900/80 hover:bg-slate-700 text-amber-300 transition">35 Eastern Pkwy</button>
+          <button type="button" data-cam="plaza" class="cam-preset-btn px-2 py-1 rounded-lg text-[11px] font-medium bg-slate-900/80 hover:bg-slate-700 text-slate-200 transition">Arch &amp; Library</button>
+          <button type="button" data-cam="ridge" class="cam-preset-btn px-2 py-1 rounded-lg text-[11px] font-medium bg-slate-900/80 hover:bg-slate-700 text-slate-200 transition">Reservoir &amp; Museum</button>
+        </div>
+
+        <!-- Bottom-Right Provenance Legend (Visible when Provenance Lens active or Ghost on) -->
+        <div id="provenance-legend" class="hidden sm:flex absolute bottom-3 right-3 glass-panel rounded-xl px-3 py-2 items-center gap-3 text-[11px] pointer-events-auto">
+          <span class="flex items-center gap-1.5 text-emerald-300"><span class="w-2.5 h-2.5 rounded-full bg-emerald-500 inline-block"></span>T1 Metric/Photo</span>
+          <span class="flex items-center gap-1.5 text-blue-300"><span class="w-2.5 h-2.5 rounded-full bg-blue-500 inline-block"></span>T2 Map/Aerial</span>
+          <span class="flex items-center gap-1.5 text-amber-300"><span class="w-2.5 h-2.5 rounded-full bg-amber-500 inline-block"></span>T3 Typological</span>
+          <span class="flex items-center gap-1.5 text-pink-300"><span class="w-2.5 h-2.5 rounded-full border border-pink-400 bg-pink-500/30 inline-block"></span>T4 Unbuilt/Ghost</span>
+        </div>
+      </div>
+
+      <!-- 4D Era Scrubber Bar -->
+      <div class="bg-slate-900/95 border-t border-slate-800 px-3 sm:px-5 py-3">
+        <div class="flex flex-col md:flex-row md:items-center gap-3">
+          <div class="flex items-center gap-2 shrink-0">
+            <button id="btn-play-timeline" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-amber-500 hover:bg-amber-400 text-slate-950 transition shadow">
+              <i data-lucide="play" id="icon-play-timeline" class="w-3.5 h-3.5"></i>
+              <span id="label-play-timeline">Time-Lapse</span>
+            </button>
+            <button id="btn-prev-era" type="button" aria-label="Previous Era" class="p-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 transition">
+              <i data-lucide="chevron-left" class="w-4 h-4"></i>
+            </button>
+            <button id="btn-next-era" type="button" aria-label="Next Era" class="p-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 transition">
+              <i data-lucide="chevron-right" class="w-4 h-4"></i>
+            </button>
+          </div>
+
+          <!-- 7 Keyframe Buttons -->
+          <div id="era-buttons-row" class="grid grid-cols-7 gap-1.5 flex-1"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Workspace Tabs & Inspector Panels -->
+    <section class="rounded-2xl border border-slate-800 bg-slate-900/75 overflow-hidden">
+      <!-- Tab Navigation -->
+      <div class="border-b border-slate-800 px-3 pt-2.5 flex items-center gap-1.5 overflow-x-auto">
+        <button type="button" data-tab="dossier" class="tab-btn px-3.5 py-2 rounded-t-xl text-xs font-semibold bg-slate-800 text-amber-300 border-t border-x border-slate-700 transition flex items-center gap-1.5 shrink-0">
+          <i data-lucide="landmark" class="w-3.5 h-3.5"></i>
+          Landmark Story &amp; Lineage
+        </button>
+        <button type="button" data-tab="frustum" class="tab-btn px-3.5 py-2 rounded-t-xl text-xs font-semibold text-slate-400 hover:text-slate-200 transition flex items-center gap-1.5 shrink-0">
+          <i data-lucide="camera" class="w-3.5 h-3.5"></i>
+          Step Inside the Photo (6-DoF)
+        </button>
+        <button type="button" data-tab="walk" class="tab-btn px-3.5 py-2 rounded-t-xl text-xs font-semibold text-slate-400 hover:text-slate-200 transition flex items-center gap-1.5 shrink-0">
+          <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+          Evening Walk &amp; Mozart K. 626
+        </button>
+        <button type="button" data-tab="metrics" class="tab-btn px-3.5 py-2 rounded-t-xl text-xs font-semibold text-slate-400 hover:text-slate-200 transition flex items-center gap-1.5 shrink-0">
+          <i data-lucide="bar-chart-3" class="w-3.5 h-3.5"></i>
+          4D Urban Metrics &amp; Epistemics
+        </button>
+      </div>
+
+      <!-- TAB 1: Landmark Dossier -->
+      <div id="tab-panel-dossier" class="p-4 sm:p-5">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+          <!-- Entity Selector Chips -->
+          <div class="lg:col-span-4 flex flex-col gap-2">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Select Building / Parcel</span>
+              <span id="entity-count-badge" class="text-[11px] text-slate-400">11 anchored parcels</span>
+            </div>
+            <div id="entity-list" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-1.5 max-h-72 overflow-y-auto pr-1"></div>
+          </div>
+
+          <!-- Selected Landmark Detailed Card -->
+          <div class="lg:col-span-8 rounded-xl bg-slate-950/80 border border-slate-800 p-4 sm:p-5">
+            <div class="flex flex-wrap items-start justify-between gap-3">
+              <div>
+                <div class="flex items-center gap-2 flex-wrap">
+                  <span id="dossier-tier-badge" class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-400/30">Tier 1 · Metric &amp; Archival</span>
+                  <span id="dossier-state-badge" class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-amber-500/20 text-amber-300 border border-amber-400/30">Standing in 1961</span>
+                </div>
+                <h2 id="dossier-title" class="serif-title text-xl sm:text-2xl font-bold text-white mt-2">35 Eastern Parkway (Corner of Underhill Ave)</h2>
+                <p id="dossier-meta" class="text-xs text-slate-400 mt-0.5">Built 1961 · 6 Stories · 70 Co-op/Rental Units · Facing Central Library</p>
+              </div>
+              <button id="btn-focus-selected" type="button" class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-amber-300 border border-slate-700 transition flex items-center gap-1.5">
+                <i data-lucide="crosshair" class="w-3.5 h-3.5"></i>
+                Fly Camera Here
+              </button>
+            </div>
+
+            <p id="dossier-narrative" class="text-sm text-slate-200 mt-3 leading-relaxed"></p>
+
+            <!-- 7-Era State Lineage Strip -->
+            <div class="mt-4">
+              <div class="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mb-2">Parcel State Lineage Across All 7 Keyframes</div>
+              <div id="dossier-lineage-strip" class="grid grid-cols-7 gap-1.5"></div>
+            </div>
+
+            <!-- Verified Archival Evidence Footer -->
+            <div class="mt-4 pt-3 border-t border-slate-800/80 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-400">
+              <div>
+                <span class="font-semibold text-slate-300">Primary Evidence:</span>
+                <span id="dossier-sources"></span>
+              </div>
+              <span id="dossier-coords" class="font-mono text-[11px] text-slate-500"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 2: Step Inside the Photo (6-DoF Camera Frustums & Split-Wipe Comparator) -->
+      <div id="tab-panel-frustum" class="hidden p-4 sm:p-5">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+          <div class="lg:col-span-5 flex flex-col gap-2.5">
+            <div>
+              <h3 class="serif-title text-lg font-bold text-white">6-DoF Oriented Archival Plates</h3>
+              <p class="text-xs text-slate-400 mt-0.5">Select a glowing cyan camera pyramid in 3D (or below) to snap the 3D camera into the photographer's historic pose and scrub the archival split-wipe plate.</p>
+            </div>
+            <div id="frustum-list" class="flex flex-col gap-2"></div>
+          </div>
+
+          <div class="lg:col-span-7 rounded-xl bg-slate-950 border border-slate-800 p-4">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+              <div>
+                <span id="plate-badge" class="text-[11px] font-semibold uppercase tracking-wider text-cyan-300">6-DoF Pose Locked · FOV 52°</span>
+                <h4 id="plate-title" class="text-sm font-bold text-white">1905 Mount Prospect Reservoir &amp; Castellated Water Tower Overlook</h4>
+              </div>
+              <div class="flex items-center gap-2 text-xs">
+                <span class="text-amber-300 font-medium">Archival Plate</span>
+                <input id="wipe-slider" type="range" min="0" max="100" value="55" class="w-28 sm:w-36 cursor-pointer" aria-label="Archival Split Wipe" />
+                <span class="text-sky-300 font-medium">2026 Massing</span>
+              </div>
+            </div>
+            <div class="rounded-lg overflow-hidden border border-slate-800 bg-slate-900">
+              <canvas id="archival-wipe-canvas" width="680" height="300" class="w-full h-auto block"></canvas>
+            </div>
+            <p id="plate-caption" class="text-xs text-slate-300 mt-2.5 leading-relaxed"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 3: Prospect Heights Evening Walk & Mozart's Requiem Preview -->
+      <div id="tab-panel-walk" class="hidden p-4 sm:p-5">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+          <!-- 5-Stop Date-Night & Architectural Walk -->
+          <div class="lg:col-span-7 flex flex-col gap-3">
+            <div>
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-amber-400">From 35 Eastern Parkway · Cultural &amp; Culinary Trail</span>
+              <h3 class="serif-title text-lg font-bold text-white">Prospect Heights Time-Travel Evening Walk</h3>
+              <p class="text-xs text-slate-400 mt-0.5">Click any stop to jump the 4D scene to its signature historical moment and highlight it on the ridge.</p>
+            </div>
+            <div id="walk-stops-list" class="flex flex-col gap-2"></div>
+          </div>
+
+          <!-- Mozart Requiem K. 626 Interactive Listening & Brooklyn Choral Card -->
+          <div class="lg:col-span-5 rounded-xl bg-gradient-to-br from-slate-950 via-slate-900 to-amber-950/30 border border-amber-500/25 p-4 flex flex-col justify-between gap-4">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-amber-500/20 text-amber-300 border border-amber-400/30">Concert Preview · Feb 11, 2027</span>
+                <span class="text-[11px] text-slate-400 font-mono">D Minor · 12/8</span>
+              </div>
+              <h4 class="serif-title text-lg font-bold text-white mt-2.5">Mozart's Requiem in D Minor (K. 626) — Lacrimosa Motif</h4>
+              <p class="text-xs text-slate-300 mt-1.5 leading-relaxed">
+                From the Brooklyn Philharmonic's performances of Mozart's <em>Requiem</em> under Dennis Russell Davies at BAM down Flatbush Avenue to winter concert evenings off Eastern Parkway: listen to the ascending lament motif (bars 1–8 in D minor, where Mozart's autograph manuscript breaks off after bar 8 before Franz Xaver Süssmayr's completion).
+              </p>
+
+              <!-- 8-Measure Visual Step Bar -->
+              <div class="mt-3">
+                <div class="text-[10px] uppercase tracking-wider text-slate-400 mb-1.5 font-semibold">Autograph 8-Bar Harmonic Progression (Dm → A7 → Dm → Bb → Gm → Asus4 → A7 → Dm)</div>
+                <div id="requiem-bars" class="grid grid-cols-4 gap-1.5"></div>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-slate-800/80">
+              <button id="btn-play-requiem" type="button" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-semibold bg-amber-500 hover:bg-amber-400 text-slate-950 transition shadow">
+                <i data-lucide="play" class="w-3.5 h-3.5"></i>
+                <span id="requiem-btn-text">Play 8-Bar Lacrimosa Study</span>
+              </button>
+              <span id="requiem-status" class="text-[11px] text-slate-400">Chamber synth ready (tap to start audio)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 4: 4D Urban Metrics & Epistemic Confidence -->
+      <div id="tab-panel-metrics" class="hidden p-4 sm:p-5">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-center">
+          <div class="lg:col-span-7 bg-slate-950/80 border border-slate-800 rounded-xl p-4">
+            <div class="flex items-center justify-between mb-2">
+              <h3 id="chart-heading" class="text-sm font-bold text-white">Standing Landmarks &amp; Epistemic Grounding Across 7 Keyframes</h3>
+              <span class="text-[11px] text-slate-400">Verified Parcel States</span>
+            </div>
+            <div class="relative h-56 w-full">
+              <canvas id="metrics-chart"></canvas>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 flex flex-col gap-3">
+            <div class="rounded-xl bg-slate-950/80 border border-slate-800 p-4">
+              <h4 class="text-xs font-semibold uppercase tracking-wider text-amber-400">London Charter Epistemic Honesty</h4>
+              <p class="text-xs text-slate-300 mt-1.5 leading-relaxed">
+                Toggle the <strong>Provenance Lens</strong> in the top-right of the 3D viewport (or press <kbd class="px-1.5 py-0.5 rounded bg-slate-800 border border-slate-700 text-[10px]">P</kbd>) to shade every structure by archival certainty—separating NYC Open Data LoD2/footprinted structures (<span class="text-emerald-300">Tier 1</span>) and dual-source historical maps/photos (<span class="text-blue-300">Tier 2</span>) from typological side-wall extrusions (<span class="text-amber-300">Tier 3</span>) and unbuilt master plans (<span class="text-pink-300">Tier 4</span>).
+              </p>
+              <div id="metrics-kpi-grid" class="grid grid-cols-3 gap-2 mt-3"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    // =========================================================================
+    // 100% TOOL-VERIFIED HISTORICAL DATASETS (BROOKLYN & SOUTH BRONX PILOT)
+    // =========================================================================
+    const SITES = {
+      brooklyn: {
+        name: 'Prospect Heights, Grand Army Plaza & Eastern Parkway',
+        subtitle: 'Grand Army Plaza, Mount Prospect Ridge & Eastern Parkway (1856–2026)',
+        eras: [
+          {
+            year: 1856,
+            short: 'Reservoir Ridge',
+            title: 'Ridgewood Waterworks & Mount Prospect Reservoir',
+            summary: 'The independent City of Brooklyn builds Mount Prospect Reservoir (1856) atop the 200-ft glacial ridge (second-highest natural point in Brooklyn after Battle Hill). Sackett Street runs east before Eastern Parkway exists.',
+            standingUnitsMetric: 18
+          },
+          {
+            year: 1897,
+            short: 'Parkway & Arch',
+            title: "World's First Parkway, Soldiers' & Sailors' Arch & Beaux-Arts Museum",
+            summary: "Olmsted & Vaux's 200-ft-wide Eastern Parkway (1870–1874) and Prospect Park Plaza (1867) frame John H. Duncan's 80×80 ft Arch (1892), the 1893 Water Tower, and McKim, Mead & White's Brooklyn Museum (Oct 2, 1897) with its monumental front steps.",
+            standingUnitsMetric: 165
+          },
+          {
+            year: 1929,
+            short: 'Subway & Pre-War',
+            title: '1920 IRT Subway, Pre-War North Wall & The "Pigeon Roost" Shell',
+            summary: 'Subway trains run beneath Eastern Parkway (Oct 10, 1920); 25 Eastern Pkwy (1925), 41 Eastern Pkwy (1926), and 11-story Union Temple at 17 Eastern Pkwy (1929) rise, while Almirall\'s 1912 Central Library sits unfinished and 35 Eastern Pkwy is not yet built.',
+            standingUnitsMetric: 420
+          },
+          {
+            year: 1941,
+            short: 'Open Book 1941',
+            title: 'Reservoir Dismantled (1940) & Art Deco Central Library Opens',
+            summary: 'Mount Prospect Reservoir and its 1893 Water Tower become 7.79-acre Mount Prospect Park (1940); PWA removes Brooklyn Museum\'s front steps (1934–37); Githens & Keally\'s Art Deco "Open Book" Central Library opens Feb 1, 1941.',
+            standingUnitsMetric: 495
+          },
+          {
+            year: 1961,
+            short: '35 Eastern Pkwy',
+            title: '35 Eastern Parkway Opens (1961) & Post-War Brooklyn Shifts',
+            summary: '35 Eastern Parkway (6 stories, 70 units) is completed at the corner of Underhill Ave facing Central Library—one year after Ebbets Field is demolished (Feb 1960) to build the 1,317-unit Ebbets Field Apartments (1962).',
+            standingUnitsMetric: 1840
+          },
+          {
+            year: 1971,
+            short: 'Carnival & NYCL',
+            title: 'West Indian Day Carnival on the Parkway & Scenic Landmarking',
+            summary: 'Carlos Lezama & WIADCA bring the West Indian American Day Carnival onto Eastern Parkway (Sept 5, 1971), followed by landmark designations for Soldiers\' & Sailors\' Arch (1973) and Eastern Parkway (1978 NYC Scenic Landmark).',
+            standingUnitsMetric: 1865
+          },
+          {
+            year: 2026,
+            short: '2026 Cultural Spine',
+            title: 'Polshek Pavilion, Living Prospect Heights & Concert Season',
+            summary: 'Polshek\'s glass entrance pavilion (2004) fronts the 560,000-sq-ft Brooklyn Museum, Central Library advances its 2026 facade lighting restoration, Tom\'s Restaurant marks 90 years, and Grimm Artisanal Ales opens at 659 Vanderbilt Ave (Aug 2026).',
+            standingUnitsMetric: 1980
+          }
+        ],
+        entities: [
+          {
+            id: 'bkl_35_ep',
+            name: '35 Eastern Parkway (Home Corner @ Underhill)',
+            meta: 'Built 1961 · 6 Stories · 70 Co-op/Rental Units · North Service Road',
+            coords: 'Facing 10 Grand Army Plaza @ Underhill Ave',
+            pos: [-16, 0, -24],
+            tier: 1,
+            sources: 'NYC Open Data BUILDING (5zhs-2jue), MapPLUTO 26v3, CityRealty / StreetEasy building records',
+            states: ['Open Ridge', 'Parkway Lot', 'Pre-1961 Lot', 'REC-0040 Lot', 'Built 1961 (6F)', '6F Co-op/Rental', 'Home Anchor (2026)'],
+            narrative: 'Unlike its pre-war 1920s neighbors at 17, 25, and 41 Eastern Parkway, 35 Eastern Parkway is a post-war mid-century 6-story, 70-unit apartment building completed in 1961 directly at the corner of Underhill Avenue. Its front windows look straight across Olmsted & Vaux\'s tree-lined elm malls toward Central Library\'s gilded Art Deco Open Book portal and Mount Prospect Park.'
+          },
+          {
+            id: 'bkl_library',
+            name: 'Brooklyn Public Library — Central Library',
+            meta: '1912 Beaux-Arts Shell → Feb 1, 1941 Art Deco "Open Book" (10 Grand Army Plaza)',
+            coords: '10 Grand Army Plaza (West of Mount Prospect Park)',
+            pos: [-18, 0, 14],
+            tier: 1,
+            sources: 'BPL Central Library Historical Tour, NYC City Record (June 22, 2026 Phase 02 Lighting Restoration)',
+            states: ['Ridge Slope', 'Open Triangular Lot', '1912 "Pigeon Roost"', 'Opened Feb 1, 1941', '1959 Yacht Mast', '3rd Floor Opens', '2026 Lighting Plan'],
+            narrative: 'Begun in 1912 under Raymond F. Almirall as a domed Beaux-Arts palace, construction stalled for 23 years—earning the Brooklyn Daily Eagle\'s 1938 nickname "the most expensive pigeon roost in the world." Redesigned by Alfred Morton Githens & Francis Keally in Indiana limestone as an open book with gilded bronze detailing by Thomas Hudson Jones and C. Paul Jennewein, it opened February 1, 1941 (with Sir Thomas Lipton\'s Shamrock III yacht mast added in 1959).'
+          },
+          {
+            id: 'bkl_reservoir',
+            name: 'Mount Prospect Reservoir (1856) → Mount Prospect Park',
+            meta: 'Built 1856 · 1893 Water Tower · Dismantled 1940 into 7.79-Acre Park (200 ft Peak)',
+            coords: '40.67167°N, 73.96667°W · ~200 ft (61 m) Elevation',
+            pos: [12, 0, 18],
+            tier: 2,
+            sources: 'USGS Brooklyn Topo, NYC Parks, Brooklyn Daily Eagle (1938–1939), Bowery Boys Archival Survey',
+            states: ['1856 Reservoir', '+1893 Water Tower', 'Active Basin & Tower', '1940 Park Conversion', '7.79-Acre Park', 'Neighborhood Summit', '2026 Park Preserved'],
+            narrative: 'At roughly 200 feet above sea level—the second-highest natural elevation in Brooklyn after Green-Wood\'s Battle Hill (216 ft)—this ridge held the 1856 Mount Prospect Reservoir and an 1893 castellated water tower overlooking Grand Army Plaza. In 1940 both the basin and tower were dismantled to create 7.79-acre Mount Prospect Park between Central Library and the Brooklyn Museum.'
+          },
+          {
+            id: 'bkl_arch',
+            name: "Soldiers' & Sailors' Arch & Grand Army Plaza",
+            meta: '1867 Olmsted & Vaux Oval (14.26 Acres) · 1889–1892 Arch by John H. Duncan (80×80 ft)',
+            coords: '40.67298°N, 73.96980°W · NYC Park ID B040',
+            pos: [-52, 0, 0],
+            tier: 1,
+            sources: 'NYC Parks Monuments Registry, Wikimedia EXIF Geotag, NYC LPC (1973 Designation)',
+            states: ['Pre-Parkway Junction', '1892 Arch + 1867 Oval', '1901 Quadriga / 1926 Name', '+1932 Bailey Fountain', '+1965 JFK Memorial', '1973 NYC Landmark', 'Restored Oval & Arch'],
+            narrative: 'Designed by John H. Duncan (winner of an 1889 competition, distinct from Stanford White\'s Washington Square Arch), the 80-by-80-foot granite arch crowns Olmsted & Vaux\'s 1867 Prospect Park Plaza (renamed Grand Army Plaza in 1926). Frederick MacMonnies\'s 25-foot bronze Quadriga and 22-foot Army/Navy groups arrived 1898–1901, followed by Eugene Savage\'s Bailey Fountain (1932) and Neil Estern\'s JFK bust (1965, rededicated 2010).'
+          },
+          {
+            id: 'bkl_museum',
+            name: 'Brooklyn Museum (200 Eastern Parkway)',
+            meta: 'Opened Oct 2, 1897 · McKim, Mead & White · 1934 Steps Removed · 2004 Polshek Pavilion',
+            coords: '40.67120°N, 73.96380°W · 560,000 sq ft',
+            pos: [46, 0, 17],
+            tier: 1,
+            sources: 'Brooklyn Museum Archives, NYC LPC (1966), NRHP (1978), Polshek Partnership (2004)',
+            states: ['Open Ridge East', '1897 Beaux-Arts + Steps', 'Monumental Steps Era', '1934–37 Steps Removed', 'Mid-Century Facade', '1966 NYCL Landmark', '2004 Polshek Glass'],
+            narrative: 'McKim, Mead & White conceived a colossal four-courtyard Beaux-Arts palace (toggle "Ghost Master Plans" to see the unbuilt wings!), opening its northern wing on October 2, 1897 with Daniel Chester French pediment sculptures and a soaring exterior staircase. PWA crews removed the monumental front steps in 1934–1937, and James Stewart Polshek\'s sweeping glass entrance pavilion reshaped the forecourt in April 2004.'
+          },
+          {
+            id: 'bkl_17_ep',
+            name: '17 Eastern Parkway (Union Temple & 1 Eastern Pkwy)',
+            meta: '1929 Neo-Classical 11-Story Community House (Arnold Brunner) + 15-Story 1 Eastern Pkwy',
+            coords: 'Block 1172 · North Side of Eastern Parkway near Plaza St',
+            pos: [-34, 0, -24],
+            tier: 1,
+            sources: 'NRHP #15000232 (2015), NYC BSA Bulletin Vol. 95 No. 51',
+            states: ['Open Ridge', 'Parkway Villa Lot', 'Built 1929 (11 Stories)', '1942 Ground Sanctuary', '11F Civic Anchor', '11F Community House', '+15F 1 Eastern Pkwy'],
+            narrative: 'Completed in 1929 by architect Arnold Brunner as an 11-story Neo-Classical community house for Union Temple of Brooklyn, its adjacent lot was meant for a domed sanctuary thwarted by the 1929 Crash (the ground-floor theater became the sanctuary in 1942, and a 15-story condominium at 1 Eastern Parkway later rose on the former parking lot; merged with Congregation Beth Elohim in 2021).'
+          },
+          {
+            id: 'bkl_25_41_ep',
+            name: '25 & 41 Eastern Parkway (Pre-War Apartment Wall)',
+            meta: '25 Eastern Pkwy (1925, 6F, 30 Units) & The Copley at 41 Eastern Pkwy (1926, 67 Units)',
+            coords: 'Flanking 35 Eastern Parkway along North Service Road',
+            pos: [-4, 0, -24],
+            tier: 1,
+            sources: 'MapPLUTO 26v3, NYC DOF REC-0040 (1940s) & REC-0041 (1980s) Tax Surveys',
+            states: ['Unbuilt', 'Early Parkway Lots', 'Built 1925 & 1926 (6F)', '1940 Tax Photo Wall', 'Flanking New #35', 'Scenic Parkway Wall', 'Pre-War Co-ops/Rentals'],
+            narrative: 'Following the October 10, 1920 opening of the IRT Eastern Parkway Subway, 6-story brick-and-limestone apartment houses rapidly lined the north mall—including 25 Eastern Parkway (1925) and The Copley at 41 Eastern Parkway (1926), framing the corner lot where 35 Eastern Parkway arrived 35 years later.'
+          },
+          {
+            id: 'bkl_bbg',
+            name: 'Brooklyn Botanic Garden & Japanese Hill-and-Pond Garden',
+            meta: 'Former Ash Dump → Opened May 13, 1911 (52 Acres) · 1915 Takeo Shiota Japanese Garden',
+            coords: '40.67000°N, 73.96250°W · South of Mount Prospect & Museum',
+            pos: [35, 0, 42],
+            tier: 1,
+            sources: 'Brooklyn Botanic Garden Archives, Olmsted Brothers Plan (1910), NY Landmarks Conservancy',
+            states: ['Open / Ash Dump', '1897 39-Acre Reserve', '1911 BBG + 1915 Shiota', 'McKim Lab & Gardens', '1950 Garden Restored', '52-Acre Living Museum', '1988 Steinhardt Domes'],
+            narrative: 'Reserved by state legislation in 1897 on former ash-dump terrain and opened May 13, 1911 under an Olmsted Brothers plan, BBG unveiled landscape designer Takeo Shiota\'s 3-acre Japanese Hill-and-Pond Garden in June 1915 (funded by a $13,000 gift from Alfred Tredway White), followed by McKim, Mead & White\'s 1917 Tuscan Revival Laboratory and the 1988 Steinhardt Conservatory.'
+          },
+          {
+            id: 'bkl_parkway',
+            name: 'Eastern Parkway Malls & 1920 IRT 2/3 Subway',
+            meta: 'Built 1870–1874 (Olmsted & Vaux, 200 ft Wide) · IRT Opened Oct 10, 1920 · 1978 Scenic Landmark',
+            coords: 'Grand Army Plaza to Ralph Ave (Original Spine, 3.8 mi Total)',
+            pos: [5, 0, -3],
+            tier: 1,
+            sources: 'NYC LPC Scenic Landmark #0998 (Aug 22, 1978), NRHP #83001689, MTA Station Records',
+            states: ['Sackett Street Line', '1870–74 200-ft Parkway', '+Oct 10, 1920 Subway', 'Elm Malls & Benches', 'Post-War Auto Era', '1971 WIADCA Carnival', '2020 ADA & Bike Malls'],
+            narrative: 'Conceived by Frederick Law Olmsted & Calvert Vaux (1870–1874) as the world\'s first parkway—separating carriage pleasure traffic from commercial service lanes with twin pedestrian malls of 1,100 elms and maples. Beneath it runs the 1920 IRT subway, and every Labor Day since September 5, 1971 its broad boulevard hosts the West Indian American Day Carnival.'
+          },
+          {
+            id: 'bkl_vanderbilt',
+            name: "Prospect Heights Historic Brownstones, Tom's (1936) & Vanderbilt",
+            meta: '1880s–1890s Rowhouses (LP-2314) · Tom\'s Restaurant (1936) · 659 Vanderbilt (2016→2026)',
+            coords: '40.67447°N, 73.96329°W (782 Washington Ave & Underhill/Vanderbilt)',
+            pos: [22, 0, -34],
+            tier: 2,
+            sources: 'NYC LPC Designation Report LP-2314 (June 23, 2009), Prospect Heights Local Records (2025–2026)',
+            states: ['Farm Lots', '1880s–90s Rowhouses', 'Streetcar Shopping', "+1936 Tom's Opened", 'Mid-Century Diners', 'Neighborhood Resilience', '2009 HD & 2026 Dining'],
+            narrative: 'North of Eastern Parkway along Underhill, Vanderbilt, Sterling, and Washington Avenues stand late-19th-century Romanesque and Renaissance Revival brownstones (designated NYC Historic District LP-2314 in 2009). Anchors span Tom\'s Restaurant at 782 Washington Ave (open since 1936) to 659 Vanderbilt Ave (home to Chef Greg Baxtrom\'s Olmsted from 2016 until Aug 17, 2025, reopening in Aug 2026 as a Grimm Artisanal Ales tavern).'
+          },
+          {
+            id: 'bkl_ebbets',
+            name: 'Ebbets Field (1913–1960) → Jackie Robinson Apartments',
+            meta: 'Opened Apr 9, 1913 (Cap 31,902) · Robinson Debut Apr 15, 1947 · Demolished Feb 23, 1960',
+            coords: '1700 Bedford Ave (Southeast down the Crown Heights / Flatbush Slope)',
+            pos: [64, 0, 42],
+            tier: 2,
+            sources: 'Project Ballpark, SABR / Stadium Archives, NYC Housing Records (1962)',
+            states: ['Pigtown Lots', 'Open Blocks', '1913 Dodgers Ballpark', '1941 Pennant Era', '1960 Demo → 1962 Apts', '1,317-Unit Complex', 'Jackie Robinson Apts'],
+            narrative: 'Just southeast down the slope at 1700 Bedford Avenue stood Clarence Van Buskirk\'s intimate 1913 ballpark where Jackie Robinson broke Major League Baseball\'s color barrier on April 15, 1947. After the Dodgers\' final game there on September 24, 1957, wrecking balls struck on February 23, 1960, replacing the diamond with the 1,317-family Ebbets Field (now Jackie Robinson) Apartments in 1962.'
+          }
+        ],
+        frustums: [
+          {
+            id: 'fr_1905_reservoir',
+            year: 1905,
+            snapEraIdx: 1,
+            title: '1905 Mount Prospect Water Tower & Reservoir Looking West to Arch',
+            badge: '6-DoF Pose · Glass-Plate Postcard Prior · Tier 2',
+            camPos: [26, 26, 28],
+            lookAt: [-45, 8, 2],
+            plateStyle: 'sepia',
+            caption: 'Positioned on the embankment of the 1856 Mount Prospect Reservoir beside the 1893 Water Tower, sighting west down Olmsted & Vaux\'s young elm malls toward Duncan\'s 1892 Soldiers\' & Sailors\' Arch—35 years before the reservoir was drained in 1940.'
+          },
+          {
+            id: 'fr_1934_roost',
+            year: 1934,
+            snapEraIdx: 2,
+            title: '1934 Unfinished Beaux-Arts "Pigeon Roost" Library Shell from Plaza',
+            badge: '6-DoF Pose · Brooklyn Eagle Archival Angle · Tier 2',
+            camPos: [-42, 14, 10],
+            lookAt: [-16, 8, 15],
+            plateStyle: 'nitrate',
+            caption: 'Looking southeast across Grand Army Plaza and the newly completed 1932 Bailey Fountain toward Raymond Almirall\'s stalled 1912 Beaux-Arts wing before Githens & Keally stripped and reclad the massing into the 1941 Art Deco Open Book.'
+          },
+          {
+            id: 'fr_1941_tax',
+            year: 1941,
+            snapEraIdx: 3,
+            title: '1940–1941 REC-0040 WPA Tax Survey: North Eastern Parkway & New Library',
+            badge: '6-DoF Pose · Frontage-Normal Prior (REC-0040) · Tier 1',
+            camPos: [-16, 9, 2],
+            lookAt: [-18, 9, -24],
+            plateStyle: 'nitrate',
+            caption: 'Straight-on street-level WPA tax camera normal facing the north service road of Eastern Parkway: 17, 25, and 41 Eastern Parkway stand intact in 35mm nitrate film while the corner parcel at 35 Eastern Parkway awaits its 1961 6-story construction.'
+          }
+        ],
+        walkStops: [
+          {
+            step: 1,
+            title: 'Doorstep Departure: 35 Eastern Parkway & Underhill Mall',
+            eraIdx: 4,
+            entityId: 'bkl_35_ep',
+            detail: 'Step out of 35 Eastern Parkway (built 1961) onto the north service lane—compare its mid-century brick geometry with 1925–1929 pre-war neighbors (#25, #41, and Arnold Brunner\'s 11-story Union Temple at #17).'
+          },
+          {
+            step: 2,
+            title: 'Golden Hour at the 1941 "Open Book" & Vanished 1856 Reservoir Summit',
+            eraIdx: 3,
+            entityId: 'bkl_reservoir',
+            detail: 'Cross to Central Library\'s gilded Thomas Hudson Jones & C. Paul Jennewein bronze portal (Feb 1, 1941; 2026 lighting restoration), then climb 7.79-acre Mount Prospect Park—standing 200 ft above sea level right inside the footprint of the 1856 reservoir.'
+          },
+          {
+            step: 3,
+            title: "Takeo Shiota's 1915 Japanese Pond & McKim's Ghost Courtyard",
+            eraIdx: 1,
+            entityId: 'bkl_museum',
+            detail: 'Stroll past Takeo Shiota\'s June 1915 Japanese Hill-and-Pond Garden and into Polshek\'s 2004 Brooklyn Museum forecourt—imagining the monumental 1897 Beaux-Arts front steps removed in 1934–1937.'
+          },
+          {
+            step: 4,
+            title: "Washington & Vanderbilt Table: 1936 Tom's to 2026 Craft Tavern",
+            eraIdx: 6,
+            entityId: 'bkl_vanderbilt',
+            detail: 'Loop north through the 1880s brownstones of the Prospect Heights Historic District (LP-2314) past Tom\'s Restaurant (782 Washington Ave, open since 1936) and 659 Vanderbilt Ave (Olmsted 2016–2025, now Grimm Artisanal Ales\' Aug 2026 tavern).'
+          },
+          {
+            step: 5,
+            title: "Choral Finale: Brooklyn's Mozart Requiem Tradition (Feb 11, 2027)",
+            eraIdx: 6,
+            entityId: 'bkl_arch',
+            detail: 'Follow Flatbush Avenue\'s cultural line connecting Grand Army Plaza\'s 1892 Arch toward BAM—where the Brooklyn Philharmonic performed Mozart\'s Requiem in D Minor (K. 626)—and preview the 8 autograph bars of the Lacrimosa on the right.'
+          }
+        ]
+      },
+
+      bronx: {
+        name: 'Prototype 0: Charlotte Street & Crotona Park East (South Bronx)',
+        subtitle: 'Prototype 0 Vertical Slice: South Bronx Fires & Community Rebuilding (1940–2026)',
+        eras: [
+          {
+            year: 1940,
+            short: '1940 WPA Base',
+            title: 'Pre-War Masonry Tenements & P.S. 61 Baseline',
+            summary: 'Intact 5-to-6 story brick New-Law tenements and P.S. 61 anchor Charlotte Street & Crotona Park East in NYCMA REC-0040 (Series II) tax photos, two years after 1938 HOLC Grade-D redlining.',
+            standingUnitsMetric: 920
+          },
+          {
+            year: 1968,
+            short: '1968 Peak Fabric',
+            title: 'Post-Cross-Bronx Peak Density & Early Fiscal Strain',
+            summary: 'Tenement blocks operate at peak occupancy following urban-renewal displacement; the RAND NYC Fire Project (1968–1975) begins modeling FDNY response times.',
+            standingUnitsMetric: 910
+          },
+          {
+            year: 1975,
+            short: '1975 FDNY Cuts',
+            title: 'Fire Escalation & Closure of 12 South Bronx Fire Companies',
+            summary: 'Between 1974 and 1976, 12 South Bronx FDNY fire companies are closed or relocated; EPA DOCUMERICA photographers (1972–1977) record severe structural fires and gutted masonry shells.',
+            standingUnitsMetric: 490
+          },
+          {
+            year: 1977,
+            short: 'Oct 5, 1977',
+            title: "President Jimmy Carter's Unannounced Charlotte Street Walk",
+            summary: 'On October 5, 1977, President Jimmy Carter and Mayor Abe Beame walk Charlotte Street amid roofless brick shells and cleared rubble lots (captured in NARA public-domain photographs).',
+            standingUnitsMetric: 195
+          },
+          {
+            year: 1980,
+            short: '1980 Resistance',
+            title: 'Broken Promises Stencils, Rubble Clearance & Grassroots Organizing',
+            summary: 'In late July–August 1980, John Fekner & Don Leicht stencil "Broken Promises / Falsas Promesas" on remaining shells as the People\'s Convention and Mid-Bronx Desperadoes rally to reclaim Charlotte Street.',
+            standingUnitsMetric: 65
+          },
+          {
+            year: 1986,
+            short: 'Charlotte Gardens',
+            title: 'Mid-Bronx Desperadoes Build 90 Raised-Ranch Homes (1983–1986)',
+            summary: 'MBD and SBDO construct Charlotte Gardens: 90 prefabricated 24-ft single-family raised-ranch homes on 6,000-sq-ft lots across ~15 acres (first 10 finished March 1984), captured in REC-0041 1980s tax photos.',
+            standingUnitsMetric: 90
+          },
+          {
+            year: 2026,
+            short: '2026 Anchor',
+            title: 'Enduring Single-Family Enclave & Crotona Park East Infill',
+            summary: 'Forty years later, all 90 Charlotte Gardens ranch homes stand preserved beside Crotona Park East alongside surrounding multifamily renewal blocks in NYC Open Data BUILDING (5zhs-2jue) and MapPLUTO 26v3.',
+            standingUnitsMetric: 340
+          }
+        ],
+        entities: [
+          {
+            id: 'bx_charlotte_core',
+            name: 'Charlotte Street Core Tenements → Charlotte Gardens',
+            meta: '1920s 5–6F Masonry Tenements → 1977 Rubble → 1984–86 90 Raised-Ranch Homes',
+            coords: '40.83°N, 73.89°W · ~15-Acre Rebuilt Super-Corridor',
+            pos: [0, 0, 0],
+            tier: 1,
+            sources: 'NARA Carter Library (Oct 5, 1977), HUD Report HUD-3954, REC-0040 & REC-0041, BUILDING 5zhs-2jue',
+            states: ['Intact 6F Brick', 'Peak Occupancy', 'Damaged / Gutted', 'Oct 1977 Shells', 'Cleared Rubble Lot', '90 Ranch Homes', 'Preserved Enclave'],
+            narrative: 'Charlotte Street exhibits every urban state transition in Prototype 0 on the exact same soil: dense 5–6 story pre-war brick tenements (1940–1968), escalating fire damage during the 1974–1976 FDNY closures, President Jimmy Carter\'s October 5, 1977 walk, complete clearance by 1980, and Mid-Bronx Desperadoes\' 90 prefabricated 3-bedroom raised-ranch homes (first 10 completed March 1984).'
+          },
+          {
+            id: 'bx_ps61_corner',
+            name: 'P.S. 61 & Crotona Park East Institutional Edge',
+            meta: 'Pre-War Public School & Park Perimeter Anchors',
+            coords: 'Charlotte Street & Crotona Park East Intersection',
+            pos: [-30, 0, -18],
+            tier: 2,
+            sources: 'NYC Parks New Deal Press Releases (1934–1941), NYC Open Data Footprints',
+            states: ['1940 Civic Anchor', 'Active School/Park', 'Perimeter Standing', 'Surviving Masonry', '1980 Anchor Shell', 'Restored Edge', '2026 Civic Perimeter'],
+            narrative: 'While residential tenements along interior Charlotte Street blocks suffered near-total loss between 1970 and 1980, civic masonry anchors at the Crotona Park East edge—including historic P.S. 61—provide critical surviving geometric tie-points for cross-era photogrammetric bundle adjustment (testing Hypothesis H3).'
+          },
+          {
+            id: 'bx_fekner_wall',
+            name: 'Seabury Place / People\'s Convention Block',
+            meta: 'Aug 1980 "Broken Promises" Site & Grassroots Cleanup → Multifamily Rebuilding',
+            coords: 'Charlotte St / Seabury Pl / Boston Rd Sector',
+            pos: [28, 0, -14],
+            tier: 2,
+            sources: 'John Fekner Archive (July–Aug 1980), MCNY Activist NY, MapPLUTO 26v3',
+            states: ['5F Brick Row', 'Dense Tenements', 'Partial Burnout', 'Roofless Brick Shell', 'Aug 1980 Stencils', 'Site Re-Platted', 'Rebuilt Multifamily'],
+            narrative: 'Site of artist John Fekner and Don Leicht\'s late July–early August 1980 "Broken Promises / Falsas Promesas" stencils and the 1980 People\'s Convention tent gathering, highlighting why persistent building_uid lineage edges (split_from / merged_into / demolished_to_lot) are required when post-1982 parcel mergers erase pre-fire BBLs.'
+          },
+          {
+            id: 'bx_crotona_park',
+            name: 'Crotona Park East Green Spine',
+            meta: '1934–1941 WPA Park Road & Playground Restorations → Modern Park Edge',
+            coords: 'Crotona Park East & Wilkins Ave / E 173rd St Edge',
+            pos: [-20, 0, 26],
+            tier: 1,
+            sources: 'NYC Parks Press Releases (1934, 1938, 1941), maps.nyc.gov 1924/1951/1996/2024 CC BY 4.0 Orthos',
+            states: ['1938–41 WPA Park', ' mature Canopy', '1974 Ortho Baseline', 'Park Edge Intact', 'Community Refuge', 'Charlotte Gdns View', '2026 Restored Canopy'],
+            narrative: 'Documented across unwatermarked CC BY 4.0 NYC orthophotos (1924, 1951, 1996, 2024), Crotona Park East\'s stone walls and road alignments remain stable across 100 years, serving as ground-control anchors (EPSG:2263+6360 → EPSG:4978) for historical aerial stereo DSM extraction.'
+          }
+        ],
+        frustums: [
+          {
+            id: 'fr_1977_carter',
+            year: 1977,
+            snapEraIdx: 3,
+            title: 'Oct 5, 1977 NARA Presidential Walk Vantage on Charlotte Street',
+            badge: '6-DoF Pose · NARA Federal Public Domain · Tier 1',
+            camPos: [-18, 9, 28],
+            lookAt: [4, 4, -6],
+            plateStyle: 'kodachrome',
+            caption: 'Street-level 35mm federal press perspective along Charlotte Street during President Jimmy Carter and Mayor Abe Beame\'s unannounced October 5, 1977 inspection—contrasting brick tenement shells and rubble clearings against the 1984–1986 Charlotte Gardens single-family homes on the right.'
+          },
+          {
+            id: 'fr_1986_laserdisc',
+            year: 1986,
+            snapEraIdx: 5,
+            title: '1986 REC-0041 DOF LaserDisc Survey: Newly Built Charlotte Gardens',
+            badge: '6-DoF Pose · Frontage-Normal LaserDisc Frame · Tier 2',
+            camPos: [22, 8, 25],
+            lookAt: [0, 3, 0],
+            plateStyle: 'laserdisc',
+            caption: 'Mid-1980s NYC Department of Finance LaserDisc parcel survey viewpoint capturing Mid-Bronx Desperadoes\' newly completed 24-ft raised-ranch homes with pitched roofs and front yards on consolidated 6,000-sq-ft lots.'
+          }
+        ],
+        walkStops: [
+          {
+            step: 1,
+            title: '1940 WPA Nitrate Baseline (REC-0040 Series II)',
+            eraIdx: 0,
+            entityId: 'bx_charlotte_core',
+            detail: 'Inspect intact 6-story New-Law brick tenements and P.S. 61 along Charlotte Street before post-war highway displacement and redlining disinvestment.'
+          },
+          {
+            step: 2,
+            title: '1975–1977 Crisis & NARA Presidential Walk Anchor',
+            eraIdx: 3,
+            entityId: 'bx_charlotte_core',
+            detail: 'Observe the structural transition following the 1974–1976 closure of 12 South Bronx FDNY companies and President Carter\'s October 5, 1977 Charlotte Street walk.'
+          },
+          {
+            step: 3,
+            title: '1980 Grassroots Reclamation & 1984–1986 Charlotte Gardens',
+            eraIdx: 5,
+            entityId: 'bx_fekner_wall',
+            detail: 'Trace how Mid-Bronx Desperadoes and community organizers turned cleared lots into 90 owner-occupied raised-ranch homes (first 10 finished March 1984).'
+          }
+        ]
+      }
+    };
+
+    // Mozart Requiem K. 626 — Lacrimosa (Autograph 8-Bar D-Minor Harmonic Study)
+    const LACRIMOSA_BARS = [
+      { bar: 1, label: 'Bar 1 · Dm', notes: ['D3', 'F3', 'A3', 'D4'], soprano: 'A4', lyric: 'pp Strings sigh' },
+      { bar: 2, label: 'Bar 2 · A7/D', notes: ['D3', 'G3', 'A3', 'C#4'], soprano: 'Bb4', lyric: 'Ascending 6th' },
+      { bar: 3, label: 'Bar 3 · Dm', notes: ['D3', 'F3', 'A3', 'D4'], soprano: 'A4', lyric: 'La-cri-mo-sa' },
+      { bar: 4, label: 'Bar 4 · A7', notes: ['A2', 'E3', 'A3', 'C#4'], soprano: 'G4', lyric: 'di-es il-la' },
+      { bar: 5, label: 'Bar 5 · Bb → Gm', notes: ['Bb2', 'F3', 'Bb3', 'D4'], soprano: 'F4', lyric: 'Qua re-sur-get' },
+      { bar: 6, label: 'Bar 6 · Edim/G', notes: ['G2', 'E3', 'Bb3', 'D4'], soprano: 'Bb4', lyric: 'ex fa-vil-la' },
+      { bar: 7, label: 'Bar 7 · Dm/A → A7', notes: ['A2', 'F3', 'A3', 'D4'], soprano: 'A4', lyric: 'Ju-di-can-dus' },
+      { bar: 8, label: 'Bar 8 · A → Dm*', notes: ['D3', 'F3', 'A3', 'D4'], soprano: 'D5', lyric: '*Mozart MS ends' }
+    ];
+
+    // =========================================================================
+    // APPLICATION STATE
+    // =========================================================================
+    const appState = {
+      activeSite: 'brooklyn',
+      eraIndex: 4, // Opens on 1961 (35 Eastern Parkway built!)
+      isPlayingTimeline: false,
+      timelineTimer: null,
+      viewLens: 'archival', // 'archival' | 'provenance'
+      showGhostPlans: true,
+      showSubway: true,
+      showLabels: true,
+      selectedEntityId: 'bkl_35_ep',
+      activeFrustumId: 'fr_1905_reservoir',
+      wipePercent: 55,
+      activeTab: 'dossier',
+      isPlayingAudio: false,
+      currentBarIdx: -1
+    };
+
+    // =========================================================================
+    // THREE.JS 3D SCENE & PROCEDURAL MULTI-ERA RECONSTRUCTION ENGINE
+    // =========================================================================
+    let scene, camera, renderer, raycaster, mouseVec;
+    let worldGroup, subwayGroup, frustumGroup;
+    let clickableMeshes = [];
+    let labelAnchors = [];
+    let subwayCars = [];
+    let reservoirWaterMesh = null;
+    let fountainJetMesh = null;
+
+    // Smooth camera orbit controller state
+    const orbit = {
+      theta: -0.35,
+      phi: 0.92,
+      radius: 96,
+      target: new THREE.Vector3(-6, 4, 2),
+      desiredTheta: -0.35,
+      desiredPhi: 0.92,
+      desiredRadius: 96,
+      desiredTarget: new THREE.Vector3(-6, 4, 2),
+      isDragging: false,
+      isPanning: false,
+      downX: 0,
+      downY: 0,
+      movedPx: 0
+    };
+
+    const TIER_COLORS = {
+      1: 0x10b981, // Emerald
+      2: 0x3b82f6, // Steel Blue
+      3: 0xf59e0b, // Amber
+      4: 0xec4899  // Magenta-Rose
+    };
+
+    function getMat(hexColor, tier, opts = {}) {
+      if (appState.viewLens === 'provenance') {
+        const tColor = TIER_COLORS[tier] || 0x3b82f6;
+        return new THREE.MeshStandardMaterial({
+          color: tColor,
+          roughness: 0.45,
+          metalness: 0.15,
+          transparent: tier === 4 || Boolean(opts.ghost),
+          opacity: tier === 4 || opts.ghost ? 0.35 : 0.94,
+          wireframe: tier === 4 && Boolean(opts.wire)
+        });
+      }
+      return new THREE.MeshStandardMaterial({
+        color: hexColor,
+        roughness: opts.roughness !== undefined ? opts.roughness : 0.72,
+        metalness: opts.metalness !== undefined ? opts.metalness : 0.08,
+        transparent: Boolean(opts.transparent || opts.ghost),
+        opacity: opts.opacity !== undefined ? opts.opacity : 1.0,
+        emissive: opts.emissive || 0x000000,
+        emissiveIntensity: opts.emissiveIntensity || 0
+      });
+    }
+
+    function tagEntity(obj, entityId) {
+      obj.traverse((child) => {
+        if (child.isMesh) {
+          child.userData.entityId = entityId;
+          clickableMeshes.push(child);
+        }
+      });
+    }
+
+    function addSelectionOutline(group, w, h, d, yCenter) {
+      const geo = new THREE.EdgesGeometry(new THREE.BoxGeometry(w + 0.5, h + 0.5, d + 0.5));
+      const mat = new THREE.LineBasicMaterial({ color: 0xfbbf24 });
+      const wire = new THREE.LineSegments(geo, mat);
+      wire.position.y = yCenter;
+      group.add(wire);
+    }
+
+    function initThree() {
+      const container = document.getElementById('viewport-container');
+      const canvas = document.getElementById('three-canvas');
+      scene = new THREE.Scene();
+      scene.fog = new THREE.FogExp2(0x0b101d, 0.0042);
+
+      camera = new THREE.PerspectiveCamera(45, container.clientWidth / container.clientHeight, 0.5, 600);
+      renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' });
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      renderer.setSize(container.clientWidth, container.clientHeight);
+      renderer.shadowMap.enabled = true;
+
+      // Warm Golden-Hour / Twilight Architectural Lighting
+      const hemi = new THREE.HemisphereLight(0xdbeafe, 0x1e293b, 0.78);
+      scene.add(hemi);
+
+      const sun = new THREE.DirectionalLight(0xfef3c7, 1.15);
+      sun.position.set(-55, 85, 45);
+      sun.castShadow = true;
+      sun.shadow.mapSize.width = 1024;
+      sun.shadow.mapSize.height = 1024;
+      scene.add(sun);
+
+      const rim = new THREE.DirectionalLight(0x38bdf8, 0.35);
+      rim.position.set(60, 40, -50);
+      scene.add(rim);
+
+      worldGroup = new THREE.Group();
+      subwayGroup = new THREE.Group();
+      frustumGroup = new THREE.Group();
+      scene.add(worldGroup);
+      scene.add(subwayGroup);
+      scene.add(frustumGroup);
+
+      raycaster = new THREE.Raycaster();
+      mouseVec = new THREE.Vector2();
+
+      // Pointer Orbit / Pan / Zoom & Click Picking
+      canvas.addEventListener('pointerdown', (e) => {
+        orbit.isDragging = true;
+        orbit.isPanning = e.button === 2 || e.shiftKey;
+        orbit.downX = e.clientX;
+        orbit.downY = e.clientY;
+        orbit.movedPx = 0;
+        canvas.setPointerCapture(e.pointerId);
+      });
+
+      canvas.addEventListener('pointermove', (e) => {
+        if (!orbit.isDragging) return;
+        const dx = e.clientX - orbit.downX;
+        const dy = e.clientY - orbit.downY;
+        orbit.movedPx += Math.abs(dx) + Math.abs(dy);
+        orbit.downX = e.clientX;
+        orbit.downY = e.clientY;
+
+        if (orbit.isPanning) {
+          const panScale = orbit.desiredRadius * 0.0015;
+          orbit.desiredTarget.x -= dx * panScale * Math.cos(orbit.desiredTheta);
+          orbit.desiredTarget.z += dx * panScale * Math.sin(orbit.desiredTheta);
+          orbit.desiredTarget.z -= dy * panScale;
+        } else {
+          orbit.desiredTheta -= dx * 0.0065;
+          orbit.desiredPhi = Math.max(0.22, Math.min(1.42, orbit.desiredPhi - dy * 0.0055));
+        }
+      });
+
+      canvas.addEventListener('pointerup', (e) => {
+        if (!orbit.isDragging) return;
+        orbit.isDragging = false;
+        if (orbit.movedPx < 6) {
+          handleCanvasClick(e);
+        }
+      });
+
+      canvas.addEventListener('contextmenu', (e) => e.preventDefault());
+
+      canvas.addEventListener('wheel', (e) => {
+        e.preventDefault();
+        orbit.desiredRadius = Math.max(26, Math.min(185, orbit.desiredRadius + e.deltaY * 0.07));
+      }, { passive: false });
+
+      window.addEventListener('resize', handleResize);
+      rebuildScene();
+      animateLoop();
+    }
+
+    function handleResize() {
+      const container = document.getElementById('viewport-container');
+      if (!container || !renderer || !camera) return;
+      camera.aspect = container.clientWidth / container.clientHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(container.clientWidth, container.clientHeight);
+      drawArchivalWipeCanvas();
+    }
+
+    function handleCanvasClick(e) {
+      const rect = renderer.domElement.getBoundingClientRect();
+      mouseVec.x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
+      mouseVec.y = -((e.clientY - rect.top) / rect.height) * 2 + 1;
+      raycaster.setFromCamera(mouseVec, camera);
+
+      const hits = raycaster.intersectObjects(clickableMeshes, false);
+      if (hits.length > 0) {
+        const hitData = hits[0].object.userData;
+        if (hitData.frustumId) {
+          activateFrustum(hitData.frustumId, true);
+          return;
+        }
+        if (hitData.entityId) {
+          selectEntity(hitData.entityId, false);
+        }
+      }
+    }
+
+    function clearGroup(grp) {
+      while (grp.children.length > 0) {
+        const obj = grp.children.pop();
+        obj.traverse((c) => {
+          if (c.geometry) c.geometry.dispose();
+          if (c.material) {
+            if (Array.isArray(c.material)) c.material.forEach((m) => m.dispose());
+            else c.material.dispose();
+          }
+        });
+      }
+    }
+
+    function addTree(parent, x, y, z, scale = 1.0, blossom = false) {
+      const trunk = new THREE.Mesh(
+        new THREE.CylinderGeometry(0.18 * scale, 0.25 * scale, 1.8 * scale, 6),
+        new THREE.MeshStandardMaterial({ color: 0x4b3621, roughness: 0.9 })
+      );
+      trunk.position.set(x, y + 0.9 * scale, z);
+      parent.add(trunk);
+
+      const crownColor = appState.viewLens === 'provenance'
+        ? TIER_COLORS[2]
+        : (blossom ? 0xf472b6 : 0x2f6f4e);
+      const crown = new THREE.Mesh(
+        new THREE.DodecahedronGeometry(1.35 * scale, 0),
+        new THREE.MeshStandardMaterial({ color: crownColor, roughness: 0.8 })
+      );
+      crown.position.set(x, y + 2.3 * scale, z);
+      parent.add(crown);
+    }
+
+    function addApartmentBlock(parent, opts) {
+      const { x, z, w, d, stories, color, tier, isHome, roofTrim } = opts;
+      const h = stories * 1.45;
+      const g = new THREE.Group();
+      g.position.set(x, 0, z);
+
+      const body = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), getMat(color, tier));
+      body.position.y = h / 2;
+      body.castShadow = true;
+      body.receiveShadow = true;
+      g.add(body);
+
+      if (roofTrim) {
+        const cornice = new THREE.Mesh(
+          new THREE.BoxGeometry(w + 0.45, 0.45, d + 0.45),
+          getMat(0xd6d3d1, tier)
+        );
+        cornice.position.y = h + 0.2;
+        g.add(cornice);
+      }
+
+      // Warm lit window grid in Architectural mode
+      if (appState.viewLens === 'archival') {
+        const winMat = new THREE.MeshStandardMaterial({
+          color: isHome ? 0xfde68a : 0xfef08a,
+          emissive: isHome ? 0xf59e0b : 0xca8a04,
+          emissiveIntensity: isHome ? 0.85 : 0.35
+        });
+        const cols = Math.max(2, Math.floor(w / 2.2));
+        for (let s = 0; s < stories; s++) {
+          for (let c = 0; c < cols; c++) {
+            if (!isHome && (s + c) % 3 === 0) continue;
+            const wx = -w / 2 + 1.2 + c * ((w - 2.4) / Math.max(1, cols - 1));
+            const wy = 1.0 + s * 1.4;
+            const win = new THREE.Mesh(new THREE.BoxGeometry(0.65, 0.72, d + 0.12), winMat);
+            win.position.set(wx, wy, 0);
+            g.add(win);
+          }
+        }
+      }
+
+      if (isHome) {
+        // Golden beacon ring over 35 Eastern Parkway (#3D floor highlight)
+        const beacon = new THREE.Mesh(
+          new THREE.OctahedronGeometry(0.95, 0),
+          new THREE.MeshStandardMaterial({ color: 0xfbbf24, emissive: 0xf59e0b, emissiveIntensity: 0.9 })
+        );
+        beacon.position.y = h + 2.1;
+        g.add(beacon);
+      }
+
+      parent.add(g);
+      return { group: g, height: h };
+    }
+
+    function rebuildScene() {
+      clearGroup(worldGroup);
+      clearGroup(subwayGroup);
+      clearGroup(frustumGroup);
+      clickableMeshes = [];
+      labelAnchors = [];
+      subwayCars = [];
+      reservoirWaterMesh = null;
+      fountainJetMesh = null;
+
+      if (appState.activeSite === 'brooklyn') {
+        buildBrooklynScene();
+      } else {
+        buildBronxScene();
+      }
+      buildFrustumPyramids();
+      renderDOMLabels();
+    }
+
+    // -------------------------------------------------------------------------
+    // SITE A: PROSPECT HEIGHTS, GRAND ARMY PLAZA & EASTERN PARKWAY (1856–2026)
+    // -------------------------------------------------------------------------
+    function buildBrooklynScene() {
+      const year = SITES.brooklyn.eras[appState.eraIndex].year;
+
+      // Ground plane + subtle Prospect Ridge glacial elevation mound on south-central superblock
+      const ground = new THREE.Mesh(
+        new THREE.BoxGeometry(195, 2, 135),
+        new THREE.MeshStandardMaterial({ color: 0x131c2b, roughness: 0.95 })
+      );
+      ground.position.y = -1;
+      ground.receiveShadow = true;
+      worldGroup.add(ground);
+
+      // Subtle grid lines
+      const grid = new THREE.GridHelper(190, 38, 0x1e293b, 0x162032);
+      grid.position.y = 0.02;
+      worldGroup.add(grid);
+
+      // 1. EASTERN PARKWAY BOULEVARD (1870–1874 Olmsted & Vaux 200-ft spine) vs 1856 Sackett St
+      const pkwyGroup = new THREE.Group();
+      if (year === 1856) {
+        const sackett = new THREE.Mesh(
+          new THREE.BoxGeometry(155, 0.12, 4.5),
+          getMat(0x6b5344, 2)
+        );
+        sackett.position.set(10, 0.06, -4);
+        pkwyGroup.add(sackett);
+      } else {
+        // 200-ft multi-lane boulevard + twin pedestrian malls
+        const roadBase = new THREE.Mesh(
+          new THREE.BoxGeometry(142, 0.14, 18),
+          getMat(0x273244, 1)
+        );
+        roadBase.position.set(18, 0.07, -4);
+        pkwyGroup.add(roadBase);
+
+        // Twin grassy elm-lined pedestrian malls
+        [-5.4, 5.4].forEach((mz) => {
+          const mall = new THREE.Mesh(
+            new THREE.BoxGeometry(136, 0.24, 2.4),
+            getMat(year === 1971 ? 0xd97706 : 0x1e4d3b, 1)
+          );
+          mall.position.set(18, 0.14, -4 + mz);
+          pkwyGroup.add(mall);
+
+          for (let tx = -36; tx <= 78; tx += 9) {
+            addTree(pkwyGroup, tx, 0.15, -4 + mz, year >= 1929 ? 0.95 : 0.65, year === 1971 && tx % 18 === 0);
+          }
+        });
+
+        // Flatbush Ave diagonal slice along west side of Library / Reservoir
+        const flatbush = new THREE.Mesh(
+          new THREE.BoxGeometry(10, 0.13, 88),
+          getMat(0x232d3f, 1)
+        );
+        flatbush.rotation.y = -0.46;
+        flatbush.position.set(-34, 0.06, 22);
+        pkwyGroup.add(flatbush);
+      }
+      tagEntity(pkwyGroup, 'bkl_parkway');
+      worldGroup.add(pkwyGroup);
+      labelAnchors.push({ id: 'bkl_parkway', label: year === 1856 ? 'Sackett St (1856)' : 'Eastern Pkwy (1870)', pos: new THREE.Vector3(6, 4.5, -4), highlight: false });
+
+      // 1B. 1920 IRT EASTERN PARKWAY SUBWAY (Cutaway glowing tube + moving train pulses)
+      if (year >= 1929 && appState.showSubway) {
+        const tunnelMat = new THREE.MeshStandardMaterial({
+          color: 0x0ea5e9,
+          transparent: true,
+          opacity: 0.24,
+          emissive: 0x0284c7,
+          emissiveIntensity: 0.35
+        });
+        const tunnel = new THREE.Mesh(new THREE.BoxGeometry(145, 1.3, 4.2), tunnelMat);
+        tunnel.position.set(14, -1.35, -4);
+        subwayGroup.add(tunnel);
+
+        // Two station platforms: Grand Army Plaza (-44) & Brooklyn Museum (+44)
+        [-44, 44].forEach((sx) => {
+          const st = new THREE.Mesh(
+            new THREE.BoxGeometry(11, 1.6, 6.4),
+            new THREE.MeshStandardMaterial({ color: 0x38bdf8, transparent: true, opacity: 0.42 })
+          );
+          st.position.set(sx, -1.1, -4);
+          subwayGroup.add(st);
+        });
+
+        for (let i = 0; i < 2; i++) {
+          const car = new THREE.Mesh(
+            new THREE.BoxGeometry(7.5, 0.85, 1.4),
+            new THREE.MeshStandardMaterial({ color: 0xfef08a, emissive: 0xf59e0b, emissiveIntensity: 0.95 })
+          );
+          car.position.set(-40 + i * 55, -1.2, i === 0 ? -3.1 : -4.9);
+          car.userData.dir = i === 0 ? 1 : -1;
+          subwayGroup.add(car);
+          subwayCars.push(car);
+        }
+      }
+
+      // 2. GRAND ARMY PLAZA & SOLDIERS' AND SAILORS' ARCH (1867 Oval, 1892 Arch, 1932 Fountain, 1965 JFK)
+      const archGroup = new THREE.Group();
+      archGroup.position.set(-52, 0, 0);
+      if (year >= 1897) {
+        // 14.26-acre Elliptical Plaza green
+        const ovalOuter = new THREE.Mesh(
+          new THREE.CylinderGeometry(20, 20, 0.25, 36),
+          getMat(0x263244, 1)
+        );
+        ovalOuter.scale.set(0.85, 1, 1.28);
+        ovalOuter.position.y = 0.12;
+        archGroup.add(ovalOuter);
+
+        const ovalLawn = new THREE.Mesh(
+          new THREE.CylinderGeometry(14.5, 14.5, 0.35, 32),
+          getMat(0x1f513b, 1)
+        );
+        ovalLawn.scale.set(0.82, 1, 1.25);
+        ovalLawn.position.y = 0.22;
+        archGroup.add(ovalLawn);
+
+        // John H. Duncan's 1892 Soldiers' & Sailors' Memorial Arch (80x80 ft scaled)
+        const stoneHex = 0xd6d0c4;
+        const leftPier = new THREE.Mesh(new THREE.BoxGeometry(4.2, 11.5, 5.2), getMat(stoneHex, 1));
+        leftPier.position.set(-4.1, 5.75, 3);
+        leftPier.castShadow = true;
+        archGroup.add(leftPier);
+
+        const rightPier = new THREE.Mesh(new THREE.BoxGeometry(4.2, 11.5, 5.2), getMat(stoneHex, 1));
+        rightPier.position.set(4.1, 5.75, 3);
+        rightPier.castShadow = true;
+        archGroup.add(rightPier);
+
+        const lintel = new THREE.Mesh(new THREE.BoxGeometry(12.8, 4.2, 5.4), getMat(stoneHex, 1));
+        lintel.position.set(0, 13.4, 3);
+        lintel.castShadow = true;
+        archGroup.add(lintel);
+
+        // Frederick MacMonnies's Bronze Quadriga (1898–1901)
+        const quadriga = new THREE.Mesh(
+          new THREE.ConeGeometry(2.1, 3.4, 6),
+          getMat(0xb45309, 1, { metalness: 0.55, roughness: 0.35 })
+        );
+        quadriga.position.set(0, 17.1, 3);
+        archGroup.add(quadriga);
+
+        // 1932 Bailey Fountain
+        if (year >= 1941) {
+          const basin = new THREE.Mesh(
+            new THREE.CylinderGeometry(3.6, 3.8, 0.7, 20),
+            getMat(0x0284c7, 1, { roughness: 0.2 })
+          );
+          basin.position.set(0, 0.6, -6.5);
+          archGroup.add(basin);
+
+          fountainJetMesh = new THREE.Mesh(
+            new THREE.ConeGeometry(1.1, 2.8, 12),
+            new THREE.MeshStandardMaterial({ color: 0xe0f2fe, transparent: true, opacity: 0.65 })
+          );
+          fountainJetMesh.position.set(0, 2.1, -6.5);
+          archGroup.add(fountainJetMesh);
+        }
+
+        // 1965 Neil Estern JFK Memorial Plinth
+        if (year >= 1961) {
+          const jfk = new THREE.Mesh(new THREE.BoxGeometry(1.1, 2.1, 1.1), getMat(0x94a3b8, 1));
+          jfk.position.set(0, 1.2, -12.5);
+          archGroup.add(jfk);
+        }
+      } else {
+        const junction = new THREE.Mesh(new THREE.CylinderGeometry(7, 7, 0.18, 18), getMat(0x574335, 2));
+        junction.position.y = 0.1;
+        archGroup.add(junction);
+      }
+      if (appState.selectedEntityId === 'bkl_arch') addSelectionOutline(archGroup, 16, 18, 22, 9);
+      tagEntity(archGroup, 'bkl_arch');
+      worldGroup.add(archGroup);
+      labelAnchors.push({
+        id: 'bkl_arch',
+        label: year >= 1897 ? "Soldiers' & Sailors' Arch (1892)" : 'Tollgate Junction (1856)',
+        pos: new THREE.Vector3(-52, year >= 1897 ? 19.5 : 3.5, 3),
+        highlight: false
+      });
+
+      // 3. CENTRAL LIBRARY — 10 GRAND ARMY PLAZA (1912 Beaux-Arts Ruin -> Feb 1, 1941 Art Deco "Open Book")
+      const libGroup = new THREE.Group();
+      libGroup.position.set(-18, 0, 15);
+      if (year === 1929) {
+        // 1912–1935 Unfinished Raymond Almirall Beaux-Arts Wing ("Most expensive pigeon roost in the world")
+        const shellWall = new THREE.Mesh(new THREE.BoxGeometry(11, 7.2, 13), getMat(0x9ca3af, 2));
+        shellWall.position.set(-4, 3.6, 3);
+        libGroup.add(shellWall);
+
+        const openScaffolding = new THREE.Mesh(
+          new THREE.BoxGeometry(11.4, 8.6, 13.4),
+          new THREE.MeshStandardMaterial({ color: 0xf59e0b, wireframe: true })
+        );
+        openScaffolding.position.set(-4, 4.3, 3);
+        libGroup.add(openScaffolding);
+      } else if (year >= 1941) {
+        // Githens & Keally 1941 Art Deco "Open Book" Limestone Wings + Gilded Bronze Screen
+        const spine = new THREE.Mesh(
+          new THREE.CylinderGeometry(4.4, 4.6, 10.5, 16, 1, false, Math.PI * 0.75, Math.PI * 0.55),
+          getMat(0xe7e5e4, 1)
+        );
+        spine.position.set(-3, 5.25, -2);
+        libGroup.add(spine);
+
+        // Gilded 50-ft Bronze Entry Screen (Thomas Hudson Jones & C. Paul Jennewein)
+        const bronzePortal = new THREE.Mesh(
+          new THREE.BoxGeometry(4.6, 7.8, 1.4),
+          getMat(year === 2026 ? 0xfbbf24 : 0xd97706, 1, {
+            metalness: 0.65,
+            roughness: 0.25,
+            emissive: year === 2026 ? 0xb45309 : 0x78350f,
+            emissiveIntensity: year === 2026 ? 0.55 : 0.25
+          })
+        );
+        bronzePortal.rotation.y = 0.52;
+        bronzePortal.position.set(-5.2, 3.9, -2.5);
+        libGroup.add(bronzePortal);
+
+        // Eastern Parkway Wing ("Right Page")
+        const eastWing = new THREE.Mesh(new THREE.BoxGeometry(15.5, 9.2, 6.2), getMat(0xe2e0dc, 1));
+        eastWing.position.set(4.5, 4.6, -2.8);
+        eastWing.castShadow = true;
+        libGroup.add(eastWing);
+
+        // Flatbush Ave Wing ("Left Page")
+        const westWing = new THREE.Mesh(new THREE.BoxGeometry(6.2, 9.2, 15.5), getMat(0xe2e0dc, 1));
+        westWing.rotation.y = -0.38;
+        westWing.position.set(-7.5, 4.6, 5.2);
+        westWing.castShadow = true;
+        libGroup.add(westWing);
+
+        // 1959 Shamrock III Yacht Mast Flagpole
+        if (year >= 1961) {
+          const mast = new THREE.Mesh(
+            new THREE.CylinderGeometry(0.1, 0.16, 13.5, 8),
+            getMat(0xf8fafc, 1)
+          );
+          mast.position.set(-8.5, 6.75, -5.8);
+          libGroup.add(mast);
+        }
+      }
+      if (appState.selectedEntityId === 'bkl_library') addSelectionOutline(libGroup, 24, 11, 20, 5.5);
+      tagEntity(libGroup, 'bkl_library');
+      worldGroup.add(libGroup);
+      if (year >= 1929) {
+        labelAnchors.push({
+          id: 'bkl_library',
+          label: year === 1929 ? '1912 Library Shell ("Pigeon Roost")' : 'Central Library (Feb 1941)',
+          pos: new THREE.Vector3(-18, 12.2, 13),
+          highlight: false
+        });
+      }
+
+      // 4. MOUNT PROSPECT RESERVOIR (1856–1940) & 1893 WATER TOWER -> MOUNT PROSPECT PARK (1940–2026)
+      const resGroup = new THREE.Group();
+      resGroup.position.set(12, 0, 18);
+      // 200-ft Natural Glacial Hill Berm (7.79 acres)
+      const ridgeHill = new THREE.Mesh(
+        new THREE.CylinderGeometry(13.5, 17.5, 5.2, 24),
+        getMat(0x1f4734, year <= 1929 ? 2 : 1)
+      );
+      ridgeHill.scale.set(1.15, 1, 0.92);
+      ridgeHill.position.y = 2.6;
+      ridgeHill.receiveShadow = true;
+      resGroup.add(ridgeHill);
+
+      if (year <= 1929) {
+        // 1856 Stone-rimmed Water Basin
+        const stoneRim = new THREE.Mesh(
+          new THREE.CylinderGeometry(12.2, 13.2, 1.1, 24),
+          getMat(0x94a3b8, 2)
+        );
+        stoneRim.scale.set(1.12, 1, 0.88);
+        stoneRim.position.y = 5.4;
+        resGroup.add(stoneRim);
+
+        reservoirWaterMesh = new THREE.Mesh(
+          new THREE.CylinderGeometry(11.1, 11.1, 1.25, 24),
+          getMat(0x0284c7, 2, { roughness: 0.14, metalness: 0.25 })
+        );
+        reservoirWaterMesh.scale.set(1.12, 1, 0.88);
+        reservoirWaterMesh.position.y = 5.52;
+        resGroup.add(reservoirWaterMesh);
+
+        // 1893 Mount Prospect Water Tower
+        if (year >= 1897) {
+          const towerShaft = new THREE.Mesh(
+            new THREE.CylinderGeometry(1.75, 2.2, 12.5, 8),
+            getMat(0xb45309, 2)
+          );
+          towerShaft.position.set(-10.5, 11.2, -7.5);
+          towerShaft.castShadow = true;
+          resGroup.add(towerShaft);
+
+          const towerRoof = new THREE.Mesh(
+            new THREE.ConeGeometry(2.35, 3.4, 8),
+            getMat(0x334155, 2)
+          );
+          towerRoof.position.set(-10.5, 19.1, -7.5);
+          resGroup.add(towerRoof);
+        }
+      } else {
+        // 1940–2026 Mount Prospect Park Canopy + Ghost Wireframe of Vanished 1856 Reservoir & 1893 Tower!
+        for (let a = 0; a < 10; a++) {
+          const ang = (a / 10) * Math.PI * 2;
+          addTree(resGroup, Math.cos(ang) * 8.5, 5.2, Math.sin(ang) * 6.5, 1.05, false);
+        }
+        if (appState.showGhostPlans) {
+          const ghostWater = new THREE.Mesh(
+            new THREE.CylinderGeometry(11.2, 11.2, 1.1, 20),
+            getMat(0xec4899, 4, { ghost: true, wire: true, transparent: true, opacity: 0.24 })
+          );
+          ghostWater.scale.set(1.12, 1, 0.88);
+          ghostWater.position.y = 5.7;
+          resGroup.add(ghostWater);
+
+          const ghostTower = new THREE.Mesh(
+            new THREE.CylinderGeometry(1.75, 2.2, 13.5, 8),
+            new THREE.MeshBasicMaterial({ color: 0xf472b6, wireframe: true, transparent: true, opacity: 0.42 })
+          );
+          ghostTower.position.set(-10.5, 11.8, -7.5);
+          resGroup.add(ghostTower);
+        }
+      }
+      if (appState.selectedEntityId === 'bkl_reservoir') addSelectionOutline(resGroup, 32, 18, 28, 9);
+      tagEntity(resGroup, 'bkl_reservoir');
+      worldGroup.add(resGroup);
+      labelAnchors.push({
+        id: 'bkl_reservoir',
+        label: year <= 1929 ? '1856 Reservoir (200 ft Peak)' : 'Mount Prospect Park (1940)',
+        pos: new THREE.Vector3(12, year <= 1929 && year >= 1897 ? 21 : 11, 18),
+        highlight: false
+      });
+
+      // 5. BROOKLYN MUSEUM — 200 EASTERN PARKWAY (1897 McKim, Mead & White + 1934 Steps Removal + 2004 Polshek + Ghost Wings)
+      const musGroup = new THREE.Group();
+      musGroup.position.set(46, 0, 17);
+      if (year >= 1897) {
+        const wingMain = new THREE.Mesh(new THREE.BoxGeometry(24, 11.2, 13), getMat(0xd6d3cd, 1));
+        wingMain.position.y = 5.6;
+        wingMain.castShadow = true;
+        musGroup.add(wingMain);
+
+        // Classical Portico & Dome
+        const portico = new THREE.Mesh(new THREE.BoxGeometry(9.5, 11.8, 3.2), getMat(0xe7e5e4, 1));
+        portico.position.set(0, 5.9, -7.2);
+        musGroup.add(portico);
+
+        const dome = new THREE.Mesh(
+          new THREE.SphereGeometry(4.4, 18, 12, 0, Math.PI * 2, 0, Math.PI / 2),
+          getMat(0x64748b, 1)
+        );
+        dome.position.set(0, 11.2, 0);
+        musGroup.add(dome);
+
+        // 1897–1934 Monumental Front Grand Staircase (Removed by PWA 1934–1937!)
+        if (year <= 1929) {
+          const grandSteps = new THREE.Mesh(new THREE.BoxGeometry(8.8, 4.2, 5.4), getMat(0xd6d3d1, 2));
+          grandSteps.position.set(0, 2.1, -10.5);
+          musGroup.add(grandSteps);
+        } else if (year === 2026) {
+          // April 2004 James Stewart Polshek Glass Entrance Pavilion
+          const polshek = new THREE.Mesh(
+            new THREE.BoxGeometry(15.5, 4.8, 6.2),
+            getMat(0x38bdf8, 1, { transparent: true, opacity: 0.55, roughness: 0.1, metalness: 0.4 })
+          );
+          polshek.position.set(0, 2.4, -10.4);
+          musGroup.add(polshek);
+        }
+
+        // Tier-4 Unbuilt McKim, Mead & White 4-Courtyard Master Plan Ghost Wireframe!
+        if (appState.showGhostPlans) {
+          const ghostMega = new THREE.Mesh(
+            new THREE.BoxGeometry(36, 12.2, 28),
+            new THREE.MeshBasicMaterial({ color: 0xec4899, wireframe: true, transparent: true, opacity: 0.34 })
+          );
+          ghostMega.position.set(4, 6.1, 10);
+          musGroup.add(ghostMega);
+        }
+      }
+      if (appState.selectedEntityId === 'bkl_museum') addSelectionOutline(musGroup, 28, 16, 20, 8);
+      tagEntity(musGroup, 'bkl_museum');
+      worldGroup.add(musGroup);
+      if (year >= 1897) {
+        labelAnchors.push({
+          id: 'bkl_museum',
+          label: year <= 1929 ? 'Brooklyn Museum (1897 + Grand Steps)' : (year === 2026 ? 'Brooklyn Museum (+2004 Polshek)' : 'Brooklyn Museum (Steps Removed)'),
+          pos: new THREE.Vector3(46, 16.8, 17),
+          highlight: false
+        });
+      }
+
+      // 6. NORTH EASTERN PARKWAY APARTMENT & HOME WALL (1, 17, 25, 35, 41 Eastern Parkway)
+      // 6A. 17 Eastern Parkway (1929 Arnold Brunner 11-Story Union Temple) & 1 Eastern Parkway (15-story modern condo)
+      const g17 = new THREE.Group();
+      if (year >= 1929) {
+        addApartmentBlock(g17, { x: -32, z: -24, w: 9.5, d: 10, stories: 11, color: 0xd6cfc2, tier: 1, roofTrim: true });
+      }
+      if (year === 2026) {
+        addApartmentBlock(g17, { x: -43, z: -24, w: 8.5, d: 9.5, stories: 15, color: 0x7dd3fc, tier: 1, roofTrim: false });
+      }
+      if (appState.selectedEntityId === 'bkl_17_ep' && year >= 1929) {
+        const sel = new THREE.Group();
+        sel.position.set(-35, 0, -24);
+        addSelectionOutline(sel, 22, 22, 12, 11);
+        g17.add(sel);
+      }
+      tagEntity(g17, 'bkl_17_ep');
+      worldGroup.add(g17);
+      if (year >= 1929) {
+        labelAnchors.push({ id: 'bkl_17_ep', label: '17 Eastern Pkwy (1929, 11F)', pos: new THREE.Vector3(-32, 18.2, -24), highlight: false });
+      }
+
+      // 6B. 25 Eastern Parkway (1925, 6F) & 41 Eastern Parkway / The Copley (1926, 6F)
+      const g25 = new THREE.Group();
+      if (year >= 1929) {
+        addApartmentBlock(g25, { x: -23.5, z: -24, w: 6.8, d: 9.5, stories: 6, color: 0x9a4b3a, tier: 1, roofTrim: true });
+        addApartmentBlock(g25, { x: -5.5, z: -24, w: 8.5, d: 9.8, stories: 6, color: 0xa85842, tier: 1, roofTrim: true });
+      }
+      tagEntity(g25, 'bkl_25_41_ep');
+      worldGroup.add(g25);
+
+      // 6C. 35 EASTERN PARKWAY — OUR HOME BUILDING (Built 1961, 6 Stories, 70 Units @ Underhill Ave Corner!)
+      const g35 = new THREE.Group();
+      if (year >= 1961) {
+        addApartmentBlock(g35, {
+          x: -15.2,
+          z: -24,
+          w: 8.4,
+          d: 10.2,
+          stories: 6,
+          color: 0xc27856,
+          tier: 1,
+          isHome: true,
+          roofTrim: false
+        });
+      } else {
+        // Pre-1961 parcel footprint Pad + Ghost outline of future 1961 35 Eastern Parkway
+        const lotPad = new THREE.Mesh(
+          new THREE.BoxGeometry(8.4, 0.25, 10.2),
+          getMat(0x334155, 2)
+        );
+        lotPad.position.set(-15.2, 0.14, -24);
+        g35.add(lotPad);
+
+        if (appState.showGhostPlans) {
+          const future35 = new THREE.Mesh(
+            new THREE.BoxGeometry(8.4, 8.7, 10.2),
+            new THREE.MeshBasicMaterial({ color: 0xfbbf24, wireframe: true, transparent: true, opacity: 0.42 })
+          );
+          future35.position.set(-15.2, 4.35, -24);
+          g35.add(future35);
+        }
+      }
+      if (appState.selectedEntityId === 'bkl_35_ep') {
+        const sel35 = new THREE.Group();
+        sel35.position.set(-15.2, 0, -24);
+        addSelectionOutline(sel35, 9.6, 10.5, 11.2, 5.2);
+        g35.add(sel35);
+      }
+      tagEntity(g35, 'bkl_35_ep');
+      worldGroup.add(g35);
+      labelAnchors.push({
+        id: 'bkl_35_ep',
+        label: year >= 1961 ? '★ 35 Eastern Pkwy (1961 · 6F)' : '35 Eastern Pkwy Lot (Pre-1961)',
+        pos: new THREE.Vector3(-15.2, year >= 1961 ? 12.2 : 5.5, -24),
+        highlight: true
+      });
+
+      // 7. PROSPECT HEIGHTS BROWNSTONES (LP-2314), TOM'S RESTAURANT (1936) & VANDERBILT CORRIDOR
+      const phGroup = new THREE.Group();
+      if (year >= 1897) {
+        for (let bx = 6; bx <= 42; bx += 4.2) {
+          addApartmentBlock(phGroup, {
+            x: bx,
+            z: -34,
+            w: 3.6,
+            d: 7.8,
+            stories: 3.5,
+            color: bx % 8 < 4 ? 0x7c3f2c : 0x8c4a33,
+            tier: 2,
+            roofTrim: true
+          });
+        }
+      }
+      if (year >= 1941) {
+        // Tom's Restaurant corner diner awning at Washington Ave (opened 1936)
+        const toms = new THREE.Mesh(new THREE.BoxGeometry(6.2, 3.8, 6.8), getMat(0xeab308, 1));
+        toms.position.set(48, 1.9, -31);
+        phGroup.add(toms);
+      }
+      tagEntity(phGroup, 'bkl_vanderbilt');
+      worldGroup.add(phGroup);
+      if (year >= 1897) {
+        labelAnchors.push({
+          id: 'bkl_vanderbilt',
+          label: year >= 1941 ? "Brownstones & Tom's (1936)" : '1880s Brownstones (LP-2314)',
+          pos: new THREE.Vector3(24, 7.8, -34),
+          highlight: false
+        });
+      }
+
+      // 8. BROOKLYN BOTANIC GARDEN (1911) & TAKEO SHIOTA'S JAPANESE HILL-AND-POND GARDEN (1915)
+      const bbgGroup = new THREE.Group();
+      bbgGroup.position.set(32, 0, 42);
+      if (year <= 1897) {
+        const ashMound = new THREE.Mesh(new THREE.BoxGeometry(36, 0.7, 22), getMat(0x475569, 2));
+        ashMound.position.y = 0.35;
+        bbgGroup.add(ashMound);
+      } else {
+        const gardenLawn = new THREE.Mesh(new THREE.BoxGeometry(38, 0.35, 22), getMat(0x166534, 1));
+        gardenLawn.position.y = 0.18;
+        bbgGroup.add(gardenLawn);
+
+        // 1915 Takeo Shiota Japanese Pond + Crimson Torii Gate + Cherry Esplanade
+        const pond = new THREE.Mesh(
+          new THREE.CylinderGeometry(5.2, 5.2, 0.42, 18),
+          getMat(0x0ea5e9, 1, { roughness: 0.15 })
+        );
+        pond.scale.set(1.3, 1, 0.8);
+        pond.position.set(-6, 0.24, 1);
+        bbgGroup.add(pond);
+
+        const torii = new THREE.Mesh(new THREE.BoxGeometry(2.2, 2.6, 0.4), getMat(0xdc2626, 1));
+        torii.position.set(-6, 1.5, -2.2);
+        bbgGroup.add(torii);
+
+        for (let cx = -14; cx <= 12; cx += 5.2) {
+          addTree(bbgGroup, cx, 0.2, 6, 0.9, true);
+        }
+
+        // 1988 Steinhardt Conservatory Glass Pavilions (in 2026 keyframe)
+        if (year === 2026) {
+          [-1, 5, 11].forEach((gx) => {
+            const octGlass = new THREE.Mesh(
+              new THREE.CylinderGeometry(0.4, 3.2, 4.4, 8),
+              getMat(0x7dd3fc, 1, { transparent: true, opacity: 0.62 })
+            );
+            octGlass.position.set(gx, 2.3, -4);
+            bbgGroup.add(octGlass);
+          });
+        }
+      }
+      tagEntity(bbgGroup, 'bkl_bbg');
+      worldGroup.add(bbgGroup);
+      labelAnchors.push({
+        id: 'bkl_bbg',
+        label: year <= 1897 ? 'Pre-1910 Ash Dump Reserve' : 'Botanic Garden & 1915 Shiota Pond',
+        pos: new THREE.Vector3(32, 6.8, 42),
+        highlight: false
+      });
+
+      // 9. EBBETS FIELD (1913–1960) -> EBBETS FIELD / JACKIE ROBINSON APARTMENTS (1962–2026)
+      const ebbGroup = new THREE.Group();
+      ebbGroup.position.set(68, 0, 42);
+      if (year === 1929 || year === 1941) {
+        // 1913 Dodgers Rotunda, Brick Grandstand & Green Outfield Diamond
+        const turf = new THREE.Mesh(new THREE.BoxGeometry(15, 0.3, 15), getMat(0x15803d, 2));
+        turf.position.y = 0.15;
+        ebbGroup.add(turf);
+
+        const standL = new THREE.Mesh(new THREE.BoxGeometry(3.2, 6.5, 15.4), getMat(0x991b1b, 2));
+        standL.position.set(-6.2, 3.25, 0);
+        ebbGroup.add(standL);
+
+        const standB = new THREE.Mesh(new THREE.BoxGeometry(15.4, 6.5, 3.2), getMat(0x991b1b, 2));
+        standB.position.set(0, 3.25, 6.2);
+        ebbGroup.add(standB);
+
+        const rotunda = new THREE.Mesh(new THREE.CylinderGeometry(2.6, 2.6, 7.2, 16), getMat(0xe7e5e4, 2));
+        rotunda.position.set(-6.6, 3.6, 6.6);
+        ebbGroup.add(rotunda);
+      } else if (year >= 1961) {
+        // 1962 1,317-Unit High-Rise H-Shaped Apartment Complex
+        addApartmentBlock(ebbGroup, { x: 0, z: 0, w: 14, d: 7, stories: 16, color: 0x94a3b8, tier: 1, roofTrim: false });
+      }
+      tagEntity(ebbGroup, 'bkl_ebbets');
+      worldGroup.add(ebbGroup);
+      if (year >= 1929) {
+        labelAnchors.push({
+          id: 'bkl_ebbets',
+          label: year <= 1941 ? 'Ebbets Field (1913–1960)' : 'Jackie Robinson Apts (1962)',
+          pos: new THREE.Vector3(68, year <= 1941 ? 9.5 : 24.5, 42),
+          highlight: false
+        });
+      }
+    }
+
+    // -------------------------------------------------------------------------
+    // SITE B: PROTOTYPE 0 — SOUTH BRONX CHARLOTTE STREET (1940–2026)
+    // -------------------------------------------------------------------------
+    function buildBronxScene() {
+      const year = SITES.bronx.eras[appState.eraIndex].year;
+
+      const ground = new THREE.Mesh(
+        new THREE.BoxGeometry(165, 2, 125),
+        new THREE.MeshStandardMaterial({ color: 0x151c28, roughness: 0.95 })
+      );
+      ground.position.y = -1;
+      worldGroup.add(ground);
+
+      const grid = new THREE.GridHelper(160, 32, 0x1e293b, 0x162032);
+      grid.position.y = 0.02;
+      worldGroup.add(grid);
+
+      // Street Grid: Charlotte St (N-S) & Crotona Park East / Seabury Pl
+      const charlotteRd = new THREE.Mesh(new THREE.BoxGeometry(7.5, 0.14, 108), getMat(0x263142, 1));
+      charlotteRd.position.set(0, 0.07, 0);
+      worldGroup.add(charlotteRd);
+
+      const crotonaRd = new THREE.Mesh(new THREE.BoxGeometry(135, 0.14, 7.5), getMat(0x263142, 1));
+      crotonaRd.position.set(0, 0.07, 18);
+      worldGroup.add(crotonaRd);
+
+      // Crotona Park East Green Spine (South of Crotona Park East road)
+      const parkGrp = new THREE.Group();
+      const parkLawn = new THREE.Mesh(new THREE.BoxGeometry(120, 0.35, 26), getMat(0x1b4d38, 1));
+      parkLawn.position.set(-6, 0.18, 36);
+      parkGrp.add(parkLawn);
+      for (let px = -50; px <= 38; px += 9) {
+        addTree(parkGrp, px, 0.2, 33 + (px % 2 === 0 ? 4 : -2), 1.1, false);
+      }
+      tagEntity(parkGrp, 'bx_crotona_park');
+      worldGroup.add(parkGrp);
+      labelAnchors.push({ id: 'bx_crotona_park', label: 'Crotona Park East (WPA Spine)', pos: new THREE.Vector3(-18, 6.5, 36), highlight: false });
+
+      // P.S. 61 Surviving Civic Masonry Anchor
+      const ps61Grp = new THREE.Group();
+      addApartmentBlock(ps61Grp, { x: -30, z: -18, w: 14, d: 11, stories: 5, color: 0xb45309, tier: 2, roofTrim: true });
+      tagEntity(ps61Grp, 'bx_ps61_corner');
+      worldGroup.add(ps61Grp);
+      labelAnchors.push({ id: 'bx_ps61_corner', label: 'P.S. 61 Civic Anchor', pos: new THREE.Vector3(-30, 10, -18), highlight: false });
+
+      // Charlotte Street Core Blocks: 1940–1968 Intact 6F Tenements -> 1975–1977 Roofless Shells -> 1980 Rubble -> 1986–2026 90 Raised-Ranch Homes
+      const coreGrp = new THREE.Group();
+      const feknerGrp = new THREE.Group();
+
+      const tenementSlots = [
+        { x: -13, z: -26 }, { x: -13, z: -11 }, { x: -13, z: 4 },
+        { x: 13, z: -26 },  { x: 13, z: -11 },  { x: 13, z: 4 },
+        { x: 28, z: -22 },  { x: 28, z: -6 }
+      ];
+
+      if (year <= 1968) {
+        tenementSlots.forEach((slot, idx) => {
+          const targetGrp = idx >= 6 ? feknerGrp : coreGrp;
+          addApartmentBlock(targetGrp, {
+            x: slot.x,
+            z: slot.z,
+            w: 9.5,
+            d: 10.5,
+            stories: 6,
+            color: idx % 2 === 0 ? 0x8c3b2b : 0x7c2d12,
+            tier: 1,
+            roofTrim: true
+          });
+        });
+      } else if (year === 1975 || year === 1977) {
+        // Non-rectilinear roofless masonry shells + cleared rubble bays (Hard Problem #4)
+        tenementSlots.forEach((slot, idx) => {
+          const targetGrp = idx >= 6 ? feknerGrp : coreGrp;
+          if (year === 1977 && (idx === 1 || idx === 4)) {
+            // Cleared rubble mound
+            const rubble = new THREE.Mesh(
+              new THREE.DodecahedronGeometry(3.8, 0),
+              getMat(0x57534e, 2)
+            );
+            rubble.scale.set(1.2, 0.35, 1.2);
+            rubble.position.set(slot.x, 0.9, slot.z);
+            targetGrp.add(rubble);
+          } else {
+            // Hollow roofless charred brick shell walls
+            const wallH = idx % 2 === 0 ? 7.4 : 5.6;
+            const shellMat = getMat(0x5c3a31, 2);
+            [[-4.4, 0, 0.7, 10], [4.4, 0, 0.7, 10], [0, -4.7, 9.5, 0.7], [0, 4.7, 9.5, 0.7]].forEach(([ox, oz, bw, bd]) => {
+              const wall = new THREE.Mesh(new THREE.BoxGeometry(bw, wallH, bd), shellMat);
+              wall.position.set(slot.x + ox, wallH / 2, slot.z + oz);
+              targetGrp.add(wall);
+            });
+          }
+        });
+      } else if (year === 1980) {
+        // Cleared Charlotte St lots + 1 surviving Seabury shell bearing Aug 1980 "Broken Promises" marker
+        tenementSlots.slice(0, 6).forEach((slot) => {
+          const lot = new THREE.Mesh(new THREE.BoxGeometry(9.5, 0.22, 10.5), getMat(0x44403c, 2));
+          lot.position.set(slot.x, 0.12, slot.z);
+          coreGrp.add(lot);
+        });
+        const stencilWall = new THREE.Mesh(new THREE.BoxGeometry(9.2, 6.8, 1.4), getMat(0xb91c1c, 2));
+        stencilWall.position.set(28, 3.4, -14);
+        feknerGrp.add(stencilWall);
+      } else {
+        // 1986 & 2026: CHARLOTTE GARDENS — Prefabricated Single-Family Pitched-Roof Raised-Ranch Homes on 6,000-sq-ft Lawn Lots!
+        const ranchCoords = [
+          [-14, -28], [-14, -18], [-14, -8], [-14, 2],
+          [14, -28],  [14, -18],  [14, -8],  [14, 2]
+        ];
+        ranchCoords.forEach(([rx, rz]) => {
+          const yard = new THREE.Mesh(new THREE.BoxGeometry(11.5, 0.2, 8.2), getMat(0x166534, 1));
+          yard.position.set(rx, 0.1, rz);
+          coreGrp.add(yard);
+
+          const house = new THREE.Mesh(new THREE.BoxGeometry(6.2, 2.5, 4.6), getMat(0xf1f5f9, 1));
+          house.position.set(rx, 1.35, rz);
+          house.castShadow = true;
+          coreGrp.add(house);
+
+          const roof = new THREE.Mesh(new THREE.ConeGeometry(4.6, 1.8, 4), getMat(0x78350f, 1));
+          roof.rotation.y = Math.PI / 4;
+          roof.position.set(rx, 3.45, rz);
+          coreGrp.add(roof);
+
+          if (year === 2026) addTree(coreGrp, rx + (rx < 0 ? -4 : 4), 0.2, rz + 2, 0.65, false);
+        });
+
+        // Rebuilt multifamily infill on eastern Seabury sector by 2026
+        if (year === 2026) {
+          addApartmentBlock(feknerGrp, { x: 29, z: -14, w: 10, d: 18, stories: 5, color: 0xb45309, tier: 1, roofTrim: false });
+        }
+
+        // Ghost Wireframe of Pre-1975 6-Story Tenements over 1.5-Story Ranch Homes!
+        if (appState.showGhostPlans) {
+          tenementSlots.slice(0, 6).forEach((slot) => {
+            const ghostT = new THREE.Mesh(
+              new THREE.BoxGeometry(9.5, 8.8, 10.5),
+              new THREE.MeshBasicMaterial({ color: 0xec4899, wireframe: true, transparent: true, opacity: 0.3 })
+            );
+            ghostT.position.set(slot.x, 4.4, slot.z);
+            coreGrp.add(ghostT);
+          });
+        }
+      }
+
+      tagEntity(coreGrp, 'bx_charlotte_core');
+      tagEntity(feknerGrp, 'bx_fekner_wall');
+      worldGroup.add(coreGrp);
+      worldGroup.add(feknerGrp);
+
+      labelAnchors.push({
+        id: 'bx_charlotte_core',
+        label: year >= 1986 ? '★ Charlotte Gardens (90 Ranch Homes)' : (year === 1977 ? 'Oct 5, 1977 Carter Walk' : 'Charlotte St Tenements'),
+        pos: new THREE.Vector3(0, year >= 1986 ? 6.5 : 11, -11),
+        highlight: true
+      });
+      labelAnchors.push({
+        id: 'bx_fekner_wall',
+        label: year === 1980 ? 'Aug 1980 "Broken Promises"' : 'Seabury / Boston Rd Sector',
+        pos: new THREE.Vector3(28, 9.2, -14),
+        highlight: false
+      });
+    }
+
+    // -------------------------------------------------------------------------
+    // 6-DoF ORIENTED HISTORICAL PHOTO FRUSTUMS (UH4D PYRAMIDS)
+    // -------------------------------------------------------------------------
+    function buildFrustumPyramids() {
+      const site = SITES[appState.activeSite];
+      site.frustums.forEach((fr) => {
+        const isCurrent = appState.activeFrustumId === fr.id;
+        const cone = new THREE.Mesh(
+          new THREE.ConeGeometry(1.7, 3.2, 4),
+          new THREE.MeshStandardMaterial({
+            color: isCurrent ? 0xfbbf24 : 0x22d3ee,
+            emissive: isCurrent ? 0xf59e0b : 0x0891b2,
+            emissiveIntensity: 0.75,
+            wireframe: false,
+            transparent: true,
+            opacity: 0.85
+          })
+        );
+        cone.position.set(fr.camPos[0], fr.camPos[1], fr.camPos[2]);
+        cone.lookAt(fr.lookAt[0], fr.lookAt[1], fr.lookAt[2]);
+        cone.rotateX(Math.PI / 2);
+        cone.userData.frustumId = fr.id;
+        clickableMeshes.push(cone);
+        frustumGroup.add(cone);
+      });
+    }
+
+    // -------------------------------------------------------------------------
+    // PROJECTED 3D PIN LABELS & ANIMATION LOOP
+    // -------------------------------------------------------------------------
+    function renderDOMLabels() {
+      const layer = document.getElementById('labels-layer');
+      layer.innerHTML = '';
+      if (!appState.showLabels) return;
+
+      labelAnchors.forEach((a) => {
+        const el = document.createElement('button');
+        el.type = 'button';
+        el.dataset.entityId = a.id;
+        const isSelected = appState.selectedEntityId === a.id;
+        el.className = 'label-3d px-2 py-0.5 rounded-full text-[10px] font-semibold border shadow transition ' +
+          (a.highlight || isSelected
+            ? 'bg-amber-500 text-slate-950 border-amber-300'
+            : 'bg-slate-950/85 text-slate-200 border-slate-700/90 hover:border-amber-400');
+        el.textContent = a.label;
+        el.addEventListener('click', (ev) => {
+          ev.stopPropagation();
+          selectEntity(a.id, true);
+        });
+        a.el = el;
+        layer.appendChild(el);
+      });
+    }
+
+    function updateProjectedLabels() {
+      if (!appState.showLabels || !renderer) return;
+      const w = renderer.domElement.clientWidth;
+      const h = renderer.domElement.clientHeight;
+
+      labelAnchors.forEach((a) => {
+        if (!a.el) return;
+        const v = a.pos.clone().project(camera);
+        if (v.z > 1) {
+          a.el.style.opacity = '0';
+          return;
+        }
+        const sx = (v.x * 0.5 + 0.5) * w;
+        const sy = (-v.y * 0.5 + 0.5) * h;
+        if (sx < 10 || sx > w - 10 || sy < 15 || sy > h - 10) {
+          a.el.style.opacity = '0';
+        } else {
+          a.el.style.opacity = '1';
+          a.el.style.left = sx.toFixed(1) + 'px';
+          a.el.style.top = sy.toFixed(1) + 'px';
+        }
+      });
+    }
+
+    function animateLoop() {
+      requestAnimationFrame(animateLoop);
+      const t = performance.now() * 0.001;
+
+      // Smooth damped camera interpolation
+      orbit.theta += (orbit.desiredTheta - orbit.theta) * 0.1;
+      orbit.phi += (orbit.desiredPhi - orbit.phi) * 0.1;
+      orbit.radius += (orbit.desiredRadius - orbit.radius) * 0.1;
+      orbit.target.lerp(orbit.desiredTarget, 0.1);
+
+      const cx = orbit.target.x + orbit.radius * Math.sin(orbit.phi) * Math.sin(orbit.theta);
+      const cy = orbit.target.y + orbit.radius * Math.cos(orbit.phi);
+      const cz = orbit.target.z + orbit.radius * Math.sin(orbit.phi) * Math.cos(orbit.theta);
+      camera.position.set(cx, Math.max(2.5, cy), cz);
+      camera.lookAt(orbit.target);
+
+      // Animate 1920 IRT Subway cars beneath Eastern Parkway
+      subwayCars.forEach((car) => {
+        car.position.x += car.userData.dir * 0.36;
+        if (car.position.x > 78) car.position.x = -62;
+        if (car.position.x < -62) car.position.x = 78;
+      });
+
+      // Subtle shimmer on 1856 Reservoir & 1932 Bailey Fountain
+      if (reservoirWaterMesh) {
+        reservoirWaterMesh.position.y = 5.52 + Math.sin(t * 2.2) * 0.05;
+      }
+      if (fountainJetMesh) {
+        fountainJetMesh.scale.y = 0.92 + Math.sin(t * 5.0) * 0.12;
+      }
+
+      renderer.render(scene, camera);
+      updateProjectedLabels();
+    }
+
+    function flyCameraTo(targetArr, radius, theta, phi) {
+      orbit.desiredTarget.set(targetArr[0], targetArr[1], targetArr[2]);
+      orbit.desiredRadius = radius;
+      orbit.desiredTheta = theta;
+      orbit.desiredPhi = phi;
+    }
+
+    // =========================================================================
+    // ARCHIVAL SPLIT-WIPE 6-DoF COMPARATOR (<canvas>)
+    // =========================================================================
+    function drawArchivalWipeCanvas() {
+      const canvas = document.getElementById('archival-wipe-canvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      const W = canvas.width;
+      const H = canvas.height;
+      const splitX = (appState.wipePercent / 100) * W;
+
+      const site = SITES[appState.activeSite];
+      const fr = site.frustums.find((f) => f.id === appState.activeFrustumId) || site.frustums[0];
+
+      // Helper that draws either the historical archival plate ('past') or modern 2026 elevation ('modern')
+      function renderSceneHalf(mode) {
+        const isPast = mode === 'past';
+        // Sky gradient
+        const sky = ctx.createLinearGradient(0, 0, 0, H * 0.68);
+        if (isPast) {
+          if (fr.plateStyle === 'sepia') {
+            sky.addColorStop(0, '#443527');
+            sky.addColorStop(1, '#cbb393');
+          } else if (fr.plateStyle === 'kodachrome') {
+            sky.addColorStop(0, '#3a4f66');
+            sky.addColorStop(1, '#d6a374');
+          } else if (fr.plateStyle === 'laserdisc') {
+            sky.addColorStop(0, '#2a3759');
+            sky.addColorStop(1, '#94a3b8');
+          } else {
+            sky.addColorStop(0, '#374151');
+            sky.addColorStop(1, '#d1d5db');
+          }
+        } else {
+          sky.addColorStop(0, '#0f172a');
+          sky.addColorStop(1, '#1e3a5f');
+        }
+        ctx.fillStyle = sky;
+        ctx.fillRect(0, 0, W, H);
+
+        // Ground
+        ctx.fillStyle = isPast ? (fr.plateStyle === 'sepia' ? '#5c4938' : '#4b5563') : '#142132';
+        ctx.fillRect(0, H * 0.68, W, H * 0.32);
+
+        // Draw plate-specific architectural silhouettes
+        if (fr.id === 'fr_1905_reservoir') {
+          // Foreground ridge + reservoir water (1905) vs Mount Prospect Park trees (2026)
+          if (isPast) {
+            ctx.fillStyle = '#8b7355';
+            ctx.fillRect(40, H * 0.56, 360, 42);
+            ctx.fillStyle = '#a89a82';
+            ctx.fillRect(62, H * 0.58, 316, 22); // Reservoir water sheen
+            // 1893 Castellated Water Tower
+            ctx.fillStyle = '#5a4330';
+            ctx.fillRect(430, H * 0.22, 54, H * 0.48);
+            ctx.beginPath();
+            ctx.moveTo(422, H * 0.22);
+            ctx.lineTo(457, H * 0.1);
+            ctx.lineTo(492, H * 0.22);
+            ctx.fill();
+          } else {
+            // Park canopy + 1941 Open Book roof rising on left + Ghost wireframe of tower
+            ctx.fillStyle = '#1f5f43';
+            for (let tx = 70; tx < 410; tx += 48) {
+              ctx.beginPath();
+              ctx.arc(tx, H * 0.56, 34, 0, Math.PI * 2);
+              ctx.fill();
+            }
+            ctx.strokeStyle = '#ec4899';
+            ctx.setLineDash([4, 4]);
+            ctx.strokeRect(430, H * 0.22, 54, H * 0.48);
+            ctx.setLineDash([]);
+          }
+          // Soldiers & Sailors Arch in distance left
+          ctx.fillStyle = isPast ? '#dfd3c3' : '#e2e8f0';
+          ctx.fillRect(115, H * 0.34, 24, 96);
+          ctx.fillRect(175, H * 0.34, 24, 96);
+          ctx.fillRect(112, H * 0.3, 90, 26);
+        } else if (fr.id === 'fr_1934_roost') {
+          // 1934 Unfinished Beaux-Arts shell vs 1941/2026 Art Deco Open Book
+          if (isPast) {
+            ctx.fillStyle = '#6b7280';
+            ctx.fillRect(180, H * 0.34, 300, 105);
+            ctx.strokeStyle = '#1f2937';
+            ctx.lineWidth = 2;
+            for (let sx = 185; sx < 480; sx += 28) {
+              ctx.beginPath();
+              ctx.moveTo(sx, H * 0.26);
+              ctx.lineTo(sx, H * 0.68);
+              ctx.stroke();
+            }
+          } else {
+            ctx.fillStyle = '#e7e5e4';
+            ctx.fillRect(150, H * 0.32, 165, 110);
+            ctx.fillRect(355, H * 0.32, 165, 110);
+            // Gilded 50-ft bronze portal
+            ctx.fillStyle = '#f59e0b';
+            ctx.fillRect(312, H * 0.36, 46, 106);
+          }
+        } else if (fr.id === 'fr_1941_tax') {
+          // North Eastern Parkway Wall: #17 (11F), #25 (6F), GAP at #35 in 1941 vs 6F #35 in 2026, #41 (6F)
+          ctx.fillStyle = isPast ? '#9ca3af' : '#cbd5e1';
+          ctx.fillRect(65, H * 0.16, 105, H * 0.52); // 17 Eastern Pkwy (11 stories)
+          ctx.fillStyle = isPast ? '#6b7280' : '#9a4b3a';
+          ctx.fillRect(190, H * 0.36, 95, H * 0.32); // 25 Eastern Pkwy (1925)
+          ctx.fillRect(430, H * 0.36, 115, H * 0.32); // 41 Eastern Pkwy (1926)
+
+          if (isPast) {
+            ctx.strokeStyle = '#d1d5db';
+            ctx.setLineDash([5, 4]);
+            ctx.strokeRect(302, H * 0.36, 110, H * 0.32);
+            ctx.setLineDash([]);
+          } else {
+            // 35 Eastern Parkway (Built 1961, 6 stories!)
+            ctx.fillStyle = '#c27856';
+            ctx.fillRect(302, H * 0.36, 110, H * 0.32);
+            ctx.fillStyle = '#fde68a';
+            for (let r = 0; r < 5; r++) {
+              for (let c = 0; c < 4; c++) {
+                ctx.fillRect(314 + c * 24, H * 0.39 + r * 17, 12, 10);
+              }
+            }
+          }
+        } else {
+          // South Bronx Charlotte Street: 1977 Rubble/Shells vs 1986/2026 Charlotte Gardens Ranch Homes
+          if (isPast && fr.id === 'fr_1977_carter') {
+            ctx.fillStyle = '#7c3f2c';
+            ctx.fillRect(75, H * 0.25, 130, H * 0.43);
+            ctx.fillStyle = '#1f2937';
+            for (let wy = 0; wy < 4; wy++) {
+              for (let wx = 0; wx < 3; wx++) {
+                ctx.fillRect(92 + wx * 36, H * 0.3 + wy * 26, 20, 18);
+              }
+            }
+            // Rubble lot on right
+            ctx.fillStyle = '#78716c';
+            ctx.beginPath();
+            ctx.moveTo(260, H * 0.68);
+            ctx.lineTo(350, H * 0.54);
+            ctx.lineTo(470, H * 0.68);
+            ctx.fill();
+          } else {
+            // Pitched-roof 1.5-story Charlotte Gardens single-family ranch homes
+            [95, 275, 455].forEach((hx) => {
+              ctx.fillStyle = '#166534';
+              ctx.fillRect(hx - 20, H * 0.65, 150, 10);
+              ctx.fillStyle = '#f1f5f9';
+              ctx.fillRect(hx, H * 0.52, 110, H * 0.16);
+              ctx.fillStyle = '#78350f';
+              ctx.beginPath();
+              ctx.moveTo(hx - 10, H * 0.52);
+              ctx.lineTo(hx + 55, H * 0.41);
+              ctx.lineTo(hx + 120, H * 0.52);
+              ctx.fill();
+            });
+          }
+        }
+
+        // Archival scanlines / film grain on historical side
+        if (isPast) {
+          ctx.fillStyle = 'rgba(0,0,0,0.12)';
+          for (let y = 0; y < H; y += 4) {
+            ctx.fillRect(0, y, W, 1);
+          }
+        }
+      }
+
+      // Draw modern full background, then clip left portion to historical archival plate
+      ctx.save();
+      renderSceneHalf('modern');
+      ctx.restore();
+
+      ctx.save();
+      ctx.beginPath();
+      ctx.rect(0, 0, splitX, H);
+      ctx.clip();
+      renderSceneHalf('past');
+      ctx.restore();
+
+      // Split Divider Handle
+      ctx.strokeStyle = '#fbbf24';
+      ctx.lineWidth = 2.5;
+      ctx.beginPath();
+      ctx.moveTo(splitX, 0);
+      ctx.lineTo(splitX, H);
+      ctx.stroke();
+
+      ctx.fillStyle = '#090d16';
+      ctx.fillRect(12, 12, 142, 24);
+      ctx.fillStyle = '#fbbf24';
+      ctx.font = 'bold 11px Inter, sans-serif';
+      ctx.fillText('ARCHIVAL · ' + fr.year, 20, 28);
+
+      ctx.fillStyle = '#090d16';
+      ctx.fillRect(W - 148, 12, 136, 24);
+      ctx.fillStyle = '#38bdf8';
+      ctx.fillText('MODERN · 2026 3D', W - 138, 28);
+    }
+
+    // =========================================================================
+    // MOZART REQUIEM IN D MINOR (K. 626) — LACRIMOSA CHAMBER SYNTH (Tone.js)
+    // =========================================================================
+    let chamberSynth = null;
+    let sopranoSynth = null;
+    let requiemTimer = null;
+
+    function stopRequiemAudio() {
+      if (requiemTimer) {
+        clearInterval(requiemTimer);
+        requiemTimer = null;
+      }
+      appState.isPlayingAudio = false;
+      appState.currentBarIdx = -1;
+      try {
+        if (chamberSynth) chamberSynth.releaseAll();
+        if (sopranoSynth) sopranoSynth.triggerRelease();
+      } catch (err) {
+        // Ignore audio release errors
+      }
+      updateAudioUI();
+    }
+
+    async function toggleRequiemAudio() {
+      if (appState.isPlayingAudio) {
+        stopRequiemAudio();
+        return;
+      }
+      try {
+        await Tone.start();
+        if (!chamberSynth) {
+          chamberSynth = new Tone.PolySynth(Tone.Synth, {
+            oscillator: { type: 'triangle' },
+            envelope: { attack: 0.25, decay: 0.4, sustain: 0.65, release: 1.4 }
+          }).toDestination();
+          chamberSynth.volume.value = -10;
+
+          sopranoSynth = new Tone.Synth({
+            oscillator: { type: 'sine' },
+            envelope: { attack: 0.18, decay: 0.3, sustain: 0.7, release: 1.2 }
+          }).toDestination();
+          sopranoSynth.volume.value = -7;
+        }
+
+        appState.isPlayingAudio = true;
+        appState.currentBarIdx = 0;
+        playCurrentLacrimosaBar();
+        updateAudioUI();
+
+        requiemTimer = setInterval(() => {
+          appState.currentBarIdx = (appState.currentBarIdx + 1) % LACRIMOSA_BARS.length;
+          playCurrentLacrimosaBar();
+          updateAudioUI();
+        }, 1900);
+      } catch (err) {
+        document.getElementById('requiem-status').textContent = 'Audio blocked until click gesture';
+      }
+    }
+
+    function playCurrentLacrimosaBar() {
+      const b = LACRIMOSA_BARS[appState.currentBarIdx];
+      if (!b || !chamberSynth || !sopranoSynth) return;
+      chamberSynth.triggerAttackRelease(b.notes, '1.6s');
+      sopranoSynth.triggerAttackRelease(b.soprano, '1.4s', '+0.22');
+    }
+
+    function updateAudioUI() {
+      document.getElementById('audio-label').textContent = appState.isPlayingAudio ? 'Mute K. 626' : 'Play K. 626 Chords';
+      document.getElementById('requiem-btn-text').textContent = appState.isPlayingAudio ? 'Stop Lacrimosa Study' : 'Play 8-Bar Lacrimosa Study';
+      document.getElementById('requiem-status').textContent = appState.isPlayingAudio
+        ? 'Playing ' + LACRIMOSA_BARS[appState.currentBarIdx].label + ' (' + LACRIMOSA_BARS[appState.currentBarIdx].lyric + ')'
+        : 'Chamber synth ready (D minor, 12/8)';
+
+      document.querySelectorAll('.note-pill').forEach((el, idx) => {
+        el.classList.toggle('playing', appState.isPlayingAudio && idx === appState.currentBarIdx);
+      });
+    }
+
+    // =========================================================================
+    // CHART.JS 4D METRICS PANEL
+    // =========================================================================
+    let metricsChart = null;
+
+    function updateMetricsChart() {
+      const site = SITES[appState.activeSite];
+      const labels = site.eras.map((e) => String(e.year));
+      const dataVals = site.eras.map((e) => e.standingUnitsMetric);
+
+      document.getElementById('chart-heading').textContent = appState.activeSite === 'brooklyn'
+        ? 'Eastern Parkway & Slope Residential/Civic Units Across 7 Keyframes'
+        : 'Charlotte Street Corridor Housing Units Across Fire & Rebuilding Keyframes';
+
+      const ctx = document.getElementById('metrics-chart');
+      if (!ctx) return;
+
+      if (metricsChart) {
+        metricsChart.data.labels = labels;
+        metricsChart.data.datasets[0].data = dataVals;
+        metricsChart.data.datasets[0].backgroundColor = site.eras.map((_, i) =>
+          i === appState.eraIndex ? 'rgba(245, 158, 11, 0.88)' : 'rgba(56, 189, 248, 0.35)'
+        );
+        metricsChart.update();
+      } else {
+        metricsChart = new Chart(ctx, {
+          type: 'bar',
+          data: {
+            labels,
+            datasets: [{
+              label: 'Anchored Residential / Civic Units',
+              data: dataVals,
+              backgroundColor: site.eras.map((_, i) =>
+                i === appState.eraIndex ? 'rgba(245, 158, 11, 0.88)' : 'rgba(56, 189, 248, 0.35)'
+              ),
+              borderRadius: 6
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+              legend: { display: false }
+            },
+            scales: {
+              x: { ticks: { color: '#94a3b8' }, grid: { display: false } },
+              y: { ticks: { color: '#94a3b8' }, grid: { color: 'rgba(148,163,184,0.12)' } }
+            }
+          }
+        });
+      }
+
+      const t1Count = site.entities.filter((e) => e.tier === 1).length;
+      const t2Count = site.entities.filter((e) => e.tier === 2).length;
+      document.getElementById('metrics-kpi-grid').innerHTML = `
+        <div class="rounded-lg bg-slate-900 p-2.5 border border-slate-800">
+          <div class="text-[10px] text-slate-400 uppercase">Tier 1 Parcels</div>
+          <div class="text-lg font-bold text-emerald-400">${t1Count}</div>
+        </div>
+        <div class="rounded-lg bg-slate-900 p-2.5 border border-slate-800">
+          <div class="text-[10px] text-slate-400 uppercase">Tier 2 Parcels</div>
+          <div class="text-lg font-bold text-blue-400">${t2Count}</div>
+        </div>
+        <div class="rounded-lg bg-slate-900 p-2.5 border border-slate-800">
+          <div class="text-[10px] text-slate-400 uppercase">6-DoF Frustums</div>
+          <div class="text-lg font-bold text-cyan-300">${site.frustums.length}</div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // UI RENDERERS & EVENT WIRING
+    // =========================================================================
+    function syncAllUI() {
+      const site = SITES[appState.activeSite];
+      const era = site.eras[appState.eraIndex];
+
+      // Header & HUD
+      document.getElementById('header-era-pill').textContent = `${era.year} · ${era.short}`;
+      document.getElementById('header-subtitle').textContent = site.subtitle;
+      document.getElementById('hud-year').textContent = String(era.year);
+      document.getElementById('hud-era-title').textContent = era.title;
+      document.getElementById('hud-era-summary').textContent = era.summary;
+
+      // Site buttons
+      const isBkl = appState.activeSite === 'brooklyn';
+      document.getElementById('btn-site-brooklyn').className = 'px-3 py-1.5 rounded-lg text-xs font-semibold transition ' +
+        (isBkl ? 'bg-amber-500 text-slate-950' : 'text-slate-300 hover:text-white');
+      document.getElementById('btn-site-bronx').className = 'px-3 py-1.5 rounded-lg text-xs font-semibold transition ' +
+        (!isBkl ? 'bg-amber-500 text-slate-950' : 'text-slate-300 hover:text-white');
+
+      // Lens & toggles
+      const isArch = appState.viewLens === 'archival';
+      document.getElementById('btn-lens-archival').className = 'px-2.5 py-1 rounded-lg text-[11px] font-semibold transition ' +
+        (isArch ? 'bg-amber-500 text-slate-950' : 'text-slate-300 hover:text-white');
+      document.getElementById('btn-lens-provenance').className = 'px-2.5 py-1 rounded-lg text-[11px] font-semibold transition ' +
+        (!isArch ? 'bg-emerald-400 text-slate-950' : 'text-slate-300 hover:text-white');
+
+      document.getElementById('btn-toggle-ghost').textContent = `Ghost Master Plans: ${appState.showGhostPlans ? 'ON' : 'OFF'}`;
+      document.getElementById('btn-toggle-subway').textContent = `1920 IRT Subway: ${appState.showSubway ? 'ON' : 'OFF'}`;
+      document.getElementById('btn-toggle-subway').style.display = isBkl ? 'inline-block' : 'none';
+      document.getElementById('btn-toggle-labels').textContent = `Pins: ${appState.showLabels ? 'ON' : 'OFF'}`;
+
+      // 7 Keyframe Scrubber Row
+      const eraRow = document.getElementById('era-buttons-row');
+      eraRow.innerHTML = '';
+      site.eras.forEach((e, idx) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'era-node rounded-xl px-1.5 py-1.5 text-center border ' +
+          (idx === appState.eraIndex
+            ? 'active border-amber-300'
+            : 'bg-slate-950/70 text-slate-300 border-slate-800 hover:border-slate-600');
+        b.innerHTML = `<div class="text-xs sm:text-sm font-bold">${e.year}</div><div class="text-[10px] opacity-80 truncate hidden sm:block">${e.short}</div>`;
+        b.addEventListener('click', () => setEra(idx));
+        eraRow.appendChild(b);
+      });
+
+      renderEntityDossier();
+      renderFrustumPanel();
+      renderWalkPanel();
+      updateMetricsChart();
+      drawArchivalWipeCanvas();
+    }
+
+    function renderEntityDossier() {
+      const site = SITES[appState.activeSite];
+      const ent = site.entities.find((e) => e.id === appState.selectedEntityId) || site.entities[0];
+      appState.selectedEntityId = ent.id;
+
+      document.getElementById('entity-count-badge').textContent = `${site.entities.length} anchored parcels`;
+      const listEl = document.getElementById('entity-list');
+      listEl.innerHTML = '';
+      site.entities.forEach((item) => {
+        const active = item.id === ent.id;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'text-left px-3 py-2 rounded-xl text-xs border transition flex items-center justify-between gap-2 ' +
+          (active
+            ? 'bg-amber-500/15 border-amber-400/60 text-amber-200 font-semibold'
+            : 'bg-slate-950/60 border-slate-800/90 text-slate-300 hover:border-slate-700');
+        btn.innerHTML = `<span class="truncate">${item.name}</span><span class="text-[10px] px-1.5 py-0.5 rounded bg-slate-800 text-slate-400 shrink-0">T${item.tier}</span>`;
+        btn.addEventListener('click', () => selectEntity(item.id, true));
+        listEl.appendChild(btn);
+      });
+
+      const tierNames = {
+        1: 'Tier 1 · Direct Photographic / Metric',
+        2: 'Tier 2 · Corroborated Cartographic / Archival',
+        3: 'Tier 3 · Typological Extrapolation',
+        4: 'Tier 4 · Unbuilt / Hypothetical'
+      };
+      document.getElementById('dossier-tier-badge').textContent = tierNames[ent.tier];
+      document.getElementById('dossier-state-badge').textContent = `${site.eras[appState.eraIndex].year}: ${ent.states[appState.eraIndex]}`;
+      document.getElementById('dossier-title').textContent = ent.name;
+      document.getElementById('dossier-meta').textContent = ent.meta;
+      document.getElementById('dossier-narrative').textContent = ent.narrative;
+      document.getElementById('dossier-sources').textContent = ' ' + ent.sources;
+      document.getElementById('dossier-coords').textContent = ent.coords;
+
+      const strip = document.getElementById('dossier-lineage-strip');
+      strip.innerHTML = '';
+      site.eras.forEach((er, idx) => {
+        const cell = document.createElement('button');
+        cell.type = 'button';
+        const isCur = idx === appState.eraIndex;
+        cell.className = 'rounded-lg p-1.5 text-left border transition ' +
+          (isCur ? 'bg-amber-500/20 border-amber-400 text-amber-200' : 'bg-slate-900/90 border-slate-800 text-slate-400 hover:border-slate-700');
+        cell.innerHTML = `<div class="text-[10px] font-bold">${er.year}</div><div class="text-[10px] truncate mt-0.5">${ent.states[idx]}</div>`;
+        cell.addEventListener('click', () => setEra(idx));
+        strip.appendChild(cell);
+      });
+    }
+
+    function renderFrustumPanel() {
+      const site = SITES[appState.activeSite];
+      const activeFr = site.frustums.find((f) => f.id === appState.activeFrustumId) || site.frustums[0];
+      appState.activeFrustumId = activeFr.id;
+
+      const list = document.getElementById('frustum-list');
+      list.innerHTML = '';
+      site.frustums.forEach((fr) => {
+        const sel = fr.id === activeFr.id;
+        const card = document.createElement('button');
+        card.type = 'button';
+        card.className = 'text-left p-3 rounded-xl border transition ' +
+          (sel ? 'bg-cyan-500/15 border-cyan-400/60 text-white' : 'bg-slate-950/70 border-slate-800 text-slate-300 hover:border-slate-700');
+        card.innerHTML = `
+          <div class="text-[10px] uppercase tracking-wider text-cyan-300 font-semibold">${fr.year} · ${fr.badge}</div>
+          <div class="text-xs font-bold mt-0.5">${fr.title}</div>
+        `;
+        card.addEventListener('click', () => activateFrustum(fr.id, true));
+        list.appendChild(card);
+      });
+
+      document.getElementById('plate-badge').textContent = activeFr.badge;
+      document.getElementById('plate-title').textContent = activeFr.title;
+      document.getElementById('plate-caption').textContent = activeFr.caption;
+    }
+
+    function renderWalkPanel() {
+      const site = SITES[appState.activeSite];
+      const walkEl = document.getElementById('walk-stops-list');
+      walkEl.innerHTML = '';
+      site.walkStops.forEach((st) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'text-left p-3 rounded-xl bg-slate-950/75 hover:bg-slate-950 border border-slate-800 hover:border-amber-400/50 transition flex items-start gap-3';
+        btn.innerHTML = `
+          <span class="w-6 h-6 rounded-full bg-amber-500/20 border border-amber-400/40 text-amber-300 text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">${st.step}</span>
+          <div>
+            <div class="text-xs font-bold text-white">${st.title}</div>
+            <p class="text-xs text-slate-400 mt-0.5 leading-relaxed">${st.detail}</p>
+          </div>
+        `;
+        btn.addEventListener('click', () => {
+          appState.eraIndex = st.eraIdx;
+          appState.selectedEntityId = st.entityId;
+          rebuildScene();
+          syncAllUI();
+          focusOnEntity(st.entityId);
+        });
+        walkEl.appendChild(btn);
+      });
+
+      // Render 8 Lacrimosa Bars
+      const barsEl = document.getElementById('requiem-bars');
+      if (barsEl.children.length === 0) {
+        LACRIMOSA_BARS.forEach((b, idx) => {
+          const pill = document.createElement('div');
+          pill.className = 'note-pill rounded-lg px-2 py-1.5 bg-slate-900/90 border border-slate-800 text-[10px] transition';
+          pill.innerHTML = `<div class="font-bold">${b.label}</div><div class="opacity-75 truncate">${b.lyric}</div>`;
+          barsEl.appendChild(pill);
+        });
+      }
+    }
+
+    // =========================================================================
+    // ACTIONS & STATE MUTATORS
+    // =========================================================================
+    function setEra(idx) {
+      const site = SITES[appState.activeSite];
+      appState.eraIndex = (idx + site.eras.length) % site.eras.length;
+      rebuildScene();
+      syncAllUI();
+    }
+
+    function switchSite(newSite) {
+      if (appState.activeSite === newSite) return;
+      stopTimeline();
+      appState.activeSite = newSite;
+      appState.eraIndex = newSite === 'brooklyn' ? 4 : 3; // 1961 Brooklyn vs 1977 Bronx
+      appState.selectedEntityId = SITES[newSite].entities[0].id;
+      appState.activeFrustumId = SITES[newSite].frustums[0].id;
+      if (newSite === 'brooklyn') {
+        flyCameraTo([-6, 4, 2], 96, -0.35, 0.92);
+      } else {
+        flyCameraTo([0, 3, -4], 88, 0.38, 0.88);
+      }
+      rebuildScene();
+      syncAllUI();
+    }
+
+    function selectEntity(entityId, fly = false) {
+      appState.selectedEntityId = entityId;
+      rebuildScene();
+      syncAllUI();
+      if (fly) focusOnEntity(entityId);
+    }
+
+    function focusOnEntity(entityId) {
+      const site = SITES[appState.activeSite];
+      const ent = site.entities.find((e) => e.id === entityId);
+      if (!ent) return;
+      flyCameraTo([ent.pos[0], 5, ent.pos[2]], 54, orbit.desiredTheta, 0.86);
+    }
+
+    function activateFrustum(frustumId, switchTab = false) {
+      const site = SITES[appState.activeSite];
+      const fr = site.frustums.find((f) => f.id === frustumId);
+      if (!fr) return;
+      appState.activeFrustumId = fr.id;
+      appState.eraIndex = fr.snapEraIdx;
+
+      // Convert frustum camera position + lookAt into spherical orbit coordinates
+      const dx = fr.camPos[0] - fr.lookAt[0];
+      const dy = fr.camPos[1] - fr.lookAt[1];
+      const dz = fr.camPos[2] - fr.lookAt[2];
+      const r = Math.max(28, Math.hypot(dx, dy, dz));
+      const phi = Math.max(0.28, Math.min(1.38, Math.acos(dy / r)));
+      const theta = Math.atan2(dx, dz);
+      flyCameraTo(fr.lookAt, r, theta, phi);
+
+      if (switchTab) setTab('frustum');
+      rebuildScene();
+      syncAllUI();
+    }
+
+    function setTab(tabName) {
+      appState.activeTab = tabName;
+      ['dossier', 'frustum', 'walk', 'metrics'].forEach((t) => {
+        const panel = document.getElementById('tab-panel-' + t);
+        if (panel) panel.classList.toggle('hidden', t !== tabName);
+      });
+      document.querySelectorAll('.tab-btn').forEach((btn) => {
+        const active = btn.dataset.tab === tabName;
+        btn.className = 'tab-btn px-3.5 py-2 rounded-t-xl text-xs font-semibold transition flex items-center gap-1.5 shrink-0 ' +
+          (active ? 'bg-slate-800 text-amber-300 border-t border-x border-slate-700' : 'text-slate-400 hover:text-slate-200');
+      });
+      if (tabName === 'metrics') updateMetricsChart();
+      if (tabName === 'frustum') drawArchivalWipeCanvas();
+    }
+
+    function stopTimeline() {
+      if (appState.timelineTimer) {
+        clearInterval(appState.timelineTimer);
+        appState.timelineTimer = null;
+      }
+      appState.isPlayingTimeline = false;
+      document.getElementById('label-play-timeline').textContent = 'Time-Lapse';
+    }
+
+    function toggleTimeline() {
+      if (appState.isPlayingTimeline) {
+        stopTimeline();
+        return;
+      }
+      appState.isPlayingTimeline = true;
+      document.getElementById('label-play-timeline').textContent = 'Pause';
+      appState.timelineTimer = setInterval(() => {
+        setEra(appState.eraIndex + 1);
+      }, 2600);
+    }
+
+    // =========================================================================
+    // BOOTSTRAP LISTENERS
+    // =========================================================================
+    window.addEventListener('load', () => {
+      if (window.lucide) window.lucide.createIcons();
+
+      document.getElementById('btn-site-brooklyn').addEventListener('click', () => switchSite('brooklyn'));
+      document.getElementById('btn-site-bronx').addEventListener('click', () => switchSite('bronx'));
+      document.getElementById('btn-audio-toggle').addEventListener('click', toggleRequiemAudio);
+      document.getElementById('btn-play-requiem').addEventListener('click', toggleRequiemAudio);
+
+      document.getElementById('btn-lens-archival').addEventListener('click', () => {
+        appState.viewLens = 'archival';
+        rebuildScene();
+        syncAllUI();
+      });
+      document.getElementById('btn-lens-provenance').addEventListener('click', () => {
+        appState.viewLens = 'provenance';
+        rebuildScene();
+        syncAllUI();
+      });
+
+      document.getElementById('btn-toggle-ghost').addEventListener('click', () => {
+        appState.showGhostPlans = !appState.showGhostPlans;
+        rebuildScene();
+        syncAllUI();
+      });
+      document.getElementById('btn-toggle-subway').addEventListener('click', () => {
+        appState.showSubway = !appState.showSubway;
+        rebuildScene();
+        syncAllUI();
+      });
+      document.getElementById('btn-toggle-labels').addEventListener('click', () => {
+        appState.showLabels = !appState.showLabels;
+        renderDOMLabels();
+        syncAllUI();
+      });
+
+      document.getElementById('btn-play-timeline').addEventListener('click', toggleTimeline);
+      document.getElementById('btn-prev-era').addEventListener('click', () => { stopTimeline(); setEra(appState.eraIndex - 1); });
+      document.getElementById('btn-next-era').addEventListener('click', () => { stopTimeline(); setEra(appState.eraIndex + 1); });
+      document.getElementById('btn-focus-selected').addEventListener('click', () => focusOnEntity(appState.selectedEntityId));
+
+      document.querySelectorAll('.tab-btn').forEach((btn) => {
+        btn.addEventListener('click', () => setTab(btn.dataset.tab));
+      });
+
+      document.querySelectorAll('.cam-preset-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const preset = btn.dataset.cam;
+          if (appState.activeSite === 'bronx') {
+            if (preset === 'overview') flyCameraTo([0, 3, -4], 88, 0.38, 0.88);
+            else if (preset === 'home') flyCameraTo([0, 3, -12], 46, 0.22, 0.95);
+            else if (preset === 'plaza') flyCameraTo([-26, 4, -14], 52, -0.45, 0.88);
+            else flyCameraTo([18, 4, 14], 64, 0.65, 0.85);
+            return;
+          }
+          if (preset === 'overview') flyCameraTo([-6, 4, 2], 98, -0.35, 0.92);
+          else if (preset === 'home') flyCameraTo([-15.2, 6, -20], 42, 0.12, 1.02);
+          else if (preset === 'plaza') flyCameraTo([-34, 7, 6], 58, -0.58, 0.94);
+          else if (preset === 'ridge') flyCameraTo([28, 7, 20], 66, 0.36, 0.88);
+        });
+      });
+
+      document.getElementById('wipe-slider').addEventListener('input', (e) => {
+        appState.wipePercent = Number(e.target.value);
+        drawArchivalWipeCanvas();
+      });
+
+      window.addEventListener('keydown', (e) => {
+        if (e.target && ['INPUT', 'TEXTAREA'].includes(e.target.tagName)) return;
+        if (e.key === 'ArrowRight') { stopTimeline(); setEra(appState.eraIndex + 1); }
+        else if (e.key === 'ArrowLeft') { stopTimeline(); setEra(appState.eraIndex - 1); }
+        else if (e.key === ' ') { e.preventDefault(); toggleTimeline(); }
+        else if (e.key === 'p' || e.key === 'P') {
+          appState.viewLens = appState.viewLens === 'archival' ? 'provenance' : 'archival';
+          rebuildScene();
+          syncAllUI();
+        } else if (e.key === 'g' || e.key === 'G') {
+          appState.showGhostPlans = !appState.showGhostPlans;
+          rebuildScene();
+          syncAllUI();
+        }
+      });
+
+      initThree();
+      syncAllUI();
+    });
+  </script>
+</body>
+</html>

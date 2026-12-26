@@ -1,0 +1,12 @@
+# WS09 — Copyright, Archival Licensing, Privacy & Community Ethics Matrix
+*Note: Analytical technical-governance brief for engineering design, not formal legal counsel.*
+
+## 1. Key Legal & Licensing Findings (As of December 26, 2026)
+- **US Sanborn Copyright Rollover & Renewal Trap**: Maps published in **1930 and earlier** are in the US public domain today; **1931 editions enter the public domain on January 1, 2027** (in 6 days). Do **not** assume 1932–1963 Sanborns fell into the public domain for non-renewal: the Sanborn Map Company **actively renewed >6,000 map copyrights between 1950 and 1969** (WAML Bulletin v51n1). Under ***Feist Publications, Inc. v. Rural Telephone Service Co.*, 499 U.S. 340 (1991)**, extracting pure factual building footprints, story counts, and material classifications from post-1931 sheets is lawful, whereas redistributing scanned creative cartography is prohibited.
+- **DORIS Tax Photos (`REC-0040` / `REC-0041` / `REC-0048`)**: Held in **Amber (`municipal_restricted`)** staging until written DORIS confirmation clarifies public 3D UV-texture redistribution (despite WPA co-authorship on `REC-0040`).
+- **Mapping Inequality (`CC-BY-NC`) & Living Photographers (`Red`)**: Raw 1938 HOLC scans at NARA are `public_domain_cc0`, but Richmond DSL's vectorized GeoJSON is **`CC-BY-NC`**. Photographs by Camilo José Vergara (LOC), Joe Conzo Jr. (Cornell `#8091`, `© Cornell Univ.`), Martha Cooper / Henry Chalfant (`© 1984`), and Mel Rosenthal (MCNY) remain strictly **`copyrighted_reference_only`** (outbound citation links only; zero scraping, zero UV/SH baking, zero ML training).
+- **OSM (`ODbL-1.0`) vs. OpenHistoricalMap (`CC0-1.0`)**: Keep any modern OSM `ODbL` vectors in a separate layer from OHM `CC0` historical exports to prevent viral share-alike contamination.
+
+## 2. Anti-Defamation & South Bronx Restorative Ethics
+- **Zero Inferred Arson Attribution**: Never attach `"arson"` labels to any parcel, BBL, landlord, or resident unless quoting an explicit official FDNY investigation or court record verbatim; default fire-damage state labels to neutral physical descriptors (`damaged`, `ruin`, `demolished`).
+- **Restorative Co-Design**: Follow *Decade of Fire* (Vázquez Irizarry & Hildebran 2019), Bronx Documentary Center (*Seis del Sur*), and *Ghost Neighborhoods* standards—Contextualizing structural drivers (1938 redlining, Cross Bronx displacement, 1974–1976 closure of 12 FDNY companies) while centering resident agency (MBD's Charlotte Gardens, Banana Kelly's *"Don't Move, Improve"*, and *Nos Quedamos*).

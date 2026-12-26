@@ -1,0 +1,172 @@
+{
+  "pilot_slug": "charlotte_st",
+  "r2_subdir": "pilot_zone_a_charlotte_st",
+  "label": "Pilot Zone A \u2014 South Bronx: Charlotte St & Crotona Park East",
+  "center_wgs84": [
+    -73.8935,
+    40.8357
+  ],
+  "origin_h_ellipsoid_m": -9.159,
+  "origin_navd88_ft": 73.0,
+  "tileset_url": "./tilesets/pilot_zone_a_charlotte_st/tileset.json",
+  "geojson_url": "./data/charlotte_st_buildings.geojson",
+  "mesh_count": 183,
+  "total_glb_bytes": 661156,
+  "loc_pd_sanborn_count": 0,
+  "orthos": [
+    {
+      "pilot_slug": "charlotte_st",
+      "year": 1924,
+      "filename": "charlotte_st_1924.png",
+      "width_px": 768,
+      "height_px": 768,
+      "tiles_fetched": 9,
+      "tiles_expected": 9,
+      "zoom": 17,
+      "bounds_wgs84": {
+        "west": -73.89678955078125,
+        "east": -73.8885498046875,
+        "north": 40.838749137964584,
+        "south": 40.83251504043272
+      },
+      "license_tier": "open_gov_terms",
+      "license_note": "NYC OTI ArcGIS Online (Ortho_1924_Mosaic) CC BY 4.0 keyless orthophotos",
+      "url": "./orthos/charlotte_st_1924.png",
+      "enu_rect": {
+        "west_m": -277.466,
+        "south_m": -353.686,
+        "east_m": 417.498,
+        "north_m": 338.62
+      }
+    },
+    {
+      "pilot_slug": "charlotte_st",
+      "year": 1951,
+      "filename": "charlotte_st_1951.png",
+      "width_px": 768,
+      "height_px": 768,
+      "tiles_fetched": 9,
+      "tiles_expected": 9,
+      "zoom": 17,
+      "bounds_wgs84": {
+        "west": -73.89678955078125,
+        "east": -73.8885498046875,
+        "north": 40.838749137964584,
+        "south": 40.83251504043272
+      },
+      "license_tier": "open_gov_terms",
+      "license_note": "NYC OTI ArcGIS Online (NYC_Orthos_1951) CC BY 4.0 keyless orthophotos",
+      "url": "./orthos/charlotte_st_1951.png",
+      "enu_rect": {
+        "west_m": -277.466,
+        "south_m": -353.686,
+        "east_m": 417.498,
+        "north_m": 338.62
+      }
+    },
+    {
+      "pilot_slug": "charlotte_st",
+      "year": 1996,
+      "filename": "charlotte_st_1996.png",
+      "width_px": 768,
+      "height_px": 768,
+      "tiles_fetched": 9,
+      "tiles_expected": 9,
+      "zoom": 17,
+      "bounds_wgs84": {
+        "west": -73.89678955078125,
+        "east": -73.8885498046875,
+        "north": 40.838749137964584,
+        "south": 40.83251504043272
+      },
+      "license_tier": "open_gov_terms",
+      "license_note": "NYC OTI ArcGIS Online (Ortho_1996_Mosaic) CC BY 4.0 keyless orthophotos",
+      "url": "./orthos/charlotte_st_1996.png",
+      "enu_rect": {
+        "west_m": -277.466,
+        "south_m": -353.686,
+        "east_m": 417.498,
+        "north_m": 338.62
+      }
+    },
+    {
+      "pilot_slug": "charlotte_st",
+      "year": 2024,
+      "filename": "charlotte_st_2024.png",
+      "width_px": 768,
+      "height_px": 768,
+      "tiles_fetched": 9,
+      "tiles_expected": 9,
+      "zoom": 17,
+      "bounds_wgs84": {
+        "west": -73.89678955078125,
+        "east": -73.8885498046875,
+        "north": 40.838749137964584,
+        "south": 40.83251504043272
+      },
+      "license_tier": "open_gov_terms",
+      "license_note": "NYC OTI ArcGIS Online (NYC_Orthos_2024) CC BY 4.0 keyless orthophotos",
+      "url": "./orthos/charlotte_st_2024.png",
+      "enu_rect": {
+        "west_m": -277.466,
+        "south_m": -353.686,
+        "east_m": 417.498,
+        "north_m": 338.62
+      }
+    }
+  ],
+  "era_presets": [
+    {
+      "year": 1924,
+      "label": "1924 Pre-War",
+      "ortho": 1924
+    },
+    {
+      "year": 1940,
+      "label": "1940 WPA Baseline",
+      "ortho": 1951
+    },
+    {
+      "year": 1951,
+      "label": "1951 Post-War",
+      "ortho": 1951
+    },
+    {
+      "year": 1977,
+      "label": "1977 Crisis Shells",
+      "ortho": 1951
+    },
+    {
+      "year": 1986,
+      "label": "1986 Charlotte Gardens",
+      "ortho": 1996
+    },
+    {
+      "year": 2026,
+      "label": "2026 Modern",
+      "ortho": 1996
+    }
+  ],
+  "sample_frustum": {
+    "id": "nara_jc_whsp_176392_proxy",
+    "label": "Oct 5, 1977 \u2014 Charlotte St Presidential Inspection Frustum (NARA NAID 176392)",
+    "license_tier": "public_domain_cc0",
+    "year": 1977,
+    "pos_enu_xyz": [
+      -34.0,
+      26.0,
+      14.0
+    ],
+    "target_enu_xyz": [
+      0.0,
+      8.0,
+      0.0
+    ],
+    "fov_deg": 48.0,
+    "aspect": 1.494,
+    "principal_point_shift_xy": [
+      0.04,
+      -0.02
+    ]
+  }
+}

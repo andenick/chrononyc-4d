@@ -1,0 +1,4609 @@
+{
+  "asset": {
+    "version": "1.1",
+    "generator": "ChronoNYC-4D-TilesetPackager-0.5-DualSlice"
+  },
+  "geometricError": 2817.01,
+  "root": {
+    "transform": [
+      0.96111001,
+      0.2761658,
+      0.0,
+      0.0,
+      -0.17999042,
+      0.62640123,
+      0.75843586,
+      0.0,
+      0.20945404,
+      -0.7289403,
+      0.65174769,
+      0.0,
+      1337831.94287907,
+      -4655912.1192192,
+      4134997.11691292,
+      1.0
+    ],
+    "boundingVolume": {
+      "box": [
+        0.0,
+        0.0,
+        281.701,
+        1126.804,
+        0.0,
+        0.0,
+        0.0,
+        1126.804,
+        0.0,
+        0.0,
+        0.0,
+        281.701
+      ]
+    },
+    "geometricError": 563.4,
+    "refine": "ADD",
+    "extras": {
+      "anchor_slug": "pilot_zone_b_eastern_pkwy",
+      "pilot_slug": "eastern_pkwy",
+      "crs": "EPSG:4978",
+      "origin_wgs84": [
+        -73.9685,
+        40.6735,
+        8.987
+      ],
+      "origin_navd88_ft": 134.0,
+      "vertical_datum_note": "Compound EPSG:2263+6360 -> EPSG:4978 via NOAA GEOID18 (us_noaa_g2018u0.tif)"
+    },
+    "children": [
+      {
+        "boundingVolume": {
+          "box": [
+            8.089,
+            7.87,
+            23.47,
+            18.101,
+            0.0,
+            0.0,
+            0.0,
+            35.975,
+            0.0,
+            0.0,
+            0.0,
+            23.47
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1172_3395389.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1172_3395389",
+          "condition_state": "intact",
+          "edtf_raw": "2006/2026-12",
+          "valid_from_iso": "2006-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[2006-01-01,2027-01-01)",
+          "epistemic_tier": 2,
+          "surface_epistemic_tiers": {
+            "street_facade": 2,
+            "side_rear": 2,
+            "roof": 2
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 46.94,
+          "narrative": "NYC Open Data footprint (BIN 3395389, built ~2006, Class RM).",
+          "bbl": "3011727502",
+          "bin": "3395389",
+          "block": "1172",
+          "address": "1 GRAND ARMY PLAZA",
+          "bldgclass": "RM",
+          "year_built": 2006,
+          "stories": 15.0,
+          "is_curated_historical": false,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            39.785,
+            -12.489,
+            21.18,
+            15.463,
+            0.0,
+            0.0,
+            0.0,
+            18.572,
+            0.0,
+            0.0,
+            0.0,
+            21.18
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1172_3259310.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1172_3259310",
+          "condition_state": "intact",
+          "edtf_raw": "1920/2026-12",
+          "valid_from_iso": "1920-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1920-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 42.36,
+          "narrative": "NYC Open Data footprint (BIN 3259310, built ~1920, Class M1).",
+          "bbl": "3011720006",
+          "bin": "3259310",
+          "block": "1172",
+          "address": "17 EASTERN PARKWAY",
+          "bldgclass": "M1",
+          "year_built": 1920,
+          "stories": 9.0,
+          "is_curated_historical": false,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            28.114,
+            32.877,
+            7.115,
+            10.36,
+            0.0,
+            0.0,
+            0.0,
+            15.706,
+            0.0,
+            0.0,
+            0.0,
+            7.115
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1172_3029354.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1172_3029354",
+          "condition_state": "intact",
+          "edtf_raw": "1912/2026-12",
+          "valid_from_iso": "1912-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1912-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 14.23,
+          "narrative": "NYC Open Data footprint (BIN 3029354, built ~1912, Class C6).",
+          "bbl": "3011720019",
+          "bin": "3029354",
+          "block": "1172",
+          "address": "274 ST JOHNS PLACE",
+          "bldgclass": "C6",
+          "year_built": 1912,
+          "stories": 4.0,
+          "is_curated_historical": false,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            39.847,
+            37.52,
+            7.04,
+            10.577,
+            0.0,
+            0.0,
+            0.0,
+            15.735,
+            0.0,
+            0.0,
+            0.0,
+            7.04
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1172_3029355.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1172_3029355",
+          "condition_state": "intact",
+          "edtf_raw": "1912/2026-12",
+          "valid_from_iso": "1912-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1912-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 14.08,
+          "narrative": "NYC Open Data footprint (BIN 3029355, built ~1912, Class C6).",
+          "bbl": "3011720021",
+          "bin": "3029355",
+          "block": "1172",
+          "address": "280 ST JOHNS PLACE",
+          "bldgclass": "C6",
+          "year_built": 1912,
+          "stories": 4.0,
+          "is_curated_historical": false,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            62.111,
+            -12.399,
+            11.17,
+            16.377,
+            0.0,
+            0.0,
+            0.0,
+            21.735,
+            0.0,
+            0.0,
+            0.0,
+            11.17
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1172_3029352.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1172_3029352",
+          "condition_state": "intact",
+          "edtf_raw": "1925/2026-12",
+          "valid_from_iso": "1925-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1925-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 22.34,
+          "narrative": "NYC Open Data footprint (BIN 3029352, built ~1925, Class D1).",
+          "bbl": "3011720003",
+          "bin": "3029352",
+          "block": "1172",
+          "address": "25 EASTERN PARKWAY",
+          "bldgclass": "D1",
+          "year_built": 1925,
+          "stories": 6.0,
+          "is_curated_historical": false,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            51.812,
+            42.117,
+            7.01,
+            10.533,
+            0.0,
+            0.0,
+            0.0,
+            15.74,
+            0.0,
+            0.0,
+            0.0,
+            7.01
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1172_3029356.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1172_3029356",
+          "condition_state": "intact",
+          "edtf_raw": "1912/2026-12",
+          "valid_from_iso": "1912-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1912-01-01,2027-01-01)",
+          "epistemic_tier": 2,
+          "surface_epistemic_tiers": {
+            "street_facade": 2,
+            "side_rear": 2,
+            "roof": 2
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 14.02,
+          "narrative": "NYC Open Data footprint (BIN 3029356, built ~1912, Class R2).",
+          "bbl": "3011727501",
+          "bin": "3029356",
+          "block": "1172",
+          "address": "286 ST JOHNS PLACE",
+          "bldgclass": "R2",
+          "year_built": 1912,
+          "stories": 4.0,
+          "is_curated_historical": false,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            80.905,
+            -15.408,
+            10.325,
+            12.604,
+            0.0,
+            0.0,
+            0.0,
+            21.098,
+            0.0,
+            0.0,
+            0.0,
+            10.325
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1172_3029351.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1172_3029351",
+          "condition_state": "intact",
+          "edtf_raw": "1961/2026-12",
+          "valid_from_iso": "1961-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1961-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 20.65,
+          "narrative": "NYC Open Data footprint (BIN 3029351, built ~1961, Class D4).",
+          "bbl": "3011720001",
+          "bin": "3029351",
+          "block": "1172",
+          "address": "35 EASTERN PARKWAY",
+          "bldgclass": "D4",
+          "year_built": 1961,
+          "stories": 6.0,
+          "is_curated_historical": false,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            63.565,
+            46.719,
+            6.565,
+            10.464,
+            0.0,
+            0.0,
+            0.0,
+            15.708,
+            0.0,
+            0.0,
+            0.0,
+            6.565
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1172_3029357.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1172_3029357",
+          "condition_state": "intact",
+          "edtf_raw": "1925/2026-12",
+          "valid_from_iso": "1925-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1925-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 13.13,
+          "narrative": "NYC Open Data footprint (BIN 3029357, built ~1925, Class C1).",
+          "bbl": "3011720025",
+          "bin": "3029357",
+          "block": "1172",
+          "address": "292 ST JOHNS PLACE",
+          "bldgclass": "C1",
+          "year_built": 1925,
+          "stories": 5.0,
+          "is_curated_historical": false,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            85.861,
+            11.466,
+            5.38,
+            8.772,
+            0.0,
+            0.0,
+            0.0,
+            4.829,
+            0.0,
+            0.0,
+            0.0,
+            5.38
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1172_3029365.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1172_3029365",
+          "condition_state": "intact",
+          "edtf_raw": "1920/2026-12",
+          "valid_from_iso": "1920-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1920-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 10.76,
+          "narrative": "NYC Open Data footprint (BIN 3029365, built ~1920, Class S2).",
+          "bbl": "3011720040",
+          "bin": "3029365",
+          "block": "1172",
+          "address": "236 UNDERHILL AVENUE",
+          "bldgclass": "S2",
+          "year_built": 1920,
+          "stories": 3.0,
+          "is_curated_historical": false,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            87.287,
+            16.848,
+            5.38,
+            8.771,
+            0.0,
+            0.0,
+            0.0,
+            4.824,
+            0.0,
+            0.0,
+            0.0,
+            5.38
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1172_3029364.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1172_3029364",
+          "condition_state": "intact",
+          "edtf_raw": "1920/2026-12",
+          "valid_from_iso": "1920-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1920-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 10.76,
+          "narrative": "NYC Open Data footprint (BIN 3029364, built ~1920, Class S1).",
+          "bbl": "3011720039",
+          "bin": "3029364",
+          "block": "1172",
+          "address": "234 UNDERHILL AVENUE",
+          "bldgclass": "S1",
+          "year_built": 1920,
+          "stories": 3.0,
+          "is_curated_historical": false,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            75.551,
+            52.328,
+            7.075,
+            10.706,
+            0.0,
+            0.0,
+            0.0,
+            15.064,
+            0.0,
+            0.0,
+            0.0,
+            7.075
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1172_3029358.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1172_3029358",
+          "condition_state": "intact",
+          "edtf_raw": "1920/2026-12",
+          "valid_from_iso": "1920-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1920-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 14.15,
+          "narrative": "NYC Open Data footprint (BIN 3029358, built ~1920, Class C1).",
+          "bbl": "3011720027",
+          "bin": "3029358",
+          "block": "1172",
+          "address": "298 ST JOHNS PLACE",
+          "bldgclass": "C1",
+          "year_built": 1920,
+          "stories": 4.0,
+          "is_curated_historical": false,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            88.765,
+            22.424,
+            5.535,
+            8.824,
+            0.0,
+            0.0,
+            0.0,
+            5.024,
+            0.0,
+            0.0,
+            0.0,
+            5.535
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1172_3029363.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1172_3029363",
+          "condition_state": "intact",
+          "edtf_raw": "1925/2026-12",
+          "valid_from_iso": "1925-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1925-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 11.07,
+          "narrative": "NYC Open Data footprint (BIN 3029363, built ~1925, Class S2).",
+          "bbl": "3011720038",
+          "bin": "3029363",
+          "block": "1172",
+          "address": "232 UNDERHILL AVENUE",
+          "bldgclass": "S2",
+          "year_built": 1925,
+          "stories": 3.0,
+          "is_curated_historical": false,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            90.238,
+            27.983,
+            5.84,
+            8.766,
+            0.0,
+            0.0,
+            0.0,
+            4.807,
+            0.0,
+            0.0,
+            0.0,
+            5.84
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1172_3029362.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1172_3029362",
+          "condition_state": "intact",
+          "edtf_raw": "1920/2026-12",
+          "valid_from_iso": "1920-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1920-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 11.68,
+          "narrative": "NYC Open Data footprint (BIN 3029362, built ~1920, Class C0).",
+          "bbl": "3011720037",
+          "bin": "3029362",
+          "block": "1172",
+          "address": "230 UNDERHILL AVENUE",
+          "bldgclass": "C0",
+          "year_built": 1920,
+          "stories": 3.0,
+          "is_curated_historical": false,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            88.047,
+            56.273,
+            6.56,
+            10.443,
+            0.0,
+            0.0,
+            0.0,
+            15.794,
+            0.0,
+            0.0,
+            0.0,
+            6.56
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1172_3029359.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1172_3029359",
+          "condition_state": "intact",
+          "edtf_raw": "1920/2026-12",
+          "valid_from_iso": "1920-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1920-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 13.12,
+          "narrative": "NYC Open Data footprint (BIN 3029359, built ~1920, Class C1).",
+          "bbl": "3011720028",
+          "bin": "3029359",
+          "block": "1172",
+          "address": "304 ST JOHNS PLACE",
+          "bldgclass": "C1",
+          "year_built": 1920,
+          "stories": 4.0,
+          "is_curated_historical": false,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            98.655,
+            62.795,
+            6.56,
+            9.04,
+            0.0,
+            0.0,
+            0.0,
+            14.41,
+            0.0,
+            0.0,
+            0.0,
+            6.56
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1172_3029360.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1172_3029360",
+          "condition_state": "intact",
+          "edtf_raw": "1920/2026-12",
+          "valid_from_iso": "1920-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1920-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 13.12,
+          "narrative": "NYC Open Data footprint (BIN 3029360, built ~1920, Class C1).",
+          "bbl": "3011720029",
+          "bin": "3029360",
+          "block": "1172",
+          "address": "310 ST JOHNS PLACE",
+          "bldgclass": "C1",
+          "year_built": 1920,
+          "stories": 4.0,
+          "is_curated_historical": false,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            108.068,
+            72.371,
+            4.585,
+            5.25,
+            0.0,
+            0.0,
+            0.0,
+            8.326,
+            0.0,
+            0.0,
+            0.0,
+            4.585
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1172_3029361.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1172_3029361",
+          "condition_state": "intact",
+          "edtf_raw": "1910/2026-12",
+          "valid_from_iso": "1910-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1910-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 9.17,
+          "narrative": "NYC Open Data footprint (BIN 3029361, built ~1910, Class S2).",
+          "bbl": "3011720031",
+          "bin": "3029361",
+          "block": "1172",
+          "address": "314 ST JOHNS PLACE",
+          "bldgclass": "S2",
+          "year_built": 1910,
+          "stories": 3.0,
+          "is_curated_historical": false,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            34.682,
+            -150.899,
+            14.65,
+            48.378,
+            0.0,
+            0.0,
+            0.0,
+            64.114,
+            0.0,
+            0.0,
+            0.0,
+            14.65
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1183_3029665.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1183_3029665",
+          "condition_state": "intact",
+          "edtf_raw": "1941/2026-12",
+          "valid_from_iso": "1941-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1941-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 29.3,
+          "narrative": "NYC Open Data footprint (BIN 3029665, built ~1941, Class P8).",
+          "bbl": "3011830002",
+          "bin": "3029665",
+          "block": "1183",
+          "address": "415 FLATBUSH AVENUE",
+          "bldgclass": "P8",
+          "year_built": 1941,
+          "stories": 5.0,
+          "is_curated_historical": false,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            222.22,
+            -148.905,
+            2.5,
+            5.249,
+            0.0,
+            0.0,
+            0.0,
+            5.499,
+            0.0,
+            0.0,
+            0.0,
+            2.5
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1183_3029666.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1183_3029666",
+          "condition_state": "intact",
+          "edtf_raw": "1930/2026-12",
+          "valid_from_iso": "1930-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1930-01-01,2027-01-01)",
+          "epistemic_tier": 2,
+          "surface_epistemic_tiers": {
+            "street_facade": 2,
+            "side_rear": 2,
+            "roof": 2
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 5.0,
+          "narrative": "NYC Open Data footprint (BIN 3029666, built ~1930, Class Q1).",
+          "bbl": "3011830008",
+          "bin": "3029666",
+          "block": "1183",
+          "address": "FLATBUSH AVENUE",
+          "bldgclass": "Q1",
+          "year_built": 1930,
+          "stories": 1.0,
+          "is_curated_historical": false,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            406.755,
+            -287.898,
+            25.015,
+            79.705,
+            0.0,
+            0.0,
+            0.0,
+            58.577,
+            0.0,
+            0.0,
+            0.0,
+            25.015
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1183_3029667.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1183_3029667",
+          "condition_state": "intact",
+          "edtf_raw": "1915/2026-12",
+          "valid_from_iso": "1915-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1915-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 50.03,
+          "narrative": "NYC Open Data footprint (BIN 3029667, built ~1915, Class P7).",
+          "bbl": "3011830026",
+          "bin": "3029667",
+          "block": "1183",
+          "address": "186 EASTERN PARKWAY",
+          "bldgclass": "P7",
+          "year_built": 1915,
+          "stories": 5.0,
+          "is_curated_historical": false,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            265.95,
+            -543.02,
+            2.59,
+            14.804,
+            0.0,
+            0.0,
+            0.0,
+            5.555,
+            0.0,
+            0.0,
+            0.0,
+            2.59
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1183_3396685.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1183_3396685",
+          "condition_state": "intact",
+          "edtf_raw": "1930/2026-12",
+          "valid_from_iso": "1930-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1930-01-01,2027-01-01)",
+          "epistemic_tier": 2,
+          "surface_epistemic_tiers": {
+            "street_facade": 2,
+            "side_rear": 2,
+            "roof": 2
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 5.18,
+          "narrative": "NYC Open Data footprint (BIN 3396685, built ~1930, Class Q1).",
+          "bbl": "3011830001",
+          "bin": "3396685",
+          "block": "1183",
+          "address": "1000 FLATBUSH AVENUE",
+          "bldgclass": "Q1",
+          "year_built": 1930,
+          "stories": null,
+          "is_curated_historical": false,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            475.807,
+            -450.844,
+            3.605,
+            48.556,
+            0.0,
+            0.0,
+            0.0,
+            18.012,
+            0.0,
+            0.0,
+            0.0,
+            3.605
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1183_3423681.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1183_3423681",
+          "condition_state": "intact",
+          "edtf_raw": "2012/2026-12",
+          "valid_from_iso": "2012-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[2012-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 7.21,
+          "narrative": "NYC Open Data footprint (BIN 3423681, built ~2012, Class P9).",
+          "bbl": "3011830030",
+          "bin": "3423681",
+          "block": "1183",
+          "address": "990 WASHINGTON AVENUE",
+          "bldgclass": "P9",
+          "year_built": 2012,
+          "stories": 1.0,
+          "is_curated_historical": false,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            487.165,
+            -525.177,
+            2.47,
+            4.286,
+            0.0,
+            0.0,
+            0.0,
+            3.737,
+            0.0,
+            0.0,
+            0.0,
+            2.47
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1183_3411875.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1183_3411875",
+          "condition_state": "intact",
+          "edtf_raw": "1930/2026-12",
+          "valid_from_iso": "1930-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1930-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 4.94,
+          "narrative": "NYC Open Data footprint (BIN 3411875, built ~1930, Class Q1).",
+          "bbl": "3011830001",
+          "bin": "3411875",
+          "block": "1183",
+          "address": "1000 FLATBUSH AVENUE",
+          "bldgclass": "Q1",
+          "year_built": 1930,
+          "stories": null,
+          "is_curated_historical": false,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            535.888,
+            -659.024,
+            7.315,
+            17.562,
+            0.0,
+            0.0,
+            0.0,
+            38.816,
+            0.0,
+            0.0,
+            0.0,
+            7.315
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1183_3337842.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1183_3337842",
+          "condition_state": "intact",
+          "edtf_raw": "1930/2026-12",
+          "valid_from_iso": "1930-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1930-01-01,2027-01-01)",
+          "epistemic_tier": 2,
+          "surface_epistemic_tiers": {
+            "street_facade": 2,
+            "side_rear": 2,
+            "roof": 2
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 14.63,
+          "narrative": "NYC Open Data footprint (BIN 3337842, built ~1930, Class Q1).",
+          "bbl": "3011830001",
+          "bin": "3337842",
+          "block": "1183",
+          "address": "1000 FLATBUSH AVENUE",
+          "bldgclass": "Q1",
+          "year_built": 1930,
+          "stories": null,
+          "is_curated_historical": false,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            553.704,
+            -779.596,
+            6.4,
+            23.339,
+            0.0,
+            0.0,
+            0.0,
+            84.03,
+            0.0,
+            0.0,
+            0.0,
+            6.4
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1183_3378179.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1183_3378179",
+          "condition_state": "intact",
+          "edtf_raw": "1930/2026-12",
+          "valid_from_iso": "1930-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1930-01-01,2027-01-01)",
+          "epistemic_tier": 2,
+          "surface_epistemic_tiers": {
+            "street_facade": 2,
+            "side_rear": 2,
+            "roof": 2
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 12.8,
+          "narrative": "NYC Open Data footprint (BIN 3378179, built ~1930, Class Q1).",
+          "bbl": "3011830001",
+          "bin": "3378179",
+          "block": "1183",
+          "address": "1000 FLATBUSH AVENUE",
+          "bldgclass": "Q1",
+          "year_built": 1930,
+          "stories": null,
+          "is_curated_historical": false,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            532.151,
+            -810.296,
+            6.4,
+            9.805,
+            0.0,
+            0.0,
+            0.0,
+            9.93,
+            0.0,
+            0.0,
+            0.0,
+            6.4
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1183_3396678.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1183_3396678",
+          "condition_state": "intact",
+          "edtf_raw": "1930/2026-12",
+          "valid_from_iso": "1930-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1930-01-01,2027-01-01)",
+          "epistemic_tier": 2,
+          "surface_epistemic_tiers": {
+            "street_facade": 2,
+            "side_rear": 2,
+            "roof": 2
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 12.8,
+          "narrative": "NYC Open Data footprint (BIN 3396678, built ~1930, Class Q1).",
+          "bbl": "3011830001",
+          "bin": "3396678",
+          "block": "1183",
+          "address": "1000 FLATBUSH AVENUE",
+          "bldgclass": "Q1",
+          "year_built": 1930,
+          "stories": null,
+          "is_curated_historical": false,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            519.147,
+            -831.281,
+            9.145,
+            14.066,
+            0.0,
+            0.0,
+            0.0,
+            13.952,
+            0.0,
+            0.0,
+            0.0,
+            9.145
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1183_3396687.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1183_3396687",
+          "condition_state": "intact",
+          "edtf_raw": "1930/2026-12",
+          "valid_from_iso": "1930-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1930-01-01,2027-01-01)",
+          "epistemic_tier": 2,
+          "surface_epistemic_tiers": {
+            "street_facade": 2,
+            "side_rear": 2,
+            "roof": 2
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 18.29,
+          "narrative": "NYC Open Data footprint (BIN 3396687, built ~1930, Class Q1).",
+          "bbl": "3011830001",
+          "bin": "3396687",
+          "block": "1183",
+          "address": "1000 FLATBUSH AVENUE",
+          "bldgclass": "Q1",
+          "year_built": 1930,
+          "stories": null,
+          "is_curated_historical": false,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            540.241,
+            -847.595,
+            7.315,
+            12.354,
+            0.0,
+            0.0,
+            0.0,
+            10.117,
+            0.0,
+            0.0,
+            0.0,
+            7.315
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1183_3396684.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1183_3396684",
+          "condition_state": "intact",
+          "edtf_raw": "1930/2026-12",
+          "valid_from_iso": "1930-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1930-01-01,2027-01-01)",
+          "epistemic_tier": 2,
+          "surface_epistemic_tiers": {
+            "street_facade": 2,
+            "side_rear": 2,
+            "roof": 2
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 14.63,
+          "narrative": "NYC Open Data footprint (BIN 3396684, built ~1930, Class Q1).",
+          "bbl": "3011830001",
+          "bin": "3396684",
+          "block": "1183",
+          "address": "1000 FLATBUSH AVENUE",
+          "bldgclass": "Q1",
+          "year_built": 1930,
+          "stories": null,
+          "is_curated_historical": false,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            565.392,
+            -885.268,
+            4.415,
+            15.703,
+            0.0,
+            0.0,
+            0.0,
+            8.21,
+            0.0,
+            0.0,
+            0.0,
+            4.415
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1183_3411706.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1183_3411706",
+          "condition_state": "intact",
+          "edtf_raw": "1930/2026-12",
+          "valid_from_iso": "1930-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1930-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 8.83,
+          "narrative": "NYC Open Data footprint (BIN 3411706, built ~1930, Class Q1).",
+          "bbl": "3011830001",
+          "bin": "3411706",
+          "block": "1183",
+          "address": "1000 FLATBUSH AVENUE",
+          "bldgclass": "Q1",
+          "year_built": 1930,
+          "stories": null,
+          "is_curated_historical": false,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            565.092,
+            -914.971,
+            1.965,
+            4.825,
+            0.0,
+            0.0,
+            0.0,
+            7.704,
+            0.0,
+            0.0,
+            0.0,
+            1.965
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1183_3411721.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1183_3411721",
+          "condition_state": "intact",
+          "edtf_raw": "1930/2026-12",
+          "valid_from_iso": "1930-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1930-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 3.93,
+          "narrative": "NYC Open Data footprint (BIN 3411721, built ~1930, Class Q1).",
+          "bbl": "3011830001",
+          "bin": "3411721",
+          "block": "1183",
+          "address": "1000 FLATBUSH AVENUE",
+          "bldgclass": "Q1",
+          "year_built": 1930,
+          "stories": null,
+          "is_curated_historical": false,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            581.276,
+            -922.7,
+            1.81,
+            5.857,
+            0.0,
+            0.0,
+            0.0,
+            17.081,
+            0.0,
+            0.0,
+            0.0,
+            1.81
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1183_3411720.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1183_3411720",
+          "condition_state": "intact",
+          "edtf_raw": "1930/2026-12",
+          "valid_from_iso": "1930-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1930-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 3.62,
+          "narrative": "NYC Open Data footprint (BIN 3411720, built ~1930, Class Q1).",
+          "bbl": "3011830001",
+          "bin": "3411720",
+          "block": "1183",
+          "address": "1000 FLATBUSH AVENUE",
+          "bldgclass": "Q1",
+          "year_built": 1930,
+          "stories": null,
+          "is_curated_historical": false,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            568.127,
+            -932.5,
+            1.82,
+            4.403,
+            0.0,
+            0.0,
+            0.0,
+            8.268,
+            0.0,
+            0.0,
+            0.0,
+            1.82
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1183_3411623.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1183_3411623",
+          "condition_state": "intact",
+          "edtf_raw": "1930/2026-12",
+          "valid_from_iso": "1930-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1930-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 3.64,
+          "narrative": "NYC Open Data footprint (BIN 3411623, built ~1930, Class Q1).",
+          "bbl": "3011830001",
+          "bin": "3411623",
+          "block": "1183",
+          "address": "1000 FLATBUSH AVENUE",
+          "bldgclass": "Q1",
+          "year_built": 1930,
+          "stories": null,
+          "is_curated_historical": false,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            574.502,
+            -933.059,
+            1.425,
+            3.673,
+            0.0,
+            0.0,
+            0.0,
+            9.542,
+            0.0,
+            0.0,
+            0.0,
+            1.425
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1183_3411598.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1183_3411598",
+          "condition_state": "intact",
+          "edtf_raw": "1930/2026-12",
+          "valid_from_iso": "1930-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1930-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 2.85,
+          "narrative": "NYC Open Data footprint (BIN 3411598, built ~1930, Class Q1).",
+          "bbl": "3011830001",
+          "bin": "3411598",
+          "block": "1183",
+          "address": "1000 FLATBUSH AVENUE",
+          "bldgclass": "Q1",
+          "year_built": 1930,
+          "stories": null,
+          "is_curated_historical": false,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            581.484,
+            -946.262,
+            1.455,
+            6.495,
+            0.0,
+            0.0,
+            0.0,
+            4.148,
+            0.0,
+            0.0,
+            0.0,
+            1.455
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1183_3411712.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1183_3411712",
+          "condition_state": "intact",
+          "edtf_raw": "1930/2026-12",
+          "valid_from_iso": "1930-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1930-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 2.91,
+          "narrative": "NYC Open Data footprint (BIN 3411712, built ~1930, Class Q1).",
+          "bbl": "3011830001",
+          "bin": "3411712",
+          "block": "1183",
+          "address": "1000 FLATBUSH AVENUE",
+          "bldgclass": "Q1",
+          "year_built": 1930,
+          "stories": null,
+          "is_curated_historical": false,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            584.728,
+            -974.869,
+            2.62,
+            8.516,
+            0.0,
+            0.0,
+            0.0,
+            4.514,
+            0.0,
+            0.0,
+            0.0,
+            2.62
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1183_3411697.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1183_3411697",
+          "condition_state": "intact",
+          "edtf_raw": "1930/2026-12",
+          "valid_from_iso": "1930-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1930-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 5.24,
+          "narrative": "NYC Open Data footprint (BIN 3411697, built ~1930, Class Q1).",
+          "bbl": "3011830001",
+          "bin": "3411697",
+          "block": "1183",
+          "address": "1000 FLATBUSH AVENUE",
+          "bldgclass": "Q1",
+          "year_built": 1930,
+          "stories": null,
+          "is_curated_historical": false,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            580.333,
+            -995.388,
+            2.645,
+            6.146,
+            0.0,
+            0.0,
+            0.0,
+            7.521,
+            0.0,
+            0.0,
+            0.0,
+            2.645
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1183_3411613.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1183_3411613",
+          "condition_state": "intact",
+          "edtf_raw": "1930/2026-12",
+          "valid_from_iso": "1930-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1930-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 5.29,
+          "narrative": "NYC Open Data footprint (BIN 3411613, built ~1930, Class Q1).",
+          "bbl": "3011830001",
+          "bin": "3411613",
+          "block": "1183",
+          "address": "1000 FLATBUSH AVENUE",
+          "bldgclass": "Q1",
+          "year_built": 1930,
+          "stories": null,
+          "is_curated_historical": false,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            538.222,
+            -1121.83,
+            1.83,
+            10.84,
+            0.0,
+            0.0,
+            0.0,
+            4.974,
+            0.0,
+            0.0,
+            0.0,
+            1.83
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1183_3398161.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1183_3398161",
+          "condition_state": "intact",
+          "edtf_raw": "2021/2026-12",
+          "valid_from_iso": "2021-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[2021-01-01,2027-01-01)",
+          "epistemic_tier": 2,
+          "surface_epistemic_tiers": {
+            "street_facade": 2,
+            "side_rear": 2,
+            "roof": 2
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 3.66,
+          "narrative": "NYC Open Data footprint (BIN 3398161, built ~2021, Class Q1).",
+          "bbl": "3011830001",
+          "bin": "3398161",
+          "block": "1183",
+          "address": "1000 FLATBUSH AVENUE",
+          "bldgclass": "Q1",
+          "year_built": 2021,
+          "stories": null,
+          "is_curated_historical": false,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            601.196,
+            -1098.532,
+            6.25,
+            13.922,
+            0.0,
+            0.0,
+            0.0,
+            17.695,
+            0.0,
+            0.0,
+            0.0,
+            6.25
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1183_3029669.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1183_3029669",
+          "condition_state": "intact",
+          "edtf_raw": "1913/2026-12",
+          "valid_from_iso": "1913-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1913-01-01,2027-01-01)",
+          "epistemic_tier": 2,
+          "surface_epistemic_tiers": {
+            "street_facade": 2,
+            "side_rear": 2,
+            "roof": 2
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 12.5,
+          "narrative": "NYC Open Data footprint (BIN 3029669, built ~1913, Class U5).",
+          "bbl": "3011830051",
+          "bin": "3029669",
+          "block": "1183",
+          "address": "35 WASHINGTON AVENUE",
+          "bldgclass": "U5",
+          "year_built": 1913,
+          "stories": null,
+          "is_curated_historical": false,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            -1.654,
+            106.306,
+            9.54,
+            23.542,
+            0.0,
+            0.0,
+            0.0,
+            36.066,
+            0.0,
+            0.0,
+            0.0,
+            9.54
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1171_3029333.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1171_3029333",
+          "condition_state": "intact",
+          "edtf_raw": "1940/2026-12",
+          "valid_from_iso": "1940-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1940-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 19.08,
+          "narrative": "NYC Open Data footprint (BIN 3029333, built ~1940, Class D4).",
+          "bbl": "3011710019",
+          "bin": "3029333",
+          "block": "1171",
+          "address": "60 PLAZA ST EAST",
+          "bldgclass": "D4",
+          "year_built": 1940,
+          "stories": 6.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            30.08,
+            102.991,
+            8.86,
+            16.871,
+            0.0,
+            0.0,
+            0.0,
+            20.505,
+            0.0,
+            0.0,
+            0.0,
+            8.86
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1171_3029332.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1171_3029332",
+          "condition_state": "intact",
+          "edtf_raw": "1917/2026-12",
+          "valid_from_iso": "1917-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1917-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 17.72,
+          "narrative": "NYC Open Data footprint (BIN 3029332, built ~1917, Class C1).",
+          "bbl": "3011710014",
+          "bin": "3029332",
+          "block": "1171",
+          "address": "285 ST JOHNS PLACE",
+          "bldgclass": "C1",
+          "year_built": 1917,
+          "stories": 6.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            119.634,
+            0.383,
+            1.83,
+            5.875,
+            0.0,
+            0.0,
+            0.0,
+            10.264,
+            0.0,
+            0.0,
+            0.0,
+            1.83
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1179_3029618.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1179_3029618",
+          "condition_state": "intact",
+          "edtf_raw": "1930/2026-12",
+          "valid_from_iso": "1930-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1930-01-01,2027-01-01)",
+          "epistemic_tier": 2,
+          "surface_epistemic_tiers": {
+            "street_facade": 2,
+            "side_rear": 2,
+            "roof": 2
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 3.66,
+          "narrative": "NYC Open Data footprint (BIN 3029618, built ~1930, Class G1).",
+          "bbl": "3011790001",
+          "bin": "3029618",
+          "block": "1179",
+          "address": "268 LINCOLN PLACE",
+          "bldgclass": "G1",
+          "year_built": 1930,
+          "stories": 1.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            121.046,
+            -29.358,
+            21.81,
+            17.384,
+            0.0,
+            0.0,
+            0.0,
+            19.309,
+            0.0,
+            0.0,
+            0.0,
+            21.81
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1179_3029636.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1179_3029636",
+          "condition_state": "intact",
+          "edtf_raw": "1926/2026-12",
+          "valid_from_iso": "1926-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1926-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 43.62,
+          "narrative": "NYC Open Data footprint (BIN 3029636, built ~1926, Class D4).",
+          "bbl": "3011790096",
+          "bin": "3029636",
+          "block": "1179",
+          "address": "41 EASTERN PARKWAY",
+          "bldgclass": "D4",
+          "year_built": 1926,
+          "stories": 12.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            60.949,
+            119.058,
+            10.625,
+            27.497,
+            0.0,
+            0.0,
+            0.0,
+            27.697,
+            0.0,
+            0.0,
+            0.0,
+            10.625
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1171_3029331.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1171_3029331",
+          "condition_state": "intact",
+          "edtf_raw": "1923/2026-12",
+          "valid_from_iso": "1923-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1923-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 21.25,
+          "narrative": "NYC Open Data footprint (BIN 3029331, built ~1923, Class D4).",
+          "bbl": "3011710007",
+          "bin": "3029331",
+          "block": "1171",
+          "address": "295 ST JOHNS PLACE",
+          "bldgclass": "D4",
+          "year_built": 1923,
+          "stories": 6.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            137.155,
+            -1.806,
+            7.125,
+            14.031,
+            0.0,
+            0.0,
+            0.0,
+            10.609,
+            0.0,
+            0.0,
+            0.0,
+            7.125
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1179_3029619.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1179_3029619",
+          "condition_state": "intact",
+          "edtf_raw": "1922/2026-12",
+          "valid_from_iso": "1922-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1922-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 14.25,
+          "narrative": "NYC Open Data footprint (BIN 3029619, built ~1922, Class C1).",
+          "bbl": "3011790003",
+          "bin": "3029619",
+          "block": "1179",
+          "address": "272 LINCOLN PLACE",
+          "bldgclass": "C1",
+          "year_built": 1922,
+          "stories": 4.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            8.611,
+            137.602,
+            7.47,
+            15.185,
+            0.0,
+            0.0,
+            0.0,
+            16.499,
+            0.0,
+            0.0,
+            0.0,
+            7.47
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1171_3029334.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1171_3029334",
+          "condition_state": "intact",
+          "edtf_raw": "1916/2026-12",
+          "valid_from_iso": "1916-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1916-01-01,2027-01-01)",
+          "epistemic_tier": 2,
+          "surface_epistemic_tiers": {
+            "street_facade": 2,
+            "side_rear": 2,
+            "roof": 2
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 14.94,
+          "narrative": "NYC Open Data footprint (BIN 3029334, built ~1916, Class R2).",
+          "bbl": "3011717503",
+          "bin": "3029334",
+          "block": "1171",
+          "address": "20 BUTLER PLACE",
+          "bldgclass": "R2",
+          "year_built": 1916,
+          "stories": 4.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            21.961,
+            146.867,
+            7.62,
+            14.529,
+            0.0,
+            0.0,
+            0.0,
+            17.047,
+            0.0,
+            0.0,
+            0.0,
+            7.62
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1171_3029335.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1171_3029335",
+          "condition_state": "intact",
+          "edtf_raw": "1916/2026-12",
+          "valid_from_iso": "1916-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1916-01-01,2027-01-01)",
+          "epistemic_tier": 2,
+          "surface_epistemic_tiers": {
+            "street_facade": 2,
+            "side_rear": 2,
+            "roof": 2
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 15.24,
+          "narrative": "NYC Open Data footprint (BIN 3029335, built ~1916, Class R2).",
+          "bbl": "3011717503",
+          "bin": "3029335",
+          "block": "1171",
+          "address": "20 BUTLER PLACE",
+          "bldgclass": "R2",
+          "year_built": 1916,
+          "stories": 4.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            152.045,
+            -39.062,
+            10.1,
+            18.07,
+            0.0,
+            0.0,
+            0.0,
+            16.718,
+            0.0,
+            0.0,
+            0.0,
+            10.1
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1179_3029635.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1179_3029635",
+          "condition_state": "intact",
+          "edtf_raw": "1925/2026-12",
+          "valid_from_iso": "1925-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1925-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 20.2,
+          "narrative": "NYC Open Data footprint (BIN 3029635, built ~1925, Class D4).",
+          "bbl": "3011790092",
+          "bin": "3029635",
+          "block": "1179",
+          "address": "55 EASTERN PARKWAY",
+          "bldgclass": "D4",
+          "year_built": 1925,
+          "stories": 6.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            36.882,
+            156.914,
+            7.165,
+            15.224,
+            0.0,
+            0.0,
+            0.0,
+            16.627,
+            0.0,
+            0.0,
+            0.0,
+            7.165
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1171_3388743.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1171_3388743",
+          "condition_state": "intact",
+          "edtf_raw": "1916/2026-12",
+          "valid_from_iso": "1916-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1916-01-01,2027-01-01)",
+          "epistemic_tier": 2,
+          "surface_epistemic_tiers": {
+            "street_facade": 2,
+            "side_rear": 2,
+            "roof": 2
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 14.33,
+          "narrative": "NYC Open Data footprint (BIN 3388743, built ~1916, Class RD).",
+          "bbl": "3011717502",
+          "bin": "3388743",
+          "block": "1171",
+          "address": "34 BUTLER PLACE",
+          "bldgclass": "RD",
+          "year_built": 1916,
+          "stories": null,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            163.044,
+            -8.9,
+            7.16,
+            14.081,
+            0.0,
+            0.0,
+            0.0,
+            10.546,
+            0.0,
+            0.0,
+            0.0,
+            7.16
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1179_3029620.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1179_3029620",
+          "condition_state": "intact",
+          "edtf_raw": "1922/2026-12",
+          "valid_from_iso": "1922-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1922-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 14.32,
+          "narrative": "NYC Open Data footprint (BIN 3029620, built ~1922, Class C1).",
+          "bbl": "3011790007",
+          "bin": "3029620",
+          "block": "1179",
+          "address": "290 LINCOLN PLACE",
+          "bldgclass": "C1",
+          "year_built": 1922,
+          "stories": 4.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            94.878,
+            133.25,
+            12.345,
+            22.131,
+            0.0,
+            0.0,
+            0.0,
+            25.623,
+            0.0,
+            0.0,
+            0.0,
+            12.345
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1171_3029330.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1171_3029330",
+          "condition_state": "intact",
+          "edtf_raw": "1921/2026-12",
+          "valid_from_iso": "1921-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1921-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 24.69,
+          "narrative": "NYC Open Data footprint (BIN 3029330, built ~1921, Class D4).",
+          "bbl": "3011710002",
+          "bin": "3029330",
+          "block": "1171",
+          "address": "315 ST JOHNS PLACE",
+          "bldgclass": "D4",
+          "year_built": 1921,
+          "stories": 6.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            50.257,
+            166.039,
+            7.315,
+            14.644,
+            0.0,
+            0.0,
+            0.0,
+            17.038,
+            0.0,
+            0.0,
+            0.0,
+            7.315
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1171_3388742.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1171_3388742",
+          "condition_state": "intact",
+          "edtf_raw": "2005/2026-12",
+          "valid_from_iso": "2005-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[2005-01-01,2027-01-01)",
+          "epistemic_tier": 2,
+          "surface_epistemic_tiers": {
+            "street_facade": 2,
+            "side_rear": 2,
+            "roof": 2
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 14.63,
+          "narrative": "NYC Open Data footprint (BIN 3388742, built ~2005, Class RD).",
+          "bbl": "3011717502",
+          "bin": "3388742",
+          "block": "1171",
+          "address": "34 BUTLER PLACE",
+          "bldgclass": "RD",
+          "year_built": 2005,
+          "stories": null,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            119.992,
+            125.113,
+            5.475,
+            7.039,
+            0.0,
+            0.0,
+            0.0,
+            6.137,
+            0.0,
+            0.0,
+            0.0,
+            5.475
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1171_3029329.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1171_3029329",
+          "condition_state": "intact",
+          "edtf_raw": "1915/2026-12",
+          "valid_from_iso": "1915-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1915-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 10.95,
+          "narrative": "NYC Open Data footprint (BIN 3029329, built ~1915, Class S2).",
+          "bbl": "3011710001",
+          "bin": "3029329",
+          "block": "1171",
+          "address": "323 ST JOHNS PLACE",
+          "bldgclass": "S2",
+          "year_built": 1915,
+          "stories": 3.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            119.851,
+            134.178,
+            5.56,
+            8.741,
+            0.0,
+            0.0,
+            0.0,
+            5.085,
+            0.0,
+            0.0,
+            0.0,
+            5.56
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1171_3029349.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1171_3029349",
+          "condition_state": "intact",
+          "edtf_raw": "1915/2026-12",
+          "valid_from_iso": "1915-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1915-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 11.12,
+          "narrative": "NYC Open Data footprint (BIN 3029349, built ~1915, Class S2).",
+          "bbl": "3011710061",
+          "bin": "3029349",
+          "block": "1171",
+          "address": "198 UNDERHILL AVENUE",
+          "bldgclass": "S2",
+          "year_built": 1915,
+          "stories": 3.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            120.953,
+            140.049,
+            5.305,
+            9.2,
+            0.0,
+            0.0,
+            0.0,
+            5.165,
+            0.0,
+            0.0,
+            0.0,
+            5.305
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1171_3029350.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1171_3029350",
+          "condition_state": "intact",
+          "edtf_raw": "1915/2026-12",
+          "valid_from_iso": "1915-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1915-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 10.61,
+          "narrative": "NYC Open Data footprint (BIN 3029350, built ~1915, Class C0).",
+          "bbl": "3011710160",
+          "bin": "3029350",
+          "block": "1171",
+          "address": "196 UNDERHILL AVENUE",
+          "bldgclass": "C0",
+          "year_built": 1915,
+          "stories": 3.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            182.038,
+            -44.866,
+            10.78,
+            18.916,
+            0.0,
+            0.0,
+            0.0,
+            20.087,
+            0.0,
+            0.0,
+            0.0,
+            10.78
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1179_3029634.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1179_3029634",
+          "condition_state": "intact",
+          "edtf_raw": "1930/2026-12",
+          "valid_from_iso": "1930-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1930-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 21.56,
+          "narrative": "NYC Open Data footprint (BIN 3029634, built ~1930, Class D4).",
+          "bbl": "3011790085",
+          "bin": "3029634",
+          "block": "1179",
+          "address": "61 EASTERN PARKWAY",
+          "bldgclass": "D4",
+          "year_built": 1930,
+          "stories": 6.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            190.664,
+            -15.368,
+            7.135,
+            15.497,
+            0.0,
+            0.0,
+            0.0,
+            9.783,
+            0.0,
+            0.0,
+            0.0,
+            7.135
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1179_3029621.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1179_3029621",
+          "condition_state": "intact",
+          "edtf_raw": "1923/2026-12",
+          "valid_from_iso": "1923-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1923-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 14.27,
+          "narrative": "NYC Open Data footprint (BIN 3029621, built ~1923, Class C1).",
+          "bbl": "3011790011",
+          "bin": "3029621",
+          "block": "1179",
+          "address": "292 LINCOLN PLACE",
+          "bldgclass": "C1",
+          "year_built": 1923,
+          "stories": 4.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            122.514,
+            145.839,
+            5.235,
+            9.2,
+            0.0,
+            0.0,
+            0.0,
+            5.165,
+            0.0,
+            0.0,
+            0.0,
+            5.235
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1171_3029348.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1171_3029348",
+          "condition_state": "intact",
+          "edtf_raw": "1915/2026-12",
+          "valid_from_iso": "1915-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1915-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 10.47,
+          "narrative": "NYC Open Data footprint (BIN 3029348, built ~1915, Class C0).",
+          "bbl": "3011710060",
+          "bin": "3029348",
+          "block": "1171",
+          "address": "194 UNDERHILL AVENUE",
+          "bldgclass": "C0",
+          "year_built": 1915,
+          "stories": 3.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            75.466,
+            180.657,
+            11.58,
+            22.61,
+            0.0,
+            0.0,
+            0.0,
+            27.252,
+            0.0,
+            0.0,
+            0.0,
+            11.58
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1171_3251011.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1171_3251011",
+          "condition_state": "intact",
+          "edtf_raw": "1925/2026-12",
+          "valid_from_iso": "1925-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1925-01-01,2027-01-01)",
+          "epistemic_tier": 2,
+          "surface_epistemic_tiers": {
+            "street_facade": 2,
+            "side_rear": 2,
+            "roof": 2
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 23.16,
+          "narrative": "NYC Open Data footprint (BIN 3251011, built ~1925, Class R4).",
+          "bbl": "3011717501",
+          "bin": "3251011",
+          "block": "1171",
+          "address": "44 BUTLER PLACE",
+          "bldgclass": "R4",
+          "year_built": 1925,
+          "stories": 6.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            124.075,
+            151.63,
+            5.165,
+            9.2,
+            0.0,
+            0.0,
+            0.0,
+            5.165,
+            0.0,
+            0.0,
+            0.0,
+            5.165
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1171_3029347.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1171_3029347",
+          "condition_state": "intact",
+          "edtf_raw": "1915/2026-12",
+          "valid_from_iso": "1915-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1915-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 10.33,
+          "narrative": "NYC Open Data footprint (BIN 3029347, built ~1915, Class S2).",
+          "bbl": "3011710059",
+          "bin": "3029347",
+          "block": "1171",
+          "address": "192 UNDERHILL AVENUE",
+          "bldgclass": "S2",
+          "year_built": 1915,
+          "stories": 3.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            125.636,
+            157.42,
+            5.245,
+            9.2,
+            0.0,
+            0.0,
+            0.0,
+            5.165,
+            0.0,
+            0.0,
+            0.0,
+            5.245
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1171_3029346.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1171_3029346",
+          "condition_state": "intact",
+          "edtf_raw": "1915/2026-12",
+          "valid_from_iso": "1915-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1915-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 10.49,
+          "narrative": "NYC Open Data footprint (BIN 3029346, built ~1915, Class S2).",
+          "bbl": "3011710058",
+          "bin": "3029346",
+          "block": "1171",
+          "address": "190 UNDERHILL AVENUE",
+          "bldgclass": "S2",
+          "year_built": 1915,
+          "stories": 3.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            199.772,
+            -49.497,
+            10.465,
+            7.44,
+            0.0,
+            0.0,
+            0.0,
+            16.878,
+            0.0,
+            0.0,
+            0.0,
+            10.465
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1179_3029633.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1179_3029633",
+          "condition_state": "intact",
+          "edtf_raw": "1926/2026-12",
+          "valid_from_iso": "1926-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1926-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 20.93,
+          "narrative": "NYC Open Data footprint (BIN 3029633, built ~1926, Class D7).",
+          "bbl": "3011790083",
+          "bin": "3029633",
+          "block": "1179",
+          "address": "73 EASTERN PARKWAY",
+          "bldgclass": "D7",
+          "year_built": 1926,
+          "stories": 6.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            127.186,
+            163.167,
+            5.135,
+            9.188,
+            0.0,
+            0.0,
+            0.0,
+            5.121,
+            0.0,
+            0.0,
+            0.0,
+            5.135
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1171_3029345.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1171_3029345",
+          "condition_state": "intact",
+          "edtf_raw": "1915/2026-12",
+          "valid_from_iso": "1915-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1915-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 10.27,
+          "narrative": "NYC Open Data footprint (BIN 3029345, built ~1915, Class C0).",
+          "bbl": "3011710057",
+          "bin": "3029345",
+          "block": "1171",
+          "address": "188 UNDERHILL AVENUE",
+          "bldgclass": "C0",
+          "year_built": 1915,
+          "stories": 3.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            208.443,
+            -19.693,
+            5.515,
+            5.064,
+            0.0,
+            0.0,
+            0.0,
+            6.014,
+            0.0,
+            0.0,
+            0.0,
+            5.515
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1179_3389855.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1179_3389855",
+          "condition_state": "intact",
+          "edtf_raw": "2004/2026-12",
+          "valid_from_iso": "2004-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[2004-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 11.03,
+          "narrative": "NYC Open Data footprint (BIN 3389855, built ~2004, Class B1).",
+          "bbl": "3011790016",
+          "bin": "3389855",
+          "block": "1179",
+          "address": "306 LINCOLN PLACE",
+          "bldgclass": "B1",
+          "year_built": 2004,
+          "stories": 3.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            128.661,
+            168.64,
+            5.29,
+            9.126,
+            0.0,
+            0.0,
+            0.0,
+            4.892,
+            0.0,
+            0.0,
+            0.0,
+            5.29
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1171_3029344.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1171_3029344",
+          "condition_state": "intact",
+          "edtf_raw": "1915/2026-12",
+          "valid_from_iso": "1915-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1915-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 10.58,
+          "narrative": "NYC Open Data footprint (BIN 3029344, built ~1915, Class S2).",
+          "bbl": "3011710056",
+          "bin": "3029344",
+          "block": "1171",
+          "address": "186 UNDERHILL AVENUE",
+          "bldgclass": "S2",
+          "year_built": 1915,
+          "stories": 3.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            102.606,
+            191.273,
+            8.63,
+            13.609,
+            0.0,
+            0.0,
+            0.0,
+            14.729,
+            0.0,
+            0.0,
+            0.0,
+            8.63
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1171_3029339.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1171_3029339",
+          "condition_state": "intact",
+          "edtf_raw": "1931/2026-12",
+          "valid_from_iso": "1931-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1931-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 17.26,
+          "narrative": "NYC Open Data footprint (BIN 3029339, built ~1931, Class D4).",
+          "bbl": "3011710048",
+          "bin": "3029339",
+          "block": "1171",
+          "address": "328 STERLING PLACE",
+          "bldgclass": "D4",
+          "year_built": 1931,
+          "stories": 5.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            130.168,
+            174.229,
+            5.05,
+            9.219,
+            0.0,
+            0.0,
+            0.0,
+            5.237,
+            0.0,
+            0.0,
+            0.0,
+            5.05
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1171_3029343.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1171_3029343",
+          "condition_state": "intact",
+          "edtf_raw": "1915/2026-12",
+          "valid_from_iso": "1915-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1915-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 10.1,
+          "narrative": "NYC Open Data footprint (BIN 3029343, built ~1915, Class S2).",
+          "bbl": "3011710055",
+          "bin": "3029343",
+          "block": "1171",
+          "address": "184 UNDERHILL AVENUE",
+          "bldgclass": "S2",
+          "year_built": 1915,
+          "stories": 3.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            213.462,
+            -45.202,
+            9.225,
+            13.842,
+            0.0,
+            0.0,
+            0.0,
+            26.93,
+            0.0,
+            0.0,
+            0.0,
+            9.225
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1179_3029622.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1179_3029622",
+          "condition_state": "intact",
+          "edtf_raw": "1921/2026-12",
+          "valid_from_iso": "1921-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1921-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 18.45,
+          "narrative": "NYC Open Data footprint (BIN 3029622, built ~1921, Class C6).",
+          "bbl": "3011790017",
+          "bin": "3029622",
+          "block": "1179",
+          "address": "77 EASTERN PARKWAY",
+          "bldgclass": "C6",
+          "year_built": 1921,
+          "stories": 5.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            131.768,
+            180.163,
+            5.125,
+            9.219,
+            0.0,
+            0.0,
+            0.0,
+            5.237,
+            0.0,
+            0.0,
+            0.0,
+            5.125
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1171_3029342.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1171_3029342",
+          "condition_state": "intact",
+          "edtf_raw": "1915/2026-12",
+          "valid_from_iso": "1915-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1915-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 10.25,
+          "narrative": "NYC Open Data footprint (BIN 3029342, built ~1915, Class C0).",
+          "bbl": "3011710054",
+          "bin": "3029342",
+          "block": "1171",
+          "address": "182 UNDERHILL AVENUE",
+          "bldgclass": "C0",
+          "year_built": 1915,
+          "stories": 3.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            117.787,
+            191.418,
+            1.8,
+            3.715,
+            0.0,
+            0.0,
+            0.0,
+            2.583,
+            0.0,
+            0.0,
+            0.0,
+            1.8
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1171_3414953.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1171_3414953",
+          "condition_state": "intact",
+          "edtf_raw": "1910/2026-12",
+          "valid_from_iso": "1910-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1910-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 3.6,
+          "narrative": "NYC Open Data footprint (BIN 3414953, built ~1910, Class S2).",
+          "bbl": "3011710053",
+          "bin": "3414953",
+          "block": "1171",
+          "address": "180 UNDERHILL AVENUE",
+          "bldgclass": "S2",
+          "year_built": 1910,
+          "stories": 3.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            133.368,
+            186.097,
+            5.155,
+            9.219,
+            0.0,
+            0.0,
+            0.0,
+            5.237,
+            0.0,
+            0.0,
+            0.0,
+            5.155
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1171_3029341.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1171_3029341",
+          "condition_state": "intact",
+          "edtf_raw": "1910/2026-12",
+          "valid_from_iso": "1910-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1910-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 10.31,
+          "narrative": "NYC Open Data footprint (BIN 3029341, built ~1910, Class S2).",
+          "bbl": "3011710053",
+          "bin": "3029341",
+          "block": "1171",
+          "address": "180 UNDERHILL AVENUE",
+          "bldgclass": "S2",
+          "year_built": 1910,
+          "stories": 3.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            131.061,
+            192.982,
+            7.1,
+            13.075,
+            0.0,
+            0.0,
+            0.0,
+            6.188,
+            0.0,
+            0.0,
+            0.0,
+            7.1
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1171_3029340.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1171_3029340",
+          "condition_state": "intact",
+          "edtf_raw": "1899/2026-12",
+          "valid_from_iso": "1899-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1899-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 14.2,
+          "narrative": "NYC Open Data footprint (BIN 3029340, built ~1899, Class C7).",
+          "bbl": "3011710052",
+          "bin": "3029340",
+          "block": "1171",
+          "address": "340 STERLING PLACE",
+          "bldgclass": "C7",
+          "year_built": 1899,
+          "stories": 4.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            232.852,
+            -61.891,
+            10.985,
+            18.755,
+            0.0,
+            0.0,
+            0.0,
+            20.205,
+            0.0,
+            0.0,
+            0.0,
+            10.985
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1179_3029632.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1179_3029632",
+          "condition_state": "intact",
+          "edtf_raw": "1922/2026-12",
+          "valid_from_iso": "1922-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1922-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 21.97,
+          "narrative": "NYC Open Data footprint (BIN 3029632, built ~1922, Class D1).",
+          "bbl": "3011790076",
+          "bin": "3029632",
+          "block": "1179",
+          "address": "85 EASTERN PARKWAY",
+          "bldgclass": "D1",
+          "year_built": 1922,
+          "stories": 6.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            241.78,
+            -30.824,
+            7.015,
+            15.82,
+            0.0,
+            0.0,
+            0.0,
+            11.108,
+            0.0,
+            0.0,
+            0.0,
+            7.015
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1179_3029623.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1179_3029623",
+          "condition_state": "intact",
+          "edtf_raw": "1922/2026-12",
+          "valid_from_iso": "1922-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1922-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 14.03,
+          "narrative": "NYC Open Data footprint (BIN 3029623, built ~1922, Class C1).",
+          "bbl": "3011790019",
+          "bin": "3029623",
+          "block": "1179",
+          "address": "320 LINCOLN PLACE",
+          "bldgclass": "C1",
+          "year_built": 1922,
+          "stories": 4.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            261.022,
+            -74.483,
+            11.205,
+            18.178,
+            0.0,
+            0.0,
+            0.0,
+            17.675,
+            0.0,
+            0.0,
+            0.0,
+            11.205
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1179_3029631.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1179_3029631",
+          "condition_state": "intact",
+          "edtf_raw": "1925/2026-12",
+          "valid_from_iso": "1925-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1925-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 22.41,
+          "narrative": "NYC Open Data footprint (BIN 3029631, built ~1925, Class D1).",
+          "bbl": "3011790071",
+          "bin": "3029631",
+          "block": "1179",
+          "address": "95 EASTERN PARKWAY",
+          "bldgclass": "D1",
+          "year_built": 1925,
+          "stories": 6.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            270.521,
+            -42.166,
+            10.575,
+            16.662,
+            0.0,
+            0.0,
+            0.0,
+            14.6,
+            0.0,
+            0.0,
+            0.0,
+            10.575
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1179_3029624.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1179_3029624",
+          "condition_state": "intact",
+          "edtf_raw": "1925/2026-12",
+          "valid_from_iso": "1925-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1925-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 21.15,
+          "narrative": "NYC Open Data footprint (BIN 3029624, built ~1925, Class D1).",
+          "bbl": "3011790023",
+          "bin": "3029624",
+          "block": "1179",
+          "address": "326 LINCOLN PLACE",
+          "bldgclass": "D1",
+          "year_built": 1925,
+          "stories": 6.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            298.417,
+            -51.965,
+            8.805,
+            17.828,
+            0.0,
+            0.0,
+            0.0,
+            16.004,
+            0.0,
+            0.0,
+            0.0,
+            8.805
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1179_3029625.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1179_3029625",
+          "condition_state": "intact",
+          "edtf_raw": "1922/2026-12",
+          "valid_from_iso": "1922-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1922-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 17.61,
+          "narrative": "NYC Open Data footprint (BIN 3029625, built ~1922, Class C6).",
+          "bbl": "3011790027",
+          "bin": "3029625",
+          "block": "1179",
+          "address": "338 LINCOLN PLACE",
+          "bldgclass": "C6",
+          "year_built": 1922,
+          "stories": 4.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            289.774,
+            -84.856,
+            14.155,
+            17.901,
+            0.0,
+            0.0,
+            0.0,
+            17.439,
+            0.0,
+            0.0,
+            0.0,
+            14.155
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1179_3029630.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1179_3029630",
+          "condition_state": "intact",
+          "edtf_raw": "1922/2026-12",
+          "valid_from_iso": "1922-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1922-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 28.31,
+          "narrative": "NYC Open Data footprint (BIN 3029630, built ~1922, Class D4).",
+          "bbl": "3011790066",
+          "bin": "3029630",
+          "block": "1179",
+          "address": "115 EASTERN PARKWAY",
+          "bldgclass": "D4",
+          "year_built": 1922,
+          "stories": 6.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            328.289,
+            -58.832,
+            8.88,
+            17.997,
+            0.0,
+            0.0,
+            0.0,
+            15.084,
+            0.0,
+            0.0,
+            0.0,
+            8.88
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1179_3341924.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1179_3341924",
+          "condition_state": "intact",
+          "edtf_raw": "1922/2026-12",
+          "valid_from_iso": "1922-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1922-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 17.76,
+          "narrative": "NYC Open Data footprint (BIN 3341924, built ~1922, Class C6).",
+          "bbl": "3011790027",
+          "bin": "3341924",
+          "block": "1179",
+          "address": "338 LINCOLN PLACE",
+          "bldgclass": "C6",
+          "year_built": 1922,
+          "stories": 4.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            319.237,
+            -94.622,
+            11.385,
+            18.617,
+            0.0,
+            0.0,
+            0.0,
+            20.847,
+            0.0,
+            0.0,
+            0.0,
+            11.385
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1179_3029629.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1179_3029629",
+          "condition_state": "intact",
+          "edtf_raw": "1923/2026-12",
+          "valid_from_iso": "1923-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1923-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 22.77,
+          "narrative": "NYC Open Data footprint (BIN 3029629, built ~1923, Class D4).",
+          "bbl": "3011790061",
+          "bin": "3029629",
+          "block": "1179",
+          "address": "125 EASTERN PARKWAY",
+          "bldgclass": "D4",
+          "year_built": 1923,
+          "stories": 6.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            373.706,
+            -65.933,
+            10.085,
+            30.805,
+            0.0,
+            0.0,
+            0.0,
+            14.054,
+            0.0,
+            0.0,
+            0.0,
+            10.085
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1179_3029627.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1179_3029627",
+          "condition_state": "intact",
+          "edtf_raw": "1927/2026-12",
+          "valid_from_iso": "1927-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1927-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 20.17,
+          "narrative": "NYC Open Data footprint (BIN 3029627, built ~1927, Class D1).",
+          "bbl": "3011790037",
+          "bin": "3029627",
+          "block": "1179",
+          "address": "364 LINCOLN PLACE",
+          "bldgclass": "D1",
+          "year_built": 1927,
+          "stories": 6.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            363.663,
+            -106.615,
+            26.115,
+            34.936,
+            0.0,
+            0.0,
+            0.0,
+            32.159,
+            0.0,
+            0.0,
+            0.0,
+            26.115
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1179_3029628.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1179_3029628",
+          "condition_state": "intact",
+          "edtf_raw": "1926/2026-12",
+          "valid_from_iso": "1926-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1926-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 52.23,
+          "narrative": "NYC Open Data footprint (BIN 3029628, built ~1926, Class D4).",
+          "bbl": "3011790047",
+          "bin": "3029628",
+          "block": "1179",
+          "address": "135 EASTERN PARKWAY",
+          "bldgclass": "D4",
+          "year_built": 1926,
+          "stories": 15.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            396.522,
+            -123.848,
+            10.555,
+            11.238,
+            0.0,
+            0.0,
+            0.0,
+            19.986,
+            0.0,
+            0.0,
+            0.0,
+            10.555
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1179_3324440.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1179_3324440",
+          "condition_state": "intact",
+          "edtf_raw": "1927/2026-12",
+          "valid_from_iso": "1927-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1927-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 21.11,
+          "narrative": "NYC Open Data footprint (BIN 3324440, built ~1927, Class D1).",
+          "bbl": "3011790097",
+          "bin": "3324440",
+          "block": "1179",
+          "address": "159 EASTERN PARKWAY",
+          "bldgclass": "D1",
+          "year_built": 1927,
+          "stories": 7.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            408.671,
+            -82.379,
+            12.1,
+            10.606,
+            0.0,
+            0.0,
+            0.0,
+            14.395,
+            0.0,
+            0.0,
+            0.0,
+            12.1
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1179_3324439.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1179_3324439",
+          "condition_state": "intact",
+          "edtf_raw": "1927/2026-12",
+          "valid_from_iso": "1927-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1927-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 24.2,
+          "narrative": "NYC Open Data footprint (BIN 3324439, built ~1927, Class D1).",
+          "bbl": "3011790097",
+          "bin": "3324439",
+          "block": "1179",
+          "address": "159 EASTERN PARKWAY",
+          "bldgclass": "D1",
+          "year_built": 1927,
+          "stories": 7.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            416.173,
+            -127.814,
+            10.97,
+            16.026,
+            0.0,
+            0.0,
+            0.0,
+            21.719,
+            0.0,
+            0.0,
+            0.0,
+            10.97
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1179_3029642.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1179_3029642",
+          "condition_state": "intact",
+          "edtf_raw": "1916/2026-12",
+          "valid_from_iso": "1916-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1916-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 21.94,
+          "narrative": "NYC Open Data footprint (BIN 3029642, built ~1916, Class D1).",
+          "bbl": "3011790117",
+          "bin": "3029642",
+          "block": "1179",
+          "address": "163 EASTERN PARKWAY",
+          "bldgclass": "D1",
+          "year_built": 1916,
+          "stories": 6.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            427.125,
+            -86.998,
+            7.225,
+            14.375,
+            0.0,
+            0.0,
+            0.0,
+            14.765,
+            0.0,
+            0.0,
+            0.0,
+            7.225
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1179_3029637.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1179_3029637",
+          "condition_state": "intact",
+          "edtf_raw": "1917/2026-12",
+          "valid_from_iso": "1917-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1917-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 14.45,
+          "narrative": "NYC Open Data footprint (BIN 3029637, built ~1917, Class C6).",
+          "bbl": "3011790099",
+          "bin": "3029637",
+          "block": "1179",
+          "address": "394 LINCOLN PLACE",
+          "bldgclass": "C6",
+          "year_built": 1917,
+          "stories": 4.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            429.508,
+            -136.473,
+            10.28,
+            7.888,
+            0.0,
+            0.0,
+            0.0,
+            16.081,
+            0.0,
+            0.0,
+            0.0,
+            10.28
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1179_3029641.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1179_3029641",
+          "condition_state": "intact",
+          "edtf_raw": "1929/2026-12",
+          "valid_from_iso": "1929-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1929-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 20.56,
+          "narrative": "NYC Open Data footprint (BIN 3029641, built ~1929, Class D1).",
+          "bbl": "3011790116",
+          "bin": "3029641",
+          "block": "1179",
+          "address": "171 EASTERN PARKWAY",
+          "bldgclass": "D1",
+          "year_built": 1929,
+          "stories": 6.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            456.082,
+            -91.137,
+            8.33,
+            16.783,
+            0.0,
+            0.0,
+            0.0,
+            12.255,
+            0.0,
+            0.0,
+            0.0,
+            8.33
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1179_3029638.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1179_3029638",
+          "condition_state": "intact",
+          "edtf_raw": "1924/2026-12",
+          "valid_from_iso": "1924-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1924-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 16.66,
+          "narrative": "NYC Open Data footprint (BIN 3029638, built ~1924, Class C6).",
+          "bbl": "3011790103",
+          "bin": "3029638",
+          "block": "1179",
+          "address": "400 LINCOLN PLACE",
+          "bldgclass": "C6",
+          "year_built": 1924,
+          "stories": 5.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            455.11,
+            -108.813,
+            26.975,
+            18.792,
+            0.0,
+            0.0,
+            0.0,
+            10.028,
+            0.0,
+            0.0,
+            0.0,
+            26.975
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1179_3029639.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1179_3029639",
+          "condition_state": "intact",
+          "edtf_raw": "1928/2026-12",
+          "valid_from_iso": "1928-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1928-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 53.95,
+          "narrative": "NYC Open Data footprint (BIN 3029639, built ~1928, Class R2).",
+          "bbl": "3011797501",
+          "bin": "3029639",
+          "block": "1179",
+          "address": "856 WASHINGTON AVENUE",
+          "bldgclass": "R2",
+          "year_built": 1928,
+          "stories": 14.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            454.903,
+            -139.437,
+            11.42,
+            25.715,
+            0.0,
+            0.0,
+            0.0,
+            22.655,
+            0.0,
+            0.0,
+            0.0,
+            11.42
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_b1179_3029640.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_b1179_3029640",
+          "condition_state": "intact",
+          "edtf_raw": "1922/2026-12",
+          "valid_from_iso": "1922-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1922-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 22.84,
+          "narrative": "NYC Open Data footprint (BIN 3029640, built ~1922, Class D4).",
+          "bbl": "3011790108",
+          "bin": "3029640",
+          "block": "1179",
+          "address": "175 EASTERN PARKWAY",
+          "bldgclass": "D4",
+          "year_built": 1922,
+          "stories": 6.0,
+          "is_curated_historical": false,
+          "is_showcase_block": false
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            105.689,
+            -172.123,
+            6.1,
+            42.06,
+            0.0,
+            0.0,
+            0.0,
+            32.148,
+            0.0,
+            0.0,
+            0.0,
+            6.1
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_mt_prospect_reservoir_1856.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_mt_prospect_reservoir_1856",
+          "condition_state": "intact",
+          "edtf_raw": "1856/1935",
+          "valid_from_iso": "1856-01-01",
+          "valid_to_iso": "1935-12-31",
+          "pg_daterange_half_open": "[1856-01-01,1936-01-01)",
+          "epistemic_tier": 2,
+          "surface_epistemic_tiers": {
+            "street_facade": 2,
+            "side_rear": 2,
+            "roof": 2
+          },
+          "license_tier": "public_domain_cc0",
+          "export_allowed_public_tiles": true,
+          "height_m": 12.2,
+          "narrative": "Historic Mount Prospect Reservoir embankment and basin atop Mount Prospect Ridge (maps.nyc.gov 1924 CC BY 4.0; LOC PD Sanborns).",
+          "block": "1179",
+          "address": "Mount Prospect Reservoir (historical)",
+          "stories": 1,
+          "evidence_refs": [
+            "maps.nyc.gov 1924",
+            "LOC Sanborn PD"
+          ],
+          "is_curated_historical": true,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            -131.05,
+            66.63,
+            12.2,
+            12.017,
+            0.0,
+            0.0,
+            0.0,
+            6.53,
+            0.0,
+            0.0,
+            0.0,
+            12.2
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_gap_arch_1892.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_gap_arch_1892",
+          "condition_state": "intact",
+          "edtf_raw": "1892/2026-12",
+          "valid_from_iso": "1892-01-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1892-01-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 1,
+            "roof": 2
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 24.4,
+          "narrative": "Soldiers' and Sailors' Memorial Arch at Grand Army Plaza, dedicated 1892.",
+          "block": "1171",
+          "address": "Grand Army Plaza Arch",
+          "stories": 4,
+          "evidence_refs": [
+            "Socrata 5zhs-2jue",
+            "maps.nyc.gov 1924-1996"
+          ],
+          "is_curated_historical": true,
+          "is_showcase_block": true
+        }
+      },
+      {
+        "boundingVolume": {
+          "box": [
+            25.365,
+            -105.495,
+            9.25,
+            36.051,
+            0.0,
+            0.0,
+            0.0,
+            22.101,
+            0.0,
+            0.0,
+            0.0,
+            9.25
+          ]
+        },
+        "geometricError": 0.0,
+        "refine": "ADD",
+        "content": {
+          "uri": "meshes/bldg_bk_central_library_1941.glb"
+        },
+        "extras": {
+          "building_uid": "bldg_bk_central_library_1941",
+          "condition_state": "rebuilt",
+          "edtf_raw": "1941-02-01/2026-12",
+          "valid_from_iso": "1941-02-01",
+          "valid_to_iso": "2026-12-31",
+          "pg_daterange_half_open": "[1941-02-01,2027-01-01)",
+          "epistemic_tier": 1,
+          "surface_epistemic_tiers": {
+            "street_facade": 1,
+            "side_rear": 2,
+            "roof": 1
+          },
+          "license_tier": "open_gov_terms",
+          "export_allowed_public_tiles": true,
+          "height_m": 18.5,
+          "narrative": "Brooklyn Public Library Central Library (Art Deco Open Book design, opened Feb 1, 1941).",
+          "block": "1183",
+          "address": "10 Grand Army Plaza",
+          "stories": 3,
+          "evidence_refs": [
+            "Socrata 5zhs-2jue",
+            "maps.nyc.gov 1951"
+          ],
+          "is_curated_historical": true,
+          "is_showcase_block": true
+        }
+      }
+    ]
+  }
+}

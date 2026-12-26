@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ChronoNYC 4D — Wave 5 Two-Pass Depth-Occluded Projective Shader &amp; OGC 3D Tiles 1.1 Lab</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #090d16;
+      color: #f1f5f9;
+      overflow-x: hidden;
+    }
+    .mono { font-family: 'JetBrains Mono', monospace; }
+    #shader-viewport {
+      position: relative;
+      width: 100%;
+      height: 440px;
+      background: radial-gradient(circle at 50% 25%, #1e293b 0%, #090d16 82%);
+      touch-action: none;
+      user-select: none;
+    }
+    input[type="range"] { accent-color: #38bdf8; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+  <header class="border-b border-slate-800 bg-slate-950/95 px-4 py-3 sticky top-0 z-40 backdrop-blur">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-xl bg-sky-500/15 border border-sky-400/40 flex items-center justify-center text-sky-300">
+          <i data-lucide="layers" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <div class="flex items-center gap-2 flex-wrap">
+            <h1 class="text-base sm:text-lg font-bold tracking-tight text-white">ChronoNYC Wave 5 · Projective Occlusion &amp; 3D Tiles 1.1 Lab</h1>
+            <span id="occlusion-pill" class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-400/30">Pass-1 Shadow Depth Guard: ON</span>
+          </div>
+          <p class="text-xs text-slate-400">Two-Pass GLSL Historical Depth Occlusion + Off-Axis Crop `P_hist` + `EPSG:4978` ECEF `tileset.json`</p>
+        </div>
+      </div>
+
+      <div class="inline-flex rounded-xl bg-slate-900 p-1 border border-slate-800">
+        <button id="btn-anchor-charlotte" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-sky-400 text-slate-950 transition">
+          Bronx · 1565 Charlotte St (Block 2966)
+        </button>
+        <button id="btn-anchor-brooklyn" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-300 hover:text-white transition">
+          Brooklyn · Open Book &amp; 35 Eastern Pkwy
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="toast-box" class="hidden fixed bottom-4 right-4 z-50 rounded-xl bg-emerald-400 text-slate-950 font-semibold text-xs px-4 py-2.5 shadow-xl"></div>
+
+  <main class="max-w-7xl w-full mx-auto px-3 sm:px-4 py-3 flex-1 flex flex-col gap-3">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-3">
+      <!-- 3D Two-Pass WebGL2 Viewport -->
+      <section class="lg:col-span-8 rounded-2xl border border-slate-800 bg-slate-950 overflow-hidden relative">
+        <div id="shader-viewport">
+          <canvas id="webgl-canvas" class="w-full h-full block"></canvas>
+
+          <!-- Top-Left Explanation HUD -->
+          <div class="absolute top-3 left-3 max-w-xs bg-slate-950/85 backdrop-blur border border-slate-800 rounded-xl px-3 py-2.5 text-xs">
+            <div class="font-bold text-sky-300" id="hud-scene-name">Bronx Block 2966 · Front Shell + Occluded Rear Block</div>
+            <p class="text-slate-300 text-[11px] mt-1 leading-relaxed" id="hud-scene-note">
+              Orbit behind the front building and toggle <strong>Depth Occlusion OFF</strong> to see naive projective bleed onto the rear facade—then re-enable <strong>Pass-1 Depth Guard</strong> to clip it cleanly.
+            </p>
+          </div>
+
+          <!-- Bottom-Left Camera Buttons -->
+          <div class="absolute bottom-3 left-3 bg-slate-950/85 backdrop-blur border border-slate-800 rounded-xl p-1.5 flex flex-wrap gap-1">
+            <button id="btn-cam-oblique" type="button" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-slate-800 hover:bg-slate-700 text-white transition">Oblique Rear Check</button>
+            <button id="btn-cam-projector" type="button" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-slate-900 hover:bg-slate-700 text-amber-300 transition">Snap to 6-DoF Photo Pose</button>
+          </div>
+
+          <!-- Bottom-Right Pass-1 Historical Depth Buffer PIP -->
+          <div class="absolute bottom-3 right-3 bg-slate-950/90 border border-slate-700 rounded-xl p-1.5 text-[10px] text-slate-300">
+            <div class="mono px-1 pb-1 text-sky-300">Pass 1 · `histDepthTex` (256²)</div>
+            <canvas id="depth-pip-canvas" width="136" height="86" class="rounded border border-slate-800 block"></canvas>
+          </div>
+        </div>
+      </section>
+
+      <!-- Shader Uniform & Epistemic Controls -->
+      <section class="lg:col-span-4 rounded-2xl border border-slate-800 bg-slate-950 p-4 flex flex-col justify-between gap-3">
+        <div class="flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <h2 class="text-xs font-bold uppercase tracking-wider text-slate-300">Two-Pass GLSL Uniform Controls</h2>
+            <span class="mono text-[11px] text-sky-400">WebGL 2 / GLSL</span>
+          </div>
+
+          <!-- Toggle Occlusion Guard -->
+          <div class="rounded-xl bg-slate-900/90 border border-slate-800 p-3 flex items-center justify-between gap-2">
+            <div>
+              <div class="text-xs font-bold text-white">Shadow-Map Depth Occlusion</div>
+              <div class="text-[11px] text-slate-400">`z_frag &lt;= z_hist + slope_bias`</div>
+            </div>
+            <button id="btn-toggle-occlusion" type="button" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-emerald-400 text-slate-950 transition">
+              ON (No Bleed)
+            </button>
+          </div>
+
+          <div class="rounded-xl bg-slate-900/90 border border-slate-800 p-3">
+            <div class="flex justify-between text-xs mb-1">
+              <span class="text-slate-300">Projected Archival Photo (`uPhotoBlend`)</span>
+              <span id="val-photo-blend" class="mono text-amber-300">90%</span>
+            </div>
+            <input id="slider-photo-blend" type="range" min="0" max="100" value="90" class="w-full" />
+          </div>
+
+          <div class="rounded-xl bg-slate-900/90 border border-slate-800 p-3">
+            <div class="flex justify-between text-xs mb-1">
+              <span class="text-slate-300">Per-Surface Provenance (`uProvenanceLens`)</span>
+              <span id="val-prov-blend" class="mono text-emerald-300">0%</span>
+            </div>
+            <input id="slider-prov-blend" type="range" min="0" max="100" value="0" class="w-full" />
+          </div>
+
+          <div class="rounded-xl bg-slate-900/90 border border-slate-800 p-3">
+            <div class="flex justify-between text-xs mb-1">
+              <span class="text-slate-300">Off-Center Crop Shift `dCx` (`P_hist[2][0]`)</span>
+              <span id="val-crop-x" class="mono text-sky-300">0 px</span>
+            </div>
+            <input id="slider-crop-x" type="range" min="-140" max="140" value="0" class="w-full" />
+          </div>
+
+          <div class="rounded-xl bg-slate-900/90 border border-slate-800 p-3 flex items-center justify-between gap-2">
+            <div>
+              <div class="text-xs font-semibold text-white">Quarantine Tier-4 Ghost Geometry</div>
+              <div class="text-[11px] text-slate-400">London Charter Hypothetical Toggle</div>
+            </div>
+            <button id="btn-toggle-tier4" type="button" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-pink-500/20 text-pink-200 border border-pink-400/40 transition">
+              Tier 4: Visible
+            </button>
+          </div>
+        </div>
+
+        <div class="rounded-xl bg-slate-900/60 border border-slate-800 p-2.5 text-[11px] text-slate-400">
+          <span class="text-emerald-300 font-semibold">T1 Emerald</span> = Street Photo ·
+          <span class="text-blue-300 font-semibold">T2 Blue</span> = Sanborn/Ortho ·
+          <span class="text-amber-300 font-semibold">T3 Amber</span> = Typological Side/Rear ·
+          <span class="text-pink-300 font-semibold">T4 Pink</span> = Hypothetical
+        </div>
+      </section>
+    </div>
+
+    <!-- Bottom Code & OGC 3D Tiles 1.1 Inspector -->
+    <section class="rounded-2xl border border-slate-800 bg-slate-950 p-4">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+        <div class="flex items-center gap-1.5">
+          <button id="tab-tileset" type="button" class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-sky-400 text-slate-950 transition">
+            OGC 3D Tiles 1.1 `tileset.json` (`EPSG:4978` ECEF)
+          </button>
+          <button id="tab-glsl" type="button" class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-900 text-slate-300 hover:text-white border border-slate-800 transition">
+            Two-Pass GLSL Projective Occlusion Shader
+          </button>
+        </div>
+        <button id="btn-copy-code" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-sky-300 border border-slate-700 transition">
+          <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+          <span>Copy Active Artifact</span>
+        </button>
+      </div>
+      <pre id="code-inspector" class="mono text-[11px] leading-relaxed bg-slate-900/95 border border-slate-800 rounded-xl p-3.5 overflow-x-auto max-h-60 text-sky-200"></pre>
+    </section>
+  </main>
+
+  <script>
+    // =========================================================================
+    // EXACT WGS84 -> EPSG:4978 ECEF ENU 4x4 COLUMN-MAJOR TRANSFORM (OGC 3D TILES 1.1)
+    // =========================================================================
+    function computeEcefEnuTransform(lonDeg, latDeg, hEllipsoidM) {
+      const a = 6378137.0;
+      const f = 1.0 / 298.257223563;
+      const e2 = f * (2.0 - f);
+      const lon = (lonDeg * Math.PI) / 180.0;
+      const lat = (latDeg * Math.PI) / 180.0;
+      const sinLat = Math.sin(lat), cosLat = Math.cos(lat);
+      const sinLon = Math.sin(lon), cosLon = Math.cos(lon);
+      const N = a / Math.sqrt(1.0 - e2 * sinLat * sinLat);
+
+      const x0 = (N + hEllipsoidM) * cosLat * cosLon;
+      const y0 = (N + hEllipsoidM) * cosLat * sinLon;
+      const z0 = (N * (1.0 - e2) + hEllipsoidM) * sinLat;
+
+      // East, North, Up unit vectors in ECEF (column-major 4x4)
+      const east = [-sinLon, cosLon, 0.0];
+      const north = [-sinLat * cosLon, -sinLat * sinLon, cosLat];
+      const up = [cosLat * cosLon, cosLat * sinLon, sinLat];
+
+      return [
+        east[0], east[1], east[2], 0.0,
+        north[0], north[1], north[2], 0.0,
+        up[0], up[1], up[2], 0.0,
+        x0, y0, z0, 1.0
+      ].map((v) => Number(v.toFixed(6)));
+    }
+
+    const ANCHORS = {
+      charlotte: {
+        slug: 'bronx_charlotte_block2966',
+        title: 'Bronx Block 2966 · 1565 Charlotte St Shell + Occluded Rear Block',
+        lon: -73.8935,
+        lat: 40.8357,
+        hEllipsoidM: -8.4, // ~23m NAVD88 minus ~31.4m NYC GEOID18 separation
+        histCamPos: [0, 7.5, 29.0],
+        histLookAt: [0, 7.5, 0.0],
+        frontSize: [12.0, 15.0, 9.0],
+        rearPos: [2.5, 9.0, -14.5],
+        rearSize: [15.0, 18.0, 10.0],
+        plateLabel: 'NARA 176392 · OCT 1977'
+      },
+      brooklyn: {
+        slug: 'brooklyn_grand_army_35ep',
+        title: 'Grand Army Plaza · 1941 Open Book Wing + Occluded Rear Stack / 35 EP',
+        lon: -73.9680,
+        lat: 40.6725,
+        hEllipsoidM: 28.6, // ~60m Mount Prospect NAVD88 minus ~31.4m NYC GEOID18 separation
+        histCamPos: [-4.0, 7.0, 28.0],
+        histLookAt: [0, 7.0, 0.0],
+        frontSize: [14.5, 11.5, 8.0],
+        rearPos: [3.0, 10.0, -14.0],
+        rearSize: [13.0, 20.0, 9.5],
+        plateLabel: 'REC-0040 · FEB 1941'
+      }
+    };
+
+    // =========================================================================
+    // TWO-PASS GLSL SHADERS (PASS 1: RGBA PACKED DEPTH; PASS 2: OCCLUDED PROJECTION + PROVENANCE)
+    // =========================================================================
+    const DEPTH_PACK_VERT = `
+      varying vec4 vProjPos;
+      void main() {
+        vProjPos = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
+        gl_Position = vProjPos;
+      }
+    `;
+
+    const DEPTH_PACK_FRAG = `
+      varying vec4 vProjPos;
+      vec4 packDepth(const in float depth) {
+        const vec4 bitShift = vec4(256.0*256.0*256.0, 256.0*256.0, 256.0, 1.0);
+        const vec4 bitMask  = vec4(0.0, 1.0/256.0, 1.0/256.0, 1.0/256.0);
+        vec4 res = fract(depth * bitShift);
+        res -= res.xxyz * bitMask;
+        return res;
+      }
+      void main() {
+        float ndcZ = vProjPos.z / vProjPos.w;
+        float depth01 = 0.5 * ndcZ + 0.5;
+        gl_FragColor = packDepth(clamp(depth01, 0.0, 1.0));
+      }
+    `;
+
+    const PROJECTIVE_VERT = `
+      attribute vec3 epistemicColor;
+      varying vec3 vWorldPos;
+      varying vec3 vWorldNormal;
+      varying vec3 vEpistemicColor;
+      void main() {
+        vec4 wp = modelMatrix * vec4(position, 1.0);
+        vWorldPos = wp.xyz;
+        vWorldNormal = normalize(mat3(modelMatrix) * normal);
+        vEpistemicColor = epistemicColor;
+        gl_Position = projectionMatrix * viewMatrix * wp;
+      }
+    `;
+
+    const PROJECTIVE_FRAG = `
+      uniform mat4 uHistView;
+      uniform mat4 uHistProj;
+      uniform vec3 uHistForward;
+      uniform sampler2D uHistPhotoTex;
+      uniform sampler2D uHistDepthTex;
+      uniform vec3 uBaseColor;
+      uniform float uPhotoBlend;
+      uniform float uProvenanceLens;
+      uniform float uUseOcclusion;
+
+      varying vec3 vWorldPos;
+      varying vec3 vWorldNormal;
+      varying vec3 vEpistemicColor;
+
+      float unpackDepth(const in vec4 rgba) {
+        const vec4 bitShift = vec4(1.0/(256.0*256.0*256.0), 1.0/(256.0*256.0), 1.0/256.0, 1.0);
+        return dot(rgba, bitShift);
+      }
+
+      void main() {
+        vec3 N = normalize(vWorldNormal);
+        vec3 lightDir = normalize(vec3(-0.45, 0.82, 0.55));
+        float lambert = 0.42 + 0.58 * max(dot(N, lightDir), 0.0);
+        vec3 archCol = uBaseColor * lambert;
+
+        // Transform world fragment into 6-DoF historical camera clip space
+        vec4 hClip = uHistProj * uHistView * vec4(vWorldPos, 1.0);
+        if (hClip.w > 0.05) {
+          vec3 ndc = hClip.xyz / hClip.w;
+          vec2 uv = 0.5 * ndc.xy + 0.5;
+          float zFrag = 0.5 * ndc.z + 0.5;
+
+          bool insideFrame = uv.x >= 0.0 && uv.x <= 1.0 && uv.y >= 0.0 && uv.y <= 1.0 && zFrag >= 0.0 && zFrag <= 1.0;
+          if (insideFrame) {
+            float facing = dot(N, -uHistForward);
+            float zHist = unpackDepth(texture2D(uHistDepthTex, uv));
+            float slopeBias = max(0.0045 * (1.0 - max(facing, 0.0)), 0.0012);
+
+            bool visibleFromPhoto = (uUseOcclusion < 0.5) || (facing > 0.15 && zFrag <= zHist + slopeBias);
+            if (visibleFromPhoto) {
+              vec3 photoSample = texture2D(uHistPhotoTex, uv).rgb;
+              // Crisp amber frame border at UV edges
+              float edgeDist = min(min(uv.x, 1.0 - uv.x), min(uv.y, 1.0 - uv.y));
+              if (edgeDist < 0.015) photoSample = vec3(0.98, 0.75, 0.15);
+              archCol = mix(archCol, photoSample, uPhotoBlend);
+            }
+          }
+        }
+
+        vec3 finalCol = mix(archCol, vEpistemicColor * (0.55 + 0.45 * lambert), uProvenanceLens);
+        gl_FragColor = vec4(finalCol, 1.0);
+      }
+    `;
+
+    const labState = {
+      anchorKey: 'charlotte',
+      useOcclusion: true,
+      photoBlend: 0.9,
+      provBlend: 0.0,
+      cropShiftPx: 0,
+      showTier4: true,
+      activeCodeTab: 'tileset'
+    };
+
+    let scene, camera, renderer, depthTarget, depthMat, histCam, frustumHelper;
+    let sceneGroup, tier4Mesh = null;
+    let projMaterials = [];
+    const orbit = { theta: 0.85, phi: 1.05, radius: 48, target: new THREE.Vector3(0, 7, -5), dragging: false, lx: 0, ly: 0 };
+
+    function makeArchivalPhotoTexture(label) {
+      const c = document.createElement('canvas');
+      c.width = 512;
+      c.height = 512;
+      const ctx = c.getContext('2d');
+      ctx.fillStyle = '#3b2d23';
+      ctx.fillRect(0, 0, 512, 512);
+
+      // Brick courses + arched masonry window bays + cornice + archival stamp
+      ctx.fillStyle = '#b8865b';
+      ctx.fillRect(16, 18, 480, 34); // Limestone cornice
+
+      for (let r = 0; r < 4; r++) {
+        for (let col = 0; col < 4; col++) {
+          const wx = 44 + col * 116;
+          const wy = 78 + r * 102;
+          ctx.fillStyle = '#d6c7b2';
+          ctx.fillRect(wx - 4, wy - 6, 72, 8); // Lintel
+          ctx.fillStyle = '#141923';
+          ctx.fillRect(wx, wy, 64, 68);
+          ctx.strokeStyle = '#d6c7b2';
+          ctx.lineWidth = 2;
+          ctx.strokeRect(wx + 4, wy + 4, 56, 60);
+        }
+      }
+
+      // Film scanlines + plate stamp
+      ctx.fillStyle = 'rgba(255, 240, 210, 0.14)';
+      for (let y = 0; y < 512; y += 4) ctx.fillRect(0, y, 512, 1);
+
+      ctx.fillStyle = 'rgba(9, 13, 22, 0.82)';
+      ctx.fillRect(22, 456, 265, 34);
+      ctx.fillStyle = '#fbbf24';
+      ctx.font = 'bold 17px JetBrains Mono, monospace';
+      ctx.fillText(label, 34, 479);
+
+      const tex = new THREE.CanvasTexture(c);
+      tex.needsUpdate = true;
+      return tex;
+    }
+
+    function assignPerSurfaceEpistemicAttributes(boxGeo, frontT, sideRearT, roofT) {
+      const palette = {
+        1: [0.063, 0.725, 0.506], // T1 Emerald
+        2: [0.231, 0.510, 0.965], // T2 Blue
+        3: [0.961, 0.620, 0.043], // T3 Amber
+        4: [0.925, 0.286, 0.600]  // T4 Pink
+      };
+      // BoxGeometry non-indexed or 24-vertex order: +X (0..3), -X (4..7), +Y roof (8..11), -Y (12..15), +Z front (16..19), -Z rear (20..23)
+      const count = boxGeo.attributes.position.count;
+      const arr = new Float32Array(count * 3);
+      for (let i = 0; i < count; i++) {
+        let tier = sideRearT;
+        if (i >= 8 && i < 12) tier = roofT;
+        else if (i >= 16 && i < 20) tier = frontT;
+        const rgb = palette[tier];
+        arr[i * 3] = rgb[0];
+        arr[i * 3 + 1] = rgb[1];
+        arr[i * 3 + 2] = rgb[2];
+      }
+      boxGeo.setAttribute('epistemicColor', new THREE.BufferAttribute(arr, 3));
+      return boxGeo;
+    }
+
+    function updateHistoricalCameraMatrix() {
+      const a = ANCHORS[labState.anchorKey];
+      histCam.position.set(...a.histCamPos);
+      histCam.lookAt(...a.histLookAt);
+      histCam.updateMatrixWorld(true);
+
+      // Apply off-center cropped principal-point shift dCx into projectionMatrix element [2][0] (Three.js elements[8])
+      histCam.fov = 36;
+      histCam.aspect = 1.2;
+      histCam.near = 6.0;
+      histCam.far = 65.0;
+      histCam.updateProjectionMatrix();
+      const shiftNdcX = (-2.0 * labState.cropShiftPx) / 720.0;
+      histCam.projectionMatrix.elements[8] = shiftNdcX;
+      histCam.projectionMatrixInverse.copy(histCam.projectionMatrix).invert();
+
+      if (frustumHelper) frustumHelper.update();
+    }
+
+    function renderPass1DepthAndPIP() {
+      updateHistoricalCameraMatrix();
+      if (frustumHelper) frustumHelper.visible = false;
+      if (tier4Mesh) tier4Mesh.visible = false;
+
+      scene.overrideMaterial = depthMat;
+      renderer.setRenderTarget(depthTarget);
+      renderer.clear();
+      renderer.render(scene, histCam);
+      renderer.setRenderTarget(null);
+      scene.overrideMaterial = null;
+
+      if (frustumHelper) frustumHelper.visible = true;
+      if (tier4Mesh) tier4Mesh.visible = labState.showTier4;
+
+      // Read small depth buffer slice for bottom-right PIP diagnostic visualization
+      const pip = document.getElementById('depth-pip-canvas');
+      if (pip) {
+        const buf = new Uint8Array(256 * 256 * 4);
+        renderer.readRenderTargetPixels(depthTarget, 0, 0, 256, 256, buf);
+        const ctx = pip.getContext('2d');
+        const img = ctx.createImageData(pip.width, pip.height);
+        for (let y = 0; y < pip.height; y++) {
+          for (let x = 0; x < pip.width; x++) {
+            const sx = Math.floor((x / pip.width) * 256);
+            const sy = 255 - Math.floor((y / pip.height) * 256);
+            const si = (sy * 256 + sx) * 4;
+            const d = buf[si] / (256*256*256) + buf[si+1] / (256*256) + buf[si+2] / 256 + buf[si+3];
+            const g = Math.max(15, Math.min(255, Math.floor((1.0 - Math.min(1, d / 255)) * 255)));
+            const di = (y * pip.width + x) * 4;
+            img.data[di] = Math.floor(g * 0.45);
+            img.data[di + 1] = Math.floor(g * 0.85);
+            img.data[di + 2] = g;
+            img.data[di + 3] = 255;
+          }
+        }
+        ctx.putImageData(img, 0, 0);
+      }
+
+      // Sync shader uniforms
+      const fwd = new THREE.Vector3();
+      histCam.getWorldDirection(fwd);
+      const viewMat = histCam.matrixWorldInverse.clone();
+      const projMat = histCam.projectionMatrix.clone();
+
+      projMaterials.forEach((m) => {
+        m.uniforms.uHistView.value.copy(viewMat);
+        m.uniforms.uHistProj.value.copy(projMat);
+        m.uniforms.uHistForward.value.copy(fwd);
+        m.uniforms.uPhotoBlend.value = labState.photoBlend;
+        m.uniforms.uProvenanceLens.value = labState.provBlend;
+        m.uniforms.uUseOcclusion.value = labState.useOcclusion ? 1.0 : 0.0;
+      });
+    }
+
+    function buildAnchorScene() {
+      while (sceneGroup.children.length) sceneGroup.remove(sceneGroup.children[0]);
+      projMaterials = [];
+      const a = ANCHORS[labState.anchorKey];
+      const photoTex = makeArchivalPhotoTexture(a.plateLabel);
+
+      function createProjectedMesh(geo, baseHex) {
+        const mat = new THREE.ShaderMaterial({
+          vertexShader: PROJECTIVE_VERT,
+          fragmentShader: PROJECTIVE_FRAG,
+          uniforms: {
+            uHistView: { value: new THREE.Matrix4() },
+            uHistProj: { value: new THREE.Matrix4() },
+            uHistForward: { value: new THREE.Vector3(0, 0, -1) },
+            uHistPhotoTex: { value: photoTex },
+            uHistDepthTex: { value: depthTarget.texture },
+            uBaseColor: { value: new THREE.Color(baseHex) },
+            uPhotoBlend: { value: labState.photoBlend },
+            uProvenanceLens: { value: labState.provBlend },
+            uUseOcclusion: { value: labState.useOcclusion ? 1.0 : 0.0 }
+          }
+        });
+        projMaterials.push(mat);
+        return new THREE.Mesh(geo, mat);
+      }
+
+      // Ground
+      const gGeo = assignPerSurfaceEpistemicAttributes(new THREE.BoxGeometry(75, 0.5, 75), 2, 2, 2);
+      const ground = createProjectedMesh(gGeo, 0x162133);
+      ground.position.y = -0.25;
+      sceneGroup.add(ground);
+
+      // Front Subject Building (Tier 1 Front Street Facade, Tier 3 Side/Rear, Tier 2 Roof)
+      const fGeo = assignPerSurfaceEpistemicAttributes(new THREE.BoxGeometry(...a.frontSize), 1, 3, 2);
+      const frontMesh = createProjectedMesh(fGeo, 0x8b4c39);
+      frontMesh.position.set(0, a.frontSize[1] / 2, 0);
+      sceneGroup.add(frontMesh);
+
+      // Occluded Rear Building directly behind Front Building (receives BLEED if Pass-1 Depth Guard is OFF!)
+      const rGeo = assignPerSurfaceEpistemicAttributes(new THREE.BoxGeometry(...a.rearSize), 3, 3, 2);
+      const rearMesh = createProjectedMesh(rGeo, 0x475569);
+      rearMesh.position.set(...a.rearPos);
+      sceneGroup.add(rearMesh);
+
+      // Tier-4 Hypothetical Ghost Wing
+      tier4Mesh = new THREE.Mesh(
+        new THREE.BoxGeometry(10, 12, 9),
+        new THREE.MeshBasicMaterial({ color: 0xec4899, wireframe: true, transparent: true, opacity: 0.45 })
+      );
+      tier4Mesh.position.set(-14, 6, -6);
+      tier4Mesh.visible = labState.showTier4;
+      sceneGroup.add(tier4Mesh);
+
+      updateHistoricalCameraMatrix();
+      frustumHelper = new THREE.CameraHelper(histCam);
+      sceneGroup.add(frustumHelper);
+
+      renderPass1DepthAndPIP();
+      syncCodeInspector();
+    }
+
+    function buildSampleTilesetJSON() {
+      const a = ANCHORS[labState.anchorKey];
+      return {
+        asset: { version: '1.1', generator: 'ChronoNYC-4D-TilesetPackager-0.5' },
+        geometricError: 120.0,
+        root: {
+          transform: computeEcefEnuTransform(a.lon, a.lat, a.hEllipsoidM),
+          boundingVolume: { box: [0, 0, 12, 45, 0, 0, 0, 45, 0, 0, 0, 24] },
+          geometricError: 32.0,
+          refine: 'ADD',
+          extras: {
+            chrononyc_anchor: a.slug,
+            crs_horizontal_source: 'EPSG:2263',
+            crs_vertical_source: 'EPSG:6360 (NAVD88 + NOAA GEOID18 us_noaa_g2018u0.tif)',
+            crs_target: 'EPSG:4978',
+            license_firewall_status: 'GREEN_VERIFIED'
+          },
+          children: [
+            {
+              boundingVolume: { box: [0, 0, 10, 16, 0, 0, 0, 16, 0, 0, 0, 16] },
+              geometricError: 0.0,
+              contents: [{ uri: `eras/1977/${a.slug}_front_lod2.glb` }],
+              extras: {
+                building_uid: 'bldg_bx_charlotte_1565_ruin_1977',
+                edtf_interval: '1977-01-01/1980-08-31',
+                surface_epistemic_tiers: { street_facade: 1, side_rear_walls: 3, roof_geometry: 2 },
+                export_allowed_public_tiles: true
+              }
+            }
+          ]
+        }
+      };
+    }
+
+    function syncCodeInspector() {
+      const a = ANCHORS[labState.anchorKey];
+      document.getElementById('hud-scene-name').textContent = a.title;
+      document.getElementById('occlusion-pill').textContent = labState.useOcclusion
+        ? 'Pass-1 Shadow Depth Guard: ON'
+        : 'Pass-1 Shadow Depth Guard: OFF (Bleed Visible!)';
+      document.getElementById('occlusion-pill').className = 'text-[11px] font-semibold px-2.5 py-0.5 rounded-full border ' +
+        (labState.useOcclusion ? 'bg-emerald-500/20 text-emerald-300 border-emerald-400/30' : 'bg-rose-500/20 text-rose-300 border-rose-400/30');
+
+      const pre = document.getElementById('code-inspector');
+      if (labState.activeCodeTab === 'tileset') {
+        pre.textContent = JSON.stringify(buildSampleTilesetJSON(), null, 2);
+      } else {
+        pre.textContent = `// PASS 1: Historical Camera Offscreen Depth Map\n${DEPTH_PACK_FRAG.trim()}\n\n// PASS 2: Shadow-Map Depth-Occluded Projective Facade + Per-Surface Provenance Shader\n${PROJECTIVE_FRAG.trim()}`;
+      }
+    }
+
+    function toast(msg) {
+      const el = document.getElementById('toast-box');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      setTimeout(() => el.classList.add('hidden'), 2200);
+    }
+
+    window.addEventListener('load', () => {
+      if (window.lucide) window.lucide.createIcons();
+      const vp = document.getElementById('shader-viewport');
+      const canvas = document.getElementById('webgl-canvas');
+
+      scene = new THREE.Scene();
+      camera = new THREE.PerspectiveCamera(45, vp.clientWidth / vp.clientHeight, 0.2, 400);
+      renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      renderer.setSize(vp.clientWidth, vp.clientHeight);
+
+      depthTarget = new THREE.WebGLRenderTarget(256, 256, {
+        minFilter: THREE.NearestFilter,
+        magFilter: THREE.NearestFilter,
+        format: THREE.RGBAFormat
+      });
+      depthMat = new THREE.ShaderMaterial({ vertexShader: DEPTH_PACK_VERT, fragmentShader: DEPTH_PACK_FRAG });
+      histCam = new THREE.PerspectiveCamera(36, 1.2, 6.0, 65.0);
+
+      scene.add(new THREE.GridHelper(80, 16, 0x1e293b, 0x131c2c));
+      sceneGroup = new THREE.Group();
+      scene.add(sceneGroup);
+
+      buildAnchorScene();
+
+      canvas.addEventListener('pointerdown', (e) => {
+        orbit.dragging = true; orbit.lx = e.clientX; orbit.ly = e.clientY;
+        canvas.setPointerCapture(e.pointerId);
+      });
+      canvas.addEventListener('pointermove', (e) => {
+        if (!orbit.dragging) return;
+        orbit.theta -= (e.clientX - orbit.lx) * 0.007;
+        orbit.phi = Math.max(0.22, Math.min(1.45, orbit.phi - (e.clientY - orbit.ly) * 0.006));
+        orbit.lx = e.clientX; orbit.ly = e.clientY;
+      });
+      canvas.addEventListener('pointerup', () => { orbit.dragging = false; });
+      canvas.addEventListener('wheel', (e) => {
+        e.preventDefault();
+        orbit.radius = Math.max(16, Math.min(110, orbit.radius + e.deltaY * 0.05));
+      }, { passive: false });
+
+      window.addEventListener('resize', () => {
+        camera.aspect = vp.clientWidth / vp.clientHeight;
+        camera.updateProjectionMatrix();
+        renderer.setSize(vp.clientWidth, vp.clientHeight);
+      });
+
+      function tick() {
+        requestAnimationFrame(tick);
+        const cx = orbit.target.x + orbit.radius * Math.sin(orbit.phi) * Math.sin(orbit.theta);
+        const cy = orbit.target.y + orbit.radius * Math.cos(orbit.phi);
+        const cz = orbit.target.z + orbit.radius * Math.sin(orbit.phi) * Math.cos(orbit.theta);
+        camera.position.set(cx, Math.max(1.5, cy), cz);
+        camera.lookAt(orbit.target);
+        renderer.render(scene, camera);
+      }
+      tick();
+
+      // Wire Controls
+      document.getElementById('btn-anchor-charlotte').addEventListener('click', () => {
+        labState.anchorKey = 'charlotte';
+        document.getElementById('btn-anchor-charlotte').className = 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-sky-400 text-slate-950 transition';
+        document.getElementById('btn-anchor-brooklyn').className = 'px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-300 hover:text-white transition';
+        buildAnchorScene();
+      });
+      document.getElementById('btn-anchor-brooklyn').addEventListener('click', () => {
+        labState.anchorKey = 'brooklyn';
+        document.getElementById('btn-anchor-brooklyn').className = 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-sky-400 text-slate-950 transition';
+        document.getElementById('btn-anchor-charlotte').className = 'px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-300 hover:text-white transition';
+        buildAnchorScene();
+      });
+
+      document.getElementById('btn-toggle-occlusion').addEventListener('click', (e) => {
+        labState.useOcclusion = !labState.useOcclusion;
+        e.currentTarget.textContent = labState.useOcclusion ? 'ON (No Bleed)' : 'OFF (Bleeds!)';
+        e.currentTarget.className = 'px-3 py-1.5 rounded-xl text-xs font-bold transition ' +
+          (labState.useOcclusion ? 'bg-emerald-400 text-slate-950' : 'bg-rose-500 text-white');
+        renderPass1DepthAndPIP();
+        syncCodeInspector();
+      });
+
+      document.getElementById('slider-photo-blend').addEventListener('input', (e) => {
+        labState.photoBlend = Number(e.target.value) / 100;
+        document.getElementById('val-photo-blend').textContent = `${e.target.value}%`;
+        renderPass1DepthAndPIP();
+      });
+
+      document.getElementById('slider-prov-blend').addEventListener('input', (e) => {
+        labState.provBlend = Number(e.target.value) / 100;
+        document.getElementById('val-prov-blend').textContent = `${e.target.value}%`;
+        renderPass1DepthAndPIP();
+      });
+
+      document.getElementById('slider-crop-x').addEventListener('input', (e) => {
+        labState.cropShiftPx = Number(e.target.value);
+        document.getElementById('val-crop-x').textContent = `${e.target.value} px`;
+        renderPass1DepthAndPIP();
+      });
+
+      document.getElementById('btn-toggle-tier4').addEventListener('click', (e) => {
+        labState.showTier4 = !labState.showTier4;
+        if (tier4Mesh) tier4Mesh.visible = labState.showTier4;
+        e.currentTarget.textContent = labState.showTier4 ? 'Tier 4: Visible' : 'Tier 4: Hidden';
+      });
+
+      document.getElementById('btn-cam-oblique').addEventListener('click', () => {
+        orbit.target.set(0, 7, -6);
+        orbit.theta = 0.88;
+        orbit.phi = 1.02;
+        orbit.radius = 48;
+      });
+
+      document.getElementById('btn-cam-projector').addEventListener('click', () => {
+        const a = ANCHORS[labState.anchorKey];
+        orbit.target.set(...a.histLookAt);
+        const dx = a.histCamPos[0] - a.histLookAt[0];
+        const dy = a.histCamPos[1] - a.histLookAt[1];
+        const dz = a.histCamPos[2] - a.histLookAt[2];
+        orbit.radius = Math.hypot(dx, dy, dz);
+        orbit.phi = Math.acos(dy / orbit.radius);
+        orbit.theta = Math.atan2(dx, dz);
+      });
+
+      document.getElementById('tab-tileset').addEventListener('click', () => {
+        labState.activeCodeTab = 'tileset';
+        document.getElementById('tab-tileset').className = 'px-3 py-1.5 rounded-xl text-xs font-semibold bg-sky-400 text-slate-950 transition';
+        document.getElementById('tab-glsl').className = 'px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-900 text-slate-300 hover:text-white border border-slate-800 transition';
+        syncCodeInspector();
+      });
+
+      document.getElementById('tab-glsl').addEventListener('click', () => {
+        labState.activeCodeTab = 'glsl';
+        document.getElementById('tab-glsl').className = 'px-3 py-1.5 rounded-xl text-xs font-semibold bg-sky-400 text-slate-950 transition';
+        document.getElementById('tab-tileset').className = 'px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-900 text-slate-300 hover:text-white border border-slate-800 transition';
+        syncCodeInspector();
+      });
+
+      document.getElementById('btn-copy-code').addEventListener('click', () => {
+        const txt = document.getElementById('code-inspector').textContent;
+        const ta = document.createElement('textarea');
+        ta.value = txt;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); toast('Copied active Wave 5 artifact to clipboard'); } catch (err) { /* noop */ }
+        document.body.removeChild(ta);
+      });
+    });
+  </script>
+</body>
+</html>

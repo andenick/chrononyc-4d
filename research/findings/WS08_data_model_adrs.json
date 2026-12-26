@@ -1,0 +1,120 @@
+{
+  "decisions": [
+    {
+      "adr_id": "ADR-007",
+      "title": "Hybrid 3DCityDB v5.2.0 (PostGIS) + DuckDB 2.0 Spatial Offline ETL Exporting Static R2 Assets",
+      "status": "accepted",
+      "decision_domain": "spatiotemporal_database",
+      "criteria": [
+        {
+          "name": "lineage_and_edtf_integrity",
+          "weight": 0.35
+        },
+        {
+          "name": "etl_analytics_speed",
+          "weight": 0.25
+        },
+        {
+          "name": "production_hosting_simplicity",
+          "weight": 0.4
+        }
+      ],
+      "options": [
+        {
+          "name": "Local PostGIS/3DCityDB v5.2.0 (building_uid + parcel_lineage_edge + half-open EDTF daterange) + DuckDB 2.0 -> Static R2 Tiles",
+          "scores": {
+            "lineage_and_edtf_integrity": 5,
+            "etl_analytics_speed": 5,
+            "production_hosting_simplicity": 5
+          },
+          "pros": [
+            "Handles multi-parcel BBL mergers (Blocks 2966/2967/2977) and ISO 8601-2:2019 EDTF GiST queries with zero live cloud DB attack surface or monthly server cost",
+            "DuckDB 2.0 LTS crunches 1.08M MapPLUTO/BUILDING GeoParquet joins in seconds"
+          ],
+          "cons": [
+            "Must enforce CHECK constraints so NULL EDTF bounds never become unbounded PostgreSQL +/-infinity dateranges"
+          ],
+          "estimated_cost_note": "$0/mo production database cost (runs locally on hamtaro Docker during builds)"
+        },
+        {
+          "name": "Always-On Cloud Managed PostGIS API Queried Live by Browser Clients",
+          "scores": {
+            "lineage_and_edtf_integrity": 5,
+            "etl_analytics_speed": 3,
+            "production_hosting_simplicity": 2
+          },
+          "pros": [
+            "Dynamic ad-hoc SQL queries from browser"
+          ],
+          "cons": [
+            "$50-$250/mo idle DB bill and traffic-spike fragility on viral launches"
+          ],
+          "estimated_cost_note": "$600-$3,000/yr recurring ops overhead"
+        }
+      ],
+      "recommended_option": "Local PostGIS/3DCityDB v5.2.0 (building_uid + parcel_lineage_edge + half-open EDTF daterange) + DuckDB 2.0 -> Static R2 Tiles",
+      "rationale": "Validates H7 (decoupled building_uid graph) while eliminating live backend ops via static R2 PMTiles + 3D Tiles.",
+      "revisit_triggers": [
+        "Add read-only Cloudflare D1 / DuckDB-WASM index only if client-side full-text parcel search exceeds 15 MB compressed"
+      ]
+    },
+    {
+      "adr_id": "ADR-008",
+      "title": "Per-Surface 4-Tier London Charter / Seville Provenance Model Encoded in EXT_structural_metadata",
+      "status": "accepted",
+      "decision_domain": "provenance_model",
+      "criteria": [
+        {
+          "name": "scholarly_transparency",
+          "weight": 0.45
+        },
+        {
+          "name": "zero_geometry_duplication",
+          "weight": 0.3
+        },
+        {
+          "name": "layperson_legibility",
+          "weight": 0.25
+        }
+      ],
+      "options": [
+        {
+          "name": "Per-Surface 4-Tier Epistemic Scale (Aparicio & Figueiredo / London Charter) in Vertex/Feature Metadata + Instant Shader Lens",
+          "scores": {
+            "scholarly_transparency": 5,
+            "zero_geometry_duplication": 5,
+            "layperson_legibility": 5
+          },
+          "pros": [
+            "Distinguishes a Tier-1 photographed street facade from a Tier-3 typological rear wall on the exact same building without doubling .glb downloads",
+            "Lets viewers toggle Tier-4 hypothetical/AI structures completely off"
+          ],
+          "cons": [
+            "Requires sub-mesh surface tagging during Blender Geometry Nodes export"
+          ],
+          "estimated_cost_note": "<4 bytes/vertex metadata overhead"
+        },
+        {
+          "name": "Whole-Building Epistemic Badge Only (No Per-Surface Distinction)",
+          "scores": {
+            "scholarly_transparency": 2,
+            "zero_geometry_duplication": 5,
+            "layperson_legibility": 4
+          },
+          "pros": [
+            "Simpler exporter"
+          ],
+          "cons": [
+            "Falsely upgrades unphotographed rear walls to Tier 1 or downgrades surveyed street facades to Tier 3"
+          ],
+          "estimated_cost_note": "Rejected in WS08 schema critique"
+        }
+      ],
+      "recommended_option": "Per-Surface 4-Tier Epistemic Scale (Aparicio & Figueiredo / London Charter) in Vertex/Feature Metadata + Instant Shader Lens",
+      "rationale": "Validates and sharpens H6 to per-surface granularity aligned with London Charter v2.1 and Seville Principles.",
+      "revisit_triggers": [
+        "User-testing feedback on colorblind-safe Okabe-Ito palette presets in Week 8"
+      ]
+    }
+  ]
+}

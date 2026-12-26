@@ -1,0 +1,128 @@
+{
+  "receipt_id": "RECEIPT_20261226_CHRONONYC_4D_CLOUD_VM_SPRINTS1_4",
+  "schema_version": "1.0.0",
+  "in_response_to_task_id": "TASK_20261226_CHRONONYC_4D_WAVE5_BUILD_HANDOFF",
+  "created_at": "2026-12-26T16:38:30Z",
+  "execution_environment": {
+    "host_type": "remote_linux_cloud_vm",
+    "os": "Ubuntu 24.04",
+    "gpu_present": false,
+    "windows_drives_present": false,
+    "workspace_root": "/home/antigravity/chrononyc-4d",
+    "cold_vault_mirror": "/home/antigravity/chrononyc_4d_vault",
+    "delivery_policy": "Local VM + new private GitHub repo only (no Google Drive uploads, no Cloudflare deploy)"
+  },
+  "sprint_1_handoff_verification": {
+    "archive_name": "chrononyc_4d_waves1_5_complete_repo.zip",
+    "expected_sha256": "b0f5c2618c230411e23de90cfe3f302af309d6c890357455840d1c0585e2d821",
+    "verified_sha256": "b0f5c2618c230411e23de90cfe3f302af309d6c890357455840d1c0585e2d821",
+    "sha256_match": true,
+    "files_unpacked": 55,
+    "research_validation": "22/22 PASS (10 Markdown reports + 12 JSON artifacts; scripts/validate_research.py --strict --status)",
+    "pytest_suite": "13/13 PASS (9 Wave 4-5 original + 4 dual-slice tests; PYTHONPATH=src .venv/bin/pytest -v tests/)"
+  },
+  "sprint_2_geodesy_and_postgis": {
+    "geoid18_grid": "us_noaa_g2018u0.tif (16 MB) installed in ~/.local/share/proj and pyproj data dir",
+    "cs2cs_verification": {
+      "input": "EPSG:2263+6360 992500 184200 200",
+      "output_epsg_4978": "1337717.9996 -4656054.1549 4134905.7292"
+    },
+    "geoid18_undulations": {
+      "charlotte_st_bronx_73ft_navd88": {
+        "epsg_2263": [1013720.29, 243763.28],
+        "h_ellipsoidal_m": -9.16,
+        "undulation_m": -31.409
+      },
+      "eastern_pkwy_brooklyn_134ft_navd88": {
+        "epsg_2263": [992987.82, 184652.19],
+        "h_ellipsoidal_m": 8.99,
+        "undulation_m": -31.856
+      }
+    },
+    "postgis_container": "chrononyc_3dcitydb_v5 (3dcitydb/3dcitydb-pg:16-3.4-5.2.0 on 127.0.0.1:5439, db=chrononyc_4d)",
+    "schema_applied": "sql/001_chrononyc_4d_lineage_edtf.sql",
+    "records_loaded": {
+      "live_buildings_upserted": 681,
+      "curated_states_upserted": 6,
+      "lineage_edges_inserted": 3
+    }
+  },
+  "sprint_3_dual_slice_ingestion": {
+    "duckdb_path": "data/processed/tier_green_pd_cc/chrononyc_dual_slice.duckdb",
+    "pilot_zone_a_charlotte_st": {
+      "blocks": ["2965", "2966", "2967", "2968", "2969", "2970", "2971", "2972", "2973", "2974", "2975", "2976", "2977", "2978"],
+      "showcase_blocks": ["2966", "2967", "2977"],
+      "socrata_buildings": 593,
+      "showcase_buildings": 136,
+      "mappluto_rows": 583,
+      "orthophotos": ["1924 (9/9)", "1951 (9/9)", "1996 (9/9)", "2024 (9/9)"],
+      "loc_sanborn_pd_count": 0
+    },
+    "pilot_zone_b_eastern_pkwy": {
+      "blocks": ["1171", "1172", "1179", "1183", "1184"],
+      "showcase_blocks": ["1172", "1183"],
+      "socrata_buildings": 88,
+      "showcase_buildings": 37,
+      "mappluto_rows": 71,
+      "orthophotos": ["1924 (9/9)", "1951 (9/9)", "1996 (9/9)", "2024 (9/9)"],
+      "loc_sanborn_pd_count": 0
+    },
+    "ortho_endpoint_migration": {
+      "retired_endpoint": "maps.nyc.gov/xyz/1.0.0/photo/{year}/... (returned HTTP 200 'Map Tile Service has moved' PNG)",
+      "active_endpoint": "NYC OTI ArcGIS Online keyless MapServer tiles (org yG5s3afENB5iO9fj: Ortho_1924_Mosaic, NYC_Orthos_1951, Ortho_1996_Mosaic, NYC_Orthos_2024)",
+      "visual_verification": "All stitched 768x768 PNGs inspected directly; genuine historical aerial photography confirmed (including 1924 Mount Prospect Reservoir vs 2024 Central Library, and 1951 tenements vs 1996 Charlotte Gardens)"
+    },
+    "loc_sanborn_api_status": {
+      "status": "degraded_timeout_or_error",
+      "detail": "www.loc.gov/collections/sanborn-maps/ returned read timeout (18s) then HTTP 520 for both Bronx and Brooklyn queries on retry; handled gracefully with 0 PD sheets retained"
+    },
+    "nara_citations_logged": ["NAID 176392", "NAID 542493"]
+  },
+  "sprint_4_tilesets_and_viewer": {
+    "ogc_3d_tiles_11": {
+      "pilot_zone_a_charlotte_st": { "glb_meshes": 183, "raw_kb": 645.7 },
+      "pilot_zone_b_eastern_pkwy": { "glb_meshes": 91, "raw_kb": 813.9 },
+      "total_r2_dist_size": "2.3 MB",
+      "content_key_fix": "Emitted singular content.uri in scripts/build_dual_slice_tilesets.py for 3d-tiles-renderer@0.5.5 compatibility"
+    },
+    "viewer_stack": {
+      "bundler": "vite@^8.4.6 + typescript@^5.9.3",
+      "rendering": "three@^0.188.0 + 3d-tiles-renderer@0.5.5 + @sparkjsdev/spark@^2.5.0",
+      "minimap": "maplibre-gl@^6.23.1 (static worker copied to viewer/public/assets/maplibre-gl-worker.mjs)",
+      "production_build": "PASS in 1.24s (tsc --noEmit && vite build; viewer/dist = 16 MB; all chunks < 3 MB)"
+    },
+    "browser_qa_final": {
+      "origin_verified": "http://127.0.0.1:4173",
+      "console_errors": 0,
+      "multiple_tile_contents_warnings": 0,
+      "favicon_404": false,
+      "maplibre_worker_mime_error": false,
+      "pilot_a_tiles_streamed": "56 loaded / 16 visible",
+      "pilot_b_tiles_streamed": "75 loaded / 69 visible",
+      "minimap_rendered": true,
+      "orthos_verified_in_browser": ["1924", "1951", "1996", "2024"],
+      "inspector_verified_building": "bldg_bx_b2966_2010278 (1500 BOSTON ROAD, BIN 2010278, 20.69 m / 6 fl, EDTF 1933/2026-12)",
+      "minor_known_ui_note": "Switching from Pilot A to Pilot B leaves the prior Pilot A selection shown in #inspector-body until a Pilot B building is clicked",
+      "network_capture_note": "page.networkRequests() unavailable on browser surface; verified 0 failed resource loads via console errors and visual confirmation"
+    }
+  },
+  "compliance_and_hygiene": {
+    "license_firewall_preserved": true,
+    "blocked_dependencies_absent": ["PerspectiveFields", "SuperPoint", "EfficientLoFTR", "DUSt3R", "MASt3R", "VGGT", "Splatt3R", "graphdeco-inria/gaussian-splatting", "2d-gaussian-splatting", "nerfstudio==1.1.5"],
+    "sanborn_1931_rollover_guard": "active (2027-01-01)",
+    "amber_doris_public_export_blocked": true,
+    "argon_named_paths": 0,
+    "files_over_10mb_outside_deps": 0,
+    "hamtaro_bootstrap_script_unmodified": true
+  },
+  "deferred_to_hamtaro_rtx5090": {
+    "handoff_doc": "docs/HAMTARO_GPU_HANDOFF.md",
+    "stages": [
+      "WSL2 Ubuntu 24.04 cuda-toolkit-12-9 + PyTorch >= 2.7.0+cu128 (sm_120)",
+      "COLMAP 4.2.1+ global mapper + standalone gsplat >= 1.5.3 + SPZ export",
+      "SamGeo (SAM 2) + tiled Gemini API VLM Sanborn vector extraction (<=1930 PD + Feist post-1931)",
+      "MicMac v1.2.0 stereo DSM & gotiler (AGPL-3.0 offline local CLI)",
+      "Cold vault datasets >64 MB on G:\\Arcanum\\projects\\ChronoNYC_4D\\vault\\ (DA_WISE_GML, 2017 LiDAR, USGS TIFFs, DORIS Amber)"
+    ]
+  }
+}

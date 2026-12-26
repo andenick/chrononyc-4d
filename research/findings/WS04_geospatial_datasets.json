@@ -1,0 +1,133 @@
+{
+  "datasets": [
+    {
+      "id": "ds_nyc_citygml_2014",
+      "name": "NYC 3D Building Model (2014 CityGML LoD2 DA_WISE_GML & PLUTO-Enhanced Mirror)",
+      "provider": "NYC OTI / DoITT & georocket mirror",
+      "api_or_url": "https://github.com/georocket/new-york-city-model-enhanced",
+      "category": "gis_3d_vector",
+      "temporal_coverage": "2014 aerial photogrammetric capture",
+      "spatial_coverage": "Citywide 5 boroughs (1,083,437 buildings across DA1-DA20)",
+      "access_method": "Bulk archive (~916 MB raw ZIP; 874.5 MB tar.xz / 21.93 GB extracted enhanced)",
+      "resolution_or_accuracy": "+/-1.25 ft XY, +/-1.6 ft Z LoD2 roof massing (no facade textures)",
+      "license_tier": "open_gov_terms",
+      "bulk_downloadable": true,
+      "bronx_fires_relevance": "critical",
+      "verification_status": "verified_live",
+      "caveats": [
+        "Transform compound EPSG:2263+6360 -> EPSG:4978 with us_noaa_g2018u0.tif to avoid ~30m ellipsoid height offset"
+      ],
+      "crs_native": "EPSG:2263"
+    },
+    {
+      "id": "ds_nyc_building_footprints",
+      "name": "NYC Open Data Building Footprints (BUILDING 5zhs-2jue)",
+      "provider": "NYC OTI",
+      "api_or_url": "https://data.cityofnewyork.us/City-Government/BUILDING/5zhs-2jue",
+      "category": "gis_3d_vector",
+      "temporal_coverage": "Current weekly release (verified updated 2026-12-20)",
+      "spatial_coverage": "Citywide (1.08M rows, 16 columns)",
+      "access_method": "Socrata REST/OData API & GeoJSON/FGDB bulk export",
+      "resolution_or_accuracy": "Planimetric roof footprints with BIN, BBL, ground_elev, height_roof, cnstrct_yr",
+      "license_tier": "open_gov_terms",
+      "bulk_downloadable": true,
+      "bronx_fires_relevance": "critical",
+      "verification_status": "verified_live",
+      "caveats": [
+        "Unassigned placeholder BINs end in six zeros (2000000 = Bronx, 3000000 = Brooklyn)"
+      ]
+    },
+    {
+      "id": "ds_nyc_lidar_2017",
+      "name": "NYC Topobathymetric LiDAR (2017) & Bare-Earth 1-ft DEM",
+      "provider": "NYC OTI / NOAA OCM (7sc8-jtbz & NOAA InPort 64732)",
+      "api_or_url": "https://data.cityofnewyork.us/City-Government/Topobathymetric-LiDAR-Data-2017-/7sc8-jtbz",
+      "category": "gis_3d_vector",
+      "temporal_coverage": "2017 (plus 2010 1-ft DEM dpc8-z3jc)",
+      "spatial_coverage": "Citywide (31 bare-earth DEM GeoTIFF tiles; 180 GB raw LAS/LAZ)",
+      "access_method": "NOAA S3 bucket (noaa-nos-coastal-lidar-pds) & NYC Open Data",
+      "resolution_or_accuracy": "1-ft horizontal DEM grid spacing",
+      "license_tier": "open_gov_terms",
+      "bulk_downloadable": true,
+      "bronx_fires_relevance": "high",
+      "verification_status": "verified_live",
+      "caveats": [
+        "Stage 180 GB raw cloud on hamtaro 20 TB USB G-DRIVE; DEM uses EPSG:6539 horiz / EPSG:6360 NAVD88 ftUS vert"
+      ],
+      "crs_native": "EPSG:6539+6360"
+    },
+    {
+      "id": "ds_nyc_mappluto",
+      "name": "NYC DCP MapPLUTO & PLUTO Change File (26v3)",
+      "provider": "NYC Department of City Planning",
+      "api_or_url": "https://www.nyc.gov/content/planning/pages/resources/datasets/mappluto-pluto-change",
+      "category": "gis_3d_vector",
+      "temporal_coverage": "2002-2026 (latest 26v3 Oct 2026)",
+      "spatial_coverage": "Citywide tax lots (70+ land-use, zoning, YearBuilt, Stories fields)",
+      "access_method": "FGDB, Shapefile, CSV",
+      "resolution_or_accuracy": "DOF tax-map parcel geometry",
+      "license_tier": "open_gov_terms",
+      "bulk_downloadable": true,
+      "bronx_fires_relevance": "critical",
+      "verification_status": "verified_live",
+      "caveats": [
+        "Charlotte Gardens (Blocks 2966, 2967, 2977) re-platted pre-fire tenement BBLs into 6,000 sq ft Class A2 lots in 1983-1985, refuting naive BBL primary keys (validating H7)"
+      ]
+    },
+    {
+      "id": "ds_nyc_orthos_ccby",
+      "name": "NYC Historical & Biennial Orthophoto Tiles (1924-2024)",
+      "provider": "NYC OTI / DoITT (maps.nyc.gov & api.nyc.gov)",
+      "api_or_url": "https://maps.nyc.gov/tiles/",
+      "category": "historical_aerials",
+      "temporal_coverage": "1924, 1951, 1996, 2001-2, biennial 2004-2024",
+      "spatial_coverage": "Citywide EPSG:3857",
+      "access_method": "XYZ (1924-2018 keyless maps.nyc.gov) & GeoServer TMS/WMTS (2004-2024 api.nyc.gov with free Key)",
+      "resolution_or_accuracy": "1-ft to 6-in true orthophoto mosaics",
+      "license_tier": "open_gov_terms",
+      "bulk_downloadable": true,
+      "bronx_fires_relevance": "critical",
+      "verification_status": "verified_live",
+      "caveats": [
+        "Explicitly licensed CC BY 4.0 (© City of New York); missing 1968-1986 fire window must be bridged via USGS Single Frames"
+      ]
+    },
+    {
+      "id": "ds_usgs_eros_aerials",
+      "name": "USGS EROS Archive — Aerial Photo Single Frames (DOI /10.5066/F7610XKM)",
+      "provider": "U.S. Geological Survey",
+      "api_or_url": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-aerial-photo-single-frames",
+      "category": "historical_aerials",
+      "temporal_coverage": "1937-2014 (covers 1954, 1961, 1966, 1974, 1980 NYC flights)",
+      "spatial_coverage": "United States incl. Bronx & Brooklyn",
+      "access_method": "EarthExplorer UI / M2M API (free 400-dpi & existing 1,000-dpi scans; $30/frame + $5 handling for new 3,600-dpi 7um scans)",
+      "resolution_or_accuracy": "Unwatermarked analog frame scans with fiducial marks (2.1m DoD accuracy via MicMac Time-SIFT)",
+      "license_tier": "public_domain_cc0",
+      "bulk_downloadable": true,
+      "bronx_fires_relevance": "critical",
+      "verification_status": "verified_live",
+      "caveats": [
+        "Never crop fiducial borders before MicMac ReSampFid (cropping degrades fine DEM RMSE from 2.5m to 39.1m!)"
+      ]
+    },
+    {
+      "id": "ds_loc_nypl_sanborns",
+      "name": "LOC & NYPL Bronx/Brooklyn Fire Insurance Atlases + HAER NY-68 & OHM",
+      "provider": "Library of Congress, NYPL Digital Collections (794 Bronx plates) & OpenHistoricalMap",
+      "api_or_url": "https://www.loc.gov/collections/sanborn-maps/about-this-collection/rights-and-access/",
+      "category": "fire_insurance_maps",
+      "temporal_coverage": "1891-1930 PD online (1931 enters PD Jan 1, 2027); 1938-1986 post-cutoff physical/reference sheets; HAER NY-68 3rd Ave El (closed Apr 29, 1973, demolished 1974)",
+      "spatial_coverage": "Bronx (LOC Vols. 3, 4, 10, 18, B; NYPL Secs. 9-13) & Brooklyn",
+      "access_method": "LOC JSON/IIIF API + Allmaps client warping + OHM CC0 vector export",
+      "resolution_or_accuracy": "Parcel-level material colors (Yellow=wood, Pink=brick, Blue=stone, Olive=fireproof), story counts, occupancy (D/S/F/A)",
+      "license_tier": "public_domain_cc0",
+      "bulk_downloadable": true,
+      "bronx_fires_relevance": "critical",
+      "verification_status": "verified_live",
+      "caveats": [
+        "Pre-1931 (and 1931 as of 2027-01-01) rasters are public_domain_cc0",
+        "Post-1930 Sanborns (>6,000 renewed 1950-1969) permit Feist (499 U.S. 340) factual geometry/story extraction ONLY—never redistribute post-1930 raster imagery"
+      ]
+    }
+  ]
+}

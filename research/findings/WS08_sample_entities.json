@@ -1,0 +1,260 @@
+{
+  "buildings": [
+    {
+      "building_uid": "bldg_bx_charlotte_1565_tenement_1924",
+      "bbl_history": [
+        {
+          "bbl": "2029660030",
+          "valid_from": "1924-01-01",
+          "valid_to": "1983-06-30"
+        }
+      ],
+      "footprint_geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.89362,
+              40.83581
+            ],
+            [
+              -73.89331,
+              40.83581
+            ],
+            [
+              -73.89331,
+              40.83552
+            ],
+            [
+              -73.89362,
+              40.83552
+            ],
+            [
+              -73.89362,
+              40.83581
+            ]
+          ]
+        ]
+      },
+      "time_span": {
+        "start_date": "1924-01-01",
+        "end_date": "1976-12-31",
+        "precision": "year"
+      },
+      "physical_attributes": {
+        "condition_state": "intact",
+        "stories": 6,
+        "height_m": 19.8,
+        "roof_type": "flat_parapet",
+        "material": "brick_masonry_new_law",
+        "occupancy_class": "multifamily_tenement"
+      },
+      "lod_assets": {
+        "lod2_mesh_uri": "tiles/1940/bldg_bx_charlotte_1565_tenement_1924.glb",
+        "surface_epistemic_tiers": {
+          "footprint": 2,
+          "street_facade": 1,
+          "side_rear": 3,
+          "roof": 2
+        }
+      },
+      "evidence_refs": [
+        "ds_nycma_rec0040",
+        "ds_nyc_orthos_ccby",
+        "ds_usgs_eros_aerials"
+      ],
+      "epistemic_tier": 2
+    },
+    {
+      "building_uid": "bldg_bx_charlotte_1565_ruin_1977",
+      "bbl_history": [
+        {
+          "bbl": "2029660030",
+          "valid_from": "1977-01-01",
+          "valid_to": "1980-08-31"
+        }
+      ],
+      "footprint_geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.89362,
+              40.83581
+            ],
+            [
+              -73.89331,
+              40.83581
+            ],
+            [
+              -73.89331,
+              40.83552
+            ],
+            [
+              -73.89362,
+              40.83552
+            ],
+            [
+              -73.89362,
+              40.83581
+            ]
+          ]
+        ]
+      },
+      "time_span": {
+        "start_date": "1977-01-01",
+        "end_date": "1980-08-31",
+        "precision": "month"
+      },
+      "physical_attributes": {
+        "condition_state": "ruin",
+        "stories": 5,
+        "height_m": 15.4,
+        "roof_type": "collapsed_open_shell",
+        "material": "charred_brick_perimeter",
+        "occupancy_class": "vacant_gutted_shell"
+      },
+      "lod_assets": {
+        "lod2_mesh_uri": "tiles/1977/bldg_bx_charlotte_1565_ruin_1977.glb"
+      },
+      "evidence_refs": [
+        "ds_nara_carter_charlotte_1977",
+        "ds_usgs_eros_aerials"
+      ],
+      "epistemic_tier": 2
+    },
+    {
+      "building_uid": "bldg_bx_charlotte_1565_ranch_1985",
+      "bbl_history": [
+        {
+          "bbl": "2029660032",
+          "valid_from": "1985-10-16",
+          "valid_to": "2026-12-26"
+        }
+      ],
+      "footprint_geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.89356,
+              40.83574
+            ],
+            [
+              -73.89341,
+              40.83574
+            ],
+            [
+              -73.89341,
+              40.83561
+            ],
+            [
+              -73.89356,
+              40.83561
+            ],
+            [
+              -73.89356,
+              40.83574
+            ]
+          ]
+        ]
+      },
+      "time_span": {
+        "start_date": "1984-03-01",
+        "end_date": "2026-12-26",
+        "precision": "month"
+      },
+      "physical_attributes": {
+        "condition_state": "rebuilt",
+        "stories": 1.5,
+        "height_m": 5.8,
+        "roof_type": "gable_pitched",
+        "material": "prefab_modular_raised_ranch",
+        "occupancy_class": "A2_one_family_dwelling"
+      },
+      "lod_assets": {
+        "lod2_mesh_uri": "tiles/2026/bldg_bx_charlotte_1565_ranch_1985.glb"
+      },
+      "evidence_refs": [
+        "ds_hud_3954_charlotte_gardens",
+        "ds_nyc_building_footprints",
+        "ds_nyc_citygml_2014"
+      ],
+      "epistemic_tier": 1
+    }
+  ],
+  "photos": [
+    {
+      "photo_id": "nara_jc_whsp_176392_illustrative_pose",
+      "source_dataset_id": "ds_nara_carter_charlotte_1977",
+      "date_iso": "1977-10-05",
+      "date_precision": "day",
+      "camera_pose_6dof": {
+        "crs": "LOCAL_ENU",
+        "position": [
+          -12.4,
+          1.68,
+          24.5
+        ],
+        "orientation_quat_xyzw": [
+          0.012,
+          0.981,
+          0.008,
+          0.193
+        ]
+      },
+      "intrinsics": {
+        "width_px": 3000,
+        "height_px": 2008,
+        "fov_h_deg": 53.1
+      },
+      "alignment_method": "cross_era_feature_match_pnp",
+      "confidence_score": 0.89,
+      "rights_tier": "public_domain_cc0"
+    },
+    {
+      "photo_id": "doris_rec0040_bx_b2966_illustrative_pose",
+      "source_dataset_id": "ds_nycma_rec0040",
+      "date_iso": "1940",
+      "date_precision": "year",
+      "camera_pose_6dof": {
+        "crs": "LOCAL_ENU",
+        "position": [
+          -9.5,
+          1.55,
+          0.0
+        ],
+        "orientation_quat_xyzw": [
+          0.0,
+          0.7071,
+          0.0,
+          0.7071
+        ]
+      },
+      "intrinsics": {
+        "width_px": 2400,
+        "height_px": 1680,
+        "fov_h_deg": 46.8
+      },
+      "alignment_method": "vlm_footprint_prior_only",
+      "confidence_score": 0.74,
+      "rights_tier": "municipal_restricted"
+    }
+  ],
+  "lineage_edges": [
+    {
+      "from_uid": "bldg_bx_charlotte_1565_tenement_1924",
+      "to_uid": "bldg_bx_charlotte_1565_ruin_1977",
+      "relation": "same_structure",
+      "effective_date": "1977-01-01",
+      "evidence_ref": "ds_nara_carter_charlotte_1977"
+    },
+    {
+      "from_uid": "bldg_bx_charlotte_1565_ruin_1977",
+      "to_uid": "bldg_bx_charlotte_1565_ranch_1985",
+      "relation": "replaced_by",
+      "effective_date": "1984-03-01",
+      "evidence_ref": "ds_hud_3954_charlotte_gardens (Pre-ACRIS FT_2590000626359 Block 2966 Lot 32)"
+    }
+  ]
+}

@@ -1,0 +1,326 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://chrononyc.org/schemas/4d_entity_model.schema.json",
+  "title": "4D Spatio-Temporal Entity Interchange Model",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "buildings",
+    "photos",
+    "lineage_edges"
+  ],
+  "properties": {
+    "buildings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "building_uid",
+          "bbl_history",
+          "footprint_geojson",
+          "time_span",
+          "physical_attributes",
+          "lod_assets",
+          "evidence_refs",
+          "epistemic_tier"
+        ],
+        "properties": {
+          "building_uid": {
+            "type": "string",
+            "pattern": "^bldg_[a-z0-9_-]+$"
+          },
+          "bbl_history": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "bbl",
+                "valid_from",
+                "valid_to"
+              ],
+              "properties": {
+                "bbl": {
+                  "type": "string",
+                  "pattern": "^[1-5][0-9]{9}$"
+                },
+                "valid_from": {
+                  "type": "string"
+                },
+                "valid_to": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "footprint_geojson": {
+            "type": "object",
+            "required": [
+              "type",
+              "coordinates"
+            ],
+            "properties": {
+              "type": {
+                "type": "string",
+                "enum": [
+                  "Polygon",
+                  "MultiPolygon"
+                ]
+              },
+              "coordinates": {
+                "type": "array"
+              }
+            }
+          },
+          "time_span": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "start_date",
+              "end_date",
+              "precision"
+            ],
+            "properties": {
+              "start_date": {
+                "type": "string"
+              },
+              "end_date": {
+                "type": "string"
+              },
+              "precision": {
+                "type": "string",
+                "enum": [
+                  "day",
+                  "month",
+                  "year",
+                  "circa_decade",
+                  "range"
+                ]
+              }
+            }
+          },
+          "physical_attributes": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "condition_state"
+            ],
+            "properties": {
+              "condition_state": {
+                "type": "string",
+                "enum": [
+                  "intact",
+                  "damaged",
+                  "burning",
+                  "ruin",
+                  "demolished",
+                  "vacant_lot",
+                  "rebuilt"
+                ]
+              },
+              "stories": {
+                "type": "number"
+              },
+              "height_m": {
+                "type": "number"
+              },
+              "roof_type": {
+                "type": "string"
+              },
+              "material": {
+                "type": "string"
+              },
+              "occupancy_class": {
+                "type": "string"
+              }
+            }
+          },
+          "lod_assets": {
+            "type": "object"
+          },
+          "evidence_refs": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "epistemic_tier": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 4
+          }
+        }
+      }
+    },
+    "photos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "photo_id",
+          "source_dataset_id",
+          "date_iso",
+          "date_precision",
+          "camera_pose_6dof",
+          "intrinsics",
+          "alignment_method",
+          "confidence_score",
+          "rights_tier"
+        ],
+        "properties": {
+          "photo_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_dataset_id": {
+            "type": "string",
+            "pattern": "^ds_[a-z0-9_]+$"
+          },
+          "date_iso": {
+            "type": "string"
+          },
+          "date_precision": {
+            "type": "string",
+            "enum": [
+              "day",
+              "month",
+              "year",
+              "circa_decade",
+              "range",
+              "unknown"
+            ]
+          },
+          "camera_pose_6dof": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "crs",
+              "position",
+              "orientation_quat_xyzw"
+            ],
+            "properties": {
+              "crs": {
+                "type": "string",
+                "enum": [
+                  "EPSG:4978",
+                  "LOCAL_ENU"
+                ]
+              },
+              "position": {
+                "type": "array",
+                "minItems": 3,
+                "maxItems": 3,
+                "items": {
+                  "type": "number"
+                }
+              },
+              "orientation_quat_xyzw": {
+                "type": "array",
+                "minItems": 4,
+                "maxItems": 4,
+                "items": {
+                  "type": "number"
+                }
+              }
+            }
+          },
+          "intrinsics": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "width_px",
+              "height_px",
+              "fov_h_deg"
+            ],
+            "properties": {
+              "width_px": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "height_px": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "fov_h_deg": {
+                "type": "number",
+                "exclusiveMinimum": 0,
+                "maximum": 180
+              }
+            }
+          },
+          "alignment_method": {
+            "type": "string",
+            "enum": [
+              "manual_hitl",
+              "colmap_sfm",
+              "mast3r_vggt",
+              "cross_era_feature_match_pnp",
+              "vlm_footprint_prior_only"
+            ]
+          },
+          "confidence_score": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "rights_tier": {
+            "type": "string",
+            "enum": [
+              "public_domain_cc0",
+              "open_gov_terms",
+              "municipal_restricted",
+              "copyrighted_reference_only",
+              "unknown"
+            ]
+          }
+        }
+      }
+    },
+    "lineage_edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "from_uid",
+          "to_uid",
+          "relation",
+          "effective_date",
+          "evidence_ref"
+        ],
+        "properties": {
+          "from_uid": {
+            "type": "string",
+            "pattern": "^bldg_[a-z0-9_-]+$"
+          },
+          "to_uid": {
+            "type": "string",
+            "pattern": "^bldg_[a-z0-9_-]+$"
+          },
+          "relation": {
+            "type": "string",
+            "enum": [
+              "split_from",
+              "merged_into",
+              "replaced_by",
+              "demolished_to_lot",
+              "same_structure"
+            ]
+          },
+          "effective_date": {
+            "type": "string"
+          },
+          "evidence_ref": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  }
+}

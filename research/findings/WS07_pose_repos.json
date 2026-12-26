@@ -1,0 +1,139 @@
+{
+  "repos": [
+    {
+      "id": "repo_colmap",
+      "name": "COLMAP (v4.2.1 with integrated GLOMAP Global Mapper)",
+      "repo_url": "https://github.com/colmap/colmap",
+      "category": "sfm_mvs_pose_estimation",
+      "license": "BSD-3-Clause",
+      "last_verified_activity": "2026-12-26",
+      "maturity_tier": "production",
+      "reusable_components": [
+        "pycolmap PnP/RANSAC",
+        "integrated global mapper (GLOMAP)",
+        "bundle adjustment"
+      ],
+      "integration_role": "adopt",
+      "fit_score_1_to_5": 5,
+      "technical_risks": [
+        "Compile with CMAKE_CUDA_ARCHITECTURES=120 on WSL2 RTX 5090; standalone colmap/glomap was archived 2026-03-09"
+      ],
+      "verification_status": "verified_live",
+      "stars_or_adoption_note": "13,552 stars; release 4.2.1 (2026-09-29)"
+    },
+    {
+      "id": "repo_hloc",
+      "name": "Hierarchical-Localization (HLoc)",
+      "repo_url": "https://github.com/cvg/Hierarchical-Localization",
+      "category": "sfm_mvs_pose_estimation",
+      "license": "Apache-2.0 (code; pair with ALIKED/DISK weights, avoid NC SuperPoint)",
+      "last_verified_activity": "2026-11-22",
+      "maturity_tier": "production",
+      "reusable_components": [
+        "2D-3D visual localization pipeline",
+        "pycolmap bridge"
+      ],
+      "integration_role": "adopt",
+      "fit_score_1_to_5": 5,
+      "technical_risks": [
+        "Default SuperPoint config pulls restrictive non-commercial weights; lock config to ALIKED or DISK"
+      ],
+      "verification_status": "verified_live",
+      "stars_or_adoption_note": "4,295 stars"
+    },
+    {
+      "id": "repo_lightglue",
+      "name": "LightGlue Local Feature Matcher",
+      "repo_url": "https://github.com/cvg/LightGlue",
+      "category": "sfm_mvs_pose_estimation",
+      "license": "Apache-2.0 (code); ALIKED=BSD-3-Clause, DISK=Apache-2.0, SuperPoint=NC-Restrictive",
+      "last_verified_activity": "2026-10-25",
+      "maturity_tier": "production",
+      "reusable_components": [
+        "Fast sparse cross-era feature matching with ALIKED/DISK"
+      ],
+      "integration_role": "adopt",
+      "fit_score_1_to_5": 5,
+      "technical_risks": [
+        "Fails when zero pre-fire facade anchors survive; fallback to RoMa dense matching on 3D clay renders"
+      ],
+      "verification_status": "verified_live",
+      "stars_or_adoption_note": "4,950 stars"
+    },
+    {
+      "id": "repo_roma",
+      "name": "RoMa (Robust Dense Feature Matching)",
+      "repo_url": "https://github.com/Parskatt/RoMa",
+      "category": "sfm_mvs_pose_estimation",
+      "license": "MIT (code) + Apache-2.0 (DINOv2 backbone weights)",
+      "last_verified_activity": "2026-01-23",
+      "maturity_tier": "research_active",
+      "reusable_components": [
+        "DINOv2 pixel-dense cross-modality warp predictor (B&W photo to modern or 3D clay render)"
+      ],
+      "integration_role": "adopt",
+      "fit_score_1_to_5": 5,
+      "technical_risks": [
+        "6-12 GB VRAM per high-res pair; resize long edge to 864px before inference"
+      ],
+      "verification_status": "verified_live",
+      "stars_or_adoption_note": "1,363 stars"
+    },
+    {
+      "id": "repo_geocalib",
+      "name": "GeoCalib (Single-Image Calibration \u2014 Moved to cvg/GeoCalib)",
+      "repo_url": "https://github.com/cvg/GeoCalib",
+      "category": "sfm_mvs_pose_estimation",
+      "license": "Apache-2.0 (code) + CC-BY-4.0 (weights)",
+      "last_verified_activity": "2026-10-29",
+      "maturity_tier": "production",
+      "reusable_components": [
+        "Single-image gravity (roll/pitch), FoV, and radial k1/k2 estimation"
+      ],
+      "integration_role": "adopt",
+      "fit_score_1_to_5": 5,
+      "technical_risks": [
+        "Assumes centered principal point; must chain with PerspectiveFields on cropped archival scans"
+      ],
+      "verification_status": "verified_live",
+      "notes": "Old veichta/GeoCalib URL returns 404."
+    },
+    {
+      "id": "repo_perspective_fields",
+      "name": "PerspectiveFields (Crop-Safe Principal Point & Gravity)",
+      "repo_url": "https://github.com/jinlinyi/PerspectiveFields",
+      "category": "sfm_mvs_pose_estimation",
+      "license": "Adobe Research License Terms (Non-Commercial Only, No Redistribution)",
+      "last_verified_activity": "2025-04-15",
+      "maturity_tier": "research_active",
+      "reusable_components": [
+        "Off-center crop principal-point [cx, cy] recovery (40% pitch error reduction on cropped images)"
+      ],
+      "integration_role": "skip",
+      "fit_score_1_to_5": 2,
+      "technical_risks": [
+        "Live GitHub LICENSE inspection confirms Adobe Non-Commercial + No-Redistribution terms (despite MIT string in setup.py); replaced in Green production funnel by clean-room 3-VP Manhattan Orthocenter principal-point solver"
+      ],
+      "verification_status": "verified_live"
+    },
+    {
+      "id": "repo_fspy",
+      "name": "fSpy & fSpy-Blender Vanishing-Point Calibrator",
+      "repo_url": "https://github.com/perarnia/fSpy",
+      "category": "blender_unreal_addon",
+      "license": "GPL-3.0",
+      "last_verified_activity": "2025-03-10",
+      "maturity_tier": "production",
+      "reusable_components": [
+        "2-VP orthogonal line math for <=3.5 min browser HITL camera solver"
+      ],
+      "integration_role": "reference",
+      "fit_score_1_to_5": 4,
+      "technical_risks": [
+        "GPL-3.0 desktop Electron app; reimplement clean 2-VP math in MIT TypeScript HITL UI rather than bundling GPL code"
+      ],
+      "verification_status": "verified_live",
+      "notes": "stuffmatic/fSpy redirected to perarnia/fSpy (GPL-3.0)."
+    }
+  ]
+}

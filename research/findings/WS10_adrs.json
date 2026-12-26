@@ -1,0 +1,603 @@
+{
+  "decisions": [
+    {
+      "adr_id": "ADR-001",
+      "title": "Select Charlotte Street / Crotona Park East (Blocks 2966-2977) as Prototype 0 Pilot Zone A",
+      "status": "accepted",
+      "decision_domain": "prototype_pilot_zone",
+      "criteria": [
+        {
+          "name": "pd_photo_policy_density",
+          "weight": 0.35
+        },
+        {
+          "name": "full_state_transition_coverage",
+          "weight": 0.35
+        },
+        {
+          "name": "bbl_replatting_stress_test",
+          "weight": 0.3
+        }
+      ],
+      "options": [
+        {
+          "name": "Zone A: Charlotte Street & Crotona Park East (Blocks 2966, 2967, 2977)",
+          "scores": {
+            "pd_photo_policy_density": 5,
+            "full_state_transition_coverage": 5,
+            "bbl_replatting_stress_test": 5
+          },
+          "pros": [
+            "Unmatched federal public-domain anchors: NARA Oct 5, 1977 Carter walk (NAID 176392 + diaries) and HUD-3954 site specs",
+            "Exhibits all 6 urban states on the same soil (6F tenement -> shell -> rubble -> 1980 convention -> 89-90 raised-ranch homes)"
+          ],
+          "cons": [
+            "Near-100% pre-fire tenement demolition along interior blocks limits surviving facade anchors to Crotona Park East / P.S. 61 perimeter"
+          ],
+          "estimated_cost_note": "$0 archival fee for federal PD core; ~$120 optional USGS 3,600-dpi stereo scan pull"
+        },
+        {
+          "name": "Zone B: Longwood (Simpson/Fox/Intervale Engine Co. 82) & Melrose Commons",
+          "scores": {
+            "pd_photo_policy_density": 3,
+            "full_state_transition_coverage": 4,
+            "bbl_replatting_stress_test": 3
+          },
+          "pros": [
+            "Higher tenement survival rate (Banana Kelly sweat-equity rehabs) aids cross-era feature matching"
+          ],
+          "cons": [
+            "Heavier reliance on copyrighted photo collections (Vergara, Conzo, Cooper) vs. federal PD Carter records"
+          ],
+          "estimated_cost_note": "Expansion target for Phase 2 Fire Belt scale-up"
+        }
+      ],
+      "recommended_option": "Zone A: Charlotte Street & Crotona Park East (Blocks 2966, 2967, 2977)",
+      "rationale": "Zone A uniquely combines Green-tier federal public-domain photographs (NAID 176392), exact HUD engineering plans (HUD-3954), and total BBL re-platting into 6,000 sq ft ranch lots\u2014proving every hard problem in 8-12 blocks.",
+      "revisit_triggers": [
+        "Expand to Zone B (Intervale Ave / Kelly St) in Week 10 once Zone A passes Stage Gate 3"
+      ]
+    },
+    {
+      "adr_id": "ADR-002",
+      "title": "Bidirectional Hybrid LOD Pyramid Reconstruction (Time-SIFT Aerial DSM + Sanborn/Typology + Selective gsplat)",
+      "status": "accepted",
+      "decision_domain": "reconstruction_pipeline",
+      "criteria": [
+        {
+          "name": "provenance_honesty",
+          "weight": 0.3
+        },
+        {
+          "name": "sparse_photo_robustness",
+          "weight": 0.25
+        },
+        {
+          "name": "geometric_accuracy",
+          "weight": 0.25
+        },
+        {
+          "name": "borough_scalability",
+          "weight": 0.2
+        }
+      ],
+      "options": [
+        {
+          "name": "Bidirectional Hybrid Pyramid (CityGML/Footprints >=25% survival; Forward Sanborn + MicMac Time-SIFT + Selective gsplat <25%)",
+          "scores": {
+            "provenance_honesty": 5,
+            "sparse_photo_robustness": 5,
+            "geometric_accuracy": 4,
+            "borough_scalability": 5
+          },
+          "pros": [
+            "Avoids H3 backward-diff breakdown on >80% demolished Charlotte St blocks while preserving 2014 LoD2 roof precision on surviving blocks (e.g., Prospect Heights)",
+            "Uses Apache-2.0 gsplat (>=1.5.3) only where multi-view film/photos exist, eliminating hallucinated alleys"
+          ],
+          "cons": [
+            "Requires maintaining procedural Blender Geometry Nodes grammars for Old-Law, New-Law, ruin shells, and 1984 raised ranches"
+          ],
+          "estimated_cost_note": "$0 local RTX 5090 compute for 8-block pilot"
+        },
+        {
+          "name": "Pure End-to-End Neural / Generative 3DGS (CityGaussian / GaussianCity / VGGT)",
+          "scores": {
+            "provenance_honesty": 1,
+            "sparse_photo_robustness": 2,
+            "geometric_accuracy": 2,
+            "borough_scalability": 2
+          },
+          "pros": [
+            "Photorealistic appearance when 50+ overlapping views exist"
+          ],
+          "cons": [
+            "Collapses on 1-view historical tax photos; severe NC license & Google Earth ToS contamination; hallucinates unrecorded facades"
+          ],
+          "estimated_cost_note": "$500+ cloud 80GB GPU spend with unacceptable historical hallucination"
+        }
+      ],
+      "recommended_option": "Bidirectional Hybrid Pyramid (CityGML/Footprints >=25% survival; Forward Sanborn + MicMac Time-SIFT + Selective gsplat <25%)",
+      "rationale": "Refines H3 with a quantitative 25% block-survival cutoff and validates H1's 5-tier LOD pyramid.",
+      "revisit_triggers": [
+        "Commercial-clean Apache/MIT release of feed-forward metric multi-view foundation weights"
+      ]
+    },
+    {
+      "adr_id": "ADR-003",
+      "title": "Allmaps IIIF Warping + Full-Res SAM 2 / SamGeo + Tiled Multimodal VLM Sanborn Vectorization",
+      "status": "accepted",
+      "decision_domain": "sanborn_vectorization",
+      "criteria": [
+        {
+          "name": "paste_over_and_story_accuracy",
+          "weight": 0.4
+        },
+        {
+          "name": "manual_cleanup_reduction",
+          "weight": 0.35
+        },
+        {
+          "name": "unit_cost_per_plate",
+          "weight": 0.25
+        }
+      ],
+      "options": [
+        {
+          "name": "Allmaps IIIF + Full-Res SamGeo (SAM 2) Polygons + Tiled Gemini VLM Attribute JSON",
+          "scores": {
+            "paste_over_and_story_accuracy": 5,
+            "manual_cleanup_reduction": 5,
+            "unit_cost_per_plate": 5
+          },
+          "pros": [
+            "Preserves 5-6 story Bronx numerals, firewall dashes, and paste-over slip edges lost by 10% downsampling",
+            "Costs ~10,836 input tokens ($0.014-$0.040/plate total) via Cloud-billed Gemini API"
+          ],
+          "cons": [
+            "Requires PostGIS topological snapping (ST_CoverageClean / orthogonal regularization) after SAM 2 masks"
+          ],
+          "estimated_cost_note": "<$2.00 total VLM API cost for 50 Bronx/Brooklyn atlas plates"
+        },
+        {
+          "name": "Downsampled RGB SVM + Mask R-CNN (Lin et al. 2023 Baseline Only)",
+          "scores": {
+            "paste_over_and_story_accuracy": 2,
+            "manual_cleanup_reduction": 3,
+            "unit_cost_per_plate": 4
+          },
+          "pros": [
+            "Proven F1 > 0.90 on color 1-2 story Midwestern Sanborns"
+          ],
+          "cons": [
+            "Fails on B&W microfilm scans, paste-over slips, and 5-6 story NYC tenements (story AP = 0.72 on 1-2F only)"
+          ],
+          "estimated_cost_note": "High human QGIS cleanup hours on dense NYC blocks"
+        }
+      ],
+      "recommended_option": "Allmaps IIIF + Full-Res SamGeo (SAM 2) Polygons + Tiled Gemini VLM Attribute JSON",
+      "rationale": "Validates H4 while avoiding raster duplication via Allmaps CC0 W3C Georeference Annotations.",
+      "revisit_triggers": [
+        "Fine-tune local open-weight VLM on 200 verified NYC Sanborn tiles if scaling past 10,000 sheets"
+      ]
+    },
+    {
+      "adr_id": "ADR-004",
+      "title": "6-Stage Pose Funnel with Clean-Room 3-VP Crop Principal-Point Recovery, GeoCalib, RoMa Clay-Render Matching & 4-Point HITL",
+      "status": "accepted",
+      "decision_domain": "pose_estimation",
+      "criteria": [
+        {
+          "name": "demolished_block_resilience",
+          "weight": 0.35
+        },
+        {
+          "name": "cropped_print_accuracy",
+          "weight": 0.3
+        },
+        {
+          "name": "license_cleanliness",
+          "weight": 0.2
+        },
+        {
+          "name": "hitl_throughput",
+          "weight": 0.15
+        }
+      ],
+      "options": [
+        {
+          "name": "VLM OCR -> BBL Frontage Prior -> Clean-Room 3-VP Orthocenter [cx,cy] + GeoCalib -> ALIKED/LightGlue + RoMa-on-3D-Clay -> pycolmap PnP -> <=3.5m HITL",
+          "scores": {
+            "demolished_block_resilience": 5,
+            "cropped_print_accuracy": 5,
+            "license_cleanliness": 5,
+            "hitl_throughput": 4
+          },
+          "pros": [
+            "Clean-room 3-VP Manhattan orthocenter geometry recovers shifted principal point [cx, cy] on cropped scans without Adobe-NC PerspectiveFields contamination, feeding Apache-2.0 cvg/GeoCalib k1/k2",
+            "RoMa dense matching against synthetic 3D Sanborn/aerial clay renders bridges blocks where 100% of pre-fire facades vanished",
+            "100% MIT/Apache-2.0/BSD-3/CC-BY-4.0 weights (zero NC SuperPoint or MASt3R contamination)"
+          ],
+          "cons": [
+            "Requires ~3.5 min/photo browser HITL 4-point alignment on ~30-45% of destroyed-interior documentary photos"
+          ],
+          "estimated_cost_note": "~12-18 human HITL hours per 300-500 pilot photos"
+        },
+        {
+          "name": "Pure COLMAP SfM / SuperPoint+SuperGlue against Modern Street View",
+          "scores": {
+            "demolished_block_resilience": 1,
+            "cropped_print_accuracy": 2,
+            "license_cleanliness": 1,
+            "hitl_throughput": 2
+          },
+          "pros": [
+            "94.6% automated orientation on surviving European landmarks (Semperoper)"
+          ],
+          "cons": [
+            "Near-0% registration on demolished Charlotte St blocks; violates Google Street View ToS and SuperPoint NC restrictions"
+          ],
+          "estimated_cost_note": "Fails completely on Prototype 0 interior blocks"
+        }
+      ],
+      "recommended_option": "VLM OCR -> BBL Frontage Prior -> Clean-Room 3-VP Orthocenter [cx,cy] + GeoCalib -> ALIKED/LightGlue + RoMa-on-3D-Clay -> pycolmap PnP -> <=3.5m HITL",
+      "rationale": "Refines H5 after live GitHub LICENSE audit caught Adobe Non-Commercial terms on PerspectiveFields and Sep 2026 PRL v1.0 relicensing on EfficientLoFTR.",
+      "revisit_triggers": [
+        "Re-evaluate if commercial-clean 3D foundation models surpass RoMa+clay PnP on cross-century benchmarks"
+      ]
+    },
+    {
+      "adr_id": "ADR-005",
+      "title": "Three.js + NASA-AMMOS 3DTilesRendererJS 0.5.5 + Spark.js 2.0 Primary Web Engine (CesiumJS 1.148 Interop)",
+      "status": "accepted",
+      "decision_domain": "web_rendering_engine",
+      "criteria": [
+        {
+          "name": "custom_projective_and_provenance_shaders",
+          "weight": 0.35
+        },
+        {
+          "name": "splat_and_3dtiles_fusion",
+          "weight": 0.25
+        },
+        {
+          "name": "mobile_desktop_fps_headroom",
+          "weight": 0.2
+        },
+        {
+          "name": "geospatial_standards_interop",
+          "weight": 0.2
+        }
+      ],
+      "options": [
+        {
+          "name": "Three.js + 3DTilesRendererJS (0.5.5) + Spark.js (2.0) + MapLibre PMTiles Minimap",
+          "scores": {
+            "custom_projective_and_provenance_shaders": 5,
+            "splat_and_3dtiles_fusion": 5,
+            "mobile_desktop_fps_headroom": 5,
+            "geospatial_standards_interop": 4
+          },
+          "pros": [
+            "Full two-pass offscreen historical depth-buffer occlusion shader prevents projective photo bleeding onto rear buildings",
+            "Spark 2.0 pages 64K-splat chunks in single WebGL2 depth pass alongside glTF meshes across 98%+ browsers"
+          ],
+          "cons": [
+            "Local ENU / ECEF jitter handling must be configured via 3DTilesRendererJS ReorientationPlugin"
+          ],
+          "estimated_cost_note": "100% Apache-2.0 / MIT / BSD-3 open-source stack"
+        },
+        {
+          "name": "CesiumJS 1.148.1 Monolithic Globe Viewer",
+          "scores": {
+            "custom_projective_and_provenance_shaders": 3,
+            "splat_and_3dtiles_fusion": 4,
+            "mobile_desktop_fps_headroom": 4,
+            "geospatial_standards_interop": 5
+          },
+          "pros": [
+            "Turnkey WGS84 globe, native KHR_gaussian_splatting + SPZ, direct Cesium for Unreal 2.32 parity"
+          ],
+          "cons": [
+            "CustomShader pipeline restricts multi-pass offscreen shadow-map depth-occlusion projective texturing"
+          ],
+          "estimated_cost_note": "Retained as secondary citywide globe target reading the exact same R2 3D Tiles 1.1 trees"
+        }
+      ],
+      "recommended_option": "Three.js + 3DTilesRendererJS (0.5.5) + Spark.js (2.0) + MapLibre PMTiles Minimap",
+      "rationale": "Delivers UH4D-grade depth-occluded projective photo shaders and Provenance Lens toggling while emitting standard OGC 3D Tiles 1.1 readable by CesiumJS and UE5.",
+      "revisit_triggers": [
+        "Promote CesiumJS to co-primary viewer when scaling from district slices to 5-borough seamless globe zoom"
+      ]
+    },
+    {
+      "adr_id": "ADR-006",
+      "title": "OGC 3D Tiles 1.1 Hybrid Static-Spine + Per-Era Delta Tilesets with KTX2, SPZ & PMTiles",
+      "status": "accepted",
+      "decision_domain": "streaming_format",
+      "criteria": [
+        {
+          "name": "late_2026_oss_tiler_maturity",
+          "weight": 0.35
+        },
+        {
+          "name": "vram_and_bandwidth_efficiency",
+          "weight": 0.35
+        },
+        {
+          "name": "temporal_scrub_responsiveness",
+          "weight": 0.3
+        }
+      ],
+      "options": [
+        {
+          "name": "OGC 3D Tiles 1.1 (Static Spine + Era Deltas, EXT_structural_metadata, KTX2 BasisU) + KHR_gaussian_splatting/SPZ + PMTiles",
+          "scores": {
+            "late_2026_oss_tiler_maturity": 5,
+            "vram_and_bandwidth_efficiency": 5,
+            "temporal_scrub_responsiveness": 5
+          },
+          "pros": [
+            "Production-ready today using 3d-tiles-tools + offline gotiler (.ply->SPZ KHR_gaussian_splatting) + tippecanoe (.pmtiles)",
+            "KTX2 cuts texture VRAM 4-8x (90MB -> 17MB per 4-map set); SPZ cuts splat payloads ~10x"
+          ],
+          "cons": [
+            "Requires offline CLI execution of AGPL-3.0 gotiler until Apache-2.0 3d-tiles-tools adds splat tiling"
+          ],
+          "estimated_cost_note": "Zero Cesium ion subscription lock-in"
+        },
+        {
+          "name": "Strict OGC 3D Tiles 2.0 / glTF 2.1 Only",
+          "scores": {
+            "late_2026_oss_tiler_maturity": 2,
+            "vram_and_bandwidth_efficiency": 4,
+            "temporal_scrub_responsiveness": 4
+          },
+          "pros": [
+            "Forward-looking vector-in-3D-Tiles unification"
+          ],
+          "cons": [
+            "Still in Cesium ion Tech Preview as of Dec 2026 with incomplete non-ion open-source emitters (refines H2)"
+          ],
+          "estimated_cost_note": "Premature for open-source production in Q1 2027"
+        }
+      ],
+      "recommended_option": "OGC 3D Tiles 1.1 (Static Spine + Era Deltas, EXT_structural_metadata, KTX2 BasisU) + KHR_gaussian_splatting/SPZ + PMTiles",
+      "rationale": "Refines H2 based on verified Dec 2026 open-source tiler reality: 3D Tiles 1.1 + KHR_gaussian_splatting + SPZ + PMTiles ships cleanly today with zero proprietary lock-in.",
+      "revisit_triggers": [
+        "Upgrade root tileset headers to 3D Tiles 2.0 once CesiumGS/3d-tiles-tools ships GA open-source 2.0 + splat emitters"
+      ]
+    },
+    {
+      "adr_id": "ADR-007",
+      "title": "Hybrid 3DCityDB v5.2.0 (PostGIS) + DuckDB 2.0 Spatial Offline ETL Exporting Static R2 Assets",
+      "status": "accepted",
+      "decision_domain": "spatiotemporal_database",
+      "criteria": [
+        {
+          "name": "lineage_and_edtf_integrity",
+          "weight": 0.35
+        },
+        {
+          "name": "etl_analytics_speed",
+          "weight": 0.25
+        },
+        {
+          "name": "production_hosting_simplicity",
+          "weight": 0.4
+        }
+      ],
+      "options": [
+        {
+          "name": "Local PostGIS/3DCityDB v5.2.0 (building_uid + parcel_lineage_edge + half-open EDTF daterange) + DuckDB 2.0 -> Static R2 Tiles",
+          "scores": {
+            "lineage_and_edtf_integrity": 5,
+            "etl_analytics_speed": 5,
+            "production_hosting_simplicity": 5
+          },
+          "pros": [
+            "Handles multi-parcel BBL mergers (Blocks 2966/2967/2977) and ISO 8601-2:2019 EDTF GiST queries with zero live cloud DB attack surface or monthly server cost",
+            "DuckDB 2.0 LTS crunches 1.08M MapPLUTO/BUILDING GeoParquet joins in seconds"
+          ],
+          "cons": [
+            "Must enforce CHECK constraints so NULL EDTF bounds never become unbounded PostgreSQL +/-infinity dateranges"
+          ],
+          "estimated_cost_note": "$0/mo production database cost (runs locally on hamtaro Docker during builds)"
+        },
+        {
+          "name": "Always-On Cloud Managed PostGIS API Queried Live by Browser Clients",
+          "scores": {
+            "lineage_and_edtf_integrity": 5,
+            "etl_analytics_speed": 3,
+            "production_hosting_simplicity": 2
+          },
+          "pros": [
+            "Dynamic ad-hoc SQL queries from browser"
+          ],
+          "cons": [
+            "$50-$250/mo idle DB bill and traffic-spike fragility on viral launches"
+          ],
+          "estimated_cost_note": "$600-$3,000/yr recurring ops overhead"
+        }
+      ],
+      "recommended_option": "Local PostGIS/3DCityDB v5.2.0 (building_uid + parcel_lineage_edge + half-open EDTF daterange) + DuckDB 2.0 -> Static R2 Tiles",
+      "rationale": "Validates H7 (decoupled building_uid graph) while eliminating live backend ops via static R2 PMTiles + 3D Tiles.",
+      "revisit_triggers": [
+        "Add read-only Cloudflare D1 / DuckDB-WASM index only if client-side full-text parcel search exceeds 15 MB compressed"
+      ]
+    },
+    {
+      "adr_id": "ADR-008",
+      "title": "Per-Surface 4-Tier London Charter / Seville Provenance Model Encoded in EXT_structural_metadata",
+      "status": "accepted",
+      "decision_domain": "provenance_model",
+      "criteria": [
+        {
+          "name": "scholarly_transparency",
+          "weight": 0.45
+        },
+        {
+          "name": "zero_geometry_duplication",
+          "weight": 0.3
+        },
+        {
+          "name": "layperson_legibility",
+          "weight": 0.25
+        }
+      ],
+      "options": [
+        {
+          "name": "Per-Surface 4-Tier Epistemic Scale (Aparicio & Figueiredo / London Charter) in Vertex/Feature Metadata + Instant Shader Lens",
+          "scores": {
+            "scholarly_transparency": 5,
+            "zero_geometry_duplication": 5,
+            "layperson_legibility": 5
+          },
+          "pros": [
+            "Distinguishes a Tier-1 photographed street facade from a Tier-3 typological rear wall on the exact same building without doubling .glb downloads",
+            "Lets viewers toggle Tier-4 hypothetical/AI structures completely off"
+          ],
+          "cons": [
+            "Requires sub-mesh surface tagging during Blender Geometry Nodes export"
+          ],
+          "estimated_cost_note": "<4 bytes/vertex metadata overhead"
+        },
+        {
+          "name": "Whole-Building Epistemic Badge Only (No Per-Surface Distinction)",
+          "scores": {
+            "scholarly_transparency": 2,
+            "zero_geometry_duplication": 5,
+            "layperson_legibility": 4
+          },
+          "pros": [
+            "Simpler exporter"
+          ],
+          "cons": [
+            "Falsely upgrades unphotographed rear walls to Tier 1 or downgrades surveyed street facades to Tier 3"
+          ],
+          "estimated_cost_note": "Rejected in WS08 schema critique"
+        }
+      ],
+      "recommended_option": "Per-Surface 4-Tier Epistemic Scale (Aparicio & Figueiredo / London Charter) in Vertex/Feature Metadata + Instant Shader Lens",
+      "rationale": "Validates and sharpens H6 to per-surface granularity aligned with London Charter v2.1 and Seville Principles.",
+      "revisit_triggers": [
+        "User-testing feedback on colorblind-safe Okabe-Ito palette presets in Week 8"
+      ]
+    },
+    {
+      "adr_id": "ADR-009",
+      "title": "Programmatic Green/Amber/Red License Firewall Enforcing Code, Weight, Raster & Defamation Guardrails",
+      "status": "accepted",
+      "decision_domain": "licensing_architecture",
+      "criteria": [
+        {
+          "name": "copyright_and_tos_safety",
+          "weight": 0.45
+        },
+        {
+          "name": "community_ethical_integrity",
+          "weight": 0.35
+        },
+        {
+          "name": "ci_automation_enforceability",
+          "weight": 0.2
+        }
+      ],
+      "options": [
+        {
+          "name": "CI-Gated 3-Tier Directory & `export_allowed_public_tiles` Firewall + OHM/OSM Separation + Official-Source-Only Fire Attribution",
+          "scores": {
+            "copyright_and_tos_safety": 5,
+            "community_ethical_integrity": 5,
+            "ci_automation_enforceability": 5
+          },
+          "pros": [
+            "Blocks Red-tier copyrighted photos (Vergara, Conzo, Cooper), post-1930 Sanborn rasters, NC weights (SuperPoint, MASt3R, VGGT, Inria 3DGS), and unverified Amber DORIS rasters from entering public R2 tiles",
+            "Eliminates defamation risk by forbidding inferred 'arson' tags and co-designing narratives with Bronx institutions"
+          ],
+          "cons": [
+            "Holds DORIS REC-0040/0041 textures in Amber staging until written municipal clearance or client-side link mode"
+          ],
+          "estimated_cost_note": "Zero legal/takedown exposure"
+        },
+        {
+          "name": "Permissive Fair-Use Assumption Across Archival & Academic Repos",
+          "scores": {
+            "copyright_and_tos_safety": 1,
+            "community_ethical_integrity": 2,
+            "ci_automation_enforceability": 3
+          },
+          "pros": [
+            "Faster initial texture scraping"
+          ],
+          "cons": [
+            "High DMCA/takedown risk on living photographers, renewed post-1930 Sanborns, CC-BY-NC HOLC files, and NC ML checkpoints"
+          ],
+          "estimated_cost_note": "Unacceptable institutional risk"
+        }
+      ],
+      "recommended_option": "CI-Gated 3-Tier Directory & `export_allowed_public_tiles` Firewall + OHM/OSM Separation + Official-Source-Only Fire Attribution",
+      "rationale": "Fully validates H8 and uncovers critical traps (Mapping Inequality CC-BY-NC, >6,000 renewed Sanborns, LightGlue SuperPoint NC weights).",
+      "revisit_triggers": [
+        "Promote 1931 Sanborn editions from Amber/Red to Green automatically on January 1, 2027"
+      ]
+    },
+    {
+      "adr_id": "ADR-010",
+      "title": "Dual-Plane Compute & Delivery: hamtaro WSL2 RTX 5090 + 20TB Vault + RunPod/Modal Burst + Cloudflare Pages/R2",
+      "status": "accepted",
+      "decision_domain": "compute_infrastructure",
+      "criteria": [
+        {
+          "name": "total_cost_of_ownership",
+          "weight": 0.35
+        },
+        {
+          "name": "blackwell_sm120_compatibility",
+          "weight": 0.3
+        },
+        {
+          "name": "viral_traffic_egress_resilience",
+          "weight": 0.35
+        }
+      ],
+      "options": [
+        {
+          "name": "hamtaro WSL2 Ubuntu 24.04 (CUDA 12.9 + PyTorch 2.7+cu128) + 20TB G-DRIVE + RunPod/Modal Burst + Cloudflare Pages & R2",
+          "scores": {
+            "total_cost_of_ownership": 5,
+            "blackwell_sm120_compatibility": 5,
+            "viral_traffic_egress_resilience": 5
+          },
+          "pros": [
+            "$0 local GPU training/matching for Prototype 0 on 32GB RTX 5090; 20TB G-DRIVE absorbs 180GB LiDAR + 22GB CityGML off Drive Mirror",
+            "Cloudflare R2 serves HTTP 206 Byte-Range PMTiles & 3D Tiles at $0 egress (~$0/mo @ 10GB; ~$14-$16/mo @ 500GB)"
+          ],
+          "cons": [
+            "Requires strict CUDA 12.9 / cu128 pinning in WSL2 and <=25 MiB asset split between Cloudflare Pages and R2"
+          ],
+          "estimated_cost_note": "<$200 all-in external cash outlay for 90-day Prototype 0"
+        },
+        {
+          "name": "Cloud-Only GPU Workstations + AWS S3/CloudFront or GCS Tile Hosting",
+          "scores": {
+            "total_cost_of_ownership": 2,
+            "blackwell_sm120_compatibility": 4,
+            "viral_traffic_egress_resilience": 2
+          },
+          "pros": [
+            "No local WSL2 maintenance"
+          ],
+          "cons": [
+            "Idle GPU workstation burn + $100-$255/mo egress bills at 2TB/mo viral traffic"
+          ],
+          "estimated_cost_note": "$1,500-$4,000/yr unnecessary cloud burn"
+        }
+      ],
+      "recommended_option": "hamtaro WSL2 Ubuntu 24.04 (CUDA 12.9 + PyTorch 2.7+cu128) + 20TB G-DRIVE + RunPod/Modal Burst + Cloudflare Pages & R2",
+      "rationale": "Maximizes Nick's existing RTX 5090 + 20TB vault hardware while ensuring viral Reddit/press spikes cost $0 in CDN egress.",
+      "revisit_triggers": [
+        "Attach carson_box (Ubuntu 26.04.1 Docker) for private LAN HITL annotation tools after SSD rescue verification"
+      ]
+    }
+  ]
+}

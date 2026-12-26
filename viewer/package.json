@@ -1,0 +1,23 @@
+{
+  "name": "chrononyc-4d-viewer",
+  "private": true,
+  "version": "0.5.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173"
+  },
+  "dependencies": {
+    "@sparkjsdev/spark": "^2.5.0",
+    "3d-tiles-renderer": "0.5.5",
+    "maplibre-gl": "^6.23.1",
+    "pmtiles": "^4.5.0",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.188.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.6"
+  }
+}

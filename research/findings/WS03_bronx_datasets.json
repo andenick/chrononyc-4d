@@ -1,0 +1,190 @@
+{
+  "datasets": [
+    {
+      "id": "ds_nara_carter_charlotte_1977",
+      "name": "Jimmy Carter Presidential Library & NARA Oct 5, 1977 Charlotte Street Visit",
+      "provider": "U.S. National Archives (NARA Collection JC-WHSP & Carter Library Digital Library)",
+      "api_or_url": "https://docsteach.org/document/hud-patricia-harris-jimmy-carter-and-mayor-beame-south-bronx/",
+      "category": "historical_photos",
+      "temporal_coverage": "1977-10-04 to 1979-02-13 (core walk: 1977-10-05)",
+      "spatial_coverage": "Motorcade from E 167th St & Washington Ave to Boston Rd & Charlotte St, South Bronx",
+      "access_method": "NARA Catalog API (NAID 176392) + Carter Library PDFs (d100577t.pdf, SSO_148878_045_02.pdf, SSO_148878_107_04.pdf)",
+      "resolution_or_accuracy": "High-res 35mm White House Staff Photographer scans + exact minute-by-minute motorcade itinerary",
+      "license_tier": "public_domain_cc0",
+      "bulk_downloadable": true,
+      "bronx_fires_relevance": "critical",
+      "verification_status": "verified_live",
+      "caveats": [
+        "Verify individual frame NAIDs within JC-WHSP roll to exclude any wire-service clippings inside staff briefing folders"
+      ]
+    },
+    {
+      "id": "ds_hud_3954_charlotte_gardens",
+      "name": "HUD Report HUD-3954: Charlotte Gardens Infill Demonstration & MBD Records",
+      "provider": "U.S. Dept. of Housing and Urban Development (HUD User) & Mid-Bronx Desperadoes (MBD)",
+      "api_or_url": "https://www.huduser.gov/portal/sites/default/files/publications/pdf/HUD%20-%203954.pdf",
+      "category": "fire_policy_data",
+      "temporal_coverage": "1983-1986 (first 10 homes March 1984; Pre-ACRIS deeds Oct 16, 1985)",
+      "spatial_coverage": "15 acres across 12 contiguous blocks centered on Charlotte St (verified Blocks 2966, 2967, 2977)",
+      "access_method": "Direct PDF download + NYC Property Information Portal parcel lookup",
+      "resolution_or_accuracy": "Exact modular dimensions: 24x48 ft (1,152 sq ft) raised ranch on 6,000 sq ft re-platted lots ($71,888 cost, $1.35M UDAG)",
+      "license_tier": "public_domain_cc0",
+      "bulk_downloadable": true,
+      "bronx_fires_relevance": "critical",
+      "verification_status": "verified_live",
+      "caveats": [
+        "HUD-3954 lists 90 planned homes while MBD history cites 89 completed ranch homes; verify final parcel count in MapPLUTO 26v3"
+      ]
+    },
+    {
+      "id": "ds_epa_documerica_bronx",
+      "name": "EPA DOCUMERICA Project (RG 412, Series 412-DA)",
+      "provider": "U.S. Environmental Protection Agency / NARA (NAID 542493)",
+      "api_or_url": "https://www.archives.gov/research/environment/documerica-geographic",
+      "category": "historical_photos",
+      "temporal_coverage": "1972-1977 (South Bronx frames incl. May 1973)",
+      "spatial_coverage": "South Bronx tenements, incinerators, street life, and NYC transit",
+      "access_method": "NARA Catalog API & Wikimedia Commons mirrors (3000x2008 TIFF/JPEG, e.g., NAID 548330)",
+      "resolution_or_accuracy": "35mm Kodachrome color archival scans",
+      "license_tier": "public_domain_cc0",
+      "bulk_downloadable": true,
+      "bronx_fires_relevance": "high",
+      "verification_status": "verified_live",
+      "caveats": [
+        "Captions often state neighborhood ('South Bronx') without exact house number; requires VLM sign OCR + 3D matching"
+      ]
+    },
+    {
+      "id": "ds_nycma_rec0040",
+      "name": "NYC Municipal Archives 1940s Tax Department Photographs (REC-0040)",
+      "provider": "NYC Dept. of Records and Information Services (DORIS)",
+      "api_or_url": "https://a860-collectionguides.nyc.gov/repositories/2/resources/64",
+      "category": "historical_photos",
+      "temporal_coverage": "1939-1951 (bulk 1939-1941)",
+      "spatial_coverage": "All 5 boroughs (722,485 images on 130 reels; Series II = The Bronx)",
+      "access_method": "DORIS Digital Collections online gallery (mapped via 1940s.nyc); print orders $35-$50",
+      "resolution_or_accuracy": "35mm B&W cellulose nitrate street-level frontage normal per tax lot (Block/Lot indexed)",
+      "license_tier": "municipal_restricted",
+      "bulk_downloadable": false,
+      "bronx_fires_relevance": "critical",
+      "verification_status": "verified_live",
+      "caveats": [
+        "Amber Firewall: Joint WPA/NYC Tax Dept creation, but DORIS has no published CC0/CC-BY license for bulk scraping or public 3D texture redistribution; obtain written DORIS clearance before public tile baking",
+        "Pre-fire Block/Lot IDs must be mapped across post-1983 Charlotte Gardens lot mergers"
+      ],
+      "estimated_item_count": "722,485 citywide"
+    },
+    {
+      "id": "ds_nycma_rec0041",
+      "name": "NYC DOF 1980s LaserDisc Tax Photographs (REC-0041)",
+      "provider": "NYC Dept. of Finance / NYC DORIS",
+      "api_or_url": "https://a860-collectionguides.nyc.gov/repositories/2/resources/64",
+      "category": "historical_photos",
+      "temporal_coverage": "1982-1988",
+      "spatial_coverage": "All 5 boroughs (~900,000 images; >800k mapped on 80s.nyc)",
+      "access_method": "DORIS online gallery",
+      "resolution_or_accuracy": "Low-res interlaced analog video/LaserDisc capture; vacant lots omitted",
+      "license_tier": "municipal_restricted",
+      "bulk_downloadable": false,
+      "bronx_fires_relevance": "critical",
+      "verification_status": "verified_live",
+      "caveats": [
+        "Vacant cleared rubble lots were skipped by DOF camera vans",
+        "Same Amber DORIS reuse restriction as REC-0040"
+      ],
+      "estimated_item_count": "~900,000 citywide"
+    },
+    {
+      "id": "ds_nycma_rec0048",
+      "name": "NYC Real Property Assessment Cards (REC-0048)",
+      "provider": "NYC DORIS (31 Chambers St)",
+      "api_or_url": "https://a860-collectionguides.nyc.gov/repositories/2/resources/90/collection_organization",
+      "category": "fire_policy_data",
+      "temporal_coverage": "circa 1926-1991 (bulk 1939-1975)",
+      "spatial_coverage": "5 boroughs (Series 1 = Bronx; 2,891 boxes)",
+      "access_method": "In-person archival boxes at 31 Chambers St Rm 103",
+      "resolution_or_accuracy": "8.5x14 in cards with plot diagrams, dimensions, annual valuations through 1970s, and 2.5x3.5 in gap-filling photos",
+      "license_tier": "municipal_restricted",
+      "bulk_downloadable": false,
+      "bronx_fires_relevance": "high",
+      "verification_status": "verified_live",
+      "caveats": [
+        "Requires targeted box pull for Pilot Zone A Blocks 2965-2978 rather than bulk API download"
+      ]
+    },
+    {
+      "id": "ds_rand_fdny_wallace",
+      "name": "RAND NYC Fire Project Reports & Wallace 'Planned Shrinkage' Critique Corpus",
+      "provider": "RAND Corporation & Academic Public Health Literature",
+      "api_or_url": "https://www.rand.org/pubs/reports/R1997.html",
+      "category": "fire_policy_data",
+      "temporal_coverage": "1968-1998 (covering 1972-1976 FDNY closures & Roger Starr Feb 3, 1976 NYT proposal)",
+      "spatial_coverage": "NYC & South Bronx (incl. Engine Co. 82 / Ladder 31 at 1213 Intervale Ave)",
+      "access_method": "Open PDFs: RAND R-968 (1972), R-1215 (1973), R-1646/1-HUD, R-1853-HUD (1975), R-1997-NYC (1977); Wallace (1988 Env. Res. 47:1; 1990 Soc. Sci. Med. 31:7)",
+      "resolution_or_accuracy": "Company-level dispatch algorithms & census-tract public-health/housing contagion metrics",
+      "license_tier": "open_gov_terms",
+      "bulk_downloadable": true,
+      "bronx_fires_relevance": "critical",
+      "verification_status": "verified_live",
+      "caveats": [
+        "Note R-1566 is a multi-city HUD series (Yonkers/Jersey City/New Haven), not R-1566-NYC",
+        "Always pair RAND algorithmic claims with Deborah & Roderick Wallace's empirical critique of 12 South Bronx fire company closures"
+      ]
+    },
+    {
+      "id": "ds_nycdcp_census_housing_loss",
+      "name": "NYC DCP Historical Housing Units (1940-2010) & 1970-1980 Census Tract Loss",
+      "provider": "NYC Department of City Planning / U.S. Census Bureau",
+      "api_or_url": "https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/historical-population/nyc_total_hu_1940-2010.pdf",
+      "category": "fire_policy_data",
+      "temporal_coverage": "1940-2010 decennial snapshots",
+      "spatial_coverage": "Bronx borough-wide (508,789 units in 1970 -> 451,118 in 1980, -57,671 net; ~36% South Bronx stock lost)",
+      "access_method": "Direct NYC DCP PDF + NHGIS 1970/1980 tract shapefiles/tables",
+      "resolution_or_accuracy": "Official U.S. Census decennial counts",
+      "license_tier": "public_domain_cc0",
+      "bulk_downloadable": true,
+      "bronx_fires_relevance": "critical",
+      "verification_status": "verified_live",
+      "caveats": [
+        "Recompute the secondary '7 tracts lost >97%, 44 lost >50%' statistic directly from primary 1970 vs. 1980 NHGIS Census tract tables before displaying tract badges"
+      ]
+    },
+    {
+      "id": "ds_mapping_inequality_holc",
+      "name": "1938 HOLC Residential Security ('Redlining') Maps — Bronx & Brooklyn",
+      "provider": "NARA (raw scans) / Univ. of Richmond Digital Scholarship Lab (GeoJSON)",
+      "api_or_url": "https://github.com/americanpanorama/mapping-inequality-census-crosswalk",
+      "category": "fire_policy_data",
+      "temporal_coverage": "1938 (crosswalked to 2010/2020 Census tracts)",
+      "spatial_coverage": "Bronx, Brooklyn, Manhattan, Queens, Staten Island",
+      "access_method": "GeoJSON / GeoPackage download",
+      "resolution_or_accuracy": "Neighborhood-grade polygons (A/B/C/D) + verbatim appraiser area descriptions",
+      "license_tier": "municipal_restricted",
+      "bulk_downloadable": true,
+      "bronx_fires_relevance": "high",
+      "verification_status": "verified_live",
+      "caveats": [
+        "License Firewall Trap: Underlying NARA HOLC scans are public_domain_cc0, whereas Richmond DSL's vectorized GeoJSON/rasters carry CC-BY-NC non-commercial terms"
+      ]
+    },
+    {
+      "id": "ds_loc_vergara_cornell_conzo",
+      "name": "Reference-Only Documentary & Hip-Hop Archives (Vergara LOC, Conzo Cornell #8091, MCNY, BDC, Cooper, Decade of Fire)",
+      "provider": "LOC, Cornell Library, MCNY, Bronx Documentary Center, PBS Independent Lens",
+      "api_or_url": "https://digital.library.cornell.edu/collections/conzo",
+      "category": "oral_history",
+      "temporal_coverage": "1970-2019 (core 1970-1986)",
+      "spatial_coverage": "South Bronx (Charlotte St, Longwood, Melrose, Crotona Park)",
+      "access_method": "Web citation & scholarly inspection only (no scraping or texture baking without written license)",
+      "resolution_or_accuracy": "Geocoded 35mm negatives (>6,000 digitized in Cornell #8091) & resident oral histories",
+      "license_tier": "copyrighted_reference_only",
+      "bulk_downloadable": false,
+      "bronx_fires_relevance": "critical",
+      "verification_status": "verified_live",
+      "caveats": [
+        "Strict Red Firewall: Vergara (© Camilo Vergara), Conzo (© Cornell Univ.), Rosenthal/Fekner (MCNY), and Cooper/Chalfant (© 1984) are copyrighted",
+        "Historical Fact Correction: Neither Howard Cosell nor Keith Jackson said 'Ladies and gentlemen, the Bronx is burning' during Oct 12, 1977 World Series Game 2"
+      ]
+    }
+  ]
+}

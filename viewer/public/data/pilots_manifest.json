@@ -1,0 +1,362 @@
+{
+  "pilots": [
+    {
+      "pilot_slug": "charlotte_st",
+      "r2_subdir": "pilot_zone_a_charlotte_st",
+      "label": "Pilot Zone A \u2014 South Bronx: Charlotte St & Crotona Park East",
+      "center_wgs84": [
+        -73.8935,
+        40.8357
+      ],
+      "origin_h_ellipsoid_m": -9.159,
+      "origin_navd88_ft": 73.0,
+      "tileset_url": "./tilesets/pilot_zone_a_charlotte_st/tileset.json",
+      "geojson_url": "./data/charlotte_st_buildings.geojson",
+      "mesh_count": 183,
+      "total_glb_bytes": 661156,
+      "loc_pd_sanborn_count": 0,
+      "orthos": [
+        {
+          "pilot_slug": "charlotte_st",
+          "year": 1924,
+          "filename": "charlotte_st_1924.png",
+          "width_px": 768,
+          "height_px": 768,
+          "tiles_fetched": 9,
+          "tiles_expected": 9,
+          "zoom": 17,
+          "bounds_wgs84": {
+            "west": -73.89678955078125,
+            "east": -73.8885498046875,
+            "north": 40.838749137964584,
+            "south": 40.83251504043272
+          },
+          "license_tier": "open_gov_terms",
+          "license_note": "NYC OTI ArcGIS Online (Ortho_1924_Mosaic) CC BY 4.0 keyless orthophotos",
+          "url": "./orthos/charlotte_st_1924.png",
+          "enu_rect": {
+            "west_m": -277.466,
+            "south_m": -353.686,
+            "east_m": 417.498,
+            "north_m": 338.62
+          }
+        },
+        {
+          "pilot_slug": "charlotte_st",
+          "year": 1951,
+          "filename": "charlotte_st_1951.png",
+          "width_px": 768,
+          "height_px": 768,
+          "tiles_fetched": 9,
+          "tiles_expected": 9,
+          "zoom": 17,
+          "bounds_wgs84": {
+            "west": -73.89678955078125,
+            "east": -73.8885498046875,
+            "north": 40.838749137964584,
+            "south": 40.83251504043272
+          },
+          "license_tier": "open_gov_terms",
+          "license_note": "NYC OTI ArcGIS Online (NYC_Orthos_1951) CC BY 4.0 keyless orthophotos",
+          "url": "./orthos/charlotte_st_1951.png",
+          "enu_rect": {
+            "west_m": -277.466,
+            "south_m": -353.686,
+            "east_m": 417.498,
+            "north_m": 338.62
+          }
+        },
+        {
+          "pilot_slug": "charlotte_st",
+          "year": 1996,
+          "filename": "charlotte_st_1996.png",
+          "width_px": 768,
+          "height_px": 768,
+          "tiles_fetched": 9,
+          "tiles_expected": 9,
+          "zoom": 17,
+          "bounds_wgs84": {
+            "west": -73.89678955078125,
+            "east": -73.8885498046875,
+            "north": 40.838749137964584,
+            "south": 40.83251504043272
+          },
+          "license_tier": "open_gov_terms",
+          "license_note": "NYC OTI ArcGIS Online (Ortho_1996_Mosaic) CC BY 4.0 keyless orthophotos",
+          "url": "./orthos/charlotte_st_1996.png",
+          "enu_rect": {
+            "west_m": -277.466,
+            "south_m": -353.686,
+            "east_m": 417.498,
+            "north_m": 338.62
+          }
+        },
+        {
+          "pilot_slug": "charlotte_st",
+          "year": 2024,
+          "filename": "charlotte_st_2024.png",
+          "width_px": 768,
+          "height_px": 768,
+          "tiles_fetched": 9,
+          "tiles_expected": 9,
+          "zoom": 17,
+          "bounds_wgs84": {
+            "west": -73.89678955078125,
+            "east": -73.8885498046875,
+            "north": 40.838749137964584,
+            "south": 40.83251504043272
+          },
+          "license_tier": "open_gov_terms",
+          "license_note": "NYC OTI ArcGIS Online (NYC_Orthos_2024) CC BY 4.0 keyless orthophotos",
+          "url": "./orthos/charlotte_st_2024.png",
+          "enu_rect": {
+            "west_m": -277.466,
+            "south_m": -353.686,
+            "east_m": 417.498,
+            "north_m": 338.62
+          }
+        }
+      ],
+      "era_presets": [
+        {
+          "year": 1924,
+          "label": "1924 Pre-War",
+          "ortho": 1924
+        },
+        {
+          "year": 1940,
+          "label": "1940 WPA Baseline",
+          "ortho": 1951
+        },
+        {
+          "year": 1951,
+          "label": "1951 Post-War",
+          "ortho": 1951
+        },
+        {
+          "year": 1977,
+          "label": "1977 Crisis Shells",
+          "ortho": 1951
+        },
+        {
+          "year": 1986,
+          "label": "1986 Charlotte Gardens",
+          "ortho": 1996
+        },
+        {
+          "year": 2026,
+          "label": "2026 Modern",
+          "ortho": 1996
+        }
+      ],
+      "sample_frustum": {
+        "id": "nara_jc_whsp_176392_proxy",
+        "label": "Oct 5, 1977 \u2014 Charlotte St Presidential Inspection Frustum (NARA NAID 176392)",
+        "license_tier": "public_domain_cc0",
+        "year": 1977,
+        "pos_enu_xyz": [
+          -34.0,
+          26.0,
+          14.0
+        ],
+        "target_enu_xyz": [
+          0.0,
+          8.0,
+          0.0
+        ],
+        "fov_deg": 48.0,
+        "aspect": 1.494,
+        "principal_point_shift_xy": [
+          0.04,
+          -0.02
+        ]
+      }
+    },
+    {
+      "pilot_slug": "eastern_pkwy",
+      "r2_subdir": "pilot_zone_b_eastern_pkwy",
+      "label": "Pilot Zone B \u2014 Brooklyn: Grand Army Plaza / Mount Prospect / 35 Eastern Pkwy",
+      "center_wgs84": [
+        -73.9685,
+        40.6735
+      ],
+      "origin_h_ellipsoid_m": 8.987,
+      "origin_navd88_ft": 134.0,
+      "tileset_url": "./tilesets/pilot_zone_b_eastern_pkwy/tileset.json",
+      "geojson_url": "./data/eastern_pkwy_buildings.geojson",
+      "mesh_count": 91,
+      "total_glb_bytes": 833456,
+      "loc_pd_sanborn_count": 0,
+      "orthos": [
+        {
+          "pilot_slug": "eastern_pkwy",
+          "year": 1924,
+          "filename": "eastern_pkwy_1924.png",
+          "width_px": 768,
+          "height_px": 768,
+          "tiles_fetched": 9,
+          "tiles_expected": 9,
+          "zoom": 17,
+          "bounds_wgs84": {
+            "west": -73.97369384765625,
+            "east": -73.9654541015625,
+            "north": 40.67647212850003,
+            "south": 40.670222795307346
+          },
+          "license_tier": "open_gov_terms",
+          "license_note": "NYC OTI ArcGIS Online (Ortho_1924_Mosaic) CC BY 4.0 keyless orthophotos",
+          "url": "./orthos/eastern_pkwy_1924.png",
+          "enu_rect": {
+            "west_m": -439.157,
+            "south_m": -363.913,
+            "east_m": 257.517,
+            "north_m": 330.053
+          }
+        },
+        {
+          "pilot_slug": "eastern_pkwy",
+          "year": 1951,
+          "filename": "eastern_pkwy_1951.png",
+          "width_px": 768,
+          "height_px": 768,
+          "tiles_fetched": 9,
+          "tiles_expected": 9,
+          "zoom": 17,
+          "bounds_wgs84": {
+            "west": -73.97369384765625,
+            "east": -73.9654541015625,
+            "north": 40.67647212850003,
+            "south": 40.670222795307346
+          },
+          "license_tier": "open_gov_terms",
+          "license_note": "NYC OTI ArcGIS Online (NYC_Orthos_1951) CC BY 4.0 keyless orthophotos",
+          "url": "./orthos/eastern_pkwy_1951.png",
+          "enu_rect": {
+            "west_m": -439.157,
+            "south_m": -363.913,
+            "east_m": 257.517,
+            "north_m": 330.053
+          }
+        },
+        {
+          "pilot_slug": "eastern_pkwy",
+          "year": 1996,
+          "filename": "eastern_pkwy_1996.png",
+          "width_px": 768,
+          "height_px": 768,
+          "tiles_fetched": 9,
+          "tiles_expected": 9,
+          "zoom": 17,
+          "bounds_wgs84": {
+            "west": -73.97369384765625,
+            "east": -73.9654541015625,
+            "north": 40.67647212850003,
+            "south": 40.670222795307346
+          },
+          "license_tier": "open_gov_terms",
+          "license_note": "NYC OTI ArcGIS Online (Ortho_1996_Mosaic) CC BY 4.0 keyless orthophotos",
+          "url": "./orthos/eastern_pkwy_1996.png",
+          "enu_rect": {
+            "west_m": -439.157,
+            "south_m": -363.913,
+            "east_m": 257.517,
+            "north_m": 330.053
+          }
+        },
+        {
+          "pilot_slug": "eastern_pkwy",
+          "year": 2024,
+          "filename": "eastern_pkwy_2024.png",
+          "width_px": 768,
+          "height_px": 768,
+          "tiles_fetched": 9,
+          "tiles_expected": 9,
+          "zoom": 17,
+          "bounds_wgs84": {
+            "west": -73.97369384765625,
+            "east": -73.9654541015625,
+            "north": 40.67647212850003,
+            "south": 40.670222795307346
+          },
+          "license_tier": "open_gov_terms",
+          "license_note": "NYC OTI ArcGIS Online (NYC_Orthos_2024) CC BY 4.0 keyless orthophotos",
+          "url": "./orthos/eastern_pkwy_2024.png",
+          "enu_rect": {
+            "west_m": -439.157,
+            "south_m": -363.913,
+            "east_m": 257.517,
+            "north_m": 330.053
+          }
+        }
+      ],
+      "era_presets": [
+        {
+          "year": 1856,
+          "label": "1856 Reservoir",
+          "ortho": 1924
+        },
+        {
+          "year": 1892,
+          "label": "1892 Soldiers' Arch",
+          "ortho": 1924
+        },
+        {
+          "year": 1924,
+          "label": "1924 Ridge & Park",
+          "ortho": 1924
+        },
+        {
+          "year": 1941,
+          "label": "1941 Central Library",
+          "ortho": 1951
+        },
+        {
+          "year": 1961,
+          "label": "1961 35 Eastern Pkwy",
+          "ortho": 1951
+        },
+        {
+          "year": 2026,
+          "label": "2026 Cultural Spine",
+          "ortho": 1996
+        }
+      ],
+      "sample_frustum": {
+        "id": "bpl_gap_arch_1941_proxy",
+        "label": "Feb 1, 1941 \u2014 Grand Army Plaza & Central Library Opening Frustum (Open Gov Proxy)",
+        "license_tier": "open_gov_terms",
+        "year": 1941,
+        "pos_enu_xyz": [
+          -85.0,
+          38.0,
+          -70.0
+        ],
+        "target_enu_xyz": [
+          20.0,
+          10.0,
+          80.0
+        ],
+        "fov_deg": 50.0,
+        "aspect": 1.5,
+        "principal_point_shift_xy": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "nara_citations": [
+    {
+      "naid": "176392",
+      "title": "HUD Secretary Patricia Harris, President Jimmy Carter, and Mayor Abraham Beame walking on Charlotte St, South Bronx (Oct 5, 1977)",
+      "license_tier": "public_domain_cc0",
+      "url": "https://catalog.archives.gov/id/176392"
+    },
+    {
+      "naid": "542493",
+      "title": "EPA DOCUMERICA Series (1971-1977) \u2014 Environmental Photography",
+      "license_tier": "public_domain_cc0",
+      "url": "https://catalog.archives.gov/id/542493"
+    }
+  ]
+}

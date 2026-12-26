@@ -1,0 +1,677 @@
+{
+  "repos": [
+    {
+      "id": "repo_colmap",
+      "name": "COLMAP (v4.2.1 with integrated GLOMAP Global Mapper)",
+      "repo_url": "https://github.com/colmap/colmap",
+      "category": "sfm_mvs_pose_estimation",
+      "license": "BSD-3-Clause",
+      "last_verified_activity": "2026-12-26",
+      "maturity_tier": "production",
+      "reusable_components": [
+        "pycolmap PnP/RANSAC",
+        "integrated global mapper (GLOMAP)",
+        "bundle adjustment"
+      ],
+      "integration_role": "adopt",
+      "fit_score_1_to_5": 5,
+      "technical_risks": [
+        "Compile with CMAKE_CUDA_ARCHITECTURES=120 on WSL2 RTX 5090; standalone colmap/glomap was archived 2026-03-09"
+      ],
+      "verification_status": "verified_live",
+      "stars_or_adoption_note": "13,552 stars; release 4.2.1 (2026-09-29)"
+    },
+    {
+      "id": "repo_glomap_archived",
+      "name": "GLOMAP (Archived Standalone \u2014 Migrated to COLMAP)",
+      "repo_url": "https://github.com/colmap/glomap",
+      "category": "sfm_mvs_pose_estimation",
+      "license": "BSD-3-Clause",
+      "last_verified_activity": "2026-01-30",
+      "maturity_tier": "archived_reference",
+      "reusable_components": [
+        "Global SfM solver (now invoked via COLMAP 4.2+ global mapper)"
+      ],
+      "integration_role": "skip",
+      "fit_score_1_to_5": 2,
+      "technical_risks": [
+        "Archived 2026-03-09; use colmap/colmap 4.2.1+ directly"
+      ],
+      "verification_status": "verified_live"
+    },
+    {
+      "id": "repo_hloc",
+      "name": "Hierarchical-Localization (HLoc)",
+      "repo_url": "https://github.com/cvg/Hierarchical-Localization",
+      "category": "sfm_mvs_pose_estimation",
+      "license": "Apache-2.0 (code; pair with ALIKED/DISK weights, avoid NC SuperPoint)",
+      "last_verified_activity": "2026-11-22",
+      "maturity_tier": "production",
+      "reusable_components": [
+        "2D-3D visual localization pipeline",
+        "pycolmap bridge"
+      ],
+      "integration_role": "adopt",
+      "fit_score_1_to_5": 5,
+      "technical_risks": [
+        "Default SuperPoint config pulls restrictive non-commercial weights; lock config to ALIKED or DISK"
+      ],
+      "verification_status": "verified_live",
+      "stars_or_adoption_note": "4,295 stars"
+    },
+    {
+      "id": "repo_lightglue",
+      "name": "LightGlue Local Feature Matcher",
+      "repo_url": "https://github.com/cvg/LightGlue",
+      "category": "sfm_mvs_pose_estimation",
+      "license": "Apache-2.0 (code); ALIKED=BSD-3-Clause, DISK=Apache-2.0, SuperPoint=NC-Restrictive",
+      "last_verified_activity": "2026-10-25",
+      "maturity_tier": "production",
+      "reusable_components": [
+        "Fast sparse cross-era feature matching with ALIKED/DISK"
+      ],
+      "integration_role": "adopt",
+      "fit_score_1_to_5": 5,
+      "technical_risks": [
+        "Fails when zero pre-fire facade anchors survive; fallback to RoMa dense matching on 3D clay renders"
+      ],
+      "verification_status": "verified_live",
+      "stars_or_adoption_note": "4,950 stars"
+    },
+    {
+      "id": "repo_roma",
+      "name": "RoMa (Robust Dense Feature Matching)",
+      "repo_url": "https://github.com/Parskatt/RoMa",
+      "category": "sfm_mvs_pose_estimation",
+      "license": "MIT (code) + Apache-2.0 (DINOv2 backbone weights)",
+      "last_verified_activity": "2026-01-23",
+      "maturity_tier": "research_active",
+      "reusable_components": [
+        "DINOv2 pixel-dense cross-modality warp predictor (B&W photo to modern or 3D clay render)"
+      ],
+      "integration_role": "adopt",
+      "fit_score_1_to_5": 5,
+      "technical_risks": [
+        "6-12 GB VRAM per high-res pair; resize long edge to 864px before inference"
+      ],
+      "verification_status": "verified_live",
+      "stars_or_adoption_note": "1,363 stars"
+    },
+    {
+      "id": "repo_eloftr",
+      "name": "EfficientLoFTR",
+      "repo_url": "https://github.com/zju3dv/EfficientLoFTR",
+      "category": "sfm_mvs_pose_estimation",
+      "license": "Project Registration License (PRL) v1.0 (Sep 2026 commit 07e9c14; mandatory org form)",
+      "last_verified_activity": "2025-06-01",
+      "maturity_tier": "research_active",
+      "reusable_components": [
+        "Detector-free semi-dense matching on low-texture brick/plaster walls"
+      ],
+      "integration_role": "skip",
+      "fit_score_1_to_5": 2,
+      "technical_risks": [
+        "Relicensed Sep 2026 from Apache-2.0 to PRL v1.0 requiring organizational Google Form registration; use ALIKED/DISK+LightGlue and RoMa instead"
+      ],
+      "verification_status": "verified_live"
+    },
+    {
+      "id": "repo_geocalib",
+      "name": "GeoCalib (Single-Image Calibration \u2014 Moved to cvg/GeoCalib)",
+      "repo_url": "https://github.com/cvg/GeoCalib",
+      "category": "sfm_mvs_pose_estimation",
+      "license": "Apache-2.0 (code) + CC-BY-4.0 (weights)",
+      "last_verified_activity": "2026-10-29",
+      "maturity_tier": "production",
+      "reusable_components": [
+        "Single-image gravity (roll/pitch), FoV, and radial k1/k2 estimation"
+      ],
+      "integration_role": "adopt",
+      "fit_score_1_to_5": 5,
+      "technical_risks": [
+        "Assumes centered principal point; must chain with PerspectiveFields on cropped archival scans"
+      ],
+      "verification_status": "verified_live",
+      "notes": "Old veichta/GeoCalib URL returns 404."
+    },
+    {
+      "id": "repo_perspective_fields",
+      "name": "PerspectiveFields (Crop-Safe Principal Point & Gravity)",
+      "repo_url": "https://github.com/jinlinyi/PerspectiveFields",
+      "category": "sfm_mvs_pose_estimation",
+      "license": "Adobe Research License Terms (Non-Commercial Only, No Redistribution)",
+      "last_verified_activity": "2025-04-15",
+      "maturity_tier": "research_active",
+      "reusable_components": [
+        "Off-center crop principal-point [cx, cy] recovery (40% pitch error reduction on cropped images)"
+      ],
+      "integration_role": "skip",
+      "fit_score_1_to_5": 2,
+      "technical_risks": [
+        "Live GitHub LICENSE inspection confirms Adobe Non-Commercial + No-Redistribution terms (despite MIT string in setup.py); replaced in Green production funnel by clean-room 3-VP Manhattan Orthocenter principal-point solver"
+      ],
+      "verification_status": "verified_live"
+    },
+    {
+      "id": "repo_fspy",
+      "name": "fSpy & fSpy-Blender Vanishing-Point Calibrator",
+      "repo_url": "https://github.com/perarnia/fSpy",
+      "category": "blender_unreal_addon",
+      "license": "GPL-3.0",
+      "last_verified_activity": "2025-03-10",
+      "maturity_tier": "production",
+      "reusable_components": [
+        "2-VP orthogonal line math for <=3.5 min browser HITL camera solver"
+      ],
+      "integration_role": "reference",
+      "fit_score_1_to_5": 4,
+      "technical_risks": [
+        "GPL-3.0 desktop Electron app; reimplement clean 2-VP math in MIT TypeScript HITL UI rather than bundling GPL code"
+      ],
+      "verification_status": "verified_live",
+      "notes": "stuffmatic/fSpy redirected to perarnia/fSpy (GPL-3.0)."
+    },
+    {
+      "id": "repo_dust3r",
+      "name": "DUSt3R",
+      "repo_url": "https://github.com/naver/dust3r",
+      "category": "sfm_mvs_pose_estimation",
+      "license": "CC-BY-NC-SA-4.0 (code & weights \u2014 Non-Commercial Only)",
+      "last_verified_activity": "2025-09-24",
+      "maturity_tier": "research_active",
+      "reusable_components": [
+        "Unconstrained stereo pointmap baseline"
+      ],
+      "integration_role": "skip",
+      "fit_score_1_to_5": 2,
+      "technical_risks": [
+        "Strict NC-SA license + NC training datasets prohibit public commercial tile outputs"
+      ],
+      "verification_status": "verified_live"
+    },
+    {
+      "id": "repo_mast3r",
+      "name": "MASt3R",
+      "repo_url": "https://github.com/naver/mast3r",
+      "category": "sfm_mvs_pose_estimation",
+      "license": "CC-BY-NC-SA-4.0 (code & weights \u2014 Non-Commercial Only)",
+      "last_verified_activity": "2025-06-30",
+      "maturity_tier": "research_active",
+      "reusable_components": [
+        "Metric pointmap research benchmark only"
+      ],
+      "integration_role": "reference",
+      "fit_score_1_to_5": 2,
+      "technical_risks": [
+        "Quarantine to internal academic benchmarking; mapfree checkpoint has strict NC limits"
+      ],
+      "verification_status": "verified_live"
+    },
+    {
+      "id": "repo_vggt",
+      "name": "VGGT (Visual Geometry Grounded Transformer)",
+      "repo_url": "https://github.com/facebookresearch/vggt",
+      "category": "sfm_mvs_pose_estimation",
+      "license": "Custom VGGT License v1 (Non-Commercial Research Restrictions)",
+      "last_verified_activity": "2026-05-19",
+      "maturity_tier": "research_active",
+      "reusable_components": [
+        "Feed-forward multi-view pose/depth benchmark on archival newsreel frames"
+      ],
+      "integration_role": "reference",
+      "fit_score_1_to_5": 3,
+      "technical_risks": [
+        "Issue #12 confirms ~50% CC-BY-NC-SA training datasets block commercial weights; >100 frames exceed 32GB VRAM"
+      ],
+      "verification_status": "verified_live",
+      "stars_or_adoption_note": "14,837 stars"
+    },
+    {
+      "id": "repo_micmac",
+      "name": "MicMac (v1.2.0 & MMVII)",
+      "repo_url": "https://github.com/micmacIGN/micmac",
+      "category": "sfm_mvs_pose_estimation",
+      "license": "CeCILL-B",
+      "last_verified_activity": "2026-10-21",
+      "maturity_tier": "production",
+      "reusable_components": [
+        "ReSampFid fiducial resampling",
+        "Time-SIFT multi-epoch historical B&W aerial bundle adjustment & DSM"
+      ],
+      "integration_role": "adopt",
+      "fit_score_1_to_5": 5,
+      "technical_risks": [
+        "Steep CLI XML curve; run inside WSL2 Ubuntu Docker (rupnike/micmac); old IGNF/micmac URL is 404"
+      ],
+      "verification_status": "verified_live"
+    },
+    {
+      "id": "repo_ames_stereo",
+      "name": "NASA Ames Stereo Pipeline (ASP v3.7.0)",
+      "repo_url": "https://github.com/NeoGeographyToolkit/StereoPipeline",
+      "category": "sfm_mvs_pose_estimation",
+      "license": "Apache-2.0",
+      "last_verified_activity": "2026-12-25",
+      "maturity_tier": "production",
+      "reusable_components": [
+        "Historical frame/panoramic camera stereo correlation",
+        "DEM coregistration (pc_align)"
+      ],
+      "integration_role": "adopt",
+      "fit_score_1_to_5": 5,
+      "technical_risks": [
+        "Linux/WSL2 only; citywide strips require >64GB RAM cloud burst"
+      ],
+      "verification_status": "verified_live"
+    },
+    {
+      "id": "repo_opendronemap",
+      "name": "OpenDroneMap (ODM v3.6.0)",
+      "repo_url": "https://github.com/OpenDroneMap/ODM",
+      "category": "sfm_mvs_pose_estimation",
+      "license": "AGPL-3.0",
+      "last_verified_activity": "2026-09-28",
+      "maturity_tier": "production",
+      "reusable_components": [
+        "Modern drone/aerial orthophoto meshing"
+      ],
+      "integration_role": "skip",
+      "fit_score_1_to_5": 2,
+      "technical_risks": [
+        "Lacks analog fiducial film resampling (ReSampFid) required for 1951-1974 USGS aerials; AGPL-3.0 copyleft"
+      ],
+      "verification_status": "verified_live"
+    },
+    {
+      "id": "repo_gsplat",
+      "name": "gsplat (Nerfstudio Commercial-Clean 3DGS Backend)",
+      "repo_url": "https://github.com/nerfstudio-project/gsplat",
+      "category": "gaussian_splatting",
+      "license": "Apache-2.0",
+      "last_verified_activity": "2026-12-03",
+      "maturity_tier": "production",
+      "reusable_components": [
+        "Blackwell sm_120 CUDA 3DGS rasterizer & trainer (v1.5.3+)"
+      ],
+      "integration_role": "adopt",
+      "fit_score_1_to_5": 5,
+      "technical_risks": [
+        "Do not install via nerfstudio==1.1.5 (pins pre-Blackwell gsplat==1.4.0); install gsplat>=1.5.3 with cu128"
+      ],
+      "verification_status": "verified_live",
+      "stars_or_adoption_note": "6,133 stars"
+    },
+    {
+      "id": "repo_inria_3dgs",
+      "name": "INRIA 3D Gaussian Splatting (Reference)",
+      "repo_url": "https://github.com/graphdeco-inria/gaussian-splatting",
+      "category": "gaussian_splatting",
+      "license": "Custom Inria / MPII Non-Commercial License",
+      "last_verified_activity": "2025-10-17",
+      "maturity_tier": "archived_reference",
+      "reusable_components": [
+        "None \u2014 fully superseded by Apache-2.0 gsplat"
+      ],
+      "integration_role": "skip",
+      "fit_score_1_to_5": 1,
+      "technical_risks": [
+        "Strict non-commercial license + simple-knn CUDA 12.8/sm_120 compilation failures"
+      ],
+      "verification_status": "verified_live"
+    },
+    {
+      "id": "repo_2dgs",
+      "name": "2D Gaussian Splatting (SIGGRAPH'24)",
+      "repo_url": "https://github.com/hbb1/2d-gaussian-splatting",
+      "category": "gaussian_splatting",
+      "license": "Custom Inria / MPII Non-Commercial License",
+      "last_verified_activity": "2025-07-15",
+      "maturity_tier": "research_active",
+      "reusable_components": [
+        "Planar surfel regularization concepts (implement inside Apache-2.0 gsplat 2DGS mode instead)"
+      ],
+      "integration_role": "skip",
+      "fit_score_1_to_5": 2,
+      "technical_risks": [
+        "Inherits Inria non-commercial license verbatim"
+      ],
+      "verification_status": "verified_live"
+    },
+    {
+      "id": "repo_wild_gaussians",
+      "name": "WildGaussians (CTU / ETH Zurich)",
+      "repo_url": "https://github.com/jkulhanek/wild-gaussians",
+      "category": "gaussian_splatting",
+      "license": "MIT (repo code) \u2014 WARNING: default rasterizer inherits Inria NC unless swapped to Apache-2.0 gsplat",
+      "last_verified_activity": "2025-10-08",
+      "maturity_tier": "research_active",
+      "reusable_components": [
+        "DINO-guided appearance embedding & occlusion masking for cross-era photo collections"
+      ],
+      "integration_role": "fork",
+      "fit_score_1_to_5": 4,
+      "technical_risks": [
+        "Default install references diff-gaussian-rasterization; swap backend to gsplat for clean Apache/MIT licensing"
+      ],
+      "verification_status": "verified_live",
+      "notes": "Replaces unverified seed slug nerlfield/wild-gaussian-splatting."
+    },
+    {
+      "id": "repo_citygaussian",
+      "name": "CityGaussian / CityGaussianV2",
+      "repo_url": "https://github.com/Linketic/CityGaussian",
+      "category": "gaussian_splatting",
+      "license": "CC-BY-NC-SA-4.0 (code) + Inria NC 3DGS/2DGS inheritance",
+      "last_verified_activity": "2025-10-18",
+      "maturity_tier": "research_active",
+      "reusable_components": [
+        "Block-partitioned multi-GPU LoD 3DGS training architecture"
+      ],
+      "integration_role": "skip",
+      "fit_score_1_to_5": 2,
+      "technical_risks": [
+        "Requires >=50 views per block; fails on sparse 1-view historical tax-photo streets"
+      ],
+      "verification_status": "verified_live"
+    },
+    {
+      "id": "repo_gaussiancity",
+      "name": "GaussianCity (CVPR 2025 Generative City 3DGS)",
+      "repo_url": "https://github.com/hzxie/GaussianCity",
+      "category": "gaussian_splatting",
+      "license": "NTU S-Lab License 1.0 (Non-Commercial Only)",
+      "last_verified_activity": "2025-03-02",
+      "maturity_tier": "prototype",
+      "reusable_components": [
+        "Tier-4 hypothetical background generation research reference only"
+      ],
+      "integration_role": "skip",
+      "fit_score_1_to_5": 1,
+      "technical_risks": [
+        "Trained on Google Earth + OSM data (ToS hazard) and hallucinates ungrounded facade geometry"
+      ],
+      "verification_status": "verified_live"
+    },
+    {
+      "id": "repo_splatt3r",
+      "name": "Splatt3R",
+      "repo_url": "https://github.com/btsmart/splatt3r",
+      "category": "gaussian_splatting",
+      "license": "CC-BY-NC-4.0 + MASt3R CC-BY-NC-SA-4.0",
+      "last_verified_activity": "2025-02-01",
+      "maturity_tier": "prototype",
+      "reusable_components": [
+        "2-view uncalibrated splat research baseline only"
+      ],
+      "integration_role": "skip",
+      "fit_score_1_to_5": 2,
+      "technical_risks": [
+        "Non-commercial license + center-square crop requirement distorts streetscapes"
+      ],
+      "verification_status": "verified_live"
+    },
+    {
+      "id": "repo_spz",
+      "name": "Niantic SPZ Gaussian Splat Compression",
+      "repo_url": "https://github.com/nianticlabs/spz",
+      "category": "3d_tiles_streaming",
+      "license": "MIT",
+      "last_verified_activity": "2026-12-10",
+      "maturity_tier": "production",
+      "reusable_components": [
+        "~10x splat compression (v3/v4 ZSTD attribute streams, C++/Python/WASM)"
+      ],
+      "integration_role": "adopt",
+      "fit_score_1_to_5": 5,
+      "technical_risks": [
+        "v1-v3 gzip files are read-only in v4 spec; standardize pipeline output on SPZ v2/v3+ compatible with KHR_gaussian_splatting"
+      ],
+      "verification_status": "verified_live"
+    },
+    {
+      "id": "repo_gotiler",
+      "name": "gotiler (Out-of-Core 3D Tiles & KHR_gaussian_splatting Tiler)",
+      "repo_url": "https://github.com/mfbonfigli/gotiler",
+      "category": "3d_tiles_streaming",
+      "license": "AGPL-3.0",
+      "last_verified_activity": "2026-12-21",
+      "maturity_tier": "production",
+      "reusable_components": [
+        "Direct .ply -> SPZ-compressed glTF 3D Tiles 1.1 with KHR_gaussian_splatting"
+      ],
+      "integration_role": "adopt",
+      "fit_score_1_to_5": 5,
+      "technical_risks": [
+        "AGPL-3.0 copyleft: run strictly as an offline local CLI build tool on hamtaro, never as a hosted network SaaS"
+      ],
+      "verification_status": "verified_live"
+    },
+    {
+      "id": "repo_3d_tiles_tools",
+      "name": "CesiumGS 3d-tiles-tools",
+      "repo_url": "https://github.com/CesiumGS/3d-tiles-tools",
+      "category": "3d_tiles_streaming",
+      "license": "Apache-2.0",
+      "last_verified_activity": "2026-12-22",
+      "maturity_tier": "production",
+      "reusable_components": [
+        "3D Tiles 1.1 validation, glb upgrading, EXT_structural_metadata packing, gzip/ktx2 optimization"
+      ],
+      "integration_role": "adopt",
+      "fit_score_1_to_5": 5,
+      "technical_risks": [
+        "Does not tile raw Gaussian Splats (pair with gotiler for splats)"
+      ],
+      "verification_status": "verified_live"
+    },
+    {
+      "id": "repo_3dtiles_renderer_js",
+      "name": "NASA-AMMOS 3DTilesRendererJS (v0.5.5)",
+      "repo_url": "https://github.com/NASA-AMMOS/3DTilesRendererJS",
+      "category": "3d_tiles_streaming",
+      "license": "Apache-2.0",
+      "last_verified_activity": "2026-12-15",
+      "maturity_tier": "production",
+      "reusable_components": [
+        "Three.js OGC 3D Tiles 1.1 streaming",
+        "EXT_structural_metadata property tables",
+        "PMTiles & fade plugins"
+      ],
+      "integration_role": "adopt",
+      "fit_score_1_to_5": 5,
+      "technical_risks": [
+        "Pair with Spark.js or 3D-Tiles-RendererJS-3DGS-Plugin for splat tiles"
+      ],
+      "verification_status": "verified_live"
+    },
+    {
+      "id": "repo_spark_js",
+      "name": "Spark.js 2.0 (World Labs WebGL2 Gaussian Splat Renderer)",
+      "repo_url": "https://github.com/sparkjsdev/spark",
+      "category": "3d_tiles_streaming",
+      "license": "MIT",
+      "last_verified_activity": "2026-12-25",
+      "maturity_tier": "production",
+      "reusable_components": [
+        "Three.js fused depth-accurate splat+mesh rendering",
+        "64K-page LoD streaming (.spz, .sog, .rad, .ply)"
+      ],
+      "integration_role": "adopt",
+      "fit_score_1_to_5": 5,
+      "technical_risks": [
+        "Cap active per-frame splats to <=750K mobile / <=2.5M desktop to preserve 30/60 FPS"
+      ],
+      "verification_status": "verified_live",
+      "stars_or_adoption_note": "4,196 stars"
+    },
+    {
+      "id": "repo_3dgs_tiles_plugin",
+      "name": "3D-Tiles-RendererJS-3DGS-Plugin & 3DTiles-Inspector",
+      "repo_url": "https://github.com/WilliamLiu-1997/3D-Tiles-RendererJS-3DGS-Plugin",
+      "category": "3d_tiles_streaming",
+      "license": "Apache-2.0",
+      "last_verified_activity": "2026-12-21",
+      "maturity_tier": "research_active",
+      "reusable_components": [
+        "Streams SPZ-compressed KHR_gaussian_splatting glTF tiles into Three.js 3d-tiles-renderer^0.5.0"
+      ],
+      "integration_role": "adopt",
+      "fit_score_1_to_5": 4,
+      "technical_risks": [
+        "Requires three>=0.187.0 and gaussian-splat-lite^1.6.0"
+      ],
+      "verification_status": "verified_live",
+      "sub_repos": [
+        "https://github.com/WilliamLiu-1997/3DTiles-Inspector"
+      ]
+    },
+    {
+      "id": "repo_cesiumjs",
+      "name": "CesiumJS (v1.148.1)",
+      "repo_url": "https://github.com/CesiumGS/cesium",
+      "category": "4d_web_viewer",
+      "license": "Apache-2.0",
+      "last_verified_activity": "2026-12-25",
+      "maturity_tier": "production",
+      "reusable_components": [
+        "Turnkey WGS84 ECEF globe",
+        "3D Tiles 1.1 & 2.0 loader",
+        "KHR_gaussian_splatting + SPZ custom shaders"
+      ],
+      "integration_role": "adopt",
+      "fit_score_1_to_5": 4,
+      "technical_risks": [
+        "1.140+ rejects implicit UINT->int cast in CustomShader; projective depth-occluded photo shaders are cleaner in Three.js"
+      ],
+      "verification_status": "verified_live",
+      "stars_or_adoption_note": "16,134 stars"
+    },
+    {
+      "id": "repo_pmtiles",
+      "name": "Protomaps PMTiles & Tippecanoe",
+      "repo_url": "https://github.com/protomaps/PMTiles",
+      "category": "historical_maps_gis",
+      "license": "BSD-3-Clause (PMTiles) / BSD-2-Clause (felt/tippecanoe)",
+      "last_verified_activity": "2026-12-21",
+      "maturity_tier": "production",
+      "reusable_components": [
+        "Serverless HTTP 206 Byte-Range single-file vector & raster map archives on Cloudflare R2"
+      ],
+      "integration_role": "adopt",
+      "fit_score_1_to_5": 5,
+      "technical_risks": [
+        "R2 bucket must expose Accept-Ranges, Content-Range, Content-Length, and ETag in CORS"
+      ],
+      "verification_status": "verified_live",
+      "sub_repos": [
+        "https://github.com/felt/tippecanoe"
+      ]
+    },
+    {
+      "id": "repo_allmaps",
+      "name": "Allmaps (IIIF Map Georeferencing & Warping)",
+      "repo_url": "https://github.com/allmaps/allmaps",
+      "category": "historical_maps_gis",
+      "license": "MIT (packages/CLI/workers), CC0 (Georeference Annotations), GPL-3.0 (hosted editor apps)",
+      "last_verified_activity": "2026-12-26",
+      "maturity_tier": "production",
+      "reusable_components": [
+        "Client-side WebGL2 thin-plate-spline warping of LOC/NYPL IIIF Sanborns without copying rasters"
+      ],
+      "integration_role": "adopt",
+      "fit_score_1_to_5": 5,
+      "technical_risks": [
+        "replaces archived NYPL Map Warper and dormant Kartta mapwarper"
+      ],
+      "verification_status": "verified_live"
+    },
+    {
+      "id": "repo_sam2_samgeo",
+      "name": "SAM 2 & segment-geospatial (SamGeo)",
+      "repo_url": "https://github.com/opengeos/segment-geospatial",
+      "category": "sanborn_ml_extraction",
+      "license": "MIT (SamGeo) + Apache-2.0 (facebookresearch/sam2 code & weights)",
+      "last_verified_activity": "2026-12-26",
+      "maturity_tier": "production",
+      "reusable_components": [
+        "GeoTIFF-aware Sanborn building polygon extraction",
+        "car/tree/person facade occlusion masking"
+      ],
+      "integration_role": "adopt",
+      "fit_score_1_to_5": 5,
+      "technical_risks": [
+        "Run inside WSL2 Ubuntu (Windows native SAM 3 extras have build friction)"
+      ],
+      "verification_status": "verified_live",
+      "sub_repos": [
+        "https://github.com/facebookresearch/sam2"
+      ]
+    },
+    {
+      "id": "repo_3dcitydb",
+      "name": "3DCityDB v5 (v5.2.0)",
+      "repo_url": "https://github.com/3dcitydb/3dcitydb",
+      "category": "3d_city_builder",
+      "license": "Apache-2.0",
+      "last_verified_activity": "2026-12-21",
+      "maturity_tier": "production",
+      "reusable_components": [
+        "PostGIS CityGML 2.0/3.0 & CityJSON 2.0 relational schema",
+        "citydb-tool CLI"
+      ],
+      "integration_role": "adopt",
+      "fit_score_1_to_5": 5,
+      "technical_risks": [
+        "v4 plugins incompatible with v5; pair with custom PostGIS parcel_lineage_edge & EDTF tables"
+      ],
+      "verification_status": "verified_live"
+    },
+    {
+      "id": "repo_boundless_nyc",
+      "name": "valdrada (formerly boundless-nyc) & NYC Historical Seeds",
+      "repo_url": "https://github.com/mkturkcan/valdrada",
+      "category": "3d_city_builder",
+      "license": "MIT (valdrada, nyc-historical-streets); Apache-2.0 (danvk/oldnyc); NONE/All-Rights-Reserved (jboolean/1940s.nyc, LibraryOfCongress/sanborn-navigator)",
+      "last_verified_activity": "2026-12-25",
+      "maturity_tier": "production",
+      "reusable_components": [
+        "DA_WISE_GML EPSG:2263 parser",
+        "LOC Sanborn IIIF harvester notebook",
+        "OldNYC cross-street OCR logic"
+      ],
+      "integration_role": "adopt",
+      "fit_score_1_to_5": 5,
+      "technical_risks": [
+        "mkturkcan/boundless-nyc redirected to mkturkcan/valdrada (MIT, 1,085,937 buildings across 3,532 512m WebGL2 tiles); jboolean/1940s.nyc and sanborn-navigator have license: null\u2014do not copy their source code"
+      ],
+      "verification_status": "verified_live",
+      "sub_repos": [
+        "https://github.com/jboolean/1940s.nyc",
+        "https://github.com/danvk/oldnyc",
+        "https://github.com/nypl-spacetime/nyc-historical-streets",
+        "https://github.com/LibraryOfCongress/sanborn-navigator"
+      ]
+    },
+    {
+      "id": "repo_blender_ogc3dtiles",
+      "name": "blender_ogc3dtiles & GeoJsonCityBuilder",
+      "repo_url": "https://github.com/jo-chemla/blender_ogc3dtiles",
+      "category": "procedural_modeling",
+      "license": "MIT (both blender_ogc3dtiles and ElmarJ/GeoJsonCityBuilder)",
+      "last_verified_activity": "2026-12-26",
+      "maturity_tier": "research_active",
+      "reusable_components": [
+        "Blender Geometry Nodes authoring & 3D Tiles inspection via cesium-native"
+      ],
+      "integration_role": "adopt",
+      "fit_score_1_to_5": 4,
+      "technical_risks": [
+        "Use headless Blender Python CLI for deterministic Old-Law/New-Law tenement + ruin shell generation"
+      ],
+      "verification_status": "verified_live",
+      "sub_repos": [
+        "https://github.com/ElmarJ/GeoJsonCityBuilder"
+      ]
+    }
+  ]
+}

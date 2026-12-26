@@ -1,0 +1,42 @@
+{
+  "task_id": "TASK_20261226_CHRONONYC_4D_WAVE5_BUILD_HANDOFF",
+  "schema_version": "2.0.0",
+  "sender": "gemini_task_mode",
+  "target_plane": "arcanum_local_hamtaro",
+  "created_at": "2026-12-26T11:09:15-05:00",
+  "project_slug": "ChronoNYC_4D",
+  "supersedes_task_ids": [
+    "TASK_20261226_CHRONONYC_4D_WAVES1_3_BOOTSTRAP",
+    "TASK_20261226_CHRONONYC_4D_WAVE4_FULL_REPO"
+  ],
+  "drive_deposits": {
+    "outputs_project_folder": "https://drive.google.com/drive/folders/1OikGGXiccKdcHp-O9T-OJVQycIjbI9DC",
+    "arcanum_v3_project_folder": "https://drive.google.com/drive/folders/192kMEksES6Tpq2wYH7V7LFtAUnC6UGNt",
+    "complete_repo_zip_outputs": "https://drive.google.com/file/d/11GtljGznPYBm5N62YOmLfnYD71BaSnCd/view?usp=drivesdk",
+    "complete_repo_zip_handoffs": "https://drive.google.com/file/d/126k81Dl-M3aZsrNCYpbsYjficcox2ddW/view?usp=drivesdk",
+    "builder_agent_brief_doc": "https://docs.google.com/document/d/1XGyXTbu2ZCGe2iS-YaWkzJxZeAerKjYKwJRAjID2FDk/edit?usp=drivesdk",
+    "ws10_adrs_json": "https://drive.google.com/file/d/10mlzkrjKwphzfjhqu5_D2PeLe46XVgA6/view?usp=drivesdk",
+    "sha256_manifest_json": "https://drive.google.com/file/d/120KQFBfZLzijry2_aq6_4FOc40jBvgd2/view?usp=drivesdk",
+    "web_apps_raw_html": {
+      "prospect_heights_4d_time_machine": "https://drive.google.com/file/d/1QOvdAI00S_HItqgHyrRrudASWZ8ZnP8k/view?usp=drivesdk",
+      "chrononyc_hitl_pose_studio": "https://drive.google.com/file/d/1oFr4aRoPIEHqMNfLdPGUep1qHkgxP7wR/view?usp=drivesdk",
+      "chrononyc_projective_shader_lab": "https://drive.google.com/file/d/1mH3b9mnobFAHxqKqIHxfOM6USgoD3uVA/view?usp=drivesdk"
+    }
+  },
+  "verified_checksums_sha256": {
+    "chrononyc_4d_waves1_5_complete_repo.zip": "b0f5c2618c230411e23de90cfe3f302af309d6c890357455840d1c0585e2d821",
+    "BUILDER_AGENT_BRIEF.md": "fdd8bf126745bf8e9930a84b3cdea671a72a40007dcc367ce46df47ba84eafc3",
+    "prospect_heights_4d_time_machine.html": "2a29bee4834365b107966a742ecb2e5c2d7e0d5918587baa94d35b843bbb93a0",
+    "chrononyc_hitl_pose_studio.html": "2f5c2d8cb1ce50faeec92cf18eda6c876529837ec7827a1c6810eae7d76ff83d",
+    "chrononyc_projective_shader_lab.html": "6d10db4fc877aff5441d9d609b6d29a70dd7812141c7391de3126a5398c15d11"
+  },
+  "validation_gates_passed": {
+    "research_schemas": "22/22 PASS (python3 scripts/validate_research.py --strict --status)",
+    "pytest_suites": "9/9 PASS (PYTHONPATH=src pytest -v tests/)",
+    "web_app_static_checks": "3/3 PASS (check_web_app.py + headless WebGL2 render verification)"
+  },
+  "local_target_layout": {
+    "hot_druck_project_root": "D:\\Arcanum\\Projects\\ChronoNYC_4D\\{Inputs,Technical,Outputs}",
+    "cold_vault_over_64mb": "G:\\Arcanum\\projects\\ChronoNYC_4D\\vault\\{citygml,lidar_2017,usgs_aerials,doris_amber}"
+  }
+}

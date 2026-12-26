@@ -1,0 +1,126 @@
+{
+  "decisions": [
+    {
+      "adr_id": "ADR-005",
+      "title": "Three.js + NASA-AMMOS 3DTilesRendererJS 0.5.5 + Spark.js 2.0 Primary Web Engine (CesiumJS 1.148 Interop)",
+      "status": "accepted",
+      "decision_domain": "web_rendering_engine",
+      "criteria": [
+        {
+          "name": "custom_projective_and_provenance_shaders",
+          "weight": 0.35
+        },
+        {
+          "name": "splat_and_3dtiles_fusion",
+          "weight": 0.25
+        },
+        {
+          "name": "mobile_desktop_fps_headroom",
+          "weight": 0.2
+        },
+        {
+          "name": "geospatial_standards_interop",
+          "weight": 0.2
+        }
+      ],
+      "options": [
+        {
+          "name": "Three.js + 3DTilesRendererJS (0.5.5) + Spark.js (2.0) + MapLibre PMTiles Minimap",
+          "scores": {
+            "custom_projective_and_provenance_shaders": 5,
+            "splat_and_3dtiles_fusion": 5,
+            "mobile_desktop_fps_headroom": 5,
+            "geospatial_standards_interop": 4
+          },
+          "pros": [
+            "Full two-pass offscreen historical depth-buffer occlusion shader prevents projective photo bleeding onto rear buildings",
+            "Spark 2.0 pages 64K-splat chunks in single WebGL2 depth pass alongside glTF meshes across 98%+ browsers"
+          ],
+          "cons": [
+            "Local ENU / ECEF jitter handling must be configured via 3DTilesRendererJS ReorientationPlugin"
+          ],
+          "estimated_cost_note": "100% Apache-2.0 / MIT / BSD-3 open-source stack"
+        },
+        {
+          "name": "CesiumJS 1.148.1 Monolithic Globe Viewer",
+          "scores": {
+            "custom_projective_and_provenance_shaders": 3,
+            "splat_and_3dtiles_fusion": 4,
+            "mobile_desktop_fps_headroom": 4,
+            "geospatial_standards_interop": 5
+          },
+          "pros": [
+            "Turnkey WGS84 globe, native KHR_gaussian_splatting + SPZ, direct Cesium for Unreal 2.32 parity"
+          ],
+          "cons": [
+            "CustomShader pipeline restricts multi-pass offscreen shadow-map depth-occlusion projective texturing"
+          ],
+          "estimated_cost_note": "Retained as secondary citywide globe target reading the exact same R2 3D Tiles 1.1 trees"
+        }
+      ],
+      "recommended_option": "Three.js + 3DTilesRendererJS (0.5.5) + Spark.js (2.0) + MapLibre PMTiles Minimap",
+      "rationale": "Delivers UH4D-grade depth-occluded projective photo shaders and Provenance Lens toggling while emitting standard OGC 3D Tiles 1.1 readable by CesiumJS and UE5.",
+      "revisit_triggers": [
+        "Promote CesiumJS to co-primary viewer when scaling from district slices to 5-borough seamless globe zoom"
+      ]
+    },
+    {
+      "adr_id": "ADR-006",
+      "title": "OGC 3D Tiles 1.1 Hybrid Static-Spine + Per-Era Delta Tilesets with KTX2, SPZ & PMTiles",
+      "status": "accepted",
+      "decision_domain": "streaming_format",
+      "criteria": [
+        {
+          "name": "late_2026_oss_tiler_maturity",
+          "weight": 0.35
+        },
+        {
+          "name": "vram_and_bandwidth_efficiency",
+          "weight": 0.35
+        },
+        {
+          "name": "temporal_scrub_responsiveness",
+          "weight": 0.3
+        }
+      ],
+      "options": [
+        {
+          "name": "OGC 3D Tiles 1.1 (Static Spine + Era Deltas, EXT_structural_metadata, KTX2 BasisU) + KHR_gaussian_splatting/SPZ + PMTiles",
+          "scores": {
+            "late_2026_oss_tiler_maturity": 5,
+            "vram_and_bandwidth_efficiency": 5,
+            "temporal_scrub_responsiveness": 5
+          },
+          "pros": [
+            "Production-ready today using 3d-tiles-tools + offline gotiler (.ply->SPZ KHR_gaussian_splatting) + tippecanoe (.pmtiles)",
+            "KTX2 cuts texture VRAM 4-8x (90MB -> 17MB per 4-map set); SPZ cuts splat payloads ~10x"
+          ],
+          "cons": [
+            "Requires offline CLI execution of AGPL-3.0 gotiler until Apache-2.0 3d-tiles-tools adds splat tiling"
+          ],
+          "estimated_cost_note": "Zero Cesium ion subscription lock-in"
+        },
+        {
+          "name": "Strict OGC 3D Tiles 2.0 / glTF 2.1 Only",
+          "scores": {
+            "late_2026_oss_tiler_maturity": 2,
+            "vram_and_bandwidth_efficiency": 4,
+            "temporal_scrub_responsiveness": 4
+          },
+          "pros": [
+            "Forward-looking vector-in-3D-Tiles unification"
+          ],
+          "cons": [
+            "Still in Cesium ion Tech Preview as of Dec 2026 with incomplete non-ion open-source emitters (refines H2)"
+          ],
+          "estimated_cost_note": "Premature for open-source production in Q1 2027"
+        }
+      ],
+      "recommended_option": "OGC 3D Tiles 1.1 (Static Spine + Era Deltas, EXT_structural_metadata, KTX2 BasisU) + KHR_gaussian_splatting/SPZ + PMTiles",
+      "rationale": "Refines H2 based on verified Dec 2026 open-source tiler reality: 3D Tiles 1.1 + KHR_gaussian_splatting + SPZ + PMTiles ships cleanly today with zero proprietary lock-in.",
+      "revisit_triggers": [
+        "Upgrade root tileset headers to 3D Tiles 2.0 once CesiumGS/3d-tiles-tools ships GA open-source 2.0 + splat emitters"
+      ]
+    }
+  ]
+}

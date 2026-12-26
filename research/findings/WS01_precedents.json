@@ -1,0 +1,118 @@
+{
+  "datasets": [
+    {
+      "id": "ds_prec_uh4d_jena4d",
+      "name": "TU Dresden UrbanHistory4D (UH4D) & Jena4D Browser",
+      "provider": "TU Dresden (Ferdinand Maiwald, Sander Münster, Jonas Bruschke)",
+      "api_or_url": "https://www.mdpi.com/2076-3417/14/5/1992",
+      "category": "historical_photos",
+      "temporal_coverage": "1850s-2024",
+      "spatial_coverage": "Dresden & Jena, Germany (city-district scale)",
+      "access_method": "Three.js web viewer & academic benchmark (Dataset B Semperoper 149 historical photos)",
+      "resolution_or_accuracy": "94.6% (141/149) orientation success on surviving landmark geometry via SuperPoint+SuperGlue+COLMAP",
+      "license_tier": "copyrighted_reference_only",
+      "bulk_downloadable": false,
+      "bronx_fires_relevance": "critical",
+      "verification_status": "verified_live",
+      "caveats": [
+        "Public Brakebein/UH4D-Browser repo last pushed 2022-12-03 with no OSS license file; treat as UX reference, do not fork",
+        "High 94.6% registration depends on surviving landmark geometry absent in demolished Bronx blocks"
+      ],
+      "notes": "Pioneered 6-DoF camera frustums, 'Step Inside the Photo' snapping, and projective facade texturing."
+    },
+    {
+      "id": "ds_prec_kartta_labs",
+      "name": "Google Research Kartta Labs / re.city Suite",
+      "provider": "Google Research (kartta-labs GitHub organization)",
+      "api_or_url": "https://github.com/kartta-labs",
+      "category": "gis_3d_vector",
+      "temporal_coverage": "1850-2020",
+      "spatial_coverage": "Multi-city historical streetscapes prototype",
+      "access_method": "10 GitHub repositories (mapwarper, editor-website, noter, piaget, Geolocalizer)",
+      "resolution_or_accuracy": "Parcel-level time-enabled vector footprints + single-photo neural facade lifting",
+      "license_tier": "open_gov_terms",
+      "bulk_downloadable": true,
+      "bronx_fires_relevance": "high",
+      "verification_status": "verified_live",
+      "caveats": [
+        "Dormant since 2023-10-03 (piaget); noter-frontend stagnant since 2020-12-09",
+        "Fragmented microservice ops (Ruby + Python + TS + Cloud Vision) and mixed Apache-2.0/MIT/GPL-2.0/GPL-3.0 licenses caused operational stall"
+      ],
+      "notes": "Validates decoupling map warping (now solved better by Allmaps) from photo-to-footprint linking (Noter UX)."
+    },
+    {
+      "id": "ds_prec_ghost_neighborhoods",
+      "name": "Ghost Neighborhoods of Columbus & Poindexter Village",
+      "provider": "Ohio State University (Harvey J. Miller, Yue Lin et al.)",
+      "api_or_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0286340",
+      "category": "fire_insurance_maps",
+      "temporal_coverage": "1921-1961",
+      "spatial_coverage": "Highway-displaced neighborhoods in Columbus, Ohio",
+      "access_method": "Published PLOS ONE methodology (RGB SVM + Mask R-CNN + ArcGIS Pro / CityEngine)",
+      "resolution_or_accuracy": "Footprint/material F1 > 0.90; utilization AP = 0.92; 1-2 story numeral AP = 0.72",
+      "license_tier": "open_gov_terms",
+      "bulk_downloadable": false,
+      "bronx_fires_relevance": "critical",
+      "verification_status": "verified_live",
+      "caveats": [
+        "Downsampled 11,600x12,600 sheets to 10%, losing fine paste-over text and capping story training at 1-2 stories",
+        "Authors explicitly note procedural CityEngine facade textures are 'plausible but not accurate' without photo grounding"
+      ],
+      "notes": "Gold-standard precedent for restorative community co-design of displaced urban neighborhoods."
+    },
+    {
+      "id": "ds_prec_waterlooplein",
+      "name": "Waterlooplein Time Machine (1800-2000)",
+      "provider": "Elmar Jansen (Amsterdam Time Machine ecosystem)",
+      "api_or_url": "https://github.com/ElmarJ/waterlooplein-timemachine",
+      "category": "gis_3d_vector",
+      "temporal_coverage": "1800-2000",
+      "spatial_coverage": "Waterlooplein neighborhood, Amsterdam",
+      "access_method": "GPL-3.0 Unity project + MIT GeoJsonCityBuilder + Amsterdam.1892.GeoJSON",
+      "resolution_or_accuracy": "Cadastral parcel-accurate procedural extrusions from historical GeoJSON",
+      "license_tier": "open_gov_terms",
+      "bulk_downloadable": true,
+      "bronx_fires_relevance": "high",
+      "verification_status": "verified_live",
+      "caveats": [
+        "Desktop Unity executable distribution limits instant mobile/web click-to-explore reach"
+      ]
+    },
+    {
+      "id": "ds_prec_spokane_6era",
+      "name": "Spokane 156-Year / 6-Era 3D Downtown Model",
+      "provider": "Independent Creator (r/Spokane viral showcase)",
+      "api_or_url": "https://www.reddit.com/r/Spokane/comments/zhwk4h/they_seem_nice_maybe_ill_introduce_myself/",
+      "category": "gis_3d_vector",
+      "temporal_coverage": "1866-2022 (6 discrete historical eras)",
+      "spatial_coverage": "Downtown Spokane, Washington",
+      "access_method": "Rendered flythrough videos (Dec 2022; reused in 'Spokompton' parody); not publicly released as open GIS tiles",
+      "resolution_or_accuracy": "Discrete 6-era massing & street-grid comparison",
+      "license_tier": "copyrighted_reference_only",
+      "bulk_downloadable": false,
+      "bronx_fires_relevance": "medium",
+      "verification_status": "verified_url_needs_deep_audit",
+      "caveats": [
+        "Exact creator authoring toolchain and total modeling hours unconfirmed in public search index; proves discrete era-keyframe toggles beat noisy continuous interpolation"
+      ]
+    },
+    {
+      "id": "ds_prec_chicago_1893",
+      "name": "World's Columbian Exposition (1893) — UCLA IDRE VSim & Chicago00",
+      "provider": "UCLA Urban Simulation Team (Lisa Snyder) & Chicago History Museum / Geoffrey Alan Rhodes",
+      "api_or_url": "https://1893.chicago00.org/",
+      "category": "historical_photos",
+      "temporal_coverage": "1893 (plus 1871 Great Chicago Fire at 1871.chicago00.org)",
+      "spatial_coverage": "Jackson Park & Downtown Chicago, Illinois",
+      "access_method": "Interactive WebVR/panoramic superimposed photography (Chicago00) + scholarly VSim paradata archive",
+      "resolution_or_accuracy": "Archival blueprint-grade CAD (UCLA) + exact 6-DoF matched archival glass plates (Chicago00)",
+      "license_tier": "copyrighted_reference_only",
+      "bulk_downloadable": false,
+      "bronx_fires_relevance": "high",
+      "verification_status": "verified_live",
+      "caveats": [
+        "Manual CAD craft required years of specialist modeling for ~200 fairground buildings—unscalable to 1.08M NYC buildings without automation"
+      ]
+    }
+  ]
+}

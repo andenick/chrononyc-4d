@@ -1,0 +1,19 @@
+name: chrononyc-4d-db
+services:
+  citydb-postgis:
+    image: 3dcitydb/3dcitydb-pg:16-3.4-5.2.0
+    container_name: chrononyc_3dcitydb_v5
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: chrononyc_4d
+      POSTGRES_USER: chrononyc
+      POSTGRES_PASSWORD: ${CHRONONYC_DB_PASSWORD:-change_me_local_only}
+      SRID: "2263"
+      SRS_NAME: "urn:ogc:def:crs,crs:EPSG::2263,crs:EPSG::6360"
+    ports:
+      - "127.0.0.1:5439:5432"
+    volumes:
+      - chrononyc_pgdata:/var/lib/postgresql/data
+
+volumes:
+  chrononyc_pgdata:

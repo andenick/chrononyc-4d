@@ -1,0 +1,126 @@
+{
+  "decisions": [
+    {
+      "adr_id": "ADR-002",
+      "title": "Bidirectional Hybrid LOD Pyramid Reconstruction (Time-SIFT Aerial DSM + Sanborn/Typology + Selective gsplat)",
+      "status": "accepted",
+      "decision_domain": "reconstruction_pipeline",
+      "criteria": [
+        {
+          "name": "provenance_honesty",
+          "weight": 0.3
+        },
+        {
+          "name": "sparse_photo_robustness",
+          "weight": 0.25
+        },
+        {
+          "name": "geometric_accuracy",
+          "weight": 0.25
+        },
+        {
+          "name": "borough_scalability",
+          "weight": 0.2
+        }
+      ],
+      "options": [
+        {
+          "name": "Bidirectional Hybrid Pyramid (CityGML/Footprints >=25% survival; Forward Sanborn + MicMac Time-SIFT + Selective gsplat <25%)",
+          "scores": {
+            "provenance_honesty": 5,
+            "sparse_photo_robustness": 5,
+            "geometric_accuracy": 4,
+            "borough_scalability": 5
+          },
+          "pros": [
+            "Avoids H3 backward-diff breakdown on >80% demolished Charlotte St blocks while preserving 2014 LoD2 roof precision on surviving blocks (e.g., Prospect Heights)",
+            "Uses Apache-2.0 gsplat (>=1.5.3) only where multi-view film/photos exist, eliminating hallucinated alleys"
+          ],
+          "cons": [
+            "Requires maintaining procedural Blender Geometry Nodes grammars for Old-Law, New-Law, ruin shells, and 1984 raised ranches"
+          ],
+          "estimated_cost_note": "$0 local RTX 5090 compute for 8-block pilot"
+        },
+        {
+          "name": "Pure End-to-End Neural / Generative 3DGS (CityGaussian / GaussianCity / VGGT)",
+          "scores": {
+            "provenance_honesty": 1,
+            "sparse_photo_robustness": 2,
+            "geometric_accuracy": 2,
+            "borough_scalability": 2
+          },
+          "pros": [
+            "Photorealistic appearance when 50+ overlapping views exist"
+          ],
+          "cons": [
+            "Collapses on 1-view historical tax photos; severe NC license & Google Earth ToS contamination; hallucinates unrecorded facades"
+          ],
+          "estimated_cost_note": "$500+ cloud 80GB GPU spend with unacceptable historical hallucination"
+        }
+      ],
+      "recommended_option": "Bidirectional Hybrid Pyramid (CityGML/Footprints >=25% survival; Forward Sanborn + MicMac Time-SIFT + Selective gsplat <25%)",
+      "rationale": "Refines H3 with a quantitative 25% block-survival cutoff and validates H1's 5-tier LOD pyramid.",
+      "revisit_triggers": [
+        "Commercial-clean Apache/MIT release of feed-forward metric multi-view foundation weights"
+      ]
+    },
+    {
+      "adr_id": "ADR-003",
+      "title": "Allmaps IIIF Warping + Full-Res SAM 2 / SamGeo + Tiled Multimodal VLM Sanborn Vectorization",
+      "status": "accepted",
+      "decision_domain": "sanborn_vectorization",
+      "criteria": [
+        {
+          "name": "paste_over_and_story_accuracy",
+          "weight": 0.4
+        },
+        {
+          "name": "manual_cleanup_reduction",
+          "weight": 0.35
+        },
+        {
+          "name": "unit_cost_per_plate",
+          "weight": 0.25
+        }
+      ],
+      "options": [
+        {
+          "name": "Allmaps IIIF + Full-Res SamGeo (SAM 2) Polygons + Tiled Gemini VLM Attribute JSON",
+          "scores": {
+            "paste_over_and_story_accuracy": 5,
+            "manual_cleanup_reduction": 5,
+            "unit_cost_per_plate": 5
+          },
+          "pros": [
+            "Preserves 5-6 story Bronx numerals, firewall dashes, and paste-over slip edges lost by 10% downsampling",
+            "Costs ~10,836 input tokens ($0.014-$0.040/plate total) via Cloud-billed Gemini API"
+          ],
+          "cons": [
+            "Requires PostGIS topological snapping (ST_CoverageClean / orthogonal regularization) after SAM 2 masks"
+          ],
+          "estimated_cost_note": "<$2.00 total VLM API cost for 50 Bronx/Brooklyn atlas plates"
+        },
+        {
+          "name": "Downsampled RGB SVM + Mask R-CNN (Lin et al. 2023 Baseline Only)",
+          "scores": {
+            "paste_over_and_story_accuracy": 2,
+            "manual_cleanup_reduction": 3,
+            "unit_cost_per_plate": 4
+          },
+          "pros": [
+            "Proven F1 > 0.90 on color 1-2 story Midwestern Sanborns"
+          ],
+          "cons": [
+            "Fails on B&W microfilm scans, paste-over slips, and 5-6 story NYC tenements (story AP = 0.72 on 1-2F only)"
+          ],
+          "estimated_cost_note": "High human QGIS cleanup hours on dense NYC blocks"
+        }
+      ],
+      "recommended_option": "Allmaps IIIF + Full-Res SamGeo (SAM 2) Polygons + Tiled Gemini VLM Attribute JSON",
+      "rationale": "Validates H4 while avoiding raster duplication via Allmaps CC0 W3C Georeference Annotations.",
+      "revisit_triggers": [
+        "Fine-tune local open-weight VLM on 200 verified NYC Sanborn tiles if scaling past 10,000 sheets"
+      ]
+    }
+  ]
+}

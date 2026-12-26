@@ -1,0 +1,123 @@
+{
+  "repos": [
+    {
+      "id": "repo_micmac",
+      "name": "MicMac (v1.2.0 & MMVII)",
+      "repo_url": "https://github.com/micmacIGN/micmac",
+      "category": "sfm_mvs_pose_estimation",
+      "license": "CeCILL-B",
+      "last_verified_activity": "2026-10-21",
+      "maturity_tier": "production",
+      "reusable_components": [
+        "ReSampFid fiducial resampling",
+        "Time-SIFT multi-epoch historical B&W aerial bundle adjustment & DSM"
+      ],
+      "integration_role": "adopt",
+      "fit_score_1_to_5": 5,
+      "technical_risks": [
+        "Steep CLI XML curve; run inside WSL2 Ubuntu Docker (rupnike/micmac); old IGNF/micmac URL is 404"
+      ],
+      "verification_status": "verified_live"
+    },
+    {
+      "id": "repo_ames_stereo",
+      "name": "NASA Ames Stereo Pipeline (ASP v3.7.0)",
+      "repo_url": "https://github.com/NeoGeographyToolkit/StereoPipeline",
+      "category": "sfm_mvs_pose_estimation",
+      "license": "Apache-2.0",
+      "last_verified_activity": "2026-12-25",
+      "maturity_tier": "production",
+      "reusable_components": [
+        "Historical frame/panoramic camera stereo correlation",
+        "DEM coregistration (pc_align)"
+      ],
+      "integration_role": "adopt",
+      "fit_score_1_to_5": 5,
+      "technical_risks": [
+        "Linux/WSL2 only; citywide strips require >64GB RAM cloud burst"
+      ],
+      "verification_status": "verified_live"
+    },
+    {
+      "id": "repo_gsplat",
+      "name": "gsplat (Nerfstudio Commercial-Clean 3DGS Backend)",
+      "repo_url": "https://github.com/nerfstudio-project/gsplat",
+      "category": "gaussian_splatting",
+      "license": "Apache-2.0",
+      "last_verified_activity": "2026-12-03",
+      "maturity_tier": "production",
+      "reusable_components": [
+        "Blackwell sm_120 CUDA 3DGS rasterizer & trainer (v1.5.3+)"
+      ],
+      "integration_role": "adopt",
+      "fit_score_1_to_5": 5,
+      "technical_risks": [
+        "Do not install via nerfstudio==1.1.5 (pins pre-Blackwell gsplat==1.4.0); install gsplat>=1.5.3 with cu128"
+      ],
+      "verification_status": "verified_live",
+      "stars_or_adoption_note": "6,133 stars"
+    },
+    {
+      "id": "repo_wild_gaussians",
+      "name": "WildGaussians (CTU / ETH Zurich)",
+      "repo_url": "https://github.com/jkulhanek/wild-gaussians",
+      "category": "gaussian_splatting",
+      "license": "MIT (verify submodule rasterizer swap to Apache-2.0 gsplat)",
+      "last_verified_activity": "2025-10-08",
+      "maturity_tier": "research_active",
+      "reusable_components": [
+        "DINO-guided appearance embedding & occlusion masking for cross-era photo collections"
+      ],
+      "integration_role": "fork",
+      "fit_score_1_to_5": 4,
+      "technical_risks": [
+        "Default install references diff-gaussian-rasterization; swap backend to gsplat for clean Apache/MIT licensing"
+      ],
+      "verification_status": "verified_live",
+      "notes": "Replaces unverified seed slug nerlfield/wild-gaussian-splatting."
+    },
+    {
+      "id": "repo_sam2_samgeo",
+      "name": "SAM 2 & segment-geospatial (SamGeo)",
+      "repo_url": "https://github.com/opengeos/segment-geospatial",
+      "category": "sanborn_ml_extraction",
+      "license": "MIT (SamGeo) + Apache-2.0 (facebookresearch/sam2 code & weights)",
+      "last_verified_activity": "2026-12-26",
+      "maturity_tier": "production",
+      "reusable_components": [
+        "GeoTIFF-aware Sanborn building polygon extraction",
+        "car/tree/person facade occlusion masking"
+      ],
+      "integration_role": "adopt",
+      "fit_score_1_to_5": 5,
+      "technical_risks": [
+        "Run inside WSL2 Ubuntu (Windows native SAM 3 extras have build friction)"
+      ],
+      "verification_status": "verified_live",
+      "sub_repos": [
+        "https://github.com/facebookresearch/sam2"
+      ]
+    },
+    {
+      "id": "repo_blender_ogc3dtiles",
+      "name": "blender_ogc3dtiles & GeoJsonCityBuilder",
+      "repo_url": "https://github.com/jo-chemla/blender_ogc3dtiles",
+      "category": "procedural_modeling",
+      "license": "MIT (both blender_ogc3dtiles and ElmarJ/GeoJsonCityBuilder)",
+      "last_verified_activity": "2026-12-26",
+      "maturity_tier": "research_active",
+      "reusable_components": [
+        "Blender Geometry Nodes authoring & 3D Tiles inspection via cesium-native"
+      ],
+      "integration_role": "adopt",
+      "fit_score_1_to_5": 4,
+      "technical_risks": [
+        "Use headless Blender Python CLI for deterministic Old-Law/New-Law tenement + ruin shell generation"
+      ],
+      "verification_status": "verified_live",
+      "sub_repos": [
+        "https://github.com/ElmarJ/GeoJsonCityBuilder"
+      ]
+    }
+  ]
+}

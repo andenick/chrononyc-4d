@@ -1,0 +1,80 @@
+# `hamtaro` RTX 5090 GPU & Local Vault Handoff Guide
+
+Everything CPU-runnable for **ChronoNYC 4D Sprints 1–4** has already been built, verified, and pushed from the cloud Linux VM (see `docs/handoff/RECEIPT_20261226_CHRONONYC_4D_CLOUD_VM_SPRINTS1_4.json`). This guide contains exact copy-paste commands to continue the **RTX 5090 (`sm_120`) GPU**, **cold vault (`>64 MB`)**, and **optional Cloudflare R2/Pages deploy** stages locally on `hamtaro`.
+
+---
+
+## 1. Local Storage Topology (Windows 11 Pro PowerShell)
+
+> **HARD RULE**: Never store files `>64 MB` inside any Google Drive–synced folder (`My Drive/Arcanum/`). Never create `Argon`-named directories.
+
+```powershell
+# Hot Druck workspace (clone repo here)
+New-Item -ItemType Directory -Force -Path `
+  "D:\Arcanum\Projects\ChronoNYC_4D\Inputs", `
+  "D:\Arcanum\Projects\ChronoNYC_4D\Technical", `
+  "D:\Arcanum\Projects\ChronoNYC_4D\Outputs"
+
+# Cold vault on 20 TB USB G-DRIVE (>64 MB archives & Amber DORIS rasters)
+New-Item -ItemType Directory -Force -Path `
+  "G:\Arcanum\projects\ChronoNYC_4D\vault\citygml", `
+  "G:\Arcanum\projects\ChronoNYC_4D\vault\lidar_2017", `
+  "G:\Arcanum\projects\ChronoNYC_4D\vault\usgs_aerials", `
+  "G:\Arcanum\projects\ChronoNYC_4D\vault\doris_amber"
+
+# Clone the verified private repo pushed from the cloud VM
+git clone https://github.com/andenick/chrononyc-4d.git "D:\Arcanum\Projects\ChronoNYC_4D\Technical\repo"
+```
+
+---
+
+## 2. WSL2 Ubuntu 24.04 Blackwell (`sm_120`) Bootstrap & PostGIS
+
+```bash
+cd /mnt/d/Arcanum/Projects/ChronoNYC_4D/Technical/repo
+
+# Runs NVIDIA CUDA 12.9 (NEVER Ubuntu apt CUDA 12.0!), GEOID18 grid, PyTorch >=2.7+cu128,
+# standalone gsplat >=1.5.3 (Apache-2.0), SamGeo (SAM 2), ALIKED/LightGlue, HLoc, GeoCalib
+bash infra/01_bootstrap_wsl2_rtx5090_blackwell.sh
+
+source "${HOME}/chrononyc_4d_env/.venv/bin/activate"
+pip install pytest jsonschema numpy opencv-python-headless scipy duckdb pyproj shapely "psycopg[binary]" requests pillow
+
+# Verify gates on hamtaro
+python3 scripts/validate_research.py --strict --status
+PYTHONPATH=src pytest -v tests/
+
+# Boot local 3DCityDB v5.2.0 + PostGIS on 127.0.0.1:5439 and apply schema
+docker compose -f infra/02_docker_compose_3dcitydb_postgis.yml up -d
+PGPASSWORD=change_me_local_only psql -h 127.0.0.1 -p 5439 -U chrononyc -d chrononyc_4d -v ON_ERROR_STOP=1 -f sql/001_chrononyc_4d_lineage_edtf.sql
+
+# Re-run live dual-slice Green-tier ingestion & compile tilesets
+PYTHONPATH=src python3 scripts/run_dual_slice_ingestion.py
+PYTHONPATH=src python3 scripts/build_dual_slice_tilesets.py
+```
+
+---
+
+## 3. Deferred GPU & Heavy Cold-Vault Stages
+
+1. **Cold-Vault `>64 MB` Downloads (`G:\Arcanum\projects\ChronoNYC_4D\vault\`)**:
+   - `vault/citygml/`: `DA_WISE_GML.zip` (~916 MB) — clip Bronx Blocks `2965–2978` and Brooklyn Blocks `1171–1184` referencing `mkturkcan/valdrada` (MIT, formerly `boundless-nyc`).
+   - `vault/lidar_2017/`: NYC 2017 Topobathymetric LiDAR (`7sc8-jtbz`, ~180 GB full city — download target LAZ tiles only).
+   - `vault/usgs_aerials/`: USGS EROS analog stereo frame scans (`1954`, `1966`, `1974`, `1980`) with intact fiducial borders (**never pre-crop fiducials!**).
+   - `vault/doris_amber/`: NYC DORIS `REC-0040`/`REC-0041` rasters and Richmond DSL Mapping Inequality GeoJSON (`CC-BY-NC`) — **keep `export_allowed_public_tiles = false`**.
+2. **Sanborn `SamGeo` (`SAM 2`) + Tiled Gemini VLM Extraction**:
+   - Re-query LOC Sanborn IIIF manifests (`https://www.loc.gov/collections/sanborn-maps/`) once LOC HTTP 520/503 clears, ingest `<=1930` PD sheets (`1931` enters US PD on `2027-01-01`).
+   - Run `SamGeo` (`SAM 2`) polygon segmentation + `768×768` tiled Gemini VLM JSON extraction for story counts, construction material, and *Feist* (`499 U.S. 340`) pure factual footprint vectors on post-1931 sheets (**zero raster redistribution**).
+3. **`MicMac v1.2.0` (`CeCILL-B`) `ReSampFid` + Joint Multi-Epoch `Time-SIFT` DSM**:
+   - Run on uncropped USGS EROS stereo frames (`1954`→`1966`→`1974`→`1980`) to extract true roof and lot-clearance elevations (`EPSG:2263+6360` → `EPSG:4978`).
+4. **`colmap 4.2.1+` + Standalone `gsplat >= 1.5.3` + Offline `gotiler` (`AGPL-3.0`)**:
+   - Use **ONLY** `ALIKED` (BSD-3) / `DISK` (Apache-2.0) features — **never** `SuperPoint`, `PerspectiveFields`, `EfficientLoFTR`, `DUSt3R`/`MASt3R`, `VGGT`, or INRIA `gaussian-splatting`.
+   - Train selective hero-block splats with `gsplat >= 1.5.3` (`TORCH_CUDA_ARCH_LIST="12.0"`), package offline with `mfbonfigli/gotiler` (`AGPL-3.0` local CLI only) into `KHR_gaussian_splatting` + `.spz`, and drop `.spz` files into `viewer/` (via `?splat=<url>` or **Load Local .spz / .ply** button).
+
+---
+
+## 4. Optional Cloudflare R2 + Pages Production Deploy (After User Review)
+
+1. Apply `infra/03_cloudflare_r2_cors_policy.json` to your Cloudflare R2 bucket and upload `r2_dist/pilot_zone_a_charlotte_st/` and `r2_dist/pilot_zone_b_eastern_pkwy/`.
+2. Confirm HTTP `206 Partial Content` Byte-Range headers return cleanly for `.pmtiles` and `.spz`.
+3. Build and deploy `viewer/dist/` to Cloudflare Pages (every file in `viewer/dist/` is already verified `< 5 MB`, well under the `25 MiB` Pages limit).

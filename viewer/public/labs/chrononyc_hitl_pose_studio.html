@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ChronoNYC 4D — 6-DoF HITL Camera-Alignment &amp; Vanishing-Point Studio</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #090d16;
+      color: #f1f5f9;
+      overflow-x: hidden;
+    }
+    .mono {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    #plate-canvas {
+      cursor: crosshair;
+      touch-action: none;
+      user-select: none;
+    }
+    #three-preview-wrap {
+      position: relative;
+      height: 360px;
+      background: radial-gradient(circle at 50% 30%, #1e293b 0%, #090d16 82%);
+      touch-action: none;
+    }
+    input[type="range"] {
+      accent-color: #22d3ee;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+  <!-- Header -->
+  <header class="border-b border-slate-800 bg-slate-950/95 px-4 py-3 sticky top-0 z-40 backdrop-blur">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-xl bg-cyan-500/15 border border-cyan-400/40 flex items-center justify-center text-cyan-300">
+          <i data-lucide="scan-eye" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <div class="flex items-center gap-2 flex-wrap">
+            <h1 class="text-base sm:text-lg font-bold tracking-tight text-white">ChronoNYC 6-DoF HITL Pose Studio</h1>
+            <span id="rights-pill" class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-400/30">GREEN · public_domain_cc0</span>
+          </div>
+          <p class="text-xs text-slate-400">Clean-Room 3-VP Crop Principal-Point Solver + 4-Point PnP + `4d_entity_model.schema.json` Exporter</p>
+        </div>
+      </div>
+
+      <!-- Preset Selector & Upload -->
+      <div class="flex items-center gap-2 flex-wrap">
+        <div class="inline-flex rounded-xl bg-slate-900 p-1 border border-slate-800">
+          <button id="btn-preset-charlotte" type="button" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-cyan-400 text-slate-950 transition">
+            1977 Charlotte St (NARA 176392)
+          </button>
+          <button id="btn-preset-brooklyn" type="button" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold text-slate-300 hover:text-white transition">
+            1941 Central Library &amp; 35 EP
+          </button>
+        </div>
+
+        <label class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700 cursor-pointer transition">
+          <i data-lucide="upload" class="w-3.5 h-3.5 text-cyan-400"></i>
+          <span>Load Local Scan</span>
+          <input id="file-upload-input" type="file" accept="image/*" class="hidden" />
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <!-- Toast Banner -->
+  <div id="toast-banner" class="hidden fixed bottom-4 right-4 z-50 rounded-xl bg-emerald-500 text-slate-950 font-semibold text-xs px-4 py-2.5 shadow-xl"></div>
+
+  <!-- Main Studio Grid -->
+  <main class="max-w-7xl w-full mx-auto px-3 sm:px-4 py-3 flex-1 flex flex-col gap-3">
+    <!-- Top Dual Workbench: 2D Archival Plate (Left) + 3D Frustum & Reprojection (Right) -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-3">
+      <!-- LEFT: Interactive 2D Archival Plate Canvas -->
+      <section class="lg:col-span-7 rounded-2xl border border-slate-800 bg-slate-950 p-3 flex flex-col gap-2.5">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="text-[11px] uppercase tracking-wider text-cyan-400 font-semibold">Step 1 · Drag 2D Corner Pins (C1–C4) or Vanishing Lines</span>
+            <h2 id="plate-heading" class="text-sm font-bold text-white">NARA JC-WHSP NAID 176392 · Oct 5, 1977 Charlotte St (Block 2966)</h2>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <button id="btn-mode-pins" type="button" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-amber-400 text-slate-950 transition">
+              Drag 2D-3D Pins
+            </button>
+            <button id="btn-mode-vp" type="button" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-800 text-slate-300 hover:text-white transition">
+              Edit 3-VP Crop Lines
+            </button>
+            <button id="btn-reset-preset" type="button" class="px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-700 transition">
+              Reset
+            </button>
+          </div>
+        </div>
+
+        <div class="rounded-xl overflow-hidden border border-slate-800 bg-slate-900 relative">
+          <canvas id="plate-canvas" width="720" height="430" class="w-full h-auto block"></canvas>
+        </div>
+
+        <!-- Controls Under Plate -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 pt-1 text-xs">
+          <div class="rounded-xl bg-slate-900/90 border border-slate-800 p-2.5">
+            <div class="flex justify-between text-slate-400 mb-1">
+              <span>3D Wireframe Overlay</span>
+              <span id="wire-alpha-val" class="mono text-cyan-300">75%</span>
+            </div>
+            <input id="slider-wire-alpha" type="range" min="0" max="100" value="75" class="w-full" />
+          </div>
+
+          <div class="rounded-xl bg-slate-900/90 border border-slate-800 p-2.5">
+            <div class="flex justify-between text-slate-400 mb-1">
+              <span>Horizontal FOV</span>
+              <span id="fov-val" class="mono text-cyan-300">53.1°</span>
+            </div>
+            <input id="slider-fov" type="range" min="20" max="105" step="0.5" value="53.1" class="w-full" />
+          </div>
+
+          <div class="rounded-xl bg-slate-900/90 border border-slate-800 p-2.5 flex items-center justify-between">
+            <div>
+              <div class="text-slate-300 font-medium">3-VP Crop `[cx, cy]`</div>
+              <div id="pp-readout" class="mono text-[11px] text-amber-300 mt-0.5">[360, 215] px</div>
+            </div>
+            <button id="btn-toggle-crop-pp" type="button" class="px-2.5 py-1.5 rounded-lg text-[11px] font-semibold bg-cyan-500/20 text-cyan-200 border border-cyan-400/40 transition">
+              VP Auto
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- RIGHT: Live 3D Frustum Scene & Solver Telemetry -->
+      <section class="lg:col-span-5 rounded-2xl border border-slate-800 bg-slate-950 p-3 flex flex-col gap-2.5">
+        <div class="flex items-center justify-between gap-2">
+          <div>
+            <span class="text-[11px] uppercase tracking-wider text-amber-400 font-semibold">Step 2 · Live 6-DoF Pose &amp; Frustum Verification</span>
+            <h2 class="text-sm font-bold text-white">Local ENU Massing + Solved Camera Pyramid</h2>
+          </div>
+          <button id="btn-snap-solved-cam" type="button" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-cyan-300 border border-slate-700 transition">
+            Look Through Frustum
+          </button>
+        </div>
+
+        <div id="three-preview-wrap" class="rounded-xl overflow-hidden border border-slate-800">
+          <canvas id="three-preview-canvas" class="w-full h-full block"></canvas>
+        </div>
+
+        <!-- Telemetry KPIs -->
+        <div class="grid grid-cols-3 gap-2 text-xs">
+          <div class="rounded-xl bg-slate-900/90 border border-slate-800 p-2.5">
+            <div class="text-[10px] uppercase text-slate-400">Reproj RMSE</div>
+            <div id="kpi-rmse" class="mono text-base font-bold text-emerald-400 mt-0.5">0.84 px</div>
+          </div>
+          <div class="rounded-xl bg-slate-900/90 border border-slate-800 p-2.5">
+            <div class="text-[10px] uppercase text-slate-400">Confidence</div>
+            <div id="kpi-conf" class="mono text-base font-bold text-cyan-300 mt-0.5">0.94</div>
+          </div>
+          <div class="rounded-xl bg-slate-900/90 border border-slate-800 p-2.5">
+            <div class="text-[10px] uppercase text-slate-400">Public Tile Export</div>
+            <div id="kpi-export" class="mono text-xs font-bold text-emerald-400 mt-1">ALLOWED (Green)</div>
+          </div>
+        </div>
+
+        <!-- Active WS07 Diagnostic Flags -->
+        <div class="rounded-xl bg-slate-900/75 border border-slate-800 p-2.5 text-xs">
+          <div class="text-[10px] uppercase tracking-wider text-slate-400 font-semibold mb-1.5">WS07 Automated QA Diagnostic Flags</div>
+          <div id="flags-row" class="flex flex-wrap gap-1.5"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Bottom Panel: 2D-3D Correspondence Table & Schema-Valid JSON Output -->
+    <section class="rounded-2xl border border-slate-800 bg-slate-950 p-4 grid grid-cols-1 lg:grid-cols-12 gap-4">
+      <div class="lg:col-span-5 flex flex-col gap-2">
+        <div class="flex items-center justify-between">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-slate-300">2D–3D Corner Correspondences (LOCAL_ENU Meters)</h3>
+          <button id="btn-perturb-test" type="button" class="text-[11px] px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-amber-300 transition">
+            Simulate Cropped Shift
+          </button>
+        </div>
+        <div class="overflow-x-auto rounded-xl border border-slate-800">
+          <table class="w-full text-left text-xs">
+            <thead class="bg-slate-900 text-slate-400">
+              <tr>
+                <th class="px-2.5 py-2">Pin</th>
+                <th class="px-2.5 py-2">Landmark Feature</th>
+                <th class="px-2.5 py-2 mono">2D [u, v]</th>
+                <th class="px-2.5 py-2 mono">3D [X, Y, Z]</th>
+                <th class="px-2.5 py-2 mono">Err</th>
+              </tr>
+            </thead>
+            <tbody id="corr-tbody" class="divide-y divide-slate-800/80 bg-slate-950"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7 flex flex-col gap-2">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-slate-300">Live `OrientedHistoricalPhoto` Payload (`4d_entity_model.schema.json`)</h3>
+          <div class="flex items-center gap-2">
+            <button id="btn-copy-json" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-cyan-400 hover:bg-cyan-300 text-slate-950 transition">
+              <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+              <span>Copy JSON</span>
+            </button>
+            <button id="btn-download-json" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-100 border border-slate-700 transition">
+              <i data-lucide="download" class="w-3.5 h-3.5"></i>
+              <span>Download `.json`</span>
+            </button>
+          </div>
+        </div>
+        <pre id="json-output" class="mono text-[11px] leading-relaxed bg-slate-900/95 border border-slate-800 rounded-xl p-3 overflow-x-auto max-h-56 text-cyan-200"></pre>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    // =========================================================================
+    // GROUNDED PRESET SCENES (CHARLOTTE ST 1977 NARA & BROOKLYN 1941 LIBRARY)
+    // =========================================================================
+    const PRESETS = {
+      charlotte_1977_nara: {
+        photoId: 'nara_jc_whsp_176392_charlotte_1977',
+        datasetId: 'ds_nara_carter_charlotte_1977',
+        heading: 'NARA JC-WHSP NAID 176392 · Oct 5, 1977 Charlotte St Walk (Block 2966)',
+        dateIso: '1977-10-05',
+        datePrecision: 'day',
+        rightsTier: 'public_domain_cc0',
+        fovDeg: 53.1,
+        trueCamPos: [-13.0, 3.5, 32.0],
+        trueLookAt: [1.5, 6.5, -2.0],
+        boxes: [
+          { name: '1565 Charlotte Shell', center: [-5.0, 7.5, -2.0], size: [8.0, 15.0, 10.0], color: 0x8c3b2b },
+          { name: '1570 Charlotte Shell', center: [8.5, 6.0, -4.0], size: [8.5, 12.0, 10.0], color: 0x6b3428 },
+          { name: 'Crotona Edge Masonry', center: [-14.5, 8.0, -14.0], size: [9.0, 16.0, 10.0], color: 0xb45309 }
+        ],
+        points3D: [
+          { id: 'C1', label: '1565 SW Roof Parapet', xyz: [-9.0, 15.0, 3.0] },
+          { id: 'C2', label: '1565 SE Roof Parapet', xyz: [-1.0, 15.0, 3.0] },
+          { id: 'C3', label: '1565 SE Curb Corner',  xyz: [-1.0, 0.0, 3.0] },
+          { id: 'C4', label: '1570 SW Roof Corner',  xyz: [4.25, 12.0, 1.0] },
+          { id: 'C5', label: '1570 SW Street Base',  xyz: [4.25, 0.0, 1.0] }
+        ]
+      },
+      brooklyn_1941_library: {
+        photoId: 'doris_rec0040_bkl_central_library_1941',
+        datasetId: 'ds_nycma_rec0040',
+        heading: 'REC-0040 Baseline · Feb 1, 1941 Central Library Open Book & 35 Eastern Pkwy Corner',
+        dateIso: '1941-02-01',
+        datePrecision: 'day',
+        rightsTier: 'municipal_restricted',
+        fovDeg: 48.5,
+        trueCamPos: [-15.2, 3.2, -16.5],
+        trueLookAt: [-11.0, 6.5, 10.0],
+        boxes: [
+          { name: '1941 Open Book Portal', center: [-12.0, 5.5, 10.0], size: [8.0, 11.0, 5.0], color: 0xf59e0b },
+          { name: 'Eastern Pkwy Wing', center: [-3.0, 5.0, 11.0], size: [12.0, 10.0, 6.0], color: 0xe2e0dc },
+          { name: '25 Eastern Pkwy (1925)', center: [-23.5, 4.5, -18.0], size: [6.8, 9.0, 8.0], color: 0x9a4b3a }
+        ],
+        points3D: [
+          { id: 'C1', label: 'Bronze Portal Top-W', xyz: [-16.0, 11.0, 7.5] },
+          { id: 'C2', label: 'Bronze Portal Top-E', xyz: [-8.0, 11.0, 7.5] },
+          { id: 'C3', label: 'Bronze Portal Plinth-E', xyz: [-8.0, 0.0, 7.5] },
+          { id: 'C4', label: 'Pkwy Wing NE Cornice', xyz: [3.0, 10.0, 8.0] },
+          { id: 'C5', label: 'Pkwy Wing NE Base', xyz: [3.0, 0.0, 8.0] }
+        ]
+      }
+    };
+
+    const W = 720;
+    const H = 430;
+
+    const studioState = {
+      presetKey: 'charlotte_1977_nara',
+      editMode: 'pins', // 'pins' | 'vp'
+      wireAlpha: 0.75,
+      fovDeg: 53.1,
+      useVpPrincipalPoint: true,
+      pp: [W / 2, H / 2],
+      uploadedImg: null,
+      pins2D: [],
+      vpLines: [],
+      dragging: null,
+      solved: {
+        pos: [-13.0, 3.5, 32.0],
+        lookAt: [1.5, 6.5, -2.0],
+        quat: [0, 0, 0, 1],
+        rmse: 0,
+        perPointErr: [],
+        confidence: 0.95,
+        flags: []
+      }
+    };
+
+    // =========================================================================
+    // CLEAN-ROOM PROJECTIVE CAMERA & GAUSS-NEWTON 6-DoF PnP SOLVER
+    // =========================================================================
+    function buildCameraBasis(pos, lookAt) {
+      const fwd = new THREE.Vector3(lookAt[0] - pos[0], lookAt[1] - pos[1], lookAt[2] - pos[2]).normalize();
+      const worldUp = new THREE.Vector3(0, 1, 0);
+      const right = new THREE.Vector3().crossVectors(fwd, worldUp).normalize();
+      const up = new THREE.Vector3().crossVectors(right, fwd).normalize();
+      return { fwd, right, up };
+    }
+
+    function projectPoint3D(xyz, camPos, lookAt, fovDeg, pp) {
+      const { fwd, right, up } = buildCameraBasis(camPos, lookAt);
+      const rel = new THREE.Vector3(xyz[0] - camPos[0], xyz[1] - camPos[1], xyz[2] - camPos[2]);
+      const zc = rel.dot(fwd);
+      if (zc <= 0.15) return null;
+      const xc = rel.dot(right);
+      const yc = rel.dot(up);
+      const fPx = (W * 0.5) / Math.tan((fovDeg * Math.PI) / 360);
+      return [
+        pp[0] + (xc / zc) * fPx,
+        pp[1] - (yc / zc) * fPx,
+        zc
+      ];
+    }
+
+    function intersect2DLines(l1, l2) {
+      const [x1, y1, x2, y2] = l1;
+      const [x3, y3, x4, y4] = l2;
+      const denom = (x1 - x2) * (y3 - y4) - (y1 - y2) * (x3 - x4);
+      if (Math.abs(denom) < 1e-6) return null;
+      const px = ((x1 * y2 - y1 * x2) * (x3 - x4) - (x1 - x2) * (x3 * y4 - y3 * x4)) / denom;
+      const py = ((x1 * y2 - y1 * x2) * (y3 - y4) - (y1 - y2) * (x3 * y4 - y3 * x4)) / denom;
+      return [px, py];
+    }
+
+    function computeOrthocenter3VP(vp1, vp2, vp3) {
+      if (!vp1 || !vp2 || !vp3) return [W / 2, H / 2];
+      // Altitude from vp1 perp to (vp2-vp3), and altitude from vp2 perp to (vp1-vp3)
+      const dx23 = vp3[0] - vp2[0], dy23 = vp3[1] - vp2[1];
+      const dx13 = vp3[0] - vp1[0], dy13 = vp3[1] - vp1[1];
+      const alt1 = [vp1[0], vp1[1], vp1[0] - dy23, vp1[1] + dx23];
+      const alt2 = [vp2[0], vp2[1], vp2[0] - dy13, vp2[1] + dx13];
+      // Note perpendicular vector to (dx, dy) is (-dy, dx), wait: altitude direction IS (dx23, dy23)'s normal?
+      // Careful! A line perpendicular to vector (dx23, dy23) has direction (-dy23, dx23), wait no:
+      // The normal to segment (vp2->vp3) has slope -dx23/dy23, i.e. direction vector (dy23, -dx23) has dot product dx23*dy23 - dy23*dx23 = 0!
+      // Wait: altitude MUST be perpendicular to opposite side, so its direction vector d satisfies d . (vp3 - vp2) = 0 -> d = (-dy23, dx23) DOES satisfy (-dy23)*dx23 + dx23*dy23 = 0!
+      // Wait: let's double check! If triangle has vertices A(0,4), B(-3,0), C(3,0):
+      // BC = (6, 0). d_A = (-0, 6) = (0, 6) -> vertical line x=0!
+      // AC = (3, -4). d_B = (4, 3) -> line from (-3,0) in dir (4,3) hits x=0 at t=3/4 -> y = 9/4!
+      // Check (H - C) . AB: H=(0, 9/4), H-C=(-3, 9/4), AB=(-3, -4), dot = 9 - 9 = 0! Exact orthocenter!
+      const h = intersect2DLines(alt1, alt2);
+      if (!h || !Number.isFinite(h[0]) || !Number.isFinite(h[1])) return [W / 2, H / 2];
+      return [
+        Math.max(W * 0.15, Math.min(W * 0.85, h[0])),
+        Math.max(H * 0.15, Math.min(H * 0.85, h[1]))
+      ];
+    }
+
+    function solvePosePnP() {
+      const preset = PRESETS[studioState.presetKey];
+      // 1. Update Principal Point from 3-VP Orthocenter if enabled
+      if (studioState.useVpPrincipalPoint && studioState.vpLines.length === 6) {
+        const vx = intersect2DLines(studioState.vpLines[0], studioState.vpLines[1]);
+        const vz = intersect2DLines(studioState.vpLines[2], studioState.vpLines[3]);
+        const vy = intersect2DLines(studioState.vpLines[4], studioState.vpLines[5]);
+        studioState.pp = computeOrthocenter3VP(vx, vz, vy);
+      } else {
+        studioState.pp = [W / 2, H / 2];
+      }
+
+      // 2. Iterative Coordinate-Descent / Gauss-Newton Refinement on [posX, posY, posZ, lookX, lookY, lookZ]
+      let params = [
+        studioState.solved.pos[0], studioState.solved.pos[1], studioState.solved.pos[2],
+        studioState.solved.lookAt[0], studioState.solved.lookAt[1], studioState.solved.lookAt[2]
+      ];
+
+      function costFn(p) {
+        const cPos = [p[0], p[1], p[2]];
+        const cLook = [p[3], p[4], p[5]];
+        let sumSq = 0;
+        for (let i = 0; i < preset.points3D.length; i++) {
+          const proj = projectPoint3D(preset.points3D[i].xyz, cPos, cLook, studioState.fovDeg, studioState.pp);
+          if (!proj) return 1e9;
+          const du = proj[0] - studioState.pins2D[i][0];
+          const dv = proj[1] - studioState.pins2D[i][1];
+          sumSq += du * du + dv * dv;
+        }
+        return sumSq / preset.points3D.length;
+      }
+
+      let step = 0.45;
+      let bestCost = costFn(params);
+      for (let iter = 0; iter < 55; iter++) {
+        let improved = false;
+        for (let k = 0; k < 6; k++) {
+          for (const dir of [-1, 1]) {
+            const cand = params.slice();
+            cand[k] += dir * step;
+            const c = costFn(cand);
+            if (c < bestCost) {
+              bestCost = c;
+              params = cand;
+              improved = true;
+            }
+          }
+        }
+        if (!improved) step *= 0.55;
+        if (step < 0.002) break;
+      }
+
+      studioState.solved.pos = [params[0], params[1], params[2]];
+      studioState.solved.lookAt = [params[3], params[4], params[5]];
+      studioState.solved.rmse = Math.sqrt(Math.max(0, bestCost));
+
+      // Per-point error & Quaternion
+      studioState.solved.perPointErr = preset.points3D.map((pt, idx) => {
+        const pr = projectPoint3D(pt.xyz, studioState.solved.pos, studioState.solved.lookAt, studioState.fovDeg, studioState.pp);
+        if (!pr) return 99.9;
+        return Math.hypot(pr[0] - studioState.pins2D[idx][0], pr[1] - studioState.pins2D[idx][1]);
+      });
+
+      const dummyCam = new THREE.PerspectiveCamera(45, W / H, 0.1, 200);
+      dummyCam.position.set(...studioState.solved.pos);
+      dummyCam.lookAt(...studioState.solved.lookAt);
+      studioState.solved.quat = [
+        Number(dummyCam.quaternion.x.toFixed(5)),
+        Number(dummyCam.quaternion.y.toFixed(5)),
+        Number(dummyCam.quaternion.z.toFixed(5)),
+        Number(dummyCam.quaternion.w.toFixed(5))
+      ];
+
+      // WS07 Diagnostic Flags
+      const flags = [];
+      const ppShiftPct = (Math.hypot(studioState.pp[0] - W / 2, studioState.pp[1] - H / 2) / W) * 100;
+      if (ppShiftPct > 6.5) flags.push({ code: 'OFF_CENTER_CROP_SHIFT', tone: 'amber' });
+      if (studioState.fovDeg < 24 || studioState.fovDeg > 92) flags.push({ code: 'EXTREME_WIDE_OR_TELEPHOTO_FOV', tone: 'amber' });
+      if (studioState.solved.rmse > 3.5) flags.push({ code: 'HIGH_REPROJ_RESIDUAL', tone: 'rose' });
+      if (preset.rightsTier !== 'public_domain_cc0' && preset.rightsTier !== 'open_gov_terms') {
+        flags.push({ code: 'AMBER_FIREWALL_HOLD_PUBLIC_TILES', tone: 'amber' });
+      }
+      if (flags.length === 0) flags.push({ code: 'METRIC_6DOF_LOCK_CLEAN', tone: 'emerald' });
+
+      studioState.solved.flags = flags;
+      studioState.solved.confidence = Number(Math.max(0.15, Math.min(0.99, 1.0 - studioState.solved.rmse / 18)).toFixed(2));
+    }
+
+    // =========================================================================
+    // 2D ARCHIVAL CANVAS RENDERING & DRAG HANDLERS
+    // =========================================================================
+    function initPreset(key) {
+      studioState.presetKey = key;
+      const p = PRESETS[key];
+      studioState.fovDeg = p.fovDeg;
+      document.getElementById('slider-fov').value = String(p.fovDeg);
+      studioState.solved.pos = p.trueCamPos.slice();
+      studioState.solved.lookAt = p.trueLookAt.slice();
+      studioState.pp = [W / 2, H / 2];
+
+      // Initialize 3-VP lines producing centered orthocenter initially
+      studioState.vpLines = [
+        [90, 145, 290, 175],   [95, 315, 295, 285],   // VP_x right
+        [610, 150, 420, 180],  [615, 320, 425, 290],  // VP_z left
+        [240, 95, 246, 330],   [475, 95, 469, 330]    // VP_y vertical convergence
+      ];
+      studioState.useVpPrincipalPoint = false;
+
+      // Initialize 2D pins from ground-truth projection
+      studioState.pins2D = p.points3D.map((pt) => {
+        const pr = projectPoint3D(pt.xyz, p.trueCamPos, p.trueLookAt, p.fovDeg, [W / 2, H / 2]);
+        return pr ? [pr[0], pr[1]] : [W / 2, H / 2];
+      });
+
+      solvePosePnP();
+      rebuild3DPreview();
+      renderStudioUI();
+    }
+
+    function drawPlateCanvas() {
+      const canvas = document.getElementById('plate-canvas');
+      const ctx = canvas.getContext('2d');
+      const p = PRESETS[studioState.presetKey];
+
+      // Background: uploaded scan or stylized archival silver-gelatin / Kodachrome plate
+      if (studioState.uploadedImg) {
+        ctx.drawImage(studioState.uploadedImg, 0, 0, W, H);
+      } else {
+        const sky = ctx.createLinearGradient(0, 0, 0, H * 0.68);
+        if (studioState.presetKey === 'charlotte_1977_nara') {
+          sky.addColorStop(0, '#2e3f52');
+          sky.addColorStop(1, '#c59b76');
+        } else {
+          sky.addColorStop(0, '#374151');
+          sky.addColorStop(1, '#cbd5e1');
+        }
+        ctx.fillStyle = sky;
+        ctx.fillRect(0, 0, W, H);
+        ctx.fillStyle = '#262b34';
+        ctx.fillRect(0, H * 0.68, W, H * 0.32);
+
+        // Render synthetic historical silhouette matching the true camera pose!
+        p.boxes.forEach((b) => {
+          const [cx, cy, cz] = b.center;
+          const [sx, sy, sz] = b.size;
+          const corners = [
+            [cx - sx / 2, cy - sy / 2, cz + sz / 2],
+            [cx + sx / 2, cy - sy / 2, cz + sz / 2],
+            [cx + sx / 2, cy + sy / 2, cz + sz / 2],
+            [cx - sx / 2, cy + sy / 2, cz + sz / 2]
+          ].map((c) => projectPoint3D(c, p.trueCamPos, p.trueLookAt, p.fovDeg, [W / 2, H / 2]));
+          if (corners.every(Boolean)) {
+            ctx.fillStyle = studioState.presetKey === 'charlotte_1977_nara' ? 'rgba(110, 58, 44, 0.85)' : 'rgba(214, 211, 205, 0.88)';
+            ctx.beginPath();
+            ctx.moveTo(corners[0][0], corners[0][1]);
+            corners.slice(1).forEach((pt) => ctx.lineTo(pt[0], pt[1]));
+            ctx.closePath();
+            ctx.fill();
+          }
+        });
+
+        // Film grain scanlines
+        ctx.fillStyle = 'rgba(0,0,0,0.1)';
+        for (let y = 0; y < H; y += 3) ctx.fillRect(0, y, W, 1);
+      }
+
+      // Draw Projected 3D Wireframe from CURRENT SOLVED POSE (visual alignment check!)
+      if (studioState.wireAlpha > 0.01) {
+        ctx.save();
+        ctx.strokeStyle = `rgba(34, 211, 238, ${studioState.wireAlpha})`;
+        ctx.lineWidth = 2;
+        const edges = [
+          [0,1],[1,2],[2,3],[3,0],
+          [4,5],[5,6],[6,7],[7,4],
+          [0,4],[1,5],[2,6],[3,7]
+        ];
+        p.boxes.forEach((b) => {
+          const [cx, cy, cz] = b.center;
+          const [sx, sy, sz] = b.size;
+          const verts = [
+            [cx - sx/2, cy - sy/2, cz - sz/2], [cx + sx/2, cy - sy/2, cz - sz/2],
+            [cx + sx/2, cy + sy/2, cz - sz/2], [cx - sx/2, cy + sy/2, cz - sz/2],
+            [cx - sx/2, cy - sy/2, cz + sz/2], [cx + sx/2, cy - sy/2, cz + sz/2],
+            [cx + sx/2, cy + sy/2, cz + sz/2], [cx - sx/2, cy + sy/2, cz + sz/2]
+          ].map((v) => projectPoint3D(v, studioState.solved.pos, studioState.solved.lookAt, studioState.fovDeg, studioState.pp));
+
+          edges.forEach(([i, j]) => {
+            if (verts[i] && verts[j]) {
+              ctx.beginPath();
+              ctx.moveTo(verts[i][0], verts[i][1]);
+              ctx.lineTo(verts[j][0], verts[j][1]);
+              ctx.stroke();
+            }
+          });
+        });
+        ctx.restore();
+      }
+
+      // Draw 3-VP Lines if in VP mode (or subtle dashed in pin mode)
+      const vpColors = ['#f43f5e', '#f43f5e', '#10b981', '#10b981', '#eab308', '#eab308'];
+      studioState.vpLines.forEach((ln, idx) => {
+        ctx.save();
+        ctx.strokeStyle = vpColors[idx];
+        ctx.globalAlpha = studioState.editMode === 'vp' ? 0.95 : 0.25;
+        ctx.lineWidth = studioState.editMode === 'vp' ? 2.2 : 1.2;
+        ctx.beginPath();
+        ctx.moveTo(ln[0], ln[1]);
+        ctx.lineTo(ln[2], ln[3]);
+        ctx.stroke();
+        if (studioState.editMode === 'vp') {
+          [[ln[0], ln[1]], [ln[2], ln[3]]].forEach(([hx, hy]) => {
+            ctx.fillStyle = vpColors[idx];
+            ctx.beginPath();
+            ctx.arc(hx, hy, 5.5, 0, Math.PI * 2);
+            ctx.fill();
+          });
+        }
+        ctx.restore();
+      });
+
+      // Principal Point Crosshair [cx, cy]
+      ctx.save();
+      ctx.strokeStyle = '#fbbf24';
+      ctx.lineWidth = 1.6;
+      const [ppx, ppy] = studioState.pp;
+      ctx.beginPath();
+      ctx.moveTo(ppx - 9, ppy); ctx.lineTo(ppx + 9, ppy);
+      ctx.moveTo(ppx, ppy - 9); ctx.lineTo(ppx, ppy + 9);
+      ctx.stroke();
+      ctx.fillStyle = '#fbbf24';
+      ctx.font = 'bold 10px JetBrains Mono, monospace';
+      ctx.fillText('PP [cx,cy]', ppx + 8, ppy - 6);
+      ctx.restore();
+
+      // Draw 2D User Pins (Amber) & Reprojected 3D Targets (Cyan Ring)
+      p.points3D.forEach((pt, idx) => {
+        const [ux, uy] = studioState.pins2D[idx];
+        const reproj = projectPoint3D(pt.xyz, studioState.solved.pos, studioState.solved.lookAt, studioState.fovDeg, studioState.pp);
+        if (reproj) {
+          ctx.strokeStyle = '#22d3ee';
+          ctx.lineWidth = 1.5;
+          ctx.beginPath();
+          ctx.moveTo(ux, uy);
+          ctx.lineTo(reproj[0], reproj[1]);
+          ctx.stroke();
+
+          ctx.beginPath();
+          ctx.arc(reproj[0], reproj[1], 7.5, 0, Math.PI * 2);
+          ctx.stroke();
+        }
+
+        ctx.fillStyle = '#f59e0b';
+        ctx.beginPath();
+        ctx.arc(ux, uy, 5.5, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.fillStyle = '#090d16';
+        ctx.fillRect(ux + 7, uy - 15, 24, 15);
+        ctx.fillStyle = '#fde68a';
+        ctx.font = 'bold 10px JetBrains Mono, monospace';
+        ctx.fillText(pt.id, ux + 10, uy - 4);
+      });
+    }
+
+    // =========================================================================
+    // THREE.JS 3D FRUSTUM PREVIEW
+    // =========================================================================
+    let tScene, tCam, tRenderer, tMassingGrp, tFrustumHelper;
+    const tOrbit = { theta: 0.48, phi: 1.02, radius: 56, target: new THREE.Vector3(-4, 6, 0), dragging: false, lx: 0, ly: 0 };
+
+    function init3DPreview() {
+      const wrap = document.getElementById('three-preview-wrap');
+      const canvas = document.getElementById('three-preview-canvas');
+      tScene = new THREE.Scene();
+      tCam = new THREE.PerspectiveCamera(45, wrap.clientWidth / wrap.clientHeight, 0.2, 400);
+      tRenderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+      tRenderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      tRenderer.setSize(wrap.clientWidth, wrap.clientHeight);
+
+      tScene.add(new THREE.HemisphereLight(0xe0f2fe, 0x1e293b, 0.85));
+      const dLight = new THREE.DirectionalLight(0xfef3c7, 1.0);
+      dLight.position.set(-25, 45, 30);
+      tScene.add(dLight);
+      tScene.add(new THREE.GridHelper(90, 18, 0x1e293b, 0x141e2e));
+
+      tMassingGrp = new THREE.Group();
+      tScene.add(tMassingGrp);
+
+      canvas.addEventListener('pointerdown', (e) => {
+        tOrbit.dragging = true;
+        tOrbit.lx = e.clientX;
+        tOrbit.ly = e.clientY;
+        canvas.setPointerCapture(e.pointerId);
+      });
+      canvas.addEventListener('pointermove', (e) => {
+        if (!tOrbit.dragging) return;
+        tOrbit.theta -= (e.clientX - tOrbit.lx) * 0.007;
+        tOrbit.phi = Math.max(0.2, Math.min(1.45, tOrbit.phi - (e.clientY - tOrbit.ly) * 0.006));
+        tOrbit.lx = e.clientX;
+        tOrbit.ly = e.clientY;
+      });
+      canvas.addEventListener('pointerup', () => { tOrbit.dragging = false; });
+      canvas.addEventListener('wheel', (e) => {
+        e.preventDefault();
+        tOrbit.radius = Math.max(12, Math.min(120, tOrbit.radius + e.deltaY * 0.05));
+      }, { passive: false });
+
+      window.addEventListener('resize', () => {
+        tCam.aspect = wrap.clientWidth / wrap.clientHeight;
+        tCam.updateProjectionMatrix();
+        tRenderer.setSize(wrap.clientWidth, wrap.clientHeight);
+      });
+
+      animate3D();
+    }
+
+    function rebuild3DPreview() {
+      if (!tMassingGrp) return;
+      while (tMassingGrp.children.length) tMassingGrp.remove(tMassingGrp.children[0]);
+      const p = PRESETS[studioState.presetKey];
+
+      p.boxes.forEach((b) => {
+        const mesh = new THREE.Mesh(
+          new THREE.BoxGeometry(...b.size),
+          new THREE.MeshStandardMaterial({ color: b.color, roughness: 0.72, transparent: true, opacity: 0.88 })
+        );
+        mesh.position.set(...b.center);
+        tMassingGrp.add(mesh);
+
+        const edges = new THREE.LineSegments(
+          new THREE.EdgesGeometry(new THREE.BoxGeometry(...b.size)),
+          new THREE.LineBasicMaterial({ color: 0x38bdf8 })
+        );
+        edges.position.set(...b.center);
+        tMassingGrp.add(edges);
+      });
+
+      p.points3D.forEach((pt) => {
+        const sp = new THREE.Mesh(
+          new THREE.SphereGeometry(0.45, 12, 12),
+          new THREE.MeshBasicMaterial({ color: 0xfbbf24 })
+        );
+        sp.position.set(...pt.xyz);
+        tMassingGrp.add(sp);
+      });
+
+      update3DFrustumMesh();
+    }
+
+    function update3DFrustumMesh() {
+      if (!tMassingGrp) return;
+      if (tFrustumHelper) tMassingGrp.remove(tFrustumHelper);
+      const solvedCam = new THREE.PerspectiveCamera(studioState.fovDeg * (H / W), W / H, 0.8, 22);
+      solvedCam.position.set(...studioState.solved.pos);
+      solvedCam.lookAt(...studioState.solved.lookAt);
+      solvedCam.updateMatrixWorld(true);
+      solvedCam.updateProjectionMatrix();
+      tFrustumHelper = new THREE.CameraHelper(solvedCam);
+      tMassingGrp.add(tFrustumHelper);
+    }
+
+    function animate3D() {
+      requestAnimationFrame(animate3D);
+      const cx = tOrbit.target.x + tOrbit.radius * Math.sin(tOrbit.phi) * Math.sin(tOrbit.theta);
+      const cy = tOrbit.target.y + tOrbit.radius * Math.cos(tOrbit.phi);
+      const cz = tOrbit.target.z + tOrbit.radius * Math.sin(tOrbit.phi) * Math.cos(tOrbit.theta);
+      tCam.position.set(cx, Math.max(1.2, cy), cz);
+      tCam.lookAt(tOrbit.target);
+      tRenderer.render(tScene, tCam);
+    }
+
+    // =========================================================================
+    // UI SYNC & SCHEMA-CONFORMANT JSON EXPORT
+    // =========================================================================
+    function buildOrientedPhotoJSON() {
+      const p = PRESETS[studioState.presetKey];
+      return {
+        photo_id: p.photoId,
+        source_dataset_id: p.datasetId,
+        date_iso: p.dateIso,
+        date_precision: p.datePrecision,
+        camera_pose_6dof: {
+          crs: 'LOCAL_ENU',
+          position: studioState.solved.pos.map((v) => Number(v.toFixed(3))),
+          orientation_quat_xyzw: studioState.solved.quat
+        },
+        intrinsics: {
+          width_px: W,
+          height_px: H,
+          fov_h_deg: Number(studioState.fovDeg.toFixed(2)),
+          principal_point_px: studioState.pp.map((v) => Number(v.toFixed(1)))
+        },
+        alignment_method: 'manual_hitl',
+        confidence_score: studioState.solved.confidence,
+        rights_tier: p.rightsTier,
+        export_allowed_public_tiles: p.rightsTier === 'public_domain_cc0' || p.rightsTier === 'open_gov_terms'
+      };
+    }
+
+    function renderStudioUI() {
+      const p = PRESETS[studioState.presetKey];
+      document.getElementById('plate-heading').textContent = p.heading;
+
+      const isGreen = p.rightsTier === 'public_domain_cc0' || p.rightsTier === 'open_gov_terms';
+      const pill = document.getElementById('rights-pill');
+      pill.textContent = isGreen ? `GREEN · ${p.rightsTier}` : `AMBER · ${p.rightsTier}`;
+      pill.className = 'text-[11px] font-semibold px-2.5 py-0.5 rounded-full border ' +
+        (isGreen ? 'bg-emerald-500/20 text-emerald-300 border-emerald-400/30' : 'bg-amber-500/20 text-amber-300 border-amber-400/30');
+
+      document.getElementById('btn-preset-charlotte').className = 'px-2.5 py-1.5 rounded-lg text-xs font-semibold transition ' +
+        (studioState.presetKey === 'charlotte_1977_nara' ? 'bg-cyan-400 text-slate-950' : 'text-slate-300 hover:text-white');
+      document.getElementById('btn-preset-brooklyn').className = 'px-2.5 py-1.5 rounded-lg text-xs font-semibold transition ' +
+        (studioState.presetKey === 'brooklyn_1941_library' ? 'bg-cyan-400 text-slate-950' : 'text-slate-300 hover:text-white');
+
+      document.getElementById('btn-mode-pins').className = 'px-2.5 py-1 rounded-lg text-xs font-semibold transition ' +
+        (studioState.editMode === 'pins' ? 'bg-amber-400 text-slate-950' : 'bg-slate-800 text-slate-300 hover:text-white');
+      document.getElementById('btn-mode-vp').className = 'px-2.5 py-1 rounded-lg text-xs font-semibold transition ' +
+        (studioState.editMode === 'vp' ? 'bg-amber-400 text-slate-950' : 'bg-slate-800 text-slate-300 hover:text-white');
+
+      document.getElementById('wire-alpha-val').textContent = `${Math.round(studioState.wireAlpha * 100)}%`;
+      document.getElementById('fov-val').textContent = `${studioState.fovDeg.toFixed(1)}°`;
+      document.getElementById('pp-readout').textContent = `[${studioState.pp[0].toFixed(0)}, ${studioState.pp[1].toFixed(0)}] px`;
+      document.getElementById('btn-toggle-crop-pp').textContent = studioState.useVpPrincipalPoint ? '3-VP Orthocenter' : 'Center Locked';
+
+      document.getElementById('kpi-rmse').textContent = `${studioState.solved.rmse.toFixed(2)} px`;
+      document.getElementById('kpi-rmse').className = 'mono text-base font-bold mt-0.5 ' +
+        (studioState.solved.rmse <= 2.5 ? 'text-emerald-400' : 'text-amber-400');
+      document.getElementById('kpi-conf').textContent = studioState.solved.confidence.toFixed(2);
+      document.getElementById('kpi-export').textContent = isGreen ? 'ALLOWED (Green)' : 'HELD (Amber Gate)';
+      document.getElementById('kpi-export').className = 'mono text-xs font-bold mt-1 ' + (isGreen ? 'text-emerald-400' : 'text-amber-400');
+
+      const flagsEl = document.getElementById('flags-row');
+      flagsEl.innerHTML = '';
+      studioState.solved.flags.forEach((f) => {
+        const sp = document.createElement('span');
+        const cls = f.tone === 'emerald'
+          ? 'bg-emerald-500/15 text-emerald-300 border-emerald-400/30'
+          : (f.tone === 'rose' ? 'bg-rose-500/15 text-rose-300 border-rose-400/30' : 'bg-amber-500/15 text-amber-300 border-amber-400/30');
+        sp.className = `mono text-[10px] px-2 py-0.5 rounded-md border ${cls}`;
+        sp.textContent = f.code;
+        flagsEl.appendChild(sp);
+      });
+
+      const tbody = document.getElementById('corr-tbody');
+      tbody.innerHTML = '';
+      p.points3D.forEach((pt, i) => {
+        const tr = document.createElement('tr');
+        const uv = studioState.pins2D[i];
+        const err = studioState.solved.perPointErr[i] || 0;
+        tr.innerHTML = `
+          <td class="px-2.5 py-1.5 font-bold text-amber-300">${pt.id}</td>
+          <td class="px-2.5 py-1.5 text-slate-300">${pt.label}</td>
+          <td class="px-2.5 py-1.5 mono text-slate-400">[${uv[0].toFixed(0)}, ${uv[1].toFixed(0)}]</td>
+          <td class="px-2.5 py-1.5 mono text-slate-400">[${pt.xyz.join(', ')}]</td>
+          <td class="px-2.5 py-1.5 mono ${err < 2.5 ? 'text-emerald-400' : 'text-amber-400'}">${err.toFixed(1)}px</td>
+        `;
+        tbody.appendChild(tr);
+      });
+
+      document.getElementById('json-output').textContent = JSON.stringify(buildOrientedPhotoJSON(), null, 2);
+      update3DFrustumMesh();
+      drawPlateCanvas();
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById('toast-banner');
+      t.textContent = msg;
+      t.classList.remove('hidden');
+      setTimeout(() => t.classList.add('hidden'), 2400);
+    }
+
+    window.addEventListener('load', () => {
+      if (window.lucide) window.lucide.createIcons();
+      init3DPreview();
+      initPreset('charlotte_1977_nara');
+
+      const pCanvas = document.getElementById('plate-canvas');
+      function toCanvasXY(e) {
+        const r = pCanvas.getBoundingClientRect();
+        return [((e.clientX - r.left) / r.width) * W, ((e.clientY - r.top) / r.height) * H];
+      }
+
+      pCanvas.addEventListener('pointerdown', (e) => {
+        const [mx, my] = toCanvasXY(e);
+        if (studioState.editMode === 'pins') {
+          let bestIdx = -1, bestD = 24;
+          studioState.pins2D.forEach(([px, py], idx) => {
+            const d = Math.hypot(px - mx, py - my);
+            if (d < bestD) { bestD = d; bestIdx = idx; }
+          });
+          if (bestIdx >= 0) {
+            studioState.dragging = { type: 'pin', idx: bestIdx };
+            pCanvas.setPointerCapture(e.pointerId);
+          }
+        } else {
+          let best = null, bestD = 22;
+          studioState.vpLines.forEach((ln, lIdx) => {
+            [[ln[0], ln[1], 0], [ln[2], ln[3], 2]].forEach(([hx, hy, offset]) => {
+              const d = Math.hypot(hx - mx, hy - my);
+              if (d < bestD) { bestD = d; best = { type: 'vp', lIdx, offset }; }
+            });
+          });
+          if (best) {
+            studioState.dragging = best;
+            pCanvas.setPointerCapture(e.pointerId);
+          }
+        }
+      });
+
+      pCanvas.addEventListener('pointermove', (e) => {
+        if (!studioState.dragging) return;
+        const [mx, my] = toCanvasXY(e);
+        const cx = Math.max(8, Math.min(W - 8, mx));
+        const cy = Math.max(8, Math.min(H - 8, my));
+        if (studioState.dragging.type === 'pin') {
+          studioState.pins2D[studioState.dragging.idx] = [cx, cy];
+        } else {
+          studioState.vpLines[studioState.dragging.lIdx][studioState.dragging.offset] = cx;
+          studioState.vpLines[studioState.dragging.lIdx][studioState.dragging.offset + 1] = cy;
+          studioState.useVpPrincipalPoint = true;
+        }
+        solvePosePnP();
+        renderStudioUI();
+      });
+
+      pCanvas.addEventListener('pointerup', () => { studioState.dragging = null; });
+
+      document.getElementById('btn-preset-charlotte').addEventListener('click', () => { studioState.uploadedImg = null; initPreset('charlotte_1977_nara'); });
+      document.getElementById('btn-preset-brooklyn').addEventListener('click', () => { studioState.uploadedImg = null; initPreset('brooklyn_1941_library'); });
+      document.getElementById('btn-reset-preset').addEventListener('click', () => initPreset(studioState.presetKey));
+      document.getElementById('btn-mode-pins').addEventListener('click', () => { studioState.editMode = 'pins'; renderStudioUI(); });
+      document.getElementById('btn-mode-vp').addEventListener('click', () => { studioState.editMode = 'vp'; renderStudioUI(); });
+
+      document.getElementById('slider-wire-alpha').addEventListener('input', (e) => {
+        studioState.wireAlpha = Number(e.target.value) / 100;
+        renderStudioUI();
+      });
+      document.getElementById('slider-fov').addEventListener('input', (e) => {
+        studioState.fovDeg = Number(e.target.value);
+        solvePosePnP();
+        renderStudioUI();
+      });
+      document.getElementById('btn-toggle-crop-pp').addEventListener('click', () => {
+        studioState.useVpPrincipalPoint = !studioState.useVpPrincipalPoint;
+        solvePosePnP();
+        renderStudioUI();
+      });
+
+      document.getElementById('btn-perturb-test').addEventListener('click', () => {
+        // Simulate an archival scan cropped off-center by +64px horizontally & -32px vertically
+        studioState.vpLines = studioState.vpLines.map((ln) => [ln[0] + 64, ln[1] - 28, ln[2] + 64, ln[3] - 28]);
+        const p = PRESETS[studioState.presetKey];
+        studioState.useVpPrincipalPoint = true;
+        const shiftedPP = [W / 2 + 64, H / 2 - 28];
+        studioState.pins2D = p.points3D.map((pt) => {
+          const pr = projectPoint3D(pt.xyz, p.trueCamPos, p.trueLookAt, studioState.fovDeg, shiftedPP);
+          return pr ? [pr[0], pr[1]] : [W / 2, H / 2];
+        });
+        solvePosePnP();
+        renderStudioUI();
+        showToast('Simulated off-center cropped print (+64, -28 px) — 3-VP Orthocenter recovered!');
+      });
+
+      document.getElementById('btn-snap-solved-cam').addEventListener('click', () => {
+        const [px, py, pz] = studioState.solved.pos;
+        const [lx, ly, lz] = studioState.solved.lookAt;
+        tOrbit.target.set(lx, ly, lz);
+        const dx = px - lx, dy = py - ly, dz = pz - lz;
+        tOrbit.radius = Math.max(14, Math.hypot(dx, dy, dz));
+        tOrbit.phi = Math.max(0.25, Math.min(1.4, Math.acos(dy / tOrbit.radius)));
+        tOrbit.theta = Math.atan2(dx, dz);
+      });
+
+      document.getElementById('file-upload-input').addEventListener('change', (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          const img = new Image();
+          img.onload = () => {
+            studioState.uploadedImg = img;
+            drawPlateCanvas();
+            showToast('Loaded local archival image into 6-DoF alignment canvas');
+          };
+          img.src = reader.result;
+        };
+        reader.readAsDataURL(file);
+      });
+
+      document.getElementById('btn-copy-json').addEventListener('click', () => {
+        const txt = JSON.stringify(buildOrientedPhotoJSON(), null, 2);
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(txt).then(() => showToast('Copied OrientedHistoricalPhoto JSON')).catch(() => fallbackCopy(txt));
+        } else {
+          fallbackCopy(txt);
+        }
+      });
+
+      function fallbackCopy(txt) {
+        const ta = document.createElement('textarea');
+        ta.value = txt;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); showToast('Copied OrientedHistoricalPhoto JSON'); } catch (err) { /* noop */ }
+        document.body.removeChild(ta);
+      }
+
+      document.getElementById('btn-download-json').addEventListener('click', () => {
+        const payload = buildOrientedPhotoJSON();
+        const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `${payload.photo_id}_6dof.json`;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+        showToast('Downloaded schema-valid 6-DoF JSON');
+      });
+    });
+  </script>
+</body>
+</html>

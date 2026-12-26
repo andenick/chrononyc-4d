@@ -1,0 +1,59 @@
+{
+  "datasets": [
+    {
+      "id": "ds_lic_green_tier_policy",
+      "name": "Green Firewall Tier: Federal PD, NYC CC-BY-4.0 / Open Data & OHM CC0",
+      "provider": "NARA, USGS, LOC (pre-1931; <=1931 on 2027-01-01), NYC Open Data / OTI, OpenHistoricalMap",
+      "api_or_url": "https://wiki.openstreetmap.org/wiki/OpenHistoricalMap/FAQ",
+      "category": "gis_3d_vector",
+      "temporal_coverage": "1850-2026",
+      "spatial_coverage": "Citywide NYC",
+      "access_method": "Automated ETL into public Cloudflare R2 .pmtiles, .glb, and .spz tilesets (`export_allowed_public_tiles = true`)",
+      "resolution_or_accuracy": "Programmatic SPDX & schema check enforced at tile-build gate",
+      "license_tier": "public_domain_cc0",
+      "bulk_downloadable": true,
+      "bronx_fires_relevance": "critical",
+      "verification_status": "verified_live",
+      "caveats": [
+        "Keep OSM ODbL-1.0 vectors segregated from OHM CC0-1.0 exports (0.12% of OHM features carry explicit license=* tags)"
+      ]
+    },
+    {
+      "id": "ds_lic_amber_tier_policy",
+      "name": "Amber Firewall Tier: DORIS Tax Photos (REC-0040/0041/0048), Mapping Inequality CC-BY-NC & Feist Fact Extraction",
+      "provider": "NYC DORIS, Richmond DSL, Post-1930 Map Fact Extraction",
+      "api_or_url": "https://portal.311.nyc.gov/article/?kanumber=KA-02939",
+      "category": "historical_photos",
+      "temporal_coverage": "1931-1988",
+      "spatial_coverage": "Citywide NYC",
+      "access_method": "Isolated local `tier_amber_municipal_nc/` staging (`export_allowed_public_tiles = false` until written clearance or non-commercial flag)",
+      "resolution_or_accuracy": "Feist (499 U.S. 340) permits extracting pure factual footprints/stories from post-1930 maps while blocking raster redistribution",
+      "license_tier": "municipal_restricted",
+      "bulk_downloadable": false,
+      "bronx_fires_relevance": "critical",
+      "verification_status": "verified_live",
+      "caveats": [
+        "Request written DORIS municipal reuse clarification for UV-baked 1940s/1980s tax-photo textures before enabling public R2 export"
+      ]
+    },
+    {
+      "id": "ds_lic_red_tier_policy",
+      "name": "Red Firewall Tier: Living Photographers, Commercial Map Aggregators & Google 3D Tiles ToS",
+      "provider": "LOC Vergara, Cornell Conzo #8091, Cooper/Chalfant, MCNY, Google Maps, HistoricAerials.com",
+      "api_or_url": "https://www.loc.gov/pictures/item/2014647417/",
+      "category": "oral_history",
+      "temporal_coverage": "1931-2026",
+      "spatial_coverage": "Citywide NYC",
+      "access_method": "Metadata citation & outbound deep-link ONLY; zero local raster caching, zero texture/SH baking, zero ML weight training",
+      "resolution_or_accuracy": "Zero-tolerance CI block in validate_research.py and tile exporter",
+      "license_tier": "copyrighted_reference_only",
+      "bulk_downloadable": false,
+      "bronx_fires_relevance": "critical",
+      "verification_status": "verified_live",
+      "caveats": [
+        "Never infer or label 'arson' on any BBL, address, or owner without an explicit official FDNY/court record citation",
+        "Co-design narrative framing with Bronx community institutions (BDC, MBD, Banana Kelly, Nos Quedamos) following Decade of Fire standards"
+      ]
+    }
+  ]
+}
