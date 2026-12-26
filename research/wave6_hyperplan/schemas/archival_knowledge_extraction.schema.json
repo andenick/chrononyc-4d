@@ -1,0 +1,187 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://chrononyc.org/schemas/wave6/archival_knowledge_extraction.schema.json",
+  "title": "ChronoNYC 4D Wave 6 Deep Archival Records, Old Books & Visual Knowledge Extraction",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "extraction_batch_id",
+    "pilot_slug",
+    "sources",
+    "claims"
+  ],
+  "properties": {
+    "extraction_batch_id": {
+      "type": "string",
+      "minLength": 3
+    },
+    "pilot_slug": {
+      "type": "string",
+      "enum": [
+        "charlotte_st",
+        "eastern_pkwy",
+        "dual_pilot"
+      ]
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "source_id",
+          "source_type",
+          "title",
+          "publication_year",
+          "url",
+          "license_tier",
+          "feist_facts_only",
+          "verification_status"
+        ],
+        "properties": {
+          "source_id": {
+            "type": "string",
+            "pattern": "^src_[a-z0-9_-]+$"
+          },
+          "source_type": {
+            "type": "string",
+            "enum": [
+              "municipal_api",
+              "lpc_report",
+              "real_estate_record",
+              "old_book",
+              "city_directory",
+              "newspaper",
+              "census_policy",
+              "sanborn_atlas",
+              "visual_archive"
+            ]
+          },
+          "title": {
+            "type": "string",
+            "minLength": 3
+          },
+          "publication_year": {
+            "type": "integer",
+            "minimum": 1600,
+            "maximum": 2030
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "license_tier": {
+            "type": "string",
+            "enum": [
+              "public_domain_cc0",
+              "open_gov_terms",
+              "municipal_restricted",
+              "copyrighted_reference_only",
+              "unknown"
+            ]
+          },
+          "feist_facts_only": {
+            "type": "boolean"
+          },
+          "verification_status": {
+            "type": "string",
+            "enum": [
+              "verified_live",
+              "needs_verification",
+              "blocked"
+            ]
+          }
+        }
+      }
+    },
+    "claims": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "claim_id",
+          "source_id",
+          "citation_locator",
+          "edtf_date",
+          "claim_domain",
+          "extracted_facts",
+          "epistemic_tier",
+          "defamation_checked",
+          "license_tier",
+          "export_allowed_public_tiles"
+        ],
+        "properties": {
+          "claim_id": {
+            "type": "string",
+            "pattern": "^clm_[a-z0-9_-]+$"
+          },
+          "source_id": {
+            "type": "string",
+            "pattern": "^src_[a-z0-9_-]+$"
+          },
+          "target_building_uid": {
+            "type": "string",
+            "pattern": "^bldg_[a-z0-9_-]+$"
+          },
+          "target_bbl": {
+            "type": "string",
+            "pattern": "^[1-5][0-9]{9}$"
+          },
+          "target_block": {
+            "type": "string",
+            "pattern": "^[0-9]{1,5}$"
+          },
+          "citation_locator": {
+            "type": "string",
+            "minLength": 2
+          },
+          "edtf_date": {
+            "type": "string",
+            "minLength": 4
+          },
+          "claim_domain": {
+            "type": "string",
+            "enum": [
+              "geometry_stories",
+              "material_color",
+              "facade_detail",
+              "storefront_signage",
+              "landscape_streetscape",
+              "fire_policy_event",
+              "ownership_lineage",
+              "weather_season"
+            ]
+          },
+          "extracted_facts": {
+            "type": "object",
+            "minProperties": 1
+          },
+          "epistemic_tier": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 4
+          },
+          "defamation_checked": {
+            "type": "boolean"
+          },
+          "license_tier": {
+            "type": "string",
+            "enum": [
+              "public_domain_cc0",
+              "open_gov_terms",
+              "municipal_restricted",
+              "copyrighted_reference_only",
+              "unknown"
+            ]
+          },
+          "export_allowed_public_tiles": {
+            "type": "boolean"
+          }
+        }
+      }
+    }
+  }
+}

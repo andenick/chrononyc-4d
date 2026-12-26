@@ -1,0 +1,102 @@
+{
+  "package_id": "PACKAGE_20261226_CHRONONYC_4D_WAVE6_GEMINI_REVIEW",
+  "schema_version": "1.0.0",
+  "sender": "antigravity_chrononyc_4d",
+  "recipient": "gemini_lead_review_architect",
+  "created_at": "2026-12-26T18:46:55Z",
+  "project_slug": "ChronoNYC_4D",
+  "public_repository": {
+    "url": "https://github.com/andenick/chrononyc-4d",
+    "branch": "main",
+    "baseline_commit": "fc04c02",
+    "raw_base_url": "https://raw.githubusercontent.com/andenick/chrononyc-4d/main/"
+  },
+  "baseline_verification_summary": {
+    "wave1_5_research_checks": "22/22 PASS (scripts/validate_research.py --strict --status)",
+    "sprint1_4_pytest": "13/13 PASS (0.87s)",
+    "geoid18_undulations_m": {
+      "charlotte_st_bronx": -31.409,
+      "eastern_pkwy_brooklyn": -31.856
+    },
+    "postgis_records": {
+      "live_buildings_upserted": 681,
+      "curated_states_upserted": 6,
+      "lineage_edges_inserted": 3
+    },
+    "dual_slice_tilesets": {
+      "pilot_zone_a_charlotte_st_glb": 183,
+      "pilot_zone_b_eastern_pkwy_glb": 91,
+      "r2_dist_size": "2.3 MB"
+    },
+    "orthophotos_active_source": "NYC OTI ArcGIS Online keyless org yG5s3afENB5iO9fj (1924, 1951, 1996, 2024; 9/9 tiles each)",
+    "loc_sanborn_api_status": "degraded_timeout_or_error (18s timeout then HTTP 520)"
+  },
+  "package_links_and_sha256": {
+    "research/wave6_hyperplan/GEMINI_WAVE6_10_HYPERPLAN_REVIEW_PACKAGE.md": {
+      "sha256": "4e511ea3164d023428415a9d3fb7b5a7f23ed4c792076f6bb47df64fb4a8f09e",
+      "blob_url": "https://github.com/andenick/chrononyc-4d/blob/main/research/wave6_hyperplan/GEMINI_WAVE6_10_HYPERPLAN_REVIEW_PACKAGE.md",
+      "raw_url": "https://raw.githubusercontent.com/andenick/chrononyc-4d/main/research/wave6_hyperplan/GEMINI_WAVE6_10_HYPERPLAN_REVIEW_PACKAGE.md"
+    },
+    "research/wave6_hyperplan/schemas/map_era_layer_manifest.schema.json": {
+      "sha256": "1d587563477d2a921123f984bba6378ce316ff6e3fa6ab4d05e0e0086b954086",
+      "blob_url": "https://github.com/andenick/chrononyc-4d/blob/main/research/wave6_hyperplan/schemas/map_era_layer_manifest.schema.json",
+      "raw_url": "https://raw.githubusercontent.com/andenick/chrononyc-4d/main/research/wave6_hyperplan/schemas/map_era_layer_manifest.schema.json"
+    },
+    "research/wave6_hyperplan/schemas/building_architectural_detail.schema.json": {
+      "sha256": "48b835817ff7d85420b7832033efed84e1130de3c4efe85784967973ea59c9c9",
+      "blob_url": "https://github.com/andenick/chrononyc-4d/blob/main/research/wave6_hyperplan/schemas/building_architectural_detail.schema.json",
+      "raw_url": "https://raw.githubusercontent.com/andenick/chrononyc-4d/main/research/wave6_hyperplan/schemas/building_architectural_detail.schema.json"
+    },
+    "research/wave6_hyperplan/schemas/archival_knowledge_extraction.schema.json": {
+      "sha256": "3fd0fc5a3d2072c50780d7856deb8c543251f2898c7c530cd57297332b41eeec",
+      "blob_url": "https://github.com/andenick/chrononyc-4d/blob/main/research/wave6_hyperplan/schemas/archival_knowledge_extraction.schema.json",
+      "raw_url": "https://raw.githubusercontent.com/andenick/chrononyc-4d/main/research/wave6_hyperplan/schemas/archival_knowledge_extraction.schema.json"
+    },
+    "research/wave6_hyperplan/schemas/seasonal_phenology_weather.schema.json": {
+      "sha256": "4743f0eba7729d2410815b322b968056fe40435ce7c0c1198d3ba3a019fca5ee",
+      "blob_url": "https://github.com/andenick/chrononyc-4d/blob/main/research/wave6_hyperplan/schemas/seasonal_phenology_weather.schema.json",
+      "raw_url": "https://raw.githubusercontent.com/andenick/chrononyc-4d/main/research/wave6_hyperplan/schemas/seasonal_phenology_weather.schema.json"
+    },
+    "research/wave6_hyperplan/schemas/gemini_hyperplan_review_response.schema.json": {
+      "sha256": "fed6ce3dec0cd09d5590cb74dc9742071a48d0da627aad3b2bcf00f08eaf539a",
+      "blob_url": "https://github.com/andenick/chrononyc-4d/blob/main/research/wave6_hyperplan/schemas/gemini_hyperplan_review_response.schema.json",
+      "raw_url": "https://raw.githubusercontent.com/andenick/chrononyc-4d/main/research/wave6_hyperplan/schemas/gemini_hyperplan_review_response.schema.json"
+    },
+    "scripts/validate_wave6_schemas.py": {
+      "sha256": "d1d35b4f1b160cac6c5cbf2bada698f88d38798556692b92b63be37c5049ed52",
+      "blob_url": "https://github.com/andenick/chrononyc-4d/blob/main/scripts/validate_wave6_schemas.py",
+      "raw_url": "https://raw.githubusercontent.com/andenick/chrononyc-4d/main/scripts/validate_wave6_schemas.py"
+    }
+  },
+  "scope_under_review": {
+    "workstreams": ["WS11", "WS12", "WS13", "WS14", "WS15", "WS16", "WS17", "WS18"],
+    "hypotheses": ["H9", "H10", "H11", "H12", "H13", "H14", "H15", "H16"],
+    "proposed_adrs": ["ADR-011", "ADR-012", "ADR-013", "ADR-014", "ADR-015", "ADR-016", "ADR-017", "ADR-018", "ADR-019", "ADR-020"],
+    "red_team_questions": ["RT-01", "RT-02", "RT-03", "RT-04", "RT-05", "RT-06", "RT-07", "RT-08", "RT-09", "RT-10", "RT-11", "RT-12"],
+    "proposed_sprints": [5, 6, 7, 8, 9, 10]
+  },
+  "expected_gemini_return_artifacts": [
+    "WS11_map_terrain_report.md",
+    "WS11_map_layers_charlotte_st.json",
+    "WS11_map_layers_eastern_pkwy.json",
+    "WS12_colorization_pbr_report.md",
+    "WS12_material_swatches.json",
+    "WS13_architectural_grammars_report.md",
+    "WS13_buildings_charlotte_st.json",
+    "WS13_buildings_eastern_pkwy.json",
+    "WS14_progressive_pipeline_report.md",
+    "WS15_archival_books_report.md",
+    "WS15_extractions_charlotte_st.json",
+    "WS15_extractions_eastern_pkwy.json",
+    "WS16_iiif_mirrors_legal_report.md",
+    "WS17_seasonal_weather_report.md",
+    "WS17_seasonal_phenology.json",
+    "WS18_review_synthesis.md",
+    "WS18_gemini_review_response.json"
+  ],
+  "validation_commands": [
+    "python3 scripts/validate_research.py --strict --status",
+    "python3 scripts/validate_wave6_schemas.py --strict --check-findings <dir>"
+  ],
+  "delivery_policy": "Public GitHub + local artifact only (no Google Drive uploads or Cloudflare deploy unless explicitly requested)"
+}

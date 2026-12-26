@@ -1,0 +1,421 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://chrononyc.org/schemas/wave6/building_architectural_detail.schema.json",
+  "title": "ChronoNYC 4D Wave 6 LoD2/LoD3 Parametric Architectural Detail & Temporal Evolution",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "building_uid",
+    "pilot_slug",
+    "typology",
+    "states"
+  ],
+  "properties": {
+    "building_uid": {
+      "type": "string",
+      "pattern": "^bldg_[a-z0-9_-]+$"
+    },
+    "pilot_slug": {
+      "type": "string",
+      "enum": [
+        "charlotte_st",
+        "eastern_pkwy"
+      ]
+    },
+    "bbl": {
+      "type": "string",
+      "pattern": "^[1-5][0-9]{9}$"
+    },
+    "bin": {
+      "type": "string",
+      "pattern": "^[1-5][0-9]{6}$"
+    },
+    "typology": {
+      "type": "string",
+      "enum": [
+        "old_law_tenement",
+        "new_law_tenement",
+        "brownstone_rowhouse",
+        "elevator_apartment",
+        "civic_landmark",
+        "ranch_infill",
+        "infrastructure",
+        "ruin_shell"
+      ]
+    },
+    "states": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "state_id",
+          "edtf_start",
+          "edtf_end",
+          "condition_state",
+          "fenestration",
+          "facade_elements",
+          "materials",
+          "weathering",
+          "per_surface_epistemic_tiers",
+          "license_tier",
+          "export_allowed_public_tiles"
+        ],
+        "properties": {
+          "state_id": {
+            "type": "string",
+            "minLength": 3
+          },
+          "edtf_start": {
+            "type": "string",
+            "minLength": 4
+          },
+          "edtf_end": {
+            "type": "string",
+            "minLength": 4
+          },
+          "condition_state": {
+            "type": "string",
+            "enum": [
+              "intact",
+              "damaged",
+              "burning",
+              "ruin",
+              "demolished",
+              "vacant_lot",
+              "rebuilt"
+            ]
+          },
+          "lod_target": {
+            "type": "string",
+            "enum": [
+              "lod2_procedural",
+              "lod2_5_grammar",
+              "lod3_hero"
+            ]
+          },
+          "fenestration": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "front_bays_horizontal",
+              "window_rows_vertical",
+              "sash_type",
+              "recess_depth_m",
+              "lintel_style",
+              "sill_style",
+              "shutter_style",
+              "interior_mapping_preset"
+            ],
+            "properties": {
+              "front_bays_horizontal": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 60
+              },
+              "side_bays_horizontal": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 60
+              },
+              "window_rows_vertical": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 80
+              },
+              "sash_type": {
+                "type": "string",
+                "enum": [
+                  "double_hung_1_over_1",
+                  "double_hung_2_over_2",
+                  "double_hung_6_over_6",
+                  "casement_steel",
+                  "arched_transom",
+                  "storefront_plate",
+                  "punched_void_ruin",
+                  "none"
+                ]
+              },
+              "recess_depth_m": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1.0
+              },
+              "lintel_style": {
+                "type": "string",
+                "enum": [
+                  "flat_brownstone",
+                  "pedimented_sheet_metal",
+                  "keystoned_limestone",
+                  "segmental_brick_arch",
+                  "terracotta_hood",
+                  "concrete_flush",
+                  "none"
+                ]
+              },
+              "sill_style": {
+                "type": "string",
+                "enum": [
+                  "projecting_stone",
+                  "cast_iron",
+                  "brick_rowlock",
+                  "concrete_flush",
+                  "none"
+                ]
+              },
+              "shutter_style": {
+                "type": "string",
+                "enum": [
+                  "none",
+                  "louvered_wood",
+                  "rolled_steel_grate",
+                  "plywood_boardup",
+                  "tin_sealed"
+                ]
+              },
+              "interior_mapping_preset": {
+                "type": "string",
+                "enum": [
+                  "tenement_warm_parlor",
+                  "tenement_dim_utility",
+                  "brownstone_library_loft",
+                  "civic_double_height",
+                  "retail_storefront",
+                  "gutted_black_cavity",
+                  "none"
+                ]
+              }
+            }
+          },
+          "facade_elements": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "cornice",
+              "parapet",
+              "fire_escape",
+              "stoop",
+              "storefront",
+              "awning",
+              "roof_superstructures",
+              "party_wall_scars"
+            ],
+            "properties": {
+              "cornice": {
+                "type": "string",
+                "enum": [
+                  "none",
+                  "pressed_tin_bracketed",
+                  "terracotta_dentil",
+                  "limestone_classical",
+                  "brick_corbel",
+                  "modern_coping"
+                ]
+              },
+              "parapet": {
+                "type": "string",
+                "enum": [
+                  "none",
+                  "flat_masonry",
+                  "stepped_gable",
+                  "balustrade",
+                  "collapsed_jagged"
+                ]
+              },
+              "fire_escape": {
+                "type": "boolean"
+              },
+              "stoop": {
+                "type": "string",
+                "enum": [
+                  "none",
+                  "high_brownstone_stoop",
+                  "box_stoop_limestone",
+                  "granite_steps_civic",
+                  "flush_grade_entry"
+                ]
+              },
+              "storefront": {
+                "type": "boolean"
+              },
+              "awning": {
+                "type": "string",
+                "enum": [
+                  "none",
+                  "canvas_striped_retractable",
+                  "canvas_solid",
+                  "metal_marquee"
+                ]
+              },
+              "roof_superstructures": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "enum": [
+                    "bulkhead",
+                    "cedar_water_tower",
+                    "brick_chimney",
+                    "skylight",
+                    "vent_pipe",
+                    "tv_antenna",
+                    "copper_dome",
+                    "hvac_modern"
+                  ]
+                }
+              },
+              "party_wall_scars": {
+                "type": "boolean"
+              }
+            }
+          },
+          "materials": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "surface_zone",
+                "material_name",
+                "base_color_hex",
+                "roughness",
+                "metallic",
+                "normal_preset",
+                "archival_anchor_ref",
+                "color_epistemic_tier"
+              ],
+              "properties": {
+                "surface_zone": {
+                  "type": "string",
+                  "enum": [
+                    "primary_facade",
+                    "side_rear_wall",
+                    "base_rustication",
+                    "cornice_trim",
+                    "roof",
+                    "window_frame",
+                    "door_stoop",
+                    "party_wall_scar"
+                  ]
+                },
+                "material_name": {
+                  "type": "string",
+                  "minLength": 2
+                },
+                "base_color_hex": {
+                  "type": "string",
+                  "pattern": "^#[0-9A-Fa-f]{6}$"
+                },
+                "roughness": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "metallic": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "normal_preset": {
+                  "type": "string",
+                  "minLength": 2
+                },
+                "archival_anchor_ref": {
+                  "type": "string",
+                  "minLength": 2
+                },
+                "color_epistemic_tier": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 4
+                }
+              }
+            }
+          },
+          "weathering": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "soot_intensity",
+              "boardup_ratio",
+              "patina_age_years"
+            ],
+            "properties": {
+              "soot_intensity": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "boardup_ratio": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "patina_age_years": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 300
+              },
+              "char_stain_height_m": {
+                "type": "number",
+                "minimum": 0
+              }
+            }
+          },
+          "per_surface_epistemic_tiers": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "street_facade",
+              "side_rear",
+              "roof",
+              "ornament",
+              "color"
+            ],
+            "properties": {
+              "street_facade": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 4
+              },
+              "side_rear": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 4
+              },
+              "roof": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 4
+              },
+              "ornament": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 4
+              },
+              "color": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 4
+              }
+            }
+          },
+          "license_tier": {
+            "type": "string",
+            "enum": [
+              "public_domain_cc0",
+              "open_gov_terms",
+              "municipal_restricted",
+              "copyrighted_reference_only",
+              "unknown"
+            ]
+          },
+          "export_allowed_public_tiles": {
+            "type": "boolean"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://chrononyc.org/schemas/wave6/gemini_hyperplan_review_response.schema.json",
+  "title": "ChronoNYC 4D Wave 6-10 Gemini Adversarial Review Response",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "review_id",
+    "reviewed_package_sha256",
+    "repo_commit_reviewed",
+    "executive_verdict",
+    "hypothesis_verdicts",
+    "adr_reviews",
+    "red_team_answers",
+    "license_and_legal_findings",
+    "performance_vram_audit",
+    "approved_sprint_roadmap"
+  ],
+  "properties": {
+    "review_id": {
+      "type": "string",
+      "minLength": 5
+    },
+    "reviewed_package_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "repo_commit_reviewed": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{7,40}$"
+    },
+    "executive_verdict": {
+      "type": "string",
+      "enum": [
+        "approve",
+        "approve_with_revisions",
+        "replan_required"
+      ]
+    },
+    "hypothesis_verdicts": {
+      "type": "array",
+      "minItems": 8,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "hypothesis_id",
+          "status",
+          "rationale",
+          "evidence_urls"
+        ],
+        "properties": {
+          "hypothesis_id": {
+            "type": "string",
+            "pattern": "^H(9|1[0-6])$"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "VALIDATED",
+              "REFINED",
+              "REFUTED",
+              "INCONCLUSIVE"
+            ]
+          },
+          "rationale": {
+            "type": "string",
+            "minLength": 10
+          },
+          "evidence_urls": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "format": "uri"
+            }
+          }
+        }
+      }
+    },
+    "adr_reviews": {
+      "type": "array",
+      "minItems": 10,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "adr_id",
+          "decision",
+          "weighted_score_check",
+          "rationale"
+        ],
+        "properties": {
+          "adr_id": {
+            "type": "string",
+            "pattern": "^ADR-0(1[1-9]|20)$"
+          },
+          "decision": {
+            "type": "string",
+            "enum": [
+              "accept",
+              "amend",
+              "reject",
+              "defer"
+            ]
+          },
+          "weighted_score_check": {
+            "type": "number",
+            "minimum": 1,
+            "maximum": 5
+          },
+          "amendment_summary": {
+            "type": "string"
+          },
+          "rationale": {
+            "type": "string",
+            "minLength": 10
+          }
+        }
+      }
+    },
+    "red_team_answers": {
+      "type": "array",
+      "minItems": 12,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "question_id",
+          "finding",
+          "mitigation",
+          "verification_status"
+        ],
+        "properties": {
+          "question_id": {
+            "type": "string",
+            "pattern": "^RT-(0[1-9]|1[0-2])$"
+          },
+          "finding": {
+            "type": "string",
+            "minLength": 10
+          },
+          "mitigation": {
+            "type": "string",
+            "minLength": 10
+          },
+          "verification_status": {
+            "type": "string",
+            "enum": [
+              "verified_live",
+              "needs_verification",
+              "blocked"
+            ]
+          }
+        }
+      }
+    },
+    "license_and_legal_findings": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "item_name",
+          "license_tier",
+          "export_allowed_public_tiles",
+          "risk_summary",
+          "evidence_url"
+        ],
+        "properties": {
+          "item_name": {
+            "type": "string"
+          },
+          "license_tier": {
+            "type": "string",
+            "enum": [
+              "public_domain_cc0",
+              "open_gov_terms",
+              "municipal_restricted",
+              "copyrighted_reference_only",
+              "unknown"
+            ]
+          },
+          "export_allowed_public_tiles": {
+            "type": "boolean"
+          },
+          "risk_summary": {
+            "type": "string"
+          },
+          "evidence_url": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      }
+    },
+    "performance_vram_audit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "desktop_target_fps",
+        "mobile_target_fps",
+        "peak_vram_mb_estimate",
+        "max_draw_calls_estimate",
+        "cloudflare_pages_under_25mib",
+        "bottlenecks"
+      ],
+      "properties": {
+        "desktop_target_fps": {
+          "type": "number",
+          "minimum": 1
+        },
+        "mobile_target_fps": {
+          "type": "number",
+          "minimum": 1
+        },
+        "peak_vram_mb_estimate": {
+          "type": "number",
+          "minimum": 0
+        },
+        "max_draw_calls_estimate": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "cloudflare_pages_under_25mib": {
+          "type": "boolean"
+        },
+        "bottlenecks": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "approved_sprint_roadmap": {
+      "type": "array",
+      "minItems": 6,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "sprint_number",
+          "title",
+          "compute_plane",
+          "stage_gate",
+          "deliverables"
+        ],
+        "properties": {
+          "sprint_number": {
+            "type": "integer",
+            "minimum": 5,
+            "maximum": 10
+          },
+          "title": {
+            "type": "string"
+          },
+          "compute_plane": {
+            "type": "string",
+            "enum": [
+              "cloud_vm_cpu",
+              "hamtaro_rtx5090",
+              "hybrid"
+            ]
+          },
+          "stage_gate": {
+            "type": "string"
+          },
+          "deliverables": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

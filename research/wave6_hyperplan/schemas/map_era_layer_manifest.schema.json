@@ -1,0 +1,295 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://chrononyc.org/schemas/wave6/map_era_layer_manifest.schema.json",
+  "title": "ChronoNYC 4D Wave 6 Multi-Era Dynamic Map & 3D Terrain Layer Manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "manifest_id",
+    "pilot_slug",
+    "terrain_dem",
+    "terrain_deltas",
+    "map_layers"
+  ],
+  "properties": {
+    "manifest_id": {
+      "type": "string",
+      "minLength": 3
+    },
+    "pilot_slug": {
+      "type": "string",
+      "enum": [
+        "charlotte_st",
+        "eastern_pkwy"
+      ]
+    },
+    "terrain_dem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_crs",
+        "target_crs",
+        "geoid_grid",
+        "resolution_m",
+        "license_tier",
+        "export_allowed_public_tiles",
+        "source_url",
+        "verification_status"
+      ],
+      "properties": {
+        "source_crs": {
+          "type": "string",
+          "const": "EPSG:2263+6360"
+        },
+        "target_crs": {
+          "type": "string",
+          "const": "EPSG:4978"
+        },
+        "geoid_grid": {
+          "type": "string",
+          "const": "us_noaa_g2018u0.tif"
+        },
+        "resolution_m": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "vertical_accuracy_m": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "dataset_id": {
+          "type": "string"
+        },
+        "license_tier": {
+          "type": "string",
+          "enum": [
+            "public_domain_cc0",
+            "open_gov_terms",
+            "municipal_restricted",
+            "copyrighted_reference_only",
+            "unknown"
+          ]
+        },
+        "export_allowed_public_tiles": {
+          "type": "boolean"
+        },
+        "source_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "verification_status": {
+          "type": "string",
+          "enum": [
+            "verified_live",
+            "needs_verification",
+            "blocked"
+          ]
+        }
+      }
+    },
+    "terrain_deltas": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "delta_id",
+          "delta_kind",
+          "edtf_start",
+          "edtf_end",
+          "max_elevation_change_m",
+          "epistemic_tier",
+          "license_tier",
+          "export_allowed_public_tiles",
+          "evidence_ref"
+        ],
+        "properties": {
+          "delta_id": {
+            "type": "string",
+            "pattern": "^td_[a-z0-9_-]+$"
+          },
+          "delta_kind": {
+            "type": "string",
+            "enum": [
+              "reservoir_basin",
+              "embankment_fill",
+              "subway_cut",
+              "rubble_mound",
+              "park_grading",
+              "lot_clearance"
+            ]
+          },
+          "label": {
+            "type": "string"
+          },
+          "edtf_start": {
+            "type": "string",
+            "minLength": 4
+          },
+          "edtf_end": {
+            "type": "string",
+            "minLength": 4
+          },
+          "max_elevation_change_m": {
+            "type": "number"
+          },
+          "footprint_geojson": {
+            "type": "object",
+            "required": [
+              "type",
+              "coordinates"
+            ],
+            "properties": {
+              "type": {
+                "type": "string",
+                "enum": [
+                  "Polygon",
+                  "MultiPolygon"
+                ]
+              },
+              "coordinates": {
+                "type": "array"
+              }
+            }
+          },
+          "epistemic_tier": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 4
+          },
+          "license_tier": {
+            "type": "string",
+            "enum": [
+              "public_domain_cc0",
+              "open_gov_terms",
+              "municipal_restricted",
+              "copyrighted_reference_only",
+              "unknown"
+            ]
+          },
+          "export_allowed_public_tiles": {
+            "type": "boolean"
+          },
+          "evidence_ref": {
+            "type": "string",
+            "minLength": 3
+          }
+        }
+      }
+    },
+    "map_layers": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "layer_id",
+          "layer_kind",
+          "edtf_start",
+          "edtf_end",
+          "zoom_range",
+          "tile_format",
+          "color_mode",
+          "color_epistemic_tier",
+          "license_tier",
+          "export_allowed_public_tiles",
+          "source_url",
+          "verification_status"
+        ],
+        "properties": {
+          "layer_id": {
+            "type": "string",
+            "pattern": "^map_[a-z0-9_-]+$"
+          },
+          "label": {
+            "type": "string"
+          },
+          "layer_kind": {
+            "type": "string",
+            "enum": [
+              "aerial_ortho_pyramid",
+              "historical_atlas_iiif",
+              "procedural_vector_streetscape",
+              "policy_overlay"
+            ]
+          },
+          "edtf_start": {
+            "type": "string",
+            "minLength": 4
+          },
+          "edtf_end": {
+            "type": "string",
+            "minLength": 4
+          },
+          "zoom_range": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": {
+              "type": "integer",
+              "minimum": 10,
+              "maximum": 22
+            }
+          },
+          "tile_format": {
+            "type": "string",
+            "enum": [
+              "ktx2_etc1s",
+              "webp",
+              "pmtiles",
+              "iiif_allmaps",
+              "procedural_splatmap"
+            ]
+          },
+          "color_mode": {
+            "type": "string",
+            "enum": [
+              "native_color",
+              "native_bw",
+              "material_guided_colorized",
+              "cartographic"
+            ]
+          },
+          "color_epistemic_tier": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 4
+          },
+          "colorization_model_ref": {
+            "type": "string"
+          },
+          "estimated_size_mb": {
+            "type": "number",
+            "minimum": 0
+          },
+          "license_tier": {
+            "type": "string",
+            "enum": [
+              "public_domain_cc0",
+              "open_gov_terms",
+              "municipal_restricted",
+              "copyrighted_reference_only",
+              "unknown"
+            ]
+          },
+          "export_allowed_public_tiles": {
+            "type": "boolean"
+          },
+          "source_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "verification_status": {
+            "type": "string",
+            "enum": [
+              "verified_live",
+              "needs_verification",
+              "blocked"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
