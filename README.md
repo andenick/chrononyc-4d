@@ -1,53 +1,96 @@
 # ChronoNYC 4D
 
-Open-source, provenance-tracked **4D historical reconstruction engine for New York City**, verified from Waves 1–5 research through Sprints 1–4 CPU/PostGIS/3D Tiles/Web Viewer execution.
+Open-source, provenance-tracked **4D historical reconstruction engine for New York City**, verified from **Waves 1–10** research through **Sprints 1–10** and **Reconstruction Policy v2.0** (`sql/001–003`, multi-material LoD2.5/3 KTX2 PBR, hard zero-window monument protection, seasonal NOAA weather/phenology, OGC 3D Tiles 1.1, Vite + Three.js viewer).
+
+> [!IMPORTANT]
+> **Continuing as Astra or Contributor?** Start here:
+> - [docs/ASTRA_AGENT_CONTINUATION_HANDOFF.md](docs/ASTRA_AGENT_CONTINUATION_HANDOFF.md) — Turnkey state snapshot, bootstrap, live PostGIS schema, `P0–P3` backlog & starter prompt
+> - [docs/ENGINEERING_LEARNINGS_AND_POSTMORTEMS.md](docs/ENGINEERING_LEARNINGS_AND_POSTMORTEMS.md) — 19 verified technical learnings, bugs, root causes & fixes
+> - [docs/policy/SYSTEMATIC_RECONSTRUCTION_POLICY.md](docs/policy/SYSTEMATIC_RECONSTRUCTION_POLICY.md) — Deterministic 7-stage, 17-class Reconstruction Policy v2.0 contract
+> - [docs/handoff/HANDOFF_20261226_CHRONONYC_4D_ASTRA_CONTINUATION.json](docs/handoff/HANDOFF_20261226_CHRONONYC_4D_ASTRA_CONTINUATION.json) — Machine-readable continuation envelope
+> - [docs/HAMTARO_GPU_HANDOFF.md](docs/HAMTARO_GPU_HANDOFF.md) — Local RTX 5090 (`sm_120`) GPU & cold-vault continuation
+>
+> Public Cloudflare Pages / R2 deployment is **HELD** pending human review and South Bronx community archive outreach ([SOUTH_BRONX_COMMUNITY_ARCHIVE_REVIEW_PACKET.md](docs/ethics/SOUTH_BRONX_COMMUNITY_ARCHIVE_REVIEW_PACKET.md)).
+
+## Visual Baseline (Policy v2.0)
+
+![Pilot Zone B — Brooklyn Grand Army Plaza (2026 Cultural Spine, Policy v2.0, 205/250 draw calls, 0 console errors)](docs/assets/pilot_b_grand_army_plaza_policy_v2.png)
+
+![Pilot Zone A — South Bronx: Charlotte St & Crotona Park East (1977-10-05 Carter preset, 0 console errors)](docs/assets/pilot_a_south_bronx_1977_policy_v2.png)
 
 ## Dual Pilot Vertical Slices
 
-1. **Pilot Zone A — South Bronx: Charlotte Street & Crotona Park East (1924–2026)**
-   - Bronx Tax Blocks `2965–2978` (showcase: `2966`, `2967`, `2977`)
-   - Live Socrata `BUILDING` (`5zhs-2jue`) + `MapPLUTO` (`64uk-42ks`) footprints joined in DuckDB 2.0 & PostGIS (`3DCityDB v5.2.0`), plus curated multi-era transitions (`1940` tenement → `1977` hollow masonry shell per NARA `NAID 176392` → `1985` Charlotte Gardens raised ranch per `HUD-3954`).
-2. **Pilot Zone B — Brooklyn: Grand Army Plaza / Mount Prospect Ridge / 35 Eastern Parkway (1856–2026)**
-   - Brooklyn Tax Blocks `1171`, `1172`, `1179`, `1183`, `1184` (showcase: `1172`, `1183`)
-   - Live Socrata footprints + curated Mount Prospect Reservoir (`1856–1935`), Soldiers' & Sailors' Memorial Arch (`1892–2026`), and Brooklyn Public Library Central Library (`1941–2026`).
+1. **Pilot Zone A — South Bronx: Charlotte Street & Crotona Park East (`1924–2026`)**
+   - Bronx Tax Blocks `2965–2978` (showcase: `2966`, `2967`, `2977`) + Block `2939` Lot `45` (`BBL 2029390045` / `BIN 2009865`, P.S. 61 Francisco Oller, 1921, 5 fl Collegiate Gothic H-plan).
+   - `597` PostGIS dossiers, `183` compiled `.glb` tiles (`2,227.1 KB`), multi-era transitions (`1940` tenements → `1977` zero-window hollow masonry ruin shells per NARA `NAID 176392` → `1985` Charlotte Gardens raised ranches per `HUD-3954`).
+2. **Pilot Zone B — Brooklyn: Grand Army Plaza / Mount Prospect Ridge / `1–135` Eastern Parkway (`1856–2026`)**
+   - Brooklyn Tax Blocks `1171`, `1172`, `1179`, `1183`, `1184` (`BBL 3011710001` `1 Grand Army Plaza`, `BBL 3011720001` `35 Eastern Pkwy` 1961 6 fl, `BBL 3011790047` `135 Eastern Pkwy` Turner Towers 1927 15 fl, `BBL 3011830002` Central Library `BIN 3029665`) + non-tax-lot Grand Army Plaza monuments (`BIN 3347227` Soldiers' & Sailors' Arch `0.03 m` offset / `0.000` window alpha, Bailey Fountain, McKim Columns & 2 Domed Pavilions, Mt. Prospect Reservoir `1856–1940`).
+   - `92` PostGIS dossiers (`36` LPC-linked, `4` zero-window protected), `76` compiled `.glb` tiles (`3,859.2 KB`), distant Prospect Park Zoo sheds (`lat < 40.6705`) filtered out.
+
+## Verified Status & Metrics
+
+| Gate / Metric | Status |
+| :--- | :--- |
+| Wave 1–5 Research (`validate_research.py --strict`) | **`22/22` PASS** |
+| Wave 6 Hyperplan Schemas (`validate_wave6_schemas.py --strict`) | **`5/5` schemas + `11/11` findings PASS** |
+| Reconstruction Policy v2.0 (`validate_reconstruction_policy.py --strict`) | **`259/259` `.glb` tiles, `5/5` zero-window protected, `0` violations** |
+| Test Suite (`pytest -v tests/`) | **`31/31` PASS** (`3.86 s`) |
+| PBR KTX2 Library & `r2_dist` Budgets | `16` `1024²` PBR sets (`8.00 MB`) · **`13.48 MB` active** (≤ `25 MB`) · **`17.67 MB` total** (≤ `45 MB`) |
+| Headless Browser QA (Vite `1.74 s`, `0` console/WebGL errors) | Bronx `1986`: **`173/250` calls** (`63.9k` tris) · Brooklyn `2026`: **`205/250` calls** (`91.0k` tris) |
+| Shared WebGL Program / Sampler Budget | `1` program (`chrononyc_pbr_v3_F7_M1`) · **`8/16` fragment samplers** |
 
 ## Quick Start (Local CPU / Docker)
 
 ```bash
-# 1. Python environment & verification gates
+# 1. Python environment & host tools (requires KTX-Software v4.4.2 + NOAA GEOID18 grid for full rebuilds)
 python3 -m venv .venv && source .venv/bin/activate
 pip install pytest jsonschema numpy opencv-python-headless scipy duckdb pyproj shapely "psycopg[binary]" requests pillow
-python3 scripts/validate_research.py --strict --status   # 22/22 PASS
-PYTHONPATH=src pytest -v tests/                          # 13/13 PASS
+export PATH="${HOME}/.local/ktx/bin:${PATH}"
 
-# 2. Boot 3DCityDB v5.2.0 + PostGIS (port 5439) & apply lineage/EDTF schema
+# 2. Boot 3DCityDB v5.2.0 + PostGIS (port 5439) & apply migrations 001 -> 002 -> 003
 docker compose -f infra/02_docker_compose_3dcitydb_postgis.yml up -d
-PGPASSWORD=change_me_local_only psql -h 127.0.0.1 -p 5439 -U chrononyc -d chrononyc_4d -v ON_ERROR_STOP=1 -f sql/001_chrononyc_4d_lineage_edtf.sql
+for f in \
+  sql/001_chrononyc_4d_lineage_edtf.sql \
+  sql/002_chrononyc_4d_hyperdetail_seasonal.sql \
+  sql/003_chrononyc_4d_reconstruction_dossier.sql; do
+  PGPASSWORD=change_me_local_only psql -h 127.0.0.1 -p 5439 -U chrononyc -d chrononyc_4d -v ON_ERROR_STOP=1 -f "$f"
+done
 
-# 3. Live Green-tier dual-slice ingestion (Socrata, NYC OTI ArcGIS Online orthos 1924/1951/1996/2024, LOC PD Sanborns)
+# 3. Verify all 4 gates
+python3 scripts/validate_research.py --strict --status                                              # 22/22 PASS
+python3 scripts/validate_wave6_schemas.py --strict --check-findings research/wave6_hyperplan/findings # 5/5 + 11/11 PASS
+PYTHONPATH=src python3 scripts/validate_reconstruction_policy.py --strict                           # 259/259 PASS
+PYTHONPATH=src pytest -v tests/                                                                     # 31/31 PASS
+
+# 4. (Optional) Full pipeline rebuild DAG
 PYTHONPATH=src python3 scripts/run_dual_slice_ingestion.py
-
-# 4. Compile OGC 3D Tiles 1.1 packages & mirror assets into viewer/public/
+PYTHONPATH=src python3 scripts/run_sprint5_ingestion.py
+PYTHONPATH=src python3 scripts/run_dossier_enrichment.py
+PYTHONPATH=src python3 scripts/build_clipped_lidar_terrain.py
+PYTHONPATH=src python3 scripts/build_map_pyramids.py
+PYTHONPATH=src python3 scripts/build_pbr_ktx2_materials.py
 PYTHONPATH=src python3 scripts/build_dual_slice_tilesets.py
 
-# 5. Run production Vite + Three.js (3DTilesRendererJS 0.5.5 + Spark.js 2.x + MapLibre) viewer
+# 5. Build & preview Vite + Three.js viewer
 cd viewer && npm install && npm run build && npm run preview -- --host 127.0.0.1 --port 4173
 ```
 
-## Key Technical & Licensing Invariants (`ADR-001`..`ADR-010`)
+## Key Architectural & Licensing Invariants (`ADR-001`..`ADR-020`)
 
-- **3D Vertical Geodesy (`EPSG:2263+6360` → `EPSG:4978`)**: Always install NOAA `us_noaa_g2018u0.tif` (`GEOID18`) in PROJ (`-31.409 m` undulation verified at Charlotte St, `-31.856 m` at 35 Eastern Pkwy).
-- **Strict Green/Amber/Red Firewall (`src/chrononyc/license_firewall.py`)**: Blocks NC/PRL weights (`SuperPoint`, `PerspectiveFields`, `EfficientLoFTR`, `DUSt3R`/`MASt3R`, `VGGT`, INRIA `gaussian-splatting`), enforces the `1931` US Sanborn PD rollover (`2027-01-01`) + *Feist* factual-vector-only rule post-1931, holds DORIS `REC-0040`/`REC-0041` in Amber staging, and blocks unattributed `"arson"` claims.
-- **Orthophoto Note**: Legacy `maps.nyc.gov/xyz/1.0.0/photo/...` endpoints now return an HTTP 200 moved-service banner. `src/chrononyc/dual_slice_pipeline.py` uses NYC OTI's official keyless ArcGIS Online tile services (`Ortho_1924_Mosaic`, `NYC_Orthos_1951`, `Ortho_1996_Mosaic`, `NYC_Orthos_2024`) with strict `Content-Type` / magic-byte validation.
-- **GPU Continuation on `hamtaro` (RTX 5090 `sm_120`)**: See [docs/HAMTARO_GPU_HANDOFF.md](docs/HAMTARO_GPU_HANDOFF.md) and [BUILDER_AGENT_BRIEF.md](BUILDER_AGENT_BRIEF.md).
+- **3D Vertical Geodesy (`EPSG:2263+6360` → `EPSG:4978`)**: Install NOAA `us_noaa_g2018u0.tif` (`GEOID18`) in PROJ (`-31.409 m` Bronx, `-31.856 m` Brooklyn).
+- **Strict Green/Amber/Red Firewall (`src/chrononyc/license_firewall.py`)**: Blocks NC/PRL weights (`SuperPoint`, `PerspectiveFields`, `EfficientLoFTR`, `DUSt3R`/`MASt3R`, `VGGT`, INRIA `gaussian-splatting`, `ColorMNet`/`DeOldify`/`BigColor`), excludes Princeton NJ-only Sanborns & Richmond DSL (`CC-BY-NC`), enforces the `1931` US Sanborn PD rollover (`2027-01-01`), keeps `ADR-019` DORIS disabled, keeps `1939 WPA Guide` *Feist*-facts-only, and enforces `chk_no_unattributed_arson`.
+- **Policy v2.0 Zero-Window Contract**: `monument_*`, `infrastructure_reservoir`, and `ruin_shell_fire_damaged` lock `allow_shader_windows = false` and `COLOR_1.a == 0.0` across SQL `003`, Python, binary `.glb`, GLSL (`chrononyc_pbr_v3_F7_M1`), and `validate_reconstruction_policy.py --strict`.
+- **Aerial & Weather Notes**: Legacy `maps.nyc.gov/xyz/1.0.0/photo/...` endpoints return a moved-service banner; ChronoNYC uses NYC OTI ArcGIS Online (`1924/1951 z=18`, `1996 z=19`, `2024 z=20`) with zero-weight OKLab colorization (`ΔL* == 0.0`). NOAA `USW00094728` (`57,693` daily rows) includes degree-day pre-1912 snowpack synthesis.
 
 ## Repository Layout
 
-- `src/chrononyc/` — Core Python modules (`edtf_parser`, `license_firewall`, `camera_calibration`, `procedural_glb`, `tileset_packager`, `shader_library`, `nyc_ingestor`, `dual_slice_pipeline`)
-- `scripts/` — `validate_research.py`, `run_dual_slice_ingestion.py`, `build_dual_slice_tilesets.py`
-- `sql/001_chrononyc_4d_lineage_edtf.sql` — 3DCityDB v5.2.0 companion schema (`valid_range`, `chk_public_export_firewall`, GiST index)
-- `infra/` — WSL2 RTX 5090 bootstrap script, Docker Compose, Cloudflare R2 CORS policy
-- `r2_dist/` — Firewall-verified OGC 3D Tiles 1.1 dual-slice packages ready for Cloudflare R2
-- `viewer/` — Production Vite + TypeScript + Three.js + `3DTilesRendererJS 0.5.5` + `Spark.js 2.x` + `MapLibre GL` web viewer (plus Wave 5 standalone HTML labs under `viewer/public/labs/`)
-- `research/` — Validated `WS01`–`WS10` reports, JSON schemas, and `ADR-001`..`ADR-010`
-- `tests/` — 13 unit & integration tests
+- `src/chrononyc/` (`17` `.py` files) — Core ingestion, EDTF, firewall, calibration, weather, NYPL IIIF v3, OKLab colorizer, Policy v2.0 dossier engine, 4-level multi-mat grammars, 6 LoD3 heroes, 3D Tiles 1.1 packager, SHA-256 incremental rebuilder
+- `scripts/` (`10` `.py` files) — 3 strict validators + 7 build/enrichment scripts
+- `sql/` (`3` `.sql` files) — `001` lineage/EDTF (immutable), `002` hyperdetail/seasonal/weather (immutable), `003` Policy v2.0 dossiers/LPC/DOB/monuments
+- `viewer/src/` (`14` files) — Vite + TypeScript + Three.js + `3DTilesRendererJS 0.5.5` + `Spark.js 2.x` + `MapLibre GL` viewer (`TilesViewport`, `PbrHistoricalMaterial`, `InteriorMappingChunk.glsl`, `MapLayerEngine`, `SeasonalWeatherEngine`, `UrbanPhenologyTrees`, `InstancedOrnaments`, `MinimapPanel`, `ChronoClockControls`, `DetailReadinessHud`)
+- `data/curated/` — `pilot_architectural_dossiers.json` (cited scholarly/HABS/LPC/HUD-3954 dossiers)
+- `r2_dist/` — Firewall-verified OGC 3D Tiles 1.1 dual-slice packages (`13.48 MB` active / `17.67 MB` total)
+- `docs/` — Astra handoff, engineering learnings/post-mortems, Policy v2.0 spec, `hamtaro` GPU guide, community archive review packet, receipts & verified screenshots
+- `research/` — Locked `WS01`–`WS10` findings + `wave6_hyperplan/` (`WS11`–`WS18`, 5 Draft 2020-12 schemas, `catalogs/`)
+- `infra/` — WSL2 RTX 5090 bootstrap, Docker Compose, Cloudflare R2 CORS policy
+- `tests/` (`7` test files, `31` tests) — Full regression, schema, PostGIS constraint, firewall, OKLab & Policy v2.0 binary `.glb` suite

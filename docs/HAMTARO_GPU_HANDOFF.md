@@ -1,6 +1,6 @@
 # `hamtaro` RTX 5090 GPU & Local Vault Handoff Guide
 
-Everything CPU-runnable for **ChronoNYC 4D Sprints 1–4** has already been built, verified, and pushed from the cloud Linux VM (see `docs/handoff/RECEIPT_20261226_CHRONONYC_4D_CLOUD_VM_SPRINTS1_4.json`). This guide contains exact copy-paste commands to continue the **RTX 5090 (`sm_120`) GPU**, **cold vault (`>64 MB`)**, and **optional Cloudflare R2/Pages deploy** stages locally on `hamtaro`.
+Everything CPU-runnable for **ChronoNYC 4D Sprints 1–10 and Reconstruction Policy v2.0** has already been built, verified, and pushed from the cloud Linux VM (see [ASTRA_AGENT_CONTINUATION_HANDOFF.md](ASTRA_AGENT_CONTINUATION_HANDOFF.md) and `docs/handoff/RECEIPT_20261226_CHRONONYC_4D_POLICY_V2_RECONSTRUCTION.json`). This guide contains exact copy-paste commands to continue the **RTX 5090 (`sm_120`) GPU**, **cold vault (`>64 MB`)**, and **optional Cloudflare R2/Pages deploy** stages locally on `hamtaro`.
 
 ---
 
@@ -22,7 +22,7 @@ New-Item -ItemType Directory -Force -Path `
   "G:\Arcanum\projects\ChronoNYC_4D\vault\usgs_aerials", `
   "G:\Arcanum\projects\ChronoNYC_4D\vault\doris_amber"
 
-# Clone the verified private repo pushed from the cloud VM
+# Clone the verified public repo pushed from the cloud VM
 git clone https://github.com/andenick/chrononyc-4d.git "D:\Arcanum\Projects\ChronoNYC_4D\Technical\repo"
 ```
 
@@ -42,14 +42,23 @@ pip install pytest jsonschema numpy opencv-python-headless scipy duckdb pyproj s
 
 # Verify gates on hamtaro
 python3 scripts/validate_research.py --strict --status
+python3 scripts/validate_wave6_schemas.py --strict --check-findings research/wave6_hyperplan/findings
+PYTHONPATH=src python3 scripts/validate_reconstruction_policy.py --strict
 PYTHONPATH=src pytest -v tests/
 
-# Boot local 3DCityDB v5.2.0 + PostGIS on 127.0.0.1:5439 and apply schema
+# Boot local 3DCityDB v5.2.0 + PostGIS on 127.0.0.1:5439 and apply schemas 001 -> 002 -> 003
 docker compose -f infra/02_docker_compose_3dcitydb_postgis.yml up -d
-PGPASSWORD=change_me_local_only psql -h 127.0.0.1 -p 5439 -U chrononyc -d chrononyc_4d -v ON_ERROR_STOP=1 -f sql/001_chrononyc_4d_lineage_edtf.sql
+for f in \
+  sql/001_chrononyc_4d_lineage_edtf.sql \
+  sql/002_chrononyc_4d_hyperdetail_seasonal.sql \
+  sql/003_chrononyc_4d_reconstruction_dossier.sql; do
+  PGPASSWORD=change_me_local_only psql -h 127.0.0.1 -p 5439 -U chrononyc -d chrononyc_4d -v ON_ERROR_STOP=1 -f "$f"
+done
 
-# Re-run live dual-slice Green-tier ingestion & compile tilesets
+# Re-run live dual-slice Green-tier ingestion, weather/dossier enrichment & compile tilesets
 PYTHONPATH=src python3 scripts/run_dual_slice_ingestion.py
+PYTHONPATH=src python3 scripts/run_sprint5_ingestion.py
+PYTHONPATH=src python3 scripts/run_dossier_enrichment.py
 PYTHONPATH=src python3 scripts/build_dual_slice_tilesets.py
 ```
 

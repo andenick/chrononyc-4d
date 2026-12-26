@@ -1,0 +1,181 @@
+{
+  "handoff_id": "HANDOFF_20261226_CHRONONYC_4D_ASTRA_CONTINUATION",
+  "schema_version": "1.0.0",
+  "created_at": "2026-12-26T20:31:00Z",
+  "project_slug": "ChronoNYC_4D",
+  "repository_url": "https://github.com/andenick/chrononyc-4d",
+  "visibility": "public",
+  "branch": "main",
+  "base_commit": "2e32347",
+  "prior_milestones": [
+    { "commit": "fc04c02", "phase": "Sprints 1-4", "summary": "Dual-slice ingestion, PostGIS 001, PROJ GEOID18, OGC 3D Tiles 1.1, Vite viewer" },
+    { "commit": "4d6e243", "phase": "Wave 6-10 Hyperplan", "summary": "5 Draft 2020-12 schemas, validator, Gemini review package" },
+    { "commit": "1afc259", "phase": "Sprints 5-10", "summary": "14/14 mandatory amendments, PostGIS 002, NOAA weather spine, DEM clips, OKLab, seasonal phenology" },
+    { "commit": "2e32347", "phase": "Reconstruction Policy v2.0", "summary": "PostGIS 003 dossiers, zero-window monument lock, multi-mat glTF + VEC4 COLOR_1, 16 KTX2 PBR sets, 6 LoD3 heroes" }
+  ],
+  "pilot_zones": {
+    "charlotte_st": {
+      "label": "Pilot Zone A — South Bronx: Charlotte St & Crotona Park East",
+      "era_span": "1924-2026",
+      "tax_blocks": ["2965-2978", "2939/45 (P.S. 61 BIN 2009865)"],
+      "showcase_blocks": ["2966", "2967", "2977"]
+    },
+    "eastern_pkwy": {
+      "label": "Pilot Zone B — Brooklyn: Grand Army Plaza / Mount Prospect Ridge / 1-135 Eastern Pkwy",
+      "era_span": "1856-2026",
+      "tax_blocks": ["1171", "1172", "1179", "1183", "1184"],
+      "non_tax_lot_monuments": [
+        "bldg_bk_gap_arch_1892 (BIN 3347227, LP-00821)",
+        "bldg_bk_gap_fountain_1932",
+        "bldg_bk_gap_mckim_1913",
+        "bldg_bk_mt_prospect_reservoir_1856 (1856-1940)"
+      ],
+      "zoo_shed_filter_min_lat": 40.6705
+    }
+  },
+  "primary_docs": [
+    "docs/ASTRA_AGENT_CONTINUATION_HANDOFF.md",
+    "docs/ENGINEERING_LEARNINGS_AND_POSTMORTEMS.md",
+    "docs/policy/SYSTEMATIC_RECONSTRUCTION_POLICY.md",
+    "docs/HAMTARO_GPU_HANDOFF.md",
+    "docs/ethics/SOUTH_BRONX_COMMUNITY_ARCHIVE_REVIEW_PACKET.md",
+    "docs/handoff/RECEIPT_20261226_CHRONONYC_4D_POLICY_V2_RECONSTRUCTION.json",
+    "docs/handoff/RECEIPT_20261226_CHRONONYC_4D_SPRINTS5_10.json",
+    "docs/handoff/RECEIPT_20261226_CHRONONYC_4D_CLOUD_VM_SPRINTS1_4.json"
+  ],
+  "reference_screenshots": [
+    "docs/assets/pilot_b_grand_army_plaza_policy_v2.png",
+    "docs/assets/pilot_a_south_bronx_1977_policy_v2.png"
+  ],
+  "postgis": {
+    "container": "chrononyc_3dcitydb_v5",
+    "compose_file": "infra/02_docker_compose_3dcitydb_postgis.yml",
+    "dsn": "postgresql://chrononyc:change_me_local_only@127.0.0.1:5439/chrononyc_4d",
+    "schema": "citydb",
+    "migrations_in_order": [
+      "sql/001_chrononyc_4d_lineage_edtf.sql",
+      "sql/002_chrononyc_4d_hyperdetail_seasonal.sql",
+      "sql/003_chrononyc_4d_reconstruction_dossier.sql"
+    ],
+    "table_row_counts": {
+      "chrononyc_building_state": 690,
+      "chrononyc_parcel_lineage_edge": 3,
+      "chrononyc_building_hyperdetail_state": 10,
+      "chrononyc_historic_address_crosswalk": 4,
+      "chrononyc_archival_source": 9,
+      "chrononyc_archival_claim": 7,
+      "chrononyc_weather_daily": 57693,
+      "chrononyc_tile_rebuild_queue": 0,
+      "chrononyc_reconstruction_dossier": 689,
+      "chrononyc_lpc_landmark_record": 22,
+      "chrononyc_dob_alteration_record": 177,
+      "chrononyc_monument_and_plaza_feature": 4
+    },
+    "audit_views": [
+      "citydb.v_chrononyc_detail_readiness_score",
+      "citydb.v_chrononyc_policy_compliance_audit"
+    ]
+  },
+  "verification_commands": {
+    "validate_research": ".venv/bin/python scripts/validate_research.py --strict --status",
+    "validate_wave6_schemas": ".venv/bin/python scripts/validate_wave6_schemas.py --strict --check-findings research/wave6_hyperplan/findings",
+    "validate_reconstruction_policy": "PYTHONPATH=src .venv/bin/python scripts/validate_reconstruction_policy.py --strict",
+    "pytest": "PYTHONPATH=src .venv/bin/pytest -v tests/",
+    "viewer_build": "cd viewer && npm run build"
+  },
+  "verified_baseline_metrics": {
+    "validate_research": "22/22 PASS",
+    "validate_wave6_schemas": "5/5 schemas + 11/11 findings PASS",
+    "validate_reconstruction_policy": "259/259 tiles, 5/5 zero-window protected, 0 violations",
+    "pytest": "31/31 PASS (3.86s)",
+    "dossiers_charlotte_st": 597,
+    "dossiers_eastern_pkwy": 92,
+    "lpc_linked_brooklyn": 36,
+    "dob_enriched_count": 0,
+    "pbr_ktx2_sets": 16,
+    "pbr_ktx2_resolution": 1024,
+    "pbr_ktx2_total_mb": 8.0,
+    "pilot_a_glb_count": 183,
+    "pilot_b_glb_count": 76,
+    "r2_dist_active_mb": 13.48,
+    "r2_dist_total_mb": 17.67,
+    "arch_bin_3347227_offset_m": 0.03,
+    "arch_bin_3347227_max_color1_alpha": 0.0,
+    "central_library_bin_3029665_offset_m": 0.02,
+    "draw_calls_bronx_1986": 173,
+    "draw_calls_brooklyn_2026": 205,
+    "draw_call_budget": 250,
+    "shared_webgl_program_key": "chrononyc_pbr_v3_F7_M1",
+    "fragment_samplers_used": "8/16",
+    "browser_qa_console_errors": 0
+  },
+  "host_external_dependencies": {
+    "ktx_software": "v4.4.2 (ktx, toktx; origin VM path ~/.local/ktx/bin/)",
+    "noaa_geoid18": "us_noaa_g2018u0.tif (~16 MB; origin VM path ~/.local/share/proj/us_noaa_g2018u0.tif)"
+  },
+  "protected_immutable_files": [
+    "sql/001_chrononyc_4d_lineage_edtf.sql",
+    "sql/002_chrononyc_4d_hyperdetail_seasonal.sql",
+    "scripts/validate_research.py",
+    "scripts/validate_wave6_schemas.py",
+    "research/findings/",
+    "research/wave6_hyperplan/schemas/",
+    "research/wave6_hyperplan/catalogs/WS12_material_swatches.json",
+    "infra/01_bootstrap_wsl2_rtx5090_blackwell.sh"
+  ],
+  "release_gates": {
+    "cloudflare_public_deploy_status": "HELD_PENDING_HUMAN_AND_COMMUNITY_ARCHIVE_REVIEW",
+    "google_drive_upload_executed": false,
+    "adr019_doris_extractor_enabled": false,
+    "colormnet_blocked": true,
+    "sanborn_1931_pd_rollover_date": "2027-01-01",
+    "wpa_guide_1939_policy": "feist_facts_only_export_allowed_public_tiles_false"
+  },
+  "prioritized_backlog": [
+    {
+      "id": "P0-1",
+      "title": "Fix NYC DOB 5-digit lot -> 10-digit BBL join",
+      "files": ["scripts/run_dossier_enrichment.py:176-177", "tests/test_reconstruction_policy.py"],
+      "root_cause": "ic3t-wcy2 returns 5-digit lot strings (e.g. '00108'); zfill(4) produced 11-digit bbl_key values that never matched 10-digit MapPLUTO BBLs, keeping dob_enriched_count=0.",
+      "fix": "lot = str(row.get('lot') or '').strip()[-4:].zfill(4)",
+      "acceptance": "v_chrononyc_policy_compliance_audit.dob_enriched_count > 0 for both pilots + regression test passing + all 4 gates green."
+    },
+    {
+      "id": "P0-2",
+      "title": "Fix 3D monument raycast picking & add curated monuments to MinimapPanel",
+      "files": ["viewer/src/scene/TilesViewport.ts:413-418", "viewer/src/scene/TilesViewport.ts:745-763", "viewer/src/scene/MinimapPanel.ts:62-117"],
+      "root_cause": "Float32 inversion of ~6.37e6 m ECEF root matrix degrades raycast precision on narrow hero piers; MinimapPanel omits non-tax-lot monuments.",
+      "acceptance": "Clicking Arch & Central Library on either 3D canvas or 2D minimap opens #inspector-body with LP-00821/LP-01963 & Policy v2.0 dossier (0 console errors)."
+    },
+    {
+      "id": "P1-1",
+      "title": "Add Plaza Street West blocks (1060, 1064, 1066) & 128-vertex surveyed Central Library extrusion",
+      "files": ["scripts/run_dual_slice_ingestion.py", "scripts/run_dossier_enrichment.py", "scripts/build_dual_slice_tilesets.py", "src/chrononyc/hero_landmarks_lod3.py"],
+      "acceptance": "360-degree Grand Army Plaza enclosure, offset <=0.5 m, 5-material portal preserved, <250 draw calls."
+    },
+    {
+      "id": "P1-2",
+      "title": "Scale hyperdetail dossiers/claims from LPC PDFs, NYPL Sanborns (<=1930) & Real Estate Record; GCP rubber-sheet 1924/1951 orthos",
+      "files": ["src/chrononyc/iiif_nypl_allmaps_ingestor.py", "scripts/build_map_pyramids.py", "data/curated/pilot_architectural_dossiers.json"],
+      "acceptance": "100+ hyperdetail/claim rows, zero unattributed arson tags, improved 1924/1951 curb alignment (WS18 RT-01)."
+    },
+    {
+      "id": "P1-3",
+      "title": "Showcase streetscape & facade geometric polish",
+      "files": ["src/chrononyc/architectural_grammars.py", "viewer/src/scene/InstancedOrnaments.ts"],
+      "acceptance": "Window sills/lintels, Bronx fire escapes, pre-1951 trolley tracks, richer 1977 ruin shells, <250 draw calls, 8/16 samplers, r2_dist <=25 MB active / <=45 MB total."
+    },
+    {
+      "id": "P2",
+      "title": "hamtaro RTX 5090 sm_120 GPU & cold-vault stages",
+      "files": ["docs/HAMTARO_GPU_HANDOFF.md", "infra/01_bootstrap_wsl2_rtx5090_blackwell.sh"],
+      "acceptance": "CUDA 12.9 + PyTorch cu128, cold vault DA_WISE_GML/LiDAR/USGS, SamGeo, MicMac v1.2.0, COLMAP 4.2.1+ (ALIKED/DISK) + gsplat>=1.5.3 + gotiler -> Spark.js .spz."
+    },
+    {
+      "id": "P3",
+      "title": "South Bronx community archive review & gated Cloudflare Pages/R2 deploy",
+      "files": ["docs/ethics/SOUTH_BRONX_COMMUNITY_ARCHIVE_REVIEW_PACKET.md", "infra/03_cloudflare_r2_cors_policy.json"],
+      "acceptance": "BCHS, Hostos & Banana Kelly review + explicit user approval prior to lifting deploy hold."
+    }
+  ]
+}
