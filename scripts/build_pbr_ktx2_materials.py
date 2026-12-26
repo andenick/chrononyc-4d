@@ -6,7 +6,9 @@ plus 1024x1024 4x4 Interior Mapping Room Atlas (ETC1S sRGB).
 """
 from __future__ import annotations
 
+import argparse
 import json
+import shutil
 import subprocess
 from pathlib import Path
 
@@ -17,8 +19,10 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 SWATCHES_PATH = REPO_ROOT / "research" / "wave6_hyperplan" / "catalogs" / "WS12_material_swatches.json"
 OUT_VIEWER = REPO_ROOT / "viewer" / "public" / "materials_ktx2_1k"
 OUT_R2 = REPO_ROOT / "r2_dist" / "shared" / "materials_ktx2_1k"
-TOKTX = "/home/antigravity/.local/ktx/bin/toktx"
-SIZE = 1024  # true 1024x1024 default PBR KTX2 sets per WS18 RT-11; manifest reserves 2K desktop upgrade slot
+OUT_2K_DEFAULT = REPO_ROOT / "data" / "raw" / "materials_ktx2_2k"
+OUT_VIEWER_2K = REPO_ROOT / "viewer" / "public" / "materials_ktx2_2k"
+TOKTX = shutil.which("toktx") or str(Path.home() / ".local" / "ktx" / "bin" / "toktx")
+SIZE = 1024  # true 1024x1024 default PBR KTX2 sets per WS18 RT-11; --tier 2k builds optional desktop pack
 
 
 def _hex_to_rgb(h: str) -> np.ndarray:
@@ -253,12 +257,35 @@ def _build_interior_atlas(out_png: Path, res: int = 1024) -> None:
     img.save(out_png, format="PNG")
 
 
-def main() -> int:
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(description="Build ChronoNYC 4D KTX2 PBR material library")
+    ap.add_argument("--tier", choices=("1k", "2k"), default="1k", help="1k (default, 1024px) or optional 2k (2048px desktop pack)")
+    ap.add_argument("--out-dir", type=Path, help="Override output directory (2k defaults to .gitignore'd data/raw/materials_ktx2_2k)")
+    ap.add_argument("--materials", help="Optional comma-separated subset of material_ids")
+    ap.add_argument("--sync-viewer-2k", action="store_true", help="Opt-in local copy to viewer/public/materials_ktx2_2k (never writes to r2_dist)")
+    args = ap.parse_args(argv)
+
+    res_px = 2048 if args.tier == "2k" else SIZE
+    folder_name = f"materials_ktx2_{args.tier}"
+    if args.tier == "2k":
+        primary_out = args.out_dir or OUT_2K_DEFAULT
+        mirror_out = OUT_VIEWER_2K if args.sync_viewer_2k else None
+    else:
+        primary_out = args.out_dir or OUT_R2
+        mirror_out = None if args.out_dir else OUT_VIEWER
+
     swatches = json.loads(SWATCHES_PATH.read_text(encoding="utf-8"))
     all_materials = list(swatches["materials"]) + EXTRA_ARCHITECTURAL_MATERIALS
-    OUT_VIEWER.mkdir(parents=True, exist_ok=True)
-    OUT_R2.mkdir(parents=True, exist_ok=True)
-    tmp_dir = Path("/tmp/chrononyc_pbr_build")
+    if args.materials:
+        wanted = {m.strip() for m in args.materials.split(",") if m.strip()}
+        all_materials = [m for m in all_materials if m["material_id"] in wanted]
+        if not all_materials:
+            raise ValueError(f"No matching materials found for --materials={args.materials!r}")
+
+    primary_out.mkdir(parents=True, exist_ok=True)
+    if mirror_out is not None:
+        mirror_out.mkdir(parents=True, exist_ok=True)
+    tmp_dir = Path(f"/tmp/chrononyc_pbr_build_{args.tier}")
     tmp_dir.mkdir(parents=True, exist_ok=True)
 
     manifest_entries = []
@@ -266,7 +293,7 @@ def main() -> int:
     for idx, mat in enumerate(all_materials):
         mid = mat["material_id"]
         base = _hex_to_rgb(mat["base_color_hex"])
-        var, height, ao = _synthesize_pattern(mid, seed=100 + idx * 13, res=SIZE)
+        var, height, ao = _synthesize_pattern(mid, seed=100 + idx * 13, res=res_px)
 
         albedo = np.clip(base[None, None, :] * (1.0 + var[..., None]), 0.02, 0.98)
         albedo_u8 = np.rint(albedo * 255.0).astype(np.uint8)
@@ -283,15 +310,16 @@ def main() -> int:
         Image.fromarray(normal_u8, mode="RGB").save(n_png)
         Image.fromarray(orm_u8, mode="RGB").save(o_png)
 
-        a_ktx = OUT_R2 / f"{mid}_albedo.ktx2"
-        n_ktx = OUT_R2 / f"{mid}_normal.ktx2"
-        o_ktx = OUT_R2 / f"{mid}_orm.ktx2"
+        a_ktx = primary_out / f"{mid}_albedo.ktx2"
+        n_ktx = primary_out / f"{mid}_normal.ktx2"
+        o_ktx = primary_out / f"{mid}_orm.ktx2"
         _encode_ktx2(a_png, a_ktx, "etc1s_srgb")
         _encode_ktx2(n_png, n_ktx, "uastc_normal")
         _encode_ktx2(o_png, o_ktx, "uastc_orm")
 
         for k in (a_ktx, n_ktx, o_ktx):
-            (OUT_VIEWER / k.name).write_bytes(k.read_bytes())
+            if mirror_out is not None:
+                (mirror_out / k.name).write_bytes(k.read_bytes())
             total_bytes += k.stat().st_size
 
         manifest_entries.append({
@@ -301,33 +329,36 @@ def main() -> int:
             "metallic": mat["metallic"],
             "wet_roughness": mat["wet_roughness"],
             "default_color_epistemic_tier": mat["default_color_epistemic_tier"],
-            "albedo_url": f"./materials_ktx2_1k/{a_ktx.name}",
-            "normal_url": f"./materials_ktx2_1k/{n_ktx.name}",
-            "orm_url": f"./materials_ktx2_1k/{o_ktx.name}",
+            "albedo_url": f"./{folder_name}/{a_ktx.name}",
+            "normal_url": f"./{folder_name}/{n_ktx.name}",
+            "orm_url": f"./{folder_name}/{o_ktx.name}",
             "desktop_2k_upgrade_slot": f"materials_ktx2_2k/{mid}_*.ktx2",
         })
 
-    # Shared 4x4 Interior Mapping room atlas
+    # Shared 4x4 Interior Mapping room atlas (1024px for 1k, 2048px optional for 2k)
     int_png = tmp_dir / "interior_rooms_4x4.png"
-    int_ktx = OUT_R2 / "interior_rooms_4x4.ktx2"
-    _build_interior_atlas(int_png, res=1024)
+    int_ktx = primary_out / "interior_rooms_4x4.ktx2"
+    _build_interior_atlas(int_png, res=res_px)
     _encode_ktx2(int_png, int_ktx, "etc1s_srgb")
-    (OUT_VIEWER / int_ktx.name).write_bytes(int_ktx.read_bytes())
+    if mirror_out is not None:
+        (mirror_out / int_ktx.name).write_bytes(int_ktx.read_bytes())
     total_bytes += int_ktx.stat().st_size
 
     manifest = {
         "catalog_id": swatches["catalog_id"],
         "policy_version": "2.0.0",
+        "tier": args.tier,
         "packing": "R=AO, G=Roughness, B=Metalness (UASTC linear)",
-        "default_resolution": SIZE,
-        "interior_atlas_url": f"./materials_ktx2_1k/{int_ktx.name}",
+        "default_resolution": res_px,
+        "interior_atlas_url": f"./{folder_name}/{int_ktx.name}",
         "total_bytes": total_bytes,
         "materials": manifest_entries,
     }
     text = json.dumps(manifest, indent=2) + "\n"
-    (OUT_R2 / "materials_manifest.json").write_text(text, encoding="utf-8")
-    (OUT_VIEWER / "materials_manifest.json").write_text(text, encoding="utf-8")
-    print(f"Built {len(manifest_entries)} PBR KTX2 sets + 4x4 interior atlas: {total_bytes / (1024 * 1024):.2f} MB")
+    (primary_out / "materials_manifest.json").write_text(text, encoding="utf-8")
+    if mirror_out is not None:
+        (mirror_out / "materials_manifest.json").write_text(text, encoding="utf-8")
+    print(f"Built {len(manifest_entries)} PBR KTX2 sets ({args.tier}, {res_px}px) + 4x4 interior atlas: {total_bytes / (1024 * 1024):.2f} MB -> {primary_out}")
     return 0
 
 

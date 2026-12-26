@@ -66,6 +66,11 @@ export class TilesViewport {
   private weatherEngine: SeasonalWeatherEngine;
 
   private pbrSpecs = new Map<string, PbrMaterialSpec>();
+  private pbrSpecs1k = new Map<string, PbrMaterialSpec>();
+  private pbrSpecs2k = new Map<string, PbrMaterialSpec>();
+  private interiorAtlas1k: THREE.Texture | null = null;
+  private interiorAtlas2k: THREE.Texture | null = null;
+  private activePbrTier: "1k" | "2k" = "1k";
   private fallbackPbrSpec: PbrMaterialSpec;
   private materialsLoaded = false;
 
@@ -269,12 +274,13 @@ export class TilesViewport {
         atlas.wrapS = THREE.ClampToEdgeWrapping;
         atlas.wrapT = THREE.ClampToEdgeWrapping;
         atlas.needsUpdate = true;
+        this.interiorAtlas1k = atlas;
         this.sharedUniforms.uInteriorAtlasTex.value = atlas;
       } catch {
         // fallback stays active
       }
 
-      // Load 12 PBR material sets (packed R=AO, G=Roughness, B=Metalness)
+      // Load 1K PBR material sets (packed R=AO, G=Roughness, B=Metalness)
       await Promise.all(
         doc.materials.map(async (m) => {
           try {
@@ -292,27 +298,164 @@ export class TilesViewport {
               tex.anisotropy = 4;
               tex.needsUpdate = true;
             }
-            this.pbrSpecs.set(m.material_id, {
+            const spec: PbrMaterialSpec = {
               albedo,
               normal,
               orm,
               tintHex: "#ffffff",
               roughness: m.roughness,
               metalness: m.metallic,
-            });
+            };
+            this.pbrSpecs1k.set(m.material_id, spec);
+            this.pbrSpecs.set(m.material_id, spec);
           } catch {
-            this.pbrSpecs.set(m.material_id, {
+            const fb: PbrMaterialSpec = {
               ...this.fallbackPbrSpec,
               tintHex: m.base_color_hex,
               roughness: m.roughness,
               metalness: m.metallic,
-            });
+            };
+            this.pbrSpecs1k.set(m.material_id, fb);
+            this.pbrSpecs.set(m.material_id, fb);
           }
         }),
       );
       this.materialsLoaded = true;
     } catch {
       this.materialsLoaded = true;
+    }
+  }
+
+  private applyPbrSpecsToLiveMaterials(): void {
+    for (const rec of this.tileRecords.values()) {
+      for (const mat of rec.materials) {
+        const spec = this.pbrSpecs.get(mat.name) ?? this.pbrSpecs1k.get(mat.name);
+        if (!spec) continue;
+        mat.map = spec.albedo;
+        mat.normalMap = spec.normal;
+        mat.aoMap = spec.orm;
+        mat.roughnessMap = spec.orm;
+        mat.metalnessMap = spec.orm;
+        mat.needsUpdate = true;
+      }
+    }
+  }
+
+  private disposeTextureMap(map: Map<string, PbrMaterialSpec>): void {
+    const fallbackTex = new Set<THREE.Texture>([
+      this.fallbackPbrSpec.albedo,
+      this.fallbackPbrSpec.normal,
+      this.fallbackPbrSpec.orm,
+    ]);
+    for (const spec of map.values()) {
+      for (const tex of [spec.albedo, spec.normal, spec.orm]) {
+        if (!fallbackTex.has(tex)) tex.dispose();
+      }
+    }
+    map.clear();
+  }
+
+  /**
+   * Lazily upgrade to optional 2048x2048 desktop PBR KTX2 sets without changing
+   * CHRONO_PBR_CACHE_KEY, sampler count (8/16), or default 1K startup fetches.
+   */
+  public async setPbrTier(
+    tier: "1k" | "2k",
+    baseUrl = "./materials_ktx2_2k",
+  ): Promise<{ activeTier: "1k" | "2k"; message: string }> {
+    await this.loadPbrMaterials();
+    if (tier === "1k") {
+      this.pbrSpecs = new Map(this.pbrSpecs1k);
+      if (this.interiorAtlas1k) this.sharedUniforms.uInteriorAtlasTex.value = this.interiorAtlas1k;
+      this.activePbrTier = "1k";
+      this.applyPbrSpecsToLiveMaterials();
+      this.disposeTextureMap(this.pbrSpecs2k);
+      if (this.interiorAtlas2k) {
+        this.interiorAtlas2k.dispose();
+        this.interiorAtlas2k = null;
+      }
+      return { activeTier: "1k", message: "1K default active" };
+    }
+
+    if (this.renderer.capabilities.maxTextureSize < 4096) {
+      return { activeTier: this.activePbrTier, message: "GPU maxTextureSize < 4096 (1K active)" };
+    }
+
+    try {
+      const res = await fetch(`${baseUrl}/materials_manifest.json`);
+      if (!res.ok) {
+        return { activeTier: this.activePbrTier, message: "2K desktop pack not staged locally (1K active)" };
+      }
+      const doc = (await res.json()) as MaterialsManifestDoc;
+      if (this.pbrSpecs2k.size > 0) this.disposeTextureMap(this.pbrSpecs2k);
+      if (this.interiorAtlas2k) {
+        this.interiorAtlas2k.dispose();
+        this.interiorAtlas2k = null;
+      }
+
+      if (doc.interior_atlas_url) {
+        try {
+          const atlas2k = await this.ktx2Loader.loadAsync(doc.interior_atlas_url);
+          atlas2k.colorSpace = THREE.SRGBColorSpace;
+          atlas2k.wrapS = THREE.ClampToEdgeWrapping;
+          atlas2k.wrapT = THREE.ClampToEdgeWrapping;
+          atlas2k.needsUpdate = true;
+          this.interiorAtlas2k = atlas2k;
+          this.sharedUniforms.uInteriorAtlasTex.value = atlas2k;
+        } catch {
+          // keep 1K interior atlas active if 2K atlas unavailable
+        }
+      }
+
+      let upgraded = 0;
+      const merged = new Map<string, PbrMaterialSpec>(this.pbrSpecs1k);
+      await Promise.all(
+        doc.materials.map(async (m) => {
+          try {
+            const [albedo, normal, orm] = await Promise.all([
+              this.ktx2Loader.loadAsync(m.albedo_url),
+              this.ktx2Loader.loadAsync(m.normal_url),
+              this.ktx2Loader.loadAsync(m.orm_url),
+            ]);
+            albedo.colorSpace = THREE.SRGBColorSpace;
+            normal.colorSpace = THREE.NoColorSpace;
+            orm.colorSpace = THREE.NoColorSpace;
+            for (const tex of [albedo, normal, orm]) {
+              tex.wrapS = THREE.RepeatWrapping;
+              tex.wrapT = THREE.RepeatWrapping;
+              tex.anisotropy = 4;
+              tex.needsUpdate = true;
+            }
+            const spec: PbrMaterialSpec = {
+              albedo,
+              normal,
+              orm,
+              tintHex: "#ffffff",
+              roughness: m.roughness,
+              metalness: m.metallic,
+            };
+            this.pbrSpecs2k.set(m.material_id, spec);
+            merged.set(m.material_id, spec);
+            upgraded++;
+          } catch {
+            // gracefully keep 1K fallback for individual material
+          }
+        }),
+      );
+      if (upgraded === 0) {
+        if (this.interiorAtlas2k) {
+          this.interiorAtlas2k.dispose();
+          this.interiorAtlas2k = null;
+        }
+        if (this.interiorAtlas1k) this.sharedUniforms.uInteriorAtlasTex.value = this.interiorAtlas1k;
+        return { activeTier: "1k", message: "2K textures failed to decode (1K active)" };
+      }
+      this.pbrSpecs = merged;
+      this.activePbrTier = "2k";
+      this.applyPbrSpecsToLiveMaterials();
+      return { activeTier: "2k", message: `2K active (${upgraded} set${upgraded === 1 ? "" : "s"})` };
+    } catch {
+      return { activeTier: this.activePbrTier, message: "2K desktop pack unavailable (1K active)" };
     }
   }
 
@@ -342,6 +485,7 @@ export class TilesViewport {
     if (typeof solarHour === "number") this.activeSolarHour = solarHour;
     this.primaryOrtho = orthoYear;
     this.selectedUid = null;
+    this.disposeSplat();
     // RT-07 Fix: Always clear #inspector-body when switching pilots
     this.callbacks.onClearInspector();
 
@@ -732,15 +876,31 @@ export class TilesViewport {
     return new THREE.LineSegments(geo, new THREE.LineBasicMaterial({ color: 0x38bdf8 }));
   }
 
-  public async loadSplatUrl(url: string, label: string): Promise<void> {
+  private disposeSplat(): void {
+    if (!this.splatObject) return;
+    this.scene.remove(this.splatObject);
+    const maybeDisposable = this.splatObject as { dispose?: () => void };
+    if (typeof maybeDisposable.dispose === "function") {
+      try {
+        maybeDisposable.dispose();
+      } catch {
+        // ignore disposal errors from optional splat loader
+      }
+    }
+    this.splatObject = null;
+  }
+
+  public async loadSplatUrl(
+    url: string,
+    label: string,
+    enuOffset?: [number, number, number],
+  ): Promise<void> {
     this.callbacks.onSplatStatus(`Loading ${label}…`);
     try {
       const sparkMod = await import("@sparkjsdev/spark");
-      if (this.splatObject) {
-        this.scene.remove(this.splatObject);
-        this.splatObject = null;
-      }
+      this.disposeSplat();
       const splat = new sparkMod.SplatMesh({ url });
+      if (enuOffset) splat.position.set(enuOffset[0], enuOffset[1], enuOffset[2]);
       this.splatObject = splat;
       this.scene.add(splat);
       this.callbacks.onSplatStatus(`Loaded: ${label}`);
@@ -892,6 +1052,11 @@ export class TilesViewport {
     this.resizeObserver.disconnect();
     this.canvas.removeEventListener("pointerdown", this.onPointerDown);
     this.canvas.removeEventListener("pointerup", this.onPointerUp);
+    this.disposeSplat();
+    this.disposeTextureMap(this.pbrSpecs1k);
+    this.disposeTextureMap(this.pbrSpecs2k);
+    this.interiorAtlas1k?.dispose();
+    this.interiorAtlas2k?.dispose();
     this.mapEngine.dispose();
     this.ornaments.dispose();
     this.trees.dispose();

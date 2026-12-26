@@ -62,6 +62,8 @@ async function bootstrap(): Promise<void> {
   const cxVal = document.getElementById("cx-val")!;
   const frustumToggle = document.getElementById("toggle-frustum") as HTMLInputElement;
   const frustumCaption = document.getElementById("frustum-caption")!;
+  const pbrTierBtn = document.getElementById("btn-pbr-tier") as HTMLButtonElement;
+  const pbrTierStatus = document.getElementById("pbr-tier-status")!;
   const inspectorBody = document.getElementById("inspector-body")!;
   const inspectorBadge = document.getElementById("inspector-badge")!;
   const splatStatus = document.getElementById("splat-status")!;
@@ -326,6 +328,23 @@ async function bootstrap(): Promise<void> {
 
   frustumToggle.addEventListener("change", () => viewport.setShowFrustum(frustumToggle.checked));
 
+  const applyPbrTier = async (target: "1k" | "2k") => {
+    pbrTierBtn.disabled = true;
+    pbrTierStatus.textContent = target === "2k" ? "Checking 2K pack…" : "Switching to 1K…";
+    try {
+      const result = await viewport.setPbrTier(target);
+      pbrTierBtn.setAttribute("aria-pressed", String(result.activeTier === "2k"));
+      pbrTierBtn.textContent = result.activeTier === "2k" ? "Use 1K Default PBR" : "Desktop 2K PBR (Lazy)";
+      pbrTierStatus.textContent = result.message;
+    } finally {
+      pbrTierBtn.disabled = false;
+    }
+  };
+  pbrTierBtn.addEventListener("click", () => {
+    const is2k = pbrTierBtn.getAttribute("aria-pressed") === "true";
+    void applyPbrTier(is2k ? "1k" : "2k");
+  });
+
   spzFile.addEventListener("change", () => {
     const f = spzFile.files?.[0];
     if (f) void viewport.loadSplatUrl(URL.createObjectURL(f), f.name);
@@ -337,8 +356,22 @@ async function bootstrap(): Promise<void> {
 
   await activatePilot("charlotte_st");
 
-  const splatParam = new URLSearchParams(window.location.search).get("splat");
-  if (splatParam) void viewport.loadSplatUrl(splatParam, splatParam.split("/").pop() ?? "remote.spz");
+  const params = new URLSearchParams(window.location.search);
+  const splatParam = params.get("splat");
+  if (splatParam) {
+    const enuRaw = params.get("splat_enu");
+    let enuOffset: [number, number, number] | undefined;
+    if (enuRaw) {
+      const parts = enuRaw.split(",").map((v) => Number(v.trim()));
+      if (parts.length === 3 && parts.every((n) => Number.isFinite(n))) {
+        enuOffset = [parts[0], parts[1], parts[2]];
+      }
+    }
+    void viewport.loadSplatUrl(splatParam, splatParam.split("/").pop() ?? "remote.spz", enuOffset);
+  }
+  if (params.get("pbr") === "2k") {
+    void applyPbrTier("2k");
+  }
 }
 
 bootstrap().catch((err) => {
