@@ -15,26 +15,24 @@
   "maps_manifest_url": "./maps/eastern_pkwy/maps_manifest.json",
   "ornaments_url": "./tilesets/pilot_zone_b_eastern_pkwy/ornaments.json",
   "streetlights_url": "./tilesets/pilot_zone_b_eastern_pkwy/streetlights.json",
-  "mesh_count": 90,
-  "total_glb_bytes": 1629272,
+  "mesh_count": 76,
+  "total_glb_bytes": 3951800,
   "loc_pd_sanborn_count": 0,
   "detail_readiness": {
-    "total": 90,
+    "total": 76,
     "pct_t1_t2_facade": 100.0,
-    "pct_c1_c2_color": 72.2,
+    "pct_c1_c2_color": 68.4,
     "pct_lod25_or_lod3": 100.0
   },
   "incremental_rebuild": {
-    "total_buildings": 90,
-    "rebuilt_count": 3,
-    "skipped_unchanged": 87,
+    "total_buildings": 76,
+    "rebuilt_count": 1,
+    "skipped_unchanged": 75,
     "rebuilt_uids": [
-      "bldg_bk_mt_prospect_reservoir_1856",
-      "bldg_bk_gap_arch_1892",
       "bldg_bk_central_library_1941"
     ],
-    "elapsed_seconds": 0.0163,
-    "seconds_per_rebuilt_building": 0.0054
+    "elapsed_seconds": 0.0253,
+    "seconds_per_rebuilt_building": 0.0253
   },
   "orthos": [
     {
@@ -172,20 +170,20 @@
   ],
   "sample_frustum": {
     "id": "bpl_gap_arch_1941_proxy",
-    "label": "Feb 1, 1941 \u2014 Grand Army Plaza & Central Library Opening Frustum (Open Gov Proxy)",
+    "label": "Grand Army Plaza \u2014 Soldiers' & Sailors' Memorial Arch Frustum (LP-00821 / BIN 3347227)",
     "license_tier": "open_gov_terms",
     "year": 1941,
     "pos_enu_xyz": [
-      -85.0,
-      38.0,
-      -70.0
+      -168.0,
+      22.0,
+      -4.0
     ],
     "target_enu_xyz": [
-      20.0,
-      10.0,
-      80.0
+      -118.0,
+      14.0,
+      56.0
     ],
-    "fov_deg": 50.0,
+    "fov_deg": 46.0,
     "aspect": 1.5,
     "principal_point_shift_xy": [
       0.0,

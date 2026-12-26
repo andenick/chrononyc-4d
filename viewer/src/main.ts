@@ -75,22 +75,32 @@ async function bootstrap(): Promise<void> {
 
   const renderInspector = (ex: TileExtras): void => {
     const cTier = ex.color_epistemic_tier ?? 3;
-    inspectorBadge.textContent = `T${ex.epistemic_tier} · C${cTier}`;
+    inspectorBadge.textContent = `T${ex.epistemic_tier} · C${cTier} · v2.0`;
     const tiers = ex.surface_epistemic_tiers ?? {};
+    const styleLabels = ["0: NONE (Protected)", "1: Pre-War Classic", "2: Brownstone Bay", "3: Postwar Ribbon", "4: Glass Curtain Wall", "5: Suburban Ranch", "6: Civic Vertical", "7: Cast-Iron Storefront"];
+    const fStyle = ex.fenestration_style ?? 0;
+    const winLabel = ex.allow_shader_windows === false ? "LOCKED OFF (0)" : (styleLabels[fStyle] ?? String(fStyle));
+    const matStack = [ex.base_material_id, ex.primary_material_id ?? ex.material_id, ex.accent_material_id, ex.roof_material_id]
+      .filter((x, i, a) => Boolean(x) && a.indexOf(x) === i)
+      .map((m) => String(m).replace(/^mat_/, ""))
+      .join(", ");
     const rows: [string, string][] = [
+      ["Name / UID", `${ex.display_name ?? ex.address ?? ex.building_uid}`],
       ["building_uid", ex.building_uid],
-      ["Typology / LoD", `${ex.typology ?? "-"} / ${ex.lod_target ?? "lod2_5"}`],
-      ["Material", ex.material_id ?? "-"],
-      ["condition_state", ex.condition_state],
-      ["EDTF Span", ex.edtf_raw],
-      ["PG daterange", ex.pg_daterange_half_open],
-      ["Block / BBL", `${ex.block ?? "-"} / ${ex.bbl ?? "historical"}`],
-      ["BIN", ex.bin || "historical"],
-      ["Address", ex.address || "—"],
+      ["Category", ex.structure_category ?? ex.typology ?? "-"],
+      ["Fenestration", winLabel],
+      ["Architect / Style", `${ex.architect_name ?? "—"} / ${ex.architectural_style ?? "—"}`],
+      ["LPC / District", `${ex.lpc_landmark_id ?? "—"} / ${ex.historic_district ?? "—"}`],
+      ["Materials", matStack || "-"],
+      ["EDTF Span", `${ex.edtf_raw} (${ex.condition_state})`],
+      ["Block / BBL / BIN", `${ex.block ?? "-"} / ${ex.bbl || "monument"} / ${ex.bin || "—"}`],
       ["Height / Floors", `${ex.height_m ?? "-"} m / ${ex.stories ?? "-"}`],
       ["Surface Tiers", `F:${tiers.street_facade ?? "-"} S:${tiers.side_rear ?? "-"} R:${tiers.roof ?? "-"} · C:${cTier}`],
       ["License Tier", ex.license_tier],
     ];
+    const sourcesHtml = (ex.evidence_sources ?? []).length
+      ? `<div style="margin-top:0.35rem;font-size:0.68rem;color:#94a3b8;"><b>Sources:</b> ${escapeHtml((ex.evidence_sources ?? []).join(" · "))}</div>`
+      : "";
     inspectorBody.innerHTML = `
       <div class="inspector-kv">
         ${rows
@@ -101,7 +111,11 @@ async function bootstrap(): Promise<void> {
           .join("")}
       </div>
       <div style="margin-top:0.5rem;font-size:0.72rem;color:#cbd5e1;">${escapeHtml(ex.narrative ?? "")}</div>
-      <div style="margin-top:0.35rem;"><span class="badge-green">export_allowed_public_tiles: ${String(ex.export_allowed_public_tiles)}</span></div>
+      ${sourcesHtml}
+      <div style="margin-top:0.35rem;display:flex;gap:0.35rem;flex-wrap:wrap;">
+        <span class="badge-green">policy_v2: ${ex.policy_compliant !== false ? "COMPLIANT" : "CHECK"}</span>
+        <span class="badge-green">export: ${String(ex.export_allowed_public_tiles)}</span>
+      </div>
     `;
   };
 

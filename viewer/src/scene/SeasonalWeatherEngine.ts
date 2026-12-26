@@ -169,12 +169,12 @@ export class SeasonalWeatherEngine {
       this.waterSheet.position.set(105.7, 3.2, 172.1);
       this.group.add(this.waterSheet);
 
-      // Bailey Fountain plume (Apr-Oct active, dry/winterized Nov-Mar) just north of Soldiers' & Sailors' Arch
-      const fg = new THREE.ConeGeometry(2.8, 7.5, 10);
-      fg.translate(0, 3.75, 0);
+      // Bailey Fountain plume (Apr-Oct active, dry/winterized Nov-Mar) at exact monument center
+      const fg = new THREE.ConeGeometry(2.4, 7.2, 10);
+      fg.translate(0, 3.6, 0);
       const fm = new THREE.MeshBasicMaterial({ color: 0xe0f2fe, transparent: true, opacity: 0.62 });
       this.fountainPlume = new THREE.Mesh(fg, fm);
-      this.fountainPlume.position.set(-131, 0.3, -102);
+      this.fountainPlume.position.set(-114.1, 1.5, -38.9);
       this.group.add(this.fountainPlume);
     } else {
       // Crotona Indian Lake (1888-2026)

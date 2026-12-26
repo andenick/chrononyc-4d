@@ -1,9 +1,10 @@
 {
   "catalog_id": "chrononyc_wave6_historic_pbr_swatches_v1",
+  "policy_version": "2.0.0",
   "packing": "R=AO, G=Roughness, B=Metalness (UASTC linear)",
   "default_resolution": 1024,
   "interior_atlas_url": "./materials_ktx2_1k/interior_rooms_4x4.ktx2",
-  "total_bytes": 7146613,
+  "total_bytes": 8393332,
   "materials": [
     {
       "material_id": "mat_hudson_river_common_red_brick",
@@ -148,6 +149,54 @@
       "normal_url": "./materials_ktx2_1k/mat_charlotte_gardens_vinyl_clapboard_normal.ktx2",
       "orm_url": "./materials_ktx2_1k/mat_charlotte_gardens_vinyl_clapboard_orm.ktx2",
       "desktop_2k_upgrade_slot": "materials_ktx2_2k/mat_charlotte_gardens_vinyl_clapboard_*.ktx2"
+    },
+    {
+      "material_id": "mat_meier_white_enamel_panel",
+      "base_color_hex": "#ECEFF1",
+      "roughness": 0.26,
+      "metallic": 0.35,
+      "wet_roughness": 0.12,
+      "default_color_epistemic_tier": 1,
+      "albedo_url": "./materials_ktx2_1k/mat_meier_white_enamel_panel_albedo.ktx2",
+      "normal_url": "./materials_ktx2_1k/mat_meier_white_enamel_panel_normal.ktx2",
+      "orm_url": "./materials_ktx2_1k/mat_meier_white_enamel_panel_orm.ktx2",
+      "desktop_2k_upgrade_slot": "materials_ktx2_2k/mat_meier_white_enamel_panel_*.ktx2"
+    },
+    {
+      "material_id": "mat_curtain_wall_architectural_glass",
+      "base_color_hex": "#4C6B80",
+      "roughness": 0.12,
+      "metallic": 0.72,
+      "wet_roughness": 0.06,
+      "default_color_epistemic_tier": 1,
+      "albedo_url": "./materials_ktx2_1k/mat_curtain_wall_architectural_glass_albedo.ktx2",
+      "normal_url": "./materials_ktx2_1k/mat_curtain_wall_architectural_glass_normal.ktx2",
+      "orm_url": "./materials_ktx2_1k/mat_curtain_wall_architectural_glass_orm.ktx2",
+      "desktop_2k_upgrade_slot": "materials_ktx2_2k/mat_curtain_wall_architectural_glass_*.ktx2"
+    },
+    {
+      "material_id": "mat_asphalt_shingle_roof",
+      "base_color_hex": "#3B3E44",
+      "roughness": 0.9,
+      "metallic": 0.0,
+      "wet_roughness": 0.35,
+      "default_color_epistemic_tier": 1,
+      "albedo_url": "./materials_ktx2_1k/mat_asphalt_shingle_roof_albedo.ktx2",
+      "normal_url": "./materials_ktx2_1k/mat_asphalt_shingle_roof_normal.ktx2",
+      "orm_url": "./materials_ktx2_1k/mat_asphalt_shingle_roof_orm.ktx2",
+      "desktop_2k_upgrade_slot": "materials_ktx2_2k/mat_asphalt_shingle_roof_*.ktx2"
+    },
+    {
+      "material_id": "mat_cast_iron_storefront_dark",
+      "base_color_hex": "#23282D",
+      "roughness": 0.42,
+      "metallic": 0.55,
+      "wet_roughness": 0.18,
+      "default_color_epistemic_tier": 1,
+      "albedo_url": "./materials_ktx2_1k/mat_cast_iron_storefront_dark_albedo.ktx2",
+      "normal_url": "./materials_ktx2_1k/mat_cast_iron_storefront_dark_normal.ktx2",
+      "orm_url": "./materials_ktx2_1k/mat_cast_iron_storefront_dark_orm.ktx2",
+      "desktop_2k_upgrade_slot": "materials_ktx2_2k/mat_cast_iron_storefront_dark_*.ktx2"
     }
   ]
 }

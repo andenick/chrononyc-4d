@@ -3,7 +3,7 @@ import { INTERIOR_AND_PARTY_WALL_GLSL } from "./InteriorMappingChunk.glsl";
 
 /**
  * Shared Uniform Bundle injected across ALL ChronoNYC building MeshStandardMaterials.
- * Keeps 1 single compiled WebGLProgram across 183+91 streamed .glb tiles (RT-07 / WS14).
+ * Keeps 1 single compiled WebGLProgram across all streamed .glb primitives (Policy v2.0).
  *
  * Fragment Sampler Budget Audit (iOS Safari WebGL2 max = 16):
  *   1. map (KTX2 ETC1S sRGB albedo)
@@ -37,11 +37,13 @@ export interface ChronoSharedUniforms {
 }
 
 // Single module-level program cache key shared by every building material permutation!
-export const CHRONO_PBR_CACHE_KEY = "chrononyc_pbr_v2_I1_P1";
+export const CHRONO_PBR_CACHE_KEY = "chrononyc_pbr_v3_F7_M1";
 
 /**
- * Ensures every streamed .glb BufferGeometry exposes identical attribute names
- * (`aChronoTier` from COLOR_0, `aChronoMeta` from COLOR_1) without enabling vertexColors.
+ * Ensures every streamed .glb BufferGeometry exposes identical attributes:
+ *  - aChronoTier (vec3 from COLOR_0)
+ *  - aChronoMeta (vec4 from COLOR_1: R=partyScar, G=colorTier, B=soot, A=winStyle/10)
+ * Default fallback sets A = 0.0 so non-upgraded geometry NEVER gets accidental windows!
  */
 export function normalizeBuildingGeometryAttributes(geom: THREE.BufferGeometry): void {
   const posAttr = geom.getAttribute("position");
@@ -64,20 +66,30 @@ export function normalizeBuildingGeometryAttributes(geom: THREE.BufferGeometry):
 
   if (!geom.getAttribute("aChronoMeta")) {
     const col1 = geom.getAttribute("color_1") ?? geom.getAttribute("color1");
-    if (col1) {
+    if (col1 && col1.itemSize === 4) {
       geom.setAttribute("aChronoMeta", col1);
-    } else if (count > 0) {
-      const arr = new Float32Array(count * 3);
+    } else if (col1 && col1.itemSize === 3 && count > 0) {
+      // Promote legacy VEC3 COLOR_1 cleanly with A = 0.0 (safe no-windows default)
+      const arr = new Float32Array(count * 4);
       for (let i = 0; i < count; i++) {
-        arr[i * 3] = 0.0;
-        arr[i * 3 + 1] = 0.66;
-        arr[i * 3 + 2] = 0.16;
+        arr[i * 4] = col1.getX(i);
+        arr[i * 4 + 1] = col1.getY(i);
+        arr[i * 4 + 2] = col1.getZ(i);
+        arr[i * 4 + 3] = 0.0;
       }
-      geom.setAttribute("aChronoMeta", new THREE.BufferAttribute(arr, 3));
+      geom.setAttribute("aChronoMeta", new THREE.BufferAttribute(arr, 4));
+    } else if (count > 0) {
+      const arr = new Float32Array(count * 4);
+      for (let i = 0; i < count; i++) {
+        arr[i * 4] = 0.0;
+        arr[i * 4 + 1] = 0.66;
+        arr[i * 4 + 2] = 0.14;
+        arr[i * 4 + 3] = 0.0;
+      }
+      geom.setAttribute("aChronoMeta", new THREE.BufferAttribute(arr, 4));
     }
   }
 
-  // Provide aoMap UV channel alias if missing
   if (!geom.getAttribute("uv1") && geom.getAttribute("uv")) {
     geom.setAttribute("uv1", geom.getAttribute("uv"));
   }
@@ -92,16 +104,22 @@ export interface PbrMaterialSpec {
   metalness: number;
 }
 
+export interface BuildingShaderOptions {
+  isRuin?: boolean;
+  isSelected?: boolean;
+  cellSeed?: number;
+  allowWindows?: boolean;
+  floorHeightM?: number;
+  bayWidthM?: number;
+}
+
 /**
- * Create a MeshStandardMaterial extended with our single shared onBeforeCompile hook.
- * Zero per-tile closure generation!
+ * Create a MeshStandardMaterial extended with our single shared Policy v2.0 onBeforeCompile hook.
  */
 export function createChronoPbrMaterial(
   spec: PbrMaterialSpec,
   shared: ChronoSharedUniforms,
-  isRuin = false,
-  isSelected = false,
-  cellSeed = 1.0,
+  opts: BuildingShaderOptions = {},
 ): THREE.MeshStandardMaterial {
   const mat = new THREE.MeshStandardMaterial({
     color: new THREE.Color(spec.tintHex),
@@ -110,24 +128,21 @@ export function createChronoPbrMaterial(
     aoMap: spec.orm,
     roughnessMap: spec.orm,
     metalnessMap: spec.orm,
-    roughness: Math.max(0.2, Math.min(1.0, spec.roughness)),
+    roughness: Math.max(0.10, Math.min(1.0, spec.roughness)),
     metalness: spec.metalness,
     vertexColors: false,
     side: THREE.DoubleSide,
   });
 
-  mat.userData.chronoFlags = {
-    isRuin: isRuin ? 1.0 : 0.0,
-    isSelected: isSelected ? 1.0 : 0.0,
-    cellSeed,
-  };
-
   mat.customProgramCacheKey = () => CHRONO_PBR_CACHE_KEY;
 
-  // Bind a single deterministic structural shader hook referencing mat.userData via uniforms
-  const uIsRuin = { value: isRuin ? 1.0 : 0.0 };
-  const uIsSelected = { value: isSelected ? 1.0 : 0.0 };
-  const uCellSeed = { value: cellSeed };
+  const uIsRuin = { value: opts.isRuin ? 1.0 : 0.0 };
+  const uIsSelected = { value: opts.isSelected ? 1.0 : 0.0 };
+  const uCellSeed = { value: opts.cellSeed ?? 1.0 };
+  const uAllowWindows = { value: opts.allowWindows === false ? 0.0 : 1.0 };
+  const uFloorHeightM = { value: opts.floorHeightM ?? 3.3 };
+  const uBayWidthM = { value: opts.bayWidthM ?? 2.6 };
+
   mat.userData.uIsSelected = uIsSelected;
   mat.userData.uIsRuin = uIsRuin;
 
@@ -136,6 +151,9 @@ export function createChronoPbrMaterial(
       uIsRuin,
       uIsSelected,
       uCellSeed,
+      uAllowWindows,
+      uFloorHeightM,
+      uBayWidthM,
     });
 
     shader.vertexShader = shader.vertexShader
@@ -144,11 +162,11 @@ export function createChronoPbrMaterial(
         /* glsl */ `
         #include <common>
         attribute vec3 aChronoTier;
-        attribute vec3 aChronoMeta;
+        attribute vec4 aChronoMeta;
         varying vec3 vChronoWorldPos;
         varying vec3 vChronoWorldNormal;
         varying vec3 vChronoTier;
-        varying vec3 vChronoMeta;
+        varying vec4 vChronoMeta;
         varying vec2 vChronoUv;
         `,
       )
@@ -193,11 +211,14 @@ export function createChronoPbrMaterial(
         uniform float uIsRuin;
         uniform float uIsSelected;
         uniform float uCellSeed;
+        uniform float uAllowWindows;
+        uniform float uFloorHeightM;
+        uniform float uBayWidthM;
 
         varying vec3 vChronoWorldPos;
         varying vec3 vChronoWorldNormal;
         varying vec3 vChronoTier;
-        varying vec3 vChronoMeta;
+        varying vec4 vChronoMeta;
         varying vec2 vChronoUv;
 
         ${INTERIOR_AND_PARTY_WALL_GLSL}
@@ -215,39 +236,43 @@ export function createChronoPbrMaterial(
         /* glsl */ `
         #include <color_fragment>
         float isRoof = step(0.65, vChronoWorldNormal.y);
-        float isGroundPlinth = 1.0 - smoothstep(2.6, 3.2, vChronoWorldPos.y);
         float sootAmt = vChronoMeta.b;
         float partyScar = vChronoMeta.r * uPartyWallActive * (1.0 - isRoof);
+        float faceWinStyle = floor(vChronoMeta.a * 10.0 + 0.5);
 
         // Single-pass exposed party-wall scar (zero decal z-fighting!)
         if (partyScar > 0.35) {
-          diffuseColor.rgb = computePartyWallScar(diffuseColor.rgb, vChronoUv * 4.0, sootAmt);
+          diffuseColor.rgb = computePartyWallScar(diffuseColor.rgb, vChronoUv, sootAmt);
         }
 
         // Continuous weathering soot darkening (stronger near top parapets / ruins)
         float heightGrad = smoothstep(0.0, 22.0, vChronoWorldPos.y);
-        diffuseColor.rgb *= (1.0 - sootAmt * (0.28 + 0.26 * heightGrad));
+        diffuseColor.rgb *= (1.0 - sootAmt * (0.28 + 0.24 * heightGrad));
 
         // Rain wetness darkening
-        diffuseColor.rgb *= (1.0 - uRainWetness * 0.26);
+        diffuseColor.rgb *= (1.0 - uRainWetness * 0.24);
 
-        // Tangent-space 4x4 Interior Mapping windows on vertical non-scarred walls above plinth
+        // POLICY v2.0 STRICT GATE: Windows ONLY on faces explicitly tagged with COLOR_1.a >= 0.1
+        // AND structures permitting shader windows! Monuments, arches, fountains, colonnades,
+        // reservoirs, ruins, plinths, cornices, roofs, bulkheads & party walls STAY PURE MASONRY/METAL.
         vec3 chronoEmissiveAdd = vec3(0.0);
-        if (isRoof < 0.5 && isGroundPlinth < 0.5 && partyScar < 0.35) {
+        if (uAllowWindows > 0.5 && faceWinStyle >= 0.5 && isRoof < 0.5 && partyScar < 0.35 && uIsRuin < 0.5) {
           vec3 vDir = normalize(cameraPosition - vChronoWorldPos);
-          vec3 roomSample = sampleChronoInterior(
+          vec3 winSample = sampleChronoFenestration(
             uInteriorAtlasTex,
-            vChronoUv * 4.0,
+            vChronoUv,
             vDir,
             normalize(vChronoWorldNormal),
             uCellSeed,
             uNightWindowIntensity,
             uVacancyRate,
-            uIsRuin
+            faceWinStyle,
+            uFloorHeightM,
+            uBayWidthM
           );
-          if (roomSample.r >= 0.0) {
-            diffuseColor.rgb = roomSample * 0.72;
-            chronoEmissiveAdd = max(vec3(0.0), roomSample - vec3(0.35)) * uNightWindowIntensity * 0.85;
+          if (winSample.r >= 0.0) {
+            diffuseColor.rgb = winSample;
+            chronoEmissiveAdd = max(vec3(0.0), winSample - vec3(0.35)) * uNightWindowIntensity * 0.85;
           }
         }
 

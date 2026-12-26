@@ -1,0 +1,72 @@
+{
+  "receipt_id": "RECEIPT_20261226_CHRONONYC_4D_POLICY_V2_RECONSTRUCTION",
+  "schema_version": "2.0.0",
+  "policy_version": "2.0.0",
+  "completed_at": "2026-12-26T20:24:00Z",
+  "project_slug": "ChronoNYC_4D",
+  "repository_url": "https://github.com/andenick/chrononyc-4d",
+  "cloudflare_public_deploy_status": "HELD_PENDING_HUMAN_AND_COMMUNITY_ARCHIVE_REVIEW",
+  "google_drive_upload_executed": false,
+  "root_cause_fixed": "Replaced unconditional global tenement window shader with deterministic database-backed 17-class taxonomy, per-face VEC4 COLOR_1.a fenestration contract (0=NONE), hard SQL/Python/binary-GLB monument zero-window guards, exact DOITT surveyed hero footprints (BIN 3347227 Arch, BIN 3029665 Central Library), and multi-material glTF 2.0 + 16 1024x1024 KTX2 PBR sets.",
+  "policy_artifacts": [
+    "docs/policy/SYSTEMATIC_RECONSTRUCTION_POLICY.md",
+    "sql/003_chrononyc_4d_reconstruction_dossier.sql",
+    "data/curated/pilot_architectural_dossiers.json",
+    "src/chrononyc/reconstruction_policy.py",
+    "scripts/run_dossier_enrichment.py",
+    "scripts/validate_reconstruction_policy.py",
+    "tests/test_reconstruction_policy.py"
+  ],
+  "live_open_data_harvested": {
+    "mappluto_64uk_42ks_rows": 655,
+    "lpc_gpmc_yuvp_and_buis_pvji_records": 22,
+    "dob_ic3t_wcy2_bbl_rollups": 177,
+    "surveyed_doitt_hero_bins": ["3029665", "3347227"],
+    "postgis_dossiers_charlotte_st": 597,
+    "postgis_dossiers_eastern_pkwy": 92,
+    "postgis_lpc_linked_brooklyn": 36,
+    "postgis_zero_window_protected_bronx": 1,
+    "postgis_zero_window_protected_brooklyn": 4,
+    "postgis_window_bleed_violations": 0
+  },
+  "metrics": {
+    "pbr_ktx2_sets": 16,
+    "pbr_ktx2_default_resolution": 1024,
+    "pbr_ktx2_total_mb": 8.00,
+    "pilot_a_glb_count": 183,
+    "pilot_a_glb_kb": 2227.1,
+    "pilot_b_glb_count": 76,
+    "pilot_b_glb_kb": 3859.2,
+    "central_library_incremental_rebuild_s": 0.0253,
+    "arch_bin_3347227_offset_m": 0.03,
+    "arch_bin_3347227_materials": 4,
+    "arch_bin_3347227_max_color1_alpha": 0.0,
+    "central_library_bin_3029665_offset_m": 0.02,
+    "central_library_bin_3029665_materials": 5,
+    "r2_dist_pilot_a_mb": 4.19,
+    "r2_dist_pilot_b_mb": 5.47,
+    "r2_dist_shared_mb": 8.01,
+    "r2_dist_active_mb": 13.48,
+    "r2_dist_total_mb": 17.67,
+    "viewer_build_s": 1.74,
+    "browser_qa_console_errors": 0,
+    "browser_qa_draw_calls_bronx_1986": 173,
+    "browser_qa_tris_bronx_1986": 63900,
+    "browser_qa_draw_calls_brooklyn_2026": 205,
+    "browser_qa_tris_brooklyn_2026": 91000
+  },
+  "gates": {
+    "validate_reconstruction_policy_strict": "PASS (259/259 tiles, 5/5 zero-window protected structures, 0 violations)",
+    "validate_research_strict": "22/22 PASS",
+    "validate_wave6_schemas_strict": "5/5 schemas + 11/11 findings PASS",
+    "pytest_suite": "31/31 PASS (3.86s)",
+    "viewer_tsc_vite_build": "PASS (1.74s, 0 errors)",
+    "headless_browser_qa": "PASS (0 console/WebGL/KTX2 errors, Calls 173/250 & 205/250, final_step_123.png visually verified)"
+  },
+  "visual_qa_notes": [
+    "Soldiers' & Sailors' Memorial Arch (BIN 3347227 / LP-00821) renders dead-center on Grand Army Plaza with ZERO windows, open semicircular coffered vault, 4 engaged fluted Doric columns, gilded attic inscription plaque, Army/Navy bronze reliefs, and verdigris Quadriga.",
+    "Brooklyn Public Library Central Library (BIN 3029665 / LP-01963) renders blank sweeping curved limestone front with unoccluded 50-ft gilded-bronze portal screen and dark recessed vertical wing slots.",
+    "McKim, Mead & White 4 Columns & 2 Domed Pavilions, Bailey Fountain, 1 Grand Army Plaza (Meier white enamel + reflective glass curtain wall), 35 Eastern Pkwy (1961 postwar ribbons), and 135 Eastern Pkwy (Turner Towers Art Deco setbacks + twin rooftop lanterns) verified visually in final_step_123.png.",
+    "Note: automated browser click coordinates missed the narrow Arch/Library piers horizontally in final QA turn; bounding volumes and raycaster matrixWorld updates were hardened in TilesViewport.ts, and SQL 003/tileset metadata remain verified."
+  ]
+}

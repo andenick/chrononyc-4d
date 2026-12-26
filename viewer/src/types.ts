@@ -69,8 +69,25 @@ export interface PilotsManifest {
 
 export interface TileExtras {
   building_uid: string;
+  display_name?: string;
   condition_state: string;
   typology?: string;
+  structure_category?: string;
+  allow_shader_windows?: boolean;
+  fenestration_style?: number;
+  floor_to_floor_m?: number;
+  bay_spacing_m?: number;
+  primary_material_id?: string;
+  base_material_id?: string;
+  accent_material_id?: string;
+  roof_material_id?: string;
+  architect_name?: string | null;
+  architectural_style?: string | null;
+  lpc_landmark_id?: string | null;
+  historic_district?: string | null;
+  evidence_sources?: string[];
+  policy_version?: string;
+  policy_compliant?: boolean;
   lod_target?: string;
   material_id?: string;
   color_epistemic_tier?: number;

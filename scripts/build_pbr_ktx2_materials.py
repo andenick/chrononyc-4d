@@ -104,6 +104,45 @@ def _synthesize_pattern(mat_id: str, seed: int, res: int) -> tuple[np.ndarray, n
         height = 0.25 + 0.75 * ry
         ao = 0.65 + 0.35 * np.clip(ry * 2.5, 0.0, 1.0)
         var = (fbm - 0.5) * 0.08 - (1.0 - ry) * 0.08
+    elif "enamel_panel" in mat_id:
+        # Richard Meier white enameled aluminum rain-screen panels (crisp grid seams)
+        rows = 4
+        cols = 4
+        ry = (yy % (res / rows)) / (res / rows)
+        rx = (xx % (res / cols)) / (res / cols)
+        seam = (ry < 0.025) | (rx < 0.025)
+        height = np.where(seam, 0.28, 0.88 + 0.04 * fbm)
+        ao = np.where(seam, 0.68, 0.98)
+        var = np.where(seam, -0.22, (fbm - 0.5) * 0.04)
+    elif "curtain_wall" in mat_id:
+        # Reflective architectural curtain wall glazing with slim aluminum transoms
+        rows = 4
+        cols = 4
+        ry = (yy % (res / rows)) / (res / rows)
+        rx = (xx % (res / cols)) / (res / cols)
+        mullion = (ry < 0.035) | (rx < 0.03)
+        height = np.where(mullion, 0.85, 0.45 + 0.05 * fbm)
+        ao = np.where(mullion, 0.88, 0.96)
+        var = np.where(mullion, -0.35, (fbm - 0.5) * 0.14)
+    elif "shingle" in mat_id:
+        rows = 16
+        cols = 12
+        row_h = res / rows
+        col_w = res / cols
+        row_idx = np.floor(yy / row_h).astype(np.int32)
+        x_shift = (xx + (row_idx % 2) * (col_w * 0.5)) % res
+        ry = (yy % row_h) / row_h
+        rx = (x_shift % col_w) / col_w
+        gap = (ry < 0.09) | (rx < 0.05)
+        tab_hash = ((row_idx * 29 + np.floor(x_shift / col_w).astype(np.int32) * 13) % 9) / 9.0
+        height = np.where(gap, 0.28, 0.68 + 0.18 * ry + 0.10 * fbm)
+        ao = np.where(gap, 0.60, 0.90 + 0.08 * ry)
+        var = np.where(gap, -0.28, (tab_hash - 0.5) * 0.22 + (fbm - 0.5) * 0.16)
+    elif "cast_iron" in mat_id:
+        rib = 0.5 + 0.5 * np.sin((xx / res) * 2.0 * np.pi * 8.0)
+        height = 0.50 + 0.25 * rib + 0.15 * fbm
+        ao = 0.78 + 0.22 * rib
+        var = (fbm - 0.5) * 0.18 + (rib - 0.5) * 0.12
     elif "cornice" in mat_id:
         rib = 0.5 + 0.5 * np.sin((xx / res) * 2.0 * np.pi * 16.0)
         height = 0.4 + 0.45 * rib + 0.15 * fbm
@@ -123,6 +162,42 @@ def _synthesize_pattern(mat_id: str, seed: int, res: int) -> tuple[np.ndarray, n
             ao = np.where(flue | tar, 0.55, ao)
 
     return var.astype(np.float32), height.astype(np.float32), ao.astype(np.float32)
+
+
+EXTRA_ARCHITECTURAL_MATERIALS = [
+    {
+        "material_id": "mat_meier_white_enamel_panel",
+        "base_color_hex": "#ECEFF1",
+        "roughness": 0.26,
+        "metallic": 0.35,
+        "wet_roughness": 0.12,
+        "default_color_epistemic_tier": 1,
+    },
+    {
+        "material_id": "mat_curtain_wall_architectural_glass",
+        "base_color_hex": "#4C6B80",
+        "roughness": 0.12,
+        "metallic": 0.72,
+        "wet_roughness": 0.06,
+        "default_color_epistemic_tier": 1,
+    },
+    {
+        "material_id": "mat_asphalt_shingle_roof",
+        "base_color_hex": "#3B3E44",
+        "roughness": 0.90,
+        "metallic": 0.0,
+        "wet_roughness": 0.35,
+        "default_color_epistemic_tier": 1,
+    },
+    {
+        "material_id": "mat_cast_iron_storefront_dark",
+        "base_color_hex": "#23282D",
+        "roughness": 0.42,
+        "metallic": 0.55,
+        "wet_roughness": 0.18,
+        "default_color_epistemic_tier": 1,
+    },
+]
 
 
 def _encode_ktx2(png_path: Path, ktx2_path: Path, mode: str) -> None:
@@ -180,6 +255,7 @@ def _build_interior_atlas(out_png: Path, res: int = 1024) -> None:
 
 def main() -> int:
     swatches = json.loads(SWATCHES_PATH.read_text(encoding="utf-8"))
+    all_materials = list(swatches["materials"]) + EXTRA_ARCHITECTURAL_MATERIALS
     OUT_VIEWER.mkdir(parents=True, exist_ok=True)
     OUT_R2.mkdir(parents=True, exist_ok=True)
     tmp_dir = Path("/tmp/chrononyc_pbr_build")
@@ -187,7 +263,7 @@ def main() -> int:
 
     manifest_entries = []
     total_bytes = 0
-    for idx, mat in enumerate(swatches["materials"]):
+    for idx, mat in enumerate(all_materials):
         mid = mat["material_id"]
         base = _hex_to_rgb(mat["base_color_hex"])
         var, height, ao = _synthesize_pattern(mid, seed=100 + idx * 13, res=SIZE)
@@ -241,6 +317,7 @@ def main() -> int:
 
     manifest = {
         "catalog_id": swatches["catalog_id"],
+        "policy_version": "2.0.0",
         "packing": "R=AO, G=Roughness, B=Metalness (UASTC linear)",
         "default_resolution": SIZE,
         "interior_atlas_url": f"./materials_ktx2_1k/{int_ktx.name}",

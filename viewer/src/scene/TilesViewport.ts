@@ -108,6 +108,8 @@ export class TilesViewport {
     this.renderer.toneMappingExposure = 1.08;
     this.renderer.shadowMap.enabled = true;
     this.renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    this.renderer.shadowMap.autoUpdate = false;
+    this.renderer.shadowMap.needsUpdate = true;
 
     this.scene = new THREE.Scene();
     this.scene.background = new THREE.Color("#0f172a");
@@ -374,8 +376,9 @@ export class TilesViewport {
       this.camera.position.set(-148, 114, 165);
       this.controls.target.set(0, 8, 0);
     } else {
-      this.camera.position.set(-225, 168, -175);
-      this.controls.target.set(10, 10, 60);
+      // Frame Bailey Fountain, Soldiers' & Sailors' Arch, McKim Columns, Central Library & 1-35 Eastern Pkwy
+      this.camera.position.set(-245, 96, -32);
+      this.controls.target.set(-24, 18, 66);
     }
     this.controls.update();
 
@@ -422,23 +425,41 @@ export class TilesViewport {
       const extras = e.tile?.extras;
       if (!extras || !extras.building_uid) return;
 
-      const matId = extras.material_id ?? "mat_bronx_buff_ironspot_tapestry_brick";
-      const spec = this.pbrSpecs.get(matId) ?? this.fallbackPbrSpec;
-      const isRuin = extras.condition_state === "ruin";
+      const defaultMatId = extras.primary_material_id ?? extras.material_id ?? "mat_bronx_buff_ironspot_tapestry_brick";
+      const isRuin = extras.condition_state === "ruin" || extras.structure_category === "ruin_shell_fire_damaged";
+      const allowWindows = extras.allow_shader_windows === true && !isRuin;
+      const floorHeightM = extras.floor_to_floor_m ?? 3.3;
+      const bayWidthM = extras.bay_spacing_m ?? 2.6;
       const seed = (extras.building_uid.length * 13.7 + (extras.height_m || 10)) % 97;
       const mats: THREE.MeshStandardMaterial[] = [];
       const meshes: THREE.Mesh[] = [];
 
+      let meshIdx = 0;
       e.scene.traverse((obj) => {
         if (obj instanceof THREE.Mesh) {
           normalizeBuildingGeometryAttributes(obj.geometry);
-          const mat = createChronoPbrMaterial(spec, this.sharedUniforms, isRuin, false, seed);
+          obj.geometry.computeBoundingBox();
+          obj.geometry.computeBoundingSphere();
+          const origMatName = Array.isArray(obj.material)
+            ? obj.material[0]?.name
+            : (obj.material as THREE.Material | undefined)?.name;
+          const resolvedMatId = origMatName && this.pbrSpecs.has(origMatName) ? origMatName : defaultMatId;
+          const spec = this.pbrSpecs.get(resolvedMatId) ?? this.fallbackPbrSpec;
+          const mat = createChronoPbrMaterial(spec, this.sharedUniforms, {
+            isRuin,
+            isSelected: false,
+            cellSeed: seed,
+            allowWindows,
+            floorHeightM,
+            bayWidthM,
+          });
           obj.material = mat;
-          obj.castShadow = true;
+          obj.castShadow = meshIdx === 0 || Boolean(extras.has_hero_geometry);
           obj.receiveShadow = true;
           mats.push(mat);
           meshes.push(obj);
           this.meshToExtras.set(obj, extras);
+          meshIdx++;
         }
       });
 
@@ -449,7 +470,9 @@ export class TilesViewport {
         meshes,
       });
 
+      tiles.group.updateMatrixWorld(true);
       this.applyTemporalFilter();
+      this.renderer.shadowMap.needsUpdate = true;
       this.depthDirty = true;
     });
 
@@ -554,6 +577,7 @@ export class TilesViewport {
     );
 
     this.callbacks.onWeatherUpdate(wState);
+    this.renderer.shadowMap.needsUpdate = true;
     this.depthDirty = true;
   }
 
@@ -567,6 +591,7 @@ export class TilesViewport {
       for (const m of rec.meshes) m.visible = show;
       if (show) visibleCount += 1;
     }
+    this.renderer.shadowMap.needsUpdate = true;
     this.callbacks.onStatsUpdate(
       this.tileRecords.size,
       visibleCount,
