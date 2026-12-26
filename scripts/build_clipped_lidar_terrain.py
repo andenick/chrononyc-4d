@@ -15,6 +15,7 @@ import numpy as np
 from PIL import Image
 from pyproj import Transformer
 
+from chrononyc.geodesy import origin_ellipsoid_m
 from chrononyc.dual_slice_pipeline import PILOT_ZONES, xyz_tile_bounds_wgs84
 from chrononyc.nyc_ingestor import lonlat_to_xyz_tile
 
@@ -163,6 +164,8 @@ def build_pilot_terrain(slug: str) -> dict:
     cfg = PILOT_ZONES[slug]
     bounds, enu = _pilot_enu_bounds(slug)
     info = NOAA_DEM_URLS[slug]
+    # Validate the vertical grid before downloading a DEM or writing tiles.
+    origin_h = origin_ellipsoid_m(cfg.center_lon, cfg.center_lat, cfg.default_navd88_ft)
     raw_tif = _clip_noaa_dem_vsicurl(slug, bounds)
     raw_mb = round(raw_tif.stat().st_size / (1024 * 1024), 3)
 
@@ -176,11 +179,8 @@ def build_pilot_terrain(slug: str) -> dict:
     # NOAA 2017 NYC topobathy BE DEM is NAVD88 feet -> convert to meters if values look like NYC ft (40..300)
     arr_m = arr_clean * FTUS_TO_M if med > 35.0 else arr_clean
 
-    # Transform pilot center via compound EPSG:2263+6360 -> EPSG:4978 to record GEOID18 ellipsoidal height
-    tf_2263 = Transformer.from_crs("EPSG:4326", "EPSG:2263", always_xy=True)
-    tf_4978 = Transformer.from_crs("EPSG:2263+6360", "EPSG:4978", always_xy=True)
-    x_ft, y_ft = tf_2263.transform(cfg.center_lon, cfg.center_lat)
-    ex, ey, ez = tf_4978.transform(x_ft, y_ft, cfg.default_navd88_ft)
+    tf_4978 = Transformer.from_crs("EPSG:4979", "EPSG:4978", always_xy=True)
+    ex, ey, ez = tf_4978.transform(cfg.center_lon, cfg.center_lat, origin_h, errcheck=True)
 
     # Resample to 129x129 ENU grid
     pil_h = Image.fromarray(arr_m, mode="F").resize((GRID_RES, GRID_RES), Image.Resampling.BILINEAR)

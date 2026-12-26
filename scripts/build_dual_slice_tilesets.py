@@ -43,6 +43,8 @@ from chrononyc.incremental_tile_rebuilder import (
     compute_detail_readiness,
     rebuild_dirty_leaf_tiles,
 )
+from chrononyc.geodesy import origin_ellipsoid_m
+from chrononyc.mesh_bounds import mesh_box, union_box
 from chrononyc.license_firewall import evaluate_asset_export
 from chrononyc.reconstruction_policy import classify_facade_edges
 from chrononyc.tileset_packager import wgs84_to_ecef_enu_transform
@@ -164,10 +166,7 @@ def _compile_pilot(
     dossiers_path = data_dir / f"{pilot_slug}_dossiers.json"
     dossiers_map: dict[str, dict[str, Any]] = json.loads(dossiers_path.read_text(encoding="utf-8")) if dossiers_path.exists() else {}
 
-    t_to_2263 = Transformer.from_crs("EPSG:4326", "EPSG:2263", always_xy=True)
-    t_comp_to_4979 = Transformer.from_crs("EPSG:2263+6360", "EPSG:4979", always_xy=True)
-    e0, n0 = t_to_2263.transform(cfg.center_lon, cfg.center_lat)
-    _, _, origin_h_ellip = t_comp_to_4979.transform(e0, n0, cfg.default_navd88_ft)
+    origin_h_ellip = origin_ellipsoid_m(cfg.center_lon, cfg.center_lat, cfg.default_navd88_ft)
     project_ll = _geodetic_to_enu_projector(cfg.center_lon, cfg.center_lat, origin_h_ellip)
 
     out_dir = repo_root / "r2_dist" / r2_subdir
@@ -373,6 +372,13 @@ def _compile_pilot(
             rec["hero_offset_xz"] = [round(cx_h, 3), round(-cy_h, 3)]
             rec["hero_yaw_rad"] = float((rec.get("dossier") or {}).get("yaw_rad", 0.0))
 
+    # Policy can change independently of a geometry digest. Check every
+    # record before touching cached meshes, including removal of stale leaves.
+    for rec in build_records:
+        fw = evaluate_asset_export(rec["license_tier"], ["aliked", "sam2"], rec["narrative"])
+        if not fw.export_allowed_public_tiles:
+            raise PermissionError(f"Blocked by license firewall for {rec['building_uid']}: {fw.reason}")
+
     # Remove stale orphaned .glb meshes not in current build_records
     active_glb_names = {f"{rec['building_uid']}.glb" for rec in build_records}
     for old_glb in meshes_dir.glob("*.glb"):
@@ -380,9 +386,6 @@ def _compile_pilot(
             old_glb.unlink()
 
     def _compile_one(rec: dict[str, Any], out_glb: Path) -> Path:
-        fw = evaluate_asset_export(rec["license_tier"], ["aliked", "sam2"], rec["narrative"])
-        if not fw.export_allowed_public_tiles:
-            raise PermissionError(f"Blocked by license firewall for {rec['building_uid']}: {fw.reason}")
         hb = rec.get("hero_builder")
         off_raw = rec.get("hero_offset_xz", (0.0, 0.0))
         off = (float(off_raw[0]), float(off_raw[1]))
@@ -427,28 +430,17 @@ def _compile_pilot(
     for rec in build_records:
         uid = rec["building_uid"]
         out_glb = meshes_dir / f"{uid}.glb"
-        if not out_glb.exists():
-            continue
-        ring_enu = rec["ring_enu"]
-        xs = [pt[0] for pt in ring_enu]
-        ys = [pt[1] for pt in ring_enu]
-        xmin, xmax = min(xs), max(xs)
-        ymin, ymax = min(ys), max(ys)
-        cx, cy = 0.5 * (xmin + xmax), 0.5 * (ymin + ymax)
-        hx = max(0.5 * (xmax - xmin), 2.0)
-        hy = max(0.5 * (ymax - ymin), 2.0)
-        hz = max(0.5 * rec["height_m"], 2.0)
-
+        box = mesh_box(out_glb)
         total_glb_bytes += out_glb.stat().st_size
         built_count += 1
-        max_extent = max(max_extent, abs(xmin), abs(xmax), abs(ymin), abs(ymax), rec["height_m"] * 2.0)
+        # Preserve the existing footprint-based geometricError budget.
+        footprint_extent = max(max(abs(x), abs(y)) for x, y in rec["ring_enu"])
+        max_extent = max(max_extent, footprint_extent, rec["height_m"] * 2.0)
         interval = parse_edtf(rec["edtf_span"])
         d = rec.get("dossier") or {}
 
         children.append({
-            "boundingVolume": {
-                "box": [round(cx, 3), round(cy, 3), round(hz, 3), round(hx, 3), 0.0, 0.0, 0.0, round(hy, 3), 0.0, 0.0, 0.0, round(hz, 3)]
-            },
+            "boundingVolume": {"box": box},
             "geometricError": 0.0,
             "refine": "ADD",
             "content": {"uri": f"meshes/{uid}.glb"},
@@ -512,7 +504,7 @@ def _compile_pilot(
         "root": {
             "transform": [round(v, 8) for v in wgs84_to_ecef_enu_transform(cfg.center_lon, cfg.center_lat, origin_h_ellip)],
             "boundingVolume": {
-                "box": [0.0, 0.0, round(max_extent * 0.25, 3), round(max_extent, 3), 0.0, 0.0, 0.0, round(max_extent, 3), 0.0, 0.0, 0.0, round(max_extent * 0.25, 3)]
+                "box": union_box(child["boundingVolume"]["box"] for child in children)
             },
             "geometricError": round(max_extent * 0.5, 2),
             "refine": "ADD",

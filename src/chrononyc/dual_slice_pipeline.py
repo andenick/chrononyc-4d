@@ -356,7 +356,7 @@ def join_and_save_duckdb(
             "block": str(row.get("block") or ""),
             "lot": str(row.get("lot") or ""),
             "address": str(row.get("address") or ""),
-            "owner_exempt_flag": bool(_safe_float(row.get("exempttot") or 0) > 0),
+            "owner_exempt_flag": bool((_safe_float(row.get("exempttot")) or 0) > 0),
             "bldgclass": str(row.get("bldgclass") or ""),
             "landuse": str(row.get("landuse") or ""),
             "yearbuilt": _safe_int(row.get("yearbuilt")),
@@ -423,7 +423,8 @@ def join_and_save_duckdb(
         height_m = round((rec["height_roof_ft"] or 24.0) * FTUS_TO_M, 2)
         if height_m < 2.5:
             height_m = 6.0
-        elev_m = round((rec["ground_elevation_ft"] or cfg.default_navd88_ft) * FTUS_TO_M, 2)
+        ground_ft = rec["ground_elevation_ft"]
+        elev_m = round((cfg.default_navd88_ft if ground_ft is None else ground_ft) * FTUS_TO_M, 2)
         year_built = rec["year_built"] or 1940
         stories = rec["numfloors"]
         address = rec["address"]
@@ -464,6 +465,7 @@ def join_and_save_duckdb(
             "units_res": rec["unitsres"],
             "height_m": height_m,
             "ground_elevation_m": elev_m,
+            "ground_elevation_source": "pilot_default" if ground_ft is None else "building",
             "is_showcase_block": is_showcase,
             "condition_state": "rebuilt" if int(year_built) >= 1983 and cfg.slug == "charlotte_st" else "intact",
             "epistemic_tier": 1 if rec["geom_source"] == "Photogrammetric" else 2,
@@ -497,7 +499,7 @@ def _safe_int(val: Any) -> int | None:
         if val is None or str(val).strip() == "":
             return None
         return int(float(val))
-    except (ValueError, TypeError):
+    except (ValueError, TypeError, OverflowError):
         return None
 
 
@@ -505,8 +507,9 @@ def _safe_float(val: Any) -> float | None:
     try:
         if val is None or str(val).strip() == "":
             return None
-        return float(val)
-    except (ValueError, TypeError):
+        result = float(val)
+        return result if math.isfinite(result) else None
+    except (ValueError, TypeError, OverflowError):
         return None
 
 
