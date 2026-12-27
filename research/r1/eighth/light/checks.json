@@ -1,0 +1,179 @@
+{
+  "accepted": false,
+  "public": false,
+  "light": "3f84a6a9b8786fd2129db1d80eb620494448ff24212672de90da65af894765ca",
+  "scene": "c7947f9ecc6c4dcdcddb88decd8f4d028e663b587174aed2580e81e38b5ec2d8",
+  "payload": "5f374736160ecd890ad2462236d0f0501f58cf7d387e3f4b08cb04a4bee0a55a",
+  "areas": {
+    "charlotte_st": {
+      "images": {
+        "1924": {
+          "native": 0.999795,
+          "shifted": 0.727756,
+          "mae": 0.637,
+          "pixels": 504000,
+          "pass_transfer": true
+        },
+        "1951": {
+          "native": 0.999845,
+          "shifted": 0.753768,
+          "mae": 0.772,
+          "pixels": 504000,
+          "pass_transfer": true
+        },
+        "1996": {
+          "native": 0.989985,
+          "shifted": 0.443733,
+          "mae": 3.003,
+          "pixels": 504000,
+          "pass_transfer": true
+        },
+        "2024": {
+          "native": 0.996055,
+          "shifted": 0.59591,
+          "mae": 2.021,
+          "pixels": 504000,
+          "pass_transfer": true
+        }
+      },
+      "index": "b4a3b6be125975fbab9f8e94651a12954a2e14543e6f27c2329c264edbfb7234",
+      "captures": 104,
+      "matrix": 60,
+      "solar_max_error_deg": 0.005388245638300759,
+      "max_pose_residual": 2.2820358935859986e-08,
+      "station": 12,
+      "ray_hits": {
+        "bldg_bx_b2939_2009865": 60
+      },
+      "max_draws": 9
+    },
+    "eastern_pkwy": {
+      "images": {
+        "1924": {
+          "native": 0.99928,
+          "shifted": 0.588755,
+          "mae": 1.333,
+          "pixels": 504000,
+          "pass_transfer": true
+        },
+        "1951": {
+          "native": 0.999644,
+          "shifted": 0.551175,
+          "mae": 0.847,
+          "pixels": 504000,
+          "pass_transfer": true
+        },
+        "1996": {
+          "native": 0.991739,
+          "shifted": 0.533078,
+          "mae": 3.133,
+          "pixels": 504000,
+          "pass_transfer": true
+        },
+        "2024": {
+          "native": 0.996389,
+          "shifted": 0.684547,
+          "mae": 2.489,
+          "pixels": 504000,
+          "pass_transfer": true
+        }
+      },
+      "index": "344651b4bee946281e26dcfd1db86d0749bc67a8541b80e6e7642a9fc67dd854",
+      "captures": 275,
+      "matrix": 200,
+      "solar_max_error_deg": 0.006366109023218769,
+      "max_pose_residual": 2.4263727027573623e-08,
+      "station": 40,
+      "ray_hits": {
+        "bldg_bk_central_library_1941": 120,
+        "None": 80
+      },
+      "max_draws": 9
+    },
+    "union_square": {
+      "images": {
+        "1924": {
+          "native": 0.999428,
+          "shifted": 0.765477,
+          "mae": 0.604,
+          "pixels": 504000,
+          "pass_transfer": true
+        },
+        "1951": {
+          "native": 0.999875,
+          "shifted": 0.667508,
+          "mae": 0.497,
+          "pixels": 504000,
+          "pass_transfer": true
+        },
+        "1996": {
+          "native": 0.995753,
+          "shifted": 0.528776,
+          "mae": 4.016,
+          "pixels": 504000,
+          "pass_transfer": true
+        },
+        "2024": {
+          "native": 0.997893,
+          "shifted": 0.581921,
+          "mae": 1.661,
+          "pixels": 504000,
+          "pass_transfer": true
+        }
+      },
+      "index": "a8322b58a809286ce7b8efd66768b123d4f000affa7ce798bace157a878d7cef",
+      "captures": 123,
+      "matrix": 80,
+      "solar_max_error_deg": 0.009097042585722193,
+      "max_pose_residual": 2.183924152632244e-09,
+      "station": 16,
+      "ray_hits": {
+        "context": 40,
+        "5zhs-2jue-235444-0": 40
+      },
+      "max_draws": 11
+    },
+    "astoria_33_31": {
+      "images": {
+        "1924": {
+          "native": 0.999701,
+          "shifted": 0.588157,
+          "mae": 0.805,
+          "pixels": 504000,
+          "pass_transfer": true
+        },
+        "1951": {
+          "native": 0.999806,
+          "shifted": 0.480143,
+          "mae": 0.778,
+          "pixels": 504000,
+          "pass_transfer": true
+        },
+        "1996": {
+          "native": 0.995919,
+          "shifted": 0.24798,
+          "mae": 2.8,
+          "pixels": 504000,
+          "pass_transfer": true
+        },
+        "2024": {
+          "native": 0.997859,
+          "shifted": 0.253607,
+          "mae": 2.288,
+          "pixels": 504000,
+          "pass_transfer": true
+        }
+      },
+      "index": "05c4708e07108ff28da4ef0d2a59ee15100c7f4962f8684fb50f6c730edbfa39",
+      "captures": 116,
+      "matrix": 80,
+      "solar_max_error_deg": 0.005214362767816283,
+      "max_pose_residual": 1.034777596942149e-09,
+      "station": 16,
+      "ray_hits": {
+        "None": 80
+      },
+      "max_draws": 15
+    }
+  }
+}

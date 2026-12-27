@@ -1,0 +1,84 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<link rel="icon" href="data:,"><title>ChronoNYC 4D · Four places, four aerials</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;max-width:1190px;background:#101d28;color:#f8f4e9;font:16px/1.5 system-ui;padding:clamp(12px,3vw,38px)}
+header,nav,.controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+header{justify-content:space-between;border-bottom:1px solid #52616a;padding-bottom:12px}
+small,label{color:#c6d6db}
+strong{color:#ffc579}
+h1{font:normal clamp(32px,5vw,60px)/1.04 Georgia,serif;margin:24px 0 18px}
+h2{font-size:1.13em;margin-top:0}
+button{background:#203341;border:1px solid #5a727e;border-radius:6px;color:inherit;font:inherit;cursor:pointer;padding:9px 13px;min-height:44px}
+button[aria-pressed=true]{color:#152331;background:#ffcb8a;border-color:#ffcb8a}
+button:focus-visible,input:focus-visible{outline:3px solid #70dedd;outline-offset:3px}
+article{display:grid;grid-template-columns:minmax(0,2.25fr) minmax(255px,1fr);gap:24px;margin:18px 0}
+section{min-width:0}
+figure{position:relative;margin:0 0 8px}
+img{display:block;width:100%;height:auto;border-radius:5px}
+#top{position:absolute;inset:0;clip-path:inset(0 0 0 50%)}
+#bar{position:absolute;inset:0 auto 0 50%;border-left:2px solid #ffca85}
+input{width:100%;accent-color:#ffbf6b;cursor:ew-resize;margin:0;min-height:36px}
+.controls{justify-content:space-between;margin:8px 0}
+aside{background:#1b2d3b;border-radius:8px;padding:16px}
+aside p{margin:8px 0 14px}
+footer{border-top:1px solid #52616a;padding-top:12px;color:#c6d6db;font-size:.86em}
+a{color:#ffcb8a}
+@media(max-width:800px){article{display:block}aside{margin-top:18px}button{padding:7px 10px}nav button{flex:auto}}
+</style>
+<header><b>ChronoNYC <strong>4D</strong></b><small>Private review · R1 open</small></header>
+<h1>Four places, four aerials</h1>
+<nav id="areas" aria-label="Area"></nav>
+<article><section>
+<div class="controls"><nav id="years" aria-label="Aerial year"></nav><small>220 m across · north up</small></div>
+<figure><img id="base" width="900" height="560" alt=""><img id="top" width="900" height="560" alt=""><div id="bar"></div></figure>
+<label for="wipe">Slide to compare the aerial on the left with the model on the right</label>
+<input id="wipe" type="range" min="0" max="100" value="50">
+<div class="controls"><button id="only">Aerial only</button><button id="split">Split</button><button id="model">Model only</button><button id="old" aria-pressed="false">Earlier model</button></div>
+<strong id="status" role="status"></strong><br><small>The clay shapes always show July 2026 estimates. Changing the photograph cannot establish which buildings existed then.</small>
+</section><aside><h2 id="name"></h2><img id="detail" width="900" height="560" alt=""><small>15 July 2026 · 17:00 solar time · simulated wet ground</small><p id="note"></p></aside></article>
+<footer>NYC OTI aerials, cropped and projected under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Geometry derived from NYC Open Data and provisional studies. Tree estimates use NYC Parks street observations. Daily weather comes from NOAA Central Park. Locations, shadows and field conditions remain unverified.</footer>
+<script>
+const packet=/*PACKET*/null;
+const el=k=>document.getElementById(k);
+let area="charlotte_st",year="2024",old=false;
+function split(value){
+  el("wipe").value=value;
+  el("top").style.clipPath="inset(0 0 0 "+value+"%)";
+  el("bar").style.left=value+"%";
+  el("bar").hidden=value==0||value==100;
+  el("wipe").setAttribute("aria-valuetext",value+" percent aerial");
+}
+function draw(){
+  const a=packet[area],pair=a.years[year];
+  el("base").src=pair.photo;
+  el("base").alt=a.title+" aerial from "+year;
+  el("top").src=old?pair.baseline:pair.overlay;
+  el("top").alt="July 2026 schematic shapes over the same aerial";
+  el("detail").src=a.detail;
+  el("detail").alt="Simulated late afternoon at "+a.title;
+  el("old").hidden=!pair.baseline;
+  el("old").setAttribute("aria-pressed",String(old));
+  el("name").textContent=a.title;
+  el("note").textContent=a.text;
+  el("status").textContent=year+" aerial · "+(old?"earlier version of the 2026 model":"2026 study");
+  for(const b of document.querySelectorAll("nav button"))b.setAttribute("aria-pressed",String([year,area].includes(b.value)));
+}
+for(const [key,keys] of [["areas",Object.keys(packet)],["years",Object.keys(packet[area].years)]]){
+  for(const k of keys){
+    const b=document.createElement("button");
+    b.textContent=key==="areas"?packet[k].title:k;
+    b.value=k;
+    b.onclick=()=>{if(key==="areas"){area=k;old=false}else year=k;draw()};
+    el(key).append(b);
+  }
+}
+el("old").onclick=()=>{old=!old;draw();if(el("wipe").value==="100")split(50)};
+el("only").onclick=()=>split(100);
+el("model").onclick=()=>split(0);
+el("split").onclick=()=>split(50);
+el("wipe").oninput=e=>split(e.target.value);
+split(50);draw();
+</script></html>

@@ -1,0 +1,29 @@
+{
+  "base": "bae082a6e45bec2d534f0950aacf4b6b28ce4206",
+  "pilot": "41d90933f282ceccd2512b254f5d1d06425ab48540d34a65b40f7886d72388e0",
+  "compact": "77dc5b7bd33a6d2ada6383040b44a4da2342958174e92b51b3abb7c48b23236f",
+  "prior": {
+    "verification.json": "755b2ffc61076c7fca836d6e7a30bd22ca63ea805cf460ae1e85c39c5e5a32d6",
+    "display.csv": "0c6fbdb90a8c0c5715c291f4067a3ee4ec52e69ec478aeca272258a6b769f08f",
+    "scores.csv": "b247f0245a1729c10a0f2891650480918690dac5ca215a8916694f2bf33dc01b",
+    "scores.json": "9b60ed5d754429cbd03c893bdedec237816ce6a1144750686c8d9d7cc36d7819"
+  },
+  "sun": [
+    -0.0,
+    0.594568133354187,
+    0.8040452599525452
+  ],
+  "scene": "Brooklyn, 2026-02-14 at noon, inventory locked, 1160x760. Match original 1996 ordinary, none and image controls, including native buffers. Unchanged production code. Only test-time model and ground snow uniforms may change.",
+  "levels": [
+    0,
+    0.2125,
+    0.425,
+    0.7125,
+    1
+  ],
+  "poses": "First 1996 then 1951 on same default camera. New reserve 1951 camera after one drag 368,394 to 329,405. Wait for same pose as R1AG method. No previous held-out view used for tuning.",
+  "decision": "For each case include the five levels, actual cover repeat, source-only and classification tag. Full, pure three-by-three ground and common interior. R1AG correlations, strict better than each of 8 alternatives, >100 and >=25% retained. Preserve failures and identical pixels, do not infer exposure or actual snow. Compare paired differences for opposite photographic inputs.",
+  "live": "Add on-demand historical source and question access to the real four-area compact app while retaining every baseline camera, selection hold and independent clock. Exercise failure recovery, narrow focus and actual source hash matching. No new geometry.",
+  "public": false,
+  "rounds": 0
+}

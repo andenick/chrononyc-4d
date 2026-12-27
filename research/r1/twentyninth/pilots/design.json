@@ -1,0 +1,10 @@
+{
+ "base":"09c7bad","accepted":false,"public":false,
+ "frozen":{"index":"4851519a5623bcc9ade8dbcbe21d6b885c6c1837430a7b8faaa373f6ef39c677","glb":"2211017c4391d43790ccf065b35705a6163cfc55037a25ade0534c6b1ac4a69a","scene":"b58bc53d1ff5f33e3828b396b47b085d756f335bb608b1b075fefcf5ec0945"},
+ "target":"1500 Boston Road 2010278. R1AB reviewer already saw 1996 and 2024 imagery and the 20.69 m roof. Blind to cell values only. No 1977 inference.",
+ "split":"NOAA 4920 design field 2013–14, flight 9306 2017 validation. Use native first returns, class 2 median 0–8m around footprint, scene x east y north. Unknown cells stay blank.",
+ "fit":"1 m square lattice snapped to integer scene axes. Within the footprint eroded by 1 m, group 4-connected cells n>=2 first returns and median at least 4 m below 20.69. Largest cluster a discovery if >=4 cells. Compare medians, upper/lower quantiles, multiple-return fraction, low structure vs canopy and repeat on identical bins. Same rule also flag high discrepancies. No fitted offset. Test +/-2 m translations and a 20 m east control off site. Compare neighboring BIN 2010279, modern 2010282 and school 2009865. Report missing packets by footprint. Distinguish a low-return volume from a full-height opening.",
+ "facades":"Derive front proxy discrepancy from inside vs outside 1 m distance bands on outer wall away from low cells. Only assess roof support, not vertical walls from nadir. Inspect edge cross-sections visually and dates in OTI 1924,1951,1996,2024.",
+ "Brooklyn":"Pavilion candidates from R1AB. Within 0-2 and 4-6 m compare multiple return share, plan occupancy 4-7m and >9 m, west/east/failed and 20m east. Estimate canopy risk, not materials or footing.",
+ "controls":"No protected changes, viewer edits or external services. Retain rejected hypotheses. Local research only."
+}

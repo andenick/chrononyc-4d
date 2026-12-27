@@ -1,0 +1,255 @@
+{
+  "slug": "astoria_33_31",
+  "year": 2024,
+  "source_png_sha256": "88dad40a228cc141252bdb65163bbcf6fd42f1cfa541ddc96c4dc0546b4a6ad5",
+  "method": "Modern CSCL crossing vs visually estimated road axes. Not blind, not fit, not surveyed.",
+  "axes": "Reference and observed zero-based pixel centers. Observed minus modern reference in metres.",
+  "accepted": false,
+  "fit_count": 0,
+  "excluded_pixels": 0,
+  "mask_sha256": "b8e2552ec0978e0d07eed81978684fb437145c41a05251469c7cda8f9d72f2ec",
+  "native": {
+    "count": 8,
+    "mean_east_north_m": [
+      -0.357,
+      0.654
+    ],
+    "rmse_m": 0.928,
+    "median_m": 0.891,
+    "p95_m": 1.274,
+    "max_m": 1.274
+  },
+  "east_displacement_negative": {
+    "count": 8,
+    "mean_east_north_m": [
+      19.643,
+      0.654
+    ],
+    "rmse_m": 19.662,
+    "median_m": 19.76,
+    "p95_m": 20.207,
+    "max_m": 20.207
+  },
+  "quadrants": {
+    "NW": {
+      "count": 3,
+      "mean_east_north_m": [
+        -0.613,
+        0.484
+      ],
+      "rmse_m": 0.892,
+      "median_m": 0.817,
+      "p95_m": 1.205,
+      "max_m": 1.205
+    },
+    "NE": null,
+    "SW": {
+      "count": 2,
+      "mean_east_north_m": [
+        -0.603,
+        0.848
+      ],
+      "rmse_m": 1.205,
+      "median_m": 1.203,
+      "p95_m": 1.274,
+      "max_m": 1.274
+    },
+    "SE": {
+      "count": 3,
+      "mean_east_north_m": [
+        0.063,
+        0.695
+      ],
+      "rmse_m": 0.731,
+      "median_m": 0.68,
+      "p95_m": 0.964,
+      "max_m": 0.964
+    }
+  },
+  "points": [
+    {
+      "location": "30 Dr / 30 St",
+      "cscl_features": [
+        "inkn-q76z-190797-0",
+        "inkn-q76z-24581-0",
+        "inkn-q76z-97462-0",
+        "inkn-q76z-97463-0"
+      ],
+      "reference_uv": [
+        213.21769,
+        89.99365
+      ],
+      "observed_uv": [
+        212,
+        88
+      ],
+      "quadrant": "NW",
+      "east_north_m": [
+        -0.58494,
+        1.05332
+      ],
+      "r_m": 1.205
+    },
+    {
+      "location": "31 Ave / 30 St",
+      "cscl_features": [
+        "inkn-q76z-190796-0",
+        "inkn-q76z-190797-0",
+        "inkn-q76z-24579-0",
+        "inkn-q76z-9133-0"
+      ],
+      "reference_uv": [
+        89.93279,
+        276.49217
+      ],
+      "observed_uv": [
+        89,
+        276
+      ],
+      "quadrant": "NW",
+      "east_north_m": [
+        -0.44809,
+        0.26003
+      ],
+      "r_m": 0.518
+    },
+    {
+      "location": "31 Ave / 32 St",
+      "cscl_features": [
+        "inkn-q76z-9131-0",
+        "inkn-q76z-9132-0",
+        "inkn-q76z-92655-0",
+        "inkn-q76z-92656-0"
+      ],
+      "reference_uv": [
+        371.67602,
+        432.2618
+      ],
+      "observed_uv": [
+        370,
+        432
+      ],
+      "quadrant": "NW",
+      "east_north_m": [
+        -0.80511,
+        0.13832
+      ],
+      "r_m": 0.817
+    },
+    {
+      "location": "31 Ave / 33 St",
+      "cscl_features": [
+        "inkn-q76z-190748-0",
+        "inkn-q76z-24511-0",
+        "inkn-q76z-9130-0",
+        "inkn-q76z-9131-0"
+      ],
+      "reference_uv": [
+        510.37587,
+        513.07096
+      ],
+      "observed_uv": [
+        508,
+        512
+      ],
+      "quadrant": "SW",
+      "east_north_m": [
+        -1.1413,
+        0.56583
+      ],
+      "r_m": 1.274
+    },
+    {
+      "location": "31 Ave / 34 St",
+      "cscl_features": [
+        "inkn-q76z-190747-0",
+        "inkn-q76z-22963-0",
+        "inkn-q76z-9129-0",
+        "inkn-q76z-9130-0"
+      ],
+      "reference_uv": [
+        651.92165,
+        590.28584
+      ],
+      "observed_uv": [
+        652,
+        589
+      ],
+      "quadrant": "SE",
+      "east_north_m": [
+        0.03764,
+        0.67936
+      ],
+      "r_m": 0.68
+    },
+    {
+      "location": "31 Ave / 35 St",
+      "cscl_features": [
+        "inkn-q76z-21307-0",
+        "inkn-q76z-21308-0",
+        "inkn-q76z-9128-0",
+        "inkn-q76z-9129-0"
+      ],
+      "reference_uv": [
+        793.06586,
+        667.8681
+      ],
+      "observed_uv": [
+        793,
+        667
+      ],
+      "quadrant": "SE",
+      "east_north_m": [
+        -0.03164,
+        0.45865
+      ],
+      "r_m": 0.46
+    },
+    {
+      "location": "31 Ave / 36 St",
+      "cscl_features": [
+        "inkn-q76z-116337-0",
+        "inkn-q76z-22947-0",
+        "inkn-q76z-22948-0",
+        "inkn-q76z-9128-0"
+      ],
+      "reference_uv": [
+        934.61622,
+        744.79132
+      ],
+      "observed_uv": [
+        935,
+        743
+      ],
+      "quadrant": "SE",
+      "east_north_m": [
+        0.18436,
+        0.94643
+      ],
+      "r_m": 0.964
+    },
+    {
+      "location": "Broadway / 32 St",
+      "cscl_features": [
+        "inkn-q76z-22625-0",
+        "inkn-q76z-22626-0",
+        "inkn-q76z-92654-0",
+        "inkn-q76z-92655-0"
+      ],
+      "reference_uv": [
+        40.13629,
+        933.13941
+      ],
+      "observed_uv": [
+        40,
+        931
+      ],
+      "quadrant": "SW",
+      "east_north_m": [
+        -0.06547,
+        1.13034
+      ],
+      "r_m": 1.132
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "design": "02ffca4172d72f8df3679189fb2b2429d7b18847162dc6312db71b3f681a12b3",
+  "opencv": "5.1.0",
+  "registration_accepted": false,
+  "negative": {
+    "flat": {
+      "delta_m": [
+        -5.0,
+        5.0
+      ],
+      "forward": {
+        "px": [
+          -10,
+          10
+        ],
+        "score": 0.0,
+        "margin": 0.0,
+        "rms": 0.0,
+        "edge": true
+      },
+      "reverse": {
+        "px": [
+          -10,
+          10
+        ],
+        "score": 0.0,
+        "margin": 0.0,
+        "rms": 0.0,
+        "edge": true
+      },
+      "small": {
+        "px": [
+          -10,
+          10
+        ],
+        "score": 0.0,
+        "margin": 0.0,
+        "rms": 0.0,
+        "edge": true
+      },
+      "cycle_m": 14.142136,
+      "scale_m": 0.0,
+      "reject": [
+        "F-boundary",
+        "F-score",
+        "F-flat",
+        "F-ambiguous",
+        "R-boundary",
+        "R-score",
+        "R-flat",
+        "R-ambiguous",
+        "S-boundary",
+        "S-score",
+        "cycle"
+      ]
+    },
+    "periodic": {
+      "delta_m": [
+        -4.0,
+        5.0
+      ],
+      "forward": {
+        "px": [
+          -8,
+          10
+        ],
+        "score": 1.0,
+        "margin": 0.0,
+        "rms": 0.237881,
+        "edge": true
+      },
+      "reverse": {
+        "px": [
+          -8,
+          10
+        ],
+        "score": 1.0,
+        "margin": 0.0,
+        "rms": 0.237881,
+        "edge": true
+      },
+      "small": {
+        "px": [
+          -8,
+          10
+        ],
+        "score": 1.0,
+        "margin": 0.0,
+        "rms": 0.236448,
+        "edge": true
+      },
+      "cycle_m": 12.806248,
+      "scale_m": 0.0,
+      "reject": [
+        "F-boundary",
+        "F-ambiguous",
+        "R-boundary",
+        "R-ambiguous",
+        "S-boundary",
+        "cycle"
+      ]
+    }
+  },
+  "areas": {
+    "charlotte_st": {
+      "hashes": {
+        "scene": "637611007bc12ad871c0cf96d678dacdbc2d4db101a9ffb67fad68a17a103f15",
+        "1996": "fb73a5ce790d046e3f5d213ae96f9e72e3c5251f2883b7056f6b015c5b328bee",
+        "2024": "8fed77324e98cc7ce82d23b9995be3bbf4f680eade73317e57ec5fcdda4d4c54",
+        "curbs": "06814b631cc8b86705efe290c6534459dcf59494a15d1d4f973fb41d94bf3aa2"
+      },
+      "pitch_m": [
+        0.53779,
+        0.535639
+      ],
+      "grid": {
+        "total": 25,
+        "passed": 2,
+        "quadrants": [
+          "NE",
+          "SE"
+        ],
+        "passes": [
+          "G15",
+          "G24"
+        ]
+      },
+      "curb": {
+        "total": 2,
+        "passed": 0,
+        "quadrants": [],
+        "passes": []
+      },
+      "controls": {
+        "right_up": {
+          "passed": 27,
+          "max_error_px": 0.0
+        },
+        "left_down": {
+          "passed": 27,
+          "max_error_px": 0.0
+        },
+        "fraction": {
+          "passed": 27,
+          "max_error_px": 0.72111
+        },
+        "outside": {
+          "passed": 0,
+          "max_error_px": 34.205263
+        },
+        "east": {
+          "passed": 0,
+          "max_error_px": null
+        }
+      },
+      "row_digest": "a3694645d89035a5568208d1eee8404620b810bec7a5095f850ef8f1008994cc"
+    },
+    "eastern_pkwy": {
+      "hashes": {
+        "scene": "fd48490549c0a20bda26365b85a1db78fe6cbf4305ddcb1cef02fc27c4a22bfd",
+        "1996": "5252bb282ce8247ce34f483d099fb2ee58d977a9ed8d9bb7ee2b4bb65f07da77",
+        "2024": "1adecfaa8f0287745e02c5434a3386ed9368b4a66b39a87956c2bfd225394c52",
+        "curbs": "96ef7da1855f83aab9b837a92c38662c55d7e2e2fd48746424d6ebf27eba9136"
+      },
+      "pitch_m": [
+        0.649282,
+        0.646627
+      ],
+      "grid": {
+        "total": 25,
+        "passed": 0,
+        "quadrants": [],
+        "passes": []
+      },
+      "curb": {
+        "total": 8,
+        "passed": 0,
+        "quadrants": [],
+        "passes": []
+      },
+      "controls": {
+        "right_up": {
+          "passed": 33,
+          "max_error_px": 0.0
+        },
+        "left_down": {
+          "passed": 33,
+          "max_error_px": 0.0
+        },
+        "fraction": {
+          "passed": 32,
+          "max_error_px": 0.72111
+        },
+        "outside": {
+          "passed": 0,
+          "max_error_px": 32.984845
+        },
+        "east": {
+          "passed": 0,
+          "max_error_px": null
+        }
+      },
+      "row_digest": "0fac7b922ff2773b8ae65212be33977802fa678475669da5c491067ce90b25d8"
+    },
+    "union_square": {
+      "hashes": {
+        "scene": "f46711d712ba863c8c211b3e7c23aa1b50b316277d453122abc5a7e8a537904d",
+        "1996": "ab313281312acf4e408f98fa438dc414fbea55ff2ff305d0c4a6f6500ffb037b",
+        "2024": "9e9f4ebffbd1a53e0748847c56f52512a37852883ebcb517fe3c2e7957269872",
+        "curbs": "e11a17266e391253e50d931eeb27d3fe6518c871b1fb56117acc2365e6b1de53"
+      },
+      "pitch_m": [
+        0.447695,
+        0.456336
+      ],
+      "grid": {
+        "total": 25,
+        "passed": 0,
+        "quadrants": [],
+        "passes": []
+      },
+      "curb": {
+        "total": 1,
+        "passed": 0,
+        "quadrants": [],
+        "passes": []
+      },
+      "controls": {
+        "right_up": {
+          "passed": 26,
+          "max_error_px": 0.0
+        },
+        "left_down": {
+          "passed": 26,
+          "max_error_px": 0.0
+        },
+        "fraction": {
+          "passed": 26,
+          "max_error_px": 0.72111
+        },
+        "outside": {
+          "passed": 0,
+          "max_error_px": 36.687873
+        },
+        "east": {
+          "passed": 0,
+          "max_error_px": null
+        }
+      },
+      "row_digest": "871b7ce4c336e2620ac59398ce98e934d6e2d2698fe7c01ad1a36074f8867993"
+    },
+    "astoria_33_31": {
+      "hashes": {
+        "scene": "2c16f265ceecbefac1b3850b22f445d1676a620f559c9ec4f4dc31b5b7e91b71",
+        "1996": "0ad2dd1da330f4cc6a661bcf03e86dbfe33dd72cd3afe9117dff84e649248207",
+        "2024": "33b46025f4117248f3335bbcdc2f817c98d7ba80177371e68e0de37712bfd2b7",
+        "curbs": "2efe1c093aaafd873a4d48381374bef509fa8c4dc81741148be7e3e935aeb808"
+      },
+      "pitch_m": [
+        0.447209,
+        0.456514
+      ],
+      "grid": {
+        "total": 25,
+        "passed": 2,
+        "quadrants": [
+          "NW",
+          "SE"
+        ],
+        "passes": [
+          "G11",
+          "G24"
+        ]
+      },
+      "curb": {
+        "total": 16,
+        "passed": 0,
+        "quadrants": [],
+        "passes": []
+      },
+      "controls": {
+        "right_up": {
+          "passed": 41,
+          "max_error_px": 0.0
+        },
+        "left_down": {
+          "passed": 41,
+          "max_error_px": 0.0
+        },
+        "fraction": {
+          "passed": 41,
+          "max_error_px": 0.72111
+        },
+        "outside": {
+          "passed": 0,
+          "max_error_px": 33.060551
+        },
+        "east": {
+          "passed": 0,
+          "max_error_px": null
+        }
+      },
+      "row_digest": "eb595758c156d717b889dad46ee9fbfebf03bb64408d8ae7e182fc1ba8b4d0e8"
+    }
+  }
+}

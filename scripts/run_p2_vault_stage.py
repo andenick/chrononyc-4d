@@ -38,7 +38,7 @@ def main() -> int:
         "lidar_plans": {p: build_lidar_clip_plan(p, args.vault_root) for p in pilots},
     }
 
-    if not args.validate_only:
+    if report["topology"]["passed"] and not args.validate_only:
         if args.clip_citygml:
             if len(pilots) != 1:
                 ap.error("--clip-citygml requires a single --pilot (charlotte_st or eastern_pkwy)")

@@ -1,0 +1,173 @@
+{
+  "rounds": 0,
+  "approved": false,
+  "captures": {
+    "areas-c": {
+      "report": "727948269a716fba20e6a7e8fd732a4f5e21a59ce0579760d7aa9de93c3dad95",
+      "count": 20,
+      "index": "77dc5b7bd33a6d2ada6383040b44a4da2342958174e92b51b3abb7c48b23236f"
+    },
+    "pairs": {
+      "report": "52dbc3ba9db8743d9278fb51c1cccf1fbfe609369abeee99f2224a2500b47a8b",
+      "count": 54,
+      "index": "9495898e8a36194caf42e3517b184606f8d0232dece567c0e516d74ca3d3e100"
+    },
+    "small": {
+      "report": "6070d584f07a08a51677a5c405f8fab6abcaf3ece96088c65b4885d111225df9",
+      "count": 15,
+      "index": "41d90933f282ceccd2512b254f5d1d06425ab48540d34a65b40f7886d72388e0",
+      "minWithin8": 1.0
+    },
+    "large": {
+      "report": "cfb77a1c1005be740c8462bb2558703d45557470459a80e45caeb3e63ca1c942",
+      "count": 12,
+      "index": "41d90933f282ceccd2512b254f5d1d06425ab48540d34a65b40f7886d72388e0",
+      "minWithin8": 1.0
+    },
+    "field-a": {
+      "report": "ccf7c9b46649eb90b2373be658ff4138db0cb1613cfda4c7069eb0bfa0812379",
+      "count": 110,
+      "index": "78c739df58d04638b13e16ff1a316f1efbb073dd9db62ccd7daacec06d170fcd"
+    },
+    "field-b": {
+      "report": "7748b04d2c533978c2f637f830c5c9118cd73fa78dfcce6d6f5a9051e3bad9d2",
+      "count": 110,
+      "index": "92c1e01e8b6bbfadad9c83595d96be935a689acf90d77bc1424392bfb26a3a6d"
+    },
+    "field-c": {
+      "report": "df2d9ac46f20a2b02b94006bc646bd9c9cf3f7b7ed3ce76cff7e0cfa28fc770d",
+      "count": 110,
+      "index": "c24f9b50512df243c40f4a36ea56f67b606323defe6d4fba7606b4ccf263dfda",
+      "minimumCropDeviation": 27.955
+    },
+    "pick": {
+      "report": "186e9025678df416a89e79f09fa7d48d5ac1c9c688a05526226588dbc60c011b",
+      "count": 8,
+      "index": "41d90933f282ceccd2512b254f5d1d06425ab48540d34a65b40f7886d72388e0"
+    }
+  },
+  "coverage": {
+    "astoria_33_31": {
+      "referenced": 49,
+      "observations": 95
+    },
+    "charlotte_st": {
+      "referenced": 47,
+      "observations": 79
+    },
+    "eastern_pkwy": {
+      "referenced": 54,
+      "observations": 75
+    },
+    "union_square": {
+      "referenced": 78,
+      "observations": 118
+    }
+  },
+  "crossBuild": {
+    "desktop-split": {
+      "source": {
+        "n": 148771,
+        "median": 0.0,
+        "in8": 1.0,
+        "passed": true
+      },
+      "right": {
+        "n": 148771,
+        "median": 0.0,
+        "in8": 1.0,
+        "passed": true
+      }
+    },
+    "desktop-models": {
+      "source": {
+        "n": 148771,
+        "median": 0.0,
+        "in8": 1.0,
+        "passed": true
+      },
+      "right": {
+        "n": 148771,
+        "median": 0.0,
+        "in8": 1.0,
+        "passed": true
+      }
+    },
+    "desktop-return": {
+      "source": {
+        "n": 148771,
+        "median": 0.0,
+        "in8": 1.0,
+        "passed": true
+      },
+      "right": {
+        "n": 148771,
+        "median": 0.0,
+        "in8": 1.0,
+        "passed": true
+      }
+    },
+    "hold-split": {
+      "source": {
+        "n": 148771,
+        "median": 0.0,
+        "in8": 1.0,
+        "passed": true
+      },
+      "right": {
+        "n": 148771,
+        "median": 0.0,
+        "in8": 1.0,
+        "passed": true
+      }
+    },
+    "hold-models": {
+      "source": {
+        "n": 148771,
+        "median": 0.0,
+        "in8": 1.0,
+        "passed": true
+      },
+      "right": {
+        "n": 148771,
+        "median": 0.0,
+        "in8": 1.0,
+        "passed": true
+      }
+    },
+    "hold-return": {
+      "source": {
+        "n": 148771,
+        "median": 0.0,
+        "in8": 1.0,
+        "passed": true
+      },
+      "right": {
+        "n": 148771,
+        "median": 0.0,
+        "in8": 1.0,
+        "passed": true
+      }
+    }
+  },
+  "full": 82412297,
+  "compact": 47176421,
+  "pilots": {
+    "bronx-1940.png": "fd76a57522301a0da2ec47e600b26be431ef47a80c963a4077071feff4b3adda",
+    "bronx-1977.png": "a4bbfacff08cdcebc6b12d1c285c5a6580e0741ea6f9ba439e732716edd5b616",
+    "bronx-1986.png": "6e35b4947794c8b3ff8172fd44a66215fc0156e08ad3349c21ae7a996305e0dc",
+    "bronx-2026.png": "8e7eaca6080a1bd078b971fe6de360009957e7adf231a50af0a9f03ff1cdccb3",
+    "brooklyn-1924.png": "ccc3c933ab5c7bbbf23798c0fe62a44bca4a2a1d25839476cd3544b6e1a45d09",
+    "brooklyn-2026.png": "235c6d6b893ce9bfb67f610c5d3dd8749e0de6e963002409d6ebc0a812a9a1d3",
+    "brooklyn-overview.png": "bd376c442d7678aa111efe42caf8b9c7828d46b6a7db4f8589ae1e3fa02098a9",
+    "brooklyn-west.png": "2c98ee27490fe3f5e9db03d29aa38ca736eab351fd1a8f7db07b942e36128f7b"
+  },
+  "diagnostic": {
+    "counts": {
+      "False": 11,
+      "True": 139
+    },
+    "scores": "ced5dcbea84b6f39d10834a3192dc3720b8a2f43f3a836ccbcf6f3cf3682195d",
+    "detail": "b3cabd886a07b2dc928ea4e254d217cd714313d1cc4cb915cfa4bd444f478ee6"
+  }
+}

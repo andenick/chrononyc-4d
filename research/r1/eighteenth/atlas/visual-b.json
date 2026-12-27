@@ -1,0 +1,326 @@
+{
+  "launcher": "d494f6eb6929400e6d5fa35b8c9ee8688bfb57a41e9d47357bb10185f72ab064",
+  "holds": true,
+  "views": {
+    "bankcorner": {
+      "runs": {
+        "level": {
+          "sidecar": "e2e8c97da2d141fa2def7b1658e542fdc04920bfad6484db3473d8efc9c9a055",
+          "eye": [
+            24,
+            -62,
+            1.65
+          ],
+          "n": 123795,
+          "extrema": [
+            140,
+            63,
+            612,
+            389
+          ]
+        },
+        "survey": {
+          "sidecar": "e1630a2249bb1252f31020908f5908085a69a9f15d94520366205d97811a8807",
+          "eye": [
+            24,
+            -62,
+            2.01
+          ],
+          "n": 124246,
+          "extrema": [
+            140,
+            62,
+            612,
+            389
+          ]
+        },
+        "level-study": {
+          "sidecar": "d3275af05b465d0e5715433c0a1c30b0cda4ed3cbf87fed0c1e26e73a1c0ffd5",
+          "eye": [
+            24,
+            -62,
+            1.65
+          ],
+          "n": 123774,
+          "extrema": [
+            140,
+            61,
+            612,
+            389
+          ]
+        },
+        "survey-study": {
+          "sidecar": "f7370e01b97cbcec5e601124d61a78cc68d650a05800a900ef65cd3ecabf2b6d",
+          "eye": [
+            24,
+            -62,
+            2.01
+          ],
+          "n": 124217,
+          "extrema": [
+            140,
+            61,
+            612,
+            389
+          ]
+        }
+      },
+      "delta": {
+        "level to survey": {
+          "lost": 394,
+          "gained": 845
+        },
+        "level-study to survey-study": {
+          "lost": 422,
+          "gained": 865
+        },
+        "survey to survey-study": {
+          "lost": 658,
+          "gained": 629
+        }
+      },
+      "page": "c26e2c64448dffd315a7e70d21b1b7548d8594215f48eca7f38d0946ce3c8b21",
+      "profile": "b2d6341bebc478e929ccd81bbfdb2e61f4fc5ee1b3ba9eeb9c81f99b3a679f06"
+    },
+    "bankfront": {
+      "runs": {
+        "level": {
+          "sidecar": "7533b5a01bd1aee2c500099968124067045bc47442de34ccb6c398380f33e389",
+          "eye": [
+            39,
+            -32,
+            1.65
+          ],
+          "n": 149334,
+          "extrema": [
+            167,
+            39,
+            551,
+            456
+          ]
+        },
+        "survey": {
+          "sidecar": "fb1f1b9c931975062c45038c48f3b4a44c9930102ef0b4d9b3539597cb8daad4",
+          "eye": [
+            39,
+            -32,
+            1.96
+          ],
+          "n": 150430,
+          "extrema": [
+            167,
+            37,
+            551,
+            456
+          ]
+        },
+        "level-study": {
+          "sidecar": "6bf393744c9ca1b5ce3bde13a66d0b9cae7cf3192d2f94c97a56953b64e689e6",
+          "eye": [
+            39,
+            -32,
+            1.65
+          ],
+          "n": 150370,
+          "extrema": [
+            167,
+            37,
+            551,
+            456
+          ]
+        },
+        "survey-study": {
+          "sidecar": "e158f23c15ffe4f88774b73c11597f48eaf574c5f2e99c020e045bcc0cdcfef2",
+          "eye": [
+            39,
+            -32,
+            1.96
+          ],
+          "n": 151429,
+          "extrema": [
+            167,
+            36,
+            551,
+            456
+          ]
+        }
+      },
+      "delta": {
+        "level to survey": {
+          "lost": 6,
+          "gained": 1102
+        },
+        "level-study to survey-study": {
+          "lost": 13,
+          "gained": 1072
+        },
+        "survey to survey-study": {
+          "lost": 494,
+          "gained": 1493
+        }
+      },
+      "page": "6876384d74ff70ca5f0e4ba4a405882612a617aaf14c3eb5e1d70364a4f407ad",
+      "profile": "e6f188fcc1b4a0b4f49d58b4bab1f97eed8609b39fc49feb96d9e304ed67d3e0"
+    },
+    "north31": {
+      "runs": {
+        "level": {
+          "sidecar": "d697571ec020a38fde1a2ab1bf62af7f12c240f74299746d9cf790e009581bb9",
+          "eye": [
+            13.25568,
+            -16.35766,
+            1.65
+          ],
+          "n": 54153,
+          "extrema": [
+            260,
+            101,
+            469,
+            376
+          ]
+        },
+        "survey": {
+          "sidecar": "f33288971dd05644cc78f810e38302de98fc7cbc6106ef475679d8c9e4ee794a",
+          "eye": [
+            13.25568,
+            -16.35766,
+            1.71
+          ],
+          "n": 54209,
+          "extrema": [
+            260,
+            101,
+            469,
+            376
+          ]
+        },
+        "level-study": {
+          "sidecar": "39390828ef878a6dc5929172ffa53833ddbd3bed67d993b9e9f2778955819c8f",
+          "eye": [
+            13.25568,
+            -16.35766,
+            1.65
+          ],
+          "n": 67007,
+          "extrema": [
+            260,
+            101,
+            535,
+            376
+          ]
+        },
+        "survey-study": {
+          "sidecar": "86ab170a3329e15b2e36bdb6228f52e519301599aad47c52ffa32af5f4a8ceb4",
+          "eye": [
+            13.25568,
+            -16.35766,
+            1.71
+          ],
+          "n": 67062,
+          "extrema": [
+            260,
+            101,
+            535,
+            376
+          ]
+        }
+      },
+      "delta": {
+        "level to survey": {
+          "lost": 2,
+          "gained": 58
+        },
+        "level-study to survey-study": {
+          "lost": 41,
+          "gained": 96
+        },
+        "survey to survey-study": {
+          "lost": 0,
+          "gained": 12853
+        }
+      },
+      "page": "52df8cdcf06863a510ca4731b42c27a19e0e7928a097485274b167168c7d33cc",
+      "profile": "1e43ad4605d3459653865abfaa2fef554a7b36703959d8f5dda800447fac6ebe"
+    },
+    "south31": {
+      "runs": {
+        "level": {
+          "sidecar": "0dd9b4eecbb12f123a4162a0e3e46cafa5e7f91d5e4a3afdc772c7f5c1a2e86d",
+          "eye": [
+            10.4483,
+            0.47283,
+            1.65
+          ],
+          "n": 94962,
+          "extrema": [
+            254,
+            39,
+            525,
+            436
+          ]
+        },
+        "survey": {
+          "sidecar": "b4197614af1e7db12f0ba08cdcfab749ecf0a7223c1218aee5035421ee334b33",
+          "eye": [
+            10.4483,
+            0.47283,
+            1.27
+          ],
+          "n": 94007,
+          "extrema": [
+            253,
+            42,
+            525,
+            435
+          ]
+        },
+        "level-study": {
+          "sidecar": "ba61aec95c67408c46b96d8974f6a3fc0a1bba05fc90631cb4f535a96b10c7dd",
+          "eye": [
+            10.4483,
+            0.47283,
+            1.65
+          ],
+          "n": 94962,
+          "extrema": [
+            254,
+            39,
+            525,
+            436
+          ]
+        },
+        "survey-study": {
+          "sidecar": "6a84418f7e55ed2c77017ac6ceea2c06f378f360e4bd7c6b04d522cd74568f90",
+          "eye": [
+            10.4483,
+            0.47283,
+            1.27
+          ],
+          "n": 94008,
+          "extrema": [
+            253,
+            42,
+            525,
+            435
+          ]
+        }
+      },
+      "delta": {
+        "level to survey": {
+          "lost": 1137,
+          "gained": 182
+        },
+        "level-study to survey-study": {
+          "lost": 1136,
+          "gained": 182
+        },
+        "survey to survey-study": {
+          "lost": 0,
+          "gained": 1
+        }
+      },
+      "page": "0f1cbe7e4a9a0628b21ae07e2140747066fddf2b5130958b421f73d3a27257a3",
+      "profile": "e6e4c70d5a2a5870f440d3ecfc99ca96795b83c17f9e10eac0fe235a75f1e860"
+    }
+  }
+}

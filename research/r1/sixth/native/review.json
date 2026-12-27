@@ -1,0 +1,288 @@
+{
+  "public": false,
+  "accepted": false,
+  "size": 640,
+  "step": 544,
+  "areas": {
+    "charlotte_st": {
+      "title": "Charlotte Street",
+      "origin": [
+        77261,
+        98439
+      ],
+      "size": [
+        2048,
+        2048
+      ],
+      "columns": [
+        -112,
+        432,
+        976,
+        1520
+      ],
+      "rows": [
+        -112,
+        432,
+        976,
+        1520
+      ],
+      "gaps": [
+        {
+          "axis": "x",
+          "start": 1604,
+          "end": 1615
+        }
+      ],
+      "topo": {
+        "sha256": "48440fb3c4011d4bf00c5f3346ae5903b1abbdc6cf4d907d17f2e1a2a1e6a46b",
+        "sheet": "CENTRAL",
+        "number": "122894",
+        "parent": "6d0f5fe2f26fdc92784673b670a85e1528a2f06958f5b2f76cdd6730a3c47365",
+        "origin": [
+          4874,
+          2250
+        ],
+        "size": [
+          456,
+          502
+        ],
+        "sourceSize": [
+          6617,
+          8696
+        ],
+        "rgb": "be2dd5eefcd3825d966e9b1a397c43ee605182ef2a0c063ef4f645f7423ae012",
+        "columns": [
+          -92
+        ],
+        "rows": [
+          -69
+        ]
+      }
+    },
+    "eastern_pkwy": {
+      "title": "Eastern Parkway",
+      "origin": [
+        77205,
+        98595
+      ],
+      "size": [
+        2560,
+        2304
+      ],
+      "columns": [
+        -128,
+        416,
+        960,
+        1504,
+        2048
+      ],
+      "rows": [
+        -256,
+        288,
+        832,
+        1376,
+        1920
+      ],
+      "gaps": [
+        {
+          "axis": "y",
+          "start": 1522,
+          "end": 1532
+        },
+        {
+          "axis": "y",
+          "start": 1921,
+          "end": 1939
+        }
+      ],
+      "topo": {
+        "sha256": "b6a8b607f0f14a1d56eef496520469b8d3dc9d39c4cc1046a2aae653a4f1e514",
+        "sheet": "BROOKLYN",
+        "number": "123124",
+        "parent": "9a6b41d409a17934510d59d7f13d1517c4d35836633b22c6220986b0908a7952",
+        "origin": [
+          1714,
+          4274
+        ],
+        "size": [
+          588,
+          507
+        ],
+        "sourceSize": [
+          6667,
+          8704
+        ],
+        "rgb": "5e4b43f2caf2ac8bb3957de2e4a7b18ee95188247087e5ab8a8ec7b618d09d2c",
+        "columns": [
+          -26
+        ],
+        "rows": [
+          -66
+        ]
+      }
+    },
+    "union_square": {
+      "title": "Union Square",
+      "origin": [
+        77191,
+        98535
+      ],
+      "size": [
+        1536,
+        1792
+      ],
+      "columns": [
+        -96,
+        448,
+        992
+      ],
+      "rows": [
+        -240,
+        304,
+        848,
+        1392
+      ],
+      "gaps": [
+        {
+          "axis": "y",
+          "start": 482,
+          "end": 505
+        },
+        {
+          "axis": "y",
+          "start": 891,
+          "end": 919
+        }
+      ],
+      "topo": {
+        "sha256": "10b4513c36de3269488411a8dd823d4f6831067225eb343212efb7e1af1786ce",
+        "sheet": "BROOKLYN",
+        "number": "123124",
+        "parent": "9a6b41d409a17934510d59d7f13d1517c4d35836633b22c6220986b0908a7952",
+        "origin": [
+          875,
+          859
+        ],
+        "size": [
+          423,
+          442
+        ],
+        "sourceSize": [
+          6667,
+          8704
+        ],
+        "rgb": "100b6f7b4ff07496956341dcd8bfc2c33e05691ef1365e92bd609cf6aafc2da2",
+        "columns": [
+          -108
+        ],
+        "rows": [
+          -99
+        ]
+      }
+    },
+    "astoria_33_31": {
+      "title": "33rd St & 31st Ave",
+      "origin": [
+        77241,
+        98509
+      ],
+      "size": [
+        1536,
+        1536
+      ],
+      "columns": [
+        -96,
+        448,
+        992
+      ],
+      "rows": [
+        -96,
+        448,
+        992
+      ],
+      "gaps": [],
+      "topo": {
+        "sha256": "55a8b3096fc568dcd944e90a653be552b8177aca3b37d802ee09470dc38cf38b",
+        "sheet": "CENTRAL",
+        "number": "122894",
+        "parent": "6d0f5fe2f26fdc92784673b670a85e1528a2f06958f5b2f76cdd6730a3c47365",
+        "origin": [
+          3694,
+          6215
+        ],
+        "size": [
+          392,
+          400
+        ],
+        "sourceSize": [
+          6617,
+          8696
+        ],
+        "rgb": "cfba69648279400995d7b35de60ca76f490dca7eb2cc6c8a33f6140e7c620ba8",
+        "columns": [
+          -124
+        ],
+        "rows": [
+          -120
+        ]
+      }
+    },
+    "separate_3029669": {
+      "title": "Empire Blvd · separate site",
+      "origin": [
+        77214,
+        98608
+      ],
+      "size": [
+        512,
+        256
+      ],
+      "columns": [
+        -64
+      ],
+      "rows": [
+        -192
+      ],
+      "gaps": [],
+      "topo": {
+        "sha256": "64fb593565dd07d2c7e6f597b199b8e98c18e55643c88bde9eced2efc26ae9d6",
+        "sheet": "BROOKLYN",
+        "number": "123124",
+        "parent": "9a6b41d409a17934510d59d7f13d1517c4d35836633b22c6220986b0908a7952",
+        "origin": [
+          2219,
+          4969
+        ],
+        "size": [
+          127,
+          131
+        ],
+        "sourceSize": [
+          6667,
+          8704
+        ],
+        "rgb": "f7f0d01f864135b074a211ec6a96bcc505a8aac9bf8ca745031f5244b7821183",
+        "columns": [
+          -256
+        ],
+        "rows": [
+          -254
+        ]
+      }
+    }
+  },
+  "receipt": "bc2c8151e6b804fe62a250a35d606e3f970fafd6c183a09b41262059ce2cb5c2",
+  "viewers": {
+    "Native": "be3ae8c1e242b23118ff02f3e06dbfbf01618bee60022c6dd8d4d950f1db5cee",
+    "Cameras": "2c2f74f7da418b66736a57c2cde1ee4eaba530416de414bb1457b619d9536682",
+    "index": "845a683a90a072f9419f322eff44fc71b186c93537c6373b6dc503953664738e"
+  },
+  "evidence": {
+    "windows.csv": "585779d5cf03e6ecac49d17cc27e660afa7edf779688252d9b9bf8ad6af5ae1b",
+    "camera.csv": "5a4cb92531548c4be9815297370900bf2ad218cd5447dac9e48fd837f07974eb"
+  },
+  "historical_registration": false,
+  "release": false,
+  "ground_checks_accepted": 0,
+  "complete_families": 0
+}

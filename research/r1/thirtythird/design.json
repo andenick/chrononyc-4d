@@ -1,0 +1,13 @@
+{
+  "base":"bdf27a743ae92e9a89ef60cb586d4c34cdbc92ee",
+  "index":"41d90933f282ceccd2512b254f5d1d06425ab48540d34a65b40f7886d72388e0",
+  "prior_scores":"ced5dcbea84b6f39d10834a3192dc3720b8a2f43f3a836ccbcf6f3cf3682195d",
+  "weather":"6a95356fbfe18f762b72c84458e3a8b3b631501c3601c8ea0ab10aacde471859",
+  "baseline":"349 tests. Seven delivered file digests and R1AF 150 controls reproduced, including all 11 failures. No scene or reconstruction changes in this test.",
+  "primary":"Brooklyn 2026 Cultural Spine, 1160x760, noon Feb 1 and Feb 14 2026, same camera and 1996 image. USW00094728 unsynthesized depth 152 and 51 mm, no precipitation. Independently compare Feb 1 ordinary and isolated PNG against prior build.",
+  "reserve":"New camera on Feb 14, 2024 image. Rotate from (368,394) to (430,385) in one pointer drag. Must differ in heading. Never optimize for an improved score. No use of previous reserved poses as tuning data.",
+  "design":"Eight conditions crossing simulated snow on terrain, upward model surfaces and remaining model surfaces. Determine building membership by normalized interpolated normal y >=0.70. Preserve diffuse and roughness expressions when on. Preserve all other uniforms. Separately compare to the absolute geometric slope from cross derivatives of world position, with threshold checks at .55, .70 and .90. Preserve unknown pixels, ledges and edge ambiguity. Capture repeated baseline and isolated source. Draw diagnostics in the test browser only.",
+  "decision":"Report all full and tagged-ground scores, including repeat. R1AF projection, >100 samples, >=25% retention, upright strictly beats vertical flip, each 20 pixel shift and all three wrong dates. Report individual correlations. No rank authorizes new shading, dates or geometry. Require exact projected repeat and native identity on the two matched dates or explain differences.",
+  "app":"Connect new observations to directly inspectable citations with scope, locator, hash where available and open conflicts. Search and navigate any of the 480 questions. Verify recovery at narrow widths including the 1510 thumbnail, focus, keyboard, witness IDs, source matching and independent review. Keep sources local and immutable where required.",
+  "rounds":0,"public":false
+}

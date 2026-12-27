@@ -1,0 +1,7 @@
+{
+ "scope":"R1V d/replay. Shadows in the OTI 1924 mosaics at Charlotte Street, Union Square and 33rd Street × 31 Avenue. Use later aerials as contradiction checks only.",
+ "priority":["BX P.S. 61 and nearby dated institution or chimney","MN Union Square park upright and nearby dated frontage","QN elevated and nearby 31 Avenue or adjacent open lot building"],
+ "protocol":"Search for isolated casters and paired matching corners. For each candidate record the full-image coordinates before querying heights. Compare 1951 and 2024 and available dated illustrations. Independently flag competing ground, off-nadir lean, chronology, image-cut, receiving-roof and vegetation explanations. Use projected metre-per-pixel axes separately. Report directions clockwise from grid north as diagnostics. Independent physical negative = June 15 solar noon level receiver hypothetical (41N, declination +23.3 degrees, grid convergence ignored for this broad test). No local time inference from rejection.",
+ "negative":"No contact-to-tip identification if height comes only from later surveys or a proxy, no date from filenames beyond year, no inference of identical exposure between nearby segments or sites. Do not fit any direction or shift geometry. Candidate lengths will be conditional on endpoints, include adversarial ±3px per axis per reading, exclude unmatched candidates from calibration. Require documented vertical and receiver in same exposure and independent second check per VISUAL_REVIEW. No 95% bound without measured error distribution.",
+ "accepted":false
+}

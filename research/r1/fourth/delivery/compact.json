@@ -1,0 +1,2581 @@
+{
+  "public": false,
+  "historical_approval": false,
+  "baseline": false,
+  "pinned": true,
+  "index_sha256": "4fdfdfdaa3defabed6418703ead3a16ed4722477d4845e7c0e9ce68e5d30b483",
+  "scene_sha256": {
+    "charlotte_st": "b8e3cecccec67777f2e78952e249a1c08132209de389ea9a233c70a84dd7cb92",
+    "eastern_pkwy": "7197b7cde103c2dc07b9410db948562912bb07aa389fa9681d9c8a027c6c1f7a",
+    "union_square": "94f62055cbc4dd46f2644b6eacdd602c02423236e14570f826b6a97ca2154c1f",
+    "astoria_33_31": "de3cc7e8886de1bd9bd6cab49605d6afff3f884af387e64e79222a744bb8a7da"
+  },
+  "verified_assets": {
+    "review/charlotte_st/1924.webp": {
+      "bytes": 849764,
+      "sha256": "ef0ddfc2a01ac6f10e5b6039de0d4e408f1e5b0808ef9af6eb1a191c05b2e4cd"
+    },
+    "review/charlotte_st/1947.png": {
+      "bytes": 680868,
+      "sha256": "f305aa5aff80c042b677bc8d6efd3284ecd4886ed4d6015488d98acf0d74c4f2"
+    },
+    "review/charlotte_st/1951.webp": {
+      "bytes": 1001448,
+      "sha256": "88c03c76e969c544455fa318e118f6c5ffbed8ed2d092dd4bbd77673f1377e35"
+    },
+    "review/charlotte_st/1996.webp": {
+      "bytes": 2776596,
+      "sha256": "fb73a5ce790d046e3f5d213ae96f9e72e3c5251f2883b7056f6b015c5b328bee"
+    },
+    "review/charlotte_st/2024.webp": {
+      "bytes": 2449732,
+      "sha256": "8fed77324e98cc7ce82d23b9995be3bbf4f680eade73317e57ec5fcdda4d4c54"
+    },
+    "tilesets/pilot_zone_a_charlotte_st/meshes/bldg_bx_b2939_2009865.glb": {
+      "bytes": 19692,
+      "sha256": "a3bdf62794090b803c987fd92f53182da4df28fa0702e36d05ef56c687060863"
+    },
+    "tilesets/pilot_zone_a_charlotte_st/meshes/bldg_bx_charlotte_1565_tenement_1924.glb": {
+      "bytes": 11564,
+      "sha256": "8b0f25455e2e3ca6cb1b8d684a691cad697d57f5c4c1dd52ea01c95d61494633"
+    },
+    "tilesets/pilot_zone_a_charlotte_st/meshes/bldg_bx_charlotte_1565_ruin_1977.glb": {
+      "bytes": 34312,
+      "sha256": "03b41eabb156fc5f70456302c4332f9b8922f03d6b52c28ac9cfaef3ae2e3626"
+    },
+    "tilesets/pilot_zone_a_charlotte_st/meshes/bldg_bx_charlotte_1565_ranch_1985.glb": {
+      "bytes": 9476,
+      "sha256": "2428c7cb40b352708d4cb8af41f9139290131bd56e62a83a95023fbfca911b74"
+    },
+    "review/eastern_pkwy/1924.webp": {
+      "bytes": 1094728,
+      "sha256": "d334126dd2274cba916668c2b0b62da636a26b90c77ce1152f7e5bf0f43ed2d8"
+    },
+    "review/eastern_pkwy/1947.png": {
+      "bytes": 1082719,
+      "sha256": "617c25846bed87d35ae7e26d117c08ae065eda80dcd61bf78dad837adf4c049b"
+    },
+    "review/eastern_pkwy/1951.webp": {
+      "bytes": 946894,
+      "sha256": "914bf22bc1398159ff72a2fca19bc931a53f28723529c8e02e5b4a0ba942ded5"
+    },
+    "review/eastern_pkwy/1996.webp": {
+      "bytes": 2793718,
+      "sha256": "5252bb282ce8247ce34f483d099fb2ee58d977a9ed8d9bb7ee2b4bb65f07da77"
+    },
+    "review/eastern_pkwy/2024.webp": {
+      "bytes": 2496640,
+      "sha256": "1adecfaa8f0287745e02c5434a3386ed9368b4a66b39a87956c2bfd225394c52"
+    },
+    "tilesets/pilot_zone_b_eastern_pkwy/meshes/bldg_bk_mt_prospect_reservoir_1856.glb": {
+      "bytes": 23316,
+      "sha256": "38554b17bf74143ec3f4717dc387b053377342442eebaab426b33a9139766fe3"
+    },
+    "tilesets/pilot_zone_b_eastern_pkwy/meshes/bldg_bk_gap_arch_1892.glb": {
+      "bytes": 98876,
+      "sha256": "d46e2353ea1a245a5c635a2de56b5831c48a50366cd14891ad7b52b97ce1b457"
+    },
+    "review/studies/bldg_bk_gap_arch_1892-1892.glb": {
+      "bytes": 99832,
+      "sha256": "b57ff7241e6c48a2d40e576eef0a7d9a6f3872f949416f1cd7011865b4d29b48"
+    },
+    "review/studies/bldg_bk_gap_arch_1892-1898.glb": {
+      "bytes": 126664,
+      "sha256": "5fd060893a9a4661cd1d5bfc339b2a0ddb79579725f6c3f8655db2acb7e0f379"
+    },
+    "review/studies/bldg_bk_gap_arch_1892-1900.glb": {
+      "bytes": 129196,
+      "sha256": "068081ab75d40b5d089ded02f87edbd27f0bdb5907f093a335815e1054362ed2"
+    },
+    "review/studies/bldg_bk_gap_arch_1892-1901.glb": {
+      "bytes": 131712,
+      "sha256": "17404a79808db996e54a372bcf6c8243ce8fd8b0334c28dcc207c154d37e8519"
+    },
+    "tilesets/pilot_zone_b_eastern_pkwy/meshes/bldg_bk_gap_bailey_fountain_1932.glb": {
+      "bytes": 32496,
+      "sha256": "a6ac57d66d04345d7118743be96c70ad4135312cacb49e036e40d665c0a89f01"
+    },
+    "tilesets/pilot_zone_b_eastern_pkwy/meshes/bldg_bk_gap_mckim_columns_1901.glb": {
+      "bytes": 106488,
+      "sha256": "b333dee23fd1a91f9137ed6bdeac5c0b04d74a771e86a86a58ae1d20ded93030"
+    },
+    "tilesets/pilot_zone_b_eastern_pkwy/meshes/bldg_bk_central_library_1941.glb": {
+      "bytes": 142912,
+      "sha256": "6d9b63f11d9d8cdbfaaa84e83ed1107d43338ed4b79a96cde7fdafdf4838a919"
+    },
+    "review/studies/bldg_bk_central_library_1941-1941.glb": {
+      "bytes": 393592,
+      "sha256": "20aaf5d918717d7ad67a35f8c4b0d9c45d031ef7887899c07d2e2f97caafa3e2"
+    },
+    "review/union_square/1924.webp": {
+      "bytes": 957994,
+      "sha256": "c014b1a7427c404f5289127979564408788b22dedd63ccfcc46afdf83dbcf2e4"
+    },
+    "review/union_square/1947.png": {
+      "bytes": 921160,
+      "sha256": "3ecfb15cbec9540315cc6b1fd05994ccec2746758652e3d182574eda317b33e5"
+    },
+    "review/union_square/1951.webp": {
+      "bytes": 899170,
+      "sha256": "2900d4d4ca11bb49f18d642c26f9931d4a1ac7bc3c98a322f0cb75d357c6b6fc"
+    },
+    "review/union_square/1996.webp": {
+      "bytes": 3181466,
+      "sha256": "ab313281312acf4e408f98fa438dc414fbea55ff2ff305d0c4a6f6500ffb037b"
+    },
+    "review/union_square/2024.webp": {
+      "bytes": 2624194,
+      "sha256": "9e9f4ebffbd1a53e0748847c56f52512a37852883ebcb517fe3c2e7957269872"
+    },
+    "review/astoria_33_31/1924.webp": {
+      "bytes": 870690,
+      "sha256": "45da724de30c8f1457e29b187f83df797f8544b9351d74453b9f9b560bf64fba"
+    },
+    "review/astoria_33_31/1947.png": {
+      "bytes": 856262,
+      "sha256": "f61ff52d9306a1463c03d5b6d54f2d5af1c6b72b06067893620cfff06a3b799a"
+    },
+    "review/astoria_33_31/1951.webp": {
+      "bytes": 851542,
+      "sha256": "2cea759403134eaad4822e8b1e5d8627fc803a1aa2ef509b93a5598e2600131d"
+    },
+    "review/astoria_33_31/1996.webp": {
+      "bytes": 2397756,
+      "sha256": "0ad2dd1da330f4cc6a661bcf03e86dbfe33dd72cd3afe9117dff84e649248207"
+    },
+    "review/astoria_33_31/2024.webp": {
+      "bytes": 2202756,
+      "sha256": "33b46025f4117248f3335bbcdc2f817c98d7ba80177371e68e0de37712bfd2b7"
+    }
+  },
+  "runs": [
+    {
+      "width": 1440,
+      "area": "charlotte_st",
+      "case": "clean",
+      "target": "",
+      "action": "",
+      "requests": [
+        {
+          "path": "index.html",
+          "kind": "shell",
+          "bytes": 741847
+        },
+        {
+          "path": "review/charlotte_st/scene.json",
+          "kind": "scene",
+          "bytes": 78743
+        },
+        {
+          "path": "review/charlotte_st/1924.webp",
+          "kind": "image",
+          "bytes": 849764
+        },
+        {
+          "path": "review/charlotte_st/1951.webp",
+          "kind": "image",
+          "bytes": 1001448
+        },
+        {
+          "path": "review/charlotte_st/2024.webp",
+          "kind": "image",
+          "bytes": 2449732
+        },
+        {
+          "path": "review/charlotte_st/1924.webp",
+          "kind": "image",
+          "bytes": 849764
+        },
+        {
+          "path": "tilesets/pilot_zone_a_charlotte_st/meshes/bldg_bx_b2939_2009865.glb",
+          "kind": "mesh",
+          "bytes": 19692
+        }
+      ],
+      "steps": [
+        {
+          "area": "charlotte_st",
+          "year": "1924",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1924",
+          "meshes": 0,
+          "caption": "1924",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "first",
+          "ms": 1593,
+          "n": 3,
+          "bytes": 1670354,
+          "images": [
+            "1924.webp"
+          ],
+          "mesh_requests": 0,
+          "frame": "1440-clean-charlotte_st-first.png",
+          "sha256": "01be97cf6310933194b01ce337a39ad7cd4108159353afb143b5462c5c08db18",
+          "center_colors": 206,
+          "center_digest": "494377cf244ec600fd7160cb9d5d6c738018fef9b63b4a3209bed63607f784a2",
+          "lower_colors": 187
+        },
+        {
+          "area": "charlotte_st",
+          "year": "1951",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1951",
+          "meshes": 0,
+          "caption": "1951",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "switch",
+          "ms": 418,
+          "n": 1,
+          "bytes": 1001448,
+          "images": [
+            "1951.webp"
+          ],
+          "mesh_requests": 0,
+          "frame": "1440-clean-charlotte_st-switch.png",
+          "sha256": "1e38411e55a20f6a8d36b68d6e203a030ad8b30156b1c99e0b93d2f5d13b8996",
+          "center_colors": 212,
+          "center_digest": "c0f25f7b8ad4af0c78726556716cde6d347f49ed9b5332bb79aa51826150775c",
+          "lower_colors": 202
+        },
+        {
+          "area": "charlotte_st",
+          "year": "1951",
+          "state": "ready",
+          "draws": 2,
+          "pressed": "1951",
+          "meshes": 0,
+          "caption": "1951 / 2024",
+          "layer": "swipe",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "swipe",
+          "ms": 918,
+          "n": 1,
+          "bytes": 2449732,
+          "images": [
+            "2024.webp"
+          ],
+          "mesh_requests": 0
+        },
+        {
+          "area": "charlotte_st",
+          "year": "1951",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1951",
+          "meshes": 0,
+          "caption": "1951",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "exit-swipe",
+          "ms": 166,
+          "n": 0,
+          "bytes": 0,
+          "images": [],
+          "mesh_requests": 0
+        },
+        {
+          "area": "charlotte_st",
+          "year": "1924",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1924",
+          "meshes": 0,
+          "caption": "1924",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "revisit",
+          "ms": 433,
+          "n": 1,
+          "bytes": 849764,
+          "images": [
+            "1924.webp"
+          ],
+          "mesh_requests": 0
+        },
+        {
+          "area": "charlotte_st",
+          "year": "1924",
+          "state": "ready",
+          "draws": 2,
+          "pressed": "1924",
+          "meshes": 1,
+          "caption": "1924",
+          "layer": "mass",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "mass",
+          "ms": 562,
+          "n": 1,
+          "bytes": 19692,
+          "images": [],
+          "mesh_requests": 1
+        }
+      ],
+      "console": [],
+      "page_errors": [],
+      "checks_failed": []
+    },
+    {
+      "width": 1440,
+      "area": "eastern_pkwy",
+      "case": "clean",
+      "target": "",
+      "action": "",
+      "requests": [
+        {
+          "path": "index.html",
+          "kind": "shell",
+          "bytes": 741847
+        },
+        {
+          "path": "review/eastern_pkwy/scene.json",
+          "kind": "scene",
+          "bytes": 74998
+        },
+        {
+          "path": "review/eastern_pkwy/1924.webp",
+          "kind": "image",
+          "bytes": 1094728
+        },
+        {
+          "path": "review/eastern_pkwy/1951.webp",
+          "kind": "image",
+          "bytes": 946894
+        },
+        {
+          "path": "review/eastern_pkwy/2024.webp",
+          "kind": "image",
+          "bytes": 2496640
+        },
+        {
+          "path": "review/eastern_pkwy/1924.webp",
+          "kind": "image",
+          "bytes": 1094728
+        },
+        {
+          "path": "tilesets/pilot_zone_b_eastern_pkwy/meshes/bldg_bk_gap_arch_1892.glb",
+          "kind": "mesh",
+          "bytes": 98876
+        },
+        {
+          "path": "tilesets/pilot_zone_b_eastern_pkwy/meshes/bldg_bk_central_library_1941.glb",
+          "kind": "mesh",
+          "bytes": 142912
+        }
+      ],
+      "steps": [
+        {
+          "area": "eastern_pkwy",
+          "year": "1924",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1924",
+          "meshes": 0,
+          "caption": "1924",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "first",
+          "ms": 1480,
+          "n": 3,
+          "bytes": 1911573,
+          "images": [
+            "1924.webp"
+          ],
+          "mesh_requests": 0,
+          "frame": "1440-clean-eastern_pkwy-first.png",
+          "sha256": "777f228d07dcbdb5e4dfdea1167019d3f5e189953e6e4c61ae186d10fb1e6498",
+          "center_colors": 212,
+          "center_digest": "22d11d024a4b176e74e9b1085bde37f9e4e1e285c9de4187aacf2eb547f332b3",
+          "lower_colors": 186
+        },
+        {
+          "area": "eastern_pkwy",
+          "year": "1951",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1951",
+          "meshes": 0,
+          "caption": "1951",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "switch",
+          "ms": 525,
+          "n": 1,
+          "bytes": 946894,
+          "images": [
+            "1951.webp"
+          ],
+          "mesh_requests": 0,
+          "frame": "1440-clean-eastern_pkwy-switch.png",
+          "sha256": "246c873d9fc2e6642a6940b8cde207ca966b7a4feec9157eecb184c6e50dbac7",
+          "center_colors": 187,
+          "center_digest": "0b9adb3fb77b10c9b0d1e0cb123b3e10387d9a7ff1de88572d8eb0fbb73dc2e1",
+          "lower_colors": 175
+        },
+        {
+          "area": "eastern_pkwy",
+          "year": "1951",
+          "state": "ready",
+          "draws": 2,
+          "pressed": "1951",
+          "meshes": 0,
+          "caption": "1951 / 2024",
+          "layer": "swipe",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "swipe",
+          "ms": 956,
+          "n": 1,
+          "bytes": 2496640,
+          "images": [
+            "2024.webp"
+          ],
+          "mesh_requests": 0
+        },
+        {
+          "area": "eastern_pkwy",
+          "year": "1951",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1951",
+          "meshes": 0,
+          "caption": "1951",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "exit-swipe",
+          "ms": 249,
+          "n": 0,
+          "bytes": 0,
+          "images": [],
+          "mesh_requests": 0
+        },
+        {
+          "area": "eastern_pkwy",
+          "year": "1924",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1924",
+          "meshes": 0,
+          "caption": "1924",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "revisit",
+          "ms": 707,
+          "n": 1,
+          "bytes": 1094728,
+          "images": [
+            "1924.webp"
+          ],
+          "mesh_requests": 0
+        },
+        {
+          "area": "eastern_pkwy",
+          "year": "1924",
+          "state": "ready",
+          "draws": 2,
+          "pressed": "1924",
+          "meshes": 2,
+          "caption": "1924",
+          "layer": "mass",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "mass",
+          "ms": 742,
+          "n": 2,
+          "bytes": 241788,
+          "images": [],
+          "mesh_requests": 2
+        }
+      ],
+      "console": [],
+      "page_errors": [],
+      "checks_failed": []
+    },
+    {
+      "width": 1440,
+      "area": "union_square",
+      "case": "clean",
+      "target": "",
+      "action": "",
+      "requests": [
+        {
+          "path": "index.html",
+          "kind": "shell",
+          "bytes": 741847
+        },
+        {
+          "path": "review/union_square/scene.json",
+          "kind": "scene",
+          "bytes": 135067
+        },
+        {
+          "path": "review/union_square/1924.webp",
+          "kind": "image",
+          "bytes": 957994
+        },
+        {
+          "path": "review/union_square/1951.webp",
+          "kind": "image",
+          "bytes": 899170
+        },
+        {
+          "path": "review/union_square/2024.webp",
+          "kind": "image",
+          "bytes": 2624194
+        },
+        {
+          "path": "review/union_square/1924.webp",
+          "kind": "image",
+          "bytes": 957994
+        }
+      ],
+      "steps": [
+        {
+          "area": "union_square",
+          "year": "1924",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1924",
+          "meshes": 0,
+          "caption": "1924",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "first",
+          "ms": 1783,
+          "n": 3,
+          "bytes": 1834908,
+          "images": [
+            "1924.webp"
+          ],
+          "mesh_requests": 0,
+          "frame": "1440-clean-union_square-first.png",
+          "sha256": "d1ed06e4c2ad8eb6cf2cba2080c9c66ac2fbe154251d3c94495bde1c2dd4962a",
+          "center_colors": 227,
+          "center_digest": "655547a49ecaa1b17ac242ee257c6ad9f0eded0b055b96b804747338bde36b77",
+          "lower_colors": 194
+        },
+        {
+          "area": "union_square",
+          "year": "1951",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1951",
+          "meshes": 0,
+          "caption": "1951",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "switch",
+          "ms": 435,
+          "n": 1,
+          "bytes": 899170,
+          "images": [
+            "1951.webp"
+          ],
+          "mesh_requests": 0,
+          "frame": "1440-clean-union_square-switch.png",
+          "sha256": "8b0187880596f0bfd5275407ca08b8a7cd936292218b28cc0fa0d497722fc1a5",
+          "center_colors": 179,
+          "center_digest": "08df4e1887bab45c4fdec197270929a495cd5e7a3afa2bd94ed5e1f360a85fe8",
+          "lower_colors": 185
+        },
+        {
+          "area": "union_square",
+          "year": "1951",
+          "state": "ready",
+          "draws": 2,
+          "pressed": "1951",
+          "meshes": 0,
+          "caption": "1951 / 2024",
+          "layer": "swipe",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "swipe",
+          "ms": 1047,
+          "n": 1,
+          "bytes": 2624194,
+          "images": [
+            "2024.webp"
+          ],
+          "mesh_requests": 0
+        },
+        {
+          "area": "union_square",
+          "year": "1951",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1951",
+          "meshes": 0,
+          "caption": "1951",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "exit-swipe",
+          "ms": 255,
+          "n": 0,
+          "bytes": 0,
+          "images": [],
+          "mesh_requests": 0
+        },
+        {
+          "area": "union_square",
+          "year": "1924",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1924",
+          "meshes": 0,
+          "caption": "1924",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "revisit",
+          "ms": 595,
+          "n": 1,
+          "bytes": 957994,
+          "images": [
+            "1924.webp"
+          ],
+          "mesh_requests": 0
+        }
+      ],
+      "console": [],
+      "page_errors": [],
+      "checks_failed": []
+    },
+    {
+      "width": 1440,
+      "area": "astoria_33_31",
+      "case": "clean",
+      "target": "",
+      "action": "",
+      "requests": [
+        {
+          "path": "index.html",
+          "kind": "shell",
+          "bytes": 741847
+        },
+        {
+          "path": "review/astoria_33_31/scene.json",
+          "kind": "scene",
+          "bytes": 316782
+        },
+        {
+          "path": "review/astoria_33_31/1924.webp",
+          "kind": "image",
+          "bytes": 870690
+        },
+        {
+          "path": "review/astoria_33_31/1951.webp",
+          "kind": "image",
+          "bytes": 851542
+        },
+        {
+          "path": "review/astoria_33_31/2024.webp",
+          "kind": "image",
+          "bytes": 2202756
+        },
+        {
+          "path": "review/astoria_33_31/1924.webp",
+          "kind": "image",
+          "bytes": 870690
+        }
+      ],
+      "steps": [
+        {
+          "area": "astoria_33_31",
+          "year": "1924",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1924",
+          "meshes": 0,
+          "caption": "1924",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "first",
+          "ms": 1707,
+          "n": 3,
+          "bytes": 1929319,
+          "images": [
+            "1924.webp"
+          ],
+          "mesh_requests": 0,
+          "frame": "1440-clean-astoria_33_31-first.png",
+          "sha256": "738d9f4452f73f857984e6404003373edec5b025d4b22b37763ccf30cb5f4418",
+          "center_colors": 199,
+          "center_digest": "c2ed2bdb65dc7f190f66d02541c39b53f084dc3a32d4a8af8eb79f7602ed9ebc",
+          "lower_colors": 190
+        },
+        {
+          "area": "astoria_33_31",
+          "year": "1951",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1951",
+          "meshes": 0,
+          "caption": "1951",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "switch",
+          "ms": 384,
+          "n": 1,
+          "bytes": 851542,
+          "images": [
+            "1951.webp"
+          ],
+          "mesh_requests": 0,
+          "frame": "1440-clean-astoria_33_31-switch.png",
+          "sha256": "aedebaccf0679c2db2cd2a6ab1bf1cf024afda341ab8adb761883012480678ac",
+          "center_colors": 204,
+          "center_digest": "d7f46b16ee054338401ac7dcaf8e230b8ee4d1bbdd207728f780d9e00227afde",
+          "lower_colors": 200
+        },
+        {
+          "area": "astoria_33_31",
+          "year": "1951",
+          "state": "ready",
+          "draws": 2,
+          "pressed": "1951",
+          "meshes": 0,
+          "caption": "1951 / 2024",
+          "layer": "swipe",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "swipe",
+          "ms": 1228,
+          "n": 1,
+          "bytes": 2202756,
+          "images": [
+            "2024.webp"
+          ],
+          "mesh_requests": 0
+        },
+        {
+          "area": "astoria_33_31",
+          "year": "1951",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1951",
+          "meshes": 0,
+          "caption": "1951",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "exit-swipe",
+          "ms": 274,
+          "n": 0,
+          "bytes": 0,
+          "images": [],
+          "mesh_requests": 0
+        },
+        {
+          "area": "astoria_33_31",
+          "year": "1924",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1924",
+          "meshes": 0,
+          "caption": "1924",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "revisit",
+          "ms": 581,
+          "n": 1,
+          "bytes": 870690,
+          "images": [
+            "1924.webp"
+          ],
+          "mesh_requests": 0
+        }
+      ],
+      "console": [],
+      "page_errors": [],
+      "checks_failed": []
+    },
+    {
+      "width": 390,
+      "area": "charlotte_st",
+      "case": "clean",
+      "target": "",
+      "action": "",
+      "requests": [
+        {
+          "path": "index.html",
+          "kind": "shell",
+          "bytes": 741847
+        },
+        {
+          "path": "review/charlotte_st/scene.json",
+          "kind": "scene",
+          "bytes": 78743
+        },
+        {
+          "path": "review/charlotte_st/1924.webp",
+          "kind": "image",
+          "bytes": 849764
+        },
+        {
+          "path": "review/charlotte_st/1951.webp",
+          "kind": "image",
+          "bytes": 1001448
+        },
+        {
+          "path": "review/charlotte_st/2024.webp",
+          "kind": "image",
+          "bytes": 2449732
+        },
+        {
+          "path": "review/charlotte_st/1924.webp",
+          "kind": "image",
+          "bytes": 849764
+        },
+        {
+          "path": "tilesets/pilot_zone_a_charlotte_st/meshes/bldg_bx_b2939_2009865.glb",
+          "kind": "mesh",
+          "bytes": 19692
+        }
+      ],
+      "steps": [
+        {
+          "area": "charlotte_st",
+          "year": "1924",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1924",
+          "meshes": 0,
+          "caption": "1924",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "first",
+          "ms": 1824,
+          "n": 3,
+          "bytes": 1670354,
+          "images": [
+            "1924.webp"
+          ],
+          "mesh_requests": 0,
+          "frame": "390-clean-charlotte_st-first.png",
+          "sha256": "8f24cec9dd4de50d37eb696a3a5cc08b55a2f4d92e31dd184daa93f404be55d7",
+          "center_colors": 200,
+          "center_digest": "978d01fcb942b32ee9d55bade9609f06a10690eedffb2c1025bc127334b644cf",
+          "lower_colors": 183
+        },
+        {
+          "area": "charlotte_st",
+          "year": "1951",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1951",
+          "meshes": 0,
+          "caption": "1951",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "switch",
+          "ms": 1226,
+          "n": 1,
+          "bytes": 1001448,
+          "images": [
+            "1951.webp"
+          ],
+          "mesh_requests": 0,
+          "frame": "390-clean-charlotte_st-switch.png",
+          "sha256": "f82b5c9715677abfe8b8582558610de23b3d9f0591cd07c5148b9c1c60dd25c6",
+          "center_colors": 211,
+          "center_digest": "52547648d2d9516a0560d180deb5fd7cbcf3d2c0ff5634b3e9580cac159128d5",
+          "lower_colors": 202
+        },
+        {
+          "area": "charlotte_st",
+          "year": "1951",
+          "state": "ready",
+          "draws": 2,
+          "pressed": "1951",
+          "meshes": 0,
+          "caption": "1951 / 2024",
+          "layer": "swipe",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "swipe",
+          "ms": 623,
+          "n": 1,
+          "bytes": 2449732,
+          "images": [
+            "2024.webp"
+          ],
+          "mesh_requests": 0
+        },
+        {
+          "area": "charlotte_st",
+          "year": "1951",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1951",
+          "meshes": 0,
+          "caption": "1951",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "exit-swipe",
+          "ms": 158,
+          "n": 0,
+          "bytes": 0,
+          "images": [],
+          "mesh_requests": 0
+        },
+        {
+          "area": "charlotte_st",
+          "year": "1924",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1924",
+          "meshes": 0,
+          "caption": "1924",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "revisit",
+          "ms": 443,
+          "n": 1,
+          "bytes": 849764,
+          "images": [
+            "1924.webp"
+          ],
+          "mesh_requests": 0
+        },
+        {
+          "area": "charlotte_st",
+          "year": "1924",
+          "state": "ready",
+          "draws": 2,
+          "pressed": "1924",
+          "meshes": 1,
+          "caption": "1924",
+          "layer": "mass",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "mass",
+          "ms": 532,
+          "n": 1,
+          "bytes": 19692,
+          "images": [],
+          "mesh_requests": 1
+        }
+      ],
+      "console": [],
+      "page_errors": [],
+      "checks_failed": []
+    },
+    {
+      "width": 390,
+      "area": "eastern_pkwy",
+      "case": "clean",
+      "target": "",
+      "action": "",
+      "requests": [
+        {
+          "path": "index.html",
+          "kind": "shell",
+          "bytes": 741847
+        },
+        {
+          "path": "review/eastern_pkwy/scene.json",
+          "kind": "scene",
+          "bytes": 74998
+        },
+        {
+          "path": "review/eastern_pkwy/1924.webp",
+          "kind": "image",
+          "bytes": 1094728
+        },
+        {
+          "path": "review/eastern_pkwy/1951.webp",
+          "kind": "image",
+          "bytes": 946894
+        },
+        {
+          "path": "review/eastern_pkwy/2024.webp",
+          "kind": "image",
+          "bytes": 2496640
+        },
+        {
+          "path": "review/eastern_pkwy/1924.webp",
+          "kind": "image",
+          "bytes": 1094728
+        },
+        {
+          "path": "tilesets/pilot_zone_b_eastern_pkwy/meshes/bldg_bk_gap_arch_1892.glb",
+          "kind": "mesh",
+          "bytes": 98876
+        },
+        {
+          "path": "tilesets/pilot_zone_b_eastern_pkwy/meshes/bldg_bk_central_library_1941.glb",
+          "kind": "mesh",
+          "bytes": 142912
+        }
+      ],
+      "steps": [
+        {
+          "area": "eastern_pkwy",
+          "year": "1924",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1924",
+          "meshes": 0,
+          "caption": "1924",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "first",
+          "ms": 1251,
+          "n": 3,
+          "bytes": 1911573,
+          "images": [
+            "1924.webp"
+          ],
+          "mesh_requests": 0,
+          "frame": "390-clean-eastern_pkwy-first.png",
+          "sha256": "51c1f4a2d41e0de1860cf0c8ef0120e46cb3363f0101d539db7a8ee904546867",
+          "center_colors": 211,
+          "center_digest": "92d9ea0426fa00689aa49747f996ca51f2fb440fd441f9ea96e9a30c2f2c5761",
+          "lower_colors": 196
+        },
+        {
+          "area": "eastern_pkwy",
+          "year": "1951",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1951",
+          "meshes": 0,
+          "caption": "1951",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "switch",
+          "ms": 839,
+          "n": 1,
+          "bytes": 946894,
+          "images": [
+            "1951.webp"
+          ],
+          "mesh_requests": 0,
+          "frame": "390-clean-eastern_pkwy-switch.png",
+          "sha256": "bccd55e04238cc35a8f4337886bc59a640bcba6c3560ccd8687ee40f3f47b480",
+          "center_colors": 187,
+          "center_digest": "35aa22127c460413b4dee146c33b63aad2ae1ffdaa7bb6de7de6737aae7ae64d",
+          "lower_colors": 166
+        },
+        {
+          "area": "eastern_pkwy",
+          "year": "1951",
+          "state": "ready",
+          "draws": 2,
+          "pressed": "1951",
+          "meshes": 0,
+          "caption": "1951 / 2024",
+          "layer": "swipe",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "swipe",
+          "ms": 522,
+          "n": 1,
+          "bytes": 2496640,
+          "images": [
+            "2024.webp"
+          ],
+          "mesh_requests": 0
+        },
+        {
+          "area": "eastern_pkwy",
+          "year": "1951",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1951",
+          "meshes": 0,
+          "caption": "1951",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "exit-swipe",
+          "ms": 98,
+          "n": 0,
+          "bytes": 0,
+          "images": [],
+          "mesh_requests": 0
+        },
+        {
+          "area": "eastern_pkwy",
+          "year": "1924",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1924",
+          "meshes": 0,
+          "caption": "1924",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "revisit",
+          "ms": 506,
+          "n": 1,
+          "bytes": 1094728,
+          "images": [
+            "1924.webp"
+          ],
+          "mesh_requests": 0
+        },
+        {
+          "area": "eastern_pkwy",
+          "year": "1924",
+          "state": "ready",
+          "draws": 2,
+          "pressed": "1924",
+          "meshes": 2,
+          "caption": "1924",
+          "layer": "mass",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "mass",
+          "ms": 780,
+          "n": 2,
+          "bytes": 241788,
+          "images": [],
+          "mesh_requests": 2
+        }
+      ],
+      "console": [],
+      "page_errors": [],
+      "checks_failed": []
+    },
+    {
+      "width": 390,
+      "area": "union_square",
+      "case": "clean",
+      "target": "",
+      "action": "",
+      "requests": [
+        {
+          "path": "index.html",
+          "kind": "shell",
+          "bytes": 741847
+        },
+        {
+          "path": "review/union_square/scene.json",
+          "kind": "scene",
+          "bytes": 135067
+        },
+        {
+          "path": "review/union_square/1924.webp",
+          "kind": "image",
+          "bytes": 957994
+        },
+        {
+          "path": "review/union_square/1951.webp",
+          "kind": "image",
+          "bytes": 899170
+        },
+        {
+          "path": "review/union_square/2024.webp",
+          "kind": "image",
+          "bytes": 2624194
+        },
+        {
+          "path": "review/union_square/1924.webp",
+          "kind": "image",
+          "bytes": 957994
+        }
+      ],
+      "steps": [
+        {
+          "area": "union_square",
+          "year": "1924",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1924",
+          "meshes": 0,
+          "caption": "1924",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "first",
+          "ms": 1136,
+          "n": 3,
+          "bytes": 1834908,
+          "images": [
+            "1924.webp"
+          ],
+          "mesh_requests": 0,
+          "frame": "390-clean-union_square-first.png",
+          "sha256": "7d7d88adf9690b35d0fd28228fd9822c2f96682e8d2edb5f7ab0aa88d0b225c3",
+          "center_colors": 226,
+          "center_digest": "2adbcb395545e001dfe5d32fe126126a74f825d41920ea48a49da15bd5c81d72",
+          "lower_colors": 186
+        },
+        {
+          "area": "union_square",
+          "year": "1951",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1951",
+          "meshes": 0,
+          "caption": "1951",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "switch",
+          "ms": 876,
+          "n": 1,
+          "bytes": 899170,
+          "images": [
+            "1951.webp"
+          ],
+          "mesh_requests": 0,
+          "frame": "390-clean-union_square-switch.png",
+          "sha256": "05300570cbf6a2d53f54c1e0b5c5371f850c384e9a0a811ceeb732f3265c4650",
+          "center_colors": 179,
+          "center_digest": "ab4586eddfcc1b5647819f30af1306a283d0bac2a4ed30f626d1968764d3295e",
+          "lower_colors": 185
+        },
+        {
+          "area": "union_square",
+          "year": "1951",
+          "state": "ready",
+          "draws": 2,
+          "pressed": "1951",
+          "meshes": 0,
+          "caption": "1951 / 2024",
+          "layer": "swipe",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "swipe",
+          "ms": 1113,
+          "n": 1,
+          "bytes": 2624194,
+          "images": [
+            "2024.webp"
+          ],
+          "mesh_requests": 0
+        },
+        {
+          "area": "union_square",
+          "year": "1951",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1951",
+          "meshes": 0,
+          "caption": "1951",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "exit-swipe",
+          "ms": 129,
+          "n": 0,
+          "bytes": 0,
+          "images": [],
+          "mesh_requests": 0
+        },
+        {
+          "area": "union_square",
+          "year": "1924",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1924",
+          "meshes": 0,
+          "caption": "1924",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "revisit",
+          "ms": 531,
+          "n": 1,
+          "bytes": 957994,
+          "images": [
+            "1924.webp"
+          ],
+          "mesh_requests": 0
+        }
+      ],
+      "console": [],
+      "page_errors": [],
+      "checks_failed": []
+    },
+    {
+      "width": 390,
+      "area": "astoria_33_31",
+      "case": "clean",
+      "target": "",
+      "action": "",
+      "requests": [
+        {
+          "path": "index.html",
+          "kind": "shell",
+          "bytes": 741847
+        },
+        {
+          "path": "review/astoria_33_31/scene.json",
+          "kind": "scene",
+          "bytes": 316782
+        },
+        {
+          "path": "review/astoria_33_31/1924.webp",
+          "kind": "image",
+          "bytes": 870690
+        },
+        {
+          "path": "review/astoria_33_31/1951.webp",
+          "kind": "image",
+          "bytes": 851542
+        },
+        {
+          "path": "review/astoria_33_31/2024.webp",
+          "kind": "image",
+          "bytes": 2202756
+        },
+        {
+          "path": "review/astoria_33_31/1924.webp",
+          "kind": "image",
+          "bytes": 870690
+        }
+      ],
+      "steps": [
+        {
+          "area": "astoria_33_31",
+          "year": "1924",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1924",
+          "meshes": 0,
+          "caption": "1924",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "first",
+          "ms": 1392,
+          "n": 3,
+          "bytes": 1929319,
+          "images": [
+            "1924.webp"
+          ],
+          "mesh_requests": 0,
+          "frame": "390-clean-astoria_33_31-first.png",
+          "sha256": "25dcf8ef5cc7e8db4d209e3a1e1afe6b4000efe8d956f9efb4f4f3dc17ec2977",
+          "center_colors": 201,
+          "center_digest": "effac2d34932a69e62d78a4766a603fdb7767199b2a674e60664204614d84228",
+          "lower_colors": 189
+        },
+        {
+          "area": "astoria_33_31",
+          "year": "1951",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1951",
+          "meshes": 0,
+          "caption": "1951",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "switch",
+          "ms": 594,
+          "n": 1,
+          "bytes": 851542,
+          "images": [
+            "1951.webp"
+          ],
+          "mesh_requests": 0,
+          "frame": "390-clean-astoria_33_31-switch.png",
+          "sha256": "dd902c1c6061beb3f52c51f269d03fa2ce8a465862c561a18d98161a246e965d",
+          "center_colors": 203,
+          "center_digest": "f265c9640527dab605b30d3ce05b35f100bdf7f63e8395f67e07184c7c2fb111",
+          "lower_colors": 197
+        },
+        {
+          "area": "astoria_33_31",
+          "year": "1951",
+          "state": "ready",
+          "draws": 2,
+          "pressed": "1951",
+          "meshes": 0,
+          "caption": "1951 / 2024",
+          "layer": "swipe",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "swipe",
+          "ms": 1185,
+          "n": 1,
+          "bytes": 2202756,
+          "images": [
+            "2024.webp"
+          ],
+          "mesh_requests": 0
+        },
+        {
+          "area": "astoria_33_31",
+          "year": "1951",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1951",
+          "meshes": 0,
+          "caption": "1951",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "exit-swipe",
+          "ms": 228,
+          "n": 0,
+          "bytes": 0,
+          "images": [],
+          "mesh_requests": 0
+        },
+        {
+          "area": "astoria_33_31",
+          "year": "1924",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1924",
+          "meshes": 0,
+          "caption": "1924",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "revisit",
+          "ms": 738,
+          "n": 1,
+          "bytes": 870690,
+          "images": [
+            "1924.webp"
+          ],
+          "mesh_requests": 0
+        }
+      ],
+      "console": [],
+      "page_errors": [],
+      "checks_failed": []
+    },
+    {
+      "width": 390,
+      "area": "astoria_33_31",
+      "case": "incomplete",
+      "target": "scene.json",
+      "action": "incomplete",
+      "requests": [
+        {
+          "path": "index.html",
+          "kind": "shell",
+          "bytes": 741847
+        },
+        {
+          "path": "review/astoria_33_31/scene.json",
+          "kind": "scene",
+          "bytes": 348191,
+          "fault": "incomplete"
+        },
+        {
+          "path": "review/astoria_33_31/scene.json",
+          "kind": "scene",
+          "bytes": 316782
+        },
+        {
+          "path": "review/astoria_33_31/1924.webp",
+          "kind": "image",
+          "bytes": 870690
+        }
+      ],
+      "steps": [
+        {
+          "area": null,
+          "year": "",
+          "state": null,
+          "draws": 0,
+          "pressed": "",
+          "meshes": 0,
+          "caption": null,
+          "layer": null,
+          "alert": "The area record could not be verified. Check the local files or try again.",
+          "retry": true,
+          "overflow": false,
+          "step": "fault",
+          "ms": 482,
+          "n": 2,
+          "bytes": 1090038,
+          "images": [],
+          "mesh_requests": 0,
+          "frame": "390-incomplete-astoria_33_31-fault.png",
+          "sha256": "a681bf73b237c01e819d17b4955cea84d56256a646d848144a9db56463c3eb8a"
+        },
+        {
+          "area": "astoria_33_31",
+          "year": "1924",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1924",
+          "meshes": 0,
+          "caption": "1924",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "retry",
+          "ms": 1310,
+          "n": 2,
+          "bytes": 1187472,
+          "images": [
+            "1924.webp"
+          ],
+          "mesh_requests": 0,
+          "frame": "390-incomplete-astoria_33_31-retry.png",
+          "sha256": "25dcf8ef5cc7e8db4d209e3a1e1afe6b4000efe8d956f9efb4f4f3dc17ec2977",
+          "center_colors": 201,
+          "center_digest": "effac2d34932a69e62d78a4766a603fdb7767199b2a674e60664204614d84228",
+          "lower_colors": 189
+        }
+      ],
+      "console": [],
+      "page_errors": [],
+      "checks_failed": []
+    },
+    {
+      "width": 390,
+      "area": "union_square",
+      "case": "repadded",
+      "target": "scene.json",
+      "action": "repadded",
+      "requests": [
+        {
+          "path": "index.html",
+          "kind": "shell",
+          "bytes": 741847
+        },
+        {
+          "path": "review/union_square/scene.json",
+          "kind": "scene",
+          "bytes": 135068,
+          "fault": "repadded"
+        },
+        {
+          "path": "review/union_square/scene.json",
+          "kind": "scene",
+          "bytes": 135067
+        },
+        {
+          "path": "review/union_square/1924.webp",
+          "kind": "image",
+          "bytes": 957994
+        }
+      ],
+      "steps": [
+        {
+          "area": null,
+          "year": "",
+          "state": null,
+          "draws": 0,
+          "pressed": "",
+          "meshes": 0,
+          "caption": null,
+          "layer": null,
+          "alert": "The area record could not be verified. Check the local files or try again.",
+          "retry": true,
+          "overflow": false,
+          "step": "fault",
+          "ms": 711,
+          "n": 2,
+          "bytes": 876915,
+          "images": [],
+          "mesh_requests": 0,
+          "frame": "390-repadded-union_square-fault.png",
+          "sha256": "a681bf73b237c01e819d17b4955cea84d56256a646d848144a9db56463c3eb8a"
+        },
+        {
+          "area": "union_square",
+          "year": "1924",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1924",
+          "meshes": 0,
+          "caption": "1924",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "retry",
+          "ms": 1087,
+          "n": 2,
+          "bytes": 1093061,
+          "images": [
+            "1924.webp"
+          ],
+          "mesh_requests": 0,
+          "frame": "390-repadded-union_square-retry.png",
+          "sha256": "7d7d88adf9690b35d0fd28228fd9822c2f96682e8d2edb5f7ab0aa88d0b225c3",
+          "center_colors": 226,
+          "center_digest": "2adbcb395545e001dfe5d32fe126126a74f825d41920ea48a49da15bd5c81d72",
+          "lower_colors": 186
+        }
+      ],
+      "console": [],
+      "page_errors": [],
+      "checks_failed": []
+    },
+    {
+      "width": 390,
+      "area": "eastern_pkwy",
+      "case": "wrong-mesh",
+      "target": "bldg_bk_gap_arch_1892.glb",
+      "action": "mesh-swap",
+      "requests": [
+        {
+          "path": "index.html",
+          "kind": "shell",
+          "bytes": 741847
+        },
+        {
+          "path": "review/eastern_pkwy/scene.json",
+          "kind": "scene",
+          "bytes": 74998
+        },
+        {
+          "path": "review/eastern_pkwy/1924.webp",
+          "kind": "image",
+          "bytes": 1094728
+        },
+        {
+          "path": "tilesets/pilot_zone_b_eastern_pkwy/meshes/bldg_bk_gap_arch_1892.glb",
+          "kind": "mesh",
+          "bytes": 23316,
+          "fault": "mesh-swap",
+          "served": "bldg_bk_mt_prospect_reservoir_1856.glb"
+        },
+        {
+          "path": "tilesets/pilot_zone_b_eastern_pkwy/meshes/bldg_bk_central_library_1941.glb",
+          "kind": "mesh",
+          "bytes": 142912
+        },
+        {
+          "path": "tilesets/pilot_zone_b_eastern_pkwy/meshes/bldg_bk_gap_arch_1892.glb",
+          "kind": "mesh",
+          "bytes": 98876
+        }
+      ],
+      "steps": [
+        {
+          "area": "eastern_pkwy",
+          "year": "1924",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1924",
+          "meshes": 0,
+          "caption": "1924",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "first",
+          "ms": 1104,
+          "n": 3,
+          "bytes": 1911573,
+          "images": [
+            "1924.webp"
+          ],
+          "mesh_requests": 0
+        },
+        {
+          "area": "eastern_pkwy",
+          "year": "1924",
+          "state": "error",
+          "draws": 2,
+          "pressed": "1924",
+          "meshes": 1,
+          "caption": "1924",
+          "layer": "mass",
+          "alert": "1 landmark model(s) unavailable. Missing geometry withheld.",
+          "retry": true,
+          "overflow": false,
+          "step": "fault",
+          "ms": 464,
+          "n": 2,
+          "bytes": 166228,
+          "images": [],
+          "mesh_requests": 2,
+          "frame": "390-wrong-mesh-eastern_pkwy-fault.png",
+          "sha256": "1437df2a40c197c3f1b93db0cdf9c9d3a92b3ffb1b015fa12f18772a45889272",
+          "center_colors": 1346,
+          "center_digest": "4f2333db5e492a807982aafba80f12a83c089be4a4ccac4f7666dd06b41db14e",
+          "lower_colors": 309
+        },
+        {
+          "area": "eastern_pkwy",
+          "year": "1924",
+          "state": "ready",
+          "draws": 2,
+          "pressed": "1924",
+          "meshes": 2,
+          "caption": "1924",
+          "layer": "mass",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "retry",
+          "ms": 314,
+          "n": 1,
+          "bytes": 98876,
+          "images": [],
+          "mesh_requests": 1,
+          "frame": "390-wrong-mesh-eastern_pkwy-retry.png",
+          "sha256": "069ce902c67b09290b35a5c7b356efc3c3ce8bc8de0fdc9b90bf56bfd87b0598",
+          "center_colors": 1352,
+          "center_digest": "06fbfbb27c238d1e2d184d2e5ebc729325cf4fa43e6a06f01d2b7c77cfd5d1f2",
+          "lower_colors": 309
+        }
+      ],
+      "console": [],
+      "page_errors": [],
+      "checks_failed": []
+    },
+    {
+      "width": 390,
+      "area": "astoria_33_31",
+      "case": "scene-503",
+      "target": "scene.json",
+      "action": "503",
+      "requests": [
+        {
+          "path": "index.html",
+          "kind": "shell",
+          "bytes": 741847
+        },
+        {
+          "path": "review/astoria_33_31/scene.json",
+          "kind": "scene",
+          "bytes": 0,
+          "fault": "503"
+        },
+        {
+          "path": "review/astoria_33_31/scene.json",
+          "kind": "scene",
+          "bytes": 316782
+        },
+        {
+          "path": "review/astoria_33_31/1924.webp",
+          "kind": "image",
+          "bytes": 870690
+        }
+      ],
+      "steps": [
+        {
+          "area": null,
+          "year": "",
+          "state": null,
+          "draws": 0,
+          "pressed": "",
+          "meshes": 0,
+          "caption": null,
+          "layer": null,
+          "alert": "The area record could not be verified. Check the local files or try again.",
+          "retry": true,
+          "overflow": false,
+          "step": "fault",
+          "ms": 855,
+          "n": 2,
+          "bytes": 741847,
+          "images": [],
+          "mesh_requests": 0,
+          "frame": "390-scene-503-astoria_33_31-fault.png",
+          "sha256": "a681bf73b237c01e819d17b4955cea84d56256a646d848144a9db56463c3eb8a"
+        },
+        {
+          "area": "astoria_33_31",
+          "year": "1924",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1924",
+          "meshes": 0,
+          "caption": "1924",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "retry",
+          "ms": 1093,
+          "n": 2,
+          "bytes": 1187472,
+          "images": [
+            "1924.webp"
+          ],
+          "mesh_requests": 0,
+          "frame": "390-scene-503-astoria_33_31-retry.png",
+          "sha256": "25dcf8ef5cc7e8db4d209e3a1e1afe6b4000efe8d956f9efb4f4f3dc17ec2977",
+          "center_colors": 201,
+          "center_digest": "effac2d34932a69e62d78a4766a603fdb7767199b2a674e60664204614d84228",
+          "lower_colors": 189
+        }
+      ],
+      "console": [
+        "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+      ],
+      "page_errors": [],
+      "checks_failed": [],
+      "failed_transfers": [
+        {
+          "path": "/review/astoria_33_31/scene.json",
+          "error": "net::ERR_ABORTED"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "area": "union_square",
+      "case": "first-503",
+      "target": "1924.webp",
+      "action": "503",
+      "requests": [
+        {
+          "path": "index.html",
+          "kind": "shell",
+          "bytes": 741847
+        },
+        {
+          "path": "review/union_square/scene.json",
+          "kind": "scene",
+          "bytes": 135067
+        },
+        {
+          "path": "review/union_square/1924.webp",
+          "kind": "image",
+          "bytes": 0,
+          "fault": "503"
+        },
+        {
+          "path": "review/union_square/1924.webp",
+          "kind": "image",
+          "bytes": 957994
+        }
+      ],
+      "steps": [
+        {
+          "area": "union_square",
+          "year": "",
+          "state": "error",
+          "draws": 0,
+          "pressed": "1924",
+          "meshes": 0,
+          "caption": "1924",
+          "layer": "photo",
+          "alert": "Reference 1924 unavailable or unverified. Image hidden.",
+          "retry": true,
+          "overflow": false,
+          "step": "fault",
+          "ms": 1238,
+          "n": 3,
+          "bytes": 876914,
+          "images": [
+            "1924.webp"
+          ],
+          "mesh_requests": 0,
+          "frame": "1440-first-503-union_square-fault.png",
+          "sha256": "a9ab931fe6b875f57f9cefd6d111dd02310100fe8291a1aa6a1abc51dbc53f11",
+          "center_colors": 462,
+          "center_digest": "728e43195902f52a44cdb987b390c5a12cbd56c08f880bb2f0146acd9ed8e1f3",
+          "lower_colors": 1
+        },
+        {
+          "area": "union_square",
+          "year": "1924",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1924",
+          "meshes": 0,
+          "caption": "1924",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "retry",
+          "ms": 893,
+          "n": 1,
+          "bytes": 957994,
+          "images": [
+            "1924.webp"
+          ],
+          "mesh_requests": 0,
+          "frame": "1440-first-503-union_square-retry.png",
+          "sha256": "a764aa0fc718b3c8dcadfc68bb71c934cda6ace24aeb66fc2370d401bb2b5bc9",
+          "center_colors": 227,
+          "center_digest": "655547a49ecaa1b17ac242ee257c6ad9f0eded0b055b96b804747338bde36b77",
+          "lower_colors": 194
+        }
+      ],
+      "console": [
+        "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+      ],
+      "page_errors": [],
+      "checks_failed": [],
+      "failed_transfers": [
+        {
+          "path": "/review/union_square/1924.webp",
+          "error": "net::ERR_ABORTED"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "area": "union_square",
+      "case": "wrong-image",
+      "target": "1924.webp",
+      "action": "substitute",
+      "requests": [
+        {
+          "path": "index.html",
+          "kind": "shell",
+          "bytes": 741847
+        },
+        {
+          "path": "review/union_square/scene.json",
+          "kind": "scene",
+          "bytes": 135067
+        },
+        {
+          "path": "review/union_square/1924.webp",
+          "kind": "image",
+          "bytes": 2624194,
+          "fault": "substitute",
+          "served": "2024.webp"
+        },
+        {
+          "path": "review/union_square/1924.webp",
+          "kind": "image",
+          "bytes": 957994
+        }
+      ],
+      "steps": [
+        {
+          "area": "union_square",
+          "year": "",
+          "state": "error",
+          "draws": 0,
+          "pressed": "1924",
+          "meshes": 0,
+          "caption": "1924",
+          "layer": "photo",
+          "alert": "Reference 1924 unavailable or unverified. Image hidden.",
+          "retry": true,
+          "overflow": false,
+          "step": "fault",
+          "ms": 1592,
+          "n": 3,
+          "bytes": 3501108,
+          "images": [
+            "1924.webp"
+          ],
+          "mesh_requests": 0,
+          "frame": "390-wrong-image-union_square-fault.png",
+          "sha256": "840b35f2f6a333017ecde370d4646c54bc4ac3db530eae0e287960263035bd93",
+          "center_colors": 519,
+          "center_digest": "b0e170c1cfb9860aed739aa286255bf9d6fefb748c7eaaa0c9e591bf157dfa8a",
+          "lower_colors": 1
+        },
+        {
+          "area": "union_square",
+          "year": "1924",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1924",
+          "meshes": 0,
+          "caption": "1924",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "retry",
+          "ms": 687,
+          "n": 1,
+          "bytes": 957994,
+          "images": [
+            "1924.webp"
+          ],
+          "mesh_requests": 0,
+          "frame": "390-wrong-image-union_square-retry.png",
+          "sha256": "7d7d88adf9690b35d0fd28228fd9822c2f96682e8d2edb5f7ab0aa88d0b225c3",
+          "center_colors": 226,
+          "center_digest": "2adbcb395545e001dfe5d32fe126126a74f825d41920ea48a49da15bd5c81d72",
+          "lower_colors": 186
+        }
+      ],
+      "console": [],
+      "page_errors": [],
+      "checks_failed": []
+    },
+    {
+      "width": 390,
+      "area": "charlotte_st",
+      "case": "switch-503",
+      "target": "1951.webp",
+      "action": "503",
+      "requests": [
+        {
+          "path": "index.html",
+          "kind": "shell",
+          "bytes": 741847
+        },
+        {
+          "path": "review/charlotte_st/scene.json",
+          "kind": "scene",
+          "bytes": 78743
+        },
+        {
+          "path": "review/charlotte_st/1924.webp",
+          "kind": "image",
+          "bytes": 849764
+        },
+        {
+          "path": "review/charlotte_st/1951.webp",
+          "kind": "image",
+          "bytes": 0,
+          "fault": "503"
+        },
+        {
+          "path": "review/charlotte_st/1951.webp",
+          "kind": "image",
+          "bytes": 1001448
+        }
+      ],
+      "steps": [
+        {
+          "area": "charlotte_st",
+          "year": "1924",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1924",
+          "meshes": 0,
+          "caption": "1924",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "first",
+          "ms": 1472,
+          "n": 3,
+          "bytes": 1670354,
+          "images": [
+            "1924.webp"
+          ],
+          "mesh_requests": 0
+        },
+        {
+          "area": "charlotte_st",
+          "year": "",
+          "state": "error",
+          "draws": 0,
+          "pressed": "1951",
+          "meshes": 0,
+          "caption": "1951",
+          "layer": "photo",
+          "alert": "Reference 1951 unavailable or unverified. Image hidden.",
+          "retry": true,
+          "overflow": false,
+          "step": "fault",
+          "ms": 172,
+          "n": 1,
+          "bytes": 0,
+          "images": [
+            "1951.webp"
+          ],
+          "mesh_requests": 0,
+          "frame": "390-switch-503-charlotte_st-fault.png",
+          "sha256": "61bc9ee5cae80813c843977af7a26749fc1a2ca3eb88c51c4c07c48cfd0d5a53",
+          "center_colors": 518,
+          "center_digest": "10f75b49cc9135a558734e08afec81ccca914c87f2b3d71105e166a5f2ec0304",
+          "lower_colors": 1
+        },
+        {
+          "area": "charlotte_st",
+          "year": "1951",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1951",
+          "meshes": 0,
+          "caption": "1951",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "retry",
+          "ms": 334,
+          "n": 1,
+          "bytes": 1001448,
+          "images": [
+            "1951.webp"
+          ],
+          "mesh_requests": 0,
+          "frame": "390-switch-503-charlotte_st-retry.png",
+          "sha256": "1747393a1ccb5ddaca894d9fd56e28d4c03e44962cd55b2734a28d6fa63f18eb",
+          "center_colors": 211,
+          "center_digest": "52547648d2d9516a0560d180deb5fd7cbcf3d2c0ff5634b3e9580cac159128d5",
+          "lower_colors": 202
+        }
+      ],
+      "console": [
+        "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+      ],
+      "page_errors": [],
+      "checks_failed": [],
+      "failed_transfers": [
+        {
+          "path": "/review/charlotte_st/1951.webp",
+          "error": "net::ERR_ABORTED"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "area": "union_square",
+      "case": "swipe-503",
+      "target": "2024.webp",
+      "action": "503",
+      "requests": [
+        {
+          "path": "index.html",
+          "kind": "shell",
+          "bytes": 741847
+        },
+        {
+          "path": "review/union_square/scene.json",
+          "kind": "scene",
+          "bytes": 135067
+        },
+        {
+          "path": "review/union_square/1924.webp",
+          "kind": "image",
+          "bytes": 957994
+        },
+        {
+          "path": "review/union_square/2024.webp",
+          "kind": "image",
+          "bytes": 0,
+          "fault": "503"
+        },
+        {
+          "path": "review/union_square/2024.webp",
+          "kind": "image",
+          "bytes": 2624194
+        }
+      ],
+      "steps": [
+        {
+          "area": "union_square",
+          "year": "1924",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1924",
+          "meshes": 0,
+          "caption": "1924",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "first",
+          "ms": 1167,
+          "n": 3,
+          "bytes": 1834908,
+          "images": [
+            "1924.webp"
+          ],
+          "mesh_requests": 0
+        },
+        {
+          "area": "union_square",
+          "year": "",
+          "state": "error",
+          "draws": 0,
+          "pressed": "1924",
+          "meshes": 0,
+          "caption": "1924 / 2024",
+          "layer": "swipe",
+          "alert": "Reference 2024 unavailable or unverified. Image hidden.",
+          "retry": true,
+          "overflow": false,
+          "step": "fault",
+          "ms": 152,
+          "n": 1,
+          "bytes": 0,
+          "images": [
+            "2024.webp"
+          ],
+          "mesh_requests": 0,
+          "frame": "1440-swipe-503-union_square-fault.png",
+          "sha256": "710ad3853b9616f1ccaef92c72f141d0f9c7928408ffd38348580021b43ea9fa",
+          "center_colors": 462,
+          "center_digest": "d3ea3b455d87d27469494071720efc2a83aa644a69b090aec91b018555c3fd8f",
+          "lower_colors": 1
+        },
+        {
+          "area": "union_square",
+          "year": "1924",
+          "state": "ready",
+          "draws": 2,
+          "pressed": "1924",
+          "meshes": 0,
+          "caption": "1924 / 2024",
+          "layer": "swipe",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "retry",
+          "ms": 773,
+          "n": 1,
+          "bytes": 2624194,
+          "images": [
+            "2024.webp"
+          ],
+          "mesh_requests": 0,
+          "frame": "1440-swipe-503-union_square-retry.png",
+          "sha256": "8e4193f68e6850fdd22e4c3e8864bf3efd49ae620baa350a9c0b3f95220f698c",
+          "center_colors": 32963,
+          "center_digest": "cfa9dffdc4aaf3a7a2f65b30a36627141112cd08b000ef5d616334886e74d2ee",
+          "lower_colors": 8594
+        }
+      ],
+      "console": [
+        "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+      ],
+      "page_errors": [],
+      "checks_failed": [],
+      "failed_transfers": [
+        {
+          "path": "/review/union_square/2024.webp",
+          "error": "net::ERR_ABORTED"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "area": "eastern_pkwy",
+      "case": "mesh-503",
+      "target": "bldg_bk_gap_arch_1892.glb",
+      "action": "503",
+      "requests": [
+        {
+          "path": "index.html",
+          "kind": "shell",
+          "bytes": 741847
+        },
+        {
+          "path": "review/eastern_pkwy/scene.json",
+          "kind": "scene",
+          "bytes": 74998
+        },
+        {
+          "path": "review/eastern_pkwy/1924.webp",
+          "kind": "image",
+          "bytes": 1094728
+        },
+        {
+          "path": "tilesets/pilot_zone_b_eastern_pkwy/meshes/bldg_bk_gap_arch_1892.glb",
+          "kind": "mesh",
+          "bytes": 0,
+          "fault": "503"
+        },
+        {
+          "path": "tilesets/pilot_zone_b_eastern_pkwy/meshes/bldg_bk_central_library_1941.glb",
+          "kind": "mesh",
+          "bytes": 142912
+        },
+        {
+          "path": "tilesets/pilot_zone_b_eastern_pkwy/meshes/bldg_bk_gap_arch_1892.glb",
+          "kind": "mesh",
+          "bytes": 98876
+        }
+      ],
+      "steps": [
+        {
+          "area": "eastern_pkwy",
+          "year": "1924",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1924",
+          "meshes": 0,
+          "caption": "1924",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "first",
+          "ms": 1080,
+          "n": 3,
+          "bytes": 1911573,
+          "images": [
+            "1924.webp"
+          ],
+          "mesh_requests": 0
+        },
+        {
+          "area": "eastern_pkwy",
+          "year": "1924",
+          "state": "error",
+          "draws": 2,
+          "pressed": "1924",
+          "meshes": 1,
+          "caption": "1924",
+          "layer": "mass",
+          "alert": "1 landmark model(s) unavailable. Missing geometry withheld.",
+          "retry": true,
+          "overflow": false,
+          "step": "fault",
+          "ms": 814,
+          "n": 2,
+          "bytes": 142912,
+          "images": [],
+          "mesh_requests": 2,
+          "frame": "1440-mesh-503-eastern_pkwy-fault.png",
+          "sha256": "bca5eb545888a50e2fc7d672cf446264218e8906dae86305c66e67860bfe52cf",
+          "center_colors": 2123,
+          "center_digest": "09a28e25dac8ad3c42bfcdd974838627301f7ea39040f94844f9ae588577a74c",
+          "lower_colors": 286
+        },
+        {
+          "area": "eastern_pkwy",
+          "year": "1924",
+          "state": "ready",
+          "draws": 2,
+          "pressed": "1924",
+          "meshes": 2,
+          "caption": "1924",
+          "layer": "mass",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "retry",
+          "ms": 272,
+          "n": 1,
+          "bytes": 98876,
+          "images": [],
+          "mesh_requests": 1,
+          "frame": "1440-mesh-503-eastern_pkwy-retry.png",
+          "sha256": "5daf3a28484d19996dd0d88ed346c2b312cdbe0dc0f6a3b960c2cdcd874d0c47",
+          "center_colors": 1542,
+          "center_digest": "5882f9b22973c1f2ed9ba8012380ba75cca5ee7c3c9cb6608c05556266fe4cfa",
+          "lower_colors": 286
+        }
+      ],
+      "console": [
+        "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+      ],
+      "page_errors": [],
+      "checks_failed": [],
+      "failed_transfers": [
+        {
+          "path": "/tilesets/pilot_zone_b_eastern_pkwy/meshes/bldg_bk_gap_arch_1892.glb",
+          "error": "net::ERR_ABORTED"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "area": "astoria_33_31",
+      "case": "stale",
+      "target": "1951.webp",
+      "action": "hold",
+      "requests": [
+        {
+          "path": "index.html",
+          "kind": "shell",
+          "bytes": 741847
+        },
+        {
+          "path": "review/astoria_33_31/scene.json",
+          "kind": "scene",
+          "bytes": 316782
+        },
+        {
+          "path": "review/astoria_33_31/1924.webp",
+          "kind": "image",
+          "bytes": 870690
+        },
+        {
+          "path": "review/astoria_33_31/1951.webp",
+          "kind": "image",
+          "bytes": 851542,
+          "fault": "hold"
+        },
+        {
+          "path": "review/astoria_33_31/1996.webp",
+          "kind": "image",
+          "bytes": 2397756
+        }
+      ],
+      "steps": [
+        {
+          "area": "astoria_33_31",
+          "year": "1924",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1924",
+          "meshes": 0,
+          "caption": "1924",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "first",
+          "ms": 1333,
+          "n": 3,
+          "bytes": 1929319,
+          "images": [
+            "1924.webp"
+          ],
+          "mesh_requests": 0
+        },
+        {
+          "area": "astoria_33_31",
+          "year": "",
+          "state": "loading",
+          "draws": 0,
+          "pressed": "1951",
+          "meshes": 0,
+          "caption": "1951",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "waiting",
+          "ms": 171,
+          "n": 1,
+          "bytes": 0,
+          "images": [
+            "1951.webp"
+          ],
+          "mesh_requests": 0,
+          "frame": "390-stale-astoria_33_31-waiting.png",
+          "sha256": "1374058596d1de76322468e56b573e7219fe552bc7213d180813aa53e4fc7aec",
+          "center_colors": 247,
+          "center_digest": "dd5c8dd14ff1788bf4dc11debdef651b94da7d066dcf7d4a7c488bc248db734d",
+          "lower_colors": 1
+        },
+        {
+          "area": "astoria_33_31",
+          "year": "1996",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1996",
+          "meshes": 0,
+          "caption": "1996",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "superseded",
+          "ms": 805,
+          "n": 1,
+          "bytes": 2397756,
+          "images": [
+            "1996.webp"
+          ],
+          "mesh_requests": 0,
+          "frame": "390-stale-astoria_33_31-superseded.png",
+          "sha256": "4909afa047bab2e0bc561df5381db5929817484ae56c113dbd88ef3bc2961b2a",
+          "center_colors": 51266,
+          "center_digest": "eb213961ffdbcf531ee95da737713c93bb097362e889d0bb5b913780f4db3431",
+          "lower_colors": 14322
+        },
+        {
+          "area": "astoria_33_31",
+          "year": "1996",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1996",
+          "meshes": 0,
+          "caption": "1996",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "late",
+          "ms": 2311,
+          "n": 0,
+          "bytes": 0,
+          "images": [],
+          "mesh_requests": 0,
+          "frame": "390-stale-astoria_33_31-late.png",
+          "sha256": "4909afa047bab2e0bc561df5381db5929817484ae56c113dbd88ef3bc2961b2a",
+          "center_colors": 51266,
+          "center_digest": "eb213961ffdbcf531ee95da737713c93bb097362e889d0bb5b913780f4db3431",
+          "lower_colors": 14322
+        }
+      ],
+      "console": [],
+      "page_errors": [],
+      "checks_failed": [],
+      "failed_transfers": [
+        {
+          "path": "/review/astoria_33_31/1951.webp",
+          "error": "net::ERR_ABORTED"
+        }
+      ]
+    }
+  ],
+  "chromium": "156.0.8078.79",
+  "comparison": {
+    "other_index": "81460b9cd65cd405b7017008667db8588f6fdb5585251c17d9acab825af2c3a9",
+    "same_assets": true,
+    "expected_crops": 33,
+    "different_or_missing": []
+  }
+}

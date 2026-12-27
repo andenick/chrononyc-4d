@@ -1,0 +1,27 @@
+# R1AO · Two Bronx crossings and the Brooklyn hill roads
+
+**Decision.** Leave all twelve questions open. Thirteen visually read printed leaves support district context, one proposal and several exclusions. None fixes a feature in either pilot window. The previous pilot triage lists 31 evidence prompts across the Bronx and Brooklyn. This inquiry selected five Bronx and seven Brooklyn questions. The balance stays in triage.
+
+## West Farms
+
+The 1913 Leggett and Hatfield transcription on pp. 18–19 sets a 1711 agreement for twelve lots beside a survey description. A riverside chestnut and a marked white wood are boundary calls. The marking does not show deliberate planting. The reported tract has 1,096 acres. Twelve lots of 100 acres each would require 104 more acres. The next clause provides for deficiencies from other land subject to exceptions. No shortfall distribution can be drawn from the subtraction. Several courses are compressed into a phrase and the text refers to an annex. Require the annex and recorded allocations before following a 1784–1810 deed backward. The 1913 discussion on p. 18 also contains dehumanizing language and commentary on enslavement. Only the last agreement passage is relevant here. Avoid promoting that page as an illustration.
+
+Scharf I p. 452 separates two Bronx River crossings in the November 1776 account. Read from the bottom of the left column to the top right. The mill is associated with the first crossing. The second is reported three miles higher and identified editorially as Williams's Bridge. The distinction contests use of any Bronx River bridge as an interchangeable landmark. Check note 7 against the original Howe dispatch. The printed distance has no surveyed baseline here.
+
+The supposed second witness to the winter 1779 incident fails. Davis I p. 158 dates Samuel Young’s recollection to **25 January 1814**. Its sequence on p. 164 recurs in Bolton II p. 442. The two publications represent one narrative. It describes rising ground, wall openings and an upper story. An assertion that opening height had been determined supplies no value. Exterior finish, slope, bank and the relation of the work to the earlier crossing remain unmeasured. Two in the morning is the reported time within a mile of the structure. It cannot set illumination there. No separate contemporary plan, Charlotte survey or shadow station emerged.
+
+## Brooklyn
+
+Onderdonk p. 128 key 5 names the Flatbush pass work and felled oak. The brick and stone house belongs to entry z. The mill footpath is yet another entry. The 1869 narrative pp. 165–166 distinguishes a ridge work from a lower abandoned work and describes timber, branches, woodland, an oak used as a barrier and swamp east of the road. Neither a generic guard icon nor that account locates a building at the later Arch. The described oak does not establish planting. The key and narrative could share antecedents.
+
+Onderdonk p. 129 explicitly calls the morning routes supposed and places action at the pass at daybreak in the August 27 sequence. The 1869 account describes concealment by woods in one direction and exposure in the other. No synchronized atmospheric conditions follow from these passages. Do not transfer fog from another phase, a calibrated sun direction or a measured depth of woodland.
+
+Stiles pp. 380–381 places a seven-district description in a footnote to his discussion of material dated 1800. The footnote belongs to the historian. It cannot serve as a period deed linking the Brooklyn and Bedford districts to a specific hill boundary. Page 391 distinguishes the company's reported March 17, 1809 incorporation, paving in the village on Main and Old Ferry streets, and a June 29 notice seeking proposals toward Jamaica. The Flatbush name does not relocate the work. No road contract, completed grade or drain for the pilot is established.
+
+## Independent frame comparison and replay
+
+Read the six original R1AN area captures identified in the receipts. At Charlotte the 1924 pairing withholds 1500 Boston Rd. The later record outlines a wedge over several blurred alternating roof and yard tones. The light roof and dark offset in 2024 occupy a much more legible corner. None is a bridge identification. At Eastern Parkway the 1924 island and dark mass are already embedded in a broad radial road arrangement. Switching records exposes more neighboring outlines but keeps columns and pavilions withheld. The 2024 image shows a more articulated paved circulation pattern and tree cover. The earlier texts give no correspondence between these road edges and either 1776 position. Both comparisons fail as period controls.
+
+The design preceded retrieval. OCR and off-target page probes were discovery aids only. An initial printed-page lookup for Stiles failed, and leaf n444 showed p. 389. Checking n446 recovered p. 391. Scharf leaf n986 was blank. The separate printed p. 452 was found at n497 and read across columns. Leaf offsets vary within the volumes.
+
+Run `.venv/bin/python -B research/r1/fortyfirst/pilots/check.py --pages /dev/shm/ao-pilots --qa /dev/shm/chrononyc-r1ao/Evidence/QA` with the original private digest-named JPEGs and QA tree. Replay checked 1,877,838 bytes, 24 exact citations, 12 matching open prompts and six unique viewer frames. The check verifies bytes and transcription links. The interpretations still need review. The images are pre-1931 US public domain editions for private comparison. No release, placement or change to current holdings.

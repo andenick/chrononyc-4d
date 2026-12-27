@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChronoNYC • Reconstruction workboard</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f4ec;color:#183837;font:16px/1.48 system-ui,sans-serif}
+header{background:#102f36;color:#fafaf1;padding:28px max(5%,calc(50% - 570px))}
+small{color:#f4b588;letter-spacing:.15em;font-weight:700}h1{font:normal clamp(32px,5vw,56px)/1.05 Georgia;margin:18px 0}header p{max-width:735px;margin:0}
+main{width:min(90%,1140px);margin:auto;padding-bottom:60px}#controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:22px 0 12px}
+label{color:#375954;font-weight:600}input,select,button{background:white;color:#163b3b;border:1px solid #95ada9;padding:10px 12px;font:inherit;border-radius:6px;min-height:46px}
+select,input{display:block;width:100%;margin-top:6px}button{cursor:pointer;background:#155f5c;color:white;font-weight:600}button:disabled{background:#dae2dc;color:#637574;cursor:default}
+#items{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:14px;align-items:start}
+article{min-width:0;background:#fffef9;border-radius:8px;border:1px solid #d2dad3;padding:18px;overflow-wrap:anywhere}
+b{color:#a34522;font-size:14px}h2{font:normal 23px/1.15 Georgia;margin:12px 0}summary{cursor:pointer;color:#145c5a;font-weight:600;padding:9px 0}
+dl{margin:6px 0}dt{color:#57716c;font-size:12px;text-transform:uppercase;font-weight:700;letter-spacing:.06em;margin-top:10px}
+dd{margin:0}nav{display:flex;align-items:center;gap:8px;margin:16px 0;flex-wrap:wrap}output{margin-right:auto;font-weight:600}
+#hint{font-size:15px;max-width:850px}a{color:#145c5a}
+@media(max-width:700px){#controls{grid-template-columns:1fr;gap:8px}header{padding-block:22px}output{width:100%}}
+</style>
+<header><small>CHRONONYC 4D &nbsp; / &nbsp; PRIVATE</small><h1>Reconstruction workboard</h1>
+<p>0 of 6 rounds accepted. Start with the four R1 assignments. Each requires the full research, build and review loop. This offline inventory records no approvals.</p></header>
+<main><div id="controls"><label>Register<select id="tab"></select></label><label>Study area<select id="area"><option value="">All areas</option></select></label>
+<label>Search this register<input id="term" type="search" placeholder="ID, address or keyword"></label></div>
+<p id="hint"></p>
+<nav><output aria-live="polite"></output><button id="prev">Previous</button><button id="next">Next</button></nav>
+<div id="items"></div></main>
+<script>
+const data=/*DATA*/{};
+const tabs={
+ charters:['Assignments','Each assignment adds to the preceding round. Open a card for the challenge and required evidence.'],
+ search_queue:['Archive searches','Starting searches only. A locator carries no image rights. External links require a connection.'],
+ camera_plan:['Camera families','Pending work in the actual app. Expand by epoch, output, device and variant. See Visual Review for the measurement rules.'],
+ coverage:['History matrix','Open questions across ten search intervals and twelve subjects. Split these at local changes. No cell implies that material survives.'],
+ records:['Dossiers & atlas','Tile means packaged. Reconcile means no current matching tile. Atlas rows are observations. Each still needs a decision.'],
+ instances:['Scene instances','Zero-based indexes in snapshot arrays. Reconcile each ornament, tree and lamp with a dated parent or independent position.'],
+ files:['Viewer files','Tracked viewer/public inputs. Search shared for common files. Separately inventory outputs generated at runtime.'],
+ catalog:['Expansion catalog','Discovery metadata from the two-area survey. Review original terms before any use.']
+};
+const places={charlotte_st:'Charlotte Street',eastern_pkwy:'Eastern Parkway',union_square:'Union Square',astoria_33_31:'Astoria · 33rd / 31st',shared:'Shared',expansion:'Expansion catalog'};
+const get=s=>document.querySelector(s), tab=get('#tab'), area=get('#area'), term=get('#term'), items=get('#items');
+for(const [key,val] of Object.entries(tabs))tab.add(new Option(val[0]+' · '+data[key].length,key));
+for(const [key,name] of Object.entries(places))area.add(new Option(name,key));
+const pageSize=12;
+let page=0;
+function el(tag,txt,parent){let n=document.createElement(tag);n.textContent=txt;parent.append(n);return n}
+function paint(){
+ let rows=data[tab.value].filter(r=>(!area.value||area.value===r.area)&&Object.values(r).join(' ').toLowerCase().includes(term.value.trim().toLowerCase()));
+ let start=page*pageSize;
+ get('#hint').textContent=tabs[tab.value][1];
+ get('output').textContent=rows.length?(start+1)+'–'+Math.min(rows.length,start+pageSize)+' of '+rows.length:'No matches. Try all areas or clear search.';
+ get('#prev').disabled=!start;get('#next').disabled=start+pageSize>=rows.length;items.replaceChildren();
+ for(const r of rows.slice(start,start+pageSize)){
+  let card=el('article','',items);el('b',places[r.area]+'  /  '+r.id,card);
+  el('h2',r.increment||r.subject||r.provider&&r.query||r.question||r.label||r.kind||r.name||r.review,card);
+  el('span',[r.period||r.epoch||r.route||r.lead,r.status||r.review].filter(Boolean).join(' · '),card);
+  let d=el('details','',card);el('summary','Inspect record',d);let dl=el('dl','',d);
+  for(const [k,v] of Object.entries(r)){
+   if(k==='id'||k==='area')continue;
+   el('dt',k.replaceAll('_',' '),dl);
+   let dd=el('dd',v==null||v===''?'—':v,dl);
+   if(/^https?:\/\//.test(v)){dd.textContent='';let a=el('a',v,dd);a.href=v;a.target='_blank';a.rel='noopener noreferrer'}
+  }
+ }
+}
+tab.onchange=()=>{term.value='';if(!data[tab.value].some(r=>r.area===area.value))area.value='';page=0;paint()};
+area.onchange=term.oninput=()=>{page=0;paint()};
+get('#prev').onclick=()=>{page--;paint()};get('#next').onclick=()=>{page++;paint()};paint();
+</script></html>

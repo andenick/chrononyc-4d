@@ -1,0 +1,389 @@
+[
+  {
+    "key": "BKpermits",
+    "url": "https://data.cityofnewyork.us/resource/c5vm-g2dk.json?%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.9695108344+40.6711468799%2C-73.96671083439999+40.6711468799%2C-73.96671083439999+40.6733468799%2C-73.9695108344+40.6733468799%2C-73.9695108344+40.6711468799%29%29%27%29&%24limit=200",
+    "utc": "2026-12-27T07:46:34.978112+00:00",
+    "http": 400,
+    "bytes": 1740,
+    "sha256": null,
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "BKpermits2",
+    "url": "https://data.cityofnewyork.us/resource/c5vm-g2dk.json?%24where=intersects%28multipolygon%2C%27POLYGON%28%28-73.9695108344+40.6711468799%2C-73.96671083439999+40.6711468799%2C-73.96671083439999+40.6733468799%2C-73.9695108344+40.6733468799%2C-73.9695108344+40.6711468799%29%29%27%29&%24limit=200",
+    "utc": "2026-12-27T07:47:35.459180+00:00",
+    "http": 200,
+    "bytes": 700269,
+    "sha256": "1453956f6ff9c1fd1c9cb4d021a2688929c120eec1e3e5775cb51234311ddb3f",
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "BKramps",
+    "url": "https://data.cityofnewyork.us/resource/ufzp-rrqu.json?%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.9695108344+40.6711468799%2C-73.96671083439999+40.6711468799%2C-73.96671083439999+40.6733468799%2C-73.9695108344+40.6733468799%2C-73.9695108344+40.6711468799%29%29%27%29&%24limit=200",
+    "utc": "2026-12-27T07:46:35.074307+00:00",
+    "http": 200,
+    "bytes": 26546,
+    "sha256": "f40f5f5bb3d067c16a7957fcf128d148fcfdd1a1d5ed438d67db77fb9db7cdf5",
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "BXcurb",
+    "url": "https://data.cityofnewyork.us/resource/5xvt-8cbk.json?%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.8935947+40.8361502%2C-73.8922668+40.8361502%2C-73.8922668+40.8371948%2C-73.8935947+40.8371948%2C-73.8935947+40.8361502%29%29%27%29&%24limit=500",
+    "utc": "2026-12-27T07:44:03.288756+00:00",
+    "http": 200,
+    "sha256": "d3a9b3e036d47b9b7c91fe36bce1a5e0203351588e1641ac3e4e9f44116227f4",
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "BXelev",
+    "url": "https://data.cityofnewyork.us/resource/bsin-59hv.json?%24where=bin%3D%272009865%27&%24limit=500",
+    "utc": "2026-12-27T07:44:03.493214+00:00",
+    "http": 200,
+    "sha256": "8683eeaee778c9436ead76fa94c5b47d8f0ab0c306408c4401d4cd3d3414595a",
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "BXpermits",
+    "url": "https://data.cityofnewyork.us/resource/c5vm-g2dk.json?%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.8935947+40.8361502%2C-73.8922668+40.8361502%2C-73.8922668+40.8371948%2C-73.8935947+40.8371948%2C-73.8935947+40.8361502%29%29%27%29&%24limit=200",
+    "utc": "2026-12-27T07:46:34.912878+00:00",
+    "http": 400,
+    "bytes": 1664,
+    "sha256": null,
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "BXpermits2",
+    "url": "https://data.cityofnewyork.us/resource/c5vm-g2dk.json?%24where=intersects%28multipolygon%2C%27POLYGON%28%28-73.8935947+40.8361502%2C-73.8922668+40.8361502%2C-73.8922668+40.8371948%2C-73.8935947+40.8371948%2C-73.8935947+40.8361502%29%29%27%29&%24limit=200",
+    "utc": "2026-12-27T07:47:35.368730+00:00",
+    "http": 200,
+    "bytes": 55677,
+    "sha256": "0d1f66a43b4319faea46b507ec4d81f215620fbb24bdad3e92f40fe6aa66b0bb",
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "BXplay",
+    "url": "https://data.cityofnewyork.us/resource/j55h-3upk.json?%24where=gispropnum%3D%27X010%27&%24limit=500",
+    "utc": "2026-12-27T07:47:35.482532+00:00",
+    "http": 200,
+    "bytes": 16310,
+    "sha256": "5b3dabb29081b9f6d14e684faa11b46ac37b73acbd61d16fd5705859cf8c57b2",
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "BXramps",
+    "url": "https://data.cityofnewyork.us/resource/ufzp-rrqu.json?%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.8935947+40.8361502%2C-73.8922668+40.8361502%2C-73.8922668+40.8371948%2C-73.8935947+40.8371948%2C-73.8935947+40.8361502%29%29%27%29&%24limit=200",
+    "utc": "2026-12-27T07:46:34.348572+00:00",
+    "http": 200,
+    "bytes": 2554,
+    "sha256": "46e96a3f7f00b69dcb4d0235af1ff2d7e6f2313e29bae8d72a6b26a41cf5c7aa",
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "BXroad",
+    "url": "https://data.cityofnewyork.us/resource/i36f-5ih7.json?%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.8935947+40.8361502%2C-73.8922668+40.8361502%2C-73.8922668+40.8371948%2C-73.8935947+40.8371948%2C-73.8935947+40.8361502%29%29%27%29&%24limit=500",
+    "utc": "2026-12-27T07:44:03.481571+00:00",
+    "http": 200,
+    "sha256": "7ce3ebfc42146294e5530c8de7cea1730c9bd44c5452effe55de6f8683ed0ad3",
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "BXsign",
+    "url": "https://data.cityofnewyork.us/resource/hv9n-xgy4.json?%24where=gispropnum%3D%27X010%27&%24limit=500",
+    "utc": "2026-12-27T07:47:36.409477+00:00",
+    "http": 200,
+    "bytes": 65399,
+    "sha256": "070ecc009de578110e609d3dfa91ee50ac3779443d5d9ba2802359a30aa895b4",
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "BXtrails",
+    "url": "https://data.cityofnewyork.us/resource/vjbm-hsyr.json?%24where=intersects%28shape%2C%27POLYGON%28%28-73.8935947+40.8361502%2C-73.8922668+40.8361502%2C-73.8922668+40.8371948%2C-73.8935947+40.8371948%2C-73.8935947+40.8361502%29%29%27%29&%24limit=200",
+    "utc": "2026-12-27T07:46:34.507276+00:00",
+    "http": 200,
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "BXwalk",
+    "url": "https://data.cityofnewyork.us/resource/52n9-sdep.json?%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.8935947+40.8361502%2C-73.8922668+40.8361502%2C-73.8922668+40.8371948%2C-73.8935947+40.8371948%2C-73.8935947+40.8361502%29%29%27%29&%24limit=500",
+    "utc": "2026-12-27T07:44:03.570004+00:00",
+    "http": 200,
+    "sha256": "c60d71901a48d5e29759e464498d1b2c9bca4e7d5f8e64763ab541efa50099ef",
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "BXzones",
+    "url": "https://data.cityofnewyork.us/resource/4j29-i5ry.json?%24where=intersects%28multipolygon%2C%27POLYGON%28%28-73.8935947+40.8361502%2C-73.8922668+40.8361502%2C-73.8922668+40.8371948%2C-73.8935947+40.8371948%2C-73.8935947+40.8361502%29%29%27%29&%24limit=200",
+    "utc": "2026-12-27T07:46:34.472835+00:00",
+    "http": 200,
+    "bytes": 24723,
+    "sha256": "9111bd689bb7a04699d7a091de93dc1a4c6228b2e28e90882c1c19d958ea013e",
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "H4920_6-33-27-31",
+    "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/4920/ept-hierarchy/6-33-27-31.json",
+    "utc": "2026-12-27T07:46:01.051947+00:00",
+    "http": 200,
+    "bytes": 866,
+    "sha256": "1851fd262a2a5abf6aea73714fe6852639175e8fbc361e3699217eda2fd3cf73",
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "L4920_6-33-27-31",
+    "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/4920/ept-data/6-33-27-31.laz",
+    "utc": "2026-12-27T07:46:33.122351+00:00",
+    "http": 200,
+    "bytes": 328476,
+    "sha256": "448d17368016f33253615f75c5833f197933ff96bce6b90f0d2247ffc733c6b7",
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "L4920_7-66-54-63",
+    "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/4920/ept-data/7-66-54-63.laz",
+    "utc": "2026-12-27T07:46:32.961242+00:00",
+    "http": 200,
+    "bytes": 285150,
+    "sha256": "6d6607e8a9c0acd3a1a2735df24077abde1362f0c7c610dcd8870da16724bcc2",
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "L4920_7-67-54-63",
+    "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/4920/ept-data/7-67-54-63.laz",
+    "utc": "2026-12-27T07:46:33.077488+00:00",
+    "http": 200,
+    "bytes": 271161,
+    "sha256": "505426b08c884d1cc6323fe6f4896ce03bdc44539830d1459641b0dac8669339",
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "L4920_8-133-108-126",
+    "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/4920/ept-data/8-133-108-126.laz",
+    "utc": "2026-12-27T07:46:33.481028+00:00",
+    "http": 200,
+    "bytes": 422502,
+    "sha256": "c50dde41399c224017352edc4da4ead4d32612bff76d65b711080031656d54ae",
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "L4920_8-134-108-126",
+    "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/4920/ept-data/8-134-108-126.laz",
+    "utc": "2026-12-27T07:46:33.546911+00:00",
+    "http": 200,
+    "bytes": 312404,
+    "sha256": "4dc180a333aa9cfe0f2038df4c829302d84368ab68affc2788b0923b3a01e81e",
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "L9306_10-530-440-508",
+    "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/10-530-440-508.laz",
+    "utc": "2026-12-27T07:46:00.160183+00:00",
+    "http": 200,
+    "bytes": 87604,
+    "sha256": "900563e2359bb9f806fd2ede9a069a8b5f8abdcf82bd5de01f44b77a982a05b8",
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "L9306_10-663-834-508",
+    "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/10-663-834-508.laz",
+    "utc": "2026-12-27T07:45:58.987144+00:00",
+    "http": 200,
+    "bytes": 115284,
+    "sha256": "518ce8bc2e5f7037a82df9c7a1b62f5e01ae86d3d8f79e296bf73ddc554ed20b",
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "L9306_10-664-834-507",
+    "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/10-664-834-507.laz",
+    "utc": "2026-12-27T07:45:59.165738+00:00",
+    "http": 200,
+    "bytes": 116984,
+    "sha256": "f5169413086a7d73bc62513663005b30fcc9ed8927697dc6979877f3b9194cc5",
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "L9306_10-664-834-508",
+    "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/10-664-834-508.laz",
+    "utc": "2026-12-27T07:45:59.072986+00:00",
+    "http": 200,
+    "bytes": 128738,
+    "sha256": "4c5aad83a9c8dd4c3ead0195f91afd27b766a272f1f9e54a3018725a4d273646",
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "L9306_7-66-55-63",
+    "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/7-66-55-63.laz",
+    "utc": "2026-12-27T07:46:00.363395+00:00",
+    "http": 200,
+    "bytes": 555534,
+    "sha256": "4fb1cf1505bdd4470a6de65af30ea3173b96d7cc836c55cdebbb10827d8c8cdd",
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "L9306_8-132-110-127",
+    "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/8-132-110-127.laz",
+    "utc": "2026-12-27T07:46:00.592955+00:00",
+    "http": 200,
+    "bytes": 485382,
+    "sha256": "fb1fc1813ab3541f2eee8879f0ff2b12c1d25e882716d6b67ffec7247ab0b891",
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "L9306_8-133-110-127",
+    "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/8-133-110-127.laz",
+    "utc": "2026-12-27T07:46:00.706720+00:00",
+    "http": 200,
+    "bytes": 398226,
+    "sha256": "bd98f80682688c3eb28ca386b6898b697dab59db33d92475e13420a7674f3b8b",
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "L9306_9-265-220-254",
+    "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/9-265-220-254.laz",
+    "utc": "2026-12-27T07:46:00.859423+00:00",
+    "http": 200,
+    "bytes": 444898,
+    "sha256": "0751a136fc918afe1757a50d16a9f1a919649f35a646b7a956728771a2fa6212",
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "L9306_9-266-220-254",
+    "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/9-266-220-254.laz",
+    "utc": "2026-12-27T07:46:01.168789+00:00",
+    "http": 200,
+    "bytes": 363191,
+    "sha256": "1d04b9ee85b1069180f8e5a534d2b9964690d131b8715409809ddaeeb1f7b285",
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "L9306_9-331-417-253",
+    "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/9-331-417-253.laz",
+    "utc": "2026-12-27T07:45:59.559328+00:00",
+    "http": 200,
+    "bytes": 224759,
+    "sha256": "321f7ce72f4d6caaba9b559310e57610bf3929541874654eaa03b62776a42bc9",
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "L9306_9-331-417-254",
+    "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/9-331-417-254.laz",
+    "utc": "2026-12-27T07:45:59.582599+00:00",
+    "http": 200,
+    "bytes": 388696,
+    "sha256": "e319d64c298b3244f807d599f64b21bc455ea4b65c1eb60e06d91a32f595e4d9",
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "L9306_9-332-417-253",
+    "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/9-332-417-253.laz",
+    "utc": "2026-12-27T07:45:59.669787+00:00",
+    "http": 200,
+    "bytes": 196764,
+    "sha256": "408677fb8fc5d14b77c882d36667b7395a2c76fed1565c19b74ed190b66d3975",
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "L9306_9-332-417-254",
+    "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/9-332-417-254.laz",
+    "utc": "2026-12-27T07:46:00.086125+00:00",
+    "http": 200,
+    "bytes": 367287,
+    "sha256": "05f4cbe6822a9b0f401723af731425712b9f0c64ba3b5985af173b0ed367db0f",
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "cat0",
+    "url": "https://api.us.socrata.com/api/catalog?domains=data.cityofnewyork.us&limit=25&q=parks%20paths",
+    "utc": "2026-12-27T07:46:01.848564+00:00",
+    "http": 200,
+    "bytes": 57565,
+    "sha256": "4c75ad680b08e44878c88d51f1d76d029231cb13fc4b3cf56a9b1b79b50c260b",
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "cat1",
+    "url": "https://api.us.socrata.com/api/catalog?domains=data.cityofnewyork.us&limit=25&q=parks%20trails",
+    "utc": "2026-12-27T07:46:01.929823+00:00",
+    "http": 200,
+    "bytes": 91447,
+    "sha256": "c47ddfe70ac3a2712d0ceb6cdf59b713ed45ca99676dcfe21f56084fcff0e681",
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "cat2",
+    "url": "https://api.us.socrata.com/api/catalog?domains=data.cityofnewyork.us&limit=25&q=park%20entrances",
+    "utc": "2026-12-27T07:46:02.093609+00:00",
+    "http": 200,
+    "bytes": 607149,
+    "sha256": "ed192480be716aa20a24246aad1222d424ebeabf85d7a9e220cb2f0ed3677a3d",
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "cat3",
+    "url": "https://api.us.socrata.com/api/catalog?domains=data.cityofnewyork.us&limit=25&q=school%20entrances",
+    "utc": "2026-12-27T07:46:02.445313+00:00",
+    "http": 200,
+    "bytes": 592656,
+    "sha256": "86659c29e5efef2689f0f8db6e4ab805fbcfcf543a41107198673c93e34e3424",
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "cat4",
+    "url": "https://api.us.socrata.com/api/catalog?domains=data.cityofnewyork.us&limit=25&q=park%20facilities",
+    "utc": "2026-12-27T07:46:02.400110+00:00",
+    "http": 200,
+    "bytes": 176404,
+    "sha256": "d7c777b73f12e395e334abcc11f191df140186cccf948e0074c96c52821d0943",
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "cat5",
+    "url": "https://api.us.socrata.com/api/catalog?domains=data.cityofnewyork.us&limit=25&q=pedestrian%20ramps",
+    "utc": "2026-12-27T07:46:02.744644+00:00",
+    "http": 200,
+    "bytes": 49847,
+    "sha256": "c682af65b04b62c20979715bf072f17a75e4416695cfba356cae090a5a475459",
+    "cache": "r1q-pilots"
+  },
+  {
+    "key": "BKroadm2",
+    "url": "https://data.cityofnewyork.us/resource/i36f-5ih7.json?%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.9695108344+40.6711468799%2C-73.96671083439999+40.6711468799%2C-73.96671083439999+40.6733468799%2C-73.9695108344+40.6733468799%2C-73.9695108344+40.6711468799%29%29%27%29&%24limit=500",
+    "utc": "2026-12-27T04:14:47.173099+00:00",
+    "sha256": "c51202c6716b4bdbd1d30a5c3790883487c2ac7a8e07f52ae7c20c681bb36de6",
+    "http": 200,
+    "mime": "application/json;charset=utf-8",
+    "bytes": 248811,
+    "cache": "r1i-views"
+  },
+  {
+    "key": "BKwalk2",
+    "url": "https://data.cityofnewyork.us/resource/52n9-sdep.json?%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.9695108344+40.6711468799%2C-73.96671083439999+40.6711468799%2C-73.96671083439999+40.6733468799%2C-73.9695108344+40.6733468799%2C-73.9695108344+40.6711468799%29%29%27%29&%24limit=500",
+    "utc": "2026-12-27T04:14:33.479582+00:00",
+    "sha256": "042eaadfaa27123569cd6ef7819aca8c79e032a26b01b6f26eb5bdccf459f7d3",
+    "http": 200,
+    "mime": "application/json;charset=utf-8",
+    "bytes": 904738,
+    "cache": "r1i-views"
+  },
+  {
+    "key": "BKcurb2",
+    "url": "https://data.cityofnewyork.us/resource/5xvt-8cbk.json?%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.9695108344+40.6711468799%2C-73.96671083439999+40.6711468799%2C-73.96671083439999+40.6733468799%2C-73.9695108344+40.6733468799%2C-73.9695108344+40.6711468799%29%29%27%29&%24limit=500",
+    "utc": "2026-12-27T04:14:33.376032+00:00",
+    "sha256": "ee2abc847f677694ba0892ec5f2b629673e7fa5a65ccf8f198ca645b0131793e",
+    "http": 200,
+    "mime": "application/json;charset=utf-8",
+    "bytes": 104421,
+    "cache": "r1i-views"
+  },
+  {
+    "key": "bes",
+    "url": "https://data.cityofnewyork.us/resource/bsin-59hv.json?%24where=bin+in+%28%271016108%27%2C%273029665%27%29&%24limit=500",
+    "utc": "2026-12-27T04:13:55.906319+00:00",
+    "sha256": "a138d7d80aa040fe9b4e36743aac1f4dc12041b8ac4ebaff4048ad5b4454d1d3",
+    "http": 200,
+    "mime": "application/json;charset=utf-8",
+    "bytes": 1436,
+    "cache": "r1i-views"
+  }
+]

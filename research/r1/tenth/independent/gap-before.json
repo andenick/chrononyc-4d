@@ -1,0 +1,102 @@
+{
+  "app": "ac0df0250251cf55bbb296d8097552c2f02cdf01dfd7135af69cc551351de0ee",
+  "browser": "156.0.8078.79",
+  "viewport": [
+    1440,
+    900
+  ],
+  "errors": [],
+  "areas": {
+    "charlotte_st": {
+      "trials": [
+        {
+          "year": "1924",
+          "area_m2": 423.494,
+          "record_area_m2": 51.324,
+          "separation_m": 0.0,
+          "key": "Mint outlines \u00b7 Orange selection Gaps do not prove vacancy.",
+          "record": "1562 MINFORD PLACE\nBIN 2010513 \u00b7 BBL 2029770146\nIntersects damaged imagery. Do not use for control.\n1931-01-01 \u2013 2026-12-31\n17.79 m \u00b7 dossier height\nPilot dossier \u00b7 bldg_bx_b2977_2010513",
+          "off_frame_vertices": true,
+          "id": "bldg_bx_b2977_2010513",
+          "present": true,
+          "label": "1562 MINFORD PLACE \u00b7 2010513 \u00b7 In model",
+          "evidence": {
+            "file": "charlotte_st-band-1924.jpg",
+            "sha256": "77d9147d77f438e8135650142995ea386811db5bc3ae66e586882578c16acd19"
+          },
+          "warning_matches": false
+        }
+      ],
+      "edition": "1947",
+      "source_date": "1941-07-01"
+    },
+    "eastern_pkwy": {
+      "trials": [
+        {
+          "year": "1924",
+          "area_m2": 0.0,
+          "record_area_m2": 448.266,
+          "separation_m": 7.67,
+          "key": "Mint outlines \u00b7 Orange selection Gaps do not prove vacancy.",
+          "record": "186 EASTERN PARKWAY\nBIN 3029667 \u00b7 BBL 3011830026\nOutside earlier frame\nIntersects damaged imagery. Do not use for control.\n1915-01-01 \u2013 2026-12-31\n50.03 m \u00b7 dossier height\nPilot dossier \u00b7 bldg_bk_b1183_3029667",
+          "off_frame_vertices": true,
+          "id": "bldg_bk_b1183_3029667",
+          "present": true,
+          "label": "186 EASTERN PARKWAY \u00b7 3029667 \u00b7 In model",
+          "evidence": {
+            "file": "eastern_pkwy-band-1924.jpg",
+            "sha256": "74e2c8517025421c66f253d4981ed3423027b10e80f7bd76eff78773d80a70c6"
+          },
+          "warning_matches": true
+        }
+      ],
+      "edition": "1947",
+      "source_date": "1940-07-01"
+    },
+    "union_square": {
+      "trials": [
+        {
+          "year": "1924",
+          "area_m2": 758.139,
+          "record_area_m2": 68.032,
+          "separation_m": 0.0,
+          "key": "Mint outlines \u00b7 Orange selection Gaps do not prove vacancy.",
+          "record": "69 EAST 17 STREET\nBIN 1089484 \u00b7 BBL 1008450002\nIntersects damaged imagery. Do not use for control.\nRecorded years 2009 \u2013 open\n3.3 m \u00b7 recorded height\n5zhs-2jue \u00b7 5zhs-2jue-1214744-0",
+          "off_frame_vertices": true,
+          "id": "5zhs-2jue-1214744-0",
+          "present": true,
+          "label": "69 EAST 17 STREET \u00b7 1089484 \u00b7 In model",
+          "evidence": {
+            "file": "union_square-band-1924.jpg",
+            "sha256": "dc335b33a2cd78ce26fba903b7d616eeff2f14dfeef369021def06568f970c07"
+          },
+          "warning_matches": false
+        },
+        {
+          "year": "1951",
+          "area_m2": 227.437,
+          "record_area_m2": 36.255,
+          "separation_m": 0.0,
+          "key": "Mint outlines \u00b7 Orange selection Gaps do not prove vacancy.",
+          "record": "9 EAST 17 STREET\nBIN 1016114 \u00b7 BBL 1008460010\nIntersects damaged imagery. Do not use for control.\nRecorded years 1846 \u2013 open\n16.7 m \u00b7 recorded height\n5zhs-2jue \u00b7 5zhs-2jue-316600-0",
+          "off_frame_vertices": true,
+          "id": "5zhs-2jue-316600-0",
+          "present": true,
+          "label": "9 EAST 17 STREET \u00b7 1016114 \u00b7 In model",
+          "evidence": {
+            "file": "union_square-band-1951.jpg",
+            "sha256": "d6620020692771cc7069293eec57249201bc1942881cbbd3af61f20828db2dec"
+          },
+          "warning_matches": false
+        }
+      ],
+      "edition": "1947",
+      "source_date": "1940-07-01"
+    },
+    "astoria_33_31": {
+      "trials": [],
+      "edition": "1947",
+      "source_date": "1941-07-01"
+    }
+  }
+}

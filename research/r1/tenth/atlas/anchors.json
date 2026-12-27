@@ -1,0 +1,327 @@
+{
+  "approved": false,
+  "washington": {
+    "parks_id": 1676,
+    "system": "M089-MNM-0004",
+    "xy": [
+      -23.9894,
+      -51.8855
+    ],
+    "lonlat": [
+      -73.9907027299876,
+      40.735369461101264
+    ],
+    "historic_xy": null,
+    "dedicated": "1856-07-04"
+  },
+  "surveys": [
+    {
+      "layer": "9306",
+      "n": 847,
+      "ground_n": 2001,
+      "ground_q10_median_q90": [
+        14.46,
+        14.53,
+        14.78
+      ],
+      "controls": [
+        {
+          "east": 0,
+          "n": 847,
+          "above5": 82,
+          "peak": 7.86
+        },
+        {
+          "east": -6,
+          "n": 675,
+          "above5": 56,
+          "peak": 8.6
+        },
+        {
+          "east": 6,
+          "n": 798,
+          "above5": 325,
+          "peak": 12.32
+        }
+      ],
+      "bands": {
+        "pedestal_band_m": {
+          "n": 58,
+          "axis": 29.793,
+          "mean_xy": [
+            0.6086,
+            0.1593
+          ],
+          "projected_span": [
+            1.998,
+            4.2283
+          ],
+          "min_median_max": [
+            3.38,
+            3.7,
+            3.99
+          ],
+          "upper_box_hits": 49,
+          "lower_box_hits": 58,
+          "median_max_overrun": [
+            0.0,
+            0.2007
+          ],
+          "median_abs_top_delta": 0.2624
+        },
+        "upper_band_m": {
+          "n": 82,
+          "axis": 26.876,
+          "mean_xy": [
+            0.4468,
+            -0.0198
+          ],
+          "projected_span": [
+            1.6005,
+            4.2447
+          ],
+          "min_median_max": [
+            5.09,
+            6.5,
+            7.86
+          ],
+          "upper_box_hits": 81,
+          "lower_box_hits": 82,
+          "median_max_overrun": [
+            0.0,
+            0.126
+          ]
+        }
+      }
+    },
+    {
+      "layer": "4920",
+      "n": 84,
+      "ground_n": 249,
+      "ground_q10_median_q90": [
+        14.39,
+        14.48,
+        14.67
+      ],
+      "controls": [
+        {
+          "east": 0,
+          "n": 84,
+          "above5": 4,
+          "peak": 7.3
+        },
+        {
+          "east": -6,
+          "n": 67,
+          "above5": 2,
+          "peak": 6.77
+        },
+        {
+          "east": 6,
+          "n": 95,
+          "above5": 24,
+          "peak": 9.93
+        }
+      ],
+      "bands": {
+        "pedestal_band_m": {
+          "n": 6,
+          "axis": 32.431,
+          "mean_xy": [
+            0.0805,
+            0.4037
+          ],
+          "projected_span": [
+            0.5817,
+            3.6228
+          ],
+          "min_median_max": [
+            3.49,
+            3.705,
+            3.86
+          ],
+          "upper_box_hits": 6,
+          "lower_box_hits": 6,
+          "median_max_overrun": [
+            0.0,
+            0.0
+          ],
+          "median_abs_top_delta": 0.2574
+        },
+        "upper_band_m": {
+          "n": 4,
+          "axis": 29.829,
+          "mean_xy": [
+            0.3947,
+            0.0237
+          ],
+          "projected_span": [
+            0.7072,
+            1.7047
+          ],
+          "min_median_max": [
+            6.36,
+            6.615,
+            7.3
+          ],
+          "upper_box_hits": 4,
+          "lower_box_hits": 4,
+          "median_max_overrun": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  ],
+  "corners": [
+    {
+      "bin": "4008898",
+      "bbl": "4006230038",
+      "lot_year": 1924,
+      "xy": [
+        -1.2692,
+        -28.9135
+      ],
+      "lonlat": [
+        -73.921900682,
+        40.763322355
+      ],
+      "dcwp": {
+        "3302 31ST AVE": {
+          "first": "1999-04-27",
+          "id": "00759323-1-ENFO",
+          "n": 49
+        },
+        "3105 33RD ST": {
+          "first": "2018-07-13",
+          "id": "9802-2018-CMPL",
+          "n": 3
+        }
+      },
+      "hpd": [
+        "417204"
+      ],
+      "entrance": null
+    },
+    {
+      "bin": "4009053",
+      "bbl": "4006250108",
+      "lot_year": 1900,
+      "xy": [
+        25.5529,
+        16.0109
+      ],
+      "lonlat": [
+        -73.921576406,
+        40.763724021
+      ],
+      "dcwp": {
+        "3095 33RD ST": {
+          "first": "2003-07-20",
+          "id": "05048059-1-ENFO",
+          "n": 9
+        },
+        "3301 31ST AVE": {
+          "first": "2017-05-24",
+          "id": "6759-2017-CMPL",
+          "n": 1
+        }
+      },
+      "hpd": [
+        "417203"
+      ],
+      "entrance": null
+    },
+    {
+      "bin": "4008438",
+      "bbl": "4006140046",
+      "lot_year": 1928,
+      "xy": [
+        -25.535,
+        -14.0654
+      ],
+      "lonlat": [
+        -73.922185973,
+        40.763458777
+      ],
+      "dcwp": {},
+      "hpd": [
+        "420566"
+      ],
+      "entrance": null
+    },
+    {
+      "bin": "4430932",
+      "bbl": "4006160072",
+      "lot_year": 1910,
+      "xy": [
+        -1.8262,
+        24.7255
+      ],
+      "lonlat": [
+        -73.921899473,
+        40.763805544
+      ],
+      "dcwp": {},
+      "hpd": [],
+      "entrance": null
+    },
+    {
+      "bin": "4430931",
+      "bbl": "4006160072",
+      "lot_year": 1910,
+      "xy": [
+        7.4514,
+        40.2944
+      ],
+      "lonlat": [
+        -73.921787303,
+        40.763944746
+      ],
+      "dcwp": {},
+      "hpd": [
+        "420565"
+      ],
+      "entrance": null
+    }
+  ],
+  "directories": [
+    {
+      "key": "D27",
+      "page": 187,
+      "edition": "1927 (Summer)",
+      "ocr": "31-05 33d",
+      "offset": 1979198,
+      "confidence": [
+        95,
+        62
+      ],
+      "address_only": true
+    },
+    {
+      "key": "ASTORIA",
+      "page": 278,
+      "edition": "1927 (Winter)",
+      "ocr": "31-04 33d",
+      "offset": 7239146,
+      "confidence": [
+        84,
+        17
+      ],
+      "address_only": true
+    },
+    {
+      "key": "DIR28",
+      "page": 297,
+      "edition": "1928 (Summer)",
+      "ocr": "31-04 33d",
+      "offset": 6679945,
+      "confidence": [
+        36,
+        41
+      ],
+      "address_only": true
+    }
+  ]
+}

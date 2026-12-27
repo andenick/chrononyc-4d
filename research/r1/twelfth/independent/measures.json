@@ -1,0 +1,1252 @@
+{
+  "charlotte_st": {
+    "hashes": {
+      "scene": "a36eac1e4a6ae0e08dd3e8b77ae1c68077743f0d34bfcc9472a4ba4fe576f405",
+      "charlotte_st.geojson": "06814b631cc8b86705efe290c6534459dcf59494a15d1d4f973fb41d94bf3aa2",
+      "charlotte_st-plazas.geojson": "6d18edfe75b3149104038dcbca4d0096bbcb923f0f9fa4b49f4815344e75bb90"
+    },
+    "rows": [
+      {
+        "pose": {
+          "bin": "2009865",
+          "eye": [
+            61.0,
+            8.0,
+            1.65
+          ],
+          "target": [
+            60.0,
+            57.0,
+            1.65
+          ],
+          "studyZ": 13.25,
+          "reference": "V-BX-07",
+          "kind": "alternative",
+          "surface": "sidewalk",
+          "note": "South sidewalk study. Schoolyard access and entrance geometry unverified."
+        },
+        "eye_wgs84": [
+          -73.89277657471145,
+          40.83577203434776
+        ],
+        "target_wgs84": [
+          -73.89278843107537,
+          40.836213268596836
+        ],
+        "bearing": 178.83083527772942,
+        "distance_m": 49.009592731825315,
+        "nearest_mass_m": 30.777516244979875,
+        "surface": "sidewalk",
+        "level": {
+          "target_fraction": 0.49438,
+          "projected_fraction": 0.49438,
+          "bounds": [
+            6,
+            0,
+            115,
+            43
+          ],
+          "blockers": {},
+          "first": "bldg_bx_b2939_2009865",
+          "first_point": [
+            59.8971,
+            62.044,
+            1.65
+          ],
+          "foreign": null
+        },
+        "study": {
+          "target_fraction": 0.56927,
+          "projected_fraction": 0.56927,
+          "bounds": [
+            4,
+            16,
+            117,
+            70
+          ],
+          "blockers": {},
+          "first": "bldg_bx_b2939_2009865",
+          "first_point": [
+            59.893,
+            62.244,
+            14.4914
+          ],
+          "foreign": null
+        }
+      },
+      {
+        "pose": {
+          "bin": "2010278",
+          "eye": [
+            -8.0,
+            -14.0,
+            1.65
+          ],
+          "target": [
+            3.0,
+            -49.0,
+            1.65
+          ],
+          "studyZ": 10.345,
+          "reference": "V-BX-09",
+          "kind": "alternative",
+          "surface": "sidewalk",
+          "note": "Opposite sidewalk study. Street edge only, curved bays unverified."
+        },
+        "eye_wgs84": [
+          -73.89359466382179,
+          40.83557392821945
+        ],
+        "target_wgs84": [
+          -73.8934642438187,
+          40.835258758158865
+        ],
+        "bearing": 342.55255142208614,
+        "distance_m": 36.68779171910232,
+        "nearest_mass_m": 28.759300630752477,
+        "surface": "sidewalk",
+        "level": {
+          "target_fraction": 0.32917,
+          "projected_fraction": 0.32917,
+          "bounds": [
+            36,
+            0,
+            104,
+            46
+          ],
+          "blockers": {},
+          "first": "bldg_bx_b2966_2010278",
+          "first_point": [
+            1.1082,
+            -42.9805,
+            1.65
+          ],
+          "foreign": "bldg_bx_b2966_2109858"
+        },
+        "study": {
+          "target_fraction": 0.47531,
+          "projected_fraction": 0.47531,
+          "bounds": [
+            35,
+            0,
+            106,
+            73
+          ],
+          "blockers": {},
+          "first": "bldg_bx_b2966_2010278",
+          "first_point": [
+            1.1082,
+            -42.9805,
+            8.8496
+          ],
+          "foreign": null
+        }
+      },
+      {
+        "pose": {
+          "bin": "2009865",
+          "eye": [
+            60.151,
+            46.04443,
+            1.65
+          ],
+          "target": [
+            60.151,
+            72.04485,
+            1.65
+          ],
+          "studyZ": 13.25,
+          "reference": "V-BX-07 \u00b7 EYE 180 26",
+          "kind": "recipe",
+          "surface": "unverified",
+          "note": "Envelope center"
+        },
+        "eye_wgs84": [
+          -73.89278664076443,
+          40.83611461634761
+        ],
+        "target_wgs84": [
+          -73.89278664076443,
+          40.836348743580864
+        ],
+        "bearing": 180.0,
+        "distance_m": 26.000003371310633,
+        "nearest_mass_m": 6.889084286567043,
+        "surface": "unverified",
+        "level": {
+          "target_fraction": 0.64292,
+          "projected_fraction": 0.64292,
+          "bounds": [
+            0,
+            0,
+            119,
+            51
+          ],
+          "blockers": {},
+          "first": "bldg_bx_b2939_2009865",
+          "first_point": [
+            60.151,
+            62.044,
+            1.65
+          ],
+          "foreign": null
+        },
+        "study": {
+          "target_fraction": 1.0,
+          "projected_fraction": 1.0,
+          "bounds": [
+            0,
+            0,
+            119,
+            79
+          ],
+          "blockers": {},
+          "first": "bldg_bx_b2939_2009865",
+          "first_point": [
+            60.151,
+            62.244,
+            8.8774
+          ],
+          "foreign": null
+        }
+      },
+      {
+        "pose": {
+          "bin": "2010278",
+          "eye": [
+            15.76241,
+            -46.93833,
+            1.65
+          ],
+          "target": [
+            3.0347,
+            -59.66625,
+            1.65
+          ],
+          "studyZ": 10.345,
+          "reference": "V-BX-09 \u00b7 EYE 045 18",
+          "kind": "recipe",
+          "surface": "unverified",
+          "note": "Envelope center"
+        },
+        "eye_wgs84": [
+          -73.89331292804127,
+          40.835277323247794
+        ],
+        "target_wgs84": [
+          -73.89346383240286,
+          40.83516270978502
+        ],
+        "bearing": 45.000007939064005,
+        "distance_m": 17.999998163841404,
+        "nearest_mass_m": 5.755226737931356,
+        "surface": "unverified",
+        "level": {
+          "target_fraction": 0.83896,
+          "projected_fraction": 0.83896,
+          "bounds": [
+            0,
+            0,
+            119,
+            71
+          ],
+          "blockers": {},
+          "first": "bldg_bx_b2966_2010278",
+          "first_point": [
+            10.7811,
+            -51.9198,
+            1.65
+          ],
+          "foreign": "bldg_bx_b2965_2010271"
+        },
+        "study": {
+          "target_fraction": 1.0,
+          "projected_fraction": 1.0,
+          "bounds": [
+            0,
+            0,
+            119,
+            79
+          ],
+          "blockers": {},
+          "first": "bldg_bx_b2966_2010278",
+          "first_point": [
+            10.7811,
+            -51.9198,
+            5.053
+          ],
+          "foreign": null
+        }
+      }
+    ]
+  },
+  "eastern_pkwy": {
+    "hashes": {
+      "scene": "8a19252333c9b9ec8094c633b1794aeb17f7452955a674cac01ec17ae227ca8f",
+      "eastern_pkwy.geojson": "96ef7da1855f83aab9b837a92c38662c55d7e2e2fd48746424d6ebf27eba9136",
+      "eastern_pkwy-plazas.geojson": "8fb7f45e27ec22bcf7387d68013a47ec20417b20d560a30b2f46d07baa2d7aab"
+    },
+    "rows": [
+      {
+        "pose": {
+          "bin": "3347227",
+          "eye": [
+            -105.0,
+            -10.0,
+            1.65
+          ],
+          "target": [
+            -118.8063,
+            -55.94095,
+            1.65
+          ],
+          "studyZ": 14.8,
+          "reference": "V-BK-03",
+          "kind": "alternative",
+          "surface": "plaza",
+          "note": "Plaza study through the central opening. Grade and actual access unverified."
+        },
+        "eye_wgs84": [
+          -73.96974168518793,
+          40.67340994143295
+        ],
+        "target_wgs84": [
+          -73.9699049759186,
+          40.67299623106996
+        ],
+        "bearing": 16.726264353068892,
+        "distance_m": 47.97118300395222,
+        "nearest_mass_m": 40.4212977805018,
+        "surface": "plaza",
+        "level": {
+          "target_fraction": 0.27427,
+          "projected_fraction": 0.27427,
+          "bounds": [
+            24,
+            0,
+            96,
+            44
+          ],
+          "blockers": {},
+          "first": null,
+          "first_point": null,
+          "foreign": null
+        },
+        "study": {
+          "target_fraction": 0.39292,
+          "projected_fraction": 0.39292,
+          "bounds": [
+            23,
+            8,
+            97,
+            76
+          ],
+          "blockers": {},
+          "first": "bldg_bk_gap_arch_1892",
+          "first_point": [
+            -119.5955,
+            -58.567,
+            15.5517
+          ],
+          "foreign": null
+        }
+      },
+      {
+        "pose": {
+          "bin": "3029665",
+          "eye": [
+            -34.0,
+            -83.0,
+            1.65
+          ],
+          "target": [
+            0.0,
+            -114.0,
+            1.65
+          ],
+          "studyZ": 14.65,
+          "reference": "V-BK-06",
+          "kind": "alternative",
+          "surface": "sidewalk",
+          "note": "Sidewalk study toward the plaza. Steps and portal depth unverified."
+        },
+        "eye_wgs84": [
+          -73.9689019495689,
+          40.67275255599175
+        ],
+        "target_wgs84": [
+          -73.96849982265275,
+          40.672473390350646
+        ],
+        "bearing": 312.3583068945239,
+        "distance_m": 46.01122801729786,
+        "nearest_mass_m": 45.521047668084265,
+        "surface": "sidewalk",
+        "level": {
+          "target_fraction": 0.49875,
+          "projected_fraction": 0.49875,
+          "bounds": [
+            0,
+            0,
+            106,
+            44
+          ],
+          "blockers": {},
+          "first": "bldg_bk_central_library_1941",
+          "first_point": [
+            -1.5332,
+            -112.6021,
+            1.65
+          ],
+          "foreign": null
+        },
+        "study": {
+          "target_fraction": 0.61948,
+          "projected_fraction": 0.61948,
+          "bounds": [
+            0,
+            17,
+            109,
+            77
+          ],
+          "blockers": {},
+          "first": "bldg_bk_central_library_1941",
+          "first_point": [
+            1.2352,
+            -115.1262,
+            15.1223
+          ],
+          "foreign": null
+        }
+      },
+      {
+        "pose": {
+          "bin": "3347227",
+          "eye": [
+            -118.8063,
+            -35.94124,
+            1.65
+          ],
+          "target": [
+            -118.8063,
+            -55.94095,
+            1.65
+          ],
+          "studyZ": 14.8,
+          "reference": "V-BK-03 \u00b7 EYE 000 20",
+          "kind": "recipe",
+          "surface": "unverified",
+          "note": "Envelope center"
+        },
+        "eye_wgs84": [
+          -73.9699049759186,
+          40.67317633404516
+        ],
+        "target_wgs84": [
+          -73.9699049759186,
+          40.67299623106996
+        ],
+        "bearing": 0.0,
+        "distance_m": 20.000002126724574,
+        "nearest_mass_m": 16.307327753056292,
+        "surface": "unverified",
+        "level": {
+          "target_fraction": 0.42396,
+          "projected_fraction": 0.42396,
+          "bounds": [
+            0,
+            0,
+            119,
+            55
+          ],
+          "blockers": {},
+          "first": null,
+          "first_point": null,
+          "foreign": null
+        },
+        "study": {
+          "target_fraction": 0.88552,
+          "projected_fraction": 0.88552,
+          "bounds": [
+            0,
+            0,
+            119,
+            79
+          ],
+          "blockers": {},
+          "first": "bldg_bk_gap_arch_1892",
+          "first_point": [
+            -118.8063,
+            -57.2733,
+            15.676
+          ],
+          "foreign": null
+        }
+      },
+      {
+        "pose": {
+          "bin": "3029665",
+          "eye": [
+            -4.22414,
+            -112.00499,
+            1.65
+          ],
+          "target": [
+            34.6668,
+            -150.89475,
+            1.65
+          ],
+          "studyZ": 14.65,
+          "reference": "V-BK-06 \u00b7 EYE 315 55",
+          "kind": "recipe",
+          "surface": "plaza",
+          "note": "Envelope center"
+        },
+        "eye_wgs84": [
+          -73.96854978266424,
+          40.67249135613569
+        ],
+        "target_wgs84": [
+          -73.96808980931813,
+          40.672141138939004
+        ],
+        "bearing": 315.0000039063818,
+        "distance_m": 54.999997317286606,
+        "nearest_mass_m": 6.8043036618591834,
+        "surface": "plaza",
+        "level": {
+          "target_fraction": 1.0,
+          "projected_fraction": 1.0,
+          "bounds": [
+            0,
+            0,
+            119,
+            79
+          ],
+          "blockers": {},
+          "first": "bldg_bk_central_library_1941",
+          "first_point": [
+            -2.3299,
+            -113.8992,
+            1.65
+          ],
+          "foreign": null
+        },
+        "study": {
+          "target_fraction": 1.0,
+          "projected_fraction": 1.0,
+          "bounds": [
+            0,
+            0,
+            119,
+            79
+          ],
+          "blockers": {},
+          "first": "bldg_bk_central_library_1941",
+          "first_point": [
+            0.3456,
+            -116.5746,
+            3.1775
+          ],
+          "foreign": null
+        }
+      }
+    ]
+  },
+  "union_square": {
+    "hashes": {
+      "scene": "7db99697c2e8bde4b0d142cb922e6770eba960b08417b5755c73d87e4cbb9de1",
+      "union_square.geojson": "e11a17266e391253e50d931eeb27d3fe6518c871b1fb56117acc2365e6b1de53",
+      "union_square-plazas.geojson": "d7464cdf539b03717b11623828c46137acb8e3ba6f5475ea37f4eaad57f77c5d"
+    },
+    "rows": [
+      {
+        "pose": {
+          "bin": "1017788",
+          "eye": [
+            36.0,
+            -38.0,
+            1.65
+          ],
+          "target": [
+            64.6,
+            -45.9,
+            1.65
+          ],
+          "studyZ": 9.34,
+          "reference": "V-MN-02 east analogue",
+          "kind": "alternative",
+          "surface": "sidewalk",
+          "note": "Opposite sidewalk study. Whole modern bank envelope includes later work."
+        },
+        "eye_wgs84": [
+          -73.98999048583642,
+          40.735488316708114
+        ],
+        "target_wgs84": [
+          -73.98965290051356,
+          40.73541419525143
+        ],
+        "bearing": 286.1007774680256,
+        "distance_m": 29.68024386432508,
+        "nearest_mass_m": 15.334407910317239,
+        "surface": "sidewalk",
+        "level": {
+          "target_fraction": 0.29948,
+          "projected_fraction": 0.29948,
+          "bounds": [
+            32,
+            0,
+            93,
+            46
+          ],
+          "blockers": {},
+          "first": "5zhs-2jue-170387-0",
+          "first_point": [
+            64.6365,
+            -45.9101,
+            1.65
+          ],
+          "foreign": "5zhs-2jue-606934-0"
+        },
+        "study": {
+          "target_fraction": 0.43,
+          "projected_fraction": 0.43,
+          "bounds": [
+            31,
+            5,
+            95,
+            76
+          ],
+          "blockers": {},
+          "first": "5zhs-2jue-170387-0",
+          "first_point": [
+            64.6365,
+            -45.9101,
+            9.3498
+          ],
+          "foreign": "5zhs-2jue-606934-0"
+        }
+      },
+      {
+        "pose": {
+          "bin": "1078701",
+          "eye": [
+            6.0,
+            57.0,
+            1.65
+          ],
+          "target": [
+            -31.25,
+            94.34,
+            1.65
+          ],
+          "studyZ": 30.355,
+          "reference": "V-MN-02 west analogue",
+          "kind": "alternative",
+          "surface": "sidewalk",
+          "note": "Park path study. Tower top may be cropped. Lot contains multiple roof records."
+        },
+        "eye_wgs84": [
+          -73.9903327880288,
+          40.73634711377934
+        ],
+        "target_wgs84": [
+          -73.99076880009163,
+          40.73668730250665
+        ],
+        "bearing": 135.72777799341299,
+        "distance_m": 52.75951934901519,
+        "nearest_mass_m": 24.576073504325294,
+        "surface": "sidewalk",
+        "level": {
+          "target_fraction": 0.1451,
+          "projected_fraction": 0.1451,
+          "bounds": [
+            38,
+            0,
+            69,
+            43
+          ],
+          "blockers": {},
+          "first": "5zhs-2jue-74013-0",
+          "first_point": [
+            -30.9852,
+            94.0745,
+            1.65
+          ],
+          "foreign": "5zhs-2jue-387126-0"
+        },
+        "study": {
+          "target_fraction": 0.21948,
+          "projected_fraction": 0.21948,
+          "bounds": [
+            37,
+            0,
+            69,
+            79
+          ],
+          "blockers": {},
+          "first": "5zhs-2jue-74013-0",
+          "first_point": [
+            -30.9852,
+            94.0745,
+            30.1509
+          ],
+          "foreign": "5zhs-2jue-387126-0"
+        }
+      },
+      {
+        "pose": {
+          "bin": "1017788",
+          "eye": [
+            56.6443,
+            -57.57859,
+            1.65
+          ],
+          "target": [
+            88.63225,
+            -57.21035,
+            1.65
+          ],
+          "studyZ": 9.34,
+          "reference": "V-MN-02 east analogue \u00b7 EYE 270 32",
+          "kind": "recipe",
+          "surface": "roadbed",
+          "note": "Envelope center"
+        },
+        "eye_wgs84": [
+          -73.98974869779384,
+          40.73530982791564
+        ],
+        "target_wgs84": [
+          -73.98936986892178,
+          40.735309828579354
+        ],
+        "bearing": 269.999991639962,
+        "distance_m": 32.000002378551336,
+        "nearest_mass_m": 6.441113956149201,
+        "surface": "roadbed",
+        "level": {
+          "target_fraction": 0.64823,
+          "projected_fraction": 0.64823,
+          "bounds": [
+            0,
+            0,
+            106,
+            67
+          ],
+          "blockers": {},
+          "first": "5zhs-2jue-170387-0",
+          "first_point": [
+            67.8652,
+            -57.4494,
+            1.65
+          ],
+          "foreign": "5zhs-2jue-606934-0"
+        },
+        "study": {
+          "target_fraction": 0.85562,
+          "projected_fraction": 0.85562,
+          "bounds": [
+            0,
+            0,
+            108,
+            79
+          ],
+          "blockers": {},
+          "first": "5zhs-2jue-170387-0",
+          "first_point": [
+            67.8652,
+            -57.4494,
+            4.3475
+          ],
+          "foreign": "5zhs-2jue-606934-0"
+        }
+      },
+      {
+        "pose": {
+          "bin": "1078701",
+          "eye": [
+            -23.1305,
+            115.76149,
+            1.65
+          ],
+          "target": [
+            -55.11845,
+            115.39385,
+            1.65
+          ],
+          "studyZ": 30.355,
+          "reference": "V-MN-02 west analogue \u00b7 EYE 090 32",
+          "kind": "recipe",
+          "surface": "inside 1016086",
+          "note": "Envelope center"
+        },
+        "eye_wgs84": [
+          -73.99066973627163,
+          40.73687941043925
+        ],
+        "target_wgs84": [
+          -73.99104857405422,
+          40.736879411018286
+        ],
+        "bearing": 89.9999915194185,
+        "distance_m": 32.00000298643077,
+        "nearest_mass_m": 0.0,
+        "surface": "inside 1016086",
+        "level": {
+          "target_fraction": 0.0,
+          "projected_fraction": 0.57344,
+          "bounds": null,
+          "blockers": {
+            "5zhs-2jue-773128-0": 1504,
+            "5zhs-2jue-387126-0": 4001
+          },
+          "first": "5zhs-2jue-387126-0",
+          "first_point": [
+            -41.3201,
+            115.5524,
+            1.65
+          ],
+          "foreign": "5zhs-2jue-387126-0"
+        },
+        "study": {
+          "target_fraction": 0.0,
+          "projected_fraction": 0.83698,
+          "bounds": null,
+          "blockers": {
+            "5zhs-2jue-387126-0": 4447,
+            "5zhs-2jue-773128-0": 3588
+          },
+          "first": "5zhs-2jue-387126-0",
+          "first_point": [
+            -41.3201,
+            115.5524,
+            17.9728
+          ],
+          "foreign": "5zhs-2jue-387126-0"
+        }
+      }
+    ]
+  },
+  "astoria_33_31": {
+    "hashes": {
+      "scene": "9bfce161da4701b86716831ad797c5075532e3318ccffa0c12fc9c3873f1ef0e",
+      "astoria_33_31.geojson": "2efe1c093aaafd873a4d48381374bef509fa8c4dc81741148be7e3e935aeb808",
+      "astoria_33_31-plazas.geojson": "6d18edfe75b3149104038dcbca4d0096bbcb923f0f9fa4b49f4815344e75bb90"
+    },
+    "rows": [
+      {
+        "pose": {
+          "bin": "4008898",
+          "eye": [
+            17.0,
+            0.6,
+            1.65
+          ],
+          "target": [
+            5.4375,
+            -17.84865,
+            1.65
+          ],
+          "studyZ": 5.43,
+          "reference": "V-QN-05",
+          "kind": "alternative",
+          "surface": "sidewalk",
+          "note": "Across 31 Avenue from the northeast sidewalk. No doorway assumed."
+        },
+        "eye_wgs84": [
+          -73.92167996774575,
+          40.76358616155793
+        ],
+        "target_wgs84": [
+          -73.9218196232784,
+          40.76342127419646
+        ],
+        "bearing": 32.781035779227,
+        "distance_m": 21.779045131091834,
+        "nearest_mass_m": 2.5849316916219807,
+        "surface": "sidewalk",
+        "level": {
+          "target_fraction": 0.16333,
+          "projected_fraction": 0.16333,
+          "bounds": [
+            44,
+            0,
+            75,
+            48
+          ],
+          "blockers": {},
+          "first": "5zhs-2jue-212751-0",
+          "first_point": [
+            5.4375,
+            -17.8486,
+            1.65
+          ],
+          "foreign": "5zhs-2jue-205636-0"
+        },
+        "study": {
+          "target_fraction": 0.1875,
+          "projected_fraction": 0.1875,
+          "bounds": [
+            43,
+            13,
+            76,
+            68
+          ],
+          "blockers": {},
+          "first": "5zhs-2jue-212751-0",
+          "first_point": [
+            5.4375,
+            -17.8486,
+            5.43
+          ],
+          "foreign": "5zhs-2jue-205636-0"
+        }
+      },
+      {
+        "pose": {
+          "bin": "4009053",
+          "eye": [
+            4.5,
+            -14.0,
+            1.65
+          ],
+          "target": [
+            17.8539,
+            3.10045,
+            1.65
+          ],
+          "studyZ": 3.855,
+          "reference": "V-QN-05",
+          "kind": "alternative",
+          "surface": "sidewalk",
+          "note": "Across 31 Avenue from the southeast sidewalk. No doorway assumed."
+        },
+        "eye_wgs84": [
+          -73.92183016869349,
+          40.7634560427935
+        ],
+        "target_wgs84": [
+          -73.92166948836358,
+          40.763608588614304
+        ],
+        "bearing": 218.69073944065863,
+        "distance_m": 21.703289748481406,
+        "nearest_mass_m": 2.805365528534646,
+        "surface": "sidewalk",
+        "level": {
+          "target_fraction": 0.14177,
+          "projected_fraction": 0.14177,
+          "bounds": [
+            43,
+            7,
+            75,
+            48
+          ],
+          "blockers": {},
+          "first": "5zhs-2jue-385197-0",
+          "first_point": [
+            17.8539,
+            3.1004,
+            1.65
+          ],
+          "foreign": "5zhs-2jue-443687-0"
+        },
+        "study": {
+          "target_fraction": 0.13927,
+          "projected_fraction": 0.13927,
+          "bounds": [
+            43,
+            20,
+            75,
+            60
+          ],
+          "blockers": {},
+          "first": "5zhs-2jue-385197-0",
+          "first_point": [
+            17.8539,
+            3.1004,
+            3.855
+          ],
+          "foreign": "5zhs-2jue-443687-0"
+        }
+      },
+      {
+        "pose": {
+          "bin": "4008898",
+          "eye": [
+            -13.83603,
+            -41.79305,
+            1.65
+          ],
+          "target": [
+            -1.2692,
+            -28.91355,
+            1.65
+          ],
+          "studyZ": 5.43,
+          "reference": "V-QN-05 \u00b7 EYE 225 18",
+          "kind": "recipe",
+          "surface": "sidewalk",
+          "note": "Envelope center"
+        },
+        "eye_wgs84": [
+          -73.92205142277349,
+          40.76320773967846
+        ],
+        "target_wgs84": [
+          -73.92190068158112,
+          40.763322354788976
+        ],
+        "bearing": 224.99999466444027,
+        "distance_m": 17.99999660840659,
+        "nearest_mass_m": 0.9986643371000382,
+        "surface": "sidewalk",
+        "level": {
+          "target_fraction": 0.1375,
+          "projected_fraction": 0.64135,
+          "bounds": [
+            37,
+            0,
+            57,
+            78
+          ],
+          "blockers": {
+            "5zhs-2jue-205636-0": 4837
+          },
+          "first": "5zhs-2jue-205636-0",
+          "first_point": [
+            -10.7532,
+            -38.6335,
+            1.65
+          ],
+          "foreign": "5zhs-2jue-205636-0"
+        },
+        "study": {
+          "target_fraction": 0.16302,
+          "projected_fraction": 0.67812,
+          "bounds": [
+            36,
+            0,
+            58,
+            79
+          ],
+          "blockers": {
+            "5zhs-2jue-205636-0": 4945
+          },
+          "first": "5zhs-2jue-205636-0",
+          "first_point": [
+            -10.7532,
+            -38.6335,
+            2.5773
+          ],
+          "foreign": "5zhs-2jue-205636-0"
+        }
+      },
+      {
+        "pose": {
+          "bin": "4008898",
+          "eye": [
+            -0.42496,
+            -19.33085,
+            1.65
+          ],
+          "target": [
+            12.14185,
+            -6.45133,
+            1.65
+          ],
+          "studyZ": 5.43,
+          "reference": "V-QN-05 \u00b7 EYE 225 18",
+          "kind": "recipe",
+          "surface": "sidewalk",
+          "note": "Shared midpoint"
+        },
+        "eye_wgs84": [
+          -73.92188928587183,
+          40.763408572845115
+        ],
+        "target_wgs84": [
+          -73.92173854417814,
+          40.76352318791301
+        ],
+        "bearing": 225.00001336125626,
+        "distance_m": 17.999996415744988,
+        "nearest_mass_m": 1.1730263080832628,
+        "surface": "sidewalk",
+        "level": {
+          "target_fraction": 0.46667,
+          "projected_fraction": 0.46667,
+          "bounds": [
+            64,
+            0,
+            119,
+            79
+          ],
+          "blockers": {},
+          "first": "5zhs-2jue-385197-0",
+          "first_point": [
+            20.1346,
+            1.7404,
+            1.65
+          ],
+          "foreign": "5zhs-2jue-385197-0"
+        },
+        "study": {
+          "target_fraction": 0.46573,
+          "projected_fraction": 0.46573,
+          "bounds": [
+            64,
+            0,
+            119,
+            79
+          ],
+          "blockers": {},
+          "first": "5zhs-2jue-557825-0",
+          "first_point": [
+            21.5217,
+            3.162,
+            8.2514
+          ],
+          "foreign": "5zhs-2jue-557825-0"
+        }
+      },
+      {
+        "pose": {
+          "bin": "4009053",
+          "eye": [
+            38.11969,
+            28.89045,
+            1.65
+          ],
+          "target": [
+            25.5529,
+            16.0109,
+            1.65
+          ],
+          "studyZ": 3.855,
+          "reference": "V-QN-05 \u00b7 EYE 045 18",
+          "kind": "recipe",
+          "surface": "inside 4009007",
+          "note": "Envelope center"
+        },
+        "eye_wgs84": [
+          -73.9214256630747,
+          40.76383863578966
+        ],
+        "target_wgs84": [
+          -73.92157640578918,
+          40.76372402088005
+        ],
+        "bearing": 45.00001147706071,
+        "distance_m": 18.00000287406629,
+        "nearest_mass_m": 0.0,
+        "surface": "inside 4009007",
+        "level": {
+          "target_fraction": 0.0,
+          "projected_fraction": 0.65448,
+          "bounds": null,
+          "blockers": {
+            "5zhs-2jue-443687-0": 6283
+          },
+          "first": "5zhs-2jue-443687-0",
+          "first_point": [
+            37.9876,
+            28.7551,
+            1.65
+          ],
+          "foreign": "5zhs-2jue-443687-0"
+        },
+        "study": {
+          "target_fraction": 0.0,
+          "projected_fraction": 0.67198,
+          "bounds": null,
+          "blockers": {
+            "5zhs-2jue-443687-0": 6451
+          },
+          "first": "5zhs-2jue-443687-0",
+          "first_point": [
+            37.9876,
+            28.7551,
+            1.6732
+          ],
+          "foreign": "5zhs-2jue-443687-0"
+        }
+      },
+      {
+        "pose": {
+          "bin": "4009053",
+          "eye": [
+            24.70866,
+            6.4282,
+            1.65
+          ],
+          "target": [
+            12.14185,
+            -6.45133,
+            1.65
+          ],
+          "studyZ": 3.855,
+          "reference": "V-QN-05 \u00b7 EYE 045 18",
+          "kind": "recipe",
+          "surface": "inside 4009006",
+          "note": "Shared midpoint"
+        },
+        "eye_wgs84": [
+          -73.92158780196499,
+          40.76363780286524
+        ],
+        "target_wgs84": [
+          -73.92173854417814,
+          40.76352318791301
+        ],
+        "bearing": 44.99999278115282,
+        "distance_m": 18.000003066023037,
+        "nearest_mass_m": 0.0,
+        "surface": "inside 4009006",
+        "level": {
+          "target_fraction": 0.52135,
+          "projected_fraction": 0.56281,
+          "bounds": [
+            52,
+            0,
+            119,
+            79
+          ],
+          "blockers": {
+            "5zhs-2jue-557825-0": 398
+          },
+          "first": "5zhs-2jue-385197-0",
+          "first_point": [
+            21.5218,
+            3.162,
+            1.65
+          ],
+          "foreign": "5zhs-2jue-557825-0"
+        },
+        "study": {
+          "target_fraction": 0.09094,
+          "projected_fraction": 0.56667,
+          "bounds": [
+            52,
+            0,
+            119,
+            79
+          ],
+          "blockers": {
+            "5zhs-2jue-557825-0": 4567
+          },
+          "first": "5zhs-2jue-385197-0",
+          "first_point": [
+            21.5218,
+            3.162,
+            2.2092
+          ],
+          "foreign": "5zhs-2jue-557825-0"
+        }
+      }
+    ]
+  }
+}

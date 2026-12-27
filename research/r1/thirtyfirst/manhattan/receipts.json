@@ -1,0 +1,1794 @@
+{
+ "design": "07f387be7c35d241181a6ff96921ef6f272b74bcac29174b8d9d4d5307f863cf",
+ "index": "77dc5b7bd33a6d2ada6383040b44a4da2342958174e92b51b3abb7c48b23236f",
+ "records": [
+  {
+   "id": "arg",
+   "url": "https://archive.org/metadata/jstor-25526759",
+   "utc": "2026-12-27T13:31:54.461028+00:00",
+   "status": 200,
+   "bytes": 5759,
+   "sha256": "add60cd812a0bde16afdb366340c3a8ff27377fb71279ec3e170d6be6a97adbe"
+  },
+  {
+   "id": "arg.txt",
+   "url": "https://archive.org/download/jstor-25526759/25526759_djvu.txt",
+   "utc": "2026-12-27T13:31:55.694175+00:00",
+   "status": 200,
+   "bytes": 21423,
+   "sha256": "4feaeb5a4707d9decbb6ffc7a665e1cfb30e5b12272a0a2c5f347585c63098f2"
+  },
+  {
+   "id": "art",
+   "url": "https://archive.org/advancedsearch.php?q=%28title%3A%28%22art+commission%22+OR+%22New+York+City+Parks%22+OR+%22public+works%22+OR+%22board+of+estimate%22+OR+%22municipal+art%22%29+AND+%28subject%3A%28%22New+York%22%29+OR+creator%3A%28%22new+york%22%29%29%29+AND+year%3A%5B1928+TO+1939%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T13:30:01.076963+00:00",
+   "status": 200,
+   "bytes": 702,
+   "sha256": "37244de87d64548bc9f4644fb39aef9c7913fa9fc7a5a975412a061d0dd8b18f"
+  },
+  {
+   "id": "broad",
+   "url": "https://archive.org/metadata/loc-broadsides-ephemer-2021768945-completion-of-the-croton-aqueduct-celebr",
+   "utc": "2026-12-27T13:30:30.379956+00:00",
+   "status": 200,
+   "bytes": 4803,
+   "sha256": "4633c647f77966ee91d74a4bafd68440fa1f130def67427c29dc2d8bf726bfe2"
+  },
+  {
+   "id": "crav",
+   "url": "https://archive.org/metadata/answerofawcraven00craviala",
+   "utc": "2026-12-27T13:30:36.853442+00:00",
+   "status": 200,
+   "bytes": 19209,
+   "sha256": "e4ea0296a70bfd0413ab2eca9c0e43a72fa9d2a2574588ea710ae34e58149f43"
+  },
+  {
+   "id": "crav.n",
+   "url": "https://archive.org/download/answerofawcraven00craviala/answerofawcraven00craviala_page_numbers.json",
+   "utc": "2026-12-27T13:30:40.400384+00:00",
+   "status": 200,
+   "bytes": 10176,
+   "sha256": "f548be204c7a35d200263ff4421b5ecb7fb078cdc9b06ba13721009220e78f4e"
+  },
+  {
+   "id": "crav.txt",
+   "url": "https://archive.org/download/answerofawcraven00craviala/answerofawcraven00craviala_djvu.txt",
+   "utc": "2026-12-27T13:30:39.184610+00:00",
+   "status": 200,
+   "bytes": 133144,
+   "sha256": "08842d353411c83c2b75dcbed5c61d3f837940d41f73df604c841a19c767feab"
+  },
+  {
+   "id": "cro",
+   "url": "https://archive.org/metadata/descriptionofnew00schr_0",
+   "utc": "2026-12-27T13:30:30.870779+00:00",
+   "status": 200,
+   "bytes": 28430,
+   "sha256": "acdb3c3318a4b3eb470fcfd73dc8320e64a1cc7516f432a11bd6393c65795a7f"
+  },
+  {
+   "id": "cro.n",
+   "url": "https://archive.org/download/descriptionofnew00schr_0/descriptionofnew00schr_0_page_numbers.json",
+   "utc": "2026-12-27T13:30:34.426578+00:00",
+   "status": 200,
+   "bytes": 18876,
+   "sha256": "37208b1cb014c04ba02624dcf96081931b733633536049b070411e137b908dc9"
+  },
+  {
+   "id": "cro.txt",
+   "url": "https://archive.org/download/descriptionofnew00schr_0/descriptionofnew00schr_0_djvu.txt",
+   "utc": "2026-12-27T13:30:31.935236+00:00",
+   "status": 200,
+   "bytes": 410917,
+   "sha256": "f38c086a8836b1199698e6272ebb13cdcd327754fa7176ef70932b645797070b"
+  },
+  {
+   "id": "cro2",
+   "url": "https://archive.org/metadata/newyorkcrotonaqu00schr",
+   "utc": "2026-12-27T13:30:33.162068+00:00",
+   "status": 200,
+   "bytes": 34359,
+   "sha256": "84815ca896af81da68d9fe585a1c841588593915dbfe687edb53a486abc1e541"
+  },
+  {
+   "id": "cro2.n",
+   "url": "https://archive.org/download/newyorkcrotonaqu00schr/newyorkcrotonaqu00schr_page_numbers.json",
+   "utc": "2026-12-27T13:30:39.044805+00:00",
+   "status": 200,
+   "bytes": 25082,
+   "sha256": "af994d8858d588b8b01db6da55e453b9d75a2c66e28c49be85613c88654a2098"
+  },
+  {
+   "id": "cro2.txt",
+   "url": "https://archive.org/download/newyorkcrotonaqu00schr/newyorkcrotonaqu00schr_djvu.txt",
+   "utc": "2026-12-27T13:30:34.636080+00:00",
+   "status": 200,
+   "bytes": 427364,
+   "sha256": "6fac0c01eee9c0a578e11bc31c39b66749630964f90df84646a857d0e40a38c7"
+  },
+  {
+   "id": "croft",
+   "url": "https://archive.org/advancedsearch.php?q=%28title%3A%22Croton%22+AND+%28title%3A%22aqueduct%22+OR+title%3A%22water%22+OR+title%3A%22fountains%22+OR+title%3A%22reports%22%29%29+AND+year%3A%5B1842+TO+1855%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T13:31:18.121524+00:00",
+   "status": 200,
+   "bytes": 3496,
+   "sha256": "f0c7a61e6a402b5d4b877ad19ca302a96ac2e6e1eb653edc61e041c26fff8759"
+  },
+  {
+   "id": "dw1930-03-06",
+   "url": "https://archive.org/metadata/per_daily-worker_daily-worker_1930-03-06_6_311",
+   "utc": "2026-12-27T13:31:49.913688+00:00",
+   "status": 200,
+   "bytes": 11883,
+   "sha256": "fa23d5d9a2bf3ec34fde593a186003e6aca0b00b8d5ccb80c8f443ceefce596d"
+  },
+  {
+   "id": "dw1930-03-06.n",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1930-03-06_6_311/per_daily-worker_daily-worker_1930-03-06_6_311_page_numbers.json",
+   "utc": "2026-12-27T13:31:52.660766+00:00",
+   "status": 200,
+   "bytes": 1131,
+   "sha256": "b5bbd311c50959ac67c9751475a552b9a4cd2e029737e829302a12ffbd924dd6"
+  },
+  {
+   "id": "dw1930-03-06.txt",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1930-03-06_6_311/per_daily-worker_daily-worker_1930-03-06_6_311_djvu.txt",
+   "utc": "2026-12-27T13:31:50.907815+00:00",
+   "status": 200,
+   "bytes": 163011,
+   "sha256": "ed161541ba7c90485e202b07cb033717da62f995e17ed95aa6c414dc4bfb713c"
+  },
+  {
+   "id": "dw1930-03-07",
+   "url": "https://archive.org/metadata/per_daily-worker_daily-worker_1930-03-07_6_312",
+   "utc": "2026-12-27T13:31:49.963419+00:00",
+   "status": 200,
+   "bytes": 11299,
+   "sha256": "9d3687b9bef6c3ae0e67c58dfdedf95877c4c1f5a561fad74a45341697929452"
+  },
+  {
+   "id": "dw1930-03-07.n",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1930-03-07_6_312/per_daily-worker_daily-worker_1930-03-07_6_312_page_numbers.json",
+   "utc": "2026-12-27T13:31:52.018605+00:00",
+   "status": 200,
+   "bytes": 729,
+   "sha256": "dccbe44695051fd70ab2ffddf27a5ce46b23b579d4ed187ff6e7bff537179df3"
+  },
+  {
+   "id": "dw1930-03-07.txt",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1930-03-07_6_312/per_daily-worker_daily-worker_1930-03-07_6_312_djvu.txt",
+   "utc": "2026-12-27T13:31:51.258919+00:00",
+   "status": 200,
+   "bytes": 107053,
+   "sha256": "d54e0288dbaef144d6047dcff06523a3b40ed0649f3019c7d68324cf5fd02188"
+  },
+  {
+   "id": "dw1930-03-08",
+   "url": "https://archive.org/metadata/per_daily-worker_daily-worker_1930-03-08_6_313",
+   "utc": "2026-12-27T13:31:50.126524+00:00",
+   "status": 200,
+   "bytes": 11938,
+   "sha256": "09156383ae7e1bd0a4d8710203993d351bee365ac5328e0e7357803285bdfde9"
+  },
+  {
+   "id": "dw1930-03-08.n",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1930-03-08_6_313/per_daily-worker_daily-worker_1930-03-08_6_313_page_numbers.json",
+   "utc": "2026-12-27T13:31:52.850075+00:00",
+   "status": 200,
+   "bytes": 1173,
+   "sha256": "f395401ea6ed039a9a19217c437b28a1be25c8c4cfc05e55cd4b129520c87a64"
+  },
+  {
+   "id": "dw1930-03-08.txt",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1930-03-08_6_313/per_daily-worker_daily-worker_1930-03-08_6_313_djvu.txt",
+   "utc": "2026-12-27T13:31:51.148502+00:00",
+   "status": 200,
+   "bytes": 150493,
+   "sha256": "c83d5030d3cc49c602054b50fe7579c3a8bd62239aec02dbe40d45cbf8c42655"
+  },
+  {
+   "id": "dw1930-04-30",
+   "url": "https://archive.org/metadata/per_daily-worker_daily-worker_1930-04-30_6_358",
+   "utc": "2026-12-27T13:31:29.331638+00:00",
+   "status": 200,
+   "bytes": 11257,
+   "sha256": "0d6eadeaf2445c29345e8a07e45d93b4e65da71e52067912fd66654125f89e82"
+  },
+  {
+   "id": "dw1930-04-30.n",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1930-04-30_6_358/per_daily-worker_daily-worker_1930-04-30_6_358_page_numbers.json",
+   "utc": "2026-12-27T13:31:32.445122+00:00",
+   "status": 200,
+   "bytes": 684,
+   "sha256": "f41134fc0f0957f934eb1d062252e8595692a23ee6bddd29bc344bbe5f66f632"
+  },
+  {
+   "id": "dw1930-04-30.txt",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1930-04-30_6_358/per_daily-worker_daily-worker_1930-04-30_6_358_djvu.txt",
+   "utc": "2026-12-27T13:31:30.621984+00:00",
+   "status": 200,
+   "bytes": 100549,
+   "sha256": "987a2838f9cfff17c91915cc854af4e559c995278c644a47d3eefb12c3b62c22"
+  },
+  {
+   "id": "dw1930-05-01",
+   "url": "https://archive.org/metadata/per_daily-worker_daily-worker_1930-05-01_6_359",
+   "utc": "2026-12-27T13:31:37.792550+00:00",
+   "status": 200,
+   "bytes": 12145,
+   "sha256": "158cbbfd1abcc297ac422e55007494168586da37a68c6f08e81f19d54c73edd8"
+  },
+  {
+   "id": "dw1930-05-01.n",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1930-05-01_6_359/per_daily-worker_daily-worker_1930-05-01_6_359_page_numbers.json",
+   "utc": "2026-12-27T13:31:49.930749+00:00",
+   "status": 200,
+   "bytes": 1414,
+   "sha256": "7c2abbe46113a303e8fb75ee200c0ba9ad4171b8886a53a66578cd827da7331b"
+  },
+  {
+   "id": "dw1930-05-01.txt",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1930-05-01_6_359/per_daily-worker_daily-worker_1930-05-01_6_359_djvu.txt",
+   "utc": "2026-12-27T13:31:42.325606+00:00",
+   "status": 200,
+   "bytes": 170532,
+   "sha256": "f5083b43c75660ec64e22234fd3bdd7a31d1fea63ccfce8b079f9d45537cd2a0"
+  },
+  {
+   "id": "dw1930-05-02",
+   "url": "https://archive.org/metadata/per_daily-worker_daily-worker_1930-05-02_6_360",
+   "utc": "2026-12-27T13:31:27.551295+00:00",
+   "status": 200,
+   "bytes": 11350,
+   "sha256": "699f1dba7b9ef6d8b18682dc5b0f09a3abfb882671428c3936773e2a307162dd"
+  },
+  {
+   "id": "dw1930-05-02.n",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1930-05-02_6_360/per_daily-worker_daily-worker_1930-05-02_6_360_page_numbers.json",
+   "utc": "2026-12-27T13:31:32.026999+00:00",
+   "status": 200,
+   "bytes": 755,
+   "sha256": "03eed81db2f56e5f2af91feb83e6f80f418a2c182145a0e92beb14a345cf07bc"
+  },
+  {
+   "id": "dw1930-05-02.txt",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1930-05-02_6_360/per_daily-worker_daily-worker_1930-05-02_6_360_djvu.txt",
+   "utc": "2026-12-27T13:31:29.952752+00:00",
+   "status": 200,
+   "bytes": 119236,
+   "sha256": "9380c39bc0a3bdda56b0caa6c1647269176ac5c0f9e820af725ee4e9f1bbd472"
+  },
+  {
+   "id": "dw1931-03-06",
+   "url": "https://archive.org/metadata/per_daily-worker_daily-worker_1931-03-06_8_57",
+   "utc": "2026-12-27T13:31:54.020279+00:00",
+   "status": 200,
+   "bytes": 11260,
+   "sha256": "3400b7cb66c9c7b312301958d19a77fa2a94587ecbb1dee81b66b4b1c41b2c20"
+  },
+  {
+   "id": "dw1931-03-06.n",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1931-03-06_8_57/per_daily-worker_daily-worker_1931-03-06_8_57_page_numbers.json",
+   "utc": "2026-12-27T13:31:57.352428+00:00",
+   "status": 200,
+   "bytes": 729,
+   "sha256": "c6efd150f0ed87aa69f706d5cdf4a3f1df520e81cf73ad7129639be6439f762b"
+  },
+  {
+   "id": "dw1931-03-06.txt",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1931-03-06_8_57/per_daily-worker_daily-worker_1931-03-06_8_57_djvu.txt",
+   "utc": "2026-12-27T13:31:55.689816+00:00",
+   "status": 200,
+   "bytes": 90690,
+   "sha256": "a8b6493df9c68a6cad8f1df682247e7723c3002a3c93cc1e2f6ea16c357c20af"
+  },
+  {
+   "id": "dw1931-03-07",
+   "url": "https://archive.org/metadata/per_daily-worker_daily-worker_1931-03-07_8_58",
+   "utc": "2026-12-27T13:31:52.995938+00:00",
+   "status": 200,
+   "bytes": 11812,
+   "sha256": "c0f30b857ae37ed2069c6d2b961a681cbd4d7820c00f618fffcedbee94498fb1"
+  },
+  {
+   "id": "dw1931-03-07.n",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1931-03-07_8_58/per_daily-worker_daily-worker_1931-03-07_8_58_page_numbers.json",
+   "utc": "2026-12-27T13:31:56.394235+00:00",
+   "status": 200,
+   "bytes": 1087,
+   "sha256": "f4c62c948126faa9d6050dc58e20db37effffc7edebc499f11ae2e384049997e"
+  },
+  {
+   "id": "dw1931-03-07.txt",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1931-03-07_8_58/per_daily-worker_daily-worker_1931-03-07_8_58_djvu.txt",
+   "utc": "2026-12-27T13:31:55.152981+00:00",
+   "status": 200,
+   "bytes": 120835,
+   "sha256": "66d98e81606dd3c43e9cf66e26628f49b699ca033fc21d43af99c41600bf2820"
+  },
+  {
+   "id": "dw1931-04-30",
+   "url": "https://archive.org/metadata/per_daily-worker_daily-worker_1931-04-30_8_104",
+   "utc": "2026-12-27T13:31:33.393945+00:00",
+   "status": 200,
+   "bytes": 14257,
+   "sha256": "df54223b2286f7a8f8bcab7600e1d3ae5b0d110b4f8e5417db42088a27f59e15"
+  },
+  {
+   "id": "dw1931-04-30.n",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1931-04-30_8_104/per_daily-worker_daily-worker_1931-04-30_8_104_page_numbers.json",
+   "utc": "2026-12-27T13:31:35.796952+00:00",
+   "status": 200,
+   "bytes": 2820,
+   "sha256": "61fe41603a58fd2311b235c96451871f3384c47054c170a90c1588e24e97e77a"
+  },
+  {
+   "id": "dw1931-04-30.txt",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1931-04-30_8_104/per_daily-worker_daily-worker_1931-04-30_8_104_djvu.txt",
+   "utc": "2026-12-27T13:31:34.949058+00:00",
+   "status": 200,
+   "bytes": 184689,
+   "sha256": "f4ccd145a849c0188101f179aab195a4313c32f0fd35fc771dd02db9ec95d19f"
+  },
+  {
+   "id": "dw1931-05-01",
+   "url": "https://archive.org/metadata/per_daily-worker_daily-worker_1931-05-01_8_105",
+   "utc": "2026-12-27T13:31:37.401983+00:00",
+   "status": 200,
+   "bytes": 11361,
+   "sha256": "068a094d6b9d57935bc92fb07007180a653bb5921da701190cd36665844b6a08"
+  },
+  {
+   "id": "dw1931-05-01.n",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1931-05-01_8_105/per_daily-worker_daily-worker_1931-05-01_8_105_page_numbers.json",
+   "utc": "2026-12-27T13:31:40.194581+00:00",
+   "status": 500,
+   "bytes": 170,
+   "sha256": "9e93ecf12d78a8c4c278708706bd249fe086983fb28f82eb880f5c7795043962"
+  },
+  {
+   "id": "dw1931-05-01.txt",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1931-05-01_8_105/per_daily-worker_daily-worker_1931-05-01_8_105_djvu.txt",
+   "utc": "2026-12-27T13:31:38.631543+00:00",
+   "status": 200,
+   "bytes": 74773,
+   "sha256": "cbb882a87bcd96c56037cef24e156cd5d2de38ba22a36608f1ab8401f0306987"
+  },
+  {
+   "id": "dw1931-05-02",
+   "url": "https://archive.org/metadata/per_daily-worker_daily-worker_1931-05-02_8_106",
+   "utc": "2026-12-27T13:31:36.644240+00:00",
+   "status": 200,
+   "bytes": 11857,
+   "sha256": "d21e7a6023e729a73fd0beff6dd649d52a8d6f15364069ed53a56c5195bcb9d5"
+  },
+  {
+   "id": "dw1931-05-02.n",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1931-05-02_8_106/per_daily-worker_daily-worker_1931-05-02_8_106_page_numbers.json",
+   "utc": "2026-12-27T13:31:40.759227+00:00",
+   "status": 200,
+   "bytes": 1113,
+   "sha256": "0e82e7e1ed8a066bf5c606269d305b792b2361babd73953cbe3c8388185422eb"
+  },
+  {
+   "id": "dw1931-05-02.txt",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1931-05-02_8_106/per_daily-worker_daily-worker_1931-05-02_8_106_djvu.txt",
+   "utc": "2026-12-27T13:31:39.898670+00:00",
+   "status": 200,
+   "bytes": 146027,
+   "sha256": "768b0986b909d2493bd9bca401fe2eea0a3f91294a0376fa3c7f13cf384b62f5"
+  },
+  {
+   "id": "dw1932-02-23",
+   "url": "https://archive.org/metadata/per_daily-worker_daily-worker_1932-02-23_9_46",
+   "utc": "2026-12-27T13:31:19.002411+00:00",
+   "status": 200,
+   "bytes": 11342,
+   "sha256": "b56ceda50ba31eddda986c50c894468883569fa9438cfe985c1d68cbd178fdfd"
+  },
+  {
+   "id": "dw1932-02-23.n",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1932-02-23_9_46/per_daily-worker_daily-worker_1932-02-23_9_46_page_numbers.json",
+   "utc": "2026-12-27T13:31:22.592790+00:00",
+   "status": 200,
+   "bytes": 753,
+   "sha256": "acfb0e79ab473b7cf0ed88728117a18b4bce1d4c24815ad58e15320f8228ab59"
+  },
+  {
+   "id": "dw1932-02-23.txt",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1932-02-23_9_46/per_daily-worker_daily-worker_1932-02-23_9_46_djvu.txt",
+   "utc": "2026-12-27T13:31:21.655426+00:00",
+   "status": 200,
+   "bytes": 101403,
+   "sha256": "b20ee393ebbab81add8cf6bc4203764bad2b619a7574009b286e4bdda734d260"
+  },
+  {
+   "id": "dw1932-03-07",
+   "url": "https://archive.org/metadata/per_daily-worker_daily-worker_1932-03-07_9_57",
+   "utc": "2026-12-27T13:31:53.839323+00:00",
+   "status": 200,
+   "bytes": 11222,
+   "sha256": "159863f69796cf3af5893c719405829b855ed953f66d8f4ea24643bb9f68919d"
+  },
+  {
+   "id": "dw1932-03-07.n",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1932-03-07_9_57/per_daily-worker_daily-worker_1932-03-07_9_57_page_numbers.json",
+   "utc": "2026-12-27T13:31:57.014926+00:00",
+   "status": 200,
+   "bytes": 676,
+   "sha256": "8ad2e3d5ea1f3dde974afbacc8f1cb24422255c6d4e169f457efbbd3ae4b9ec5"
+  },
+  {
+   "id": "dw1932-03-07.txt",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1932-03-07_9_57/per_daily-worker_daily-worker_1932-03-07_9_57_djvu.txt",
+   "utc": "2026-12-27T13:31:54.730743+00:00",
+   "status": 200,
+   "bytes": 107152,
+   "sha256": "4f20438c60e05b524f812141f8bce89bf81c081d2f4f925c4dbf086a0859c6f2"
+  },
+  {
+   "id": "dw1932-03-08",
+   "url": "https://archive.org/metadata/per_daily-worker_daily-worker_1932-03-08_9_57",
+   "utc": "2026-12-27T13:32:03.104602+00:00",
+   "status": 200,
+   "bytes": 11018,
+   "sha256": "b4b5926a497bc8a386717d84e7fc67237cf659f12915d8bf7fda15cacaad839c"
+  },
+  {
+   "id": "dw1932-03-08.n",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1932-03-08_9_57/per_daily-worker_daily-worker_1932-03-08_9_57_page_numbers.json",
+   "utc": "2026-12-27T13:32:05.220969+00:00",
+   "status": 200,
+   "bytes": 710,
+   "sha256": "72f93f21949ea4bb82b182422edf1495e4160e36537849ba2deef6c878134b57"
+  },
+  {
+   "id": "dw1932-03-08.txt",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1932-03-08_9_57/per_daily-worker_daily-worker_1932-03-08_9_57_djvu.txt",
+   "utc": "2026-12-27T13:32:04.448912+00:00",
+   "status": 200,
+   "bytes": 103139,
+   "sha256": "825ec386ffd675cf8b43a2ccf4b534ed918308de6e73d88045c5f38e91a291a6"
+  },
+  {
+   "id": "dw1932-04-23",
+   "url": "https://archive.org/metadata/per_daily-worker_daily-worker_1932-04-23_9_97",
+   "utc": "2026-12-27T13:31:19.108188+00:00",
+   "status": 200,
+   "bytes": 11313,
+   "sha256": "99f8513a6d5783d5a43d8bda105e636ecb2aa46b914690246d3b5478192cc138"
+  },
+  {
+   "id": "dw1932-04-23.n",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1932-04-23_9_97/per_daily-worker_daily-worker_1932-04-23_9_97_page_numbers.json",
+   "utc": "2026-12-27T13:31:22.693035+00:00",
+   "status": 200,
+   "bytes": 776,
+   "sha256": "31d11f1142061c41d525e683e9d1b1111105be649d3d7eb9feb901360dd176b2"
+  },
+  {
+   "id": "dw1932-04-23.txt",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1932-04-23_9_97/per_daily-worker_daily-worker_1932-04-23_9_97_djvu.txt",
+   "utc": "2026-12-27T13:31:21.531064+00:00",
+   "status": 200,
+   "bytes": 99097,
+   "sha256": "8501cffdf41878a01c79093683d06752181149da7eeafec4cd885baf68d52b7b"
+  },
+  {
+   "id": "dw1932-04-30",
+   "url": "https://archive.org/metadata/per_daily-worker_daily-worker_1932-04-30_9_103",
+   "utc": "2026-12-27T13:31:41.228018+00:00",
+   "status": 200,
+   "bytes": 11379,
+   "sha256": "7d077a361b8a2d96b6658f4aa2ba689e868f0392da957274ce19bfb00f01bab1"
+  },
+  {
+   "id": "dw1932-04-30.n",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1932-04-30_9_103/per_daily-worker_daily-worker_1932-04-30_9_103_page_numbers.json",
+   "utc": "2026-12-27T13:31:43.234520+00:00",
+   "status": 200,
+   "bytes": 773,
+   "sha256": "a1eb63ff6d1c144e6494c109638aec624d4240b09d5c2b0c23df4ce0e0df20d7"
+  },
+  {
+   "id": "dw1932-04-30.txt",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1932-04-30_9_103/per_daily-worker_daily-worker_1932-04-30_9_103_djvu.txt",
+   "utc": "2026-12-27T13:31:42.507762+00:00",
+   "status": 200,
+   "bytes": 82576,
+   "sha256": "236441799e214592c6fed55706bdb77113bf57ed3fa15e510642d8d45131fe8c"
+  },
+  {
+   "id": "dw1932-05-02",
+   "url": "https://archive.org/metadata/per_daily-worker_daily-worker_1932-05-02_9_104",
+   "utc": "2026-12-27T13:31:45.850493+00:00",
+   "status": 200,
+   "bytes": 11318,
+   "sha256": "077e3997fa1c8143eaab8686a11a1cd4c9f562cc3c76afdc3685d0a34ad48282"
+  },
+  {
+   "id": "dw1932-05-02.n",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1932-05-02_9_104/per_daily-worker_daily-worker_1932-05-02_9_104_page_numbers.json",
+   "utc": "2026-12-27T13:31:58.062588+00:00",
+   "status": 200,
+   "bytes": 720,
+   "sha256": "4ee7a6108a9458c731dd68168bc72ba8a4defd146962233964670f3068a8b779"
+  },
+  {
+   "id": "dw1932-05-02.txt",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1932-05-02_9_104/per_daily-worker_daily-worker_1932-05-02_9_104_djvu.txt",
+   "utc": "2026-12-27T13:31:46.737196+00:00",
+   "status": 200,
+   "bytes": 99181,
+   "sha256": "73e3749a96835e7c88987f832586bc075157a5ee64336e1d98c5ebd8c14515d9"
+  },
+  {
+   "id": "dw1933-02-23",
+   "url": "https://archive.org/metadata/per_daily-worker_daily-worker_1933-02-23_10_46",
+   "utc": "2026-12-27T13:31:29.432867+00:00",
+   "status": 200,
+   "bytes": 11166,
+   "sha256": "a83140b87d37b5a575f015bae02668f8555a93a31b13379f4838a38654f1e1c5"
+  },
+  {
+   "id": "dw1933-02-23.n",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1933-02-23_10_46/per_daily-worker_daily-worker_1933-02-23_10_46_page_numbers.json",
+   "utc": "2026-12-27T13:31:31.346452+00:00",
+   "status": 200,
+   "bytes": 754,
+   "sha256": "69692c642f4c89e5a046e2861f1ceb95407c83f180e4dba975917e45ff8b94f6"
+  },
+  {
+   "id": "dw1933-02-23.txt",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1933-02-23_10_46/per_daily-worker_daily-worker_1933-02-23_10_46_djvu.txt",
+   "utc": "2026-12-27T13:31:30.590803+00:00",
+   "status": 200,
+   "bytes": 110218,
+   "sha256": "fc06094105bcfdd006128ad494078e40898e57d1a51b42577705678d02870bb9"
+  },
+  {
+   "id": "dw1933-03-06",
+   "url": "https://archive.org/metadata/per_daily-worker_daily-worker_1933-03-06_10_55",
+   "utc": "2026-12-27T13:32:06.896125+00:00",
+   "status": 200,
+   "bytes": 11406,
+   "sha256": "52bf65d82a09c5b988b2303e546aa6e3f92e2e2807f8f75d1ae77f73d193a29b"
+  },
+  {
+   "id": "dw1933-03-06.n",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1933-03-06_10_55/per_daily-worker_daily-worker_1933-03-06_10_55_page_numbers.json",
+   "utc": "2026-12-27T13:32:08.707293+00:00",
+   "status": 200,
+   "bytes": 794,
+   "sha256": "f3a66755e4a2f98b16c79b9f7316b8fe45d4ebe70958b36fe5c5226b54aa9621"
+  },
+  {
+   "id": "dw1933-03-06.txt",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1933-03-06_10_55/per_daily-worker_daily-worker_1933-03-06_10_55_djvu.txt",
+   "utc": "2026-12-27T13:32:07.947731+00:00",
+   "status": 200,
+   "bytes": 115560,
+   "sha256": "d774c4b2e2bdc014e0feb312fdbd936a80da9b4a09d8ba031b8c53c00470fcfd"
+  },
+  {
+   "id": "dw1933-03-07",
+   "url": "https://archive.org/metadata/per_daily-worker_daily-worker_1933-03-07_10_56",
+   "utc": "2026-12-27T13:32:03.419701+00:00",
+   "status": 200,
+   "bytes": 11163,
+   "sha256": "4156f34f4daf96bb092084e656aa08a3d2d9a2fc2928dd5bb10b5930f96ec9c9"
+  },
+  {
+   "id": "dw1933-03-07.n",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1933-03-07_10_56/per_daily-worker_daily-worker_1933-03-07_10_56_page_numbers.json",
+   "utc": "2026-12-27T13:32:05.531813+00:00",
+   "status": 200,
+   "bytes": 732,
+   "sha256": "7f298ec78da6868875daf6d6272f41fd023e6b1321a94e6eec070c899b8669e4"
+  },
+  {
+   "id": "dw1933-03-07.txt",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1933-03-07_10_56/per_daily-worker_daily-worker_1933-03-07_10_56_djvu.txt",
+   "utc": "2026-12-27T13:32:04.609087+00:00",
+   "status": 200,
+   "bytes": 120177,
+   "sha256": "223fc7033af54a76c618ddf72b948f43a8c4b220b4fec5d84004f941fa103ea4"
+  },
+  {
+   "id": "dw1933-03-08",
+   "url": "https://archive.org/metadata/per_daily-worker_daily-worker_1933-03-08_10_57",
+   "utc": "2026-12-27T13:32:03.973316+00:00",
+   "status": 200,
+   "bytes": 11120,
+   "sha256": "45fab5e6a600de4c3e0ba7ad2fef0ab10e4e3b084fd8b30a62642c6d025fe209"
+  },
+  {
+   "id": "dw1933-03-08.n",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1933-03-08_10_57/per_daily-worker_daily-worker_1933-03-08_10_57_page_numbers.json",
+   "utc": "2026-12-27T13:32:05.812519+00:00",
+   "status": 200,
+   "bytes": 734,
+   "sha256": "d124aa805edae75b2798097d7af27cc0919e78a268f581295323d833b85a5021"
+  },
+  {
+   "id": "dw1933-03-08.txt",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1933-03-08_10_57/per_daily-worker_daily-worker_1933-03-08_10_57_djvu.txt",
+   "utc": "2026-12-27T13:32:05.046449+00:00",
+   "status": 200,
+   "bytes": 104563,
+   "sha256": "862ec07a8824a80cfaa2c0432d5c2655c48a2bae040579b773761601e830474d"
+  },
+  {
+   "id": "dw1933-05-01",
+   "url": "https://archive.org/metadata/per_daily-worker_daily-worker_1933-05-01_10_104",
+   "utc": "2026-12-27T13:31:44.525023+00:00",
+   "status": 200,
+   "bytes": 11354,
+   "sha256": "be329511dd81c95e7886f9e9cc1129eb163604aa995cc3c8b9c88676dd4e7b81"
+  },
+  {
+   "id": "dw1933-05-01.n",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1933-05-01_10_104/per_daily-worker_daily-worker_1933-05-01_10_104_page_numbers.json",
+   "utc": "2026-12-27T13:31:47.641569+00:00",
+   "status": 200,
+   "bytes": 735,
+   "sha256": "bf748a9fc1ff6904640a37e6f7aa0fb79532a3a2072762457db53ee9c8200941"
+  },
+  {
+   "id": "dw1933-05-01.txt",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1933-05-01_10_104/per_daily-worker_daily-worker_1933-05-01_10_104_djvu.txt",
+   "utc": "2026-12-27T13:31:46.719945+00:00",
+   "status": 200,
+   "bytes": 86344,
+   "sha256": "ad4914898c39713d9161db726db9bf744adb475ffb6e6a21fdb6821bba9ba609"
+  },
+  {
+   "id": "dw1933-05-02",
+   "url": "https://archive.org/metadata/per_daily-worker_daily-worker_1933-05-02_10_105",
+   "utc": "2026-12-27T13:31:48.597224+00:00",
+   "status": 200,
+   "bytes": 13229,
+   "sha256": "8f54df08f2d9483ddde656f6324c7ab95808e88800c6f5227cbf500c1f0e8edc"
+  },
+  {
+   "id": "dw1933-05-02.n",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1933-05-02_10_105/per_daily-worker_daily-worker_1933-05-02_10_105_page_numbers.json",
+   "utc": "2026-12-27T13:31:51.597907+00:00",
+   "status": 200,
+   "bytes": 2068,
+   "sha256": "a210a707ca5f8f0c67f1fc8f64122e414159cd227a469e73c703882163deb176"
+  },
+  {
+   "id": "dw1933-05-02.txt",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1933-05-02_10_105/per_daily-worker_daily-worker_1933-05-02_10_105_djvu.txt",
+   "utc": "2026-12-27T13:31:49.740486+00:00",
+   "status": 200,
+   "bytes": 136854,
+   "sha256": "be29bed013dca3724c9f301efb3276b6fc151eac2e54154eaaceccbc570a771e"
+  },
+  {
+   "id": "dw1934-02-23",
+   "url": "https://archive.org/metadata/per_daily-worker_daily-worker_1934-02-23_11_47",
+   "utc": "2026-12-27T13:31:23.832800+00:00",
+   "status": 200,
+   "bytes": 12371,
+   "sha256": "094809a93982e97d199ac81ade1948d761efa79aa4599be448a744149fda07fe"
+  },
+  {
+   "id": "dw1934-02-23.n",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1934-02-23_11_47/per_daily-worker_daily-worker_1934-02-23_11_47_page_numbers.json",
+   "utc": "2026-12-27T13:31:27.774183+00:00",
+   "status": 200,
+   "bytes": 1438,
+   "sha256": "2795893807502f8cd0e8951d62bb1b0d3207f6f52135637757cd0c7c15bf0594"
+  },
+  {
+   "id": "dw1934-02-23.txt",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1934-02-23_11_47/per_daily-worker_daily-worker_1934-02-23_11_47_djvu.txt",
+   "utc": "2026-12-27T13:31:25.391719+00:00",
+   "status": 200,
+   "bytes": 203860,
+   "sha256": "5b4152da09bdbe85661105ea40d1a2162238c9ebb0a544415c0e1d98df75f766"
+  },
+  {
+   "id": "dw1934-03-06",
+   "url": "https://archive.org/metadata/per_daily-worker_daily-worker_1934-03-06_11_56",
+   "utc": "2026-12-27T13:32:06.751416+00:00",
+   "status": 200,
+   "bytes": 11884,
+   "sha256": "2e77fa8477b2386b37624fc178c077a3c01677bedd24f4c849e4a2716ad28a62"
+  },
+  {
+   "id": "dw1934-03-06.n",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1934-03-06_11_56/per_daily-worker_daily-worker_1934-03-06_11_56_page_numbers.json",
+   "utc": "2026-12-27T13:32:09.926983+00:00",
+   "status": 200,
+   "bytes": 1078,
+   "sha256": "7bdf64e749518e6649fde5b6af27e5990b18cd23d808138459b097f2b41a5e6d"
+  },
+  {
+   "id": "dw1934-03-06.txt",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1934-03-06_11_56/per_daily-worker_daily-worker_1934-03-06_11_56_djvu.txt",
+   "utc": "2026-12-27T13:32:08.911448+00:00",
+   "status": 200,
+   "bytes": 99666,
+   "sha256": "13249c92a0b395067ae39c48118a8755eff4108c788c3f9626684b2eebb617a8"
+  },
+  {
+   "id": "dw1934-03-07",
+   "url": "https://archive.org/metadata/per_daily-worker_daily-worker_1934-03-07_11_57",
+   "utc": "2026-12-27T13:32:06.964006+00:00",
+   "status": 200,
+   "bytes": 11809,
+   "sha256": "cdf720e46f91274e2d061f15911b13e10294233d9365ac371f88be8500a6bad2"
+  },
+  {
+   "id": "dw1934-03-07.n",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1934-03-07_11_57/per_daily-worker_daily-worker_1934-03-07_11_57_page_numbers.json",
+   "utc": "2026-12-27T13:32:10.153118+00:00",
+   "status": 200,
+   "bytes": 1056,
+   "sha256": "7aeb655336ba47a1fc50c0dec43d4aaca619d9308d9a443a03eeb3cde959b36b"
+  },
+  {
+   "id": "dw1934-03-07.txt",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1934-03-07_11_57/per_daily-worker_daily-worker_1934-03-07_11_57_djvu.txt",
+   "utc": "2026-12-27T13:32:09.239059+00:00",
+   "status": 200,
+   "bytes": 106148,
+   "sha256": "e7c0b64041b1b555a70be649f899eae17c4f33ee87077021831c8f474d1797e8"
+  },
+  {
+   "id": "dw1934-03-08",
+   "url": "https://archive.org/metadata/per_daily-worker_daily-worker_1934-03-08_11_58",
+   "utc": "2026-12-27T13:32:15.216854+00:00",
+   "status": 200,
+   "bytes": 12348,
+   "sha256": "da14fa2681e8eb1ea03bca6fe2fd83d2b8640116b3f9adaae36b3629faf65113"
+  },
+  {
+   "id": "dw1934-03-08.n",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1934-03-08_11_58/per_daily-worker_daily-worker_1934-03-08_11_58_page_numbers.json",
+   "utc": "2026-12-27T13:32:16.940304+00:00",
+   "status": 200,
+   "bytes": 1586,
+   "sha256": "685b688787fb76423b869f10e72015b4f1efcb3e0a32b99a69957fcb56c5c43d"
+  },
+  {
+   "id": "dw1934-03-08.txt",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1934-03-08_11_58/per_daily-worker_daily-worker_1934-03-08_11_58_djvu.txt",
+   "utc": "2026-12-27T13:32:16.360857+00:00",
+   "status": 200,
+   "bytes": 113554,
+   "sha256": "657b4c03382bdb6a2c164ab53f27f853a7ce18c25bcf48e3a088b50404a094ed"
+  },
+  {
+   "id": "dw1934-04-30",
+   "url": "https://archive.org/metadata/per_daily-worker_daily-worker_1934-04-30_11_103",
+   "utc": "2026-12-27T13:31:51.003555+00:00",
+   "status": 200,
+   "bytes": 11927,
+   "sha256": "0afdec87a78dbac109d7e095c45756d13120db28482bd4bf97c369d03e0839b9"
+  },
+  {
+   "id": "dw1934-04-30.n",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1934-04-30_11_103/per_daily-worker_daily-worker_1934-04-30_11_103_page_numbers.json",
+   "utc": "2026-12-27T13:31:53.125314+00:00",
+   "status": 200,
+   "bytes": 1134,
+   "sha256": "b53e290360c8f020a3a118e45a2779d2dcabfd6d3dc42554efe6c0910e60e79f"
+  },
+  {
+   "id": "dw1934-04-30.txt",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1934-04-30_11_103/per_daily-worker_daily-worker_1934-04-30_11_103_djvu.txt",
+   "utc": "2026-12-27T13:31:52.289536+00:00",
+   "status": 200,
+   "bytes": 137182,
+   "sha256": "d9ff43b2ffbbdf605bb3f597780fc12695b168ca379939d525dc99585184573a"
+  },
+  {
+   "id": "dw1934-05-02",
+   "url": "https://archive.org/metadata/per_daily-worker_daily-worker_1934-05-02_11_105",
+   "utc": "2026-12-27T13:31:53.452331+00:00",
+   "status": 200,
+   "bytes": 11947,
+   "sha256": "e7b41fcf84498c90431cf96a2ff8dfe38b0e11b50400137250c02085e7f2a1cd"
+  },
+  {
+   "id": "dw1934-05-02.n",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1934-05-02_11_105/per_daily-worker_daily-worker_1934-05-02_11_105_page_numbers.json",
+   "utc": "2026-12-27T13:31:56.440554+00:00",
+   "status": 200,
+   "bytes": 1134,
+   "sha256": "c58a30fd1855ca10f24a8d5f9ab587292a6c864a51b5b9e84dd0ca8953edc6ec"
+  },
+  {
+   "id": "dw1934-05-02.txt",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1934-05-02_11_105/per_daily-worker_daily-worker_1934-05-02_11_105_djvu.txt",
+   "utc": "2026-12-27T13:31:55.542101+00:00",
+   "status": 200,
+   "bytes": 153483,
+   "sha256": "df05f13da83d6c82e57c41c33d5a62291113874551eeb795bb74ee4c288a8421"
+  },
+  {
+   "id": "dw1935-02-13",
+   "url": "https://archive.org/metadata/per_daily-worker_daily-worker_1935-02-13_12_38",
+   "utc": "2026-12-27T13:31:23.991313+00:00",
+   "status": 200,
+   "bytes": 11709,
+   "sha256": "61565fbdafc1f1b90382531d5d6f75081a8d75180346f2d4a83277c522ca253a"
+  },
+  {
+   "id": "dw1935-02-13.n",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1935-02-13_12_38/per_daily-worker_daily-worker_1935-02-13_12_38_page_numbers.json",
+   "utc": "2026-12-27T13:31:26.037635+00:00",
+   "status": 200,
+   "bytes": 1191,
+   "sha256": "9b1c6c7d14350408cdc77f04c5fe76d5ef600e87bc8b33c131cd1430363a2857"
+  },
+  {
+   "id": "dw1935-02-13.txt",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1935-02-13_12_38/per_daily-worker_daily-worker_1935-02-13_12_38_djvu.txt",
+   "utc": "2026-12-27T13:31:25.272017+00:00",
+   "status": 200,
+   "bytes": 105349,
+   "sha256": "0f6298b2bd509196f7dde4fdbb45f8574f3d784e1d2106083f7c8c0a8ac5bdc3"
+  },
+  {
+   "id": "dw1935-02-23",
+   "url": "https://archive.org/metadata/per_daily-worker_daily-worker_1935-02-23_12_47",
+   "utc": "2026-12-27T13:31:20.146133+00:00",
+   "status": 200,
+   "bytes": 12155,
+   "sha256": "9d993888ca7c515697bf4e506ec98d856c67231a9f2c641a0d96e97d54486551"
+  },
+  {
+   "id": "dw1935-02-23.n",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1935-02-23_12_47/per_daily-worker_daily-worker_1935-02-23_12_47_page_numbers.json",
+   "utc": "2026-12-27T13:31:22.752810+00:00",
+   "status": 200,
+   "bytes": 1527,
+   "sha256": "4fc5c3661dc6a1f0614acffdc0d5184d3a28556ef55d43a9820e9a504edd5f2e"
+  },
+  {
+   "id": "dw1935-02-23.txt",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1935-02-23_12_47/per_daily-worker_daily-worker_1935-02-23_12_47_djvu.txt",
+   "utc": "2026-12-27T13:31:21.076647+00:00",
+   "status": 200,
+   "bytes": 202161,
+   "sha256": "fe6202ae1b052e0077ac4a137717a9d66f80a3c289217198986e66ef78871a1e"
+  },
+  {
+   "id": "dwdaily-worker",
+   "url": "https://archive.org/metadata/per_daily-worker_daily-worker_1934-05-01_11_104",
+   "utc": "2026-12-27T13:30:51.697443+00:00",
+   "status": 200,
+   "bytes": 12394,
+   "sha256": "780fc259d7275382b452eaa6050f83b737d1e56f75ae272f70b42f1afeaa64d8"
+  },
+  {
+   "id": "dwdaily-worker.n",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1934-05-01_11_104/per_daily-worker_daily-worker_1934-05-01_11_104_page_numbers.json",
+   "utc": "2026-12-27T13:30:55.463946+00:00",
+   "status": 200,
+   "bytes": 1472,
+   "sha256": "ac960be1de9992de060bcde27ac31f4bc91c41d501cf673397e5a6808578c45b"
+  },
+  {
+   "id": "dwdaily-worker.txt",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1934-05-01_11_104/per_daily-worker_daily-worker_1934-05-01_11_104_djvu.txt",
+   "utc": "2026-12-27T13:30:53.184904+00:00",
+   "status": 200,
+   "bytes": 174676,
+   "sha256": "2bab551dce791d52b803586954784f822a16ef579fa649ad4e3d3bb95cbdbe9a"
+  },
+  {
+   "id": "guide",
+   "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22New+York+City%22+AND+%28%22guide%22+OR+%22monuments%22+OR+%22statues%22+OR+%22explor%2A%22+OR+%22traveler%2A%22%29%29+AND+year%3A%5B1931+TO+1936%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T13:30:01.253011+00:00",
+   "status": 200,
+   "bytes": 3514,
+   "sha256": "933928a054249d2f85fe0e50ee319b896d81b753d70c92d4b37bd5b8fba09428"
+  },
+  {
+   "id": "king",
+   "url": "https://archive.org/metadata/memoirofconstruc00kingrich",
+   "utc": "2026-12-27T13:31:52.594527+00:00",
+   "status": 200,
+   "bytes": 66022,
+   "sha256": "5e6385ffb8d9a19cc313a125e4023920419d1ec612e61a2a3b2674c82ef3a846"
+  },
+  {
+   "id": "king.n",
+   "url": "https://archive.org/download/memoirofconstruc00kingrich/memoirofconstruc00kingrich_page_numbers.json",
+   "utc": "2026-12-27T13:31:57.593484+00:00",
+   "status": 200,
+   "bytes": 55977,
+   "sha256": "d1dc35a84c5c494002dd75300a643980e6d87ba8fcc2c56614ec5b01ef80a2f1"
+  },
+  {
+   "id": "king.txt",
+   "url": "https://archive.org/download/memoirofconstruc00kingrich/memoirofconstruc00kingrich_djvu.txt",
+   "utc": "2026-12-27T13:31:55.635459+00:00",
+   "status": 200,
+   "bytes": 1018284,
+   "sha256": "7bc37bd661faf0fe2d5054d14208ef9466fa3e7497c20ba929fa9f4245d3b3d3"
+  },
+  {
+   "id": "late",
+   "url": "https://archive.org/advancedsearch.php?q=%28title%3A%28%22New+York%22+AND+%22subway%2A%22%29+OR+title%3A%28%22rapid+transit%22+AND+%22New+York%22%29+OR+title%3A%22New+York+City+transit+authority%22%29+AND+year%3A%5B1946+TO+1969%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T13:31:18.236249+00:00",
+   "status": 200,
+   "bytes": 5296,
+   "sha256": "4150c76a9e733b9df287286641402f91c3d568901bded2983daf51f733c5c5cb"
+  },
+  {
+   "id": "loc",
+   "url": "https://www.loc.gov/pictures/search/?q=%22Union+Square%22+%22statue%22&fo=json",
+   "utc": "2026-12-27T13:30:41.077409+00:00",
+   "status": 403,
+   "bytes": 6061,
+   "sha256": "ae05ce79454c626593378465010e3922f4d0b6a9801496414dcc5b5bc6d19cc9"
+  },
+  {
+   "id": "maps",
+   "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22new+york%22+AND+%28%22map%22+OR+%22Manhattan%22+OR+%22atlas%22%29%29+AND+year%3A%5B1931+TO+1935%5D+AND+NOT+collection%3A%22pubmed%22&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T13:30:01.545994+00:00",
+   "status": 200,
+   "bytes": 45380,
+   "sha256": "27a1bb9bbfe4b5ba408e113fb07dc0cfd304ba984a6b9a93e23af8d989648bb6"
+  },
+  {
+   "id": "may1930",
+   "url": "https://archive.org/advancedsearch.php?q=date%3A%5B1930-04-30+TO+1930-05-02%5D+AND+title%3A%22daily+worker%22&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T13:30:48.978796+00:00",
+   "status": 200,
+   "bytes": 727,
+   "sha256": "5d662d5062c9aeea5cf32799fcd581642bd5775a6789604021edd96992a7f056"
+  },
+  {
+   "id": "may1931",
+   "url": "https://archive.org/advancedsearch.php?q=date%3A%5B1931-04-30+TO+1931-05-02%5D+AND+title%3A%22daily+worker%22&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T13:30:48.984539+00:00",
+   "status": 200,
+   "bytes": 727,
+   "sha256": "ddc4507330edf3b7d0b104da5799867812c63f5bc4e0f86dfe408ab7120e44cd"
+  },
+  {
+   "id": "may1932",
+   "url": "https://archive.org/advancedsearch.php?q=date%3A%5B1932-04-30+TO+1932-05-02%5D+AND+title%3A%22daily+worker%22&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T13:30:48.978341+00:00",
+   "status": 200,
+   "bytes": 602,
+   "sha256": "e2aebb30b166d703231db2d1230c6309b61a26a9437714ddbc0292793fd88c6f"
+  },
+  {
+   "id": "may1933",
+   "url": "https://archive.org/advancedsearch.php?q=date%3A%5B1933-04-30+TO+1933-05-02%5D+AND+title%3A%22daily+worker%22&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T13:30:49.303605+00:00",
+   "status": 200,
+   "bytes": 606,
+   "sha256": "455b6f64fcc9b4854d451c7e4dfdee7378a471901548c79076d29557f5f7f234"
+  },
+  {
+   "id": "may1934",
+   "url": "https://archive.org/advancedsearch.php?q=date%3A%5B1934-04-30+TO+1934-05-02%5D+AND+title%3A%22daily+worker%22&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T13:30:50.368882+00:00",
+   "status": 200,
+   "bytes": 733,
+   "sha256": "abf1f581e41e178bbb9b92e693ea959343f5d391e433dfd91384df5419bdbc3c"
+  },
+  {
+   "id": "may1935",
+   "url": "https://archive.org/advancedsearch.php?q=date%3A%5B1935-04-30+TO+1935-05-02%5D+AND+title%3A%22daily+worker%22&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T13:30:50.267489+00:00",
+   "status": 200,
+   "bytes": 353,
+   "sha256": "d5ca547f0e100260f07e48a50eb83ee4eb73c0d3a3bc383e0ff7590437604e93"
+  },
+  {
+   "id": "may1936",
+   "url": "https://archive.org/advancedsearch.php?q=date%3A%5B1936-04-30+TO+1936-05-02%5D+AND+title%3A%22daily+worker%22&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T13:30:50.716897+00:00",
+   "status": 200,
+   "bytes": 353,
+   "sha256": "6b75b7a57e3f0254eb1170b7e57740446609a44829a2c7d79cab5862770d07ed"
+  },
+  {
+   "id": "meeting",
+   "url": "https://archive.org/metadata/proceedingsatmas00massiala",
+   "utc": "2026-12-27T13:31:59.409784+00:00",
+   "status": 200,
+   "bytes": 31932,
+   "sha256": "ad91f3203994379c3a4e71554f9a870674e2c7063b2fdd21946dd6deff8f39f0"
+  },
+  {
+   "id": "meeting.n",
+   "url": "https://archive.org/download/proceedingsatmas00massiala/proceedingsatmas00massiala_page_numbers.json",
+   "utc": "2026-12-27T13:32:01.636673+00:00",
+   "status": 200,
+   "bytes": 20962,
+   "sha256": "23dbb544638c976608f404a007cf990759437d4c99897d85522642f340337fc3"
+  },
+  {
+   "id": "meeting.txt",
+   "url": "https://archive.org/download/proceedingsatmas00massiala/proceedingsatmas00massiala_djvu.txt",
+   "utc": "2026-12-27T13:32:00.854701+00:00",
+   "status": 200,
+   "bytes": 385136,
+   "sha256": "1f5e99bd35a6d07eec3958f2e961c07626a4d5e6e208d5ea4862e4e2e1ea00d9"
+  },
+  {
+   "id": "old",
+   "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22New+York%22+AND+%28%22Croton%22+OR+%22water+works%22+OR+%22water+supply%22+OR+%22Aqueduct%22%29%29+AND+year%3A%5B1837+TO+1864%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T13:30:02.174274+00:00",
+   "status": 200,
+   "bytes": 1766,
+   "sha256": "ed91f2a10ad7ac71a913841be2b5a2a5e60a3407398b568cec3e0c9ff01cd4ec"
+  },
+  {
+   "id": "other1930",
+   "url": "https://archive.org/advancedsearch.php?q=date%3A%5B1930-03-04+TO+1930-03-09%5D+AND+title%3A%22daily+worker%22&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T13:31:48.509371+00:00",
+   "status": 200,
+   "bytes": 978,
+   "sha256": "95f9240af44e3d666910ea1485f7acacbba09b7b903af30f5f218ee93e6a3a74"
+  },
+  {
+   "id": "other1931",
+   "url": "https://archive.org/advancedsearch.php?q=date%3A%5B1931-03-04+TO+1931-03-09%5D+AND+title%3A%22daily+worker%22&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T13:31:48.513482+00:00",
+   "status": 200,
+   "bytes": 967,
+   "sha256": "1af885ff31004a933e5261f0467d9f9404741194042f38d104865ba8bbcc4a8e"
+  },
+  {
+   "id": "other1932",
+   "url": "https://archive.org/advancedsearch.php?q=date%3A%5B1932-03-04+TO+1932-03-09%5D+AND+title%3A%22daily+worker%22&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T13:31:48.490928+00:00",
+   "status": 200,
+   "bytes": 968,
+   "sha256": "ec21fe3c5da0dd2fe867cb3e5d13333422f521adb89b086ea6dfa7d61661cdef"
+  },
+  {
+   "id": "other1933",
+   "url": "https://archive.org/advancedsearch.php?q=date%3A%5B1933-03-04+TO+1933-03-09%5D+AND+title%3A%22daily+worker%22&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T13:31:48.945182+00:00",
+   "status": 200,
+   "bytes": 978,
+   "sha256": "a06c67b9363c046e68d939e2fa09e4e6c4f33e71408a067343e45ddbe9ff7d8d"
+  },
+  {
+   "id": "other1934",
+   "url": "https://archive.org/advancedsearch.php?q=date%3A%5B1934-03-04+TO+1934-03-09%5D+AND+title%3A%22daily+worker%22&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T13:31:48.960413+00:00",
+   "status": 200,
+   "bytes": 978,
+   "sha256": "4e7f34e6b1716317a533941c2088dda3ae59e0effe1dcebae5cefc5365e66533"
+  },
+  {
+   "id": "pdc",
+   "url": "https://www.nyc.gov/site/designcommission/archive/archive.page",
+   "utc": "2026-12-27T13:30:40.871023+00:00",
+   "status": 200,
+   "bytes": 22198,
+   "sha256": "bcb697dc9d758196497af9da26f5b885db88ddcd54cbd6e0d95ce5816a990bb0"
+  },
+  {
+   "id": "pdc0",
+   "url": "https://www.nyc.gov/site/designcommission/index.page",
+   "utc": "2026-12-27T13:30:41.322068+00:00",
+   "status": 200,
+   "bytes": 31411,
+   "sha256": "f0ae8b9dbdd3039974eadca477315af67cc995572ee6272e9a814015262cfd3a"
+  },
+  {
+   "id": "pdc2",
+   "url": "https://www.nyc.gov/site/designcommission/archive/archives.page",
+   "utc": "2026-12-27T13:30:40.865894+00:00",
+   "status": 404,
+   "bytes": 16463,
+   "sha256": "95332f14c1616632081b61c1dd3457301aff448ce1e496478f1deb697fe0e7d0"
+  },
+  {
+   "id": "pdc3",
+   "url": "https://www.nyc.gov/site/designcommission/archive/overview.page",
+   "utc": "2026-12-27T13:30:40.807776+00:00",
+   "status": 404,
+   "bytes": 16463,
+   "sha256": "95332f14c1616632081b61c1dd3457301aff448ce1e496478f1deb697fe0e7d0"
+  },
+  {
+   "id": "pr",
+   "url": "https://www.nyc.gov/site/designcommission/archive/pdc-research/research.page",
+   "utc": "2026-12-27T13:31:17.668012+00:00",
+   "status": 200,
+   "bytes": 24006,
+   "sha256": "5fd12c84915d941c3095ecbe0ff86d3de40cc33f22d1a40952da22dd15f31aeb"
+  },
+  {
+   "id": "press",
+   "url": "https://archive.org/advancedsearch.php?q=%28title%3A%28%22Union+Square%22+OR+%22Fourteenth+Street%22+OR+%2214th+Street%22%29+AND+%28subject%3A%22New+York%22+OR+title%3A%22New+York%22%29%29+AND+year%3A%5B1930+TO+1955%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T13:30:00.861935+00:00",
+   "status": 200,
+   "bytes": 1751,
+   "sha256": "0a66e7574e59aa0c88272d084e36e3bc8401047e714eae194ec7670d80abd7d1"
+  },
+  {
+   "id": "s0",
+   "url": "https://archive.org/advancedsearch.php?q=date%3A1932-04-24+AND+title%3A%28%22New+York+Times%22+OR+%22Daily+Worker%22+OR+%22Brooklyn+Eagle%22%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T13:30:27.293949+00:00",
+   "status": 200,
+   "bytes": 461,
+   "sha256": "865c1691c3f76510fd68350b02f46420899b9a6557610aba290ad4c4101961be"
+  },
+  {
+   "id": "s1",
+   "url": "https://archive.org/advancedsearch.php?q=date%3A1932-04-23+AND+title%3A%28%22New+York+Times%22+OR+%22Daily+Worker%22+OR+%22Brooklyn+Eagle%22%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T13:30:27.264754+00:00",
+   "status": 200,
+   "bytes": 583,
+   "sha256": "fd79c7e77d497851e374cc026916c05aeae1577ff9759eff9c061c190f58ba13"
+  },
+  {
+   "id": "s2",
+   "url": "https://archive.org/advancedsearch.php?q=date%3A1935-02-23+AND+title%3A%28%22New+York+Times%22+OR+%22Daily+Worker%22+OR+%22Brooklyn+Eagle%22%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T13:30:27.721080+00:00",
+   "status": 200,
+   "bytes": 585,
+   "sha256": "44ebfc6b742b1f487f9094f4b7da6b5079c3f1bb49d8922f8078bb3413d749ac"
+  },
+  {
+   "id": "s3",
+   "url": "https://archive.org/advancedsearch.php?q=date%3A1936-02-23+AND+title%3A%28%22New+York+Times%22+OR+%22Daily+Worker%22+OR+%22Brooklyn+Eagle%22%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T13:30:27.612445+00:00",
+   "status": 200,
+   "bytes": 461,
+   "sha256": "f1d1f4acc7fb9c3df1ab863573364df77b2491ee9ca576b2d113da06a880891a"
+  },
+  {
+   "id": "s4",
+   "url": "https://archive.org/advancedsearch.php?q=date%3A1932-02-23+AND+title%3A%28%22New+York+Times%22+OR+%22Daily+Worker%22+OR+%22Brooklyn+Eagle%22%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T13:30:27.651476+00:00",
+   "status": 200,
+   "bytes": 583,
+   "sha256": "1341903c67bf74e2d5dbe4caf4cc5a707ffbeb2dc8e07722f37c04a2adae6a1f"
+  },
+  {
+   "id": "s5",
+   "url": "https://archive.org/advancedsearch.php?q=date%3A1933-02-23+AND+title%3A%28%22New+York+Times%22+OR+%22Daily+Worker%22+OR+%22Brooklyn+Eagle%22%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T13:30:28.048014+00:00",
+   "status": 200,
+   "bytes": 586,
+   "sha256": "83e9876171a25fbd48e912ffd1c0353b5cba40ac07afca6ddf327bb3a4812f5d"
+  },
+  {
+   "id": "s6",
+   "url": "https://archive.org/advancedsearch.php?q=date%3A1934-02-23+AND+title%3A%28%22New+York+Times%22+OR+%22Daily+Worker%22+OR+%22Brooklyn+Eagle%22%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T13:30:28.009644+00:00",
+   "status": 200,
+   "bytes": 585,
+   "sha256": "5f772fa98bb62a8cfc1fb79f9148f3e0bd4619d0d4c487daaa586b4e95bae2b0"
+  },
+  {
+   "id": "s7",
+   "url": "https://archive.org/advancedsearch.php?q=date%3A1935-02-13+AND+title%3A%28%22New+York+Times%22+OR+%22Daily+Worker%22+OR+%22Brooklyn+Eagle%22%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T13:30:28.016920+00:00",
+   "status": 200,
+   "bytes": 585,
+   "sha256": "dfc579b22f8531377ac2abbfc50b2a7cc516ea2f4f14021c4f080697a62df00b"
+  },
+  {
+   "id": "s8",
+   "url": "https://archive.org/advancedsearch.php?q=date%3A1936-02-13+AND+title%3A%28%22New+York+Times%22+OR+%22Daily+Worker%22+OR+%22Brooklyn+Eagle%22%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T13:30:28.351567+00:00",
+   "status": 200,
+   "bytes": 461,
+   "sha256": "c3abf69fbaa249f843e2d49ce03851edc159cb977ea436d937f3c2b6d668836d"
+  },
+  {
+   "id": "sit",
+   "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22New+York%22+AND+%28%22Washington%22+OR+%22Lincoln%22%29+AND+%28%22Statue%22+OR+%22Monument%22+OR+%22Bicentennial%22%29%29+AND+year%3A%5B1928+TO+1956%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T13:30:01.490178+00:00",
+   "status": 200,
+   "bytes": 5241,
+   "sha256": "3a69c7b712bf38fe8effc5e97b4a5fbb497a9035d68a76d938b007d4be332c5a"
+  },
+  {
+   "id": "stereo",
+   "url": "https://archive.org/metadata/arkivkopia.se-digmus-tek-TEKA0112527",
+   "utc": "2026-12-27T13:31:48.598148+00:00",
+   "status": 200,
+   "bytes": 2864,
+   "sha256": "53e8c369ee4c5c7772516c5f52fff2f855813955af682dc79716037994ba7a4e"
+  },
+  {
+   "id": "stuy",
+   "url": "https://archive.org/advancedsearch.php?q=date%3A%5B1856-07-04+TO+1856-07-09%5D+AND+%28title%3A%28%22New+York%22+OR+%22Tribune%22+OR+%22Boston%22+OR+%22Times%22+OR+%22Daily%22%29%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T13:31:18.581514+00:00",
+   "status": 200,
+   "bytes": 4878,
+   "sha256": "3c17a1cd622f318e063d9a6632874dd9dac37a7167ab4440fc78ae36e4f3e392"
+  },
+  {
+   "id": "ta1954",
+   "url": "https://archive.org/metadata/nyctaannualreport1954",
+   "utc": "2026-12-27T13:31:59.491556+00:00",
+   "status": 200,
+   "bytes": 7344,
+   "sha256": "72e0a96d8ae11c3a6dcb8df2cbafbf6626de90c56ecc5a790a18192ed1a9e33d"
+  },
+  {
+   "id": "ta1954.txt",
+   "url": "https://archive.org/download/nyctaannualreport1954/NYCTA-annual-report-1935-1954_djvu.txt",
+   "utc": "2026-12-27T13:32:09.144951+00:00",
+   "status": 200,
+   "bytes": 225482,
+   "sha256": "89e0da1555f22546aa145df87ea83decf61ddca920996d80eab7374253f0371c"
+  },
+  {
+   "id": "ta1955",
+   "url": "https://archive.org/metadata/nyctaannualreport1955",
+   "utc": "2026-12-27T13:32:04.200319+00:00",
+   "status": 200,
+   "bytes": 9020,
+   "sha256": "3149c90e64c02bd4b203c68a61c4f31c5da38495900c93b7bc9bc519ee5e0f3e"
+  },
+  {
+   "id": "ta1955.n",
+   "url": "https://archive.org/download/nyctaannualreport1955/Annualreport1955_page_numbers.json",
+   "utc": "2026-12-27T13:32:06.167614+00:00",
+   "status": 200,
+   "bytes": 998,
+   "sha256": "2fa5262e803ae5660bd1acfbac8c1983279738603bfd93257c3733a6c719a853"
+  },
+  {
+   "id": "ta1955.txt",
+   "url": "https://archive.org/download/nyctaannualreport1955/Annualreport1955_djvu.txt",
+   "utc": "2026-12-27T13:32:05.291016+00:00",
+   "status": 200,
+   "bytes": 7733,
+   "sha256": "eb405560cc2667a0692b3040114e821f5a77f41f28ba1002e8998045d100217e"
+  },
+  {
+   "id": "ta1956",
+   "url": "https://archive.org/metadata/nyctaannualreport1956",
+   "utc": "2026-12-27T13:32:08.131900+00:00",
+   "status": 200,
+   "bytes": 4917,
+   "sha256": "cc58dd917af83ce5784ace96818307683fe3313ba637b42d513496bbd89f1abe"
+  },
+  {
+   "id": "ta1956.txt",
+   "url": "https://archive.org/download/nyctaannualreport1956/NYCTA-annual-report-1955-1956_djvu.txt",
+   "utc": "2026-12-27T13:32:09.210885+00:00",
+   "status": 200,
+   "bytes": 62987,
+   "sha256": "3fc2cae9da50fc26f1b50fb1ed48e02c9744ee72db56755ed8918b366917713f"
+  },
+  {
+   "id": "ta1957",
+   "url": "https://archive.org/metadata/nyctaannualreport1957",
+   "utc": "2026-12-27T13:32:09.428610+00:00",
+   "status": 200,
+   "bytes": 5335,
+   "sha256": "45d10afa879d8576c1fdbaede58f6b05993d7509bea38e2c0bb2698af4b35215"
+  },
+  {
+   "id": "ta1957.txt",
+   "url": "https://archive.org/download/nyctaannualreport1957/NYCTA-annual-report-1956-1957_djvu.txt",
+   "utc": "2026-12-27T13:32:11.140752+00:00",
+   "status": 200,
+   "bytes": 81319,
+   "sha256": "f950c9007bd1888291eb0ce69a29d1527897bc49d10ef74de10adf2dd1526c03"
+  },
+  {
+   "id": "ta1958",
+   "url": "https://archive.org/metadata/nyctaannualreport1958",
+   "utc": "2026-12-27T13:32:10.016155+00:00",
+   "status": 200,
+   "bytes": 4915,
+   "sha256": "110f98ed32eeca71b8f34bc8f2a6b7cf95ae30a44f92f561880857840449f7a6"
+  },
+  {
+   "id": "ta1958.txt",
+   "url": "https://archive.org/download/nyctaannualreport1958/NYCTA-annual-report-1957-1958_djvu.txt",
+   "utc": "2026-12-27T13:32:10.806831+00:00",
+   "status": 200,
+   "bytes": 74161,
+   "sha256": "bccca70f9887c57ca6af7df7d3952f2702de8c64230e76957d3f9ad0f2a8573c"
+  },
+  {
+   "id": "ta1959",
+   "url": "https://archive.org/metadata/nyctaannualreport1959",
+   "utc": "2026-12-27T13:32:15.622831+00:00",
+   "status": 200,
+   "bytes": 4927,
+   "sha256": "ab7d386b9715dcc01c93836a00b6f2800ff860c59f7dc88a457c736889b5fe07"
+  },
+  {
+   "id": "ta1959.txt",
+   "url": "https://archive.org/download/nyctaannualreport1959/NYCTA-annual-report-1958-1959_djvu.txt",
+   "utc": "2026-12-27T13:32:19.369886+00:00",
+   "status": 200,
+   "bytes": 89790,
+   "sha256": "fe0e49f2b2d0330d2b6dbef51c36234b576f27318c5c05cf2fd8d5b7e422091a"
+  },
+  {
+   "id": "ta1960",
+   "url": "https://archive.org/metadata/nyctaannualreport1960",
+   "utc": "2026-12-27T13:32:17.531583+00:00",
+   "status": 200,
+   "bytes": 4915,
+   "sha256": "1f5ef959bbee4a18292d2ca84f4b1518372f8a63f32b4649217268c80c2268b5"
+  },
+  {
+   "id": "ta1960.txt",
+   "url": "https://archive.org/download/nyctaannualreport1960/NYCTA-annual-report-1959-1960_djvu.txt",
+   "utc": "2026-12-27T13:32:18.645553+00:00",
+   "status": 200,
+   "bytes": 103341,
+   "sha256": "61bb1bba95a24e84f5f686a4d1f781f8b18700986e29f46acebba5dc3f0515f6"
+  },
+  {
+   "id": "ta1961",
+   "url": "https://archive.org/metadata/nyctaannualreport1961",
+   "utc": "2026-12-27T13:32:11.436500+00:00",
+   "status": 200,
+   "bytes": 7692,
+   "sha256": "0c45ac3e20969867230e5a94dcde54b929dbac6d72db6e33136f6285d6253703"
+  },
+  {
+   "id": "ta1961.n",
+   "url": "https://archive.org/download/nyctaannualreport1961/NYCTA-annual-report-1960-1961_page_numbers.json",
+   "utc": "2026-12-27T13:32:13.717280+00:00",
+   "status": 200,
+   "bytes": 7205,
+   "sha256": "52c3b01295a3a5282c9b3bae53b1b37ef0c9f381743e7f569c93f3167a290b66"
+  },
+  {
+   "id": "ta1961.txt",
+   "url": "https://archive.org/download/nyctaannualreport1961/NYCTA-annual-report-1960-1961_djvu.txt",
+   "utc": "2026-12-27T13:32:12.920043+00:00",
+   "status": 200,
+   "bytes": 82903,
+   "sha256": "ab5298e1bdc60adfea1eadbda36dfdc99a052cc9b2b6d99c2aea345cb159e42f"
+  },
+  {
+   "id": "ta1962",
+   "url": "https://archive.org/metadata/nyctaannualreport1962",
+   "utc": "2026-12-27T13:32:20.120024+00:00",
+   "status": 200,
+   "bytes": 4912,
+   "sha256": "a06afbfd5e6e6b0b23ed226d47ab4714df350d8ac265c381624921df61665aed"
+  },
+  {
+   "id": "ta1962.txt",
+   "url": "https://archive.org/download/nyctaannualreport1962/NYCTA-annual-report-1961-1962_djvu.txt",
+   "utc": "2026-12-27T13:32:21.642188+00:00",
+   "status": 200,
+   "bytes": 49857,
+   "sha256": "ab03e4114db72c4463e8c660bf79b9f1dd2ca5f9882f8d069055588932a2193c"
+  },
+  {
+   "id": "ta1963",
+   "url": "https://archive.org/metadata/nyctaannualreport1963",
+   "utc": "2026-12-27T13:32:25.046915+00:00",
+   "status": 200,
+   "bytes": 4730,
+   "sha256": "b60dfe971038c368b7c6208dda28a5f82fa87715915becaf1a46041755e8c665"
+  },
+  {
+   "id": "ta1963.txt",
+   "url": "https://archive.org/download/nyctaannualreport1963/NYCTA-annual-report-1962-1963_djvu.txt",
+   "utc": "2026-12-27T13:32:25.762567+00:00",
+   "status": 200,
+   "bytes": 125381,
+   "sha256": "b4493011af899b5078b93e26e4faf409ddb65bcecdc9f5b159c50551748f23cc"
+  },
+  {
+   "id": "ta1964",
+   "url": "https://archive.org/metadata/nyctaannualreport1964",
+   "utc": "2026-12-27T13:32:22.836369+00:00",
+   "status": 200,
+   "bytes": 5079,
+   "sha256": "84f9614af97eb054eb75d332867a1abc20717670bbaa62404ff5e3bb7f317ea8"
+  },
+  {
+   "id": "ta1964.txt",
+   "url": "https://archive.org/download/nyctaannualreport1964/NYCTA-annual-report-1963-1964_djvu.txt",
+   "utc": "2026-12-27T13:32:23.659356+00:00",
+   "status": 200,
+   "bytes": 50138,
+   "sha256": "c4348fdedb28a8606af0828d35d61830eff6fd92c2a831db2bad72ccaa5499cd"
+  },
+  {
+   "id": "ta1965",
+   "url": "https://archive.org/metadata/nyctaannualreport1965",
+   "utc": "2026-12-27T13:32:22.451764+00:00",
+   "status": 200,
+   "bytes": 4848,
+   "sha256": "e40b21e6678cfcc0bdfe7282b183b4a3c5a190f9a6ee5444fb1f580e68328315"
+  },
+  {
+   "id": "ta1965.txt",
+   "url": "https://archive.org/download/nyctaannualreport1965/NYCTA-annual-report-1964-1965_djvu.txt",
+   "utc": "2026-12-27T13:32:23.248528+00:00",
+   "status": 200,
+   "bytes": 46461,
+   "sha256": "b6d1ca49f9592033b4ee8dac8d444ef25489bb61cd6d0694d9193cc459622b60"
+  },
+  {
+   "id": "ta1966",
+   "url": "https://archive.org/metadata/nyctaannualreport1966",
+   "utc": "2026-12-27T13:32:23.458812+00:00",
+   "status": 200,
+   "bytes": 4914,
+   "sha256": "bd0c4fae0b6293a45681ef4624836d9916f32fd9931431666babc84213a0af84"
+  },
+  {
+   "id": "ta1966.txt",
+   "url": "https://archive.org/download/nyctaannualreport1966/NYCTA-annual-report-1965-1966_djvu.txt",
+   "utc": "2026-12-27T13:32:25.060367+00:00",
+   "status": 200,
+   "bytes": 52523,
+   "sha256": "08bdf78bb9077cdf8a140dc3a806918557f80a6f45c24a9b5d772ea54a53f02f"
+  },
+  {
+   "id": "ta1967",
+   "url": "https://archive.org/metadata/nyctaannualreport1967",
+   "utc": "2026-12-27T13:32:24.543130+00:00",
+   "status": 200,
+   "bytes": 5080,
+   "sha256": "2a6c5868dc55ce3a30a7feb7a97d0eb1be818ad2701fbd8c3981f3b120f529ae"
+  },
+  {
+   "id": "ta1967.txt",
+   "url": "https://archive.org/download/nyctaannualreport1967/NYCTA-annual-report-1966-1967_djvu.txt",
+   "utc": "2026-12-27T13:32:27.849568+00:00",
+   "status": 200,
+   "bytes": 45638,
+   "sha256": "636ed9bede9a1a0f9a656e922e5da1f47d9c4e2dca31f6a353a64f9f02dea930"
+  },
+  {
+   "id": "ta1968",
+   "url": "https://archive.org/metadata/nyctaannualreport1968",
+   "utc": "2026-12-27T13:32:26.001344+00:00",
+   "status": 200,
+   "bytes": 4918,
+   "sha256": "c5b843d6e5875f6419c217d62db6d3cd57a26614474b00abe5fde99b548a4db4"
+  },
+  {
+   "id": "ta1968.txt",
+   "url": "https://archive.org/download/nyctaannualreport1968/NYCTA-annual-report-1967-1968_djvu.txt",
+   "utc": "2026-12-27T13:32:26.666976+00:00",
+   "status": 200,
+   "bytes": 17531,
+   "sha256": "03f67e01f267d4876df5e7b912d6e49ad2e5f232ab6d5647933dab990a2c22e3"
+  },
+  {
+   "id": "tower",
+   "url": "https://archive.org/metadata/illustrationsofc00towe",
+   "utc": "2026-12-27T13:31:48.317513+00:00",
+   "status": 200,
+   "bytes": 43922,
+   "sha256": "1c64395a2a2443ba3d390d5b4d17a6b1011516000423772acb00d951a2286ccd"
+  },
+  {
+   "id": "tower.n",
+   "url": "https://archive.org/download/illustrationsofc00towe/illustrationsofc00towe_page_numbers.json",
+   "utc": "2026-12-27T13:31:52.827559+00:00",
+   "status": 200,
+   "bytes": 34369,
+   "sha256": "532bbec4fdb351a071002c128e99e7803b7697560eeef096c107b320319ac82b"
+  },
+  {
+   "id": "tower.txt",
+   "url": "https://archive.org/download/illustrationsofc00towe/illustrationsofc00towe_djvu.txt",
+   "utc": "2026-12-27T13:31:50.313547+00:00",
+   "status": 200,
+   "bytes": 307024,
+   "sha256": "252841c1d6048c9f5ff4c6b50019d83d08cf8cf28484354f75c8859b2801b062"
+  },
+  {
+   "id": "war",
+   "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22union+square%22+OR+%22Stuyvesant+Square%22%29+AND+year%3A%5B1946+TO+1969%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T13:30:02.142106+00:00",
+   "status": 200,
+   "bytes": 671,
+   "sha256": "a05e6e9555480c3095016fc7e25b2b1ebd1874999c6710c1e670bbea69393cef"
+  },
+  {
+   "id": "wash",
+   "url": "https://archive.org/advancedsearch.php?q=%28title%3A%28%22equestrian%22+AND+%22Washington%22%29+OR+subject%3A%28%22Union+Square%22+AND+%22New+York%22%29+OR+title%3A%28%22Union+Square%22+AND+%22New+York%22%29+OR+title%3A%28%22Manhattan%22+AND+%22hotels%22%29+OR+title%3A%28%22New+York%22+AND+%22Hotel%22%29%29+AND+year%3A%5B1840+TO+1864%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T13:31:18.224686+00:00",
+   "status": 200,
+   "bytes": 13199,
+   "sha256": "4a5f8ce95b167b13a934445dab9163775fca3e6c939824debdd88b44ef72fe48"
+  },
+  {
+   "id": "cen.s0.jpg",
+   "url": "https://archive.org/download/unionsquarecente00unse/page/n0_w1200.jpg",
+   "utc": "2026-12-27T13:33:41.410374+00:00",
+   "status": 200,
+   "bytes": 442396,
+   "sha256": "c8e9e8015fbd9960abd4d66f03160df6b86f6b34a8ba11036d2388d69ebb2e19",
+   "size": [
+    1396,
+    1985
+   ],
+   "private_preview_sha256": "5e7b82d5e08615fd3b9c2b512c46c0a11c41d2b8794b7f13b57bd9f5128a4c99"
+  },
+  {
+   "id": "cen.s10.jpg",
+   "url": "https://archive.org/download/unionsquarecente00unse/page/n10_w1200.jpg",
+   "utc": "2026-12-27T13:33:41.290253+00:00",
+   "status": 200,
+   "bytes": 191147,
+   "sha256": "99bfe33d2504273190109f7e1c3d68b3be65ed51cadc3dc2539515fc4db41843",
+   "size": [
+    1276,
+    1906
+   ],
+   "private_preview_sha256": "9d819a3ed5230a94be4180613964e2e371acee36af5adbb907009ad3e7726cf6"
+  },
+  {
+   "id": "dw1932-05-02.s0.jpg",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1932-05-02_9_104/page/n0_w1200.jpg",
+   "utc": "2026-12-27T13:33:40.734621+00:00",
+   "status": 200,
+   "bytes": 637575,
+   "sha256": "c6b62c9bca560308e01006d20e10880c5cc54fbf38d20acd18028c5c885e04b1",
+   "size": [
+    1417,
+    1649
+   ],
+   "private_preview_sha256": "fbcf0f7e5ef95c66a30879959bed8403b22a3f8fe2df8c37df7b66cc0c603ed8"
+  },
+  {
+   "id": "dw1933-05-02.s0.jpg",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1933-05-02_10_105/page/n0_w1200.jpg",
+   "utc": "2026-12-27T13:33:39.764744+00:00",
+   "status": 200,
+   "bytes": 633306,
+   "sha256": "ab0b018ad6828b68c23eb9aa3e0f9ed14426a42ad9c6d79c154f69250fabf342",
+   "size": [
+    1379,
+    1677
+   ],
+   "private_preview_sha256": "42fcd40ecc757f878131a6fe91bd952df224767e0afc99b14dece7f0902c009f"
+  },
+  {
+   "id": "dw1934-05-02.s0.jpg",
+   "url": "https://archive.org/download/per_daily-worker_daily-worker_1934-05-02_11_105/page/n0_w1200.jpg",
+   "utc": "2026-12-27T13:33:39.150249+00:00",
+   "status": 200,
+   "bytes": 648242,
+   "sha256": "a9eb14e980da72ee153c39e46006c5e3ee4d75f228aa40569f5b5028504fc398",
+   "size": [
+    1397,
+    1708
+   ],
+   "private_preview_sha256": "df9b7b56e1e9f974bc930ef2238c947486cc7c26732c4c7c2629ae458582b1a4"
+  },
+  {
+   "id": "king.118.jpg",
+   "url": "https://archive.org/download/memoirofconstruc00kingrich/page/n118.jpg",
+   "utc": "2026-12-27T13:33:23.529632+00:00",
+   "status": 200,
+   "bytes": 1698043,
+   "sha256": "b1068a85db939e9d7ecccfa5510215a85526e273bc02ba6a871997a255da61e6",
+   "size": [
+    2912,
+    4166
+   ],
+   "private_preview_sha256": "9410c5ab22fd977f7a76362fcf7ef2e5289abe5cac85161b9f712468b2bdcdba"
+  },
+  {
+   "id": "king.281.jpg",
+   "url": "https://archive.org/download/memoirofconstruc00kingrich/page/n281.jpg",
+   "utc": "2026-12-27T13:33:22.009290+00:00",
+   "status": 200,
+   "bytes": 1483055,
+   "sha256": "af732fa89860d3caa96c81ba8718658185833b1b579b7106d4596deb31bf20ff",
+   "size": [
+    2898,
+    4186
+   ],
+   "private_preview_sha256": "9d993fd66563114e42957a1f5deee7138d3b7e2e516e8b4ea6fe0cbb1c124fcc"
+  },
+  {
+   "id": "ta1961.14.jpg",
+   "url": "https://archive.org/download/nyctaannualreport1961/page/n14.jpg",
+   "utc": "2026-12-27T13:33:25.863390+00:00",
+   "status": 200,
+   "bytes": 1559712,
+   "sha256": "c521a18c41097f93796c53f04a66cddeab49b641977dbf8b7f65b03b7a54a06a",
+   "size": [
+    3091,
+    4000
+   ],
+   "private_preview_sha256": "486936bfef368ac70fee4b6b8c2b9937fcb4f35703625f66165f9c301da2d695"
+  },
+  {
+   "id": "ta1966.16.jpg",
+   "url": "https://archive.org/download/nyctaannualreport1966/page/n16.jpg",
+   "utc": "2026-12-27T13:33:24.497928+00:00",
+   "status": 200,
+   "bytes": 2032009,
+   "sha256": "1c288ed64f67f301ecfd8323cb980d7d1e0c700e8d1ff1f803e44d719ca14f3d",
+   "size": [
+    3091,
+    4000
+   ],
+   "private_preview_sha256": "78f5bf2924f56d21c640cdb825ee6d506aca0107fb5ada9214a05a29e79bcee6"
+  },
+  {
+   "key": "NPS",
+   "access": "text",
+   "utc": "2026-12-27T00:28:34+00:00",
+   "url": "https://npgallery.nps.gov/GetAsset/302e65da-7340-4c19-afbc-8209c2d12b19",
+   "export_allowed_public_tiles": false,
+   "http": 200,
+   "sha256": "7bb0a34735159bad5839d88dfdb7b95661b5e4e6be520ebbe445aef29e26ba4e",
+   "size_bytes": 538407,
+   "format": "pdf-text",
+   "cache_sha256": "54c2407a8c60945355930d243cb0be70fcd9ce1d1cd629f84d52b933630fd85d"
+  },
+  {
+   "key": "PDCM",
+   "access": "civic_facts",
+   "public_export": false,
+   "url": "https://data.cityofnewyork.us/resource/2pg3-gcaa.json?%24select=title%2Cdate_created%2Cdate_dedicated%2Cacquisition%2Cpdc_records%2Caddress%2Clocation_name%2Clongitude%2Clatitude%2Cmanaging_city_agency&%24where=upper%28location_name%29+like+%27%25UNION+SQUARE%25%27+OR+upper%28address%29+like+%27%25UNION+SQUARE%25%27&%24limit=1500",
+   "utc": "2026-12-27T01:06:17.968281+00:00",
+   "http": 200,
+   "mime": "application/json;charset=utf-8",
+   "bytes": 2547,
+   "sha256": "f9ef3bc1c632126eb206cd00052f2403d523e324de6eeed325a8421ba3241ace",
+   "cache_sha256": "f9ef3bc1c632126eb206cd00052f2403d523e324de6eeed325a8421ba3241ace"
+  },
+  {
+   "key": "ART",
+   "access": "public data",
+   "public_export": false,
+   "url": "https://data.cityofnewyork.us/resource/6rrm-vxj9.json?%24where=parknumber%3D%27M089%27&%24select=name%2Cnumber%2Cname2%2Cname3%2Cdedicated%2Cdescrip%2Cinscribed%2Cdimen%2Csponsor%2Cinstallation%2Crededication%2Ccast%2Ccontractor%2Csystem&%24limit=1000",
+   "utc": "2026-12-27T01:39:19.055668+00:00",
+   "http": 200,
+   "mime": "application/json;charset=utf-8",
+   "bytes": 4644,
+   "sha256": "fd8f5b2600b8c06254a00327af1154c42d7f1a61b6a931744d3778c2c770f578",
+   "cache_sha256": "fd8f5b2600b8c06254a00327af1154c42d7f1a61b6a931744d3778c2c770f578"
+  },
+  {
+   "id": "shep.75.jpg",
+   "url": "https://archive.org/download/sheppsnewyorkcit00shep_0/page/n75.jpg",
+   "utc": "2026-12-27T13:05:21.999890+00:00",
+   "status": 200,
+   "bytes": 596317,
+   "sha256": "262a7373b9527c241448dbbb5ea132af53ba2095eae46d508270cb2d776da50f",
+   "cache_sha256": "262a7373b9527c241448dbbb5ea132af53ba2095eae46d508270cb2d776da50f"
+  },
+  {
+   "id": "shep.352.jpg",
+   "url": "https://archive.org/download/sheppsnewyorkcit00shep_0/page/n352.jpg",
+   "utc": "2026-12-27T13:05:23.154811+00:00",
+   "status": 200,
+   "bytes": 489634,
+   "sha256": "0ab7ddc384d14b8257a31974a69ade273eb6ff9130e2a0e3ec98431a41213acc",
+   "cache_sha256": "0ab7ddc384d14b8257a31974a69ade273eb6ff9130e2a0e3ec98431a41213acc"
+  },
+  {
+   "capture": "areas-c/union_square-1924-1924.jpg",
+   "sha256": "7298e9a111733ba307bf78602af8a57ca6b1c7070ece6184ffc73f7e91d8d118"
+  },
+  {
+   "capture": "areas-c/union_square-1924-2026.jpg",
+   "sha256": "d9ec0f02c1fb9e27b51168505fc21ce05e017795af378f4f4b9bcd0849e2d10e"
+  },
+  {
+   "capture": "areas-c/union_square-1951-2026.jpg",
+   "sha256": "5b32b5b7c239d6ffab8e413e318c53f2344e6984ac219c8e4955f38b9dced488"
+  },
+  {
+   "capture": "areas-c/union_square-1996-2026.jpg",
+   "sha256": "f1bb5dca13175863e117792c1be5bd19eb95f688dacf2bc34737e85a9498d1f8"
+  },
+  {
+   "capture": "areas-c/union_square-2024-2026.jpg",
+   "sha256": "c8794a9e92a70e0d51fd61933a2ad01dbb1d4eb5fb506071e564e78870694710"
+  },
+  {
+   "capture": "standalone/1280-union_square-enlarge.jpg",
+   "sha256": "b766dcbe2f3f5e021bfbffbd97324cf9c43e31cb5b77b16c6000c87090a4a44c"
+  },
+  {
+   "capture": "standalone/1280-union_square-fit.jpg",
+   "sha256": "52c40eb046870a9f60a37d4a32e9cefc2c88e9e54525d594bdbcb6b06ba967aa"
+  },
+  {
+   "capture": "standalone/1280-union_square.jpg",
+   "sha256": "c00fdeb09e918de06809e562f9b624c636cb9c58fdbced59b28ebf0298da89f6"
+  },
+  {
+   "capture": "standalone/320-union_square-enlarge.jpg",
+   "sha256": "fe50ad7c216661331efe26a6ece662356e168b57a9f3aeedfa02f2fa655090e5"
+  },
+  {
+   "capture": "standalone/320-union_square-fit.jpg",
+   "sha256": "033602c7c17a701660d7f8b2b51d5cd6ffa4643544ecc8e023a29da555b9b33c"
+  },
+  {
+   "capture": "standalone/320-union_square.jpg",
+   "sha256": "9c6b0456fa2d03453eb32a8d8c911931281044c409123c93899bf9eed2f11bac"
+  }
+ ],
+ "ocr_line_leads": {
+  "dw1930-03-06.txt": [],
+  "dw1930-03-07.txt": [],
+  "dw1930-03-08.txt": [],
+  "dw1930-04-30.txt": [],
+  "dw1930-05-01.txt": [
+   789,
+   1555,
+   7120
+  ],
+  "dw1930-05-02.txt": [
+   2364
+  ],
+  "dw1931-03-06.txt": [],
+  "dw1931-03-07.txt": [],
+  "dw1931-04-30.txt": [
+   256,
+   302
+  ],
+  "dw1931-05-01.txt": [],
+  "dw1931-05-02.txt": [],
+  "dw1932-02-23.txt": [
+   2099
+  ],
+  "dw1932-03-07.txt": [],
+  "dw1932-03-08.txt": [],
+  "dw1932-04-23.txt": [],
+  "dw1932-04-30.txt": [
+   712
+  ],
+  "dw1932-05-02.txt": [
+   3538,
+   3547,
+   3564,
+   3572,
+   3574,
+   3615
+  ],
+  "dw1933-02-23.txt": [],
+  "dw1933-03-06.txt": [],
+  "dw1933-03-07.txt": [],
+  "dw1933-03-08.txt": [
+   4407,
+   4677,
+   4678,
+   4680,
+   4847,
+   4857
+  ],
+  "dw1933-05-01.txt": [],
+  "dw1933-05-02.txt": [],
+  "dw1934-02-23.txt": [],
+  "dw1934-03-06.txt": [
+   4322,
+   4325
+  ],
+  "dw1934-03-07.txt": [
+   242
+  ],
+  "dw1934-03-08.txt": [],
+  "dw1934-04-30.txt": [],
+  "dw1934-05-02.txt": [],
+  "dw1935-02-13.txt": [],
+  "dw1935-02-23.txt": [],
+  "dwdaily-worker.txt": [
+   7586,
+   8751
+  ]
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "trigger":"In build A, late Brooklyn full-screen correlations lose the year challenge. All scores stay in a.csv. The image includes large static structures, ground effects and simulated winter weather.",
+ "prediction":"An otherwise identical capture with aerials off will isolate pixels sensitive to the terrain draw. Those pixels will show the requested year and improve relative to the controls in both failed scenes.",
+ "cohort":"Brooklyn 1924, 1941, 1961, 2026, 2026 with 1996 primary. Additional summer day 175 with 2024 and 1996 as seasonal controls.",
+ "rules":"Capture A-Off-A with same date, camera, primary, 96% opacity and fixed features. Use WebGL model, view and projection data for the first image only. Keep pixels whose absolute luminance change exceeds 12 with terrain off and whose repeated luminance differs by <=5. Require at least 25% retention. Test against all original displacement, flip and year controls with no fit. Record even inconclusive rows. Never replace the original failure or move any geometry.",
+ "accepted":false
+}

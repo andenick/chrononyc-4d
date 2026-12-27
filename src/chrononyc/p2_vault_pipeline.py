@@ -17,7 +17,7 @@ from xml.etree import ElementTree as ET
 
 import numpy as np
 from PIL import Image
-from pyproj import Transformer
+from pyproj import Transformer, datadir
 
 from chrononyc.dual_slice_pipeline import PILOT_ZONES, xyz_tile_bounds_wgs84
 from chrononyc.iiif_nypl_allmaps_ingestor import ENABLE_ADR019_DORIS_EXTRACTOR
@@ -38,14 +38,14 @@ PILOT_LIDAR_COGS: dict[str, dict[str, Any]] = {
     "charlotte_st": {
         "cog_id": "be_NYC_030",
         "dataset_id": "7sc8-jtbz",
-        "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/NYC_topobathy_DEM_2017_8483/be_NYC_030.tif",
+        "url": "https://noaa-nos-coastal-lidar-pds.s3.us-east-1.amazonaws.com/dem/NYC_topobathy_BE_DEM_2017_9307/be_NYC_030.tif",
         "borough": "BX",
         "blocks": list(PILOT_ZONES["charlotte_st"].blocks) + ["2939"],
     },
     "eastern_pkwy": {
         "cog_id": "be_NYC_020",
         "dataset_id": "7sc8-jtbz",
-        "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/dem/NYC_topobathy_DEM_2017_8483/be_NYC_020.tif",
+        "url": "https://noaa-nos-coastal-lidar-pds.s3.us-east-1.amazonaws.com/dem/NYC_topobathy_BE_DEM_2017_9307/be_NYC_020.tif",
         "borough": "BK",
         "blocks": list(PILOT_ZONES["eastern_pkwy"].blocks),
     },
@@ -197,7 +197,7 @@ def validate_vault_topology(
         "drive_violations": drive_violations,
         "doris_quarantine": quarantine,
         "errors": errors,
-        "passed": len(errors) == 0,
+        "passed": not errors and not missing_subdirs,
     }
 
 
@@ -205,18 +205,17 @@ def _local_tag(tag: str) -> str:
     return tag.rsplit("}", 1)[-1] if "}" in tag else tag
 
 
-def _find_geoid18_grid() -> Path | None:
-    candidates = [
-        Path.home() / ".local" / "share" / "proj" / "us_noaa_g2018u0.tif",
-        Path("/usr/share/proj/us_noaa_g2018u0.tif"),
-    ]
-    proj_data = os.environ.get("PROJ_DATA") or os.environ.get("PROJ_LIB")
-    if proj_data:
-        candidates.insert(0, Path(proj_data) / "us_noaa_g2018u0.tif")
-    for c in candidates:
-        if c.is_file() and c.stat().st_size > 1_000_000:
-            return c
-    return None
+def verify_geoid18_available(search_dirs: list[Path] | None = None) -> Path:
+    """Search active pyproj data paths as well as system and user grid locations."""
+    if search_dirs is None:
+        paths = [os.getenv("PROJ_DATA", ""), os.getenv("PROJ_LIB", ""), datadir.get_data_dir(),
+                 datadir.get_user_data_dir(), "/usr/share/proj"]
+        search_dirs = [Path(d) for path in paths for d in path.split(os.pathsep) if d]
+    for directory in search_dirs:
+        grid = Path(directory) / "us_noaa_g2018u0.tif"
+        if grid.is_file() and grid.stat().st_size > 1_000_000:
+            return grid
+    raise FileNotFoundError("Missing NOAA GEOID18 grid us_noaa_g2018u0.tif for EPSG:2263+6360")
 
 
 def _extract_building_features_from_xml(
@@ -342,14 +341,9 @@ def clip_citygml_to_pilot_bbox(
     if not src_path.is_file():
         raise FileNotFoundError(f"CityGML input not found: {src_path}")
 
-    geoid = _find_geoid18_grid()
-    if geoid is None:
-        raise FileNotFoundError(
-            "NOAA GEOID18 grid (us_noaa_g2018u0.tif) not found; required for EPSG:2263+6360 -> EPSG:4978."
-        )
-
+    geoid = verify_geoid18_available()
     bounds = get_pilot_bbox_wgs84(pilot_slug)
-    t_2263_4979 = Transformer.from_crs("EPSG:2263+6360", "EPSG:4979", always_xy=True)
+    t_2263_4979 = Transformer.from_crs("EPSG:2263+6360", "EPSG:4979", always_xy=True, allow_ballpark=False)
     t_4979_4978 = Transformer.from_crs("EPSG:4979", "EPSG:4978", always_xy=True)
 
     features: list[dict[str, Any]] = []
@@ -405,14 +399,17 @@ def build_lidar_clip_plan(pilot_slug: str, vault_root: Path) -> dict[str, Any]:
     bounds = get_pilot_bbox_wgs84(pilot_slug)
     info = PILOT_LIDAR_COGS[pilot_slug]
     t_4326_2263 = Transformer.from_crs("EPSG:4326", "EPSG:2263", always_xy=True)
-    x_min, y_min = t_4326_2263.transform(bounds["west"], bounds["south"])
-    x_max, y_max = t_4326_2263.transform(bounds["east"], bounds["north"])
+    x_min, y_min, x_max, y_max = t_4326_2263.transform_bounds(
+        bounds["west"], bounds["south"], bounds["east"], bounds["north"], errcheck=True
+    )
     target_dir = Path(vault_root) / "lidar_2017" / pilot_slug
     out_tif = target_dir / f"{info['cog_id']}_clipped.tif"
     return {
         "pilot_slug": pilot_slug,
         "dataset_id": info["dataset_id"],
         "target_cog_id": info["cog_id"],
+        "product": "NOAA 9307 bare-earth DEM (raster)",
+        "raw_laz_staged": False,
         "full_city_download_avoided_gb": 180,
         "bounds_wgs84": bounds,
         "bounds_epsg2263_ftus": {

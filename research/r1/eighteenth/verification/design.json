@@ -1,0 +1,11 @@
+{
+ "accepted":false,"public":false,
+ "objective":"Independent 2013–14 NOAA 4920 benchmark. No use of the new 2017 fit in choosing parameters. R1Q analyses have already seen both surveys, so this is a holdout from R1R parameter selection only. All stations below retained.",
+ "stations":["bxFront","bxCorner","bkFront","bkWing","bankfront","bankcorner","north31","south31"],
+ "inputs":"Visually inspect R1Q plan reference and archived municipal layers where available. Use only the earlier survey for reference grades. Class 2, withheld excluded, finite returns. Keep native NAVD88 metres, XY as in packet, no cross-flight translation fit. Identify datum and support gaps.",
+ "eye":"Use median within 1.5 m to match planned 2017 protocol. Require >=6 returns, >=3 of 4 angular quadrants and p90-p10 <=0.30 m. Secondary concentric radii 0.75 and 3 m only for support. Test nearest four one-metre cardinal displacements. Report all count, spread and disagreement even if unsuitable. Never fill missing samples.",
+ "axis":"Project from eye toward horizontal aim, perpendicular positive to camera left. Full grade along sightline ends 2 m before aim. Distinct 2 m station intervals, 1 m either side, require >=4 non-withheld ground returns and interdecile span <=0.30 m. Cross-sections include 2 m adjacent offsets either side. Compare same coordinates in both years where feasible. Record plan labels as modern hints. Separate full nominal axis and supported subset.",
+ "datum":"NAVD88 absolute observer grade and relative to median of supported central 2 m windows over last 8 m before endpoint where >=2 windows, never infer door sill or structure datum. Compare along-axis profiles to the first supported observer median. Do not use withheld or synthetic ground.",
+ "flags":"Survey difference >0.20 m on eye or matched segment, >0.30 m on terminal or relative rise, or >0.20 m spread under 1 m cardinal shifts flags sensitivity. Unsupported metrics cannot pass. Report supported and unsupported separately. Retain actual projection and source uncertainty. No view, historical grade or access acceptance.",
+ "falsification":"Synthetic slopes ascending and descending, perpendicular sign, datum shift, no ground, sparse or mixed high/low support, points exactly on boundaries. Wrong date or source must fail. New stations get same frozen method."
+}

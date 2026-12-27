@@ -1,0 +1,534 @@
+{
+  "accepted": false,
+  "design": "96eb9dd8b53970fc0c36adb4761d46be427c7c6eee254a3c5e3bdd9eb6b3d7b9",
+  "sources": "1f8ad16039b69894e5b68d001e982b4399a8655d59f6b4ec7ac9700428cf7b5f",
+  "scene": "023f32154577624e40954d51e8458c3dc6a9ec6d061e51de895a3481c62e76a8",
+  "poses": "41598a4a1d6b44280e756a14eb2e498b5c068eb3369b84042793799c8b49fb3f",
+  "checks": {
+    "north31": {
+      "eye_xy": [
+        13.25568,
+        -16.35766
+      ],
+      "target_xy": [
+        17.8539,
+        3.10045
+      ],
+      "eye_m": [
+        19.225,
+        -6.2
+      ],
+      "target_m": [
+        13.112,
+        12.76
+      ]
+    },
+    "south31": {
+      "eye_xy": [
+        10.4483,
+        0.47283
+      ],
+      "target_xy": [
+        5.4375,
+        -17.84865
+      ],
+      "eye_m": [
+        8.128,
+        6.623
+      ],
+      "target_m": [
+        13.301,
+        -11.588
+      ]
+    }
+  },
+  "ed_boundaries": {
+    "31-71": "Manhattan borough - That part of Assembly District 1 (Tract 50 - part) Bounded by E. 17th; 3rd Ave.; E. 16th, Irving Pl., E. 15th; Union Square E.; This Enumeration District consists of the following blocks: 10, 11, 12",
+    "31-72": "Manhattan borough - That part of Assembly District 1 (Tract 50- part) Bounded by E. 15th, Irving Pl., E. 16th; 3rd Ave.; E. 14th; Union Square E.; This Enumeration District consists of the following blocks: 13, 14, 15, 16",
+    "41-63": "Queens borough - That part of Assembly District 1 (Tract 63 - part) Bounded by 30th Ave.; 32nd; 31st Ave.; 31st.; This Enumeration District consists of the following block: 7",
+    "41-64": "Queens borough - That part of Assembly District 1 (Tract 63 - part) Bounded by 30th Ave.; 33rd; 31st Ave.; 32nd.; This Enumeration District consists of the following block: 6",
+    "41-65": "Queens borough - That part of Assembly District 1 (Tract 63 - part) Bounded by 30th Ave.; 34th to and including dwelling at house number 3070; 33rd from and excluding dwelling at house number 3019.; This Enumeration District consists of the following block: 5 - part",
+    "41-66": "Queens borough - That part of Assembly District 1 (Tract 63 - part) Bounded by 34th from and excluding dwelling at house number 3070; 31st Ave.; 33rd to and including dwelling at house number 3019.; This Enumeration District consists of the following block: 5 - part",
+    "41-67": "Queens borough - That part of Assembly District 1 (Tract 63 - part) Bounded by 35th from and excluding dwelling at house number 3026; 31st Ave.; 34th to and including dwelling at house number 3071.; This Enumeration District consists of the following block: 4 - part",
+    "41-68": "Queens borough - That part of Assembly District 1 (Tract 63 - part) Bounded by 30th Ave.; 35th to and including dwelling at house number 3026; 34th from and excluding dwelling at house number 3071.; This Enumeration District consists of the following block: 4 - part",
+    "41-101": "Queens borough - That part of Assembly District 1 (Tract 61 - part) Bounded by 35th from and including dwelling at house number 3138; Broadway 34th to and including dwelling at house number 3161.; This Enumeration District consists of the following block: 4 - part",
+    "41-102": "Queens borough - That part of Assembly District 1 (Tract 61 - part) Bounded by 31st Ave.; 35th to and excluding dwelling at house number 3138; 34th from and excluding dwelling at house number 3161.; This Enumeration District consists of the following block: 4 - part",
+    "41-103": "Queens borough - That part of Assembly District 1 (Tract 61 - part) Bounded by 31st Ave.; 34th to and excluding dwelling at house number 3152; 33rd from and including dwelling at house number 3147.; This Enumeration District consists of the following block: 5 - part",
+    "41-104": "Queens borough - That part of Assembly District 1 (Tract 61 - part) Bounded by 34th from and including dwelling at house number 3152; Broadway; 33rd to and excluding dwelling at house number 3147.; This Enumeration District consists of the following block: 5 - part",
+    "41-105": "Queens borough - That part of Assembly District 1 (Tract 61 - part) Bounded by 31st Ave.; 33rd; Broadway; 32nd.; This Enumeration District consists of the following block: 6",
+    "41-106": "Queens borough - That part of Assembly District 1 (Tract 61 - part) Bounded by 31st Ave.; 32nd; Broadway; 30th.; This Enumeration District consists of the following blocks: 7, 8"
+  },
+  "crossings_32_to_35": {
+    "approx_px": [
+      [
+        2838,
+        3432
+      ],
+      [
+        2927,
+        3453
+      ],
+      [
+        3005,
+        3472
+      ],
+      [
+        3076,
+        3490
+      ]
+    ],
+    "scale_m_per_px": 0.9832258064516128,
+    "lonlat": [
+      [
+        -73.92266322293588,
+        40.763966309401304
+      ],
+      [
+        -73.92188016164027,
+        40.76357438580613
+      ],
+      [
+        -73.92108063899272,
+        40.76319941109121
+      ],
+      [
+        -73.92028343686519,
+        40.76282270343757
+      ]
+    ],
+    "local_m": [
+      [
+        -66.508,
+        41.78
+      ],
+      [
+        0.119,
+        -0.915
+      ],
+      [
+        68.113,
+        -41.71
+      ],
+      [
+        135.915,
+        -82.7
+      ]
+    ],
+    "map_spacing_m": [
+      89.9,
+      78.9,
+      72.0
+    ],
+    "dcp_spacing_m": [
+      79.1,
+      79.3,
+      79.2
+    ],
+    "delta_m": [
+      10.8,
+      -0.4,
+      -7.2
+    ]
+  },
+  "runs": {
+    "a": {
+      "app": "ec0483b102fb0e8515aac67a831069f79bf2bd2a3cb2f7c9946641bda4a0b8eb",
+      "views": {
+        "survey/bankfront": {
+          "sidecar": "73fe2e87f8a61bf76efc05cac6e282d9bff70be8e3d23f836c710a8c9cb20c84",
+          "focus_sha": "79c8c55669f6be8d93a5faab3adcd8f2a3076ed283ea7003187186ef91077c53",
+          "focus_px": 150430,
+          "squares": 128,
+          "visible_ids": 20,
+          "terrain_px": 4377,
+          "grid": "d20bc3b0a1a5ec1999456ab4a2fb95ce35590b83b8d6692dced60bdb1d4f6b7f",
+          "central_gap_px": 9,
+          "internal_gaps_px": 1,
+          "r1r_hash": "fb1f1b9c931975062c45038c48f3b4a44c9930102ef0b4d9b3539597cb8daad4",
+          "r1r_lost": 0,
+          "r1r_gained": 0,
+          "replaced_by": [],
+          "replaced_box": null
+        },
+        "survey-study/bankfront": {
+          "sidecar": "a52c70040d1a5757ac6455078178f9e9ba4290d04662722642435ee08d28e4a1",
+          "focus_sha": "a4cb4e27bd60b241a9c21a27717de57cea011af2715a4eb81de7894408bdf53e",
+          "focus_px": 151429,
+          "squares": 128,
+          "visible_ids": 20,
+          "terrain_px": 4377,
+          "grid": "d20bc3b0a1a5ec1999456ab4a2fb95ce35590b83b8d6692dced60bdb1d4f6b7f",
+          "central_gap_px": 9,
+          "internal_gaps_px": 1,
+          "r1r_hash": "e158f23c15ffe4f88774b73c11597f48eaf574c5f2e99c020e045bcc0cdcfef2",
+          "r1r_lost": 0,
+          "r1r_gained": 0,
+          "replaced_by": [],
+          "replaced_box": null
+        },
+        "survey/bankcorner": {
+          "sidecar": "b159194c107728001162b93e983f69796023bc391dbc27276d49488a2e642320",
+          "focus_sha": "e360970a8330fc74c47e0c2b96492ced985de8f2994e14adbd59ff43d7bee8be",
+          "focus_px": 124246,
+          "squares": 128,
+          "visible_ids": 82,
+          "terrain_px": 38349,
+          "grid": "2e3f7a60cc02cc3867b31bb0308f307898eabd19eaac46d448ff9ee0f1d580b0",
+          "central_gap_px": 4,
+          "internal_gaps_px": 0,
+          "r1r_hash": "e1630a2249bb1252f31020908f5908085a69a9f15d94520366205d97811a8807",
+          "r1r_lost": 0,
+          "r1r_gained": 0,
+          "replaced_by": [],
+          "replaced_box": null
+        },
+        "survey-study/bankcorner": {
+          "sidecar": "069dbf7215e1b1c8a1dae53c7841af5fb011f9828d6df0be77bdb8d421e5850b",
+          "focus_sha": "98cef04767aae4a8dcab6d81af6a7d54458b3b6f8b29eb1ce652d115601629a6",
+          "focus_px": 124217,
+          "squares": 128,
+          "visible_ids": 82,
+          "terrain_px": 38349,
+          "grid": "2e3f7a60cc02cc3867b31bb0308f307898eabd19eaac46d448ff9ee0f1d580b0",
+          "central_gap_px": 4,
+          "internal_gaps_px": 0,
+          "r1r_hash": "f7370e01b97cbcec5e601124d61a78cc68d650a05800a900ef65cd3ecabf2b6d",
+          "r1r_lost": 0,
+          "r1r_gained": 0,
+          "replaced_by": [],
+          "replaced_box": null
+        },
+        "survey/north31": {
+          "sidecar": "9e420772884d4c5c99e770652558e75b474a3c70ae0343adf5729c0b14a4f72c",
+          "focus_sha": "90f269bbc47bf21fb2918ac7838eb57b6355ac488d79d8bcaa050b57285e2040",
+          "focus_px": 54209,
+          "squares": 51,
+          "visible_ids": 21,
+          "terrain_px": 40563,
+          "grid": "84501459d9e406cd498f7e44d5bd25640978b5746af69bbd657c50addb5b2daa",
+          "central_gap_px": 26,
+          "internal_gaps_px": 0,
+          "r1r_hash": "f33288971dd05644cc78f810e38302de98fc7cbc6106ef475679d8c9e4ee794a",
+          "r1r_lost": 0,
+          "r1r_gained": 0,
+          "replaced_by": [],
+          "replaced_box": null
+        },
+        "survey-study/north31": {
+          "sidecar": "73cfbfbe299c76f40f856837941899c413b30a82a502cb74fe2420280a1cf98e",
+          "focus_sha": "bffadc74aa189348dc80e6c7af1971375d193696b6b126e5da8e97763e1ffeda",
+          "focus_px": 67062,
+          "squares": 51,
+          "visible_ids": 21,
+          "terrain_px": 40563,
+          "grid": "84501459d9e406cd498f7e44d5bd25640978b5746af69bbd657c50addb5b2daa",
+          "central_gap_px": 26,
+          "internal_gaps_px": 0,
+          "r1r_hash": "86ab170a3329e15b2e36bdb6228f52e519301599aad47c52ffa32af5f4a8ceb4",
+          "r1r_lost": 0,
+          "r1r_gained": 0,
+          "replaced_by": [],
+          "replaced_box": null
+        },
+        "survey/south31": {
+          "sidecar": "624f184fefe878cafd0f4c901a3eed5ef55a9678b83a46ef1f9245c1e492841c",
+          "focus_sha": "11a8cd959e489a8b74ded1ff84dc62247ffbacc8ed99a3f55ffdfe4a63cf6ab0",
+          "focus_px": 94007,
+          "squares": 51,
+          "visible_ids": 14,
+          "terrain_px": 16794,
+          "grid": "c77e2945f140fb426460a29453b86151a7c2bd4317882d58b4b29610629b0046",
+          "central_gap_px": 16,
+          "internal_gaps_px": 0,
+          "r1r_hash": "b4197614af1e7db12f0ba08cdcfab749ecf0a7223c1218aee5035421ee334b33",
+          "r1r_lost": 0,
+          "r1r_gained": 0,
+          "replaced_by": [],
+          "replaced_box": null
+        },
+        "survey-study/south31": {
+          "sidecar": "437a6d04b458215f678d8103f0e132cb0853fdaab9cc34358c9ce05ac8e17100",
+          "focus_sha": "40e9498470db5cc92145ae7294ee2cd235d7b80d5a9b68edef0c037d21e9113d",
+          "focus_px": 94008,
+          "squares": 51,
+          "visible_ids": 14,
+          "terrain_px": 16794,
+          "grid": "c77e2945f140fb426460a29453b86151a7c2bd4317882d58b4b29610629b0046",
+          "central_gap_px": 16,
+          "internal_gaps_px": 0,
+          "r1r_hash": "6a84418f7e55ed2c77017ac6ceea2c06f378f360e4bd7c6b04d522cd74568f90",
+          "r1r_lost": 0,
+          "r1r_gained": 0,
+          "replaced_by": [],
+          "replaced_box": null
+        }
+      }
+    },
+    "b": {
+      "app": "53f7d15ab91eb362174bcf3099854b1465c23aa5ed60f89fe8c38ef56f6f59e2",
+      "views": {
+        "survey/bankfront": {
+          "sidecar": "00c685eda9bae0999ff64d30bbd3a57bcb2aa74ed3c97f1e9589a7fe173c2479",
+          "focus_sha": "79c8c55669f6be8d93a5faab3adcd8f2a3076ed283ea7003187186ef91077c53",
+          "focus_px": 150430,
+          "squares": 81,
+          "visible_ids": 12,
+          "terrain_px": 2712,
+          "grid": "1be49687a5d33da6b8640152f9d87165ce3b3e6e9cce3f69074d1cde61acbe90",
+          "central_gap_px": 9,
+          "internal_gaps_px": 1,
+          "r1r_hash": "fb1f1b9c931975062c45038c48f3b4a44c9930102ef0b4d9b3539597cb8daad4",
+          "r1r_lost": 0,
+          "r1r_gained": 0,
+          "replaced_by": [],
+          "replaced_box": null
+        },
+        "survey-study/bankfront": {
+          "sidecar": "6870c2b8e4ec120bfe641146fdff3a24b97eb0e275d21213a77b1dcf6775f238",
+          "focus_sha": "a4cb4e27bd60b241a9c21a27717de57cea011af2715a4eb81de7894408bdf53e",
+          "focus_px": 151429,
+          "squares": 81,
+          "visible_ids": 12,
+          "terrain_px": 2712,
+          "grid": "1be49687a5d33da6b8640152f9d87165ce3b3e6e9cce3f69074d1cde61acbe90",
+          "central_gap_px": 9,
+          "internal_gaps_px": 1,
+          "r1r_hash": "e158f23c15ffe4f88774b73c11597f48eaf574c5f2e99c020e045bcc0cdcfef2",
+          "r1r_lost": 0,
+          "r1r_gained": 0,
+          "replaced_by": [],
+          "replaced_box": null
+        },
+        "survey/bankcorner": {
+          "sidecar": "f957857703aa2c3e021b6354e4fef97859f875983bd88f33464e9f120f9637ec",
+          "focus_sha": "e360970a8330fc74c47e0c2b96492ced985de8f2994e14adbd59ff43d7bee8be",
+          "focus_px": 124246,
+          "squares": 81,
+          "visible_ids": 51,
+          "terrain_px": 22849,
+          "grid": "88b5875075532c79212ff70c644d2852da0fb64dd6c8152ede8c7f8ae5854af2",
+          "central_gap_px": 4,
+          "internal_gaps_px": 0,
+          "r1r_hash": "e1630a2249bb1252f31020908f5908085a69a9f15d94520366205d97811a8807",
+          "r1r_lost": 0,
+          "r1r_gained": 0,
+          "replaced_by": [],
+          "replaced_box": null
+        },
+        "survey-study/bankcorner": {
+          "sidecar": "73f6245206c287d21be11806c3f4c0fb3ff88f79c98fc8e0f94ade9766feaded",
+          "focus_sha": "98cef04767aae4a8dcab6d81af6a7d54458b3b6f8b29eb1ce652d115601629a6",
+          "focus_px": 124217,
+          "squares": 81,
+          "visible_ids": 51,
+          "terrain_px": 22849,
+          "grid": "88b5875075532c79212ff70c644d2852da0fb64dd6c8152ede8c7f8ae5854af2",
+          "central_gap_px": 4,
+          "internal_gaps_px": 0,
+          "r1r_hash": "f7370e01b97cbcec5e601124d61a78cc68d650a05800a900ef65cd3ecabf2b6d",
+          "r1r_lost": 0,
+          "r1r_gained": 0,
+          "replaced_by": [],
+          "replaced_box": null
+        },
+        "survey/north31": {
+          "sidecar": "bf562734a04469ea10ec3ac387c25580935b7f89c2b599e0938859d6fe7e4278",
+          "focus_sha": "90f269bbc47bf21fb2918ac7838eb57b6355ac488d79d8bcaa050b57285e2040",
+          "focus_px": 54209,
+          "squares": 43,
+          "visible_ids": 20,
+          "terrain_px": 38182,
+          "grid": "fdbb120292c24c57ef1f2d5e1d5038e2398743096971ae5e109e8e18c5e3a617",
+          "central_gap_px": 25,
+          "internal_gaps_px": 0,
+          "r1r_hash": "f33288971dd05644cc78f810e38302de98fc7cbc6106ef475679d8c9e4ee794a",
+          "r1r_lost": 0,
+          "r1r_gained": 0,
+          "replaced_by": [],
+          "replaced_box": null
+        },
+        "survey-study/north31": {
+          "sidecar": "6aa7e540ad542fcdac5164234083dc792cacfb4521cd88080e5d78f2df83394a",
+          "focus_sha": "bffadc74aa189348dc80e6c7af1971375d193696b6b126e5da8e97763e1ffeda",
+          "focus_px": 67062,
+          "squares": 43,
+          "visible_ids": 20,
+          "terrain_px": 38182,
+          "grid": "fdbb120292c24c57ef1f2d5e1d5038e2398743096971ae5e109e8e18c5e3a617",
+          "central_gap_px": 25,
+          "internal_gaps_px": 0,
+          "r1r_hash": "86ab170a3329e15b2e36bdb6228f52e519301599aad47c52ffa32af5f4a8ceb4",
+          "r1r_lost": 0,
+          "r1r_gained": 0,
+          "replaced_by": [],
+          "replaced_box": null
+        },
+        "survey/south31": {
+          "sidecar": "d43a254e10391803a57f7e79dd787ddf38f9632d535d3e223d8184dfc00ee5f4",
+          "focus_sha": "11a8cd959e489a8b74ded1ff84dc62247ffbacc8ed99a3f55ffdfe4a63cf6ab0",
+          "focus_px": 94007,
+          "squares": 43,
+          "visible_ids": 13,
+          "terrain_px": 16256,
+          "grid": "b51bf1c0ec2f05e4d849fbad0bc4ee0a0507e623506bd7f07722707f90a346dd",
+          "central_gap_px": 15,
+          "internal_gaps_px": 0,
+          "r1r_hash": "b4197614af1e7db12f0ba08cdcfab749ecf0a7223c1218aee5035421ee334b33",
+          "r1r_lost": 0,
+          "r1r_gained": 0,
+          "replaced_by": [],
+          "replaced_box": null
+        },
+        "survey-study/south31": {
+          "sidecar": "dab827090d2dd7a768c71a15515e0e658f32932c20a69e2e59c62aa8c3d56696",
+          "focus_sha": "40e9498470db5cc92145ae7294ee2cd235d7b80d5a9b68edef0c037d21e9113d",
+          "focus_px": 94008,
+          "squares": 43,
+          "visible_ids": 13,
+          "terrain_px": 16256,
+          "grid": "b51bf1c0ec2f05e4d849fbad0bc4ee0a0507e623506bd7f07722707f90a346dd",
+          "central_gap_px": 15,
+          "internal_gaps_px": 0,
+          "r1r_hash": "6a84418f7e55ed2c77017ac6ceea2c06f378f360e4bd7c6b04d522cd74568f90",
+          "r1r_lost": 0,
+          "r1r_gained": 0,
+          "replaced_by": [],
+          "replaced_box": null
+        }
+      }
+    },
+    "c": {
+      "app": "0ec637cd31d5e11e89e5c71cf5ea617fcd0f4a6998128bc20ad9aa3b950c3ae8",
+      "views": {
+        "survey/bankfront": {
+          "sidecar": "6ba9257d1cf46a692ba3e94d1ba90086d8908d295ec70f0a7452214c9d421ea2",
+          "focus_sha": "79c8c55669f6be8d93a5faab3adcd8f2a3076ed283ea7003187186ef91077c53",
+          "focus_px": 150430,
+          "squares": 151,
+          "visible_ids": 19,
+          "terrain_px": 4402,
+          "grid": "45c80c970df47ef699bd4c1a6329d08c13ec504f172d43bc86953dca5fb9acb3",
+          "central_gap_px": 9,
+          "internal_gaps_px": 1,
+          "r1r_hash": "fb1f1b9c931975062c45038c48f3b4a44c9930102ef0b4d9b3539597cb8daad4",
+          "r1r_lost": 0,
+          "r1r_gained": 0,
+          "replaced_by": [],
+          "replaced_box": null
+        },
+        "survey-study/bankfront": {
+          "sidecar": "b76a90c65a683720e8269912de47807d5cc4d2e3a6461739dc1a4fe474001c66",
+          "focus_sha": "a4cb4e27bd60b241a9c21a27717de57cea011af2715a4eb81de7894408bdf53e",
+          "focus_px": 151429,
+          "squares": 151,
+          "visible_ids": 19,
+          "terrain_px": 4402,
+          "grid": "45c80c970df47ef699bd4c1a6329d08c13ec504f172d43bc86953dca5fb9acb3",
+          "central_gap_px": 9,
+          "internal_gaps_px": 1,
+          "r1r_hash": "e158f23c15ffe4f88774b73c11597f48eaf574c5f2e99c020e045bcc0cdcfef2",
+          "r1r_lost": 0,
+          "r1r_gained": 0,
+          "replaced_by": [],
+          "replaced_box": null
+        },
+        "survey/bankcorner": {
+          "sidecar": "d279e4c88b120ba3e8561edee4bc9bb0331c55988915c0b014d8737256c21b79",
+          "focus_sha": "e360970a8330fc74c47e0c2b96492ced985de8f2994e14adbd59ff43d7bee8be",
+          "focus_px": 124246,
+          "squares": 151,
+          "visible_ids": 85,
+          "terrain_px": 39772,
+          "grid": "f43a5904d53e619b02473dd17c5fb0a427919b5d386b47c2d5598815dca031a4",
+          "central_gap_px": 4,
+          "internal_gaps_px": 0,
+          "r1r_hash": "e1630a2249bb1252f31020908f5908085a69a9f15d94520366205d97811a8807",
+          "r1r_lost": 0,
+          "r1r_gained": 0,
+          "replaced_by": [],
+          "replaced_box": null
+        },
+        "survey-study/bankcorner": {
+          "sidecar": "606960a0ed90e46839fe03ae3115333bf39efc24e30615db067f57689b156551",
+          "focus_sha": "98cef04767aae4a8dcab6d81af6a7d54458b3b6f8b29eb1ce652d115601629a6",
+          "focus_px": 124217,
+          "squares": 151,
+          "visible_ids": 85,
+          "terrain_px": 39772,
+          "grid": "f43a5904d53e619b02473dd17c5fb0a427919b5d386b47c2d5598815dca031a4",
+          "central_gap_px": 4,
+          "internal_gaps_px": 0,
+          "r1r_hash": "f7370e01b97cbcec5e601124d61a78cc68d650a05800a900ef65cd3ecabf2b6d",
+          "r1r_lost": 0,
+          "r1r_gained": 0,
+          "replaced_by": [],
+          "replaced_box": null
+        },
+        "survey/north31": {
+          "sidecar": "5db467b2a76bc11c0b9755ec17d066a0e263b8dbb8a125988d468e525b4f515b",
+          "focus_sha": "90f269bbc47bf21fb2918ac7838eb57b6355ac488d79d8bcaa050b57285e2040",
+          "focus_px": 54209,
+          "squares": 71,
+          "visible_ids": 30,
+          "terrain_px": 47924,
+          "grid": "be304527204f4f5a8f4e1e2796925169be96c99b91486b5fad57701c53a0588c",
+          "central_gap_px": 25,
+          "internal_gaps_px": 0,
+          "r1r_hash": "f33288971dd05644cc78f810e38302de98fc7cbc6106ef475679d8c9e4ee794a",
+          "r1r_lost": 0,
+          "r1r_gained": 0,
+          "replaced_by": [],
+          "replaced_box": null
+        },
+        "survey-study/north31": {
+          "sidecar": "7ac137c4084cacfed1def2ec7f1486035c0e160b8aacb007d1a4d973332efe8e",
+          "focus_sha": "bffadc74aa189348dc80e6c7af1971375d193696b6b126e5da8e97763e1ffeda",
+          "focus_px": 67062,
+          "squares": 71,
+          "visible_ids": 30,
+          "terrain_px": 47924,
+          "grid": "be304527204f4f5a8f4e1e2796925169be96c99b91486b5fad57701c53a0588c",
+          "central_gap_px": 25,
+          "internal_gaps_px": 0,
+          "r1r_hash": "86ab170a3329e15b2e36bdb6228f52e519301599aad47c52ffa32af5f4a8ceb4",
+          "r1r_lost": 0,
+          "r1r_gained": 0,
+          "replaced_by": [],
+          "replaced_box": null
+        },
+        "survey/south31": {
+          "sidecar": "e1e2a79c23f7d4d38a3d19966656c4e92d0676149e9ee51d3dbb682b5dbc5d6a",
+          "focus_sha": "11a8cd959e489a8b74ded1ff84dc62247ffbacc8ed99a3f55ffdfe4a63cf6ab0",
+          "focus_px": 94007,
+          "squares": 71,
+          "visible_ids": 22,
+          "terrain_px": 22478,
+          "grid": "91e7a2e9cb2f104da42531df7914ed2cfd4c0ef3541540edd1e67d6c39cc4d47",
+          "central_gap_px": 15,
+          "internal_gaps_px": 0,
+          "r1r_hash": "b4197614af1e7db12f0ba08cdcfab749ecf0a7223c1218aee5035421ee334b33",
+          "r1r_lost": 0,
+          "r1r_gained": 0,
+          "replaced_by": [],
+          "replaced_box": null
+        },
+        "survey-study/south31": {
+          "sidecar": "0e974691d495d5ebc9cb28d78515efa6717c11bfce361dbf13f87679a82f59f4",
+          "focus_sha": "40e9498470db5cc92145ae7294ee2cd235d7b80d5a9b68edef0c037d21e9113d",
+          "focus_px": 94008,
+          "squares": 71,
+          "visible_ids": 22,
+          "terrain_px": 22478,
+          "grid": "91e7a2e9cb2f104da42531df7914ed2cfd4c0ef3541540edd1e67d6c39cc4d47",
+          "central_gap_px": 15,
+          "internal_gaps_px": 0,
+          "r1r_hash": "6a84418f7e55ed2c77017ac6ceea2c06f378f360e4bd7c6b04d522cd74568f90",
+          "r1r_lost": 0,
+          "r1r_gained": 0,
+          "replaced_by": [],
+          "replaced_box": null
+        }
+      }
+    }
+  }
+}

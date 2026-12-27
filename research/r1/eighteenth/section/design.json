@@ -1,0 +1,11 @@
+{
+  "base":"d37213f",
+  "status":"R1R · diagnostic. No acceptance, public release or physical access.",
+  "source":"NOAA OCM 9306 GEOID18 EPT 2017. Local SHA-verified nodes by key, no duplicated source node. EPSG:6347 to the same review grid using lon/lat. NAVD88 metres. Projection alignment provisional.",
+  "subjects":"R1Q 8 independently chosen positions plus bxWalk. Keep virtual north eye inside DCA, no suggested visit. 2024-07-01 control selects the neighborhood, survey date stays 2017. Earlier aerial references supply context only.",
+  "observer":"Class 2 median within 1.5 m. At least 6 non-withheld, at least three occupied quadrants, p90-p10 <= .30 m. Mark unsupported cases. Never infer a replacement measurement. Eye = 1.65 m above grade.",
+  "axis":"Forward from XY eye to XY target. 2 m bins from distance zero, 1 m either side, complete windows ending at least 2 m before aim. Exclude from ground-fit summaries bins intersecting the target footprint. Report count, deciles, missing samples and near-axis first returns. At least 4 class 2 samples and .30 m or smaller interdecile range per supported bin. No interpolation across holes. No person, vehicle or tree attribution.",
+  "anchor":"R1I frozen 2017 ground for pilots. Other places use published method of a 6 m exterior ground ring median clipped to available 2017 packets with >=30 samples. Also compare the last 4 complete windows before wall with at least two supported. No inferred doorstep.",
+  "tests":"Retain every original 2024 street image and registered failure. On available grades move only eye z relative to target datum, keep horizontal station and target. Include negative eye Z explicitly. Never raise a camera to hide defects. Verify 3 consecutive reads and all model, identity, depth and related map views, compare 4920 in independent review. Show unsupported windows and warn on shifts. Keep all degrees of historical validity pending.",
+  "counterexample":"The R1Q virtual front library station is 1.65 m above a level model plane but 2017 independent estimate is -1.32 m relative to the library datum. Expect vertical shift and possible exposed base. The 2024 reference cannot date a door."
+}

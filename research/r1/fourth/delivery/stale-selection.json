@@ -1,0 +1,161 @@
+{
+  "public": false,
+  "historical_approval": false,
+  "baseline": false,
+  "pinned": true,
+  "index_sha256": "e28e9d8ef907acd3f5f9c06a0563f866d2a3c37094a3a91efd101e49e5b1e426",
+  "scene_sha256": {
+    "charlotte_st": "b8e3cecccec67777f2e78952e249a1c08132209de389ea9a233c70a84dd7cb92",
+    "eastern_pkwy": "7197b7cde103c2dc07b9410db948562912bb07aa389fa9681d9c8a027c6c1f7a",
+    "union_square": "94f62055cbc4dd46f2644b6eacdd602c02423236e14570f826b6a97ca2154c1f",
+    "astoria_33_31": "de3cc7e8886de1bd9bd6cab49605d6afff3f884af387e64e79222a744bb8a7da"
+  },
+  "runs": [
+    {
+      "width": 390,
+      "area": "astoria_33_31",
+      "case": "stale",
+      "target": "1951.webp",
+      "action": "hold",
+      "requests": [
+        {
+          "path": "index.html",
+          "kind": "shell",
+          "bytes": 740606
+        },
+        {
+          "path": "review/astoria_33_31/scene.json",
+          "kind": "scene",
+          "bytes": 316782
+        },
+        {
+          "path": "review/astoria_33_31/1924.webp",
+          "kind": "image",
+          "bytes": 870690
+        },
+        {
+          "path": "review/astoria_33_31/1951.webp",
+          "kind": "image",
+          "bytes": 851542,
+          "fault": "hold"
+        },
+        {
+          "path": "review/astoria_33_31/1996.webp",
+          "kind": "image",
+          "bytes": 2397756
+        }
+      ],
+      "steps": [
+        {
+          "area": "astoria_33_31",
+          "year": "1924",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1924",
+          "meshes": 0,
+          "caption": "1924",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "first",
+          "ms": 851,
+          "n": 3,
+          "bytes": 1928078,
+          "images": [
+            "1924.webp"
+          ],
+          "mesh_requests": 0
+        },
+        {
+          "area": "astoria_33_31",
+          "year": "",
+          "state": "loading",
+          "draws": 0,
+          "pressed": "1924",
+          "meshes": 0,
+          "caption": "1951",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "waiting",
+          "ms": 128,
+          "n": 1,
+          "bytes": 0,
+          "images": [
+            "1951.webp"
+          ],
+          "mesh_requests": 0,
+          "frame": "390-stale-astoria_33_31-waiting.png",
+          "sha256": "cff50e040931b58871c4a8cd3ab8789eff94708abd292661909d75776becb19a",
+          "center_colors": 247,
+          "center_digest": "dd5c8dd14ff1788bf4dc11debdef651b94da7d066dcf7d4a7c488bc248db734d",
+          "lower_colors": 1
+        },
+        {
+          "area": "astoria_33_31",
+          "year": "1996",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1996",
+          "meshes": 0,
+          "caption": "1996",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "superseded",
+          "ms": 705,
+          "n": 1,
+          "bytes": 2397756,
+          "images": [
+            "1996.webp"
+          ],
+          "mesh_requests": 0,
+          "frame": "390-stale-astoria_33_31-superseded.png",
+          "sha256": "4909afa047bab2e0bc561df5381db5929817484ae56c113dbd88ef3bc2961b2a",
+          "center_colors": 51266,
+          "center_digest": "eb213961ffdbcf531ee95da737713c93bb097362e889d0bb5b913780f4db3431",
+          "lower_colors": 14322
+        },
+        {
+          "area": "astoria_33_31",
+          "year": "1996",
+          "state": "ready",
+          "draws": 1,
+          "pressed": "1996",
+          "meshes": 0,
+          "caption": "1996",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "late",
+          "ms": 1418,
+          "n": 0,
+          "bytes": 0,
+          "images": [],
+          "mesh_requests": 0,
+          "frame": "390-stale-astoria_33_31-late.png",
+          "sha256": "4909afa047bab2e0bc561df5381db5929817484ae56c113dbd88ef3bc2961b2a",
+          "center_colors": 51266,
+          "center_digest": "eb213961ffdbcf531ee95da737713c93bb097362e889d0bb5b913780f4db3431",
+          "lower_colors": 14322
+        }
+      ],
+      "console": [],
+      "page_errors": [],
+      "checks_failed": [
+        "stale selection during load"
+      ],
+      "failed_transfers": [
+        {
+          "path": "/review/astoria_33_31/1951.webp",
+          "error": "net::ERR_ABORTED"
+        }
+      ]
+    }
+  ],
+  "chromium": "156.0.8078.79"
+}

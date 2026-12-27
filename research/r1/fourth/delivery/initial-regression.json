@@ -1,0 +1,89 @@
+{
+  "public": false,
+  "historical_approval": false,
+  "baseline": false,
+  "index_sha256": "34c5b4c74e3a750444ff104b4596ae9fd5217d58a6713e148f760255fb9e867d",
+  "scene_sha256": {
+    "charlotte_st": "8d04aab05607f5e10add0f67ecab81abe0531c17a72ee490cffc3a99940cdeb6",
+    "eastern_pkwy": "280ec414199270c0ff551c3e7e9268477a1cd924e78efc117f186fa74aafc705",
+    "union_square": "c4585ed56d7d5eeb1b8099eb9d937d898572fd9ada6d3a172823ee712fdf01f8",
+    "astoria_33_31": "d8e61cc4eb1d8e794dcbb149439cc7ec714c686806da1b1636d25e4e471c69b9"
+  },
+  "runs": [
+    {
+      "width": 390,
+      "area": "astoria_33_31",
+      "case": "incomplete",
+      "target": "scene.json",
+      "action": "incomplete",
+      "requests": [
+        {
+          "path": "index.html",
+          "kind": "shell",
+          "bytes": 12635
+        },
+        {
+          "path": "assets/index-Cv2P9zIF.js",
+          "kind": "shell",
+          "bytes": 1933601
+        },
+        {
+          "path": "assets/index-Cf9YN1gq.css",
+          "kind": "shell",
+          "bytes": 77824
+        },
+        {
+          "path": "assets/HistoricalReview--ihzeOr_.js",
+          "kind": "shell",
+          "bytes": 43025
+        },
+        {
+          "path": "assets/HistoricalReview-CBv8j4B8.css",
+          "kind": "shell",
+          "bytes": 5457
+        },
+        {
+          "path": "review/astoria_33_31/scene.json",
+          "kind": "scene",
+          "bytes": 348209,
+          "fault": "incomplete"
+        }
+      ],
+      "steps": [
+        {
+          "area": null,
+          "year": "",
+          "state": null,
+          "draws": 0,
+          "meshes": 0,
+          "caption": "",
+          "layer": "photo",
+          "alert": "",
+          "retry": false,
+          "overflow": false,
+          "step": "fault",
+          "ms": 9928,
+          "n": 6,
+          "bytes": 2420751,
+          "images": [],
+          "mesh_requests": 0,
+          "frame": "390-incomplete-astoria_33_31-fault.png",
+          "sha256": "4d5ed779595210839fead92e446a007709ed181a8bf3b99584d18a15a03b97d9",
+          "center_colors": 1,
+          "center_digest": "24de75df45a994ca944933c07ec69086219adef43b1b8404f77c8cc168c225d3",
+          "lower_colors": 1
+        }
+      ],
+      "console": [
+        "TypeError: undefined is not iterable (cannot read property Symbol(Symbol.iterator))\n    at ln (https://review.invalid/assets/HistoricalReview--ihzeOr_.js:455:753)\n    at async https://review.invalid/assets/index-Cv2P9zIF"
+      ],
+      "page_errors": [],
+      "checks_failed": [
+        "alert timeout",
+        "no actionable alert and retry",
+        "unexpected console error"
+      ]
+    }
+  ],
+  "chromium": "156.0.8078.79"
+}

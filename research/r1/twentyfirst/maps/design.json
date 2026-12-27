@@ -1,0 +1,9 @@
+{
+ "base":"b796dc8",
+ "question":"Can a late nineteenth century topographic survey locate streets across all four areas without inheriting present geometry?",
+ "source":"USGS 472515 and 8033200, 1:62500. Both printed 1888–89 survey periods. These are adjacent sheets from related surveys. No inference of street completion, heights, absence or addresses.",
+ "A":"With the original HD scan at 400 DPI PDF rendering or GeoTIFF, warp into each previous 1947 image extent with GDAL exact bilinear transform, no overviews. Freeze scene digest. Compare 1924, 1947, 1951, 1996 and 2024 using the built viewer extents. No stretching to fit streets. Independently test mirrored and shifted negatives. Reject cut borders, failures and unsupported cadastral assertions.",
+ "prediction":"Narrow views will be ambiguous without surrounding features. Inspect street axes, open spaces and water. Test a fixed wider context before promoting any spatial reading. Require visible survey vs edition dates, no model overlay on the old survey and no coincident change to the default viewer.",
+ "gates":"Capture all combinations on desktop and inspect each against lawful source crops. Test narrow viewport, no network dependency, bad input and reset. R1 remains open.",
+ "public":false,"accepted":false
+}

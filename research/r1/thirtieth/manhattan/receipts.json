@@ -1,0 +1,638 @@
+{
+  "design": "5a7c2e99a5a61172865c315358e8bf577ea24be72dbd381e94e73c6e4a836c55",
+  "sources": [
+    {
+      "id": "ap.36.jpg",
+      "url": "https://archive.org/download/newyorkillustrat01appl/page/n36.jpg",
+      "utc": "2026-12-27T13:05:32.279397+00:00",
+      "status": 200,
+      "bytes": 1693566,
+      "sha256": "6596e0f5322272ad37a581cca8d89bfdf76a775ebf14047f419c762fa17f75a2"
+    },
+    {
+      "id": "ap.37.jpg",
+      "url": "https://archive.org/download/newyorkillustrat01appl/page/n37.jpg",
+      "utc": "2026-12-27T13:04:58.359661+00:00",
+      "status": 200,
+      "bytes": 1247229,
+      "sha256": "39938c5fb52cbc676e311400da7ef254c2b2b1a6604f2f1a8384c91b9b8931bd"
+    },
+    {
+      "id": "ap",
+      "url": "https://archive.org/metadata/newyorkillustrat01appl",
+      "utc": "2026-12-27T13:03:59.385904+00:00",
+      "status": 200,
+      "bytes": 40414,
+      "sha256": "5cb9c26fb46730083dbae3bfde55fe482803c873cec59014569929b2d6776166"
+    },
+    {
+      "id": "ap.n",
+      "url": "https://archive.org/download/newyorkillustrat01appl/newyorkillustrat01appl_page_numbers.json",
+      "utc": "2026-12-27T13:04:01.077228+00:00",
+      "status": 200,
+      "bytes": 31082,
+      "sha256": "e0350e4c26c4c05c0925c298bbe118e22e40ce32f181a6b76984760d7f0f5465"
+    },
+    {
+      "id": "ap.txt",
+      "url": "https://archive.org/download/newyorkillustrat01appl/newyorkillustrat01appl_djvu.txt",
+      "utc": "2026-12-27T13:04:00.339260+00:00",
+      "status": 200,
+      "bytes": 425830,
+      "sha256": "7f959f198cc69a50bf0d324407d95aec4cffe33605b4d340266486c37919578d"
+    },
+    {
+      "id": "art",
+      "url": "https://archive.org/advancedsearch.php?q=%28title%3A%28%22New+York%22+AND+%22Illustrated%22%29+OR+title%3A%28%22Appletons%22+AND+%22New+York%22%29+OR+title%3A%28%22King%2A%22+AND+%22New+York%22+AND+%22handbook%22%29%29+AND+year%3A%5B1867+TO+1897%5D+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=75",
+      "utc": "2026-12-27T13:03:35.200632+00:00",
+      "status": 200,
+      "bytes": 14034,
+      "sha256": "096e48a592a1876ced92404e7a5997a78640ad9bc7b91837c35edb4617ed7958"
+    },
+    {
+      "id": "event",
+      "url": "https://archive.org/advancedsearch.php?q=%28date%3A1929-01-02+OR+date%3A1929-01-03+OR+date%3A1929-07-05%29+AND+title%3A%22New+York+Times%22+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=75",
+      "utc": "2026-12-27T13:04:47.880986+00:00",
+      "status": 200,
+      "bytes": 2157,
+      "sha256": "93dd0d8df59ce351ce590641c16721eccd68552dd12735906c9266d147c73d80"
+    },
+    {
+      "id": "hobb.89.jpg",
+      "url": "https://archive.org/download/illustratednewyo01hobb/page/n89.jpg",
+      "utc": "2026-12-27T13:06:11.288877+00:00",
+      "status": 200,
+      "bytes": 1009140,
+      "sha256": "5be319780785773bbfcf867a3863792828c87acdd67bf5f23183d4ed1d71c16f"
+    },
+    {
+      "id": "hobb.91.jpg",
+      "url": "https://archive.org/download/illustratednewyo01hobb/page/n91.jpg",
+      "utc": "2026-12-27T13:07:16.066903+00:00",
+      "status": 200,
+      "bytes": 846394,
+      "sha256": "cb8de0ca2a4c40a547cbc908ed4f8c23e2e2d5a4fe1a90bde9bad4d5430f7412"
+    },
+    {
+      "id": "hobb.92.jpg",
+      "url": "https://archive.org/download/illustratednewyo01hobb/page/n92.jpg",
+      "utc": "2026-12-27T13:06:13.838778+00:00",
+      "status": 200,
+      "bytes": 934689,
+      "sha256": "f15f01c89c5537c31ede59e75c1be0f1b18c6ecbd3978fb2935fea92b7f8faec"
+    },
+    {
+      "id": "hobb.93.jpg",
+      "url": "https://archive.org/download/illustratednewyo01hobb/page/n93.jpg",
+      "utc": "2026-12-27T13:06:36.859380+00:00",
+      "status": 200,
+      "bytes": 829658,
+      "sha256": "abd1767ac43576899583bd7c47f6c3aa4a33f674701834b40986c0541969d131"
+    },
+    {
+      "id": "hobb.98.jpg",
+      "url": "https://archive.org/download/illustratednewyo01hobb/page/n98.jpg",
+      "utc": "2026-12-27T13:07:21.314834+00:00",
+      "status": 200,
+      "bytes": 772251,
+      "sha256": "0b54932a7ce6c0846023e5dfd89128ff73a19400c1161132ff84e11d095ef079"
+    },
+    {
+      "id": "hobb",
+      "url": "https://archive.org/metadata/illustratednewyo01hobb",
+      "utc": "2026-12-27T13:04:13.339765+00:00",
+      "status": 200,
+      "bytes": 39031,
+      "sha256": "7d05b0101f82855ecbe20e8e2411e199833bab86719791c99efaca2a56ba864b"
+    },
+    {
+      "id": "hobb.n",
+      "url": "https://archive.org/download/illustratednewyo01hobb/illustratednewyo01hobb_page_numbers.json",
+      "utc": "2026-12-27T13:04:21.239912+00:00",
+      "status": 200,
+      "bytes": 29714,
+      "sha256": "8b729799b7fc93335c8dfc475de8cbf182216ceb37ff754bc5b8644c6bd4d53e"
+    },
+    {
+      "id": "hobb.txt",
+      "url": "https://archive.org/download/illustratednewyo01hobb/illustratednewyo01hobb_djvu.txt",
+      "utc": "2026-12-27T13:04:20.023572+00:00",
+      "status": 200,
+      "bytes": 288453,
+      "sha256": "9fa121944061c1a425a266b7127b7db1437f0f1bb27983105423371dcc6a2c03"
+    },
+    {
+      "id": "ill",
+      "url": "https://archive.org/metadata/newyorkillustrat09newy",
+      "utc": "2026-12-27T13:04:45.928952+00:00",
+      "status": 200,
+      "bytes": 24845,
+      "sha256": "5bb0f7e91dd1609c969f1d223bd4ac3b35c8438d836c85c3ef994725b15ff0b3"
+    },
+    {
+      "id": "ill.n",
+      "url": "https://archive.org/download/newyorkillustrat09newy/newyorkillustrat09newy_page_numbers.json",
+      "utc": "2026-12-27T13:04:50.092059+00:00",
+      "status": 200,
+      "bytes": 15596,
+      "sha256": "08b3f41c12c257d4b26168799ed981a49d44f2b7a7d2542f3c185ee0e2ecdc4c"
+    },
+    {
+      "id": "ill.txt",
+      "url": "https://archive.org/download/newyorkillustrat09newy/newyorkillustrat09newy_djvu.txt",
+      "utc": "2026-12-27T13:04:48.373314+00:00",
+      "status": 200,
+      "bytes": 243163,
+      "sha256": "3777d484e00662914f19e5ad34b68b959a528ea3a703576e346829cb89c6a30f"
+    },
+    {
+      "id": "jul",
+      "url": "https://archive.org/metadata/sim_new-york-times_1929-07-05_78_26095",
+      "utc": "2026-12-27T13:05:21.234515+00:00",
+      "status": 200,
+      "bytes": 70175,
+      "sha256": "cda639308a33293f111949722dbe19a8d9fbae85deef0ee415a2da0d232d2231"
+    },
+    {
+      "id": "jul.n",
+      "url": "https://archive.org/download/sim_new-york-times_1929-07-05_78_26095/sim_new-york-times_1929-07-05_78_26095_page_numbers.json",
+      "utc": "2026-12-27T13:05:25.457878+00:00",
+      "status": 200,
+      "bytes": 7168,
+      "sha256": "9c1461ec92b76b562c2b3a93f91987446ab58d18a4f8f561de7ec6085acabf6a"
+    },
+    {
+      "id": "jul.txt",
+      "url": "https://archive.org/download/sim_new-york-times_1929-07-05_78_26095/sim_new-york-times_1929-07-05_78_26095_djvu.txt",
+      "utc": "2026-12-27T13:05:24.320529+00:00",
+      "status": 404,
+      "bytes": 146,
+      "sha256": "55f7d9e99b8e2d4e0e193b2f0275501e6d9c1ebd29cadbea6a0da48a8587e3e0"
+    },
+    {
+      "id": "jul0",
+      "url": "https://archive.org/metadata/sim_new-york-times_1929-07-05_78_26095_0",
+      "utc": "2026-12-27T13:06:07.288158+00:00",
+      "status": 200,
+      "bytes": 19921,
+      "sha256": "4a8fb3238b470cd2de104708679ee61fd6342670eefd39ddec31d086ebe3421a"
+    },
+    {
+      "id": "jul0.n",
+      "url": "https://archive.org/download/sim_new-york-times_1929-07-05_78_26095_0/sim_new-york-times_1929-07-05_78_26095_0_page_numbers.json",
+      "utc": "2026-12-27T13:06:11.060850+00:00",
+      "status": 500,
+      "bytes": 170,
+      "sha256": "9e93ecf12d78a8c4c278708706bd249fe086983fb28f82eb880f5c7795043962"
+    },
+    {
+      "id": "jul0.txt",
+      "url": "https://archive.org/download/sim_new-york-times_1929-07-05_78_26095_0/sim_new-york-times_1929-07-05_78_26095_0_djvu.txt",
+      "utc": "2026-12-27T13:06:09.721454+00:00",
+      "status": 200,
+      "bytes": 1016409,
+      "sha256": "148d4e699307e836b1595fff064ceddfa916da805418ce9e2ac4a6c4f2762c3b"
+    },
+    {
+      "id": "jul1",
+      "url": "https://archive.org/metadata/sim_new-york-times_1929-07-05_78_26095_1",
+      "utc": "2026-12-27T13:06:12.638865+00:00",
+      "status": 200,
+      "bytes": 19325,
+      "sha256": "d61bd6f957fa06f742cd5cc3825f15c46f06204b3c3e0a95378222f35af7b7ba"
+    },
+    {
+      "id": "jul1.n",
+      "url": "https://archive.org/download/sim_new-york-times_1929-07-05_78_26095_1/sim_new-york-times_1929-07-05_78_26095_1_page_numbers.json",
+      "utc": "2026-12-27T13:06:17.391440+00:00",
+      "status": 200,
+      "bytes": 7538,
+      "sha256": "7fc5333966e5530293b606e1385123799ca50728d05be24e9207691451891638"
+    },
+    {
+      "id": "jul1.txt",
+      "url": "https://archive.org/download/sim_new-york-times_1929-07-05_78_26095_1/sim_new-york-times_1929-07-05_78_26095_1_djvu.txt",
+      "utc": "2026-12-27T13:06:15.701123+00:00",
+      "status": 200,
+      "bytes": 1444284,
+      "sha256": "28368eb56851bfc55d2ac9e49a3de5834adaa7f6f9fcef4a7e473d3ab1b1298e"
+    },
+    {
+      "id": "news",
+      "url": "https://archive.org/advancedsearch.php?q=%28title%3A%28%22January+8%22+OR+%22January+9%22%29+OR+date%3A%5B1929-01-08+TO+1929-01-09%5D%29+AND+year%3A1929+AND+%28title%3A%28%22New+York%22+OR+%22Brooklyn%22%29+OR+subject%3A%22New+York%22%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=75",
+      "utc": "2026-12-27T13:03:36.042114+00:00",
+      "status": 200,
+      "bytes": 1468,
+      "sha256": "cbc25093e3344eb14c5031e40f17f81c2bbeab7f2b67765eaeaedbd8ea338914"
+    },
+    {
+      "id": "ny",
+      "url": "https://archive.org/metadata/newyork1895illus00unse",
+      "utc": "2026-12-27T13:04:40.819243+00:00",
+      "status": 200,
+      "bytes": 48952,
+      "sha256": "f20f94301616d9bd8d0c252515186be2187c5273e537883adf1c21edf2cf4529"
+    },
+    {
+      "id": "ny.n",
+      "url": "https://archive.org/download/newyork1895illus00unse/newyork1895illus00unse_page_numbers.json",
+      "utc": "2026-12-27T13:04:45.084638+00:00",
+      "status": 200,
+      "bytes": 39300,
+      "sha256": "5ce80325c514d63413728820b7c182905e2f2145e5941a725a8369a17b84fb80"
+    },
+    {
+      "id": "ny.txt",
+      "url": "https://archive.org/download/newyork1895illus00unse/newyork1895illus00unse_djvu.txt",
+      "utc": "2026-12-27T13:04:43.270308+00:00",
+      "status": 200,
+      "bytes": 736112,
+      "sha256": "c03763916af03f185e7b5a5db8d09bf882f7fcf53cefea933a2487e9f8d67f55"
+    },
+    {
+      "id": "nyt01-02",
+      "url": "https://archive.org/metadata/per_new-york-times-magazine_the-new-york-times_1929-01-02_78_25911",
+      "utc": "2026-12-27T13:04:51.895603+00:00",
+      "status": 200,
+      "bytes": 25824,
+      "sha256": "0eed66e7aff263493f01faa8bef82c2d9ec376133cf79247f9bd5f120bc2db97"
+    },
+    {
+      "id": "nyt01-02.n",
+      "url": "https://archive.org/download/per_new-york-times-magazine_the-new-york-times_1929-01-02_78_25911/per_new-york-times-magazine_the-new-york-times_1929-01-02_78_25911_page_numbers.json",
+      "utc": "2026-12-27T13:04:54.864780+00:00",
+      "status": 200,
+      "bytes": 9680,
+      "sha256": "bc0c3d5d1c1ec461bac086ab6809d467e9820a58ca500140b3ceba9347c071bd"
+    },
+    {
+      "id": "nyt01-02.txt",
+      "url": "https://archive.org/download/per_new-york-times-magazine_the-new-york-times_1929-01-02_78_25911/per_new-york-times-magazine_the-new-york-times_1929-01-02_78_25911_djvu.txt",
+      "utc": "2026-12-27T13:04:54.021558+00:00",
+      "status": 200,
+      "bytes": 1501564,
+      "sha256": "7433e21feaf7da40e4a5bfcaa9336e02bbad0efe51fd32f5f7004e9496ff3cbd"
+    },
+    {
+      "id": "nyt01-03",
+      "url": "https://archive.org/metadata/per_new-york-times-magazine_the-new-york-times_1929-01-03_78_25912",
+      "utc": "2026-12-27T13:04:55.459553+00:00",
+      "status": 200,
+      "bytes": 26826,
+      "sha256": "7fecae1cff04ec520aac1c660d1c7bd5f91d1252ba64175f8323edb0fc9eead9"
+    },
+    {
+      "id": "nyt01-03.n",
+      "url": "https://archive.org/download/per_new-york-times-magazine_the-new-york-times_1929-01-03_78_25912/per_new-york-times-magazine_the-new-york-times_1929-01-03_78_25912_page_numbers.json",
+      "utc": "2026-12-27T13:04:58.367807+00:00",
+      "status": 200,
+      "bytes": 10390,
+      "sha256": "1771dbc646b2b7760c68befb6d63b36af1ffd490e25708421fd312f595da074e"
+    },
+    {
+      "id": "nyt01-03.txt",
+      "url": "https://archive.org/download/per_new-york-times-magazine_the-new-york-times_1929-01-03_78_25912/per_new-york-times-magazine_the-new-york-times_1929-01-03_78_25912_djvu.txt",
+      "utc": "2026-12-27T13:04:57.593989+00:00",
+      "status": 200,
+      "bytes": 1604776,
+      "sha256": "ff9c4a756c1dadc6a166af336e56f7b819c4b47db53769b95c23c95731e07fd8"
+    },
+    {
+      "id": "nyt07-05",
+      "url": "https://archive.org/metadata/per_new-york-times-magazine_the-new-york-times_1929-07-05_78_26095",
+      "utc": "2026-12-27T13:04:48.469731+00:00",
+      "status": 200,
+      "bytes": 31698,
+      "sha256": "9cb2547c4016bd08d1186734aefafd0df69c539b85514bd256d0a91e33816687"
+    },
+    {
+      "id": "nyt07-05.n",
+      "url": "https://archive.org/download/per_new-york-times-magazine_the-new-york-times_1929-07-05_78_26095/per_new-york-times-magazine_the-new-york-times_1929-07-05_78_26095_page_numbers.json",
+      "utc": "2026-12-27T13:04:51.056232+00:00",
+      "status": 200,
+      "bytes": 13366,
+      "sha256": "504772a842a1e27571c8a9c1d4fb9eee13914e2f13fcf61958f6a4d373b554b7"
+    },
+    {
+      "id": "nyt07-05.txt",
+      "url": "https://archive.org/download/per_new-york-times-magazine_the-new-york-times_1929-07-05_78_26095/per_new-york-times-magazine_the-new-york-times_1929-07-05_78_26095_djvu.txt",
+      "utc": "2026-12-27T13:04:50.228606+00:00",
+      "status": 200,
+      "bytes": 926734,
+      "sha256": "8c3462bb0a5e6f5a6f06c370d35fa9e597db23d8f7ca9d59640fdec42e5ef7a8"
+    },
+    {
+      "id": "parks",
+      "url": "https://archive.org/advancedsearch.php?q=%28creator%3A%28%22New+York%22+AND+%22Parks%22%29+OR+title%3A%28%22parks%22+AND+%22New+York%22%29%29+AND+year%3A%5B1930+TO+1940%5D+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=75",
+      "utc": "2026-12-27T13:03:34.191169+00:00",
+      "status": 200,
+      "bytes": 1127,
+      "sha256": "b65daf9c3909f0d423261e4423a644b54a14ee4152e6adb6aa513a5623ac4797"
+    },
+    {
+      "id": "press",
+      "url": "https://www.nycgovparks.org/news/press-releases",
+      "utc": "2026-12-27T13:03:33.154757+00:00",
+      "status": 403,
+      "bytes": 919,
+      "sha256": "eff561ff1c32cdf3b3edb22b8cae5ab92307a9c82d91fb38be28eadc6133c6b2"
+    },
+    {
+      "id": "shep.352.jpg",
+      "url": "https://archive.org/download/sheppsnewyorkcit00shep_0/page/n352.jpg",
+      "utc": "2026-12-27T13:05:23.154811+00:00",
+      "status": 200,
+      "bytes": 489634,
+      "sha256": "0ab7ddc384d14b8257a31974a69ade273eb6ff9130e2a0e3ec98431a41213acc"
+    },
+    {
+      "id": "shep.360.jpg",
+      "url": "https://archive.org/download/sheppsnewyorkcit00shep_0/page/n360.jpg",
+      "utc": "2026-12-27T13:05:00.431340+00:00",
+      "status": 200,
+      "bytes": 584736,
+      "sha256": "2395aee1ca29a1b58fe81ee39757562fb4622cff1974dac5f4a560b126d9b3f7"
+    },
+    {
+      "id": "shep.75.jpg",
+      "url": "https://archive.org/download/sheppsnewyorkcit00shep_0/page/n75.jpg",
+      "utc": "2026-12-27T13:05:21.999890+00:00",
+      "status": 200,
+      "bytes": 596317,
+      "sha256": "262a7373b9527c241448dbbb5ea132af53ba2095eae46d508270cb2d776da50f"
+    },
+    {
+      "id": "shep.80.jpg",
+      "url": "https://archive.org/download/sheppsnewyorkcit00shep_0/page/n80.jpg",
+      "utc": "2026-12-27T13:04:47.853239+00:00",
+      "status": 200,
+      "bytes": 665350,
+      "sha256": "3cc0f32d6b22e9c85b63ae8de71589bd8a1556bbc279dcd71e776a033f16c1d2"
+    },
+    {
+      "id": "shep",
+      "url": "https://archive.org/metadata/sheppsnewyorkcit00shep_0",
+      "utc": "2026-12-27T13:04:02.119308+00:00",
+      "status": 200,
+      "bytes": 101439,
+      "sha256": "96b0bad1a3dd419f63936d19827fc603af66158cec0da4a02a7e6a52dc8286fa"
+    },
+    {
+      "id": "shep.n",
+      "url": "https://archive.org/download/sheppsnewyorkcit00shep_0/sheppsnewyorkcit00shep_0_page_numbers.json",
+      "utc": "2026-12-27T13:04:06.806612+00:00",
+      "status": 200,
+      "bytes": 91169,
+      "sha256": "c215de0c6161902480e76fa81b8fdbda153a9970c5ae1bb5697c63150353e69a"
+    },
+    {
+      "id": "shep.txt",
+      "url": "https://archive.org/download/sheppsnewyorkcit00shep_0/sheppsnewyorkcit00shep_0_djvu.txt",
+      "utc": "2026-12-27T13:04:04.800161+00:00",
+      "status": 200,
+      "bytes": 862037,
+      "sha256": "682788693e4fbf2176f26e2394ddf4e9c38bbafd4471e84b69630df5154645f5"
+    },
+    {
+      "id": "tammany",
+      "url": "https://archive.org/advancedsearch.php?q=%28title%3A%22Tammany+Hall%22+OR+subject%3A%22Tammany+Hall%22%29+AND+year%3A%5B1927+TO+1935%5D+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=75",
+      "utc": "2026-12-27T13:03:36.834480+00:00",
+      "status": 200,
+      "bytes": 1071,
+      "sha256": "c1b0de320fb81f4c27b192a970d0c48d28c8d315301aa9fda8403e349b389637"
+    },
+    {
+      "id": "tues",
+      "url": "https://archive.org/metadata/per_new-york-times-magazine_the-new-york-times_1929-01-08_78_25917",
+      "utc": "2026-12-27T13:04:21.981916+00:00",
+      "status": 200,
+      "bytes": 27984,
+      "sha256": "f84f84295899f08c2f29bd33a1315937f5bb2f7fe38df48f034574c3cb0afb87"
+    },
+    {
+      "id": "tues.n",
+      "url": "https://archive.org/download/per_new-york-times-magazine_the-new-york-times_1929-01-08_78_25917/per_new-york-times-magazine_the-new-york-times_1929-01-08_78_25917_page_numbers.json",
+      "utc": "2026-12-27T13:04:24.366922+00:00",
+      "status": 200,
+      "bytes": 11068,
+      "sha256": "b2a9b379a9c88deaa87996bd28d2db06b454dfa1ebe58e8c441cbaeb44025d88"
+    },
+    {
+      "id": "tues.txt",
+      "url": "https://archive.org/download/per_new-york-times-magazine_the-new-york-times_1929-01-08_78_25917/per_new-york-times-magazine_the-new-york-times_1929-01-08_78_25917_djvu.txt",
+      "utc": "2026-12-27T13:04:23.540954+00:00",
+      "status": 200,
+      "bytes": 1543826,
+      "sha256": "0f9f6da5eebae65910418d896f7d1034109b46673047d55581a18629acb9dcb2"
+    },
+    {
+      "id": "wed",
+      "url": "https://archive.org/metadata/per_new-york-times-magazine_the-new-york-times_1929-01-09_78_25918",
+      "utc": "2026-12-27T13:04:24.953315+00:00",
+      "status": 200,
+      "bytes": 27826,
+      "sha256": "47eba4e3a47030e6e4369ef73434d0a25af96a72cb0170676f81a9d9a2bc4b4d"
+    },
+    {
+      "id": "wed.n",
+      "url": "https://archive.org/download/per_new-york-times-magazine_the-new-york-times_1929-01-09_78_25918/per_new-york-times-magazine_the-new-york-times_1929-01-09_78_25918_page_numbers.json",
+      "utc": "2026-12-27T13:04:26.955978+00:00",
+      "status": 200,
+      "bytes": 11027,
+      "sha256": "a015d09a71fbed7be8e0c37122fe87569d011ec5a63d6ee97d2910f729a508f1"
+    },
+    {
+      "id": "wed.txt",
+      "url": "https://archive.org/download/per_new-york-times-magazine_the-new-york-times_1929-01-09_78_25918/per_new-york-times-magazine_the-new-york-times_1929-01-09_78_25918_djvu.txt",
+      "utc": "2026-12-27T13:04:26.124553+00:00",
+      "status": 200,
+      "bytes": 1605996,
+      "sha256": "c5a5b69c8dcbdf003ddc5c90a3c36c5bdabefd1aee9b625643509a425f792908"
+    },
+    {
+      "id": "wed2",
+      "url": "https://archive.org/metadata/sim_new-york-times_1929-01-09_78_25918",
+      "utc": "2026-12-27T13:04:33.640462+00:00",
+      "status": 200,
+      "bytes": 122514,
+      "sha256": "c54fbf5c098c2bb7c75b898d91f6705b20e0b20b769443bcacd0b77edf90adcf"
+    },
+    {
+      "id": "wed2.n",
+      "url": "https://archive.org/download/sim_new-york-times_1929-01-09_78_25918/sim_new-york-times_1929-01-09_78_25918_page_numbers.json",
+      "utc": "2026-12-27T13:04:37.027891+00:00",
+      "status": 200,
+      "bytes": 12879,
+      "sha256": "5b9ac0e11f026b3d47f15939672300bdb3f14f881ef2da97a679a2bb6880e592"
+    },
+    {
+      "id": "wed2.txt",
+      "url": "https://archive.org/download/sim_new-york-times_1929-01-09_78_25918/sim_new-york-times_1929-01-09_78_25918_djvu.txt",
+      "utc": "2026-12-27T13:04:36.406660+00:00",
+      "status": 200,
+      "bytes": 1729979,
+      "sha256": "fa4c3c0ce2905b10d13297022ac8d008ac8f9c35ec1393164cbd9d458c7c01f9"
+    },
+    {
+      "id": "jul1.jpg",
+      "url": "https://archive.org/download/sim_new-york-times_1929-07-05_78_26095_1/page/n4.jpg",
+      "utc": "2026-12-27T13:07:13.325881+00:00",
+      "status": 200,
+      "bytes": 6403274,
+      "sha256": "799b0f678c672fbaba89b25e0a2d5aca0d2e6b1b66500723b2720436b2126d73",
+      "private_preview_sha256": "417d086f25627a914e4c3cb78f58b6af40d31647418b555a67017da53ae341aa"
+    },
+    {
+      "key": "LPC2490",
+      "access": "text",
+      "utc": "2026-12-27T00:28:33+00:00",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2490.pdf",
+      "export_allowed_public_tiles": false,
+      "http": 200,
+      "sha256": "6d2b1f47a0c326e4968f833e251d3363c8b95269786ca2876a8f75c447bf3d16",
+      "size_bytes": 1761263,
+      "format": "pdf-text",
+      "extracted_text_sha256": "43f94041e57a997895de627b6fb70c01f0a4a801c323894559e05d990a9653da"
+    }
+  ],
+  "OCR_checks": [
+    [
+      "nyt01-02",
+      34156,
+      34218,
+      [
+        "Furniture",
+        "only floor",
+        "second",
+        "2 Park Avenue"
+      ]
+    ],
+    [
+      "nyt01-03",
+      10160,
+      10192,
+      [
+        "first executive",
+        "one floor",
+        "front room"
+      ]
+    ],
+    [
+      "wed",
+      1858,
+      1899,
+      [
+        "northwest",
+        "cornerstone",
+        "white marble"
+      ]
+    ],
+    [
+      "wed",
+      2076,
+      2090,
+      [
+        "second floor",
+        "April"
+      ]
+    ],
+    [
+      "jul0",
+      55,
+      121,
+      [
+        "JULY 5",
+        "DEDICATION",
+        "new home"
+      ]
+    ],
+    [
+      "jul0",
+      6167,
+      6169,
+      [
+        "Formally Dedicated Yesterday"
+      ]
+    ],
+    [
+      "nyt07-05",
+      1,
+      5,
+      [
+        "JULY 7"
+      ]
+    ],
+    [
+      "hobb",
+      517,
+      539,
+      [
+        "south-east",
+        "south-west",
+        "Hotel Hungaria",
+        "Hotel Dam"
+      ]
+    ],
+    [
+      "hobb",
+      3318,
+      3320,
+      [
+        "Hungaria",
+        "Union Square"
+      ]
+    ],
+    [
+      "hobb",
+      4203,
+      4215,
+      [
+        "University Place",
+        "Union Square"
+      ]
+    ],
+    [
+      "ap",
+      1823,
+      1835,
+      [
+        "Washington",
+        "Fifteenth Street",
+        "Tiffany"
+      ]
+    ],
+    [
+      "shep",
+      2734,
+      2755,
+      [
+        "Washington Statue",
+        "Union Square",
+        "Broadway"
+      ]
+    ]
+  ],
+  "private_crops": {
+    "shep.75.jpg": [
+      1010,
+      390,
+      2515,
+      1390
+    ],
+    "shep.352.jpg": [
+      1389,
+      455,
+      2510,
+      1850
+    ]
+  },
+  "previous_monday": "1928-12-31",
+  "R1AC_frames": {
+    "union_square-1924-1924.jpg": "15cd3fda3abfd200b49444e144033c8db0ee8f2876b9bc37ce20bbce063537bd",
+    "union_square-1924-2026.jpg": "f17b4f374ef157174814df31275c921ad3579cd8ab84babfecd5b50bb9ca7f1e",
+    "union_square-1951-2026.jpg": "3c0e344d9b5dd543fa4cf85d25fc2a18734ebb0bbdee8aac12c9f8381c554476",
+    "union_square-1996-2026.jpg": "be9ccd5394b8c76e9df4d6a69ca5b9c11934471f98f3a699c5b584c3a4d09495",
+    "union_square-2024-2026.jpg": "8a7bcf9e0506713f5d0b260fde9ffcf5ed1b2fdda89d5defc9ac1ee85478392c"
+  },
+  "accepted": false
+}

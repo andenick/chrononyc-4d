@@ -1,0 +1,11 @@
+{
+  "base": "606d6ecf17640d5f790e7ff84bedb38d66196875",
+  "precheck": "Prior R1X review revealed a reversed 4007588 row, an adjacent 4008539 range and several current BIN matches. Source code inspected. Select all and only Astoria historic rows with blank review interval at R1X. Freeze before row assessment.",
+  "questions": [
+    "Does the raw row match exactly, including sentinel, null, filtering, multipart and date field semantics?",
+    "Test each polygon against every current building. Compare spatial and BIN links separately. Challenge top overlap or lack of successor with DOB permit/signoff and DCP where available.",
+    "Inspect each center in 1924, 1951, 1996 and 2024. Select nearer intermediate layers from OTI coverage where dates warrant. Separate missing detail, coincidence, structure change and alias."
+  ],
+  "negative": "No swapping dates or inserting years at boundaries. Never promote presence based on a permit, signoff, equal BIN, small distance, map stamp or shadow. A new building may inherit a previous identifier. Do not use a present footprint to date a retired one. No alignment or historical acceptance.",
+  "approval": false
+}

@@ -1,0 +1,704 @@
+{
+  "modern_only_jobs": [
+    {
+      "bin": "1016063",
+      "job_filing_number": "M08027921-I1",
+      "house_no": "1",
+      "street_name": "UNION SQUARE WEST",
+      "existing_height": "125",
+      "proposed_height": "125",
+      "existing_stories": "9",
+      "proposed_no_of_stories": "9",
+      "filing_date": "2023-03-06T00:00:00.000"
+    },
+    {
+      "bin": "1016064",
+      "job_filing_number": "M01086864-I1",
+      "house_no": "5",
+      "street_name": "UNION SQUARE WEST",
+      "existing_height": "125",
+      "proposed_height": "125",
+      "existing_stories": "8",
+      "proposed_no_of_stories": "8",
+      "filing_date": "2024-08-05T00:00:00.000"
+    },
+    {
+      "bin": "1016065",
+      "job_filing_number": "M00477103-I1",
+      "house_no": "15",
+      "street_name": "UNION SQUARE WEST",
+      "existing_height": "184",
+      "proposed_height": "184",
+      "existing_stories": "12",
+      "proposed_no_of_stories": "12",
+      "filing_date": "2021-03-04T00:00:00.000"
+    },
+    {
+      "bin": "1016065",
+      "job_filing_number": "M00772013-I1",
+      "house_no": "15",
+      "street_name": "UNION SQUARE WEST",
+      "existing_height": "185",
+      "proposed_height": "185",
+      "existing_stories": "12",
+      "proposed_no_of_stories": "12",
+      "filing_date": "2022-07-11T00:00:00.000"
+    },
+    {
+      "bin": "1016074",
+      "job_filing_number": "M00874928-I1",
+      "house_no": "17",
+      "street_name": "UNION SQUARE WEST",
+      "existing_height": "120",
+      "proposed_height": "120",
+      "existing_stories": "12",
+      "proposed_no_of_stories": "12",
+      "filing_date": "2023-06-20T00:00:00.000"
+    },
+    {
+      "bin": "1016074",
+      "job_filing_number": "M00484072-I1",
+      "house_no": "19",
+      "street_name": "UNION SQUARE WEST",
+      "existing_height": "144",
+      "proposed_height": "144",
+      "existing_stories": "12",
+      "proposed_no_of_stories": "12",
+      "filing_date": "2021-03-29T00:00:00.000"
+    },
+    {
+      "bin": "1087304",
+      "job_filing_number": "M01058211-I1",
+      "house_no": "25",
+      "street_name": "UNION SQUARE WEST",
+      "existing_height": "125",
+      "proposed_height": "125",
+      "existing_stories": "13",
+      "proposed_no_of_stories": "13",
+      "filing_date": "2024-06-26T00:00:00.000"
+    },
+    {
+      "bin": "2009865",
+      "job_filing_number": "X00679970-I1",
+      "house_no": "1550",
+      "street_name": "CROTONA PARK EAST",
+      "existing_height": "83",
+      "proposed_height": "83",
+      "existing_stories": "5",
+      "proposed_no_of_stories": "5",
+      "filing_date": "2022-02-15T00:00:00.000"
+    },
+    {
+      "bin": "4008898",
+      "job_filing_number": "Q01006601-I1",
+      "house_no": "31-05",
+      "street_name": "33 STREET",
+      "existing_height": "30",
+      "proposed_height": "30",
+      "existing_stories": "3",
+      "proposed_no_of_stories": "3",
+      "filing_date": "2024-02-21T00:00:00.000"
+    }
+  ],
+  "eligible": false,
+  "sites": {
+    "BX": {
+      "scene": "b58bc53d1ff5f33e3828b396b47b085d756f335bb608b1b075fefefcf5ec0945",
+      "images": {
+        "1924": "ef0ddfc2a01ac6f10e5b6039de0d4e408f1e5b0808ef9af6eb1a191c05b2e4cd",
+        "1951": "88c03c76e969c544455fa318e118f6c5ffbed8ed2d092dd4bbd77673f1377e35",
+        "2024": "8fed77324e98cc7ce82d23b9995be3bbf4f680eade73317e57ec5fcdda4d4c54"
+      },
+      "m_per_px": [
+        0.5377901864836361,
+        0.5356392975817839
+      ],
+      "latitude": 40.83569999582415,
+      "epsg": 3857,
+      "convergence_deg": -0.0,
+      "picks": [
+        {
+          "id": "BX1",
+          "origin_m": [
+            28.34,
+            91.2
+          ],
+          "nearest_bins_m": [
+            [
+              "2009865",
+              4.48
+            ],
+            [
+              "2010289",
+              119.47
+            ],
+            [
+              "2010279",
+              121.11
+            ]
+          ],
+          "delta_en_m": [
+            23.12,
+            25.18
+          ],
+          "length_m": 34.18,
+          "bearing_deg": 42.57,
+          "length_range": [
+            29.64,
+            38.73
+          ],
+          "bearing_range": [
+            35.03,
+            50.19
+          ],
+          "proxy": "2009865",
+          "start": "1921-01-01",
+          "height_m": 26.31,
+          "ref_noon_m": 8.4,
+          "max_conditional_height_m": 98.937,
+          "conditional_declination_deg": -2.45,
+          "conditional_bounds_deg": [
+            -6.19,
+            0.85
+          ],
+          "inconsistent_at_24deg": false
+        },
+        {
+          "id": "BX2",
+          "origin_m": [
+            91.79,
+            95.49
+          ],
+          "nearest_bins_m": [
+            [
+              "2009865",
+              5.05
+            ],
+            [
+              "2010290",
+              115.61
+            ],
+            [
+              "2010289",
+              117.43
+            ]
+          ],
+          "delta_en_m": [
+            30.65,
+            24.1
+          ],
+          "length_m": 39.0,
+          "bearing_deg": 51.82,
+          "length_range": [
+            34.48,
+            43.52
+          ],
+          "bearing_range": [
+            45.11,
+            58.34
+          ],
+          "proxy": "2009865",
+          "start": "1921-01-01",
+          "height_m": 26.31,
+          "ref_noon_m": 8.4,
+          "max_conditional_height_m": 98.713,
+          "conditional_declination_deg": -1.26,
+          "conditional_bounds_deg": [
+            -4.58,
+            1.85
+          ],
+          "inconsistent_at_24deg": false
+        },
+        {
+          "id": "BX3",
+          "origin_m": [
+            170.31,
+            31.21
+          ],
+          "nearest_bins_m": [
+            [
+              "2010300",
+              39.93
+            ],
+            [
+              "2087979",
+              46.54
+            ],
+            [
+              "2087981",
+              67.67
+            ]
+          ],
+          "delta_en_m": [
+            12.37,
+            13.39
+          ],
+          "length_m": 18.23,
+          "bearing_deg": 42.73,
+          "length_range": [
+            13.68,
+            22.78
+          ],
+          "bearing_range": [
+            28.84,
+            56.87
+          ]
+        },
+        {
+          "id": "BX4",
+          "origin_m": [
+            164.4,
+            104.06
+          ],
+          "nearest_bins_m": [
+            [
+              "2009865",
+              76.92
+            ],
+            [
+              "2010300",
+              113.0
+            ],
+            [
+              "2087979",
+              118.96
+            ]
+          ],
+          "delta_en_m": [
+            13.44,
+            18.75
+          ],
+          "length_m": 23.07,
+          "bearing_deg": 35.65,
+          "length_range": [
+            18.59,
+            27.57
+          ],
+          "bearing_range": [
+            24.95,
+            47.02
+          ]
+        }
+      ]
+    },
+    "MN": {
+      "scene": "d610fe12ee8f3b918a40e7e819e56b1fc65b4b141caea4fd71cb2d33c6754086",
+      "images": {
+        "1924": "c014b1a7427c404f5289127979564408788b22dedd63ccfcc46afdf83dbcf2e4",
+        "1951": "2900d4d4ca11bb49f18d642c26f9931d4a1ac7bc3c98a322f0cb75d357c6b6fc",
+        "2024": "9e9f4ebffbd1a53e0748847c56f52512a37852883ebcb517fe3c2e7957269872"
+      },
+      "m_per_px": [
+        0.44769471193949234,
+        0.4563362017065581
+      ],
+      "latitude": 40.735834322,
+      "epsg": 32618,
+      "convergence_deg": 0.6588691664685646,
+      "picks": [
+        {
+          "id": "MN1",
+          "origin_m": [
+            -80.23,
+            -1.77
+          ],
+          "nearest_bins_m": [
+            [
+              "1016065",
+              3.35
+            ],
+            [
+              "1016064",
+              20.21
+            ],
+            [
+              "1016074",
+              22.42
+            ]
+          ],
+          "delta_en_m": [
+            12.98,
+            6.85
+          ],
+          "length_m": 14.68,
+          "bearing_deg": 62.2,
+          "length_range": [
+            11.09,
+            18.37
+          ],
+          "bearing_range": [
+            47.06,
+            75.31
+          ],
+          "proxy": "1016065",
+          "start": 1900,
+          "height_m": 57,
+          "ref_noon_m": 18.19,
+          "max_conditional_height_m": 36.403,
+          "conditional_declination_deg": 33.08,
+          "conditional_bounds_deg": [
+            30.09,
+            36.11
+          ],
+          "inconsistent_at_24deg": true
+        },
+        {
+          "id": "MN2",
+          "origin_m": [
+            -111.12,
+            -56.53
+          ],
+          "nearest_bins_m": [
+            [
+              "1016063",
+              4.15
+            ],
+            [
+              "1016064",
+              18.05
+            ],
+            [
+              "1009398",
+              27.02
+            ]
+          ],
+          "delta_en_m": [
+            16.12,
+            8.21
+          ],
+          "length_m": 18.09,
+          "bearing_deg": 62.99,
+          "length_range": [
+            14.5,
+            21.76
+          ],
+          "bearing_range": [
+            50.8,
+            73.76
+          ],
+          "proxy": "1016063",
+          "start": 1890,
+          "height_m": 36.32,
+          "ref_noon_m": 11.59,
+          "max_conditional_height_m": 42.043,
+          "conditional_declination_deg": 25.74,
+          "conditional_bounds_deg": [
+            21.5,
+            30.27
+          ],
+          "inconsistent_at_24deg": false
+        },
+        {
+          "id": "MN3",
+          "origin_m": [
+            -69.04,
+            17.4
+          ],
+          "nearest_bins_m": [
+            [
+              "1016074",
+              4.64
+            ],
+            [
+              "1087304",
+              15.94
+            ],
+            [
+              "1016065",
+              18.85
+            ]
+          ],
+          "delta_en_m": [
+            19.7,
+            8.21
+          ],
+          "length_m": 21.34,
+          "bearing_deg": 67.36,
+          "length_range": [
+            17.87,
+            24.92
+          ],
+          "bearing_range": [
+            57.23,
+            76.25
+          ],
+          "proxy": "1016074",
+          "start": 1912,
+          "height_m": 45,
+          "ref_noon_m": 14.36,
+          "max_conditional_height_m": 44.014,
+          "conditional_declination_deg": 27.91,
+          "conditional_bounds_deg": [
+            24.36,
+            31.66
+          ],
+          "inconsistent_at_24deg": true
+        },
+        {
+          "id": "MN4",
+          "origin_m": [
+            -62.77,
+            30.17
+          ],
+          "nearest_bins_m": [
+            [
+              "1016074",
+              4.18
+            ],
+            [
+              "1087304",
+              4.3
+            ],
+            [
+              "1016075",
+              28.55
+            ]
+          ],
+          "delta_en_m": [
+            20.59,
+            9.13
+          ],
+          "length_m": 22.53,
+          "bearing_deg": 66.1,
+          "length_range": [
+            19.01,
+            26.13
+          ],
+          "bearing_range": [
+            56.47,
+            74.65
+          ],
+          "proxy": "1016074",
+          "start": 1912,
+          "height_m": 45,
+          "ref_noon_m": 14.36,
+          "max_conditional_height_m": 47.118,
+          "conditional_declination_deg": 26.72,
+          "conditional_bounds_deg": [
+            23.24,
+            30.41
+          ],
+          "inconsistent_at_24deg": false
+        },
+        {
+          "id": "MN5",
+          "origin_m": [
+            18.71,
+            -114.49
+          ],
+          "nearest_bins_m": [
+            [
+              "1083247",
+              34.42
+            ],
+            [
+              "1009217",
+              37.62
+            ],
+            [
+              "1009217",
+              37.63
+            ]
+          ]
+        }
+      ]
+    },
+    "QN": {
+      "scene": "023f32154577624e40954d51e8458c3dc6a9ec6d061e51de895a3481c62e76a8",
+      "images": {
+        "1924": "45da724de30c8f1457e29b187f83df797f8544b9351d74453b9f9b560bf64fba",
+        "1951": "2cea759403134eaad4822e8b1e5d8627fc803a1aa2ef509b93a5598e2600131d",
+        "2024": "33b46025f4117248f3335bbcdc2f817c98d7ba80177371e68e0de37712bfd2b7"
+      },
+      "m_per_px": [
+        0.4472092673484657,
+        0.45651437504221226
+      ],
+      "latitude": 40.763582639,
+      "epsg": 32618,
+      "convergence_deg": 0.7039942231815968,
+      "picks": [
+        {
+          "id": "QN1",
+          "origin_m": [
+            163.56,
+            -174.23
+          ],
+          "nearest_bins_m": [
+            [
+              "4009803",
+              2.15
+            ],
+            [
+              "4009804",
+              6.76
+            ],
+            [
+              "4009802",
+              6.94
+            ]
+          ],
+          "delta_en_m": [
+            9.84,
+            11.87
+          ],
+          "length_m": 15.42,
+          "bearing_deg": 39.66,
+          "length_range": [
+            11.6,
+            19.24
+          ],
+          "bearing_range": [
+            26.1,
+            53.9
+          ],
+          "proxy": "4009803",
+          "start": 1921,
+          "height_m": 10.1,
+          "ref_noon_m": 3.22,
+          "max_conditional_height_m": 50.516,
+          "conditional_declination_deg": -7.18,
+          "conditional_bounds_deg": [
+            -16.63,
+            -0.54
+          ],
+          "inconsistent_at_24deg": false
+        },
+        {
+          "id": "QN2",
+          "origin_m": [
+            175.64,
+            -181.54
+          ],
+          "nearest_bins_m": [
+            [
+              "4009860",
+              2.83
+            ],
+            [
+              "4009861",
+              7.43
+            ],
+            [
+              "4009859",
+              8.11
+            ]
+          ],
+          "delta_en_m": [
+            9.39,
+            11.41
+          ],
+          "length_m": 14.78,
+          "bearing_deg": 39.45,
+          "length_range": [
+            10.97,
+            18.6
+          ],
+          "bearing_range": [
+            25.36,
+            54.31
+          ],
+          "proxy": "4009860",
+          "start": 1921,
+          "height_m": 10.18,
+          "ref_noon_m": 3.25,
+          "max_conditional_height_m": 48.925,
+          "conditional_declination_deg": -6.11,
+          "conditional_bounds_deg": [
+            -15.54,
+            0.73
+          ],
+          "inconsistent_at_24deg": false
+        },
+        {
+          "id": "QN3",
+          "origin_m": [
+            -2.35,
+            -8.06
+          ],
+          "nearest_bins_m": [
+            [
+              "4008898",
+              9.69
+            ],
+            [
+              "4008438",
+              13.62
+            ],
+            [
+              "4008899",
+              15.43
+            ]
+          ],
+          "delta_en_m": [
+            13.86,
+            13.7
+          ],
+          "length_m": 19.49,
+          "bearing_deg": 45.35,
+          "length_range": [
+            15.65,
+            23.32
+          ],
+          "bearing_range": [
+            34.23,
+            56.49
+          ],
+          "proxy": "4008898",
+          "start": 1924,
+          "height_m": 10.86,
+          "ref_noon_m": 3.47,
+          "max_conditional_height_m": 57.632,
+          "conditional_declination_deg": -8.12,
+          "conditional_bounds_deg": [
+            -16.0,
+            -2.35
+          ],
+          "inconsistent_at_24deg": false
+        },
+        {
+          "id": "QN4",
+          "origin_m": [
+            -124.89,
+            84.16
+          ],
+          "nearest_bins_m": [
+            [
+              "4008517",
+              14.76
+            ],
+            [
+              "4623225",
+              21.46
+            ],
+            [
+              "4008518",
+              21.56
+            ]
+          ]
+        },
+        {
+          "id": "QN5",
+          "origin_m": [
+            -88.66,
+            -201.62
+          ],
+          "nearest_bins_m": [
+            [
+              "4008879",
+              0.0
+            ],
+            [
+              "4008878",
+              3.74
+            ],
+            [
+              "4008924",
+              15.58
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

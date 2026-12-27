@@ -1,0 +1,40 @@
+{
+ "status":"manual development readings, source page pixels after clockwise rotation if indicated, top left outer edge origin, x right, y down",
+ "units":"[x,y,reading radius in px]. Radius reflects local point ambiguity and excludes projection bias.",
+ "n41":{
+  "upright":[2718,3383],
+  "quadriga_tip":[1370,604,10],
+  "stone_roof_left":[1007,847,10],
+  "stone_roof_right":[2127,1441,12],
+  "cornice_left":[1001,1122,14],
+  "cornice_right":[2175,1597,14],
+  "front_foot_left":[1214,2743,12],
+  "front_foot_right":[2104,2705,16],
+  "south_group_base_left":[1215,1888,22],
+  "south_group_top_left":[1242,1424,18],
+  "south_group_base_right":[2094,2086,19],
+  "south_group_top_right":[2008,1732,26],
+  "spring_left_inferred":[1290,2140,135],
+  "spring_right":[1802,2114,40],
+  "passage_apex":[1568,1679,17],
+  "warning":"Near left spring hidden by group and cap. Extrapolate only for illustration. Side-group bases and feet project forward of the roof corners. Use the image vertical through each visible foot and the interpolated roof silhouette as a local profile."
+ },
+ "n43":{
+  "upright":[3383,2718],
+  "quadriga_tip":[1652,642,6],
+  "stone_roof_left":[1389,830,6],
+  "stone_roof_right":[1874,826,6],
+  "front_foot_left":[1422,1264,6],
+  "front_foot_right":[1845,1263,6],
+  "spring_left":[1539,1084,10],
+  "spring_right":[1744,1085,10],
+  "passage_apex":[1637,984,5],
+  "empty_support_top_left":[1448,1082,7],
+  "empty_support_top_right":[1815,1082,7],
+  "warning":"Rear view seen across the pool. Near frontal, still perspective. Outer posts and basin edges are separate objects. Springer and top of empty support are close but not necessarily identical."
+ },
+ "camera_guesses":[
+  {"page":"n41","azimuth_deg_center_to_eye":205,"range_m":50,"eye_m":1.6,"aim_m":13,"status":"Try range 44–56 m. Southwest quadrant inferred from decorated face and visible return. Source verticals may be corrected."},
+  {"page":"n43","azimuth_deg_center_to_eye":353,"range_m":95,"eye_m":1.6,"aim_m":12,"status":"Use only as a north-side diagnostic. Camera could be farther and offset from the apparent basin center."}
+ ]
+}

@@ -1,0 +1,18 @@
+# R1AO · Independent Astoria page and plan review
+
+I checked all nine open observations against six distinct JPEGs in the private Queens cache. All six SHA-256 names matched the bytes and the decoded images in the first R1AO Pages.html (2,061,414 source bytes). Each exact ID and observation matched one [review](../../research/r1/fortyfirst/queens/review.csv), scope and [trace](../../research/r1/fortyfirst/queens/trace.csv) entry. All nine entries in the built Astoria archive catalog matched the reader data including limits, next checks, locators and hashes. The five district, one proposed and three rejected readings warrant **no placement at 33rd Street and 31st Avenue**.
+
+## Visual challenges
+
+I read each scan, enlarging the heavy folio numerals. The first two and the October and July proceedings were examined in pairs. I also examined the clipped December report and the two columns of the county history at full size.
+
+* Archive leaf `37_w400.jpg` (4e824a…) has a heavily inked upper-right folio resembling **87**. Use the leaf key, 5 October 1801 and the text immediately above [279] for retrieval. The numeral alone is ambiguous. The board requires two large craft and two passenger rowboats. It separately sets a future letting. No logged crossing or named Long Island terminal appears.
+* On p100 the report dated 2 August under the 5 August 1802 heading assigns $30 annually to Richard Smith. The adjacent $50 belongs to Weehawk. On the 29 October 1810 leaf around [328] the 14–5 division ends above the committee account. Smith formerly kept this ferry. His six-year offer at $125 annually and the committee's proposed May 1811 start leave a continuity gap. Repair of the well and ferry stairs cannot locate an inland farm.
+* On p655 the July 1811 direction covers only craft Smith declines. On p796 the heading is a later January meeting with its right edge clipped. The **30 December 1811 signature** anchors the report. The $2,960 and $1,040 bonds sum to $4,000. The text says the purchase was completed and the report agreed to, yet a deed and title examination remain prospective. Keep the distinction between agreement and verified conveyance.
+* On p272 the Halsey paragraph explicitly gives local stone, Fulton Street near the ferry and 1840. Bragaw's separate lower-right recollection of the Delafield homestead gives no matching material specification. Even the stone house opposite one ferry hotel in the upper-right reminiscence cannot safely be equated with either residence.
+
+## Screen controls and limits
+
+I visually compared all five fresh `pack/QA/areas/astoria_33_31-*.jpg` captures in the 1280 × 840 set, with an additional native-size crop of the mixed 1924 view. Each matched its report hash, embedded reader map and restored R1AN frame byte for byte. The areas report index begins `5baad644`, errors empty. All five states were ready with selected ID `5zhs-2jue-212751-0`. Matched 1924 withholds 33-02. Switching to 2026 records places the orange outline over the pale band with a 102-year warning. The 1951 comparison falls in dark imagery. Roof strips and road markings in 1996 and 2024 give modern context. No shoreline is in frame. I did not measure the caption's approximate 10 m offset.
+
+Earlier reader screenshots 14, 22, 25 and 31 at 1280 pixels show distinct questions about the 1782 ferry, the shared 1794 advertisement and the 1908 street pair. These are caption and citation comparisons only. I did not transcribe those older pages again. The first book QA log stopped at a Bronx notice assertion before Queens. This audit covers the embedded Queens data and actual plan screenshots. The separate reader interaction replay is outside this check. No historical approval follows.

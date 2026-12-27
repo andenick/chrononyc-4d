@@ -1,0 +1,44 @@
+{
+ "TAX": {
+  "url": "https://data.cityofnewyork.us/resource/i38t-6if2.json?%24select=bbl%2Cblock%2Clot%2Ccondo_flag%2Ceffective_tax_year%2Cbill_bbl_flag%2Cthe_geom&%24where=bbl+in+%28%274005910009%27%2C%274006490055%27%2C%274006490056%27%2C%274006490057%27%2C%274006490157%27%2C%274006497501%27%29&%24limit=500",
+  "utc": "2026-12-27T11:19:37.303325+00:00",
+  "http": 200,
+  "sha256": "f92823e9b923a9accdf948c9cb83372dde588b57778e86be9504391228c29f8b",
+  "id": "i38t-6if2"
+ },
+ "CHANGE": {
+  "url": "https://data.cityofnewyork.us/resource/qt5r-nqxp.json?%24select=bbl%2Cfield%2Cold_value%2Cnew_value%2Ctype%2Cversion&%24where=bbl+in+%28%274005910009%27%2C%274006490055%27%2C%274006490056%27%2C%274006490057%27%2C%274006490157%27%2C%274006497501%27%29+and+field+in+%28%27YearBuilt%27%2C%27NumBldgs%27%2C%27NumFloors%27%2C%27LotArea%27%2C%27yearbuilt%27%2C%27numbldgs%27%2C%27numfloors%27%2C%27lotarea%27%29&%24limit=500",
+  "utc": "2026-12-27T11:19:37.886258+00:00",
+  "http": 200,
+  "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "id": "qt5r-nqxp"
+ },
+ "LEG": {
+  "url": "https://data.cityofnewyork.us/api/views/8h5j-fqxa.json",
+  "utc": "2026-12-27T11:19:38.632587+00:00",
+  "http": 200,
+  "sha256": "dbd8cc8077595d78610de324d4fd7a5d5f7c9d30b61a2493252ccfa812c8eb37",
+  "id": "8h5j-fqxa"
+ },
+ "MAST": {
+  "url": "https://data.cityofnewyork.us/api/views/bnx9-e6tj.json",
+  "utc": "2026-12-27T11:19:39.242132+00:00",
+  "http": 200,
+  "sha256": "8901750fe6737a99d92a60fd30ac2dc98081ca670502b6c89f82926273b9b83b",
+  "id": "bnx9-e6tj"
+ },
+ "BASE": {
+  "url": "https://data.cityofnewyork.us/resource/8h5j-fqxa.json?%24select=document_id%2Cblock%2Clot%2Cpartial_lot%2Cproperty_type%2Cstreet_number%2Cstreet_name%2Cgood_through_date&%24where=borough%3D4+and+%28%28block%3D649+and+lot+in+%2855%2C56%2C57%2C157%2C7501%29%29+or+%28block%3D591+and+lot%3D9%29%29&%24limit=500",
+  "utc": "2026-12-27T11:19:58.357581+00:00",
+  "http": 200,
+  "sha256": "f0718b01cdde1b77a20ca1cca62abe0ec90d14c0648e1dd5c5ef12759007d304",
+  "id": "8h5j-fqxa"
+ },
+ "INDEX0": {
+  "url": "https://data.cityofnewyork.us/resource/bnx9-e6tj.json?%24select=document_id%2Cdoc_type%2Cdocument_date%2Crecorded_datetime&%24where=document_id+in+%28%272007110900604001%27%2C%272007110900604002%27%2C%272007110900604003%27%2C%272007110900604004%27%2C%272007110900604005%27%2C%272010100601221001%27%2C%272010100601221002%27%2C%272010112400424001%27%2C%272010120100325001%27%2C%272010120100375001%27%2C%272010121400763001%27%2C%272010121400794001%27%2C%272010123001046001%27%2C%272010123001046002%27%29&%24limit=500",
+  "utc": "2026-12-27T11:19:59.015556+00:00",
+  "http": 200,
+  "sha256": "10b07d893c4abd2b63bad42e7b23a5898616c050c75b3f1a737bfe495d4de334",
+  "id": "bnx9-e6tj"
+ }
+}

@@ -1,0 +1,393 @@
+{
+  "design": "7deef44b96139671bb65f435e832e0f48ea0527112e315bf3e8b69d26527f53a",
+  "retained": [
+    "c04p37",
+    "c04p100",
+    "c05p381",
+    "c05p655",
+    "c05p796",
+    "mu298"
+  ],
+  "sources": {
+    "c05p655": {
+      "url": "https://archive.org/download/minutescommonco05coungoog/page/655_w400.jpg",
+      "utc": "2026-12-27T18:58:12.772660+00:00",
+      "sha256": "93dd94296a80f1d4ff9372107429415a0a5b61e9890aa0988623202224e0ff04",
+      "status": 200,
+      "size": 210698
+    },
+    "c04p103": {
+      "url": "https://archive.org/download/minutescommonco04coungoog/page/103_w400.jpg",
+      "utc": "2026-12-27T18:58:12.576390+00:00",
+      "sha256": "078bdd59ea6d75d3dcd7cd814040bab9cf4bba279a45215742f4fdb9a0f03541",
+      "status": 200,
+      "size": 419976
+    },
+    "c04p101": {
+      "url": "https://archive.org/download/minutescommonco04coungoog/page/101_w400.jpg",
+      "utc": "2026-12-27T18:58:10.849465+00:00",
+      "sha256": "f62ad72855dc388363a7a45e8feac18f25b82237f06e4d23081178336642a3eb",
+      "status": 200,
+      "size": 599665
+    },
+    "c04p100": {
+      "url": "https://archive.org/download/minutescommonco04coungoog/page/100_w400.jpg",
+      "utc": "2026-12-27T18:58:10.849002+00:00",
+      "sha256": "369ceb5aa04d5c007c2ce04b8c44eb5b184110f8acc5f1887883a7aced1ab694",
+      "status": 200,
+      "size": 552085
+    },
+    "c04p102": {
+      "url": "https://archive.org/download/minutescommonco04coungoog/page/102_w400.jpg",
+      "utc": "2026-12-27T18:58:10.849903+00:00",
+      "sha256": "a510a7e062e47a44e66be0a9f9743e90c22ecabee70ae546e9982f99ed6c6111",
+      "status": 200,
+      "size": 471893
+    },
+    "c05p796": {
+      "url": "https://archive.org/download/minutescommonco05coungoog/page/796_w400.jpg",
+      "utc": "2026-12-27T18:57:55.437715+00:00",
+      "sha256": "104f7eff9f6ff6d11cb4fe822d6e00340b863ada3669a72d64d4ea33a9b8f175",
+      "status": 200,
+      "size": 206610
+    },
+    "c05p797": {
+      "url": "https://archive.org/download/minutescommonco05coungoog/page/797_w400.jpg",
+      "utc": "2026-12-27T18:57:55.437869+00:00",
+      "sha256": "cf1b52f0175845c3af4d4488521f73a4a9e6cdf04788891abcb51455a8fc4117",
+      "status": 200,
+      "size": 199611
+    },
+    "c05p665": {
+      "url": "https://archive.org/download/minutescommonco05coungoog/page/665_w400.jpg",
+      "utc": "2026-12-27T18:57:55.437109+00:00",
+      "sha256": "614b12d4420d22a976ce1eb2770eaa58fb5ccb3dd18e2a585d4a1142a22ee6ea",
+      "status": 200,
+      "size": 168536
+    },
+    "c05p384": {
+      "url": "https://archive.org/download/minutescommonco05coungoog/page/384_w400.jpg",
+      "utc": "2026-12-27T18:57:22.050311+00:00",
+      "sha256": "15f453a2444ad027755455f8996b58805eab033a433c98a37022273d03d32def",
+      "status": 200,
+      "size": 201468
+    },
+    "c05p381": {
+      "url": "https://archive.org/download/minutescommonco05coungoog/page/381_w400.jpg",
+      "utc": "2026-12-27T18:57:20.522064+00:00",
+      "sha256": "9c653636ea2d1c8643c5e06642e1d44d4d36fa77d8c7d3e4b1f87d01aeef2250",
+      "status": 200,
+      "size": 186890
+    },
+    "c05p383": {
+      "url": "https://archive.org/download/minutescommonco05coungoog/page/383_w400.jpg",
+      "utc": "2026-12-27T18:57:20.522623+00:00",
+      "sha256": "1b09968143530e943fcc33b8ad115637b8ae7d15675d8139cdbd4f46f28b8e01",
+      "status": 200,
+      "size": 183448
+    },
+    "c05p382": {
+      "url": "https://archive.org/download/minutescommonco05coungoog/page/382_w400.jpg",
+      "utc": "2026-12-27T18:57:20.522309+00:00",
+      "sha256": "d6c85da4ac750fac5127c3fd9e68cc70b9392925c9a8fbb18ef52d6795cadbce",
+      "status": 200,
+      "size": 210083
+    },
+    "mu297": {
+      "url": "https://archive.org/download/historyofqueensc00unse/page/n297_w950.jpg",
+      "utc": "2026-12-27T18:57:00.684315+00:00",
+      "sha256": "e806c595f514f8c4f2a829c46a838a703cc44ad18c98b0de38edfa79636db276",
+      "status": 200,
+      "size": 402757
+    },
+    "mu299": {
+      "url": "https://archive.org/download/historyofqueensc00unse/page/n299_w950.jpg",
+      "utc": "2026-12-27T18:57:01.562916+00:00",
+      "sha256": "54c1e1ddcb9cb85e79672b09baff285ec6f9146c9f54f4af769bdcb4af4b25eb",
+      "status": 200,
+      "size": 478092
+    },
+    "mu298": {
+      "url": "https://archive.org/download/historyofqueensc00unse/page/n298_w950.jpg",
+      "utc": "2026-12-27T18:57:01.126584+00:00",
+      "sha256": "3557ff06f17bf124cefe574eacbe4fe580ef58783b43e9d7f62da034a84bcc8e",
+      "status": 200,
+      "size": 376190
+    },
+    "on90": {
+      "url": "https://archive.org/download/cu31924032193769/page/n90_w730.jpg",
+      "utc": "2026-12-27T18:57:00.639122+00:00",
+      "sha256": "2ea925302a677d8235dc454a26f781e0564f1840956a2625c620311b80da16e5",
+      "status": 200,
+      "size": 444139
+    },
+    "on60": {
+      "url": "https://archive.org/download/cu31924032193769/page/n60_w730.jpg",
+      "utc": "2026-12-27T18:56:56.478502+00:00",
+      "sha256": "28ecc1ac96c0c8afab44c0e66a95bde9efb33a37af41fb925045a5a41aa0b102",
+      "status": 200,
+      "size": 408234
+    },
+    "on59": {
+      "url": "https://archive.org/download/cu31924032193769/page/n59_w730.jpg",
+      "utc": "2026-12-27T18:56:55.263808+00:00",
+      "sha256": "2c4336f2c159beaf3eb7e67db859034a9a64c6ac1c27e73266d4b6239feb73a3",
+      "status": 200,
+      "size": 434575
+    },
+    "on61": {
+      "url": "https://archive.org/download/cu31924032193769/page/n61_w730.jpg",
+      "utc": "2026-12-27T18:56:59.338494+00:00",
+      "sha256": "f3aea4a8ed175f28c184283ea9e2d0fe6400b10a8e05b45a35f7cbc67cce5d05",
+      "status": 200,
+      "size": 403697
+    },
+    "metaon": {
+      "url": "https://archive.org/metadata/cu31924032193769",
+      "utc": "2026-12-27T18:56:52.479336+00:00",
+      "sha256": "43cf6a88ab377ad0f6c1e6f95fd79a82451988a0ce95615cd4c644586fe1ad43",
+      "status": 200,
+      "size": 5990
+    },
+    "metade": {
+      "url": "https://archive.org/metadata/pedigreeofdelafi00dela",
+      "utc": "2026-12-27T18:56:54.830731+00:00",
+      "sha256": "f7bc293f81f352f8243d7f39fa3272014cf1ecb8b934430bf193f80717ebb458",
+      "status": 200,
+      "size": 18696
+    },
+    "metafc": {
+      "url": "https://archive.org/metadata/ldpd_11290561_000",
+      "utc": "2026-12-27T18:56:52.854806+00:00",
+      "sha256": "951449f52ba1d0eccd2f4846b5da648bbe6414ecc3697c59688dc340e3cc9fde",
+      "status": 200,
+      "size": 6003
+    },
+    "metafo": {
+      "url": "https://archive.org/metadata/cu31924072077286",
+      "utc": "2026-12-27T18:56:53.475516+00:00",
+      "sha256": "2cca2d4d2ebed7345b38bd4f21a1ddbb6a075667aa22238a699c04fbd75362e4",
+      "status": 200,
+      "size": 6278
+    },
+    "metafe": {
+      "url": "https://archive.org/metadata/acompilationfer00coungoog",
+      "utc": "2026-12-27T18:56:52.540919+00:00",
+      "sha256": "e4d01db2430d619f11c66bec7aa1a90a7e4b37748bbd97d445928b21531bb75b",
+      "status": 200,
+      "size": 94932
+    },
+    "metamu": {
+      "url": "https://archive.org/metadata/historyofqueensc00unse",
+      "utc": "2026-12-27T18:56:52.540528+00:00",
+      "sha256": "498b49ede705b9fab493df3df705f5e137d71734fd3a609d766abecab5c15f3f",
+      "status": 200,
+      "size": 114263
+    },
+    "ia4": {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28Queens%29+AND+title%3A%28street%29+AND+date%3A%5B1860+TO+1930%5D&output=json&rows=120&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date",
+      "utc": "2026-12-27T18:55:14.662775+00:00",
+      "sha256": "d9e201ad7000a64a8089cd411892a1425a8cb032b8308e62411855ea32f9c593",
+      "status": 200,
+      "size": 2703
+    },
+    "ia5": {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28Queens%29+AND+title%3A%28house%29+AND+date%3A%5B1890+TO+1930%5D&output=json&rows=120&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date",
+      "utc": "2026-12-27T18:55:14.890143+00:00",
+      "sha256": "ce37086063bd7bd83025e4f338b382592f4ec1cb9f62ec3fc27c2438e85fe378",
+      "status": 200,
+      "size": 2683
+    },
+    "ia6": {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28Long+Island%29+AND+title%3A%28villa%29+AND+date%3A%5B1800+TO+1930%5D&output=json&rows=120&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date",
+      "utc": "2026-12-27T18:55:14.960084+00:00",
+      "sha256": "98ab75c274f1280d7f5f70306074830b6d31df4297834375c7a4940ff842d577",
+      "status": 200,
+      "size": 346
+    },
+    "ia2": {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28Delafield%29+AND+date%3A%5B1790+TO+1930%5D&output=json&rows=120&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date",
+      "utc": "2026-12-27T18:55:12.464362+00:00",
+      "sha256": "684640ca20d81f4ea01968adf8d210e8def729b62de54572f95aa4589365c126",
+      "status": 200,
+      "size": 2843
+    },
+    "ia3": {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28newtown%29+AND+title%3A%28queens%29+AND+date%3A%5B1730+TO+1930%5D&output=json&rows=120&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date",
+      "utc": "2026-12-27T18:55:12.781940+00:00",
+      "sha256": "5016f2910ce531c4b706dfa97b0b1cfdff0baba7b3ca32c107ecb3e4824b8734",
+      "status": 200,
+      "size": 2045
+    },
+    "ia1": {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28New+York%29+AND+title%3A%28ferry%29+AND+date%3A%5B1800+TO+1930%5D&output=json&rows=120&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date",
+      "utc": "2026-12-27T18:55:12.158605+00:00",
+      "sha256": "63bb4cfbd7b6d802e61551307b5a8362029c9f6ceae1a0c3eda652dfaeb7f8cb",
+      "status": 200,
+      "size": 10255
+    },
+    "ia0": {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28New+York+City%29+AND+title%3A%28ferries%29+AND+date%3A%5B1850+TO+1930%5D&output=json&rows=120&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date",
+      "utc": "2026-12-27T18:55:11.538557+00:00",
+      "sha256": "c1f55cb0704c456b794bfb47c052dab73a97113b8c6244bf806b7f928f75e24b",
+      "status": 200,
+      "size": 2719
+    },
+    "c30p233": {
+      "url": "https://archive.org/download/minutescommonco30coungoog/page/233_w400.jpg",
+      "utc": "2026-12-27T18:55:05.937510+00:00",
+      "sha256": "037fdb602964b6475345c5a129f196b11117abde483060d30389b9cb27fc791f",
+      "status": 200,
+      "size": 75800
+    },
+    "c30p234": {
+      "url": "https://archive.org/download/minutescommonco30coungoog/page/234_w400.jpg",
+      "utc": "2026-12-27T18:55:10.575718+00:00",
+      "sha256": "a9da414d23035ab81f72f44171412d1c1e52476a0d26e69282e8e6cdd1c96907",
+      "status": 200,
+      "size": 70335
+    },
+    "c30p232": {
+      "url": "https://archive.org/download/minutescommonco30coungoog/page/232_w400.jpg",
+      "utc": "2026-12-27T18:55:04.769499+00:00",
+      "sha256": "e918d9843c83472032b3655c24dabcbdbae12dc0270b64e1714e35bf42c94ac2",
+      "status": 200,
+      "size": 79602
+    },
+    "meta30": {
+      "url": "https://archive.org/metadata/minutescommonco30coungoog",
+      "utc": "2026-12-27T18:55:04.075960+00:00",
+      "sha256": "3eb22ded8b1bd6b0e2d7184e281bbbaf69c722f0e3ca44dc573bdd0ebb7e5e39",
+      "status": 200,
+      "size": 183464
+    },
+    "c05p378": {
+      "url": "https://archive.org/download/minutescommonco05coungoog/page/378_w400.jpg",
+      "utc": "2026-12-27T18:55:03.702068+00:00",
+      "sha256": "ea691b2e2ff5fa81947cb941c777e05d29c68ee92496a2f7d92fdab4066cacfa",
+      "status": 200,
+      "size": 204254
+    },
+    "c05p379": {
+      "url": "https://archive.org/download/minutescommonco05coungoog/page/379_w400.jpg",
+      "utc": "2026-12-27T18:55:03.718402+00:00",
+      "sha256": "cb82e6a43442f35aa4c8b2bf73f874b485fac750c8fd2626aeda955005966631",
+      "status": 200,
+      "size": 215576
+    },
+    "c05p377": {
+      "url": "https://archive.org/download/minutescommonco05coungoog/page/377_w400.jpg",
+      "utc": "2026-12-27T18:55:02.145993+00:00",
+      "sha256": "283577752617ebac40fa5e359a9707286cc369959c67e4f734da9ea0b76876b1",
+      "status": 200,
+      "size": 141532
+    },
+    "c05p375": {
+      "url": "https://archive.org/download/minutescommonco05coungoog/page/375_w400.jpg",
+      "utc": "2026-12-27T18:55:00.729409+00:00",
+      "sha256": "013aa88147bde9598959e333825c6241db1c5246d1c433c49a2770932e3d0cd5",
+      "status": 200,
+      "size": 199961
+    },
+    "c05p376": {
+      "url": "https://archive.org/download/minutescommonco05coungoog/page/376_w400.jpg",
+      "utc": "2026-12-27T18:55:01.691482+00:00",
+      "sha256": "f9993e7326e89ccf26ccd71a49e4141ddc6ef854df3dd905283c457895ee3a74",
+      "status": 200,
+      "size": 218367
+    },
+    "meta05": {
+      "url": "https://archive.org/metadata/minutescommonco05coungoog",
+      "utc": "2026-12-27T18:55:00.360299+00:00",
+      "sha256": "cf1be20d27d8f883a879b553d3b0282b4a4bec31d357414d114c383902931feb",
+      "status": 200,
+      "size": 148456
+    },
+    "c04p99": {
+      "url": "https://archive.org/download/minutescommonco04coungoog/page/99_w400.jpg",
+      "utc": "2026-12-27T18:55:00.355125+00:00",
+      "sha256": "133b4647549584c2823e3d322b4c5220993cc4744f395251ccd2fc72b4a66151",
+      "status": 200,
+      "size": 543074
+    },
+    "c04p96": {
+      "url": "https://archive.org/download/minutescommonco04coungoog/page/96_w400.jpg",
+      "utc": "2026-12-27T18:54:58.156363+00:00",
+      "sha256": "326233612dece074fd4a6095d3891acafef2903625a7d367e445360bf11605ca",
+      "status": 200,
+      "size": 575633
+    },
+    "c04p97": {
+      "url": "https://archive.org/download/minutescommonco04coungoog/page/97_w400.jpg",
+      "utc": "2026-12-27T18:54:58.796918+00:00",
+      "sha256": "e8ba6cf884ab6bf689bfbb8b14a315aabe725ad9af76999b3131220fd73c5002",
+      "status": 200,
+      "size": 557155
+    },
+    "c04p98": {
+      "url": "https://archive.org/download/minutescommonco04coungoog/page/98_w400.jpg",
+      "utc": "2026-12-27T18:54:58.889048+00:00",
+      "sha256": "9e4835e0f2d430667bed18e7e793b45abe56a6e1f37d33aac4cad6ce69d3d827",
+      "status": 200,
+      "size": 557164
+    },
+    "c04p95": {
+      "url": "https://archive.org/download/minutescommonco04coungoog/page/95_w400.jpg",
+      "utc": "2026-12-27T18:54:57.780069+00:00",
+      "sha256": "9cf3ce98a1ad68891bbc861a0cfc060b7976e9977414072875decd56ba2b724d",
+      "status": 200,
+      "size": 627182
+    },
+    "c04p38": {
+      "url": "https://archive.org/download/minutescommonco04coungoog/page/38_w400.jpg",
+      "utc": "2026-12-27T18:54:56.430342+00:00",
+      "sha256": "3cadf772b7fb66f6c39d93bdacbc967f7b782e1801552b9990fae747a7903274",
+      "status": 200,
+      "size": 196098
+    },
+    "c04p36": {
+      "url": "https://archive.org/download/minutescommonco04coungoog/page/36_w400.jpg",
+      "utc": "2026-12-27T18:54:56.096931+00:00",
+      "sha256": "ec904ffb505723f04a83e0379cf39c97a946c192b7ef8252dc6029250caab0ce",
+      "status": 200,
+      "size": 214101
+    },
+    "c04p37": {
+      "url": "https://archive.org/download/minutescommonco04coungoog/page/37_w400.jpg",
+      "utc": "2026-12-27T18:54:56.099564+00:00",
+      "sha256": "4e824ae3d9a5081648380c6fe19d81cd7dde468df83eb45acd516dd112bf7478",
+      "status": 200,
+      "size": 528941
+    },
+    "meta04": {
+      "url": "https://archive.org/metadata/minutescommonco04coungoog",
+      "utc": "2026-12-27T18:54:56.095956+00:00",
+      "sha256": "17f2a3be05ccc2f3f00b29e2281604fdd26223b1d66e4db0d2f74a260004520f",
+      "status": 200,
+      "size": 140298
+    }
+  },
+  "prior": {
+    "read": {
+      "index": "586d4f2e11f38e6a3a81f5f439139f0477ed2c9104a35c1af35ff8933ca2fd2e",
+      "captures": {
+        "1280-astoria_33_31-14-0.jpg": "5cd34d797d02dcda827cfba9113f89486b94d44f2b1e735c0c423d2afeb7fae4",
+        "1280-astoria_33_31-17-0.jpg": "83961b9314261e1d98da1a676d59daa271b8a629db9ba0eac3e9582c95f86954",
+        "1280-astoria_33_31-22-0.jpg": "b1b595eaa07c69901eb65e7283056a885f59abb9af68b7dc1b693d91045c5e7a",
+        "1280-astoria_33_31-23-0.jpg": "50ad54514c4fbd964636c752a985f4bcadb745caab1345a49e2c77678ff0ac02",
+        "1280-astoria_33_31-25-0.jpg": "f4585685f7cbe0b20ce4659d53a9d8d5efb5a18a000a7febd16dcc9efd029e34",
+        "1280-astoria_33_31-31-0.jpg": "e7b4b766f51c85795febfb71aa8154705b6490538f6201d7c2dfc0f373553847"
+      }
+    },
+    "areas": {
+      "index": "623b622a927d12591e7a6ef56ce4aa377b4554cf5ea1738b16b3b4b7b3d6877e",
+      "captures": {
+        "astoria_33_31-1924-1924.jpg": "7f257f004accf76f235dcf8953172554935d4297ed7379287677a0e4ca23a6ba",
+        "astoria_33_31-1924-2026.jpg": "98ebc1d4b6d4ab5367d01936fe3909a2ecd463e69757c94ac2f62b53d37382df",
+        "astoria_33_31-1951-2026.jpg": "a1e19863f60fc304be83f7cb124085788f6491496cd5b937ea1b9b611c2d5b64",
+        "astoria_33_31-1996-2026.jpg": "500ed49db2be3011dcb4505855bfd5b1917ab6253a8c72cc9e729a32ba420158",
+        "astoria_33_31-2024-2026.jpg": "31bc5cd53339672115534bef555333d5092799846551f5493dec516c92b6eeea"
+      }
+    }
+  }
+}

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ChronoNYC 4D · Footprint comparisons</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.45 system-ui,sans-serif;color:#19393d;background:#f8f6ef}
+header{background:#102d35;color:#fff;padding:24px max(5vw,calc(50vw - 564px))}header small{font-weight:700;color:#9ce4d6;letter-spacing:1.5px}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.1;margin:10px 0}h1{font-size:clamp(32px,4vw,48px)}h2{font-size:30px}
+main{max-width:1180px;margin:auto;padding:20px 26px 48px}p{max-width:850px;margin:9px 0}nav,.picker,.photos{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+label{min-width:0;font-size:14px;font-weight:600}select,button,input{color:inherit;font:16px/1.4 system-ui;width:100%;min-height:45px;border:1px solid #749396;background:white;border-radius:6px;padding:9px;margin-top:4px}
+button{cursor:pointer;background:#125958;color:white;border-color:transparent;font-weight:600}button:hover{background:#0b403e}button:disabled{opacity:.5}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #c36724}
+.picker{grid-template-columns:minmax(0,1fr) 130px 130px;align-items:end;margin:12px 0 20px}
+#info{font-size:14px;color:#375c62;overflow-wrap:anywhere}#warning{padding:10px 14px;border-left:4px solid #b44826;background:#eee8d9}
+.photos{grid-template-columns:repeat(2,minmax(0,1fr));margin:15px 0}figure{margin:0;background:#102d35;color:white;border-radius:7px;overflow:hidden}
+img{width:100%;display:block;cursor:zoom-in}figcaption{display:flex;justify-content:space-between;padding:9px 12px;font-size:14px}
+figcaption strong{color:#9ce4d6}footer{border-top:1px solid #b8cac7;padding-top:12px;font-size:14px}dialog{padding:0;max-width:min(96vw,1200px);width:100%;border:0;background:#102d35;color:#fff}
+dialog::backdrop{background:#061217ce}dialog img{cursor:zoom-out;object-fit:contain;max-height:83vh}
+@media(max-width:760px){main{padding:15px 14px}header{padding:18px 14px}.photos,nav,.picker{grid-template-columns:1fr 1fr;gap:8px}.photos{grid-template-columns:100%}.picker label,nav label:last-child{grid-column:1/-1}.picker{margin-bottom:14px}figcaption{font-size:12px}h2{font-size:24px}}
+</style>
+<header><small>CHRONONYC 4D &nbsp; / &nbsp; R1 OPEN</small><h1>Where the old maps ended</h1>
+<p>Inspect 252 records in 838 paired views. Each pair shows the original aerial on the left and the built app at the same location on the right.</p></header>
+<main>
+<nav>
+<label>Area<select id="area">
+<option value="">All four areas</option><option value="union_square">Union Square</option><option value="astoria_33_31">Astoria · 33rd St &amp; 31st Ave</option>
+<option value="charlotte_st">Charlotte Street</option><option value="eastern_pkwy">Eastern Parkway</option><option value="separate_3029669">Separate Brooklyn case</option>
+</select></label>
+<label>Show<select id="task"><option value="">All inspection records</option><option value="edge">Crossed previous edge</option><option value="outside">Beyond previous image</option><option value="seam">Scan damage</option></select></label>
+<label>Find a building<input type="search" id="query" placeholder="Address, BIN or record ID"></label>
+</nav>
+<div class="picker">
+<label>Record<select id="record"></select></label><button id="prev">← Previous</button><button id="next">Next →</button></div>
+<div aria-live="polite"><h2 id="title"></h2><p id="info"></p><p id="warning"></p></div>
+<div class="photos"></div>
+<footer><p>Orange marks the selected shape. Cyan marks the old image boundary. Pink bands mark scan damage. White outlines intersect those bands, and gold outlines mark other records near or outside the old boundary. Tap a pair to enlarge it.</p>
+<p>These outlines combine different dates and may include disputed geometry. They cannot establish that a structure was present. The 192 edge and outside records have four comparisons each. The other 60 records show affected dates only. Ten of the edge or outside records also intersect a damaged band.</p>
+<p>NYC Office of Technology and Innovation, CC BY 4.0, cropped, projected and compressed for private review. Left panels use a separate sample from the source tiles. Right panels are WebGL canvas captures. Dark areas have no comparison image. All historical decisions remain open.</p></footer>
+<dialog><button>Close image</button><img alt="Enlarged aerial compared with the selected outline"></dialog>
+</main>
+<script>
+const records=/*DATA*/[];
+const el=id=>document.getElementById(id);
+let list=[];
+function view(index){
+ const item=list[index];
+ el('record').selectedIndex=index;
+ el('next').disabled=el('prev').disabled=list.length<2;
+ document.querySelector('.photos').replaceChildren();
+ el('warning').hidden=!item;
+ if(!item){el('title').textContent='No matching records';el('info').textContent='Try a shorter search or change the filters.';return}
+ el('title').textContent=item.label;
+ const area=Array.from(el('area').options).find(o=>o.value===item.area).text;
+ el('info').textContent=[(index+1)+' of '+list.length,area,item.bin?'BIN '+item.bin:'',item.id,Math.round(item.span_m)+' m across each half'].filter(Boolean).join(' · ');
+ el('warning').textContent=(item.prior==='inside'?'Within the previous map. ':item.prior==='edge'?'Crossed the previous image boundary. ':'Outside the previous image. ')+(item.seam?'Exclude damaged parts of the '+item.images.filter(p=>p.seam).map(p=>p.year).join(' and ')+' imagery from ground checks.':'Historical position and dimensions remain unverified.');
+ if(item.bin==='2117970')el('warning').textContent+=' A roof in 1996 gives way to outdoor courts by 2024. The transition date is unresolved.';
+ for(const pair of item.images){
+  const card=document.createElement('figure');
+  const caption=document.createElement('figcaption');
+  const left=document.createElement('strong');left.textContent=pair.year+' · Source tiles';
+  caption.append(left,'Viewer · mixed dates');
+  const img=document.createElement('img');img.alt=pair.year+' aerial and coverage view for '+item.label;
+  img.src=pair.url;img.tabIndex=0;img.title='Original comparison SHA-256 · '+pair.hash;
+  img.onclick=()=>{document.querySelector('dialog img').src=img.src;document.querySelector('dialog').showModal()};
+  img.onkeydown=e=>{if(e.key==='Enter')img.click()};
+  card.append(caption,img);
+  document.querySelector('.photos').append(card);
+ }
+}
+function filter(){
+ const area=el('area').value,task=el('task').value,query=el('query').value.trim().toLowerCase();
+ list=records.filter(r=>(!area||r.area===area)&&(!task||(task==='seam'?r.seam:r.prior===task))&&[r.id,r.label,r.bin].join(' ').toLowerCase().includes(query));
+ el('record').replaceChildren(...list.map((r,i)=>new Option(r.label+' · '+(r.bin||r.id),i)));
+ view(list.length?0:-1);
+}
+el('prev').onclick=()=>view((el('record').selectedIndex+list.length-1)%list.length);
+el('next').onclick=()=>view((el('record').selectedIndex+1)%list.length);
+el('record').onchange=()=>view(el('record').selectedIndex);
+el('area').onchange=el('task').onchange=el('query').oninput=filter;
+document.querySelector('dialog').onclick=e=>e.currentTarget.close();
+filter();
+</script></html>

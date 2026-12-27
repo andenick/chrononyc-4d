@@ -1,0 +1,143 @@
+[
+  {
+    "key": "AXISMN",
+    "access": "public data",
+    "public_export": false,
+    "url": "https://data.cityofnewyork.us/resource/g6zj-tzgn.json?%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.9974+40.7308%2C-73.9834+40.7308%2C-73.9834+40.7408%2C-73.9974+40.7408%2C-73.9974+40.7308%29%29%27%29&%24select=street_nm%2Cold_st_nm%2Cstreetwidt%2Cfeat_type%2Cfeat_statu%2Cedit_date%2Cthe_geom&%24limit=3000",
+    "utc": "2026-12-27T02:01:34.306508+00:00",
+    "http": 200,
+    "mime": "application/json;charset=utf-8",
+    "bytes": 57274,
+    "sha256": "e2f90870ae5d71f56b8fe9642341d85c1a224620f6f99f9c864b8fbcfad3abc3"
+  },
+  {
+    "key": "AXISQN",
+    "access": "public data",
+    "public_export": false,
+    "url": "https://data.cityofnewyork.us/resource/g6zj-tzgn.json?%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.92888+40.75858%2C-73.91488+40.75858%2C-73.91488+40.76858%2C-73.92888+40.76858%2C-73.92888+40.75858%29%29%27%29&%24select=street_nm%2Cold_st_nm%2Cstreetwidt%2Cfeat_type%2Cfeat_statu%2Cedit_date%2Cthe_geom&%24limit=3000",
+    "utc": "2026-12-27T02:01:34.311404+00:00",
+    "http": 200,
+    "mime": "application/json;charset=utf-8",
+    "bytes": 37548,
+    "sha256": "70e0d1abaf41cc2e8931886a3ec141496dad1f521f2676404ebbecd0ff5162b3"
+  },
+  {
+    "key": "ALTMN",
+    "access": "public data",
+    "public_export": false,
+    "url": "https://data.cityofnewyork.us/resource/anjb-e5db.json?%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.9974+40.7308%2C-73.9834+40.7308%2C-73.9834+40.7408%2C-73.9974+40.7408%2C-73.9974+40.7308%29%29%27%29&%24select=bp_num%2Ccert_date%2Ceffect_dt%2Cchg_type%2Cproject_nm%2Cscanned%2Caltmaplink%2Caltmappdf%2Cstatus%2Cthe_geom&%24limit=500",
+    "utc": "2026-12-27T02:01:34.309043+00:00",
+    "http": 200,
+    "mime": "application/json;charset=utf-8",
+    "bytes": 2384,
+    "sha256": "cdb6200234779b6690df6e692445d25c4c739b0afddd67d3c77b5a504c538000"
+  },
+  {
+    "key": "ALTQN",
+    "access": "public data",
+    "public_export": false,
+    "url": "https://data.cityofnewyork.us/resource/anjb-e5db.json?%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.92888+40.75858%2C-73.91488+40.75858%2C-73.91488+40.76858%2C-73.92888+40.76858%2C-73.92888+40.75858%29%29%27%29&%24select=bp_num%2Ccert_date%2Ceffect_dt%2Cchg_type%2Cproject_nm%2Cscanned%2Caltmaplink%2Caltmappdf%2Cstatus%2Cthe_geom&%24limit=500",
+    "utc": "2026-12-27T02:01:35.244324+00:00",
+    "http": 200,
+    "mime": "application/json;charset=utf-8",
+    "bytes": 1004,
+    "sha256": "8074a8c3d7eef61a004ae5c1df8ee04e5d08bccc1fb63a97bc78407d9ecaf4aa"
+  },
+  {
+    "key": "cp417.pdf",
+    "access": "DCP scan",
+    "public_export": false,
+    "url": "https://nycdcp-dcm-alteration-maps.nyc3.digitaloceanspaces.com/cp417.pdf",
+    "utc": "2026-12-27T02:02:02.032893+00:00",
+    "http": 200,
+    "mime": "application/pdf",
+    "bytes": 3194316,
+    "sha256": "f2df92366ddc25f5910a2a6b070c44a29177da98b68f767f9b7531ea084c3c0e"
+  },
+  {
+    "key": "cp22301.pdf",
+    "access": "DCP scan",
+    "public_export": false,
+    "url": "https://nycdcp-dcm-alteration-maps.nyc3.digitaloceanspaces.com/cp22301.pdf",
+    "utc": "2026-12-27T02:02:02.030647+00:00",
+    "http": 200,
+    "mime": "application/pdf",
+    "bytes": 601488,
+    "sha256": "15b0a46ec1e48ed10c7b5543ba8d14cb0dbe351747ab2a84eaa4b9a3644e3d62"
+  },
+  {
+    "key": "cp5178.pdf",
+    "access": "DCP scan",
+    "public_export": false,
+    "url": "https://nycdcp-dcm-alteration-maps.nyc3.digitaloceanspaces.com/cp5178.pdf",
+    "utc": "2026-12-27T02:02:02.028331+00:00",
+    "http": 200,
+    "mime": "application/pdf",
+    "bytes": 658758,
+    "sha256": "75f7bfaa93d75890110e39213b0cb03d42ee353666a69d21ea8d53db28d03b83"
+  },
+  {
+    "key": "cp13967.pdf",
+    "access": "DCP scan",
+    "public_export": false,
+    "url": "https://nycdcp-dcm-alteration-maps.nyc3.digitaloceanspaces.com/cp13967.pdf",
+    "utc": "2026-12-27T02:02:02.027641+00:00",
+    "http": 200,
+    "mime": "application/pdf",
+    "bytes": 772079,
+    "sha256": "cd4ee24180844541ff0449d558f51ab095024eda00167be49fa30a1d50bcbfe5"
+  },
+  {
+    "key": "us_noaa_conus.tif",
+    "access": "NOAA grid",
+    "public_export": false,
+    "url": "https://cdn.proj.org/us_noaa_conus.tif",
+    "utc": "2026-12-27T02:02:02.589949+00:00",
+    "http": 200,
+    "mime": "image/tiff",
+    "bytes": 173029,
+    "sha256": "44611d823c48e5347500ee6afe40ff33d2b88cf817bf59f705ed4a4c3bd687d7"
+  },
+  {
+    "key": "us_noaa_nyhpgn.tif",
+    "access": "NOAA grid",
+    "public_export": false,
+    "url": "https://cdn.proj.org/us_noaa_nyhpgn.tif",
+    "utc": "2026-12-27T02:02:02.608928+00:00",
+    "http": 200,
+    "mime": "image/tiff",
+    "bytes": 8896,
+    "sha256": "0ad8982a7c3aff423aff0c29cfbaba3505486b36fd16c4920db0fb24685bb31b"
+  },
+  {
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Central%20Park_122894_1947_24000_geo.tif",
+    "key": "CENTRAL",
+    "access": "pd_inspection",
+    "utc": "2026-12-27T00:33:17+00:00",
+    "export_allowed_public_tiles": false,
+    "http": 200,
+    "sha256": "6d0f5fe2f26fdc92784673b670a85e1528a2f06958f5b2f76cdd6730a3c47365",
+    "size_bytes": 15027878
+  },
+  {
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Brooklyn_123124_1947_24000_geo.tif",
+    "key": "BROOKLYN",
+    "access": "pd_inspection",
+    "utc": "2026-12-27T00:33:17+00:00",
+    "export_allowed_public_tiles": false,
+    "http": 200,
+    "sha256": "9a6b41d409a17934510d59d7f13d1517c4d35836633b22c6220986b0908a7952",
+    "size_bytes": 15823751
+  },
+  {
+    "key": "STREET",
+    "access": "metadata",
+    "public_export": false,
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=Digital+City+Map+street+lines&limit=9",
+    "utc": "2026-12-27T02:00:57.870541+00:00",
+    "http": 200,
+    "mime": "application/json;charset=utf-8",
+    "bytes": 57112,
+    "sha256": "7fc005a1704ef075985722e9385922cb194371b87be4e9ce5015abd341d752ec"
+  }
+]

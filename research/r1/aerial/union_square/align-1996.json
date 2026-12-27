@@ -1,0 +1,203 @@
+{
+  "slug": "union_square",
+  "year": 1996,
+  "split_sha256": "56177326e41799cb43ca46fafc1bb6c68316d2da82e0a4913f6585047c0e405b",
+  "observations_sha256": "f4fc9a91b327e863d9fec21e4fc1944b08cbde70c567d746559fa43388904f45",
+  "source_png_sha256": "e663ca6f551bb564b28a7760cc61c88cba1822662e2ebc98fe36621b2a60e804",
+  "curbs_url": "https://data.cityofnewyork.us/resource/5xvt-8cbk.json?%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.99335+40.73325%2C-73.98745+40.73325%2C-73.98745+40.7384%2C-73.99335+40.7384%2C-73.99335+40.73325%29%29%27%29&%24limit=5000",
+  "samples": 11129,
+  "sampling_offset_uv": [
+    0,
+    -1
+  ],
+  "status": "candidate_only",
+  "accepted": false,
+  "before": {
+    "count": 8,
+    "mean_east_north_m": [
+      -0.221,
+      2.012
+    ],
+    "rmse_m": 2.576,
+    "median_m": 2.724,
+    "p95_m": 3.121,
+    "max_m": 3.121
+  },
+  "after": {
+    "count": 8,
+    "mean_east_north_m": [
+      -0.221,
+      1.448
+    ],
+    "rmse_m": 2.164,
+    "median_m": 2.279,
+    "p95_m": 2.833,
+    "max_m": 2.833
+  },
+  "points": [
+    {
+      "location": "Fifth Ave at E 16",
+      "source_id": "12225001833.0",
+      "uv": [
+        109.9787,
+        202.6018
+      ],
+      "observation": [
+        112,
+        198
+      ],
+      "before_m": [
+        0.99634,
+        2.59489
+      ],
+      "after_m": [
+        0.99634,
+        2.031
+      ]
+    },
+    {
+      "location": "Fifth Ave at E 16",
+      "source_id": "12225003922.0",
+      "uv": [
+        130.6847,
+        237.0094
+      ],
+      "observation": [
+        134,
+        236
+      ],
+      "before_m": [
+        1.63421,
+        0.56919
+      ],
+      "after_m": [
+        1.63421,
+        0.0053
+      ]
+    },
+    {
+      "location": "Park Ave South at E 18",
+      "source_id": "12225004666.0",
+      "uv": [
+        805.1666,
+        229.1994
+      ],
+      "observation": [
+        800,
+        226
+      ],
+      "before_m": [
+        -2.54677,
+        1.80408
+      ],
+      "after_m": [
+        -2.54677,
+        1.24019
+      ]
+    },
+    {
+      "location": "Park Ave South at E 18",
+      "source_id": "12225002893.0",
+      "uv": [
+        839.0828,
+        266.4541
+      ],
+      "observation": [
+        836,
+        262
+      ],
+      "before_m": [
+        -1.5196,
+        2.51159
+      ],
+      "after_m": [
+        -1.5196,
+        1.9477
+      ]
+    },
+    {
+      "location": "University Pl at E 13",
+      "source_id": "12225007929.0",
+      "uv": [
+        189.7508,
+        755.4134
+      ],
+      "observation": [
+        186,
+        752
+      ],
+      "before_m": [
+        -1.84887,
+        1.92478
+      ],
+      "after_m": [
+        -1.84887,
+        1.3609
+      ]
+    },
+    {
+      "location": "University Pl at E 13",
+      "source_id": "12225005173.0",
+      "uv": [
+        200.0336,
+        783.4253
+      ],
+      "observation": [
+        202,
+        780
+      ],
+      "before_m": [
+        0.96928,
+        1.93147
+      ],
+      "after_m": [
+        0.96928,
+        1.36758
+      ]
+    },
+    {
+      "location": "Irving Pl at E 15",
+      "source_id": "12225007817.0",
+      "uv": [
+        869.9685,
+        723.1737
+      ],
+      "observation": [
+        870,
+        718
+      ],
+      "before_m": [
+        0.01552,
+        2.91739
+      ],
+      "after_m": [
+        0.01552,
+        2.3535
+      ]
+    },
+    {
+      "location": "Irving Pl at E 15",
+      "source_id": "12225008620.0",
+      "uv": [
+        884.915,
+        753.2701
+      ],
+      "observation": [
+        886,
+        750
+      ],
+      "before_m": [
+        0.53483,
+        1.84397
+      ],
+      "after_m": [
+        0.53483,
+        1.28008
+      ]
+    }
+  ],
+  "candidate": {
+    "coverage": "complete",
+    "jpg_sha256": "da9b9c384cf93990c5fc273ba80884aff57bbc8ea01c7bf51aba7a742df5626f"
+  }
+}

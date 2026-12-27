@@ -1,0 +1,486 @@
+{
+ "approved": false,
+ "public": false,
+ "design": "8f621bba40a4b527684b96f6323f8042b5597003d7f37bd9d53ed942c2044bbd",
+ "app": "53f7d15ab91eb362174bcf3099854b1465c23aa5ed60f89fe8c38ef56f6f59e2",
+ "screens": {
+  "survey/bx-2024-07-01-bxFront": {
+   "source": "2bb8e49e1865b7c377dbdf8335fd62c92f54131453044644e4ec3f50c9a23a2b",
+   "failures": [],
+   "visible": 23043,
+   "ids": 76,
+   "outside_mm": {
+    "p95": 0.0,
+    "maximum": 0.513157,
+    "over20mm": 0
+   },
+   "vertical_mm": {
+    "p95": 0.603095,
+    "maximum": 2.316811,
+    "over20mm": 0
+   },
+   "plan": {
+    "pin": "3102ec4cf8d36d6a50dd2121efc95d724cc9f4e269a2d983cb395cbf264c2823",
+    "counts": {
+     "ground": 77,
+     "obscured": 54,
+     "edge": 60,
+     "sparse": 13,
+     "building": 17
+    },
+    "errors": []
+   }
+  },
+  "survey/bx-2024-07-01-bxCorner": {
+   "source": "3fdcb2076cd301eb5200a3070bcfe52695a036b06a8df3f0476accfcd57291b4",
+   "failures": [],
+   "visible": 8200,
+   "ids": 40,
+   "outside_mm": {
+    "p95": 0.0,
+    "maximum": 0.567411,
+    "over20mm": 0
+   },
+   "vertical_mm": {
+    "p95": 0.802135,
+    "maximum": 1.373484,
+    "over20mm": 0
+   },
+   "plan": {
+    "pin": "867bd80774af6c799c8979682e8b5a0ed2e36d81e472a1987a0fe3e4f4e40c14",
+    "counts": {
+     "ground": 102,
+     "obscured": 37,
+     "edge": 60,
+     "sparse": 13,
+     "building": 9
+    },
+    "errors": []
+   }
+  },
+  "survey/bx-2024-07-01-bxWalk": {
+   "source": "2695c93a73cfcd17197be2b4a987b99396397ae57bb60be2b1c7aa44a7cf953a",
+   "failures": [],
+   "visible": 21142,
+   "ids": 15,
+   "outside_mm": {
+    "p95": 0.0,
+    "maximum": 0.422416,
+    "over20mm": 0
+   },
+   "vertical_mm": {
+    "p95": 0.527493,
+    "maximum": 0.669678,
+    "over20mm": 0
+   },
+   "plan": {
+    "pin": "3b2cefcdd0fffa0337bfed77f6caf481e3fb0d073575353f9bbdfa824187fd29",
+    "counts": {
+     "ground": 112,
+     "obscured": 19,
+     "edge": 60,
+     "sparse": 13,
+     "building": 17
+    },
+    "errors": []
+   }
+  },
+  "survey-study/bx-2024-07-01-bxFront": {
+   "source": "4417778504369f5ac371bfe8ef2b4ce5e5b77ab24e403418deecf8326d4d0a32",
+   "failures": [],
+   "visible": 23043,
+   "ids": 76,
+   "outside_mm": {
+    "p95": 0.0,
+    "maximum": 0.513157,
+    "over20mm": 0
+   },
+   "vertical_mm": {
+    "p95": 0.603095,
+    "maximum": 2.316811,
+    "over20mm": 0
+   },
+   "plan": {
+    "pin": "3102ec4cf8d36d6a50dd2121efc95d724cc9f4e269a2d983cb395cbf264c2823",
+    "counts": {
+     "ground": 77,
+     "obscured": 54,
+     "edge": 60,
+     "sparse": 13,
+     "building": 17
+    },
+    "errors": []
+   }
+  },
+  "survey-study/bx-2024-07-01-bxCorner": {
+   "source": "647fef2d0439f2caafd43160ecf84f7d6ffb4564c55fdde727bb3cd21f9f14e4",
+   "failures": [],
+   "visible": 8200,
+   "ids": 40,
+   "outside_mm": {
+    "p95": 0.0,
+    "maximum": 0.567411,
+    "over20mm": 0
+   },
+   "vertical_mm": {
+    "p95": 0.802135,
+    "maximum": 1.373484,
+    "over20mm": 0
+   },
+   "plan": {
+    "pin": "867bd80774af6c799c8979682e8b5a0ed2e36d81e472a1987a0fe3e4f4e40c14",
+    "counts": {
+     "ground": 102,
+     "obscured": 37,
+     "edge": 60,
+     "sparse": 13,
+     "building": 9
+    },
+    "errors": []
+   }
+  },
+  "survey-study/bx-2024-07-01-bxWalk": {
+   "source": "71cad6aca9e2fc48b5a28989b7f4c9e9f7f207dc28ca4e8ffee6bc6b2d4991f8",
+   "failures": [],
+   "visible": 21142,
+   "ids": 15,
+   "outside_mm": {
+    "p95": 0.0,
+    "maximum": 0.422416,
+    "over20mm": 0
+   },
+   "vertical_mm": {
+    "p95": 0.527493,
+    "maximum": 0.669678,
+    "over20mm": 0
+   },
+   "plan": {
+    "pin": "3b2cefcdd0fffa0337bfed77f6caf481e3fb0d073575353f9bbdfa824187fd29",
+    "counts": {
+     "ground": 112,
+     "obscured": 19,
+     "edge": 60,
+     "sparse": 13,
+     "building": 17
+    },
+    "errors": []
+   }
+  },
+  "survey/bk-2024-07-01-bkFront": {
+   "source": "5ed43f4e1860c3966e88f969678842e33abd0c587c793bff9262be4fbbebd9f0",
+   "failures": [],
+   "visible": 4194,
+   "ids": 24,
+   "outside_mm": {
+    "p95": 0.0,
+    "maximum": 0.523596,
+    "over20mm": 0
+   },
+   "vertical_mm": {
+    "p95": 0.576502,
+    "maximum": 1.440002,
+    "over20mm": 0
+   },
+   "plan": {
+    "pin": "cca2f7cbded82648b3b3db9d7d5fa7293644cea3250c0c72279de61676559e73",
+    "counts": {
+     "obscured": 42,
+     "ground": 86,
+     "edge": 71,
+     "sparse": 17,
+     "spread": 6
+    },
+    "errors": []
+   }
+  },
+  "survey/bk-2024-07-01-bkWing": {
+   "source": "404a55aa9c5b0edf15c33dca0af92f5b59caab01cc0a1b65119971ccc5e42771",
+   "failures": [],
+   "visible": 18891,
+   "ids": 61,
+   "outside_mm": {
+    "p95": 0.0,
+    "maximum": 0.448382,
+    "over20mm": 0
+   },
+   "vertical_mm": {
+    "p95": 0.79331,
+    "maximum": 2.012302,
+    "over20mm": 0
+   },
+   "plan": {
+    "pin": "a73fe6b4ac4fffb74a75d286380512153169eaeb3b16123188342f68b69fb504",
+    "counts": {
+     "ground": 73,
+     "obscured": 50,
+     "edge": 71,
+     "sparse": 17,
+     "spread": 11
+    },
+    "errors": []
+   }
+  },
+  "survey-study/bk-2024-07-01-bkFront": {
+   "source": "d4ea9356e4497f428ee156b7ef4092fd54924f3cd0bca7947735a43dd8e328d8",
+   "failures": [],
+   "visible": 4088,
+   "ids": 21,
+   "outside_mm": {
+    "p95": 0.0,
+    "maximum": 0.523596,
+    "over20mm": 0
+   },
+   "vertical_mm": {
+    "p95": 0.53149,
+    "maximum": 1.193529,
+    "over20mm": 0
+   },
+   "plan": {
+    "pin": "cca2f7cbded82648b3b3db9d7d5fa7293644cea3250c0c72279de61676559e73",
+    "counts": {
+     "obscured": 42,
+     "ground": 86,
+     "edge": 71,
+     "sparse": 17,
+     "spread": 6
+    },
+    "errors": []
+   }
+  },
+  "survey-study/bk-2024-07-01-bkWing": {
+   "source": "a8a1f43730b66e72dada69e8c38a8600c70417360da3f37f27eadbd07aa0ce3e",
+   "failures": [],
+   "visible": 18891,
+   "ids": 61,
+   "outside_mm": {
+    "p95": 0.0,
+    "maximum": 0.448382,
+    "over20mm": 0
+   },
+   "vertical_mm": {
+    "p95": 0.79331,
+    "maximum": 2.012302,
+    "over20mm": 0
+   },
+   "plan": {
+    "pin": "a73fe6b4ac4fffb74a75d286380512153169eaeb3b16123188342f68b69fb504",
+    "counts": {
+     "ground": 73,
+     "obscured": 50,
+     "edge": 71,
+     "sparse": 17,
+     "spread": 11
+    },
+    "errors": []
+   }
+  },
+  "survey/mn-2024-07-01-bankfront": {
+   "source": "00c685eda9bae0999ff64d30bbd3a57bcb2aa74ed3c97f1e9589a7fe173c2479",
+   "failures": [],
+   "visible": 2712,
+   "ids": 12,
+   "outside_mm": {
+    "p95": 0.0,
+    "maximum": 5.062466,
+    "over20mm": 0
+   },
+   "vertical_mm": {
+    "p95": 0.749049,
+    "maximum": 0.94646,
+    "over20mm": 0
+   },
+   "plan": {
+    "pin": "1be49687a5d33da6b8640152f9d87165ce3b3e6e9cce3f69074d1cde61acbe90",
+    "counts": {
+     "ground": 58,
+     "obscured": 23,
+     "sparse": 6,
+     "edge": 48
+    },
+    "errors": []
+   }
+  },
+  "survey/mn-2024-07-01-bankcorner": {
+   "source": "f957857703aa2c3e021b6354e4fef97859f875983bd88f33464e9f120f9637ec",
+   "failures": [],
+   "visible": 22849,
+   "ids": 51,
+   "outside_mm": {
+    "p95": 0.0,
+    "maximum": 7.476712,
+    "over20mm": 0
+   },
+   "vertical_mm": {
+    "p95": 0.65215,
+    "maximum": 1.499384,
+    "over20mm": 0
+   },
+   "plan": {
+    "pin": "88b5875075532c79212ff70c644d2852da0fb64dd6c8152ede8c7f8ae5854af2",
+    "counts": {
+     "obscured": 34,
+     "ground": 47,
+     "sparse": 6,
+     "edge": 48
+    },
+    "errors": []
+   }
+  },
+  "survey-study/mn-2024-07-01-bankfront": {
+   "source": "6870c2b8e4ec120bfe641146fdff3a24b97eb0e275d21213a77b1dcf6775f238",
+   "failures": [],
+   "visible": 2712,
+   "ids": 12,
+   "outside_mm": {
+    "p95": 0.0,
+    "maximum": 5.062466,
+    "over20mm": 0
+   },
+   "vertical_mm": {
+    "p95": 0.749049,
+    "maximum": 0.94646,
+    "over20mm": 0
+   },
+   "plan": {
+    "pin": "1be49687a5d33da6b8640152f9d87165ce3b3e6e9cce3f69074d1cde61acbe90",
+    "counts": {
+     "ground": 58,
+     "obscured": 23,
+     "sparse": 6,
+     "edge": 48
+    },
+    "errors": []
+   }
+  },
+  "survey-study/mn-2024-07-01-bankcorner": {
+   "source": "73f6245206c287d21be11806c3f4c0fb3ff88f79c98fc8e0f94ade9766feaded",
+   "failures": [],
+   "visible": 22849,
+   "ids": 51,
+   "outside_mm": {
+    "p95": 0.0,
+    "maximum": 7.476712,
+    "over20mm": 0
+   },
+   "vertical_mm": {
+    "p95": 0.65215,
+    "maximum": 1.499384,
+    "over20mm": 0
+   },
+   "plan": {
+    "pin": "88b5875075532c79212ff70c644d2852da0fb64dd6c8152ede8c7f8ae5854af2",
+    "counts": {
+     "obscured": 34,
+     "ground": 47,
+     "sparse": 6,
+     "edge": 48
+    },
+    "errors": []
+   }
+  },
+  "survey/qn-2024-07-01-north31": {
+   "source": "bf562734a04469ea10ec3ac387c25580935b7f89c2b599e0938859d6fe7e4278",
+   "failures": [],
+   "visible": 38182,
+   "ids": 20,
+   "outside_mm": {
+    "p95": 0.0,
+    "maximum": 4.011066,
+    "over20mm": 0
+   },
+   "vertical_mm": {
+    "p95": 0.344268,
+    "maximum": 0.586959,
+    "over20mm": 0
+   },
+   "plan": {
+    "pin": "fdbb120292c24c57ef1f2d5e1d5038e2398743096971ae5e109e8e18c5e3a617",
+    "counts": {
+     "ground": 29,
+     "obscured": 15,
+     "edge": 8,
+     "sparse": 4
+    },
+    "errors": []
+   }
+  },
+  "survey/qn-2024-07-01-south31": {
+   "source": "d43a254e10391803a57f7e79dd787ddf38f9632d535d3e223d8184dfc00ee5f4",
+   "failures": [],
+   "visible": 16256,
+   "ids": 13,
+   "outside_mm": {
+    "p95": 0.0,
+    "maximum": 2.236662,
+    "over20mm": 0
+   },
+   "vertical_mm": {
+    "p95": 0.484298,
+    "maximum": 0.663085,
+    "over20mm": 0
+   },
+   "plan": {
+    "pin": "b51bf1c0ec2f05e4d849fbad0bc4ee0a0507e623506bd7f07722707f90a346dd",
+    "counts": {
+     "ground": 28,
+     "obscured": 15,
+     "edge": 8,
+     "sparse": 5
+    },
+    "errors": []
+   }
+  },
+  "survey-study/qn-2024-07-01-north31": {
+   "source": "6aa7e540ad542fcdac5164234083dc792cacfb4521cd88080e5d78f2df83394a",
+   "failures": [],
+   "visible": 38182,
+   "ids": 20,
+   "outside_mm": {
+    "p95": 0.0,
+    "maximum": 4.011066,
+    "over20mm": 0
+   },
+   "vertical_mm": {
+    "p95": 0.344268,
+    "maximum": 0.586959,
+    "over20mm": 0
+   },
+   "plan": {
+    "pin": "fdbb120292c24c57ef1f2d5e1d5038e2398743096971ae5e109e8e18c5e3a617",
+    "counts": {
+     "ground": 29,
+     "obscured": 15,
+     "edge": 8,
+     "sparse": 4
+    },
+    "errors": []
+   }
+  },
+  "survey-study/qn-2024-07-01-south31": {
+   "source": "dab827090d2dd7a768c71a15515e0e658f32932c20a69e2e59c62aa8c3d56696",
+   "failures": [],
+   "visible": 16256,
+   "ids": 13,
+   "outside_mm": {
+    "p95": 0.0,
+    "maximum": 2.236662,
+    "over20mm": 0
+   },
+   "vertical_mm": {
+    "p95": 0.484298,
+    "maximum": 0.663085,
+    "over20mm": 0
+   },
+   "plan": {
+    "pin": "b51bf1c0ec2f05e4d849fbad0bc4ee0a0507e623506bd7f07722707f90a346dd",
+    "counts": {
+     "ground": 28,
+     "obscured": 15,
+     "edge": 8,
+     "sparse": 5
+    },
+    "errors": []
+   }
+  }
+ }
+}

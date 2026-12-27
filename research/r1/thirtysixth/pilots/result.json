@@ -1,0 +1,389 @@
+{
+  "deeds": [
+    [
+      "BK_7820036000596",
+      "17",
+      null,
+      "1978-05-08",
+      "1978-05-08"
+    ],
+    [
+      "BK_7820036800635",
+      "17",
+      null,
+      "1978-08-08",
+      "1978-08-08"
+    ],
+    [
+      "FT_2130000631013",
+      "32",
+      "1565",
+      "1985-11-21",
+      "1985-12-30"
+    ],
+    [
+      "FT_2140000631014",
+      "32",
+      "1565",
+      "1985-11-21",
+      "1985-12-30"
+    ],
+    [
+      "FT_2170000624717",
+      "23",
+      "1510",
+      "1985-08-15",
+      "1985-09-20"
+    ],
+    [
+      "FT_2440000570644",
+      "17",
+      "1500",
+      "1982-11-18",
+      "1983-01-06"
+    ],
+    [
+      "FT_2460000627146",
+      "23",
+      "1510",
+      "1985-08-15",
+      "1985-10-29"
+    ]
+  ],
+  "survey": {
+    "9306": {
+      "missing": [],
+      "ground": 42.94999999999999,
+      "n": 3464,
+      "low_open": 0,
+      "all_low": 12,
+      "15": {
+        "n": 1798,
+        "edges": [
+          -17.207,
+          -15.618,
+          10.0,
+          10.577
+        ],
+        "span": 27.784,
+        "p98": 25.618
+      },
+      "18": {
+        "n": 1791,
+        "edges": [
+          -16.826,
+          -15.612,
+          10.001,
+          10.577
+        ],
+        "span": 27.403,
+        "p98": 25.612
+      },
+      "20": {
+        "n": 1438,
+        "edges": [
+          -15.325,
+          -15.027,
+          9.48,
+          9.893
+        ],
+        "span": 25.218,
+        "p98": 24.507
+      }
+    },
+    "4920": {
+      "missing": [],
+      "ground": 42.920000000000016,
+      "n": 1204,
+      "low_open": 0,
+      "all_low": 2,
+      "15": {
+        "n": 542,
+        "edges": [
+          -16.397,
+          -15.168,
+          9.962,
+          10.134
+        ],
+        "span": 26.53,
+        "p98": 25.13
+      },
+      "18": {
+        "n": 541,
+        "edges": [
+          -16.397,
+          -15.169,
+          9.962,
+          10.134
+        ],
+        "span": 26.53,
+        "p98": 25.131
+      },
+      "20": {
+        "n": 431,
+        "edges": [
+          -14.994,
+          -14.652,
+          9.369,
+          9.841
+        ],
+        "span": 24.835,
+        "p98": 24.022
+      }
+    },
+    "xs": {
+      "nominal": [
+        0.40535372848948376,
+        0.8622754491017964,
+        86.34433962264151
+      ],
+      "2": [
+        [
+          0.39469,
+          0.81871,
+          84.09722
+        ],
+        [
+          0.41618,
+          0.90798,
+          88.67788
+        ]
+      ],
+      "6": [
+        [
+          0.37383,
+          0.73743,
+          79.84375
+        ],
+        [
+          0.43836,
+          1.00645,
+          93.625
+        ]
+      ],
+      "12": [
+        [
+          0.34369,
+          0.62827,
+          74.00424
+        ],
+        [
+          0.47295,
+          1.17483,
+          101.83511
+        ]
+      ]
+    },
+    "alternate": {
+      "nominal": [
+        0.42147117296222664,
+        0.7425149700598802,
+        83.04245283018868
+      ],
+      "2": [
+        [
+          0.41026,
+          0.70175,
+          80.85648
+        ],
+        [
+          0.43287,
+          0.78528,
+          85.3125
+        ]
+      ],
+      "6": [
+        [
+          0.38835,
+          0.6257,
+          76.71875
+        ],
+        [
+          0.45621,
+          0.87742,
+          90.125
+        ]
+      ],
+      "12": [
+        [
+          0.35674,
+          0.52356,
+          71.03814
+        ],
+        [
+          0.49269,
+          1.03497,
+          98.1117
+        ]
+      ]
+    },
+    "packets": {
+      "EPT9306": {
+        "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept.json",
+        "sha256": "7f2af330cca47c88c4759900a55f716dcb641fdc68907c19ef0a224304d32dc6"
+      },
+      "H9306": {
+        "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-hierarchy/0-0-0-0.json",
+        "sha256": "786b52eb7e0d0b56bc4124e77fc2012af790a18fa0e917a017ac5444d28bf6eb"
+      },
+      "L9306_0-0-0-0": {
+        "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/0-0-0-0.laz",
+        "sha256": "19a49ddf87e38767957877e4dfd22d6a073a75845e1558ac3765789f32b9b228"
+      },
+      "L9306_1-1-0-0": {
+        "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/1-1-0-0.laz",
+        "sha256": "a8b717e79c7a108b72ccbd42da62725dbb5217641d04d70853c54839a413c810"
+      },
+      "L9306_2-2-1-1": {
+        "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/2-2-1-1.laz",
+        "sha256": "7bdff6d62b6cd0a883b2e5d561badd78c04e4f5433cc6d1d176a568b5b120609"
+      },
+      "L9306_3-4-3-3": {
+        "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/3-4-3-3.laz",
+        "sha256": "5b47374cddb5d1c5df1248483b75a260b4248d6bd24f93766eb9bcaa88fd1a2a"
+      },
+      "L9306_4-8-6-7": {
+        "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/4-8-6-7.laz",
+        "sha256": "89717a411d19e65cae72dd6cd478b85a14086cc535664b0e4284ca1a99eb15c8"
+      },
+      "L9306_5-16-13-15": {
+        "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/5-16-13-15.laz",
+        "sha256": "a760cbfe0dfdbf6320bae3e6c05f7fd92b984873105f586beca9b74549ae6848"
+      },
+      "H9306_6-33-27-31": {
+        "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-hierarchy/6-33-27-31.json",
+        "sha256": "0d2c4b6b1348c1c8542ff1e23361e0611a2a59a3a669d76e369a6c1ccbf1d805"
+      },
+      "L9306_10-528-440-508": {
+        "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/10-528-440-508.laz",
+        "sha256": "7d3a67fc105d4637d18e71c25a69a71dc77ee1dc10c1f98fcdb6064f3b7e0ef0"
+      },
+      "L9306_10-529-440-508": {
+        "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/10-529-440-508.laz",
+        "sha256": "141e51501ec3eb86c91776ca6245804733d89779f27918f0a14190f747449e56"
+      },
+      "L9306_6-33-27-31": {
+        "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/6-33-27-31.laz",
+        "sha256": "14077ebb742aeeed680508833a8ab074445fb6df30667ee1456c96c438046264"
+      },
+      "L9306_7-66-54-63": {
+        "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/7-66-54-63.laz",
+        "sha256": "284b0dce4f897855fa872f2363b8e2a940d2662b15a5e5ddef5888e4ed199220"
+      },
+      "L9306_7-66-55-63": {
+        "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/7-66-55-63.laz",
+        "sha256": "4fb1cf1505bdd4470a6de65af30ea3173b96d7cc836c55cdebbb10827d8c8cdd"
+      },
+      "L9306_8-132-109-127": {
+        "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/8-132-109-127.laz",
+        "sha256": "3b6cf71e0beb28e5da5e759f5c93fa2e362192fc5afa9b4961f139f15a78194f"
+      },
+      "L9306_8-132-110-127": {
+        "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/8-132-110-127.laz",
+        "sha256": "fb1fc1813ab3541f2eee8879f0ff2b12c1d25e882716d6b67ffec7247ab0b891"
+      },
+      "L9306_9-264-219-254": {
+        "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/9-264-219-254.laz",
+        "sha256": "d7a1a0b4f662b66c9095b6ca4e651a664c72b4b035c5e40389610498475786db"
+      },
+      "L9306_9-264-220-254": {
+        "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/9-264-220-254.laz",
+        "sha256": "7a597a574f460a6951de121c291e89bb7cd1b1da70af60bb9738f9b43a23a109"
+      },
+      "EPT4920": {
+        "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/4920/ept.json",
+        "sha256": "6156117c9357b3a95db0c227d4e18953d70d289c385cc58b61b0906f355a2635"
+      },
+      "H4920": {
+        "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/4920/ept-hierarchy/0-0-0-0.json",
+        "sha256": "b8eb6bfff4b1f75c53f8b8abaa6076dc1dd91a6e42d94589d1c960c7f88d894f"
+      },
+      "L4920_0-0-0-0": {
+        "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/4920/ept-data/0-0-0-0.laz",
+        "sha256": "920d38bb059878690eb2d76b048c4999a5d072e0846e31b20d2f08cf73ebdeda"
+      },
+      "L4920_1-1-0-0": {
+        "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/4920/ept-data/1-1-0-0.laz",
+        "sha256": "aa89a19d4c2047489273e292734198013327fd1b0c5eb2ec70e12eed9f2554ec"
+      },
+      "L4920_2-2-1-1": {
+        "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/4920/ept-data/2-2-1-1.laz",
+        "sha256": "480d013c8a6ea95bada632cceae23d30422eb0ec656205954cadde1eeed58738"
+      },
+      "L4920_3-4-3-3": {
+        "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/4920/ept-data/3-4-3-3.laz",
+        "sha256": "bd0e174a55c80555a777f09a27682937b246e71da0798b29c41cadefb19e9fb9"
+      },
+      "L4920_4-8-6-7": {
+        "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/4920/ept-data/4-8-6-7.laz",
+        "sha256": "f66c29fc1d4c8ddc055b37248489194ffd5a506e8f55763ba7b01fcab4d208d1"
+      },
+      "L4920_5-16-13-15": {
+        "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/4920/ept-data/5-16-13-15.laz",
+        "sha256": "f561f785a998b42f358263f71a359befb8573f40ca2b1ac5b4d08b7f94086aa1"
+      },
+      "H4920_6-33-26-31": {
+        "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/4920/ept-hierarchy/6-33-26-31.json",
+        "sha256": "ce39cc24d7aeac6dee0c7e59e9bfab8b025ab1382ab784e592069250ac41b9fb"
+      },
+      "L4920_6-33-26-31": {
+        "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/4920/ept-data/6-33-26-31.laz",
+        "sha256": "aa06bfc9f745eb4d35731d474ef72ebff962e5436b964022b7416fed4c5eb248"
+      },
+      "L4920_7-66-53-63": {
+        "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/4920/ept-data/7-66-53-63.laz",
+        "sha256": "280d3069b602093429cdf689f1d48daaf22dc79c3034f6468ff7975de42754e5"
+      },
+      "L4920_8-133-107-126": {
+        "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/4920/ept-data/8-133-107-126.laz",
+        "sha256": "1c00c76a79688c28705a63ee28e49327a74428a2797cd3f182dbf8d951057936"
+      }
+    }
+  },
+  "orders": {
+    "1973_ft": [
+      105.948,
+      113.53
+    ],
+    "1991_ft": [
+      103.74,
+      114.18
+    ],
+    "normal_ft": [
+      29.142,
+      29.484,
+      30.741
+    ],
+    "along_ft": [
+      -4.092,
+      -6.301,
+      -5.654
+    ]
+  },
+  "images": {
+    "1280-1892-0": {
+      "jpg": "0447c059c138dc00d1716f796c967bc36ad7d43635b85453ee6bf58adfde2ad4",
+      "canvas": "b8dc75fa4d6c3e5729d1fd07dedf2d4988a559ae536f9450283ab18396c39536"
+    },
+    "1280-1901-1": {
+      "jpg": "7e6778e2e110900b3739141ce10183c6f1c37748864113d3134b9ca59809a5a1",
+      "canvas": "794d25749072840ea2f1c44170246b15a5cc82db8abf9fee19aa5e71691b3de2"
+    },
+    "1280-1892-2": {
+      "jpg": "841bef360ac7d8b939e12e86766f24e3ae9823b2d54dfa6387108d69c77b649b",
+      "canvas": "b8dc75fa4d6c3e5729d1fd07dedf2d4988a559ae536f9450283ab18396c39536"
+    },
+    "390-1892-0": {
+      "jpg": "b440bc314749608cb4fdbaea4d5ade649dd496f67f1e74349c00be121e602850",
+      "canvas": "64e8dea4cf3861d794ce503d0f8c5a4a50a032c36fa0863efca10e1eae9ca605"
+    },
+    "390-1901-1": {
+      "jpg": "2bebb43e99522a857d566fef1f493b47c8a6e05c5264f94cdba6f055efc0aaf5",
+      "canvas": "878ee347bd647849078ffbf3085c3b1ee82b5ff0e6565cec8be56970a07ead70"
+    },
+    "390-1892-2": {
+      "jpg": "b440bc314749608cb4fdbaea4d5ade649dd496f67f1e74349c00be121e602850",
+      "canvas": "64e8dea4cf3861d794ce503d0f8c5a4a50a032c36fa0863efca10e1eae9ca605"
+    }
+  }
+}

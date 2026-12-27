@@ -7,7 +7,7 @@ Enforces Wave 6-10 Adversarial Amendments (RT-04, RT-06, ADR-018, ADR-019):
 - Explicitly EXCLUDES Princeton University Library (NJ-only Sanborn coverage) and Richmond DSL
   Mapping Inequality GeoJSON (CC-BY-NC).
 - Keeps ADR-019 offline Amber DORIS extractor DISABLED by default (raises PermissionError).
-- Harvests live NYC Parks Forestry street trees (hn5i-inap) for Pilot A & Pilot B bounding boxes.
+- Reads the NYC Parks 2015 street tree census (uvpi-gqnh) for Pilot A & Pilot B bounding boxes.
 """
 from __future__ import annotations
 
@@ -233,19 +233,48 @@ def _curated_historic_tree_anchors(slug: str) -> list[dict[str, Any]]:
     return feats
 
 
+def census_feature(row: dict[str, Any]) -> dict[str, Any]:
+    """Retain the observation. A palette and a visual scale are separate choices."""
+    lon, lat = float(row["longitude"]), float(row["latitude"])
+    if not (-180 <= lon <= 180 and -90 <= lat <= 90):
+        raise ValueError("Invalid coordinates")
+    name = row.get("spc_common") or ""
+    latin = row.get("spc_latin") or ""
+    dbh = row.get("tree_dbh")
+    measured = None if dbh in (None, "") else float(dbh)
+    if measured is not None and not 0 <= measured < float("inf"):
+        raise ValueError("Invalid diameter")
+    date = datetime.date.fromisoformat(str(row["created_at"])[:10])
+    if date.year not in (2015, 2016) or not str(row.get("tree_id") or "").isdecimal():
+        raise ValueError("Not a dated census record")
+    return {
+        "type": "Feature",
+        "geometry": {"type": "Point", "coordinates": [lon, lat]},
+        "properties": {
+            "tree_id": str(row["tree_id"]), "status": row.get("status"),
+            "species_raw": name, "species_common": name, "species_latin": latin,
+            "render_profile": _classify_tree_species(name, latin) if row.get("status") == "Alive" else None,
+            "dbh_in": measured, "dbh_cm": round(measured * 2.54, 2) if measured is not None else None,
+            "observed_on": date.isoformat(), "planted_era": None,
+            "source": "nyc_parks_uvpi_gqnh", "license_tier": "open_gov_terms",
+        },
+    }
+
+
 def fetch_nyc_parks_trees(slug: str, out_geojson: Path) -> dict[str, Any]:
-    """Fetch live NYC Parks Forestry Street Trees (hn5i-inap) within pilot bbox with graceful fallback."""
+    """Fetch a bounded census sample. Retain nonliving observations as records only."""
     south, west, north, east = PILOT_TREE_BBOXES[slug]
-    live_features: list[dict[str, Any]] = []
+    census_rows: list[dict[str, Any]] = []
     api_status = "ok"
     try:
-        # 2015 Street Tree Census (uvpi-gqnh) or Forestry Tree Points (hn5i-inap)
+        # The 2015 census also includes observations collected in 2016.
         resp = requests.get(
             "https://data.cityofnewyork.us/resource/uvpi-gqnh.json",
             params={
                 "$where": f"latitude >= {south} AND latitude <= {north} AND longitude >= {west} AND longitude <= {east}",
                 "$limit": 400,
-                "$select": "tree_id,spc_common,spc_latin,tree_dbh,latitude,longitude,status",
+                "$order": "tree_id",
+                "$select": "tree_id,spc_common,spc_latin,tree_dbh,latitude,longitude,status,created_at",
             },
             headers={"User-Agent": USER_AGENT},
             timeout=20,
@@ -254,39 +283,27 @@ def fetch_nyc_parks_trees(slug: str, out_geojson: Path) -> dict[str, Any]:
         rows = resp.json()
         for r in rows:
             try:
-                lat = float(r["latitude"])
-                lon = float(r["longitude"])
+                census_rows.append(census_feature(r))
             except (KeyError, TypeError, ValueError):
-                continue
-            spc_common = str(r.get("spc_common") or "")
-            spc_latin = str(r.get("spc_latin") or "")
-            dbh_in = float(r.get("tree_dbh") or 10.0)
-            live_features.append({
-                "type": "Feature",
-                "geometry": {"type": "Point", "coordinates": [round(lon, 6), round(lat, 6)]},
-                "properties": {
-                    "tree_id": str(r.get("tree_id") or ""),
-                    "species_common": _classify_tree_species(spc_common, spc_latin),
-                    "species_raw": spc_common,
-                    "dbh_cm": round(max(12.0, min(140.0, dbh_in * 2.54)), 1),
-                    "planted_era": 1955,
-                    "source": "nyc_parks_uvpi_gqnh",
-                    "license_tier": "open_gov_terms",
-                },
-            })
+                api_status = "partial_invalid_rows"
     except Exception as exc:  # noqa: BLE001
         api_status = f"degraded_fallback:{type(exc).__name__}"
 
     anchors = _curated_historic_tree_anchors(slug)
-    combined = live_features[:220] + anchors
+    for item in anchors:
+        props = item["properties"]
+        props["render_profile"] = props.pop("species_common")
+        props["model_start"] = props.pop("planted_era")
+        props["illustrative"] = True
+    combined = census_rows[:220] + anchors
     fc = {
         "type": "FeatureCollection",
         "metadata": {
             "pilot_slug": slug,
             "api_status": api_status,
-            "live_count": len(live_features),
-            "kept_live_count": len(live_features[:220]),
-            "historic_anchor_count": len(anchors),
+            "census_rows": len(census_rows),
+            "kept_census_rows": len(census_rows[:220]),
+            "illustration_count": len(anchors),
             "license_tier": "open_gov_terms",
         },
         "features": combined,

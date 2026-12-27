@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>1500 Boston Road · ChronoNYC</title>
+<!-- styles -->
+<body>
+<nav><strong>CHRONO<span>NYC</span> &nbsp; 4D</strong><span>BRONX &nbsp; / &nbsp; BUILDING STUDY</span>
+<a id="home" href="./?pilot=charlotte_st" hidden>Return to pilot</a></nav>
+<main>
+<header><div><small>CHARLOTTE STREET &nbsp; / &nbsp; BIN 2010278</small>
+<h1>1500 Boston Road</h1></div><b class="tag">PRIVATE &nbsp; · &nbsp; ROOF UNRESOLVED</b></header>
+<p class="lede">The model spans a strip where two laser surveys recorded lower surfaces. Explore the same location in each view. Neither survey establishes the shape of the roof in 1977.</p>
+<div class="views">
+<section>
+<h2><span>01</span> Aerial plan</h2>
+<div class="controls" id="years" aria-label="Image year" role="group">
+<button>1924</button><button>1951</button><button>1996</button><button>2024</button></div>
+<div class="plan"><canvas id="map" width="576" height="672" aria-label="North-up aerial. Tap to move the section or use the position controls."></canvas></div>
+<label><input type="checkbox" id="boundary" checked> Current city outline</label>
+<p id="imageNote"></p>
+</section>
+<section>
+<h2><span>02</span> Shape in 3D</h2>
+<div class="controls" id="modes" role="group" aria-label="Surface">
+<button id="mesh">Model</button><button id="early">2013–14</button><button id="late">2017</button>
+<button id="trial2">Trial +2 m</button><button id="trial4">Trial +4 m</button></div>
+<div class="space"><canvas id="scene" aria-label="Interactive orthographic building view"></canvas>
+<div id="unavailable" hidden>3D unavailable. The aerial, grid and section still work.</div></div>
+<div class="row"><button id="turnLeft" aria-label="Rotate left">↶</button>
+<button id="top">From above</button><button id="turnRight" aria-label="Rotate right">↷</button></div>
+<p id="modeNote"></p>
+</section>
+<section>
+<h2><span>03</span> Survey grid</h2>
+<div class="controls" id="flights" role="group" aria-label="Grid surface">
+<button>2013–14</button><button>2017</button><button>+2 m</button><button>+4 m</button></div>
+<div class="plan"><canvas width="576" height="672" id="grid" aria-label="Survey height grid, tap to select a cell"></canvas></div>
+<div class="key"><span>0 m</span><i></i><span>24 m</span><b>×</b> Gap</div>
+<label><input type="checkbox" id="group"> Test the 23 low cells on 2017</label>
+<p id="gridNote" role="status"></p>
+</section>
+</div>
+<section class="cross">
+<div class="title"><h2><span>04</span> West to east section</h2><div class="row" id="examples"><button>Low strip</button><button>Gap</button><button>West wing</button></div></div>
+<div class="tracks"><label>East <input id="east" type="range" min="-21" max="26" step="1" value="4"><output id="eastValue"></output></label>
+<label>North <input id="north" type="range" min="-88" max="-33" step="1" value="-72"><output id="northValue"></output></label></div>
+<div id="values" aria-live="polite"></div>
+<label><input type="checkbox" id="zoom"> Detail · 12 m around selection</label>
+<canvas id="section" aria-label="Heights along selected row, metres"></canvas>
+<p id="cellNote"></p>
+</section>
+<section class="proof"><h2><span>05</span> How well do the shapes match?</h2>
+<p>We compared 487 one-metre cells against 2017, subtracting each surface’s own median to isolate relief. Shorter bars mean less error. This excludes 44 of the 82 low cells in 2017.</p>
+<div id="bars"></div>
+<p>The earlier survey follows the variation better overall. In a separate test, shifting the earlier group of 23 low cells two metres east matches 19 low cells in 2017, compared with 18 without the shift. The exact edges remain uncertain.</p>
+<details><summary>Read the method and source credits</summary>
+<p>North is up on both plans. Each covers 48 × 56 m. The crosshair selects the center of a one-metre cell in local pilot coordinates. The white outline marks the current footprint. The model uses the actual pilot triangles with neutral materials. The nominal 20.69 m roof has a solid 0.72 m crown plus a raised box.</p>
+<p>Survey samples are median first returns relative to nearby classified ground. The reference elevations are 23.45 m and 23.50 m. Two or more returns are required per cell. Low means 16.69 m or below. Returns can hit trees, awnings or unmodeled structures. A gap or a low reading cannot establish a courtyard. The 2017 check uses the current outline eroded by one metre with shared samples across both surveys, the model and the east-shifted control.</p>
+<p>NYC OTI aerial mosaics, cropped and enlarged, 1924, 1951, 1996 and 2024. Flight dates and registration vary. NYC OTI Building Footprints 5zhs-2jue and MapPLUTO. The current lot 17 conflicts with the curated lot 1. No past lot assignment is approved. <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://www.nyc.gov/home/terms-of-use.page">NYC terms</a>.</p>
+<p>NOAA Office for Coastal Management elevation collections 4920 (2013–14) and 9306 (2017). ChronoNYC pilot model, 480 triangles. The color ramp shows height above reference, clipped to 0–24 m. The section includes neighboring returns. The 3D samples are clipped to the plan projection of the model, including its cornice.</p>
+</details>
+</section>
+<footer>CHRONONYC 4D &nbsp; / &nbsp; R1 PRIVATE REVIEW &nbsp; / &nbsp; KEEP OFFLINE</footer>
+</main>
+<!-- study -->
+</body></html>

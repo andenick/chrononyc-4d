@@ -1,0 +1,9 @@
+{
+ "station":"bxWalk",
+ "source":"research/r1/eighteenth/pilots/pose.json",
+ "trial":"Use the same frozen 4920 rules at the additional station. No fit values consumed.",
+ "bounds":"Complete 2 m intervals [0,2), [2,4), ... with far edge <= horizontal aim distance minus 2 m. Observer circles include boundary. Left and right are (1,3] and [-3,-1) m, center is [-1,1]. Terminal reference uses supported central window centers in the final 8 m before the trimmed endpoint. Also retain a final, unscored remainder. Four cardinal alternatives are one metre east, north, west, south using the same radius as the central eye, independently graded.",
+ "coverage":"Check EPT node manifests in local cache. Distinguish published sample availability from geographic survey completeness. Report ground in native NAVD88, no interpolation. Treat present-day plan labels as context only. Same method for 2017 after committing the older reference hashes to a receipt.",
+ "public":false,
+ "accepted":false
+}

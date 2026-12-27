@@ -1,0 +1,668 @@
+{
+  "app": "93ea7ecbe609465c2d959a8c0c764cdb63c4b379ca7d5201211e2191b4c18164",
+  "browser": "156.0.8078.79",
+  "viewport": [
+    1440,
+    900
+  ],
+  "errors": [],
+  "areas": {},
+  "scene": "bf8a80deeada8a510464edb6c0441ea5394fc12da390fd7595a21153bb389c9a",
+  "design": "570abd7a5fe4c8458fe41cd383b5d1e0a0cf97138e4e68a1b0c5a1706554d659",
+  "packet": {
+    "9306": {
+      "grade": 42.97999999999999,
+      "n": 3535,
+      "roof": 988,
+      "counts": {
+        "ends": {
+          "west": [
+            0,
+            0
+          ],
+          "east": [
+            0,
+            0
+          ]
+        },
+        "study": {
+          "west": [
+            191,
+            111
+          ],
+          "east": [
+            163,
+            78
+          ]
+        },
+        "released": {
+          "west": [
+            204,
+            117
+          ],
+          "east": [
+            174,
+            88
+          ]
+        }
+      }
+    },
+    "4920": {
+      "grade": 42.95999999999998,
+      "n": 1216,
+      "roof": 350,
+      "counts": {
+        "ends": {
+          "west": [
+            0,
+            0
+          ],
+          "east": [
+            0,
+            0
+          ]
+        },
+        "study": {
+          "west": [
+            61,
+            36
+          ],
+          "east": [
+            61,
+            36
+          ]
+        },
+        "released": {
+          "west": [
+            64,
+            33
+          ],
+          "east": [
+            65,
+            33
+          ]
+        }
+      }
+    }
+  },
+  "plan": {
+    "4920-ends": {
+      "west": {
+        "line": [
+          847,
+          849
+        ],
+        "near": [
+          849,
+          849
+        ],
+        "shift": [
+          21,
+          849
+        ]
+      },
+      "east": {
+        "line": [
+          851,
+          851
+        ],
+        "near": [
+          851,
+          851
+        ],
+        "shift": [
+          25,
+          851
+        ]
+      },
+      "points": {
+        "all": [
+          1214,
+          1216
+        ],
+        "uncovered": [
+          1214,
+          1214
+        ],
+        "shift": [
+          175,
+          1214
+        ]
+      }
+    },
+    "4920-study": {
+      "west": {
+        "line": [
+          1672,
+          1672
+        ],
+        "near": [
+          1672,
+          1672
+        ],
+        "shift": [
+          88,
+          1672
+        ]
+      },
+      "east": {
+        "line": [
+          1672,
+          1672
+        ],
+        "near": [
+          1672,
+          1672
+        ],
+        "shift": [
+          83,
+          1672
+        ]
+      },
+      "points": {
+        "all": [
+          1163,
+          1216
+        ],
+        "uncovered": [
+          1141,
+          1141
+        ],
+        "shift": [
+          152,
+          1141
+        ]
+      }
+    },
+    "4920-released": {
+      "west": {
+        "line": [
+          1638,
+          1640
+        ],
+        "near": [
+          1640,
+          1640
+        ],
+        "shift": [
+          48,
+          1640
+        ]
+      },
+      "east": {
+        "line": [
+          1639,
+          1640
+        ],
+        "near": [
+          1640,
+          1640
+        ],
+        "shift": [
+          51,
+          1640
+        ]
+      },
+      "points": {
+        "all": [
+          1156,
+          1216
+        ],
+        "uncovered": [
+          1139,
+          1139
+        ],
+        "shift": [
+          154,
+          1139
+        ]
+      }
+    },
+    "9306-ends": {
+      "west": {
+        "line": [
+          847,
+          849
+        ],
+        "near": [
+          849,
+          849
+        ],
+        "shift": [
+          21,
+          849
+        ]
+      },
+      "east": {
+        "line": [
+          851,
+          851
+        ],
+        "near": [
+          851,
+          851
+        ],
+        "shift": [
+          25,
+          851
+        ]
+      },
+      "points": {
+        "all": [
+          3531,
+          3535
+        ],
+        "uncovered": [
+          3529,
+          3529
+        ],
+        "shift": [
+          830,
+          3529
+        ]
+      }
+    },
+    "9306-study": {
+      "west": {
+        "line": [
+          1672,
+          1672
+        ],
+        "near": [
+          1672,
+          1672
+        ],
+        "shift": [
+          88,
+          1672
+        ]
+      },
+      "east": {
+        "line": [
+          1672,
+          1672
+        ],
+        "near": [
+          1672,
+          1672
+        ],
+        "shift": [
+          86,
+          1672
+        ]
+      },
+      "points": {
+        "all": [
+          3395,
+          3535
+        ],
+        "uncovered": [
+          3347,
+          3347
+        ],
+        "shift": [
+          761,
+          3347
+        ]
+      }
+    },
+    "9306-released": {
+      "west": {
+        "line": [
+          1638,
+          1640
+        ],
+        "near": [
+          1640,
+          1640
+        ],
+        "shift": [
+          48,
+          1640
+        ]
+      },
+      "east": {
+        "line": [
+          1639,
+          1640
+        ],
+        "near": [
+          1640,
+          1640
+        ],
+        "shift": [
+          51,
+          1640
+        ]
+      },
+      "points": {
+        "all": [
+          3392,
+          3535
+        ],
+        "uncovered": [
+          3338,
+          3338
+        ],
+        "shift": [
+          754,
+          3338
+        ]
+      }
+    }
+  },
+  "profiles": {
+    "4920-east": {
+      "iou": 0.9990755634440809,
+      "wrong": 0.48544384309899097,
+      "top": 29.600000381469727,
+      "datum": 27.8,
+      "samples": [
+        350,
+        350
+      ],
+      "dash": [
+        43,
+        43
+      ],
+      "span": 24.409800000000004,
+      "model_span": 28.386215209960938,
+      "visible_top_px": 152,
+      "height_px": 152.39276963485827
+    },
+    "4920-north": {
+      "iou": 0.999225330184022,
+      "wrong": 0.5714557734075154,
+      "top": 29.600000381469727,
+      "datum": 27.8,
+      "samples": [
+        350,
+        350
+      ],
+      "dash": [
+        43,
+        43
+      ],
+      "span": 11.234899999999996,
+      "model_span": 19.958251953125,
+      "visible_top_px": 152,
+      "height_px": 152.39276963485827
+    },
+    "9306-east": {
+      "iou": 0.9994302334055479,
+      "wrong": 0.48030493700592286,
+      "top": 29.600000381469727,
+      "datum": 27.8,
+      "samples": [
+        988,
+        988
+      ],
+      "dash": [
+        43,
+        43
+      ],
+      "span": 24.409800000000004,
+      "model_span": 28.386215209960938,
+      "visible_top_px": 163,
+      "height_px": 163.10870268203917
+    },
+    "9306-north": {
+      "iou": 0.9984531232557768,
+      "wrong": 0.5724221593206632,
+      "top": 29.600000381469727,
+      "datum": 27.8,
+      "samples": [
+        988,
+        988
+      ],
+      "dash": [
+        43,
+        43
+      ],
+      "span": 11.234899999999996,
+      "model_span": 19.958251953125,
+      "visible_top_px": 163,
+      "height_px": 163.10870268203917
+    },
+    "4920-lib-east": {
+      "iou": 0.9968882268792307,
+      "wrong": 0.8775411756598442,
+      "top": 29.299999237060547,
+      "datum": 29.3,
+      "samples": [
+        12664,
+        12664
+      ],
+      "dash": [
+        35,
+        43
+      ],
+      "span": 96.756,
+      "model_span": 96.75582122802734,
+      "visible_top_px": 491,
+      "height_px": 490.7054971290683
+    },
+    "4920-lib-north": {
+      "iou": 0.9978164156565038,
+      "wrong": 0.9009234470181974,
+      "top": 29.299999237060547,
+      "datum": 29.3,
+      "samples": [
+        12664,
+        12664
+      ],
+      "dash": [
+        37,
+        43
+      ],
+      "span": 128.22390000000001,
+      "model_span": 128.23505401611328,
+      "visible_top_px": 539,
+      "height_px": 539.6052450802518
+    },
+    "9306-lib-east": {
+      "iou": 0.9972269798548242,
+      "wrong": 0.8728137488793326,
+      "top": 29.299999237060547,
+      "datum": 29.3,
+      "samples": [
+        40447,
+        40447
+      ],
+      "dash": [
+        36,
+        43
+      ],
+      "span": 96.756,
+      "model_span": 96.75582122802734,
+      "visible_top_px": 483,
+      "height_px": 482.72333351392166
+    },
+    "9306-lib-north": {
+      "iou": 0.997804954531201,
+      "wrong": 0.8959597674319908,
+      "top": 29.299999237060547,
+      "datum": 29.3,
+      "samples": [
+        40447,
+        40447
+      ],
+      "dash": [
+        37,
+        43
+      ],
+      "span": 128.22390000000001,
+      "model_span": 128.23505401611328,
+      "visible_top_px": 533,
+      "height_px": 533.5816191230082
+    }
+  },
+  "photos": {
+    "1924": [
+      0.5362094299770878,
+      2.7617546939630433,
+      2.4839606607283615
+    ],
+    "1951": [
+      0.513046203338178,
+      2.530122427573945,
+      2.2536330946179515
+    ],
+    "1996": [
+      0.747080546588406,
+      6.396976911388573,
+      5.793347307696612
+    ],
+    "2024": [
+      0.7109545257590366,
+      5.69768847402831,
+      5.1631584192873925
+    ]
+  },
+  "message": "Memorial Arch \u00b7 The passage is open but can disappear in side view. The 1901 study reaches 29.6 m. Both mesh bases overlap measured ground. The end controls are unverified.",
+  "rects": {
+    "plan": [
+      500.515625,
+      238.21875,
+      438.9375,
+      438.9375,
+      "m-plan"
+    ],
+    "profile": [
+      955.453125,
+      238.21875,
+      438.921875,
+      438.921875,
+      "m-profile"
+    ],
+    "photo": [
+      45.59375,
+      238.21875,
+      438.921875,
+      438.921875,
+      "m-photo"
+    ]
+  },
+  "blockers": [
+    [
+      "m-cloud",
+      500.515625,
+      693.65625
+    ],
+    [
+      "m-cloud",
+      500.515625,
+      693.65625
+    ],
+    [
+      "m-cloud",
+      500.515625,
+      693.65625
+    ],
+    [
+      "m-cloud",
+      500.515625,
+      693.65625
+    ]
+  ],
+  "drum": {
+    "area": 198.77306302799116,
+    "position": [
+      28.570018416374985,
+      -128.36805383874258
+    ],
+    "4920": {
+      "0": {
+        "n": 443,
+        "median": 15.77,
+        "max": 15.86
+      },
+      "1.5": {
+        "n": 290,
+        "median": 15.77,
+        "max": 15.86
+      }
+    },
+    "9306": {
+      "0": {
+        "n": 1383,
+        "median": 15.71,
+        "max": 15.81
+      },
+      "1.5": {
+        "n": 921,
+        "median": 15.71,
+        "max": 15.81
+      }
+    }
+  },
+  "narrow": {
+    "photo": [
+      12,
+      238.59375,
+      366,
+      366,
+      "m-photo"
+    ],
+    "plan": [
+      12,
+      239.0625,
+      366,
+      366,
+      "m-plan"
+    ],
+    "profile": [
+      12,
+      239.40625,
+      366,
+      366,
+      "m-profile"
+    ],
+    "cloud": [
+      12,
+      631.5625,
+      19,
+      19,
+      "m-cloud"
+    ],
+    "axis": [
+      12,
+      618.40625,
+      366,
+      46,
+      "m-axis"
+    ]
+  },
+  "frames": {
+    "1924-photo.png": "26732f0f2e71459badfb5b1cc75c965654ade1f82ef640bd073cfe60431f9994",
+    "1951-photo.png": "e9b4fe346d34473f19a2085ce42b0d8c12b8c1e8147a99c9c14b77977eaeea40",
+    "1996-photo.png": "b14bb9cfdb3ba78805c4811f1174b3dbe7387bab853a32daff02579ed6f8ac36",
+    "2024-photo.png": "a70e24ba980b9cfbb5d629497adeb16351818f052b0d39ab4a2227492d674bea",
+    "4920-after-profile.png": "c225e3e2176bc760874211e6c255b3fdf5e93cf81d1f8c071f4368acce33e2cb",
+    "4920-before-profile.png": "c225e3e2176bc760874211e6c255b3fdf5e93cf81d1f8c071f4368acce33e2cb",
+    "4920-clean-plan.png": "97ae63eb45234065f53f2119409fe8dcce02c7dca8420908be195ed7706003c8",
+    "4920-east-profile.png": "e9621dc1fe2ac9f6ba4a4677dc4f79a900e0f8d3dc38b3af7eae03f8a3327b54",
+    "4920-ends-plan.png": "8f72c91e5d0deb4c49f8a17a5e53fcf49516a57d4cb4ec290fdfe1b876672a8b",
+    "4920-lib-east-profile.png": "fa25de3e029c1b6425ef348d006e2a4fe9155ad6a6a58045bbe0a25c114cf87d",
+    "4920-lib-north-profile.png": "fc42f2da6c59fefb481995e6a0a1ad2bfb6835418bdae9d95ab14c0e9b1f5908",
+    "4920-north-profile.png": "c225e3e2176bc760874211e6c255b3fdf5e93cf81d1f8c071f4368acce33e2cb",
+    "4920-released-plan.png": "ad33bde4543c6c68fc4f37d89d38bb2805575889131c347e453440ecc64d587e",
+    "4920-study-plan.png": "401c3cce01d7037c6fb06bdabdc67a58cfd79d44934ff867d7f68cea61efc6e9",
+    "4920-ui.png": "9cf377b066fe151ec854c811523cf06639d637b052b008e93fb939624df445be",
+    "9306-after-profile.png": "37850de6463d6049da3390c7f28f831152f67e34d92fd321ae4a709c40b66ec7",
+    "9306-before-profile.png": "37850de6463d6049da3390c7f28f831152f67e34d92fd321ae4a709c40b66ec7",
+    "9306-clean-plan.png": "97ae63eb45234065f53f2119409fe8dcce02c7dca8420908be195ed7706003c8",
+    "9306-east-profile.png": "6a10ce4829eab8e066cdd1639e6ce47fa4d17bd3eecdb8a428f0606b6967b9c3",
+    "9306-ends-plan.png": "59c98f0ac6f3c73ee680fe58b0447baae1e0d22d855b98f3d543001228a61e9f",
+    "9306-lib-east-profile.png": "1a83ed4128d3e549a74bc60d3ce5afac6adaf45379c4b1982ae90140b799e0dc",
+    "9306-lib-north-profile.png": "6f3a5c2d1544ec1bdd332dea513fcccb134423fbc65e33ebd5a3477f865a58d1",
+    "9306-north-profile.png": "37850de6463d6049da3390c7f28f831152f67e34d92fd321ae4a709c40b66ec7",
+    "9306-released-plan.png": "73ac108918834ec20863d8d72e9068ad82ebd2ba3f10aa7bce9c81137b9e200a",
+    "9306-study-plan.png": "6328426f2acf49061e3fd61a9a557e7a9c1e28a2b6a2c6dfb58289c3aeb64c97",
+    "9306-ui.png": "8b8ad2a8afc4ee3c7d52c4273b5cb05a0aa382f64a1c4a104c5df6ada42f1643",
+    "after.png": "4c91899889340b715504cd8032112dc69a637c62ea493b5fc586cd6568923f17",
+    "narrow-photo.png": "4f5aa8082603c97e7f97dffdbaa6cb62bc3180cca35b1d56542759a0d08c5747",
+    "narrow-plan.png": "407cc913f3505c49e13806a7a70096d79997e8ad17143dd86369145e8a8d606e",
+    "narrow-profile.png": "f403f7246bea36c2eaefc0dcb94ee739e0046d50c2fbcc5bcdd9e6c92d20a7d5"
+  }
+}

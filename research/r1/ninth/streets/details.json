@@ -1,0 +1,185 @@
+{
+  "charlotte_st": {
+    "raised": [],
+    "enhanced": [],
+    "leading": [
+      {
+        "location": "Boston Road / Charlotte Street",
+        "installed": "2020-05-12",
+        "distance_m": {
+          "target": 82.339,
+          "high": 122.154,
+          "eye": 23.649,
+          "study": 23.977,
+          "r1h_detail": 23.977
+        }
+      },
+      {
+        "location": "Boston Road / E 172 Street",
+        "installed": "2020-05-12",
+        "distance_m": {
+          "target": 95.498,
+          "high": 186.994,
+          "eye": 62.902,
+          "study": 94.847,
+          "r1h_detail": 94.847
+        }
+      }
+    ],
+    "accessible": [
+      {
+        "location": "Boston Road and East 172 Street",
+        "installed": "2026-11-18",
+        "distance_m": {
+          "target": 96.264,
+          "high": 187.44,
+          "eye": 63.106,
+          "study": 94.642,
+          "r1h_detail": 94.642
+        }
+      }
+    ],
+    "plaza": [],
+    "hashes": {
+      "charlotte_st-plazas.geojson": "6d18edfe75b3149104038dcbca4d0096bbcb923f0f9fa4b49f4815344e75bb90"
+    }
+  },
+  "eastern_pkwy": {
+    "raised": [],
+    "enhanced": [],
+    "leading": [],
+    "accessible": [],
+    "plaza": [
+      {
+        "source_id": "19600000077",
+        "contains": [],
+        "boundary_m": {
+          "target": 155.831,
+          "high": 45.049,
+          "eye": 116.899,
+          "study": 86.458,
+          "landing": 97.757,
+          "r1h_detail": 51.157
+        },
+        "distance_m": {
+          "target": 155.831,
+          "high": 45.049,
+          "eye": 116.899,
+          "study": 86.458,
+          "landing": 97.757,
+          "r1h_detail": 51.157
+        }
+      },
+      {
+        "source_id": "19600000008",
+        "contains": [
+          "eye",
+          "study",
+          "landing"
+        ],
+        "boundary_m": {
+          "target": 38.312,
+          "high": 41.692,
+          "eye": 1.245,
+          "study": 1.339,
+          "landing": 6.58,
+          "r1h_detail": 33.692
+        },
+        "distance_m": {
+          "target": 38.312,
+          "high": 41.692,
+          "eye": 0.0,
+          "study": 0.0,
+          "landing": 0.0,
+          "r1h_detail": 33.692
+        }
+      }
+    ],
+    "hashes": {
+      "eastern_pkwy-plazas.geojson": "8fb7f45e27ec22bcf7387d68013a47ec20417b20d560a30b2f46d07baa2d7aab"
+    }
+  },
+  "union_square": {
+    "raised": [],
+    "enhanced": [],
+    "leading": [
+      {
+        "location": "Union Square west / East 16 Street",
+        "installed": "2010-09-16",
+        "distance_m": {
+          "target": 70.663,
+          "high": 190.344,
+          "eye": 92.258,
+          "study": 160.379,
+          "plaza": 92.453,
+          "inset": 84.98,
+          "r1h_detail": 97.865
+        }
+      }
+    ],
+    "accessible": [
+      {
+        "location": "Union Square West and East  15 Street",
+        "installed": "2026-11-05",
+        "distance_m": {
+          "target": 121.224,
+          "high": 231.701,
+          "eye": 150.635,
+          "study": 203.071,
+          "plaza": 155.875,
+          "inset": 145.673,
+          "r1h_detail": 122.727
+        }
+      }
+    ],
+    "plaza": [
+      {
+        "source_id": "12600000359",
+        "contains": [],
+        "boundary_m": {
+          "target": 70.392,
+          "high": 152.85,
+          "eye": 62.148,
+          "study": 127.421,
+          "plaza": 52.346,
+          "inset": 55.536,
+          "r1h_detail": 110.134
+        },
+        "distance_m": {
+          "target": 70.392,
+          "high": 152.85,
+          "eye": 62.148,
+          "study": 127.421,
+          "plaza": 52.346,
+          "inset": 55.536,
+          "r1h_detail": 110.134
+        }
+      }
+    ],
+    "hashes": {
+      "union_square-plazas.geojson": "d7464cdf539b03717b11623828c46137acb8e3ba6f5475ea37f4eaad57f77c5d"
+    }
+  },
+  "astoria_33_31": {
+    "raised": [],
+    "enhanced": [],
+    "leading": [
+      {
+        "location": "31 Avenue / 35 Street",
+        "installed": "2025-09-29",
+        "distance_m": {
+          "target": 159.08,
+          "high": 167.769,
+          "eye": 183.068,
+          "study": 145.757,
+          "r1h_detail": 216.505
+        }
+      }
+    ],
+    "accessible": [],
+    "plaza": [],
+    "hashes": {
+      "astoria_33_31-plazas.geojson": "6d18edfe75b3149104038dcbca4d0096bbcb923f0f9fa4b49f4815344e75bb90"
+    }
+  }
+}

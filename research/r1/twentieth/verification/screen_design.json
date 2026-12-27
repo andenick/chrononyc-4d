@@ -1,0 +1,5 @@
+{
+ "review":"Supplement after first color and plan inspection, before any pixel comparison. Desktop captures. Check every reported terrain pixel via 24-bit RGB ID and depth using original 55 degree horizontal field, z up. Derive NAVD88 absolute elevation using each R1R target datum. Report errors above 20 mm horizontally beyond the ID square or above 20 mm vertically from the interpolated plane. Report maximum and p95, no deletion. This tests visible samples only.",
+ "plan":"Compare all tile center colors in the 1344 wide desktop panel against the documented SVG palette (within 3 RGB units per channel within 1 pixel). Exclude centers within 2 m of line or endpoints as obscured. Record any mismatches. Keep A historical captures separate from B.",
+ "approved":false,"public":false
+}

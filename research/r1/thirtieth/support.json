@@ -1,0 +1,1848 @@
+{
+  "sha256": "91dc42ecc2b998170228cbc30b5562cdeb636f8d0202e580ed883e6e68dda167",
+  "approval": false,
+  "public": false,
+  "clipped_loss_cap_m": 25,
+  "samples": {
+    "interior": {
+      "mesh": {
+        "n": 616,
+        "missing": 0,
+        "mean_m": 2.6214,
+        "mae_m": 2.9187,
+        "clipped_mae_bounds_m": [
+          2.9187,
+          2.9187
+        ]
+      },
+      "nominal": {
+        "n": 616,
+        "missing": 0,
+        "mean_m": 1.829,
+        "mae_m": 2.6571,
+        "clipped_mae_bounds_m": [
+          2.6571,
+          2.6571
+        ]
+      },
+      "earlier+0": {
+        "n": 616,
+        "missing": 59,
+        "mean_m": -0.1335,
+        "mae_m": 0.7755,
+        "clipped_mae_bounds_m": [
+          0.7012,
+          3.0957
+        ]
+      },
+      "earlier-1": {
+        "n": 616,
+        "missing": 60,
+        "mean_m": -0.095,
+        "mae_m": 1.5332,
+        "clipped_mae_bounds_m": [
+          1.3839,
+          3.8189
+        ]
+      },
+      "earlier+1": {
+        "n": 616,
+        "missing": 56,
+        "mean_m": 0.1147,
+        "mae_m": 1.1835,
+        "clipped_mae_bounds_m": [
+          1.0759,
+          3.3486
+        ]
+      },
+      "earlier-2": {
+        "n": 616,
+        "missing": 65,
+        "mean_m": -0.2046,
+        "mae_m": 2.6169,
+        "clipped_mae_bounds_m": [
+          2.3408,
+          4.9788
+        ]
+      },
+      "earlier+2": {
+        "n": 616,
+        "missing": 57,
+        "mean_m": 0.0329,
+        "mae_m": 2.5703,
+        "clipped_mae_bounds_m": [
+          2.3325,
+          4.6458
+        ]
+      },
+      "earlier-4": {
+        "n": 616,
+        "missing": 91,
+        "mean_m": -1.0835,
+        "mae_m": 4.8302,
+        "clipped_mae_bounds_m": [
+          4.1167,
+          7.8098
+        ]
+      },
+      "earlier+4": {
+        "n": 616,
+        "missing": 76,
+        "mean_m": -1.1968,
+        "mae_m": 5.5613,
+        "clipped_mae_bounds_m": [
+          4.8752,
+          7.9596
+        ]
+      }
+    },
+    "matched": {
+      "mesh": {
+        "n": 487,
+        "missing": 0,
+        "mean_m": 1.5236,
+        "mae_m": 1.742,
+        "clipped_mae_bounds_m": [
+          1.742,
+          1.742
+        ]
+      },
+      "nominal": {
+        "n": 487,
+        "missing": 0,
+        "mean_m": 0.767,
+        "mae_m": 1.5164,
+        "clipped_mae_bounds_m": [
+          1.5164,
+          1.5164
+        ]
+      },
+      "earlier+0": {
+        "n": 487,
+        "missing": 0,
+        "mean_m": -0.1851,
+        "mae_m": 0.8402,
+        "clipped_mae_bounds_m": [
+          0.8402,
+          0.8402
+        ]
+      },
+      "earlier-1": {
+        "n": 487,
+        "missing": 31,
+        "mean_m": -0.3558,
+        "mae_m": 1.3515,
+        "clipped_mae_bounds_m": [
+          1.2654,
+          2.8568
+        ]
+      },
+      "earlier+1": {
+        "n": 487,
+        "missing": 28,
+        "mean_m": -0.1135,
+        "mae_m": 0.653,
+        "clipped_mae_bounds_m": [
+          0.6155,
+          2.0529
+        ]
+      },
+      "earlier-2": {
+        "n": 487,
+        "missing": 51,
+        "mean_m": -1.047,
+        "mae_m": 2.224,
+        "clipped_mae_bounds_m": [
+          1.9911,
+          4.6092
+        ]
+      },
+      "earlier+2": {
+        "n": 487,
+        "missing": 36,
+        "mean_m": -0.1669,
+        "mae_m": 1.3268,
+        "clipped_mae_bounds_m": [
+          1.2287,
+          3.0768
+        ]
+      },
+      "earlier-4": {
+        "n": 487,
+        "missing": 83,
+        "mean_m": -2.7423,
+        "mae_m": 4.326,
+        "clipped_mae_bounds_m": [
+          3.5887,
+          7.8495
+        ]
+      },
+      "earlier+4": {
+        "n": 487,
+        "missing": 0,
+        "mean_m": -2.6248,
+        "mae_m": 4.5992,
+        "clipped_mae_bounds_m": [
+          4.5992,
+          4.5992
+        ]
+      }
+    },
+    "excluded": {
+      "mesh": {
+        "n": 129,
+        "missing": 0,
+        "mean_m": 6.7658,
+        "mae_m": 7.361,
+        "clipped_mae_bounds_m": [
+          7.361,
+          7.361
+        ]
+      },
+      "nominal": {
+        "n": 129,
+        "missing": 0,
+        "mean_m": 5.8383,
+        "mae_m": 6.9637,
+        "clipped_mae_bounds_m": [
+          6.9637,
+          6.9637
+        ]
+      },
+      "earlier+0": {
+        "n": 129,
+        "missing": 59,
+        "mean_m": 0.2257,
+        "mae_m": 0.3257,
+        "clipped_mae_bounds_m": [
+          0.1767,
+          11.6109
+        ]
+      },
+      "earlier-1": {
+        "n": 129,
+        "missing": 29,
+        "mean_m": 1.0941,
+        "mae_m": 2.3619,
+        "clipped_mae_bounds_m": [
+          1.8309,
+          7.4511
+        ]
+      },
+      "earlier+1": {
+        "n": 129,
+        "missing": 28,
+        "mean_m": 1.1517,
+        "mae_m": 3.594,
+        "clipped_mae_bounds_m": [
+          2.8139,
+          8.2403
+        ]
+      },
+      "earlier-2": {
+        "n": 129,
+        "missing": 14,
+        "mean_m": 2.9889,
+        "mae_m": 4.1066,
+        "clipped_mae_bounds_m": [
+          3.6609,
+          6.3741
+        ]
+      },
+      "earlier+2": {
+        "n": 129,
+        "missing": 21,
+        "mean_m": 0.8672,
+        "mae_m": 7.7631,
+        "clipped_mae_bounds_m": [
+          6.4994,
+          10.5691
+        ]
+      },
+      "earlier-4": {
+        "n": 129,
+        "missing": 8,
+        "mean_m": 4.4551,
+        "mae_m": 6.5139,
+        "clipped_mae_bounds_m": [
+          6.1099,
+          7.6603
+        ]
+      },
+      "earlier+4": {
+        "n": 129,
+        "missing": 76,
+        "mean_m": 11.9248,
+        "mae_m": 14.4014,
+        "clipped_mae_bounds_m": [
+          5.9169,
+          20.6455
+        ]
+      }
+    },
+    "edge": {
+      "mesh": {
+        "n": 101,
+        "missing": 0,
+        "mean_m": 5.8281,
+        "mae_m": 6.2048,
+        "clipped_mae_bounds_m": [
+          6.2048,
+          6.2048
+        ]
+      },
+      "nominal": {
+        "n": 101,
+        "missing": 0,
+        "mean_m": 5.1081,
+        "mae_m": 6.1398,
+        "clipped_mae_bounds_m": [
+          6.1398,
+          6.1398
+        ]
+      },
+      "earlier+0": {
+        "n": 101,
+        "missing": 9,
+        "mean_m": -1.6961,
+        "mae_m": 2.545,
+        "clipped_mae_bounds_m": [
+          2.3182,
+          4.5459
+        ]
+      },
+      "earlier-1": {
+        "n": 101,
+        "missing": 12,
+        "mean_m": -2.9629,
+        "mae_m": 4.5638,
+        "clipped_mae_bounds_m": [
+          4.0216,
+          6.9919
+        ]
+      },
+      "earlier+1": {
+        "n": 101,
+        "missing": 14,
+        "mean_m": -4.281,
+        "mae_m": 4.6166,
+        "clipped_mae_bounds_m": [
+          3.9767,
+          7.442
+        ]
+      },
+      "earlier-2": {
+        "n": 101,
+        "missing": 18,
+        "mean_m": -3.9357,
+        "mae_m": 5.5753,
+        "clipped_mae_bounds_m": [
+          4.5817,
+          9.0371
+        ]
+      },
+      "earlier+2": {
+        "n": 101,
+        "missing": 18,
+        "mean_m": -6.796,
+        "mae_m": 7.8178,
+        "clipped_mae_bounds_m": [
+          6.4245,
+          10.88
+        ]
+      },
+      "earlier-4": {
+        "n": 101,
+        "missing": 15,
+        "mean_m": -5.0076,
+        "mae_m": 6.453,
+        "clipped_mae_bounds_m": [
+          5.4946,
+          9.2075
+        ]
+      },
+      "earlier+4": {
+        "n": 101,
+        "missing": 19,
+        "mean_m": -4.3751,
+        "mae_m": 8.0443,
+        "clipped_mae_bounds_m": [
+          6.531,
+          11.234
+        ]
+      }
+    },
+    "overhang": {
+      "mesh": {
+        "n": 44,
+        "missing": 0,
+        "mean_m": 9.3034,
+        "mae_m": 9.5684,
+        "clipped_mae_bounds_m": [
+          9.5684,
+          9.5684
+        ]
+      },
+      "nominal": {
+        "n": 44,
+        "missing": 0,
+        "mean_m": 8.5834,
+        "mae_m": 9.2055,
+        "clipped_mae_bounds_m": [
+          9.2055,
+          9.2055
+        ]
+      },
+      "earlier+0": {
+        "n": 44,
+        "missing": 3,
+        "mean_m": -3.2174,
+        "mae_m": 4.2296,
+        "clipped_mae_bounds_m": [
+          3.9413,
+          5.6458
+        ]
+      },
+      "earlier-1": {
+        "n": 44,
+        "missing": 9,
+        "mean_m": 0.9453,
+        "mae_m": 4.8844,
+        "clipped_mae_bounds_m": [
+          3.8853,
+          8.999
+        ]
+      },
+      "earlier+1": {
+        "n": 44,
+        "missing": 7,
+        "mean_m": -6.03,
+        "mae_m": 6.0565,
+        "clipped_mae_bounds_m": [
+          5.093,
+          9.0702
+        ]
+      },
+      "earlier-2": {
+        "n": 44,
+        "missing": 6,
+        "mean_m": 1.8717,
+        "mae_m": 6.5188,
+        "clipped_mae_bounds_m": [
+          5.6299,
+          9.039
+        ]
+      },
+      "earlier+2": {
+        "n": 44,
+        "missing": 9,
+        "mean_m": -5.8659,
+        "mae_m": 5.989,
+        "clipped_mae_bounds_m": [
+          4.764,
+          9.8776
+        ]
+      },
+      "earlier-4": {
+        "n": 44,
+        "missing": 4,
+        "mean_m": -1.1108,
+        "mae_m": 8.327,
+        "clipped_mae_bounds_m": [
+          7.57,
+          9.8427
+        ]
+      },
+      "earlier+4": {
+        "n": 44,
+        "missing": 11,
+        "mean_m": -4.8794,
+        "mae_m": 6.3512,
+        "clipped_mae_bounds_m": [
+          4.7634,
+          11.0134
+        ]
+      }
+    },
+    "interior_low": {
+      "mesh": {
+        "n": 82,
+        "missing": 0,
+        "mean_m": 17.7113,
+        "mae_m": 17.7113,
+        "clipped_mae_bounds_m": [
+          17.7113,
+          17.7113
+        ]
+      },
+      "nominal": {
+        "n": 82,
+        "missing": 0,
+        "mean_m": 16.5018,
+        "mae_m": 16.5018,
+        "clipped_mae_bounds_m": [
+          16.5018,
+          16.5018
+        ]
+      },
+      "earlier+0": {
+        "n": 82,
+        "missing": 41,
+        "mean_m": 2.091,
+        "mae_m": 4.6576,
+        "clipped_mae_bounds_m": [
+          2.3288,
+          14.8288
+        ]
+      },
+      "earlier-1": {
+        "n": 82,
+        "missing": 34,
+        "mean_m": 6.0169,
+        "mae_m": 8.5215,
+        "clipped_mae_bounds_m": [
+          4.9882,
+          15.354
+        ]
+      },
+      "earlier+1": {
+        "n": 82,
+        "missing": 35,
+        "mean_m": 5.7287,
+        "mae_m": 7.3919,
+        "clipped_mae_bounds_m": [
+          4.2368,
+          14.9076
+        ]
+      },
+      "earlier-2": {
+        "n": 82,
+        "missing": 24,
+        "mean_m": 9.9248,
+        "mae_m": 11.0829,
+        "clipped_mae_bounds_m": [
+          7.8391,
+          15.1562
+        ]
+      },
+      "earlier+2": {
+        "n": 82,
+        "missing": 23,
+        "mean_m": 10.7608,
+        "mae_m": 11.487,
+        "clipped_mae_bounds_m": [
+          8.2651,
+          15.2773
+        ]
+      },
+      "earlier-4": {
+        "n": 82,
+        "missing": 7,
+        "mean_m": 11.1855,
+        "mae_m": 13.211,
+        "clipped_mae_bounds_m": [
+          12.0832,
+          14.2174
+        ]
+      },
+      "earlier+4": {
+        "n": 82,
+        "missing": 6,
+        "mean_m": 13.926,
+        "mae_m": 15.223,
+        "clipped_mae_bounds_m": [
+          14.1091,
+          15.9384
+        ]
+      }
+    },
+    "interior_middle": {
+      "mesh": {
+        "n": 490,
+        "missing": 0,
+        "mean_m": 0.5034,
+        "mae_m": 0.5334,
+        "clipped_mae_bounds_m": [
+          0.5334,
+          0.5334
+        ]
+      },
+      "nominal": {
+        "n": 490,
+        "missing": 0,
+        "mean_m": -0.2257,
+        "mae_m": 0.3423,
+        "clipped_mae_bounds_m": [
+          0.3423,
+          0.3423
+        ]
+      },
+      "earlier+0": {
+        "n": 490,
+        "missing": 7,
+        "mean_m": -0.2322,
+        "mae_m": 0.388,
+        "clipped_mae_bounds_m": [
+          0.3824,
+          0.7396
+        ]
+      },
+      "earlier-1": {
+        "n": 490,
+        "missing": 13,
+        "mean_m": -0.53,
+        "mae_m": 0.7368,
+        "clipped_mae_bounds_m": [
+          0.7172,
+          1.3805
+        ]
+      },
+      "earlier+1": {
+        "n": 490,
+        "missing": 9,
+        "mean_m": -0.2499,
+        "mae_m": 0.4781,
+        "clipped_mae_bounds_m": [
+          0.4693,
+          0.9285
+        ]
+      },
+      "earlier-2": {
+        "n": 490,
+        "missing": 29,
+        "mean_m": -1.2752,
+        "mae_m": 1.5084,
+        "clipped_mae_bounds_m": [
+          1.4191,
+          2.8987
+        ]
+      },
+      "earlier+2": {
+        "n": 490,
+        "missing": 23,
+        "mean_m": -1.0054,
+        "mae_m": 1.3107,
+        "clipped_mae_bounds_m": [
+          1.2491,
+          2.4226
+        ]
+      },
+      "earlier-4": {
+        "n": 490,
+        "missing": 73,
+        "mean_m": -3.0837,
+        "mae_m": 3.4051,
+        "clipped_mae_bounds_m": [
+          2.8978,
+          6.6223
+        ]
+      },
+      "earlier+4": {
+        "n": 490,
+        "missing": 64,
+        "mean_m": -3.5528,
+        "mae_m": 3.8849,
+        "clipped_mae_bounds_m": [
+          3.3775,
+          6.6428
+        ]
+      }
+    },
+    "interior_high": {
+      "mesh": {
+        "n": 44,
+        "missing": 0,
+        "mean_m": -1.9142,
+        "mae_m": 1.9142,
+        "clipped_mae_bounds_m": [
+          1.9142,
+          1.9142
+        ]
+      },
+      "nominal": {
+        "n": 44,
+        "missing": 0,
+        "mean_m": -2.6342,
+        "mae_m": 2.6342,
+        "clipped_mae_bounds_m": [
+          2.6342,
+          2.6342
+        ]
+      },
+      "earlier+0": {
+        "n": 44,
+        "missing": 11,
+        "mean_m": -1.4518,
+        "mae_m": 1.6242,
+        "clipped_mae_bounds_m": [
+          1.2182,
+          7.4682
+        ]
+      },
+      "earlier-1": {
+        "n": 44,
+        "missing": 13,
+        "mean_m": -2.8653,
+        "mae_m": 2.9669,
+        "clipped_mae_bounds_m": [
+          2.0903,
+          9.4767
+        ]
+      },
+      "earlier+1": {
+        "n": 44,
+        "missing": 12,
+        "mean_m": -2.6508,
+        "mae_m": 2.667,
+        "clipped_mae_bounds_m": [
+          1.9397,
+          8.7578
+        ]
+      },
+      "earlier-2": {
+        "n": 44,
+        "missing": 12,
+        "mean_m": -3.1413,
+        "mae_m": 3.2416,
+        "clipped_mae_bounds_m": [
+          2.3575,
+          9.1757
+        ]
+      },
+      "earlier+2": {
+        "n": 44,
+        "missing": 11,
+        "mean_m": -4.4541,
+        "mae_m": 4.4541,
+        "clipped_mae_bounds_m": [
+          3.3406,
+          9.5906
+        ]
+      },
+      "earlier-4": {
+        "n": 44,
+        "missing": 11,
+        "mean_m": -3.6915,
+        "mae_m": 3.7915,
+        "clipped_mae_bounds_m": [
+          2.8436,
+          9.0936
+        ]
+      },
+      "earlier+4": {
+        "n": 44,
+        "missing": 6,
+        "mean_m": -5.0299,
+        "mae_m": 5.0312,
+        "clipped_mae_bounds_m": [
+          4.3451,
+          7.7542
+        ]
+      }
+    },
+    "matched_low": {
+      "mesh": {
+        "n": 38,
+        "missing": 0,
+        "mean_m": 15.0305,
+        "mae_m": 15.0305,
+        "clipped_mae_bounds_m": [
+          15.0305,
+          15.0305
+        ]
+      },
+      "nominal": {
+        "n": 38,
+        "missing": 0,
+        "mean_m": 13.9584,
+        "mae_m": 13.9584,
+        "clipped_mae_bounds_m": [
+          13.9584,
+          13.9584
+        ]
+      },
+      "earlier+0": {
+        "n": 38,
+        "missing": 0,
+        "mean_m": 1.9525,
+        "mae_m": 4.7217,
+        "clipped_mae_bounds_m": [
+          4.7217,
+          4.7217
+        ]
+      },
+      "earlier-1": {
+        "n": 38,
+        "missing": 11,
+        "mean_m": 4.7893,
+        "mae_m": 8.5259,
+        "clipped_mae_bounds_m": [
+          6.0579,
+          13.2947
+        ]
+      },
+      "earlier+1": {
+        "n": 38,
+        "missing": 15,
+        "mean_m": 2.0196,
+        "mae_m": 4.9739,
+        "clipped_mae_bounds_m": [
+          3.0105,
+          12.8789
+        ]
+      },
+      "earlier-2": {
+        "n": 38,
+        "missing": 16,
+        "mean_m": 8.537,
+        "mae_m": 10.2107,
+        "clipped_mae_bounds_m": [
+          5.9114,
+          16.4378
+        ]
+      },
+      "earlier+2": {
+        "n": 38,
+        "missing": 15,
+        "mean_m": 8.0804,
+        "mae_m": 9.4235,
+        "clipped_mae_bounds_m": [
+          5.7037,
+          15.5721
+        ]
+      },
+      "earlier-4": {
+        "n": 38,
+        "missing": 3,
+        "mean_m": 5.3087,
+        "mae_m": 9.4321,
+        "clipped_mae_bounds_m": [
+          8.6875,
+          10.6612
+        ]
+      },
+      "earlier+4": {
+        "n": 38,
+        "missing": 0,
+        "mean_m": 9.5017,
+        "mae_m": 12.0957,
+        "clipped_mae_bounds_m": [
+          12.0957,
+          12.0957
+        ]
+      }
+    },
+    "matched_middle": {
+      "mesh": {
+        "n": 422,
+        "missing": 0,
+        "mean_m": 0.5134,
+        "mae_m": 0.5482,
+        "clipped_mae_bounds_m": [
+          0.5482,
+          0.5482
+        ]
+      },
+      "nominal": {
+        "n": 422,
+        "missing": 0,
+        "mean_m": -0.2171,
+        "mae_m": 0.3383,
+        "clipped_mae_bounds_m": [
+          0.3383,
+          0.3383
+        ]
+      },
+      "earlier+0": {
+        "n": 422,
+        "missing": 0,
+        "mean_m": -0.284,
+        "mae_m": 0.4258,
+        "clipped_mae_bounds_m": [
+          0.4258,
+          0.4258
+        ]
+      },
+      "earlier-1": {
+        "n": 422,
+        "missing": 13,
+        "mean_m": -0.5911,
+        "mae_m": 0.8148,
+        "clipped_mae_bounds_m": [
+          0.7897,
+          1.5598
+        ]
+      },
+      "earlier+1": {
+        "n": 422,
+        "missing": 7,
+        "mean_m": -0.1057,
+        "mae_m": 0.3136,
+        "clipped_mae_bounds_m": [
+          0.3084,
+          0.7231
+        ]
+      },
+      "earlier-2": {
+        "n": 422,
+        "missing": 29,
+        "mean_m": -1.4589,
+        "mae_m": 1.707,
+        "clipped_mae_bounds_m": [
+          1.5897,
+          3.3077
+        ]
+      },
+      "earlier+2": {
+        "n": 422,
+        "missing": 18,
+        "mean_m": -0.3729,
+        "mae_m": 0.6712,
+        "clipped_mae_bounds_m": [
+          0.6425,
+          1.7089
+        ]
+      },
+      "earlier-4": {
+        "n": 422,
+        "missing": 72,
+        "mean_m": -3.5196,
+        "mae_m": 3.8641,
+        "clipped_mae_bounds_m": [
+          3.2048,
+          7.4702
+        ]
+      },
+      "earlier+4": {
+        "n": 422,
+        "missing": 0,
+        "mean_m": -3.5262,
+        "mae_m": 3.8598,
+        "clipped_mae_bounds_m": [
+          3.8598,
+          3.8598
+        ]
+      }
+    },
+    "matched_high": {
+      "mesh": {
+        "n": 27,
+        "missing": 0,
+        "mean_m": -1.6976,
+        "mae_m": 1.6976,
+        "clipped_mae_bounds_m": [
+          1.6976,
+          1.6976
+        ]
+      },
+      "nominal": {
+        "n": 27,
+        "missing": 0,
+        "mean_m": -2.4176,
+        "mae_m": 2.4176,
+        "clipped_mae_bounds_m": [
+          2.4176,
+          2.4176
+        ]
+      },
+      "earlier+0": {
+        "n": 27,
+        "missing": 0,
+        "mean_m": -1.6478,
+        "mae_m": 1.8533,
+        "clipped_mae_bounds_m": [
+          1.8533,
+          1.8533
+        ]
+      },
+      "earlier-1": {
+        "n": 27,
+        "missing": 7,
+        "mean_m": -2.4903,
+        "mae_m": 2.6413,
+        "clipped_mae_bounds_m": [
+          1.9565,
+          8.438
+        ]
+      },
+      "earlier+1": {
+        "n": 27,
+        "missing": 6,
+        "mean_m": -2.604,
+        "mae_m": 2.6288,
+        "clipped_mae_bounds_m": [
+          2.0446,
+          7.6002
+        ]
+      },
+      "earlier-2": {
+        "n": 27,
+        "missing": 6,
+        "mean_m": -3.3788,
+        "mae_m": 3.5317,
+        "clipped_mae_bounds_m": [
+          2.7469,
+          8.3024
+        ]
+      },
+      "earlier+2": {
+        "n": 27,
+        "missing": 3,
+        "mean_m": -4.604,
+        "mae_m": 4.604,
+        "clipped_mae_bounds_m": [
+          4.0924,
+          6.8702
+        ]
+      },
+      "earlier-4": {
+        "n": 27,
+        "missing": 8,
+        "mean_m": -3.2534,
+        "mae_m": 3.4271,
+        "clipped_mae_bounds_m": [
+          2.4117,
+          9.8191
+        ]
+      },
+      "earlier+4": {
+        "n": 27,
+        "missing": 0,
+        "mean_m": -5.603,
+        "mae_m": 5.6048,
+        "clipped_mae_bounds_m": [
+          5.6048,
+          5.6048
+        ]
+      }
+    },
+    "excluded_low": {
+      "mesh": {
+        "n": 44,
+        "missing": 0,
+        "mean_m": 20.0266,
+        "mae_m": 20.0266,
+        "clipped_mae_bounds_m": [
+          20.0266,
+          20.0266
+        ]
+      },
+      "nominal": {
+        "n": 44,
+        "missing": 0,
+        "mean_m": 18.6984,
+        "mae_m": 18.6984,
+        "clipped_mae_bounds_m": [
+          18.6984,
+          18.6984
+        ]
+      },
+      "earlier+0": {
+        "n": 44,
+        "missing": 41,
+        "mean_m": 3.845,
+        "mae_m": 3.845,
+        "clipped_mae_bounds_m": [
+          0.2622,
+          23.5576
+        ]
+      },
+      "earlier-1": {
+        "n": 44,
+        "missing": 23,
+        "mean_m": 7.5952,
+        "mae_m": 8.5157,
+        "clipped_mae_bounds_m": [
+          4.0643,
+          17.1325
+        ]
+      },
+      "earlier+1": {
+        "n": 44,
+        "missing": 20,
+        "mean_m": 9.2833,
+        "mae_m": 9.7092,
+        "clipped_mae_bounds_m": [
+          5.2959,
+          16.6595
+        ]
+      },
+      "earlier-2": {
+        "n": 44,
+        "missing": 8,
+        "mean_m": 10.7729,
+        "mae_m": 11.616,
+        "clipped_mae_bounds_m": [
+          9.504,
+          14.0494
+        ]
+      },
+      "earlier+2": {
+        "n": 44,
+        "missing": 8,
+        "mean_m": 12.4732,
+        "mae_m": 12.8054,
+        "clipped_mae_bounds_m": [
+          10.4772,
+          15.0226
+        ]
+      },
+      "earlier-4": {
+        "n": 44,
+        "missing": 4,
+        "mean_m": 16.3278,
+        "mae_m": 16.5175,
+        "clipped_mae_bounds_m": [
+          15.0159,
+          17.2886
+        ]
+      },
+      "earlier+4": {
+        "n": 44,
+        "missing": 6,
+        "mean_m": 18.3503,
+        "mae_m": 18.3503,
+        "clipped_mae_bounds_m": [
+          15.848,
+          19.257
+        ]
+      }
+    },
+    "excluded_middle": {
+      "mesh": {
+        "n": 68,
+        "missing": 0,
+        "mean_m": 0.4413,
+        "mae_m": 0.4413,
+        "clipped_mae_bounds_m": [
+          0.4413,
+          0.4413
+        ]
+      },
+      "nominal": {
+        "n": 68,
+        "missing": 0,
+        "mean_m": -0.2787,
+        "mae_m": 0.367,
+        "clipped_mae_bounds_m": [
+          0.367,
+          0.367
+        ]
+      },
+      "earlier+0": {
+        "n": 68,
+        "missing": 7,
+        "mean_m": 0.126,
+        "mae_m": 0.1263,
+        "clipped_mae_bounds_m": [
+          0.1133,
+          2.6868
+        ]
+      },
+      "earlier-1": {
+        "n": 68,
+        "missing": 0,
+        "mean_m": -0.1628,
+        "mae_m": 0.2678,
+        "clipped_mae_bounds_m": [
+          0.2678,
+          0.2678
+        ]
+      },
+      "earlier+1": {
+        "n": 68,
+        "missing": 2,
+        "mean_m": -1.1566,
+        "mae_m": 1.5127,
+        "clipped_mae_bounds_m": [
+          1.4682,
+          2.2035
+        ]
+      },
+      "earlier-2": {
+        "n": 68,
+        "missing": 0,
+        "mean_m": -0.2138,
+        "mae_m": 0.3605,
+        "clipped_mae_bounds_m": [
+          0.3605,
+          0.3605
+        ]
+      },
+      "earlier+2": {
+        "n": 68,
+        "missing": 5,
+        "mean_m": -5.0617,
+        "mae_m": 5.4117,
+        "clipped_mae_bounds_m": [
+          5.0137,
+          6.852
+        ]
+      },
+      "earlier-4": {
+        "n": 68,
+        "missing": 1,
+        "mean_m": -0.8065,
+        "mae_m": 1.0071,
+        "clipped_mae_bounds_m": [
+          0.9923,
+          1.3599
+        ]
+      },
+      "earlier+4": {
+        "n": 68,
+        "missing": 64,
+        "mean_m": -6.36,
+        "mae_m": 6.5275,
+        "clipped_mae_bounds_m": [
+          0.384,
+          23.9134
+        ]
+      }
+    },
+    "excluded_high": {
+      "mesh": {
+        "n": 17,
+        "missing": 0,
+        "mean_m": -2.2582,
+        "mae_m": 2.2582,
+        "clipped_mae_bounds_m": [
+          2.2582,
+          2.2582
+        ]
+      },
+      "nominal": {
+        "n": 17,
+        "missing": 0,
+        "mean_m": -2.9782,
+        "mae_m": 2.9782,
+        "clipped_mae_bounds_m": [
+          2.9782,
+          2.9782
+        ]
+      },
+      "earlier+0": {
+        "n": 17,
+        "missing": 11,
+        "mean_m": -0.57,
+        "mae_m": 0.5933,
+        "clipped_mae_bounds_m": [
+          0.2094,
+          16.3859
+        ]
+      },
+      "earlier-1": {
+        "n": 17,
+        "missing": 6,
+        "mean_m": -3.5473,
+        "mae_m": 3.5591,
+        "clipped_mae_bounds_m": [
+          2.3029,
+          11.1265
+        ]
+      },
+      "earlier+1": {
+        "n": 17,
+        "missing": 6,
+        "mean_m": -2.74,
+        "mae_m": 2.74,
+        "clipped_mae_bounds_m": [
+          1.7729,
+          10.5965
+        ]
+      },
+      "earlier-2": {
+        "n": 17,
+        "missing": 6,
+        "mean_m": -2.6877,
+        "mae_m": 2.6877,
+        "clipped_mae_bounds_m": [
+          1.7391,
+          10.5626
+        ]
+      },
+      "earlier+2": {
+        "n": 17,
+        "missing": 8,
+        "mean_m": -4.0544,
+        "mae_m": 4.0544,
+        "clipped_mae_bounds_m": [
+          2.1465,
+          13.9112
+        ]
+      },
+      "earlier-4": {
+        "n": 17,
+        "missing": 3,
+        "mean_m": -4.2861,
+        "mae_m": 4.2861,
+        "clipped_mae_bounds_m": [
+          3.5297,
+          7.9415
+        ]
+      },
+      "earlier+4": {
+        "n": 17,
+        "missing": 6,
+        "mean_m": -3.6232,
+        "mae_m": 3.6232,
+        "clipped_mae_bounds_m": [
+          2.3444,
+          11.1679
+        ]
+      }
+    },
+    "edge_low": {
+      "mesh": {
+        "n": 38,
+        "missing": 0,
+        "mean_m": 15.6311,
+        "mae_m": 15.6311,
+        "clipped_mae_bounds_m": [
+          15.6311,
+          15.6311
+        ]
+      },
+      "nominal": {
+        "n": 38,
+        "missing": 0,
+        "mean_m": 14.9111,
+        "mae_m": 14.9111,
+        "clipped_mae_bounds_m": [
+          14.9111,
+          14.9111
+        ]
+      },
+      "earlier+0": {
+        "n": 38,
+        "missing": 8,
+        "mean_m": 0.1365,
+        "mae_m": 2.2748,
+        "clipped_mae_bounds_m": [
+          1.7959,
+          7.0591
+        ]
+      },
+      "earlier-1": {
+        "n": 38,
+        "missing": 5,
+        "mean_m": 1.7335,
+        "mae_m": 2.4298,
+        "clipped_mae_bounds_m": [
+          2.1101,
+          5.3996
+        ]
+      },
+      "earlier+1": {
+        "n": 38,
+        "missing": 12,
+        "mean_m": -2.8246,
+        "mae_m": 3.7196,
+        "clipped_mae_bounds_m": [
+          2.545,
+          10.4397
+        ]
+      },
+      "earlier-2": {
+        "n": 38,
+        "missing": 3,
+        "mean_m": 1.3504,
+        "mae_m": 2.4604,
+        "clipped_mae_bounds_m": [
+          2.2662,
+          4.2399
+        ]
+      },
+      "earlier+2": {
+        "n": 38,
+        "missing": 13,
+        "mean_m": -1.4898,
+        "mae_m": 4.771,
+        "clipped_mae_bounds_m": [
+          3.1388,
+          11.6914
+        ]
+      },
+      "earlier-4": {
+        "n": 38,
+        "missing": 5,
+        "mean_m": 0.7344,
+        "mae_m": 2.9659,
+        "clipped_mae_bounds_m": [
+          2.5757,
+          5.8651
+        ]
+      },
+      "earlier+4": {
+        "n": 38,
+        "missing": 5,
+        "mean_m": 1.5167,
+        "mae_m": 7.5221,
+        "clipped_mae_bounds_m": [
+          6.5324,
+          9.8218
+        ]
+      }
+    },
+    "edge_middle": {
+      "mesh": {
+        "n": 45,
+        "missing": 0,
+        "mean_m": 0.2289,
+        "mae_m": 0.3791,
+        "clipped_mae_bounds_m": [
+          0.3791,
+          0.3791
+        ]
+      },
+      "nominal": {
+        "n": 45,
+        "missing": 0,
+        "mean_m": -0.4911,
+        "mae_m": 0.5533,
+        "clipped_mae_bounds_m": [
+          0.5533,
+          0.5533
+        ]
+      },
+      "earlier+0": {
+        "n": 45,
+        "missing": 0,
+        "mean_m": -1.4998,
+        "mae_m": 1.6278,
+        "clipped_mae_bounds_m": [
+          1.6278,
+          1.6278
+        ]
+      },
+      "earlier-1": {
+        "n": 45,
+        "missing": 5,
+        "mean_m": -5.923,
+        "mae_m": 6.0503,
+        "clipped_mae_bounds_m": [
+          5.378,
+          8.1558
+        ]
+      },
+      "earlier+1": {
+        "n": 45,
+        "missing": 2,
+        "mean_m": -2.174,
+        "mae_m": 2.3102,
+        "clipped_mae_bounds_m": [
+          2.2076,
+          3.3187
+        ]
+      },
+      "earlier-2": {
+        "n": 45,
+        "missing": 13,
+        "mean_m": -9.2361,
+        "mae_m": 9.3208,
+        "clipped_mae_bounds_m": [
+          6.6281,
+          13.8503
+        ]
+      },
+      "earlier+2": {
+        "n": 45,
+        "missing": 3,
+        "mean_m": -6.4039,
+        "mae_m": 6.4701,
+        "clipped_mae_bounds_m": [
+          6.0388,
+          7.7054
+        ]
+      },
+      "earlier-4": {
+        "n": 45,
+        "missing": 8,
+        "mean_m": -10.1581,
+        "mae_m": 10.2173,
+        "clipped_mae_bounds_m": [
+          8.4009,
+          12.8453
+        ]
+      },
+      "earlier+4": {
+        "n": 45,
+        "missing": 7,
+        "mean_m": -6.5155,
+        "mae_m": 6.5839,
+        "clipped_mae_bounds_m": [
+          5.5598,
+          9.4487
+        ]
+      }
+    },
+    "edge_high": {
+      "mesh": {
+        "n": 18,
+        "missing": 0,
+        "mean_m": -0.8689,
+        "mae_m": 0.8689,
+        "clipped_mae_bounds_m": [
+          0.8689,
+          0.8689
+        ]
+      },
+      "nominal": {
+        "n": 18,
+        "missing": 0,
+        "mean_m": -1.5889,
+        "mae_m": 1.5889,
+        "clipped_mae_bounds_m": [
+          1.5889,
+          1.5889
+        ]
+      },
+      "earlier+0": {
+        "n": 18,
+        "missing": 1,
+        "mean_m": -5.4497,
+        "mae_m": 5.4497,
+        "clipped_mae_bounds_m": [
+          5.1469,
+          6.5358
+        ]
+      },
+      "earlier-1": {
+        "n": 18,
+        "missing": 2,
+        "mean_m": -5.2491,
+        "mae_m": 5.2491,
+        "clipped_mae_bounds_m": [
+          4.6658,
+          7.4436
+        ]
+      },
+      "earlier+1": {
+        "n": 18,
+        "missing": 0,
+        "mean_m": -11.4181,
+        "mae_m": 11.4219,
+        "clipped_mae_bounds_m": [
+          11.4219,
+          11.4219
+        ]
+      },
+      "earlier-2": {
+        "n": 18,
+        "missing": 2,
+        "mean_m": -4.8981,
+        "mae_m": 4.8981,
+        "clipped_mae_bounds_m": [
+          4.3539,
+          7.1317
+        ]
+      },
+      "earlier+2": {
+        "n": 18,
+        "missing": 2,
+        "mean_m": -16.1159,
+        "mae_m": 16.1159,
+        "clipped_mae_bounds_m": [
+          14.3253,
+          17.1031
+        ]
+      },
+      "earlier-4": {
+        "n": 18,
+        "missing": 2,
+        "mean_m": -4.94,
+        "mae_m": 4.94,
+        "clipped_mae_bounds_m": [
+          4.3911,
+          7.1689
+        ]
+      },
+      "earlier+4": {
+        "n": 18,
+        "missing": 7,
+        "mean_m": -14.6559,
+        "mae_m": 14.6559,
+        "clipped_mae_bounds_m": [
+          8.9564,
+          18.6786
+        ]
+      }
+    },
+    "overhang_low": {
+      "mesh": {
+        "n": 25,
+        "missing": 0,
+        "mean_m": 15.5702,
+        "mae_m": 15.5702,
+        "clipped_mae_bounds_m": [
+          15.5702,
+          15.5702
+        ]
+      },
+      "nominal": {
+        "n": 25,
+        "missing": 0,
+        "mean_m": 14.8502,
+        "mae_m": 14.8502,
+        "clipped_mae_bounds_m": [
+          14.8502,
+          14.8502
+        ]
+      },
+      "earlier+0": {
+        "n": 25,
+        "missing": 3,
+        "mean_m": -0.933,
+        "mae_m": 2.5157,
+        "clipped_mae_bounds_m": [
+          2.2138,
+          5.2138
+        ]
+      },
+      "earlier-1": {
+        "n": 25,
+        "missing": 2,
+        "mean_m": 3.638,
+        "mae_m": 3.6746,
+        "clipped_mae_bounds_m": [
+          3.3806,
+          5.3806
+        ]
+      },
+      "earlier+1": {
+        "n": 25,
+        "missing": 6,
+        "mean_m": -4.3813,
+        "mae_m": 4.4329,
+        "clipped_mae_bounds_m": [
+          3.369,
+          9.369
+        ]
+      },
+      "earlier-2": {
+        "n": 25,
+        "missing": 0,
+        "mean_m": 5.3778,
+        "mae_m": 5.779,
+        "clipped_mae_bounds_m": [
+          5.779,
+          5.779
+        ]
+      },
+      "earlier+2": {
+        "n": 25,
+        "missing": 5,
+        "mean_m": -5.049,
+        "mae_m": 5.2645,
+        "clipped_mae_bounds_m": [
+          4.2116,
+          9.2116
+        ]
+      },
+      "earlier-4": {
+        "n": 25,
+        "missing": 3,
+        "mean_m": 4.3075,
+        "mae_m": 6.7834,
+        "clipped_mae_bounds_m": [
+          5.9694,
+          8.9694
+        ]
+      },
+      "earlier+4": {
+        "n": 25,
+        "missing": 7,
+        "mean_m": -3.3261,
+        "mae_m": 6.0244,
+        "clipped_mae_bounds_m": [
+          4.3376,
+          11.3376
+        ]
+      }
+    },
+    "overhang_middle": {
+      "mesh": {
+        "n": 14,
+        "missing": 0,
+        "mean_m": 1.6964,
+        "mae_m": 2.0071,
+        "clipped_mae_bounds_m": [
+          2.0071,
+          2.0071
+        ]
+      },
+      "nominal": {
+        "n": 14,
+        "missing": 0,
+        "mean_m": 0.9764,
+        "mae_m": 1.895,
+        "clipped_mae_bounds_m": [
+          1.895,
+          1.895
+        ]
+      },
+      "earlier+0": {
+        "n": 14,
+        "missing": 0,
+        "mean_m": -5.1354,
+        "mae_m": 5.6125,
+        "clipped_mae_bounds_m": [
+          5.6125,
+          5.6125
+        ]
+      },
+      "earlier-1": {
+        "n": 14,
+        "missing": 4,
+        "mean_m": -2.956,
+        "mae_m": 6.541,
+        "clipped_mae_bounds_m": [
+          4.6721,
+          11.815
+        ]
+      },
+      "earlier+1": {
+        "n": 14,
+        "missing": 1,
+        "mean_m": -9.0062,
+        "mae_m": 9.0062,
+        "clipped_mae_bounds_m": [
+          8.3629,
+          10.1486
+        ]
+      },
+      "earlier-2": {
+        "n": 14,
+        "missing": 4,
+        "mean_m": -3.563,
+        "mae_m": 7.555,
+        "clipped_mae_bounds_m": [
+          5.3964,
+          12.5393
+        ]
+      },
+      "earlier+2": {
+        "n": 14,
+        "missing": 4,
+        "mean_m": -7.8035,
+        "mae_m": 7.8035,
+        "clipped_mae_bounds_m": [
+          5.5739,
+          12.7168
+        ]
+      },
+      "earlier-4": {
+        "n": 14,
+        "missing": 0,
+        "mean_m": -6.7714,
+        "mae_m": 9.9607,
+        "clipped_mae_bounds_m": [
+          9.9607,
+          9.9607
+        ]
+      },
+      "earlier+4": {
+        "n": 14,
+        "missing": 3,
+        "mean_m": -8.8195,
+        "mae_m": 8.8195,
+        "clipped_mae_bounds_m": [
+          6.9296,
+          12.2868
+        ]
+      }
+    },
+    "overhang_high": {
+      "mesh": {
+        "n": 5,
+        "missing": 0,
+        "mean_m": -0.731,
+        "mae_m": 0.731,
+        "clipped_mae_bounds_m": [
+          0.731,
+          0.731
+        ]
+      },
+      "nominal": {
+        "n": 5,
+        "missing": 0,
+        "mean_m": -1.451,
+        "mae_m": 1.451,
+        "clipped_mae_bounds_m": [
+          1.451,
+          1.451
+        ]
+      },
+      "earlier+0": {
+        "n": 5,
+        "missing": 0,
+        "mean_m": -7.899,
+        "mae_m": 7.899,
+        "clipped_mae_bounds_m": [
+          7.899,
+          7.899
+        ]
+      },
+      "earlier-1": {
+        "n": 5,
+        "missing": 3,
+        "mean_m": -10.515,
+        "mae_m": 10.515,
+        "clipped_mae_bounds_m": [
+          4.206,
+          19.206
+        ]
+      },
+      "earlier+1": {
+        "n": 5,
+        "missing": 0,
+        "mean_m": -4.557,
+        "mae_m": 4.557,
+        "clipped_mae_bounds_m": [
+          4.557,
+          4.557
+        ]
+      },
+      "earlier-2": {
+        "n": 5,
+        "missing": 2,
+        "mean_m": -9.23,
+        "mae_m": 9.23,
+        "clipped_mae_bounds_m": [
+          5.538,
+          15.538
+        ]
+      },
+      "earlier+2": {
+        "n": 5,
+        "missing": 0,
+        "mean_m": -5.258,
+        "mae_m": 5.258,
+        "clipped_mae_bounds_m": [
+          5.258,
+          5.258
+        ]
+      },
+      "earlier-4": {
+        "n": 5,
+        "missing": 1,
+        "mean_m": -11.0987,
+        "mae_m": 11.0987,
+        "clipped_mae_bounds_m": [
+          8.879,
+          13.879
+        ]
+      },
+      "earlier+4": {
+        "n": 5,
+        "missing": 1,
+        "mean_m": -1.0337,
+        "mae_m": 1.0337,
+        "clipped_mae_bounds_m": [
+          0.827,
+          5.827
+        ]
+      }
+    }
+  }
+}

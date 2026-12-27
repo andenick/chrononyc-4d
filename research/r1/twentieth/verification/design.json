@@ -1,0 +1,9 @@
+{
+ "trial":"R1T independent validation on 8339132. No historical, access or release approval.",
+ "public":false,"approved":false,
+ "prior":"R1S B original observer-frame triangles. Reuse R1S verification/design.json pins and R1R profile axes, 2017 cloud receipts. Prior work saw the surveys, the new holdout is unused in R1S terrain fitting and testing only.",
+ "split":"Class 2. X = floor(2*local_east)%5==0. C = union of previous corridors including exclusions, forward in [0,2*len(stations)), left in [-3,3). Y = !X and !C and floor(2*local_north)%5==2. Neither X nor Y may enter R1T. Y totals before spatial restriction BX1473 BK2397 MN930 QN653.",
+ "scores":"Nine original poses. Vertical triangle intersections in absolute NAVD88 at held XY, ambiguous if coincident hits differ >1 mm. No extrapolation. X comparator uses all 2353 earlier corridor pose observations, R1S B vs R1T on full and intersecting support. Count 2252 unique source rows and 101 repeated school observations with equal or missing predictions. Report X and Y area scores within broadened corridors separately. For each matched group compute median signed, median absolute, p95 absolute, maximum absolute and flags over 20 cm. Flag newly unsupported observations.",
+ "checks":"Audit training counts, p90 minus p10, full-square clearance against widened union and active inventory, overlapping squares and exposed edges. Reconstruct R1R return crop as union of 4 m sightline buffers and 7 m targeted footprint buffers intersected with crop bounds. Report any partial aperture, especially less than half. Check exact observer XY. Test analytic plane, negative coordinates, disjoint split, missing squares, shared-edge conflict and mismatched coverage before scoring.",
+ "screen":"Compare saved browser views when available. Keep registration, continuity, physical validity and all historical claims unresolved."
+}

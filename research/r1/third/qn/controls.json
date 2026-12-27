@@ -1,0 +1,861 @@
+{
+  "public": false,
+  "registration_accepted": false,
+  "frame": "UTM18N EPSG:32618 metres east and north of modern node in QNST. Distance to nearest sidewalk polygon edge is unsigned and is not a surveyed curb offset.",
+  "origin_lonlat": [
+    -73.921881438181,
+    40.763582638591
+  ],
+  "ramps": [
+    {
+      "corner": "1039164",
+      "ramp": "37719",
+      "street": "33 STREET",
+      "survey": "2018-03-16",
+      "raw_length": "-12.7",
+      "xy_m": [
+        -9.87,
+        -5.7
+      ],
+      "sidewalk": "10380001567",
+      "covered": true,
+      "boundary_distance_m": 0.77
+    },
+    {
+      "corner": "1039164",
+      "ramp": "37721",
+      "street": "31 AVENUE",
+      "survey": "2018-03-16",
+      "raw_length": "-15.4",
+      "xy_m": [
+        -10.65,
+        -2.52
+      ],
+      "sidewalk": "10380001567",
+      "covered": true,
+      "boundary_distance_m": 0.83
+    },
+    {
+      "corner": "1039165",
+      "ramp": "37793",
+      "street": "31 AVENUE",
+      "survey": "2018-03-17",
+      "raw_length": "-16.6",
+      "xy_m": [
+        -3.47,
+        9.25
+      ],
+      "sidewalk": "10380001787",
+      "covered": true,
+      "boundary_distance_m": 0.68
+    },
+    {
+      "corner": "1039165",
+      "ramp": "37798",
+      "street": "33 STREET",
+      "survey": "2018-03-17",
+      "raw_length": "-17.0",
+      "xy_m": [
+        -0.81,
+        9.48
+      ],
+      "sidewalk": "10380001787",
+      "covered": true,
+      "boundary_distance_m": 0.7
+    },
+    {
+      "corner": "1039166",
+      "ramp": "37740",
+      "street": "33 STREET",
+      "survey": "2018-03-16",
+      "raw_length": "-20.5",
+      "xy_m": [
+        10.27,
+        3.42
+      ],
+      "sidewalk": "10380001682",
+      "covered": true,
+      "boundary_distance_m": 0.77
+    },
+    {
+      "corner": "1039166",
+      "ramp": "37741",
+      "street": "31 AVENUE",
+      "survey": "2018-03-17",
+      "raw_length": "-17.0",
+      "xy_m": [
+        11.17,
+        0.34
+      ],
+      "sidewalk": "10380001682",
+      "covered": true,
+      "boundary_distance_m": 0.66
+    },
+    {
+      "corner": "1039167",
+      "ramp": "37801",
+      "street": "33 STREET",
+      "survey": "2018-03-16",
+      "raw_length": "-15.9",
+      "xy_m": [
+        0.83,
+        -12.12
+      ],
+      "sidewalk": "10380001561",
+      "covered": true,
+      "boundary_distance_m": 1.06
+    },
+    {
+      "corner": "1039167",
+      "ramp": "37805",
+      "street": "31 AVENUE",
+      "survey": "2018-03-17",
+      "raw_length": "-13.3",
+      "xy_m": [
+        4.02,
+        -11.54
+      ],
+      "sidewalk": "10380001561",
+      "covered": true,
+      "boundary_distance_m": 1.0
+    }
+  ],
+  "racks": [
+    {
+      "site": "S.0043227",
+      "group": "SH.2017.06397",
+      "kind": "Small Hoop",
+      "installed": "2017-02-14",
+      "side": null,
+      "xy_m": [
+        -91.75,
+        67.45
+      ],
+      "sidewalk": "10380001794",
+      "covered": true,
+      "boundary_distance_m": 0.21
+    },
+    {
+      "site": "S.0043228",
+      "group": "SH.2017.06398",
+      "kind": "Small Hoop",
+      "installed": "2017-02-14",
+      "side": null,
+      "xy_m": [
+        -91.74,
+        66.84
+      ],
+      "sidewalk": "10380001794",
+      "covered": false,
+      "boundary_distance_m": 0.31
+    },
+    {
+      "site": "S.0045340",
+      "group": "SH.2020.0109",
+      "kind": "Small Hoop",
+      "installed": "2020-01-29",
+      "side": null,
+      "xy_m": [
+        -0.96,
+        -15.18
+      ],
+      "sidewalk": "10380001561",
+      "covered": true,
+      "boundary_distance_m": 1.1
+    },
+    {
+      "site": "S.0045341",
+      "group": "SH.2020.0110",
+      "kind": "Small Hoop",
+      "installed": "2020-02-10",
+      "side": null,
+      "xy_m": [
+        8.98,
+        -13.39
+      ],
+      "sidewalk": "10380001561",
+      "covered": true,
+      "boundary_distance_m": 0.07
+    },
+    {
+      "site": "S.0045342",
+      "group": "SH.2020.0111",
+      "kind": "Small Hoop",
+      "installed": "2020-02-10",
+      "side": null,
+      "xy_m": [
+        35.0,
+        -28.73
+      ],
+      "sidewalk": "10380001561",
+      "covered": false,
+      "boundary_distance_m": 0.01
+    },
+    {
+      "site": "S.0045343",
+      "group": "SH.2020.0112",
+      "kind": "Small Hoop",
+      "installed": "2020-02-10",
+      "side": null,
+      "xy_m": [
+        48.27,
+        -36.89
+      ],
+      "sidewalk": "10380001561",
+      "covered": true,
+      "boundary_distance_m": 0.25
+    },
+    {
+      "site": "S.0045344",
+      "group": "SH.2020.0113",
+      "kind": "Small Hoop",
+      "installed": "2020-02-10",
+      "side": null,
+      "xy_m": [
+        54.3,
+        -53.69
+      ],
+      "sidewalk": "10380001561",
+      "covered": true,
+      "boundary_distance_m": 1.23
+    },
+    {
+      "site": "S.0045345",
+      "group": "SH.2020.0114",
+      "kind": "Small Hoop",
+      "installed": "2020-02-10",
+      "side": null,
+      "xy_m": [
+        65.89,
+        -55.22
+      ],
+      "sidewalk": "10380001674",
+      "covered": true,
+      "boundary_distance_m": 0.72
+    },
+    {
+      "site": "S.0045346",
+      "group": "SH.2020.0115",
+      "kind": "Small Hoop",
+      "installed": "2020-02-10",
+      "side": null,
+      "xy_m": [
+        58.42,
+        -66.08
+      ],
+      "sidewalk": "10380001674",
+      "covered": false,
+      "boundary_distance_m": 0.07
+    },
+    {
+      "site": "S.0045347",
+      "group": "SH.2020.0116",
+      "kind": "Small Hoop",
+      "installed": "2020-02-11",
+      "side": null,
+      "xy_m": [
+        77.02,
+        -54.3
+      ],
+      "sidewalk": "10380001674",
+      "covered": true,
+      "boundary_distance_m": 0.03
+    },
+    {
+      "site": "S.0045348",
+      "group": "SH.2020.0117",
+      "kind": "Small Hoop",
+      "installed": "2020-02-11",
+      "side": null,
+      "xy_m": [
+        86.8,
+        -60.29
+      ],
+      "sidewalk": "10380001674",
+      "covered": true,
+      "boundary_distance_m": 0.15
+    },
+    {
+      "site": "S.0045349",
+      "group": "SH.2020.0118",
+      "kind": "Small Hoop",
+      "installed": "2020-02-11",
+      "side": null,
+      "xy_m": [
+        95.05,
+        -65.74
+      ],
+      "sidewalk": "10380001674",
+      "covered": true,
+      "boundary_distance_m": 0.58
+    },
+    {
+      "site": "S.0045350",
+      "group": "SH.2020.0119",
+      "kind": "Small Hoop",
+      "installed": "2020-02-11",
+      "side": null,
+      "xy_m": [
+        105.78,
+        -73.05
+      ],
+      "sidewalk": "10380001674",
+      "covered": true,
+      "boundary_distance_m": 1.35
+    },
+    {
+      "site": "S.0045351",
+      "group": "SH.2020.0120",
+      "kind": "Small Hoop",
+      "installed": "2020-02-11",
+      "side": null,
+      "xy_m": [
+        118.95,
+        -80.32
+      ],
+      "sidewalk": "10380001674",
+      "covered": true,
+      "boundary_distance_m": 0.82
+    },
+    {
+      "site": "S.0045352",
+      "group": "SH.2020.0121",
+      "kind": "Small Hoop",
+      "installed": "2020-02-11",
+      "side": null,
+      "xy_m": [
+        122.57,
+        -93.16
+      ],
+      "sidewalk": "10380001674",
+      "covered": true,
+      "boundary_distance_m": 1.49
+    },
+    {
+      "site": "S.0045354",
+      "group": "SH.2020.0123",
+      "kind": "Small Hoop",
+      "installed": "2020-02-11",
+      "side": null,
+      "xy_m": [
+        76.38,
+        -16.45
+      ],
+      "sidewalk": "10380001682",
+      "covered": true,
+      "boundary_distance_m": 1.5
+    },
+    {
+      "site": "S.0045355",
+      "group": "SH.2020.0124",
+      "kind": "Small Hoop",
+      "installed": "2020-02-11",
+      "side": null,
+      "xy_m": [
+        72.41,
+        -22.83
+      ],
+      "sidewalk": "10380001682",
+      "covered": true,
+      "boundary_distance_m": 1.61
+    },
+    {
+      "site": "S.0045356",
+      "group": "SH.2020.0125",
+      "kind": "Small Hoop",
+      "installed": "2020-02-11",
+      "side": null,
+      "xy_m": [
+        61.84,
+        -28.4
+      ],
+      "sidewalk": "10380001682",
+      "covered": true,
+      "boundary_distance_m": 2.23
+    },
+    {
+      "site": "S.0045357",
+      "group": "SH.2020.0126",
+      "kind": "Small Hoop",
+      "installed": "2020-02-11",
+      "side": null,
+      "xy_m": [
+        47.47,
+        -20.14
+      ],
+      "sidewalk": "10380001682",
+      "covered": true,
+      "boundary_distance_m": 1.81
+    },
+    {
+      "site": "S.0045358",
+      "group": "SH.2020.0127",
+      "kind": "Small Hoop",
+      "installed": "2020-02-11",
+      "side": null,
+      "xy_m": [
+        24.86,
+        -7.54
+      ],
+      "sidewalk": "10380001682",
+      "covered": true,
+      "boundary_distance_m": 0.96
+    },
+    {
+      "site": "S.0045359",
+      "group": "SH.2020.0128",
+      "kind": "Small Hoop",
+      "installed": "2020-02-11",
+      "side": null,
+      "xy_m": [
+        13.57,
+        -1.9
+      ],
+      "sidewalk": "10380001682",
+      "covered": false,
+      "boundary_distance_m": 0.03
+    },
+    {
+      "site": "S.0045360",
+      "group": "SH.2020.0129",
+      "kind": "Small Hoop",
+      "installed": "2020-02-13",
+      "side": null,
+      "xy_m": [
+        11.69,
+        6.85
+      ],
+      "sidewalk": "10380001682",
+      "covered": true,
+      "boundary_distance_m": 0.22
+    },
+    {
+      "site": "S.0047806",
+      "group": "BC1111",
+      "kind": "Bike Corral",
+      "installed": "2025-06-25",
+      "side": "S",
+      "xy_m": [
+        -60.18,
+        29.72
+      ],
+      "sidewalk": "10380001567",
+      "covered": false,
+      "boundary_distance_m": 1.16
+    },
+    {
+      "site": "S.0047807",
+      "group": "BC1111",
+      "kind": "Bike Corral",
+      "installed": "2025-06-25",
+      "side": "S",
+      "xy_m": [
+        -55.59,
+        27.22
+      ],
+      "sidewalk": "10380001567",
+      "covered": false,
+      "boundary_distance_m": 1.38
+    },
+    {
+      "site": "S.0047808",
+      "group": "BC1112",
+      "kind": "Bike Corral",
+      "installed": "2025-06-25",
+      "side": "S",
+      "xy_m": [
+        -17.14,
+        3.6
+      ],
+      "sidewalk": "10380001567",
+      "covered": false,
+      "boundary_distance_m": 1.04
+    },
+    {
+      "site": "S.0047809",
+      "group": "BC1112",
+      "kind": "Bike Corral",
+      "installed": "2025-06-25",
+      "side": "S",
+      "xy_m": [
+        -14.09,
+        2.09
+      ],
+      "sidewalk": "10380001567",
+      "covered": false,
+      "boundary_distance_m": 1.33
+    },
+    {
+      "site": "S.0047810",
+      "group": "BC1113",
+      "kind": "Bike Corral",
+      "installed": "2025-06-25",
+      "side": "S",
+      "xy_m": [
+        8.79,
+        -11.51
+      ],
+      "sidewalk": "10380001561",
+      "covered": false,
+      "boundary_distance_m": 1.46
+    },
+    {
+      "site": "S.0047811",
+      "group": "BC1113",
+      "kind": "Bike Corral",
+      "installed": "2025-06-25",
+      "side": "S",
+      "xy_m": [
+        11.85,
+        -12.92
+      ],
+      "sidewalk": "10380001561",
+      "covered": false,
+      "boundary_distance_m": 1.8
+    },
+    {
+      "site": "S.0047812",
+      "group": "BC1114",
+      "kind": "Bike Corral",
+      "installed": "2025-06-25",
+      "side": "S",
+      "xy_m": [
+        50.95,
+        -35.31
+      ],
+      "sidewalk": "10380001561",
+      "covered": false,
+      "boundary_distance_m": 2.48
+    },
+    {
+      "site": "S.0047813",
+      "group": "BC1114",
+      "kind": "Bike Corral",
+      "installed": "2025-06-25",
+      "side": "S",
+      "xy_m": [
+        53.85,
+        -37.27
+      ],
+      "sidewalk": "10380001561",
+      "covered": false,
+      "boundary_distance_m": 2.27
+    },
+    {
+      "site": "S.0047814",
+      "group": "BC1115",
+      "kind": "Bike Corral",
+      "installed": "2025-06-25",
+      "side": "N",
+      "xy_m": [
+        55.86,
+        -29.36
+      ],
+      "sidewalk": "10380001682",
+      "covered": false,
+      "boundary_distance_m": 1.7
+    },
+    {
+      "site": "S.0047816",
+      "group": "BC1116",
+      "kind": "Bike Corral",
+      "installed": "2025-06-25",
+      "side": "S",
+      "xy_m": [
+        78.67,
+        -51.73
+      ],
+      "sidewalk": "10380001674",
+      "covered": false,
+      "boundary_distance_m": 3.03
+    },
+    {
+      "site": "S.0047817",
+      "group": "BC1116",
+      "kind": "Bike Corral",
+      "installed": "2025-06-25",
+      "side": "S",
+      "xy_m": [
+        81.9,
+        -53.47
+      ],
+      "sidewalk": "10380001674",
+      "covered": false,
+      "boundary_distance_m": 3.19
+    }
+  ],
+  "bench": [
+    {
+      "asset": "Color: Silver (BB2-2013-0527)",
+      "installed": "2013-06-11",
+      "xy_m": [
+        55.35,
+        -26.53
+      ],
+      "sidewalk": "10380001682",
+      "covered": true,
+      "boundary_distance_m": 0.45
+    }
+  ],
+  "pole_reservation": [
+    {
+      "id": "27457",
+      "status": "Approved",
+      "xy_m": [
+        -30.58,
+        25.76
+      ],
+      "sidewalk": "10380001787",
+      "covered": true,
+      "boundary_distance_m": 0.89
+    }
+  ],
+  "rail_nearest": {
+    "QNRAILBIG": {
+      "source": "10214000298.0",
+      "offset_m": 269.9
+    },
+    "QNLINES": {
+      "source": "10241001055.0",
+      "offset_m": 153.77
+    }
+  },
+  "address": [
+    {
+      "bin": "4008438",
+      "id": "11073",
+      "address": "31-04 33 ST",
+      "source": "1",
+      "xy_m": [
+        -23.28,
+        -15.07
+      ]
+    },
+    {
+      "bin": "4008438",
+      "id": "11072",
+      "address": "32-18 31 AVE",
+      "source": "4",
+      "xy_m": [
+        -19.44,
+        -4.16
+      ]
+    },
+    {
+      "bin": "4008898",
+      "id": "11582",
+      "address": "31-07 33 ST",
+      "source": "1",
+      "xy_m": [
+        -7.95,
+        -37.08
+      ]
+    },
+    {
+      "bin": "4008898",
+      "id": "353127",
+      "address": "31-05 33 ST",
+      "source": "1",
+      "xy_m": [
+        -5.08,
+        -32.33
+      ]
+    },
+    {
+      "bin": "4008898",
+      "id": "355007",
+      "address": "33-02 31 AVE",
+      "source": "1",
+      "xy_m": [
+        3.86,
+        -18.33
+      ]
+    },
+    {
+      "bin": "4009053",
+      "id": "357837",
+      "address": "33-01 31 AVE",
+      "source": "1",
+      "xy_m": [
+        17.43,
+        5.46
+      ]
+    },
+    {
+      "bin": "4009053",
+      "id": "11755",
+      "address": "30-95 33 ST",
+      "source": "1",
+      "xy_m": [
+        25.21,
+        18.46
+      ]
+    }
+  ],
+  "cycles": [
+    {
+      "segment": "0067779",
+      "start_xy": [
+        -66.51,
+        41.78
+      ],
+      "end_xy": [
+        0.12,
+        -0.91
+      ],
+      "length_m": 79.13,
+      "within_1cm_of_sip": true,
+      "former_class": "III",
+      "new_class": "II",
+      "same_geom": true,
+      "old_start": "2016-10-14",
+      "change": "2025-09-23"
+    },
+    {
+      "segment": "0067781",
+      "start_xy": [
+        0.12,
+        -0.91
+      ],
+      "end_xy": [
+        68.11,
+        -41.71
+      ],
+      "length_m": 79.29,
+      "within_1cm_of_sip": true,
+      "former_class": "III",
+      "new_class": "II",
+      "same_geom": true,
+      "old_start": "2016-10-14",
+      "change": "2025-09-23"
+    },
+    {
+      "segment": "0067896",
+      "start_xy": [
+        68.11,
+        -41.71
+      ],
+      "end_xy": [
+        135.92,
+        -82.7
+      ],
+      "length_m": 79.23,
+      "within_1cm_of_sip": true,
+      "former_class": "III",
+      "new_class": "II",
+      "same_geom": true,
+      "old_start": "2016-10-14",
+      "change": "2025-09-23"
+    }
+  ],
+  "local_time_tests": [
+    {
+      "local": "2024-04-06T11:59:00-04:00",
+      "eligible_ids": []
+    },
+    {
+      "local": "2024-04-06T12:00:00-04:00",
+      "eligible_ids": [
+        "214",
+        "215"
+      ]
+    },
+    {
+      "local": "2024-04-06T19:59:00-04:00",
+      "eligible_ids": [
+        "214",
+        "215"
+      ]
+    },
+    {
+      "local": "2024-04-06T20:00:00-04:00",
+      "eligible_ids": []
+    },
+    {
+      "local": "2024-04-08T11:59:00-04:00",
+      "eligible_ids": []
+    },
+    {
+      "local": "2024-04-08T12:00:00-04:00",
+      "eligible_ids": []
+    },
+    {
+      "local": "2024-04-08T19:59:00-04:00",
+      "eligible_ids": []
+    },
+    {
+      "local": "2024-04-08T20:00:00-04:00",
+      "eligible_ids": []
+    },
+    {
+      "local": "2024-12-29T11:59:00-05:00",
+      "eligible_ids": []
+    },
+    {
+      "local": "2024-12-29T12:00:00-05:00",
+      "eligible_ids": [
+        "214",
+        "215"
+      ]
+    },
+    {
+      "local": "2024-12-29T19:59:00-05:00",
+      "eligible_ids": [
+        "214",
+        "215"
+      ]
+    },
+    {
+      "local": "2024-12-29T20:00:00-05:00",
+      "eligible_ids": []
+    },
+    {
+      "local": "2024-12-30T11:59:00-05:00",
+      "eligible_ids": []
+    },
+    {
+      "local": "2024-12-30T12:00:00-05:00",
+      "eligible_ids": []
+    },
+    {
+      "local": "2024-12-30T19:59:00-05:00",
+      "eligible_ids": []
+    },
+    {
+      "local": "2024-12-30T20:00:00-05:00",
+      "eligible_ids": []
+    },
+    {
+      "local": "2025-04-05T11:59:00-04:00",
+      "eligible_ids": []
+    },
+    {
+      "local": "2025-04-05T12:00:00-04:00",
+      "eligible_ids": []
+    },
+    {
+      "local": "2025-04-05T19:59:00-04:00",
+      "eligible_ids": []
+    },
+    {
+      "local": "2025-04-05T20:00:00-04:00",
+      "eligible_ids": []
+    },
+    {
+      "local": "2026-04-04T11:59:00-04:00",
+      "eligible_ids": []
+    },
+    {
+      "local": "2026-04-04T12:00:00-04:00",
+      "eligible_ids": []
+    },
+    {
+      "local": "2026-04-04T19:59:00-04:00",
+      "eligible_ids": []
+    },
+    {
+      "local": "2026-04-04T20:00:00-04:00",
+      "eligible_ids": []
+    }
+  ]
+}

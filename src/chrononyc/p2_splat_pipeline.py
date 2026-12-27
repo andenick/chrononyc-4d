@@ -11,6 +11,7 @@ Enforces Green-tier commercial-clean CV/3DGS rules:
 from __future__ import annotations
 
 import json
+import math
 import shutil
 import subprocess
 from pathlib import Path
@@ -115,20 +116,30 @@ def validate_spz_manifest(manifest: dict[str, Any]) -> dict[str, Any]:
         raise ValueError(f"SPZ file size {size_b} bytes outside (0, {SPZ_MAX_FILE_BYTES}] R2 single-file budget.")
 
     enu = manifest["enu_offset_xyz"]
-    if not (isinstance(enu, list) and len(enu) == 3 and all(isinstance(v, (int, float)) for v in enu)):
+    if not (isinstance(enu, list) and len(enu) == 3 and all(type(v) in (int, float) and math.isfinite(v) for v in enu)):
         raise ValueError(f"enu_offset_xyz must be a 3-number list, got {enu!r}")
 
-    decision = evaluate_asset_export(str(manifest["license_tier"]), list(manifest["ml_components_used"]))
+    components = manifest["ml_components_used"]
+    if not isinstance(components, list) or not all(isinstance(c, str) for c in components):
+        raise ValueError("ml_components_used must be a list of component names")
+    decision = evaluate_asset_export(str(manifest["license_tier"]), components)
     if not decision.export_allowed_public_tiles:
         raise PermissionError(f"SPZ manifest blocked by license firewall: {decision.reason}")
 
+    names = {component.lower().strip() for component in components}
+    if not names.intersection(ALLOWED_FEATURE_EXTRACTORS) or "gsplat" not in names:
+        raise ValueError("Require ALIKED or DISK and standalone gsplat provenance")
+    if manifest.get("feature_extractor") and manifest["feature_extractor"] not in ALLOWED_FEATURE_EXTRACTORS:
+        raise ValueError("Invalid feature extractor")
+    if manifest.get("gotiler_mode", "offline_local_cli") != "offline_local_cli":
+        raise PermissionError("Only offline gotiler is permitted")
     return {"valid": True, "spz_bytes": size_b, "spz_mb": round(size_b / (1024 * 1024), 3), "export_allowed": True}
 
 
 def build_splat_execution_dag(cfg: dict[str, Any], out_dir: Path) -> dict[str, Any]:
     """Generate validated COLMAP 4.2.1+ -> standalone gsplat >=1.5.3 -> offline gotiler -> .spz DAG."""
     validated = validate_splat_pipeline_config(cfg)
-    odir = Path(out_dir)
+    odir = Path(out_dir).resolve()
     images_dir = Path(cfg.get("images_dir", odir / "images"))
     db_path = odir / "colmap.db"
     sparse_dir = odir / "sparse"
@@ -220,11 +231,23 @@ def execute_splat_dag(dag: dict[str, Any]) -> dict[str, Any]:
     odir.mkdir(parents=True, exist_ok=True)
     import os
 
+    output = odir / "spz_tiles"
+    if output.exists() and any(output.iterdir()):
+        raise FileExistsError("Use a fresh splat output directory to avoid stale artifacts")
     for step in dag["commands"]:
         env = os.environ.copy()
         env.update(step.get("env", {}))
         subprocess.run(step["cmd"], cwd=str(odir), env=env, check=True)
 
+    artifacts = sorted(output.rglob("*.spz"))
+    if len(artifacts) != 1 or not artifacts[0].is_file() or not artifacts[0].resolve().is_relative_to(odir):
+        raise RuntimeError("Expected one local hero .spz file before recording completion")
+    artifact = artifacts[0]
+    manifest = {**dag["spz_manifest_template"], "spz_file": artifact.relative_to(odir).as_posix(),
+                "spz_bytes": artifact.stat().st_size}
+    manifest["viewer_url_example"] = manifest["viewer_url_example"].replace(
+        dag["spz_manifest_template"]["spz_file"], artifact.name)
+    validate_spz_manifest(manifest)
     manifest_path = odir / "spz_manifest.json"
-    manifest_path.write_text(json.dumps(dag["spz_manifest_template"], indent=2) + "\n", encoding="utf-8")
+    manifest_path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
     return {"status": "completed", "manifest_path": str(manifest_path)}

@@ -143,18 +143,19 @@ export interface WeatherRollup {
   coverage_start: string;
   coverage_end: string;
   snapshots: HistoricalSnapshot[];
-  days: Record<string, [number | null, number | null, number, number, number, number, number]>;
+  days: Record<string, [number | null, number | null, number, number | null, number | null, number, number | null]>;
 }
 
 export interface WeatherState {
   isoDate: string;
-  tmaxC: number;
-  tminC: number;
-  prcpMm: number;
-  snowMm: number;
-  snwdEffMm: number;
+  coverage: { start: string; end: string } | null;
+  tmaxC: number | null;
+  tminC: number | null;
+  prcpMm: number | null;
+  snowMm: number | null;
+  snwdEffMm: number | null;
   snwdSynthesized: boolean;
-  gdd10Cum: number;
+  gdd10Cum: number | null;
   snowCover: number;
   rainWetness: number;
   coalHaze: number;

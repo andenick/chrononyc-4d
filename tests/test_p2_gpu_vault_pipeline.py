@@ -145,6 +145,9 @@ def test_lidar_clip_plans_bounded_for_both_pilots(tmp_path: Path):
     for slug, expected_cog in (("charlotte_st", "be_NYC_030"), ("eastern_pkwy", "be_NYC_020")):
         plan = build_lidar_clip_plan(slug, tmp_path)
         assert plan["target_cog_id"] == expected_cog
+        meta_path = REPO_ROOT / "viewer/public/terrain" / slug / "terrain_meta.json"
+        assert plan["source_vsicurl_uri"] == "/vsicurl/" + json.loads(meta_path.read_text())["source_dem_url"]
+        assert plan["raw_laz_staged"] is False
         assert plan["full_city_download_avoided_gb"] == 180
         assert plan["export_allowed_public_tiles"] is True
         assert plan["bounds_epsg2263_ftus"]["xmax"] > plan["bounds_epsg2263_ftus"]["xmin"]
@@ -330,3 +333,91 @@ def test_pbr_2k_builder_isolated_and_does_not_touch_r2_dist(tmp_path: Path):
         assert p.read_bytes()[:12] == b"\xabKTX 20\xbb\r\n\x1a\n"
     after_1k = (REPO_ROOT / "r2_dist/shared/materials_ktx2_1k/materials_manifest.json").read_text()
     assert before_1k == after_1k
+
+
+def test_missing_vault_never_validated_or_created(tmp_path):
+    root = tmp_path / "missing"
+    assert not validate_vault_topology(root)["passed"]
+    out = tmp_path / "preflight.json"
+    result = subprocess.run([
+        sys.executable, "scripts/run_p2_hamtaro_orchestrator.py", "--stage", "vault",
+        "--vault-root", str(root), "--dry-run", "--preflight", "--receipt-out", str(out)
+    ], cwd=REPO_ROOT, capture_output=True, text=True, check=True)
+    receipt = json.loads(out.read_text())
+    assert json.loads(result.stdout) == receipt
+    assert receipt["overall_status"] == "blocked"
+    assert receipt["stages"]["vault"]["status"] == "missing"
+    assert not root.exists()
+    attempt = subprocess.run([
+        sys.executable, "scripts/run_p2_vault_stage.py", "--vault-root", str(root),
+        "--pilot", "charlotte_st", "--clip-citygml", "missing.zip",
+    ], cwd=REPO_ROOT, capture_output=True, text=True)
+    assert attempt.returncode == 1 and "citygml_clip" not in json.loads(attempt.stdout)
+
+
+def test_active_proj_grid_and_no_fake_fallback(tmp_path):
+    with pytest.raises(FileNotFoundError):
+        verify_geoid18_available([tmp_path])
+    assert verify_geoid18_available().stat().st_size > 1_000_000
+
+
+def test_spz_rejects_unknown_provenance_and_invalid_offsets():
+    doc = dict(pilot_slug="charlotte_st", hero_block="2966", spz_file="test.spz",
+               spz_bytes=4200, enu_offset_xyz=[0, 0, 0], license_tier="public_domain_cc0",
+               ml_components_used=["disk", "gsplat"])
+    for extra in ("EfficientLoFTR", "INRIA 3DGS", "graphdeco-inria/gaussian-splatting",
+                  "open/DUSt3R", "SuperPoint==1.0", "ColorMNet"):
+        with pytest.raises(PermissionError):
+            validate_spz_manifest({**doc, "ml_components_used": ["disk", "gsplat", extra]})
+    for change in (dict(ml_components_used=[]), dict(enu_offset_xyz=[0, float("nan"), 0]),
+                   dict(feature_extractor="SuperPoint")):
+        with pytest.raises(ValueError):
+            validate_spz_manifest({**doc, **change})
+
+
+def test_shadow_samples_fail_closed_without_two_piers(monkeypatch):
+    monkeypatch.syspath_prepend(str(REPO_ROOT / "scripts"))
+    from check_p2_alignment import shadow_samples
+    image = np.full((1024, 1024), 255, dtype=np.uint8)
+    image[557:563, 460:470] = 0
+    with pytest.raises(ValueError):
+        shadow_samples(image, 110)
+    image[557:563, 486:496] = 0
+    assert np.allclose(np.median(shadow_samples(image, 110), axis=0), [478, 560])
+
+
+def test_samgeo_api_vectorizes_temporary_labels_only(monkeypatch, tmp_path):
+    # Contract test with no model weights, network calls or GPU inference.
+    from types import SimpleNamespace
+    import chrononyc.p2_sanborn_vectorize as pipeline
+    image = tmp_path / "input.png"
+    Image.new("L", (800, 600)).save(image)
+    seen = []
+
+    class MaskContract:
+        def generate(self, source, output, unique):
+            assert source == str(image) and unique
+            seen.append(Path(output))
+            seen[0].write_bytes(b"test mask")
+
+        def raster_to_vector(self, mask, vector):
+            assert Path(mask) == seen[0] and Path(mask).read_bytes() == b"test mask"
+            Path(vector).write_bytes(b"contract test only")
+
+    monkeypatch.setitem(sys.modules, "samgeo", SimpleNamespace(SamGeo2=lambda **kwargs: MaskContract()))
+    monkeypatch.setattr(pipeline, "_check_samgeo_gpu", lambda **kwargs: None)
+    spec = SanbornPlateSpec("test", "charlotte_st", 1931, "https://www.loc.gov/test", (-74, 40, -73, 41))
+    result = run_sanborn_vectorize(spec, (1, 1), tmp_path / "result.json", backend="samgeo2", image_path=image)
+    assert result["tile_count"] == 2
+    assert not seen[0].exists()
+    assert result["mask_vectors_for_review"].endswith(".gpkg")
+
+
+def test_live_sanborn_does_not_invent_source_or_plate_extent(tmp_path):
+    result = subprocess.run(
+        [sys.executable, "scripts/run_p2_sanborn_vectorize.py", "--backend", "gemini_vlm",
+         "--image", str(tmp_path / "unknown.tif")], cwd=REPO_ROOT, text=True, capture_output=True
+    )
+    assert result.returncode == 2 and "--bounds-wgs84" in result.stderr
+    with pytest.raises(ValueError, match="WGS84"):
+        slice_sanborn_plate_tiles((512, 512), (-73, 40, -74, 41))

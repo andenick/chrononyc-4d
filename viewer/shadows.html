@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
+<title>Reading shadows · ChronoNYC 4D</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:0 5vw 30px;max-width:1350px;background:#111d29;color:#f6f0df;font:16px/1.48 system-ui,sans-serif}
+header,footer{padding:19px 0;border-bottom:1px solid #566776}header,.row,nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}header,.row{justify-content:space-between}
+small,h2,label,.tag{font:600 12px/1.35 ui-monospace,monospace;letter-spacing:1.1px;text-transform:uppercase;color:#f2bd7e}
+h1,h3{font:normal clamp(36px,5vw,68px)/1 Georgia,serif;letter-spacing:-.035em;margin:23px 0 12px}h3{font-size:30px;line-height:1.12;margin:11px 0}h2{margin:0 0 9px}
+nav{margin:17px 0;gap:5px}button,select{font:600 15px/1.3 system-ui;color:inherit;background:#192c3a;cursor:pointer;border:1px solid #537084;min-height:44px;border-radius:5px;padding:9px 14px;max-width:100%}
+button[aria-pressed=true]{background:#a8e3d9;border-color:#a8e3d9;color:#0b2631}button:hover{border-color:white}:focus-visible{outline:3px solid #ffb665;outline-offset:3px}
+p{color:#c8d6e0;margin:8px 0 14px;max-width:79ch}footer{font-size:13px;color:#aab8c4;border-top:1px solid #566776;border-bottom:0;margin-top:25px}
+main{display:grid;grid-template-columns:minmax(0,1.13fr) minmax(0,1fr);gap:4vw;padding-top:18px;border-top:1px solid #566776}
+section,aside{min-width:0}img{display:block;width:100%}
+#detail,#locator{position:relative;width:100%;margin:auto}#detail{max-width:min(62vh,590px);background:#e1dac8}#detail img{max-height:62vh;object-fit:contain}
+#detail.paper{max-width:100%}#locator{width:min(100%,310px);margin:13px 0}
+#frame{position:absolute;outline:2px solid #ffb554;box-shadow:0 0 0 1px #151c24 inset}
+#cue{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}#credit{font-size:13px;color:#a9c5d4;overflow-wrap:anywhere}
+#fact{padding:10px 13px;background:#1b3746;color:#b4f0e6;border-left:3px solid #91dbce;font-size:15px}#object{width:100%;margin-top:7px}
+[hidden]{display:none!important}#years{margin:9px 0 13px}#years button{font-size:14px;padding:6px 12px}
+@media(max-width:750px){body{font-size:15px}main{display:block}aside{margin-top:21px}nav button{flex:1 1 42%;padding:7px 4px;font-size:14px}nav{margin:11px 0}h3{font-size:26px}header{padding:14px 0}#years button{flex:1 1 18%;padding-inline:6px}#years button:last-child{flex-grow:2}#detail{max-width:460px}#detail img{max-height:none}}
+</style></head><body>
+<header><b>ChronoNYC 4D</b><small>Private study · R1 open</small></header>
+<h1>Reading shadows</h1>
+<p>Compare a possible shadow across three aerials. Then test the Arch under a moving sun or read the Brooklyn Parks reports.</p>
+<nav id="nav" aria-label="Study">
+<button value="BK">Eastern Parkway</button><button value="BX">Charlotte Street</button><button value="MN">Union Square</button><button value="QN">Astoria · 33rd &amp; 31st</button>
+<button value="LAB">Arch simulation</button><button value="PAGES">Parks archive</button></nav>
+<main>
+<section>
+<label for="object" id="label">Location</label><select id="object"></select>
+<nav id="years" aria-label="Aerial year"><button>1924</button><button>1951</button><button>2024</button><button id="marks" aria-pressed="false">Mark cue</button></nav>
+<nav id="caster" aria-label="Caster"><button value="arch">Arch</button><button value="box">Control box</button></nav>
+<div id="detail"><img id="image" alt="">
+<svg id="cue" viewBox="0 0 100 100" style="display:none" aria-hidden="true">
+<path id="outline" fill="none" stroke="#101d26" stroke-width="1.3"/>
+<path id="line" fill="none" stroke="#ffbf57" stroke-width=".65"/>
+<circle id="start" r="1.65" fill="#122e3f" stroke="#90fff2" stroke-width=".65"/>
+<circle id="end" r="1.65" fill="#122e3f" stroke="#ffbf57" stroke-width=".65"/></svg></div>
+</section>
+<aside aria-live="polite"><h2 id="mode"></h2><h3 id="heading"></h3><div id="fact"></div><p id="text"></p>
+<div id="locator"><img id="wide" alt="1924 context with the study window outlined in amber"><div id="frame"></div></div>
+<p id="credit"></p></aside>
+</main>
+<footer>NYC Office of Technology and Innovation · cropped and projected aerials · CC BY 4.0 · creativecommons.org/licenses/by/4.0/ · nyc.gov/home/terms-of-use.page. Research marks are provisional. No common exposure or cross-year registration has been established.</footer>
+<script>
+const book=/*STUDY*/null;
+const el=id=>document.getElementById(id),select=el('object');
+const explanations={
+ BK:['Can Warren date the photograph?','The figure stands on a stepped plinth on the west mound. Transferring this direction using Warren’s listed height of 5.33 m misses the earlier tip by about 2.2 m. Moving only Warren’s tip two native pixels south grows the miss to 6.5 m. One map tile can contain more than one exposure.'],
+ BX:['Which edge belongs to the school?','BX1 and BX2 differ in direction by about 9°, but their reading ranges overlap. A 1919 proposal and a recent filing both describe five stories. Neither proves the 1924 parapet height. The dark edge runs toward vegetation and changes in grade.'],
+ MN:['A height from the wrong era','At MN1, a vertical 57 m model on level ground with a roughly 15 m offset implies a solar declination near 33°, outside the seasonal range. A photograph published in 1910 shows a lower corner. The exact 1924 building and shadow remain unresolved.'],
+ QN:['Which corner cast it?','The two marks on the light row near 36th Street run nearly parallel. That does not identify a flight time. At 33rd Street, a southwest roof cue lies nearest a modern southeast footprint. A nearest-building match can switch corners.']
+};
+const seasons={'80-9':'20 March · 09:00','80-12':'20 March · 12:00','80-15':'20 March · 15:00','80-0':'20 March · midnight','32-12':'1 February · 12:00','167-12':'15 June · 12:00'};
+let mode,year,mark,kind;
+const set=(id,text)=>el(id).textContent=text;
+function display(title,value,heading,fact,text,credit,src){
+ set('mode',value);set('heading',heading);set('fact',fact);set('text',text);set('credit',credit);
+ el('image').alt=title;el('image').src=src;
+}
+function draw(){
+ const i=select.selectedIndex,area=book.areas[mode];
+ el('cue').style.display='none';
+ if(mode==='PAGES'){
+  const p=book.plates[i];display(p.title,'Brooklyn Parks · '+(i+1)+' / 6',p.title,p.note,
+  'Printed evidence can distinguish proposed work from completed work. It does not date the 1924 aerial. Use the imprint and page reference below.',
+  p.credit+' · '+p.rights+' · Extract rotated as needed and cropped for review. '+p.url,p.image);return;
+ }
+ if(mode==='LAB'){
+  const key=select.value, t=book.times[key];
+  for(const b of el('caster').children)b.setAttribute('aria-pressed',String(b.value===kind));
+  display('Rendered shadow on a level plane','Simulation · 1924 local solar time',seasons[key],
+    'Sun elevation '+t.angle+'° · '+(t.angle>0?'daylight':'no direct shadow'),
+    (kind==='arch'?'Only the viewer’s Arch mesh casts onto this grid.':'A 10 × 10 m box, 20 m tall, replaces the Arch.')+
+    ' The object is hidden so you can see the entire silhouette. The 160 m square faces north at the top. The ground is level and remains light at night.',
+    'Rendered with the private pilot engine. No aerial pixels are present. These example hours do not identify an exposure. The ground sits 18 cm below the model datum.',t[kind]);return;
+ }
+ const c=area.cases[i], [x,y,r,b]=c.box;
+ const coord=a=>[(a[0]-x)*100/(r-x),(a[1]-y)*100/(b-y)];
+ for(const btn of el('years').children)btn.setAttribute('aria-pressed',String(btn.id?mark:btn.textContent===year));
+ el('marks').disabled=year!=='1924';
+ set('marks',mark?'Hide cue':'Mark cue');
+ if(mark){
+  const first=coord(c.a),last=coord(c.b||c.a);
+  for(const [id,p] of [['start',first],['end',last]]){
+   el(id).setAttribute('cx',p[0]);el(id).setAttribute('cy',p[1]);
+  }
+  el('end').style.display=c.b?'':'none';
+  for(const path of ['outline','line'])el(path).setAttribute('d','M'+first+' L'+last);
+  el('cue').style.display='block';
+ }
+ el('wide').src=area.wide;
+ const [w,h]=area.size;
+ el('frame').style.cssText='left:'+100*x/w+'%;top:'+100*y/h+'%;width:'+100*(r-x)/w+'%;height:'+100*(b-y)/h+'%';
+ const [heading,note]=explanations[mode];
+ const value=year!=='1924'?'Comparison only · 1924 marks hidden':c.b?
+ 'Apparent offset about '+Math.round(c.length)+' m'+(c.range?' · reading range '+Math.round(c.range[0])+'–'+Math.round(c.range[1])+' m':'')+(c.bearing==null?'':' · '+Math.round(c.bearing)+'° east of grid north'):'No reliable second point. The cue marks an ambiguous feature.';
+ display(c.title+' in '+year,year+' aerial · '+c.key+' · '+c.title+' · north up',heading,value,
+ note,'The amber frame locates this crop on the 1924 image. The first point is turquoise. An amber endpoint marks a possible tip where readable. Pixel distances cannot establish building height.',c.images[year]);
+}
+function openStudy(code){
+ mode=code;mark=false;year='1924';kind='arch';
+ for(const b of el('nav').children)b.setAttribute('aria-pressed',String(b.value===mode));
+ const site=book.areas[code];
+ el('years').hidden=el('locator').hidden=!site;
+ el('caster').hidden=code!=='LAB';
+ el('detail').classList.toggle('paper',code==='PAGES');
+ set('label',site?'Study window':code==='LAB'?'Model date and solar time':'Historical print');
+ const choices=site?site.cases.map(c=>[c.key,c.key+" · "+c.title]):code==='LAB'?Object.entries(seasons):book.plates.map(p=>[p.id,p.title]);
+ select.replaceChildren(...choices.map(([value,title])=>new Option(title,value)));
+ if(code==='LAB')select.value='80-12';
+ draw();
+}
+for(const b of el('nav').children)b.onclick=()=>openStudy(b.value);
+for(const b of el('years').children)b.onclick=()=>{if(b.id)mark=!mark;else{mark=false;year=b.textContent}draw()};
+for(const b of el('caster').children)b.onclick=()=>{kind=b.value;draw()};
+select.onchange=()=>{mark=false;draw()};
+openStudy('BK');
+</script></body></html>

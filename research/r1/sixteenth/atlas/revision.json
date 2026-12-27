@@ -1,0 +1,6 @@
+{
+  "reason":"Nearest-bearing full probes return oblique poses, 126 degrees and 118 degrees, with less than 10 degrees estimated face width. Keep them and try a second screen requiring a readable view.",
+  "method":"Per-face target on 31 Avenue, full visibility, 55 degree camera horizontal FOV. Require angular width at least 14 degrees at horizontal center and at least 0.35 m inset sidewalk, 1 m building clearance. Search true azimuth 0-359 every degree and radius 18-35 m every metre. Rank by distance traveled from the per-building recipe eye. Include East 15th as a separate bank-side screen starting at 32 m with a 42 m maximum. Report misses.",
+  "new_bank_face":"The southwest return from vertices 7 to 9. This middle street segment is an approximation. No split line is accepted.",
+  "acceptance":false
+}

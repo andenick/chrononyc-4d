@@ -1,0 +1,51 @@
+.review #open-changes{width:100%;margin-top:8px;color:#8de8d4}
+#changes{width:min(1240px,97vw);max-height:97dvh;max-width:none;overscroll-behavior:contain;margin:auto;padding:16px 22px 12px;border:1px solid #365367;border-radius:12px;background:#0f1d29;color:#eff8fb;font:14px/1.4 system-ui}
+#changes::backdrop{background:#020b12db}
+#changes [hidden]{display:none}
+#changes .n-head,#changes .n-bar,#changes article{display:flex;align-items:center;gap:10px}
+#changes h2{font-size:24px;letter-spacing:-.7px;margin:0 auto 0 0}
+#changes #n-area{max-width:45%;width:auto;color:#86e5d4}
+#changes .n-site{margin:10px 0;justify-content:space-between}
+#changes #n-case{width:48%;font-weight:600;color:#ffd293}
+#changes #n-id{font-variant-numeric:tabular-nums;color:#b3c9d8}
+#changes .n-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+#changes article{flex-wrap:wrap;justify-content:space-between;min-width:0}
+#changes article label,#changes .n-bar label{display:flex;align-items:center;gap:5px;margin:0;color:#d8e5ec;min-height:40px}
+#changes article select{width:auto;flex-grow:1}
+#changes canvas{position:static;display:block;inset:auto;width:100%;height:auto;aspect-ratio:1;border-radius:5px;touch-action:pan-y}
+#changes article canvas{max-height:42vh;object-fit:contain;background:#09121b;min-width:0}
+#changes .n-bar{flex-wrap:wrap;gap:8px 18px;margin:10px 0}
+#changes #n-pin{margin-left:auto}
+#changes button:disabled{opacity:.55;cursor:default}
+#changes #n-status{font-weight:600;color:#94ead8}
+#changes[data-phase=Absent] #n-status{color:#ffd49c}
+#changes #n-strip{display:grid;gap:4px;grid-template-columns:repeat(14,minmax(0,1fr));margin-top:10px}
+#changes #n-strip button{font-size:12px;padding:3px;letter-spacing:-.15px}
+#changes #n-strip canvas{margin-bottom:4px}
+#changes .n-notes{display:grid;grid-template-columns:1fr 1.5fr;gap:12px;color:#cde3eb}
+#changes p{margin:8px 0 2px;line-height:1.38}
+#changes .n-credit{color:#a2bcca;font-size:12px}
+@media(max-width:940px){
+ #changes #n-strip{grid-template-columns:repeat(7,minmax(0,1fr))}
+ #changes article label{width:100%;min-height:20px}
+ #changes #n-pin{margin:0}
+}
+@media(max-width:720px){
+ #changes{padding:12px}
+ #changes .n-head{flex-wrap:wrap}
+ #changes h2{font-size:20px;width:100%}
+ #changes #n-area{flex:1;max-width:100%}
+ #changes #n-case{width:100%}
+ #changes .n-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ #changes article:last-child{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr}
+ #changes article:last-child canvas{grid-column:1/-1;max-height:30vh}
+ #changes article select{width:100%;padding-inline:6px}
+ #changes .n-bar{gap:3px 9px}
+ #changes .n-bar button{flex:auto;font-size:13px;padding-inline:6px}
+ #changes #n-strip{grid-template-columns:repeat(5,minmax(0,1fr))}
+ #changes .n-notes{display:block}
+}
+@media(max-width:400px){#changes #n-strip{grid-template-columns:repeat(4,minmax(0,1fr))}}
+#changes .n-bar input[type="checkbox"]{width:19px;height:19px;min-height:0;margin:0 3px 0 0;padding:0;accent-color:#71e1cd}
+#changes #n-status{margin:0 0 6px}
+#changes #n-fail{color:#ffbf98;margin-bottom:10px}

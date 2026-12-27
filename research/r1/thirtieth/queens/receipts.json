@@ -1,0 +1,275 @@
+{
+  "1916": {
+    "bytes": 20738,
+    "sha256": "a97b04c407ac9d2a2982b69bffe7db529ee6ecedb337c6b6d566e8ddb1c2d875",
+    "status": 200,
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=1916&limit=12",
+    "utc": "2026-12-27T13:03:52.218733+00:00"
+  },
+  "5xvt-8cbk": {
+    "bytes": 10192,
+    "sha256": "73c62fafe6ba970f6f4656fec4429aeafde317228e7303c937239b560e3981a8",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/api/views/5xvt-8cbk.json",
+    "utc": "2026-12-27T13:04:47.893878+00:00"
+  },
+  "99rv-74dm": {
+    "bytes": 9699,
+    "sha256": "b2883d21f5673352067667daaf04a14ea4020bc5361d5c6369bec43ef3e70b55",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/api/views/99rv-74dm.json",
+    "utc": "2026-12-27T13:04:47.216827+00:00"
+  },
+  "Curb_2022": {
+    "bytes": 6032,
+    "sha256": "458cb799b1c179e19a70b237488ce39f4e56a2b2ecfe61826d123c41cee43f94",
+    "status": 200,
+    "url": "https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/Curb_2022/FeatureServer?f=json",
+    "utc": "2026-12-27T13:04:48.720488+00:00"
+  },
+  "Curb_2022_0": {
+    "bytes": 11,
+    "sha256": "7c41b898c5da0cfa4aa049b65ef50248bce9a72d24bef4c723786431921b75aa",
+    "status": 400,
+    "url": "https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/Curb_2022/FeatureServer/0/query?geometry=-73.92266%2C40.76273%2C-73.92174%2C40.76356&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&outFields=%2A&f=geojson",
+    "utc": "2026-12-27T13:04:48.694250+00:00"
+  },
+  "Curb_2022_real": {
+    "bytes": 13274,
+    "sha256": "1f3ad530928630146728a1d3d142381097460aae3bef0e2cacf84f9251c780de",
+    "status": 200,
+    "url": "https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/Curb_2022/FeatureServer/4/query?geometry=-73.92266%2C40.76273%2C-73.92174%2C40.76356&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&outFields=%2A&f=geojson",
+    "utc": "2026-12-27T13:05:20.968517+00:00"
+  },
+  "Pavement_Edge_2022": {
+    "bytes": 7378,
+    "sha256": "bb0b15a701c4b2ad2c17c53bd043c0ef0306dd2a9dd873865af13356b9d2fb9e",
+    "status": 200,
+    "url": "https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/Pavement_Edge_2022/FeatureServer?f=json",
+    "utc": "2026-12-27T13:04:48.729914+00:00"
+  },
+  "Pavement_Edge_2022_0": {
+    "bytes": 11,
+    "sha256": "7c41b898c5da0cfa4aa049b65ef50248bce9a72d24bef4c723786431921b75aa",
+    "status": 400,
+    "url": "https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/Pavement_Edge_2022/FeatureServer/0/query?geometry=-73.92266%2C40.76273%2C-73.92174%2C40.76356&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&outFields=%2A&f=geojson",
+    "utc": "2026-12-27T13:04:48.868160+00:00"
+  },
+  "Pavement_Edge_2022_real": {
+    "bytes": 14718,
+    "sha256": "b5e9cf41a3be2951d0d99ddfd84be94bf8edd57bc276ace3e0a2c83be651ff8e",
+    "status": 200,
+    "url": "https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/Pavement_Edge_2022/FeatureServer/14/query?geometry=-73.92266%2C40.76273%2C-73.92174%2C40.76356&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&outFields=%2A&f=geojson",
+    "utc": "2026-12-27T13:05:20.968604+00:00"
+  },
+  "ROADBED_2008": {
+    "bytes": 3584,
+    "sha256": "fbf292e8bff99721bbb9c1ebea627919db4fb59e33020725c73c03c54c32c643",
+    "status": 200,
+    "url": "https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/ROADBED_2008/FeatureServer?f=json",
+    "utc": "2026-12-27T13:04:48.142866+00:00"
+  },
+  "ROADBED_2008_0": {
+    "bytes": 18286,
+    "sha256": "3f05a7c79f5c87916dc761d4cd63433d8a9705f4cdc5bff9696ab221a69283e4",
+    "status": 200,
+    "url": "https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/ROADBED_2008/FeatureServer/0/query?geometry=-73.92266%2C40.76273%2C-73.92174%2C40.76356&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&outFields=%2A&f=geojson",
+    "utc": "2026-12-27T13:04:48.172392+00:00"
+  },
+  "ROADBED_2012": {
+    "bytes": 3593,
+    "sha256": "9bf2e7e3feecad65a3b992220664b4db400883f243ff8d5f287ae7fd7238012a",
+    "status": 200,
+    "url": "https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/ROADBED_2012/FeatureServer?f=json",
+    "utc": "2026-12-27T13:04:48.166493+00:00"
+  },
+  "ROADBED_2012_0": {
+    "bytes": 18370,
+    "sha256": "2d201474132e3f90ae54b8cc3fd8c0eb0ebcfb0272bee5095c9610104c7ff79b",
+    "status": 200,
+    "url": "https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/ROADBED_2012/FeatureServer/0/query?geometry=-73.92266%2C40.76273%2C-73.92174%2C40.76356&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&outFields=%2A&f=geojson",
+    "utc": "2026-12-27T13:04:48.443212+00:00"
+  },
+  "ROADBED_2016": {
+    "bytes": 3582,
+    "sha256": "f9fdc79d9c9ce484a1d875cde4f7a10ff7f700dca2a1559e80a418675c948a84",
+    "status": 200,
+    "url": "https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/ROADBED_2016/FeatureServer?f=json",
+    "utc": "2026-12-27T13:04:48.392522+00:00"
+  },
+  "ROADBED_2016_0": {
+    "bytes": 18370,
+    "sha256": "037dc1895a1058d272db6b899de7d2f3f2d8e4b6da727f0a568efbd8df064402",
+    "status": 200,
+    "url": "https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/ROADBED_2016/FeatureServer/0/query?geometry=-73.92266%2C40.76273%2C-73.92174%2C40.76356&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&outFields=%2A&f=geojson",
+    "utc": "2026-12-27T13:04:48.426533+00:00"
+  },
+  "Roadbed_2022": {
+    "bytes": 7515,
+    "sha256": "a8d568ccec4792ff014681d32700a891cad1fc3fdb60375678ee2bace5b5e69e",
+    "status": 200,
+    "url": "https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/Roadbed_2022/FeatureServer?f=json",
+    "utc": "2026-12-27T13:04:47.545506+00:00"
+  },
+  "Roadbed_2022_0": {
+    "bytes": 11,
+    "sha256": "7c41b898c5da0cfa4aa049b65ef50248bce9a72d24bef4c723786431921b75aa",
+    "status": 400,
+    "url": "https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/Roadbed_2022/FeatureServer/0/query?geometry=-73.92266%2C40.76273%2C-73.92174%2C40.76356&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&outFields=%2A&f=geojson",
+    "utc": "2026-12-27T13:04:47.774441+00:00"
+  },
+  "Roadbed_2022_real": {
+    "bytes": 19950,
+    "sha256": "247ee428dd23692a9030f94955a6c8ee559df1302db4b14e57cfd356ac24eb80",
+    "status": 200,
+    "url": "https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/Roadbed_2022/FeatureServer/20/query?geometry=-73.92266%2C40.76273%2C-73.92174%2C40.76356&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&outFields=%2A&f=geojson",
+    "utc": "2026-12-27T13:05:21.004735+00:00"
+  },
+  "Sidewalk_2022": {
+    "bytes": 6635,
+    "sha256": "fb838569f152704860ffbcffa62ad8f016fa0a18565e8c3023d8dbbc276816cb",
+    "status": 200,
+    "url": "https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/Sidewalk_2022/FeatureServer?f=json",
+    "utc": "2026-12-27T13:04:48.934468+00:00"
+  },
+  "Sidewalk_2022_0": {
+    "bytes": 11,
+    "sha256": "7c41b898c5da0cfa4aa049b65ef50248bce9a72d24bef4c723786431921b75aa",
+    "status": 400,
+    "url": "https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/Sidewalk_2022/FeatureServer/0/query?geometry=-73.92266%2C40.76273%2C-73.92174%2C40.76356&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&outFields=%2A&f=geojson",
+    "utc": "2026-12-27T13:04:48.905870+00:00"
+  },
+  "Sidewalk_2022_real": {
+    "bytes": 28060,
+    "sha256": "f6411d008159c1f04b28ed2a0b523af76ab65e17ba319bfae2d4607a841c5dc4",
+    "status": 200,
+    "url": "https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/Sidewalk_2022/FeatureServer/22/query?geometry=-73.92266%2C40.76273%2C-73.92174%2C40.76356&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&outFields=%2A&f=geojson",
+    "utc": "2026-12-27T13:05:21.203333+00:00"
+  },
+  "city": {
+    "bytes": 57793,
+    "sha256": "8afa32e1f91d3705a37feed137e304bc5dd1ed69b41e5ccdd1289bbcf5fe2f6b",
+    "status": 200,
+    "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=orgid%3AyG5s3afENB5iO9fj+AND+%28title%3Acurb+OR+title%3Aroadbed+OR+title%3Asidewalk+OR+title%3Apavement%29&num=40",
+    "utc": "2026-12-27T13:03:51.912253+00:00"
+  },
+  "curb": {
+    "bytes": 93811,
+    "sha256": "f154d625b0c52594b490e9c2a8671a942c77fbaa960e14ba7320ebf1ec1c072d",
+    "status": 200,
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=curb&limit=12",
+    "utc": "2026-12-27T13:03:51.088037+00:00"
+  },
+  "dcp": {
+    "bytes": 7012,
+    "sha256": "27ad43cf76eaaf8bc9c68615308e87008bac6ecc62d78ac66cfd4318a78c2a92",
+    "status": 200,
+    "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%221916%22+AND+%22zoning%22+AND+%22New+York%22%29&num=20",
+    "utc": "2026-12-27T13:04:49.168830+00:00"
+  },
+  "early": {
+    "bytes": 3457,
+    "sha256": "d3b9dbeec611a9e5407e575bd8cfba3d6efdd83e1d84866d7a188e455f9d4b5e",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/f72e-3i4c.json?%24select=calendarnumber%2Cpremiseaddressnumber%2Cpremiseaddressstreet%2Cblock%2Clot%2Cc1%2Cc2%2Cc3%2Cbin%2Cbbl%2Clatitude%2Clongitude&%24where=borough%3D%27Queens%27+and+c2%3C%3D1924+and+%28upper%28premiseaddressstreet%29+like+%27%25JAMAICA%25%27+or+upper%28premiseaddressstreet%29+like+%27%25PATTERSON%25%27+or+upper%28premiseaddressstreet%29+like+%2731%25%27+or+upper%28premiseaddressstreet%29+like+%2733%25%27%29&%24limit=400",
+    "utc": "2026-12-27T13:05:21.487540+00:00"
+  },
+  "f72e-3i4c": {
+    "bytes": 34297,
+    "sha256": "e40a420daf39b24d3b813287bdd0e0197b132e5531c56de00fe430e6b76b3182",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/api/views/f72e-3i4c.json",
+    "utc": "2026-12-27T13:04:47.094015+00:00"
+  },
+  "historicstreets": {
+    "bytes": 75415,
+    "sha256": "7f112f2821325b7594495f7d3ad70f42555da6cc3e5ecf09fbd3a9d7519e52fc",
+    "status": 200,
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=historic+streets&limit=12",
+    "utc": "2026-12-27T13:03:52.287205+00:00"
+  },
+  "history": {
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/f72e-3i4c.json?%24select=calendarnumber%2Cpremiseaddressnumber%2Cpremiseaddressstreet%2Cblock%2Clot%2Cc1%2Cc2%2Cc3%2Cbin%2Cbbl%2Clatitude%2Clongitude&%24where=borough%3D%27Queens%27+and+block+in+%28%27623%27%2C%27625%27%2C%27614%27%2C%27616%27%2C%27624%27%2C%27622%27%2C%27626%27%29&%24limit=400",
+    "utc": "2026-12-27T13:05:21.494880+00:00"
+  },
+  "i36f-5ih7": {
+    "bytes": 12522,
+    "sha256": "f2bccf158c89c0fe9b50b9b8895ad7ae58530e48633c947807b1ba3459971eef",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/api/views/i36f-5ih7.json",
+    "utc": "2026-12-27T13:04:47.778364+00:00"
+  },
+  "ia": {
+    "bytes": 6684,
+    "sha256": "18e3186985652dc77dbcf478a8ae73889f1733396cb7bf4fed277c4b917be30a",
+    "status": 200,
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22Queens%22%29+AND+%28title%3A%28%22map%22%29+OR+title%3A%28%22atlas%22%29+OR+title%3A%28%22streets%22%29%29+AND+date%3A%5B1880+TO+1925%5D&rows=80&output=json&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date",
+    "utc": "2026-12-27T13:03:53.885312+00:00"
+  },
+  "padded": {
+    "bytes": 1394,
+    "sha256": "3f37bbf2575067a026b2392a376b63b2d582439af1729503cc7b2f1ef2be4bcd",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/f72e-3i4c.json?%24select=calendarnumber%2Cpremiseaddressnumber%2Cpremiseaddressstreet%2Cblock%2Clot%2Cc1%2Cc2%2Cc3%2Cbin%2Cbbl%2Clatitude%2Clongitude&%24where=borough%3D%27Queens%27+and+block+in+%28%2700623%27%2C%2700625%27%2C%2700614%27%2C%2700616%27%2C%2700624%27%2C%2700622%27%2C%2700626%27%29&%24limit=400",
+    "utc": "2026-12-27T13:05:50.717540+00:00"
+  },
+  "planimetric": {
+    "bytes": 40115,
+    "sha256": "d746b031067f02bd53c7a745ec1352e767b5cd8e17348db98ffc547900d1d926",
+    "status": 200,
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=planimetric&limit=12",
+    "utc": "2026-12-27T13:03:50.989621+00:00"
+  },
+  "roadbed": {
+    "bytes": 61385,
+    "sha256": "87947445afb1493ccc14b752250f5680a64571b7b462bac17e3c8be1273ed10b",
+    "status": 200,
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=roadbed&limit=12",
+    "utc": "2026-12-27T13:03:51.158629+00:00"
+  },
+  "row": {
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/f72e-3i4c.json?%24select=calendarnumber%2Cpremiseaddressnumber%2Cpremiseaddressstreet%2Cblock%2Clot%2Cc1%2Cc2%2Cc3%2Cbin%2Cbbl%2Clatitude%2Clongitude&%24where=borough%3D%27Queens%27+and+%28bbl+in+%28%274006230038%27%2C%274006230039%27%2C%274006250108%27%29+or+bin+in+%28%274008898%27%2C%274008899%27%2C%274009053%27%29%29&%24limit=400",
+    "utc": "2026-12-27T13:05:50.491278+00:00"
+  },
+  "rules": {
+    "bytes": 86947,
+    "sha256": "fc222e0be74ccc5364d5b434acb24961a2c36196c8b17a484967f3583346ae3c",
+    "status": 200,
+    "url": "https://raw.githubusercontent.com/CityOfNewYork/nyc-planimetrics/master/Capture_Rules.md",
+    "utc": "2026-12-27T13:05:21.562210+00:00"
+  },
+  "sidewalk": {
+    "bytes": 79645,
+    "sha256": "1d900f6267079a590de7658266c14d5684358cbc512c7e4de49cc801141cb175",
+    "status": 200,
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=sidewalk&limit=12",
+    "utc": "2026-12-27T13:03:51.505982+00:00"
+  },
+  "streetpavement": {
+    "bytes": 54760,
+    "sha256": "cdf2b92514fc76fa713441dd2b7b71a0b7925f61f002ea8dff65ce123644d924",
+    "status": 200,
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=street+pavement&limit=12",
+    "utc": "2026-12-27T13:03:51.586482+00:00"
+  },
+  "surveymonuments": {
+    "bytes": 129,
+    "sha256": "4cbfcb9585136498c43e8646029154300abe56df94be04dd79ba52a810b80a0e",
+    "status": 200,
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=survey+monuments&limit=12",
+    "utc": "2026-12-27T13:03:51.516120+00:00"
+  },
+  "yvxd-uipr": {
+    "bytes": 52397,
+    "sha256": "bcf49e0e0294283c177d4314d131bd17a3909da3b7d363e858647f0fdec98bc6",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/api/views/yvxd-uipr.json",
+    "utc": "2026-12-27T13:04:47.202222+00:00"
+  }
+}

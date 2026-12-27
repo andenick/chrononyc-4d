@@ -1,0 +1,230 @@
+{
+  "bx-4920": {
+    "sha256": "1130c37e1004934d2db7ce1cbf1a477dfd1bd208dcdea9d8de3b059f73aa710b",
+    "interior": {
+      "samples": 2488,
+      "pilot": {
+        "covered": 1360,
+        "missing": 1128,
+        "mae": 3.6034,
+        "p90": 10.973
+      },
+      "study": {
+        "covered": 2488,
+        "missing": 0,
+        "mae": 0.309,
+        "p90": 0.65
+      },
+      "same_pilot": {
+        "covered": 1360,
+        "missing": 0,
+        "mae": 3.6034,
+        "p90": 10.973
+      },
+      "same_study": {
+        "covered": 1360,
+        "missing": 0,
+        "mae": 0.3183,
+        "p90": 0.992
+      }
+    },
+    "edge": {
+      "samples": 773,
+      "pilot": {
+        "covered": 229,
+        "missing": 544,
+        "mae": 3.978,
+        "p90": 11.392
+      },
+      "study": {
+        "covered": 764,
+        "missing": 9,
+        "mae": 2.5566,
+        "p90": 10.459
+      },
+      "same_pilot": {
+        "covered": 229,
+        "missing": 0,
+        "mae": 3.978,
+        "p90": 11.392
+      },
+      "same_study": {
+        "covered": 229,
+        "missing": 0,
+        "mae": 1.5371,
+        "p90": 2.862
+      }
+    }
+  },
+  "bx-9306": {
+    "sha256": "ca5217e539c0e252bd4b378814e269a7a85d06f740f94360a3d38ea8f7376c0a",
+    "interior": {
+      "samples": 13255,
+      "pilot": {
+        "covered": 7391,
+        "missing": 5864,
+        "mae": 3.7566,
+        "p90": 11.36
+      },
+      "study": {
+        "covered": 13255,
+        "missing": 0,
+        "mae": 0.3398,
+        "p90": 0.63
+      },
+      "same_pilot": {
+        "covered": 7391,
+        "missing": 0,
+        "mae": 3.7566,
+        "p90": 11.36
+      },
+      "same_study": {
+        "covered": 7391,
+        "missing": 0,
+        "mae": 0.4589,
+        "p90": 1.26
+      }
+    },
+    "edge": {
+      "samples": 3857,
+      "pilot": {
+        "covered": 1238,
+        "missing": 2619,
+        "mae": 4.0513,
+        "p90": 11.48
+      },
+      "study": {
+        "covered": 3789,
+        "missing": 68,
+        "mae": 1.6068,
+        "p90": 3.27
+      },
+      "same_pilot": {
+        "covered": 1216,
+        "missing": 0,
+        "mae": 4.0351,
+        "p90": 11.475
+      },
+      "same_study": {
+        "covered": 1216,
+        "missing": 0,
+        "mae": 1.4409,
+        "p90": 2.89
+      }
+    }
+  },
+  "bk-4920": {
+    "sha256": "3046a8aabc59a0cbc55e8fd2e99556c702acb4454ab5a03f82e4247771c1f2cf",
+    "interior": {
+      "samples": 11420,
+      "pilot": {
+        "covered": 11420,
+        "missing": 0,
+        "mae": 5.3325,
+        "p90": 10.535
+      },
+      "study": {
+        "covered": 11420,
+        "missing": 0,
+        "mae": 0.5474,
+        "p90": 1.175
+      },
+      "same_pilot": {
+        "covered": 11420,
+        "missing": 0,
+        "mae": 5.3325,
+        "p90": 10.535
+      },
+      "same_study": {
+        "covered": 11420,
+        "missing": 0,
+        "mae": 0.5474,
+        "p90": 1.175
+      }
+    },
+    "edge": {
+      "samples": 1785,
+      "pilot": {
+        "covered": 1747,
+        "missing": 38,
+        "mae": 7.108,
+        "p90": 19.295
+      },
+      "study": {
+        "covered": 1743,
+        "missing": 42,
+        "mae": 3.3195,
+        "p90": 16.273
+      },
+      "same_pilot": {
+        "covered": 1737,
+        "missing": 0,
+        "mae": 7.1049,
+        "p90": 19.295
+      },
+      "same_study": {
+        "covered": 1737,
+        "missing": 0,
+        "mae": 3.3195,
+        "p90": 16.275
+      }
+    }
+  },
+  "bk-9306": {
+    "sha256": "0ebb3a5ec892568ec766604c1c5ee50d289ac4a74c3c25734a60361a09e956c0",
+    "interior": {
+      "samples": 42314,
+      "pilot": {
+        "covered": 42314,
+        "missing": 0,
+        "mae": 5.4016,
+        "p90": 10.59
+      },
+      "study": {
+        "covered": 42313,
+        "missing": 1,
+        "mae": 0.521,
+        "p90": 1.17
+      },
+      "same_pilot": {
+        "covered": 42313,
+        "missing": 0,
+        "mae": 5.4016,
+        "p90": 10.59
+      },
+      "same_study": {
+        "covered": 42313,
+        "missing": 0,
+        "mae": 0.521,
+        "p90": 1.17
+      }
+    },
+    "edge": {
+      "samples": 6184,
+      "pilot": {
+        "covered": 6041,
+        "missing": 143,
+        "mae": 6.147,
+        "p90": 12.03
+      },
+      "study": {
+        "covered": 6021,
+        "missing": 163,
+        "mae": 2.2012,
+        "p90": 7.34
+      },
+      "same_pilot": {
+        "covered": 6007,
+        "missing": 0,
+        "mae": 6.1222,
+        "p90": 11.702
+      },
+      "same_study": {
+        "covered": 6007,
+        "missing": 0,
+        "mae": 2.2039,
+        "p90": 7.354
+      }
+    }
+  }
+}

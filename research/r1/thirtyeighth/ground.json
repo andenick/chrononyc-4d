@@ -1,0 +1,514 @@
+{
+  "before": {
+    "initial": {
+      "visible": "69504",
+      "total": "91041",
+      "low": "false",
+      "text": "Last check \u00b7 76.3% of ground visible. Screen estimate for the loaded scene. This cannot confirm a date."
+    },
+    "after-clock": {
+      "visible": "69504",
+      "total": "91041",
+      "low": "false",
+      "text": "Last check \u00b7 76.3% of ground visible. Screen estimate for the loaded scene. This cannot confirm a date."
+    },
+    "before-resize": {
+      "visible": "69504",
+      "total": "91041",
+      "low": "false",
+      "text": "Last check \u00b7 76.3% of ground visible. Screen estimate for the loaded scene. This cannot confirm a date."
+    },
+    "after-resize": {
+      "visible": "69504",
+      "total": "91041",
+      "low": "false",
+      "text": "Last check \u00b7 76.3% of ground visible. Screen estimate for the loaded scene. This cannot confirm a date."
+    }
+  },
+  "eastern_pkwy": {
+    "readings": {
+      "initial": {
+        "visible": "69504",
+        "total": "91041",
+        "low": "false",
+        "text": "Last check \u00b7 76.3% of ground visible. Screen estimate for the loaded scene. This cannot confirm a date."
+      },
+      "after-clock": {
+        "text": ""
+      },
+      "before-resize": {
+        "visible": "69504",
+        "total": "91041",
+        "low": "false",
+        "text": "Last check \u00b7 76.3% of ground visible. Screen estimate for the loaded scene. This cannot confirm a date."
+      },
+      "after-resize": {
+        "text": ""
+      },
+      "1951-check": {
+        "visible": "103242",
+        "total": "138240",
+        "low": "false",
+        "text": "Last check \u00b7 74.7% of ground visible. Screen estimate for the loaded scene. This cannot confirm a date."
+      },
+      "1924-check": {
+        "visible": "103242",
+        "total": "138240",
+        "low": "false",
+        "text": "Last check \u00b7 74.7% of ground visible. Screen estimate for the loaded scene. This cannot confirm a date."
+      },
+      "2024-check": {
+        "visible": "103242",
+        "total": "138240",
+        "low": "false",
+        "text": "Last check \u00b7 74.7% of ground visible. Screen estimate for the loaded scene. This cannot confirm a date."
+      },
+      "1996-check": {
+        "visible": "103242",
+        "total": "138240",
+        "low": "false",
+        "text": "Last check \u00b7 74.7% of ground visible. Screen estimate for the loaded scene. This cannot confirm a date."
+      }
+    },
+    "expectations": true,
+    "comparisons": {
+      "1951-repeat": {
+        "equal": true,
+        "changed": 0,
+        "peak": 0,
+        "box": null
+      },
+      "1924-repeat": {
+        "equal": true,
+        "changed": 0,
+        "peak": 0,
+        "box": null
+      },
+      "2024-repeat": {
+        "equal": true,
+        "changed": 0,
+        "peak": 0,
+        "box": null
+      },
+      "1996-repeat": {
+        "equal": true,
+        "changed": 0,
+        "peak": 0,
+        "box": null
+      },
+      "high": {
+        "equal": true,
+        "changed": 0,
+        "peak": 0,
+        "box": null
+      },
+      "rapid": {
+        "equal": true,
+        "changed": 0,
+        "peak": 0,
+        "box": null
+      },
+      "redraw": {
+        "equal": true,
+        "changed": 0,
+        "peak": 0,
+        "box": null
+      }
+    },
+    "draws": {
+      "1951-all": {
+        "before": 71,
+        "after": 71,
+        "sameCanvas": true,
+        "sameInventory": true,
+        "short": 71,
+        "shortCanvas": true,
+        "shortInventory": false
+      },
+      "1951-tag": {
+        "before": 71,
+        "after": 71,
+        "sameCanvas": true,
+        "sameInventory": true
+      },
+      "1951-repeat": {
+        "before": 71,
+        "after": 71,
+        "sameCanvas": true,
+        "sameInventory": true
+      },
+      "1951-image": {
+        "before": 71,
+        "after": 1,
+        "sameCanvas": true,
+        "sameInventory": true,
+        "short": 1,
+        "shortCanvas": true,
+        "shortInventory": false
+      },
+      "1924-all": {
+        "before": 71,
+        "after": 71,
+        "sameCanvas": true,
+        "sameInventory": true,
+        "short": 71,
+        "shortCanvas": true,
+        "shortInventory": false
+      },
+      "1924-tag": {
+        "before": 71,
+        "after": 71,
+        "sameCanvas": true,
+        "sameInventory": true
+      },
+      "1924-repeat": {
+        "before": 71,
+        "after": 71,
+        "sameCanvas": true,
+        "sameInventory": true
+      },
+      "1924-image": {
+        "before": 1,
+        "after": 1,
+        "sameCanvas": true,
+        "sameInventory": true,
+        "short": 1,
+        "shortCanvas": true,
+        "shortInventory": false
+      },
+      "2024-all": {
+        "before": 71,
+        "after": 71,
+        "sameCanvas": true,
+        "sameInventory": true,
+        "short": 71,
+        "shortCanvas": true,
+        "shortInventory": false
+      },
+      "2024-tag": {
+        "before": 71,
+        "after": 71,
+        "sameCanvas": true,
+        "sameInventory": true
+      },
+      "2024-repeat": {
+        "before": 71,
+        "after": 71,
+        "sameCanvas": true,
+        "sameInventory": true
+      },
+      "2024-image": {
+        "before": 71,
+        "after": 1,
+        "sameCanvas": true,
+        "sameInventory": true,
+        "short": 1,
+        "shortCanvas": true,
+        "shortInventory": false
+      },
+      "1996-all": {
+        "before": 71,
+        "after": 71,
+        "sameCanvas": true,
+        "sameInventory": true,
+        "short": 71,
+        "shortCanvas": true,
+        "shortInventory": false
+      },
+      "1996-tag": {
+        "before": 71,
+        "after": 71,
+        "sameCanvas": true,
+        "sameInventory": true
+      },
+      "1996-repeat": {
+        "before": 71,
+        "after": 71,
+        "sameCanvas": true,
+        "sameInventory": true
+      },
+      "1996-image": {
+        "before": 71,
+        "after": 1,
+        "sameCanvas": true,
+        "sameInventory": true,
+        "short": 1,
+        "shortCanvas": true,
+        "shortInventory": false
+      },
+      "low": {
+        "before": 175,
+        "after": 175,
+        "sameCanvas": true,
+        "sameInventory": true,
+        "short": 175,
+        "shortCanvas": true,
+        "shortInventory": false
+      },
+      "rapid": {
+        "before": 175,
+        "after": 175,
+        "sameCanvas": true,
+        "sameInventory": true
+      },
+      "redraw": {
+        "before": 175,
+        "after": 175,
+        "sameCanvas": true,
+        "sameInventory": true
+      },
+      "high": {
+        "before": 175,
+        "after": 71,
+        "sameCanvas": true,
+        "sameInventory": true,
+        "short": 71,
+        "shortCanvas": true,
+        "shortInventory": false
+      }
+    }
+  },
+  "charlotte_st": {
+    "readings": {
+      "initial": {
+        "visible": "97054",
+        "total": "112696",
+        "low": "false",
+        "text": "Last check \u00b7 86.1% of ground visible. Screen estimate for the loaded scene. This cannot confirm a date."
+      },
+      "after-clock": {
+        "text": ""
+      },
+      "before-resize": {
+        "visible": "97054",
+        "total": "112696",
+        "low": "false",
+        "text": "Last check \u00b7 86.1% of ground visible. Screen estimate for the loaded scene. This cannot confirm a date."
+      },
+      "after-resize": {
+        "text": ""
+      },
+      "1951-check": {
+        "visible": "125371",
+        "total": "138240",
+        "low": "false",
+        "text": "Last check \u00b7 90.7% of ground visible. Screen estimate for the loaded scene. This cannot confirm a date."
+      },
+      "1924-check": {
+        "visible": "125371",
+        "total": "138240",
+        "low": "false",
+        "text": "Last check \u00b7 90.7% of ground visible. Screen estimate for the loaded scene. This cannot confirm a date."
+      },
+      "2024-check": {
+        "visible": "125371",
+        "total": "138240",
+        "low": "false",
+        "text": "Last check \u00b7 90.7% of ground visible. Screen estimate for the loaded scene. This cannot confirm a date."
+      },
+      "1996-check": {
+        "visible": "125371",
+        "total": "138240",
+        "low": "false",
+        "text": "Last check \u00b7 90.7% of ground visible. Screen estimate for the loaded scene. This cannot confirm a date."
+      }
+    },
+    "expectations": true,
+    "comparisons": {
+      "1951-repeat": {
+        "equal": true,
+        "changed": 0,
+        "peak": 0,
+        "box": null
+      },
+      "1924-repeat": {
+        "equal": true,
+        "changed": 0,
+        "peak": 0,
+        "box": null
+      },
+      "2024-repeat": {
+        "equal": true,
+        "changed": 0,
+        "peak": 0,
+        "box": null
+      },
+      "1996-repeat": {
+        "equal": true,
+        "changed": 0,
+        "peak": 0,
+        "box": null
+      },
+      "high": {
+        "equal": true,
+        "changed": 0,
+        "peak": 0,
+        "box": null
+      },
+      "rapid": {
+        "equal": true,
+        "changed": 0,
+        "peak": 0,
+        "box": null
+      },
+      "redraw": {
+        "equal": true,
+        "changed": 0,
+        "peak": 0,
+        "box": null
+      }
+    },
+    "draws": {
+      "1951-all": {
+        "before": 66,
+        "after": 66,
+        "sameCanvas": true,
+        "sameInventory": true,
+        "short": 66,
+        "shortCanvas": true,
+        "shortInventory": false
+      },
+      "1951-tag": {
+        "before": 66,
+        "after": 66,
+        "sameCanvas": true,
+        "sameInventory": true
+      },
+      "1951-repeat": {
+        "before": 66,
+        "after": 66,
+        "sameCanvas": true,
+        "sameInventory": true
+      },
+      "1951-image": {
+        "before": 1,
+        "after": 1,
+        "sameCanvas": true,
+        "sameInventory": true,
+        "short": 1,
+        "shortCanvas": true,
+        "shortInventory": false
+      },
+      "1924-all": {
+        "before": 66,
+        "after": 66,
+        "sameCanvas": true,
+        "sameInventory": true,
+        "short": 66,
+        "shortCanvas": true,
+        "shortInventory": false
+      },
+      "1924-tag": {
+        "before": 66,
+        "after": 66,
+        "sameCanvas": true,
+        "sameInventory": true
+      },
+      "1924-repeat": {
+        "before": 66,
+        "after": 66,
+        "sameCanvas": true,
+        "sameInventory": true
+      },
+      "1924-image": {
+        "before": 66,
+        "after": 1,
+        "sameCanvas": true,
+        "sameInventory": true,
+        "short": 1,
+        "shortCanvas": true,
+        "shortInventory": false
+      },
+      "2024-all": {
+        "before": 66,
+        "after": 66,
+        "sameCanvas": true,
+        "sameInventory": true,
+        "short": 66,
+        "shortCanvas": true,
+        "shortInventory": false
+      },
+      "2024-tag": {
+        "before": 66,
+        "after": 66,
+        "sameCanvas": true,
+        "sameInventory": true
+      },
+      "2024-repeat": {
+        "before": 66,
+        "after": 66,
+        "sameCanvas": true,
+        "sameInventory": true
+      },
+      "2024-image": {
+        "before": 66,
+        "after": 1,
+        "sameCanvas": true,
+        "sameInventory": true,
+        "short": 1,
+        "shortCanvas": true,
+        "shortInventory": false
+      },
+      "1996-all": {
+        "before": 66,
+        "after": 66,
+        "sameCanvas": true,
+        "sameInventory": true,
+        "short": 66,
+        "shortCanvas": true,
+        "shortInventory": false
+      },
+      "1996-tag": {
+        "before": 66,
+        "after": 66,
+        "sameCanvas": true,
+        "sameInventory": true
+      },
+      "1996-repeat": {
+        "before": 66,
+        "after": 66,
+        "sameCanvas": true,
+        "sameInventory": true
+      },
+      "1996-image": {
+        "before": 1,
+        "after": 1,
+        "sameCanvas": true,
+        "sameInventory": true,
+        "short": 1,
+        "shortCanvas": true,
+        "shortInventory": false
+      },
+      "low": {
+        "before": 91,
+        "after": 91,
+        "sameCanvas": true,
+        "sameInventory": true,
+        "short": 91,
+        "shortCanvas": true,
+        "shortInventory": false
+      },
+      "rapid": {
+        "before": 91,
+        "after": 91,
+        "sameCanvas": true,
+        "sameInventory": true
+      },
+      "redraw": {
+        "before": 91,
+        "after": 91,
+        "sameCanvas": true,
+        "sameInventory": true
+      },
+      "high": {
+        "before": 66,
+        "after": 66,
+        "sameCanvas": true,
+        "sameInventory": true,
+        "short": 66,
+        "shortCanvas": true,
+        "shortInventory": false
+      }
+    }
+  }
+}

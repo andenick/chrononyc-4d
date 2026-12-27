@@ -1,0 +1,339 @@
+{
+  "design": "865222a09b6e9bfe1734f3d6afb61a0714648cf5ee091544b0f8008b52725921",
+  "registry": "a12c43ee79a2d64094a626c49f7865c624e634c9761080d6c20053da69242da0",
+  "sources": {
+    "1798": {
+      "url": "https://archive.org/download/longworthsameric1798newy/longworthsameric1798newy_djvu.txt",
+      "utc": "2026-12-27T17:08:30.745393+00:00",
+      "sha256": "80189644fd59dff209d6237b7a57206ff0172a5147b74602497668a4f71792a4",
+      "status": 200,
+      "size": 597518,
+      "cache": "al-mn/1798"
+    },
+    "1813": {
+      "url": "https://archive.org/download/longworthsameric1813newy/longworthsameric1813newy_djvu.txt",
+      "utc": "2026-12-27T17:08:27.902739+00:00",
+      "sha256": "cda2dc04879e916389c9cd3abe40107f59d77adc158ef5f04d59a1e5c603a817",
+      "status": 200,
+      "size": 984059,
+      "cache": "al-mn/1813"
+    },
+    "1817": {
+      "url": "https://archive.org/download/longworthsameric1817newy/longworthsameric1817newy_djvu.txt",
+      "utc": "2026-12-27T17:08:28.730799+00:00",
+      "sha256": "3c59675767934b7b7511e37c0efede5bf7822afdf0ccc7515c6d65b53f853562",
+      "status": 200,
+      "size": 1134564,
+      "cache": "al-mn/1817"
+    },
+    "d1812": {
+      "url": "https://archive.org/download/longworthsameric1813newy/page/258_w540.jpg",
+      "utc": "2026-12-27T17:09:07.853683+00:00",
+      "sha256": "9a2960fbfdc361c88a6a23c690a6b473df27d9ad6718154c4a601d38a2e00acf",
+      "status": 200,
+      "size": 302001,
+      "cache": "al-mn/d1812"
+    },
+    "d1817": {
+      "url": "https://archive.org/download/longworthsameric1817newy/page/358_w540.jpg",
+      "utc": "2026-12-27T17:09:07.852721+00:00",
+      "sha256": "06f628fe7d3ddcbb6a74a4633b0058fccebc0f567e219a0997ddb998ab3e0618",
+      "status": 200,
+      "size": 423512,
+      "cache": "al-mn/d1817"
+    },
+    "p167": {
+      "url": "https://archive.org/download/minutescommonco05coungoog/page/167_w640.jpg",
+      "utc": "2026-12-27T17:09:07.852012+00:00",
+      "sha256": "afc07fa27a8209aa36d9a72be322a23d827a960fdb81f93f9b9560ce3ebcc63c",
+      "status": 200,
+      "size": 581995,
+      "cache": "al-mn/p167"
+    },
+    "p168": {
+      "url": "https://archive.org/download/minutescommonco05coungoog/page/168_w640.jpg",
+      "utc": "2026-12-27T17:08:26.462523+00:00",
+      "sha256": "bdf947d7092be9f2544a9b1740d958916fd7d78ce987298df9d34855a16945fa",
+      "status": 200,
+      "size": 589949,
+      "cache": "al-mn/p168"
+    },
+    "p200": {
+      "url": "https://archive.org/download/minutescommonco05coungoog/page/200_w640.jpg",
+      "utc": "2026-12-27T17:08:26.462995+00:00",
+      "sha256": "d115b00f968c8aede6b1401cbaac2b16c3087f64f511d7fa2e579bd399510eb9",
+      "status": 200,
+      "size": 536222,
+      "cache": "al-mn/p200"
+    },
+    "p272": {
+      "url": "https://archive.org/download/minutescommonco05coungoog/page/272_w640.jpg",
+      "utc": "2026-12-27T17:08:26.464047+00:00",
+      "sha256": "57ad9969a3235ed502e4758363d0fea49a98cb5b031e99edaf1486917a6723fe",
+      "status": 200,
+      "size": 632518,
+      "cache": "al-mn/p272"
+    },
+    "p600": {
+      "url": "https://archive.org/download/minutescommonco05coungoog/page/600_w640.jpg",
+      "utc": "2026-12-27T17:08:26.466507+00:00",
+      "sha256": "ff6677b47d7833d9f24a4bbf3e7425aca24a55e2614f5c2cc03d351632c2bda3",
+      "status": 200,
+      "size": 590666,
+      "cache": "al-mn/p600"
+    },
+    "p617": {
+      "url": "https://archive.org/download/minutescommonco05coungoog/page/617_w640.jpg",
+      "utc": "2026-12-27T17:11:23.401235+00:00",
+      "sha256": "dfeffe943f216f4639b71120900f17b43003d0ea00971725fbc902078e2f3671",
+      "status": 200,
+      "size": 585008,
+      "cache": "al-mn/p617"
+    },
+    "p633": {
+      "url": "https://archive.org/download/minutescommonco05coungoog/page/633_w640.jpg",
+      "utc": "2026-12-27T17:08:27.744344+00:00",
+      "sha256": "b9ca571a1f1488adc6b8bc4bd6507b8306e92e98e7c24c1f0bec09ba9ecb93af",
+      "status": 200,
+      "size": 609506,
+      "cache": "al-mn/p633"
+    },
+    "search0": {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22New+York%22+AND+%22directory%22%29+AND+date%3A%5B1808+TO+1814%5D&output=json&rows=70&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=contributor",
+      "utc": "2026-12-27T17:08:05.867476+00:00",
+      "sha256": "c381e521dd8bcad84047ca8b90700e8caa541b8fdd6e565e219c3d799136b9e0",
+      "status": 200,
+      "size": 1020,
+      "cache": "al-mn/search0"
+    },
+    "search1": {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22new+york%22+AND+%22law%22%29+AND+date%3A%5B1806+TO+1815%5D&output=json&rows=70&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=contributor",
+      "utc": "2026-12-27T17:08:06.621060+00:00",
+      "sha256": "771315520ac58834ab309e1d2f317b72afe0b42ed23750bcfd02ea3ee8be31c5",
+      "status": 200,
+      "size": 1583,
+      "cache": "al-mn/search1"
+    },
+    "search2": {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22Ludlum%22+OR+%22Spingler%22+OR+%22Fonerden%22%29+AND+date%3A%5B1784+TO+1850%5D&output=json&rows=70&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=contributor",
+      "utc": "2026-12-27T17:08:06.840412+00:00",
+      "sha256": "221180ced9e20b9aae024a56614f0b7d52aef5141e4084bb1249b79a50e52aca",
+      "status": 200,
+      "size": 432,
+      "cache": "al-mn/search2"
+    },
+    "search3": {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22map%22+AND+%22New+York%22%29+AND+date%3A%5B1805+TO+1815%5D&output=json&rows=70&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=contributor",
+      "utc": "2026-12-27T17:08:07.211993+00:00",
+      "sha256": "782902d4a8b8537a0ef7d008c800cc3162824f132ffaf2290c014e3e2328202a",
+      "status": 200,
+      "size": 8385,
+      "cache": "al-mn/search3"
+    },
+    "search4": {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22New+York%22+AND+%22directory%22%29+AND+%22Longworth%22&output=json&rows=70&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=contributor",
+      "utc": "2026-12-27T17:08:07.526172+00:00",
+      "sha256": "458a151428c279a478bcb5e814675034a2b9002c8b1ba389b78cded353842e65",
+      "status": 200,
+      "size": 4234,
+      "cache": "al-mn/search4"
+    },
+    "title": {
+      "url": "https://archive.org/download/longworthsameric1813newy/page/title_w450.jpg",
+      "utc": "2026-12-27T17:09:07.854341+00:00",
+      "sha256": "ed4fd440cad879095f1ec3eea2b276f087e47912d27a6fdf110f9f65a998b1ab",
+      "status": 200,
+      "size": 58403,
+      "cache": "al-mn/title"
+    },
+    "vi168": {
+      "url": "https://archive.org/download/minutescommonco05coungoog/page/168_w520.jpg",
+      "utc": "2026-12-27T17:07:56.343031+00:00",
+      "sha256": null,
+      "status": 200,
+      "cache": "al-mn/vi168"
+    },
+    "vi200": {
+      "url": "https://archive.org/download/minutescommonco05coungoog/page/200_w520.jpg",
+      "utc": "2026-12-27T17:07:56.345273+00:00",
+      "sha256": null,
+      "status": 200,
+      "cache": "al-mn/vi200"
+    },
+    "vi272": {
+      "url": "https://archive.org/download/minutescommonco05coungoog/page/272_w520.jpg",
+      "utc": "2026-12-27T17:07:56.348189+00:00",
+      "sha256": null,
+      "status": 200,
+      "cache": "al-mn/vi272"
+    },
+    "vi600": {
+      "url": "https://archive.org/download/minutescommonco05coungoog/page/600_w520.jpg",
+      "utc": "2026-12-27T17:07:56.347778+00:00",
+      "sha256": null,
+      "status": 200,
+      "cache": "al-mn/vi600"
+    },
+    "vi602": {
+      "url": "https://archive.org/download/minutescommonco05coungoog/page/602_w520.jpg",
+      "utc": "2026-12-27T17:08:04.649370+00:00",
+      "sha256": null,
+      "status": 200,
+      "cache": "al-mn/vi602"
+    },
+    "vi633": {
+      "url": "https://archive.org/download/minutescommonco05coungoog/page/633_w520.jpg",
+      "utc": "2026-12-27T17:08:04.843599+00:00",
+      "sha256": null,
+      "status": 200,
+      "cache": "al-mn/vi633"
+    },
+    "book1": {
+      "url": "https://archive.org/download/minutescommonco05coungoog/minutescommonco05coungoog_djvu.txt",
+      "utc": "2026-12-27T16:25:47.957635+00:00",
+      "sha256": "f63922119cb6f970c61225454c193a205adee4680c84c81599e7722e372fbd0d",
+      "status": 200,
+      "size": 2060716,
+      "cache": "ak-mn/book1"
+    },
+    "vol7": {
+      "url": "https://archive.org/download/minutescommonco12coungoog/minutescommonco12coungoog_djvu.txt",
+      "utc": "2026-12-27T16:26:40.925226+00:00",
+      "sha256": "a65cb1a1276a3e5b47bfd45b68a2daa9e197fa8edd1ea18d3da8ff651a34dfc8",
+      "status": 200,
+      "size": 1953308,
+      "cache": "ak-mn/vol7"
+    },
+    "v70": {
+      "url": "https://archive.org/download/minutescommonco29coungoog/page/70_w850.jpg",
+      "utc": "2026-12-27T16:25:11.017211+00:00",
+      "sha256": "9e5196740528f39bfa822c234bc101a096774be5d51db29d8b46a3d681556974",
+      "status": 200,
+      "size": 479842,
+      "cache": "ak-mn/v70"
+    },
+    "st81": {
+      "id": "st81.jpg",
+      "url": "https://archive.org/download/statuesofnewyork0000salt/page/n81.jpg",
+      "utc": "2026-12-27T12:15:24.188476+00:00",
+      "status": 200,
+      "bytes": 451326,
+      "sha256": "4aee64fbf8f69f245f39e496c0c86235c3916b01f4ad4c40fc7b7af8146f5afe",
+      "cache": "r1ab-manhattan/st81.jpg"
+    },
+    "st85": {
+      "id": "st85.jpg",
+      "url": "https://archive.org/download/statuesofnewyork0000salt/page/n85.jpg",
+      "utc": "2026-12-27T12:15:32.592815+00:00",
+      "status": 200,
+      "bytes": 436139,
+      "sha256": "a735a7026ab3ddf33b702bc688c97c7c25e1e3a9b1af87deeeaf9d48bad32905",
+      "cache": "r1ab-manhattan/st85.jpg"
+    },
+    "miller188": {
+      "id": "miller188.jpg",
+      "url": "https://archive.org/download/millersnewyorkas1864newy/page/n188.jpg",
+      "utc": "2026-12-27T12:16:47.407941+00:00",
+      "status": 200,
+      "bytes": 985268,
+      "sha256": "44db5438437e7850536ed46b84968be6a0d6004a02459a2b604fae2d83292014",
+      "cache": "r1ab-manhattan/miller188.jpg"
+    },
+    "nels42": {
+      "id": "nels42.jpg",
+      "url": "https://archive.org/download/nelsonsguidetoci00thom/page/n42.jpg",
+      "utc": "2026-12-27T12:16:51.530827+00:00",
+      "status": 200,
+      "bytes": 502507,
+      "sha256": "7a40e606e5466c0bd98120251b8f1a4a18be195cd9d9196274a9a97dd04789f1",
+      "cache": "r1ab-manhattan/nels42.jpg"
+    },
+    "arg": {
+      "id": "arg.txt",
+      "url": "https://archive.org/download/jstor-25526759/25526759_djvu.txt",
+      "utc": "2026-12-27T13:31:55.694175+00:00",
+      "status": 200,
+      "bytes": 21423,
+      "sha256": "4feaeb5a4707d9decbb6ffc7a665e1cfb30e5b12272a0a2c5f347585c63098f2",
+      "cache": "r1ae-manhattan/arg.txt.gz"
+    },
+    "laf": {
+      "id": "jenk2.s265.jpg",
+      "url": "https://archive.org/download/greateststreeti00jenk/page/n265_w1200.jpg",
+      "utc": "2026-12-27T14:06:06.925523+00:00",
+      "status": 200,
+      "bytes": 691800,
+      "sha256": "ed29380c69391b117c1bbb7c2306826c8bc54e9dce68fc983be23c07f14db2c7",
+      "size": [
+        1943,
+        3262
+      ],
+      "private_preview_sha256": "379b4302af1be598106da7837aa8f2c9dbbe03c77dc91298a36b4f76416ddd88",
+      "cache": "r1af-manhattan/jenk2.s265.original.jpg"
+    },
+    "rand": {
+      "key": "RA120",
+      "access": "pre-1931 published US public domain book page",
+      "public_export": false,
+      "url": "https://archive.org/download/greatnewyorkillu00rand/page/n120.jpg",
+      "utc": "2026-12-27T05:28:07.218180+00:00",
+      "http": 200,
+      "mime": "image/jpeg",
+      "bytes": 433827,
+      "sha256": "3aeff0b5a1fafc038ba83f06ade6c74896df24478e3bad0391ff975668ab4d22",
+      "cache": "r1l-atlas/RA120"
+    },
+    "homer": {
+      "access": "CC0 Cleveland Museum of Art, historical illustration",
+      "public_export": false,
+      "url": "https://openaccess-cdn.clevelandart.org/1942.1471/1942.1471_web.jpg",
+      "utc": "2026-12-27T04:46:08.565849+00:00",
+      "http": 200,
+      "mime": "image/jpeg",
+      "bytes": 1038519,
+      "sha256": "a4ce2f581bc7a624c1896e4c3ef974edaf71080cce1d07e47057687ffaca38d7",
+      "id": "CMA2.jpg",
+      "cache": "r1ak/d/site/review/union_square/1942.1471.jpg"
+    },
+    "bank": {
+      "sha256": "28f802e3da29515bd4a954cf203ebd09422cb4ab57f8088b1dda8e1fb15f32f6",
+      "url": "https://archive.org/download/the-new-york-architect_1907_15-16_plates/page/n84.jpg",
+      "cache": "r1ak/d/site/review/union_square/Wurts-XLI.jpg"
+    },
+    "jobs": {
+      "url": "research/r1/twentyfifth/manhattan/jobs.csv",
+      "sha256": "201d4a0251415f386d7e2af056f1ccc46e86f908657615de0284bcbb1bbed97a",
+      "kind": "prior derived analysis"
+    },
+    "cases": {
+      "url": "research/r1/twentyfifth/manhattan/cases.csv",
+      "sha256": "5a19da2d3e46ac86bfdac28015826ced29d7e7bc9fc47e3f9dbff737c8ef63fa",
+      "kind": "prior derived analysis"
+    },
+    "change": {
+      "url": "research/r1/twentysixth/manhattan/results.json",
+      "sha256": "2a14f21e9b4dad934e3b31d3f872dd97434ddce0f4f718a7fc2e180d647c1cd3",
+      "kind": "prior derived analysis"
+    },
+    "core": {
+      "url": "research/r1/twentysixth/manhattan/survey.json",
+      "sha256": "901eb06028bb1a8b2700d2773afb3bc4283ca595d01b5f9d67557e5633fc2a45",
+      "kind": "prior derived analysis"
+    },
+    "bands": {
+      "url": "research/r1/twentyseventh/manhattan/survey.json",
+      "sha256": "3534450d2f6b5b6f749f4a8b9c7b6d9396f569028b911faa436c17ba0c5efd04",
+      "kind": "prior derived analysis"
+    }
+  },
+  "frames": {
+    "union_square-1924-1924": "a785c040d653a8e71e2a87c27e3a29f74ab5d6eb5608db5682bca0e94d75757a",
+    "union_square-1924-2026": "86af510ea1505e6cecfefe8edce920d6c7e202069bd8d90bb7af05208ab06caf",
+    "union_square-1951-2026": "57fc35b6ca61c303ace975276957a53b9110c109029ca5713bf700b0803d1453",
+    "union_square-1996-2026": "2e368578dd8c54244d8549674e21ed0bc078ee9afd6452542c1328c73412780d",
+    "union_square-2024-2026": "7225e6550d715ad08b35220abab01055047906466d72978b8daf4f233e7a1a06",
+    "live-union_square-correction": "cf3db9939121edbc4464b0521ccf628d6782828cfd0e3a8af4c0ee57d4e8d12b",
+    "offline-union_square-correction": "fd79cea963ac0fa9c802de99fe3c8e57580cc49f316bd47eabf0e2c0808208e2"
+  },
+  "index": "a9de9167ae7d62f532e6a7e91e563ae0c6cfeae00479f05f829fbe33e41d7be8"
+}

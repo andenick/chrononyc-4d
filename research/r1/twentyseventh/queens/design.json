@@ -1,0 +1,18 @@
+{
+  "base":"1ba0ea7",
+  "area":"astoria_33_31",
+  "program":"R1AA. All tests open. No changes to viewer eligibility.",
+  "prior":"R1Y and R1Z lots, aerials, full cloud medians and 2 m bands already seen. New swath and reference controls can challenge, but are not blind replications.",
+  "inputs":{"scene":"023f32154577624e40954d51e8458c3dc6a9ec6d061e51de895a3481c62e76a8","app":"f27535615ade5324961dd3a7ee66eea6c001cf68dcb0b0ba93b95b7d13d7444e"},
+  "identity":{
+    "test_bins":["4538648","4538650"],
+    "control":"4538649 on lot 55 should associate with 31-34 on 37 Street. Reject shared billing 7501 and predecessor lot 57 as entrance coordinates. Wrong street 33 St is a negative.",
+    "challenge":"Test lot 56 as 31-36 or 31-38 and lot 157 as 31-38 or 31-36 with bounded municipal DOB, fire, housing and streetscape evidence apart from ACRIS and address points. Seek a dated depiction of a physical entrance. Keep both Q16 overlaps unless numbered survey and frontage observation agree. Never locate a door from a lot, building label, plumbing filing or tree alone."
+  },
+  "height":{
+    "bin":"4007600",
+    "query":"Q12 modern and retired footprint shared inset 1 m. 2014 returns define a two-level model split at center on the NNE axis. Use raw 2017 first returns as a second acquisition, retain each swath with 30+ samples on each side as a separate check. Preserve insufficient samples. Report MAE of retired 16 ft, snapshot 60.81462875 ft, proposed 70 ft, fitted constant 2014 median, two half medians and swapped halves. No horizontal fitting. Use 2017 one-metre cells for sampling sensitivity.",
+    "prediction":"Higher southwest half. Two-level should improve on old and current constants, proposal and fitted constant. If any test fails reject two-level as a general roof solution. Never authorize a mesh solely from these tests."
+  },
+  "comparison":"Use R1Z C actual captures at Q12, Q14 and Q16, clean/held/current/alternate as applicable, with new evidence. For 37 St include 2015 tree positions and prior census nearest if available as possible obstruction checks. Keep new cells open."
+}

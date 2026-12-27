@@ -1,0 +1,101 @@
+{
+  "bldg_bk_gap_arch_1892": {
+    "model": "d46e2353ea1a245a5c635a2de56b5831c48a50366cd14891ad7b52b97ce1b457",
+    "views": {
+      "narrow": {
+        "box": [
+          79.94,
+          89.98,
+          318.71,
+          351.55
+        ],
+        "clearance": 16.483,
+        "inside": true,
+        "interior": 37018,
+        "subject": 37018,
+        "terrain": 0,
+        "neighbor": 0,
+        "unclassified": 0,
+        "panelOverSubject": 0,
+        "usable": 1.0,
+        "lowerInterior": 1793,
+        "lowerTerrain": 0,
+        "columns": 37,
+        "median": 21.72,
+        "repeat": true,
+        "passes": true
+      },
+      "alternate": {
+        "box": [
+          88.74,
+          109.33,
+          223.11,
+          291.95
+        ],
+        "clearance": 23.055,
+        "inside": true,
+        "interior": 15056,
+        "subject": 15056,
+        "terrain": 0,
+        "neighbor": 0,
+        "unclassified": 0,
+        "panelOverSubject": 0,
+        "usable": 1.0,
+        "lowerInterior": 491,
+        "lowerTerrain": 0,
+        "columns": 15,
+        "median": 31.38,
+        "repeat": true,
+        "passes": true
+      },
+      "desktop": {
+        "box": [
+          198.8,
+          215.58,
+          451.03,
+          556.96
+        ],
+        "clearance": 28.711,
+        "inside": true,
+        "interior": 54683,
+        "subject": 54683,
+        "terrain": 0,
+        "neighbor": 0,
+        "unclassified": 0,
+        "panelOverSubject": 0,
+        "usable": 1.0,
+        "lowerInterior": 1723,
+        "lowerTerrain": 0,
+        "columns": 29,
+        "median": 30.81,
+        "repeat": true,
+        "passes": true
+      }
+    },
+    "snap": true,
+    "yearReturn": true,
+    "back": true,
+    "manualReturn": true,
+    "focus": true,
+    "held": true,
+    "open": true,
+    "openBounds": {
+      "box": [
+        198.8,
+        215.58,
+        451.03,
+        556.96
+      ],
+      "clearance": 28.711,
+      "inside": true
+    },
+    "manualMove": 57.367713928222656,
+    "manualDrift": 3.0517578125e-05,
+    "aboveDrift": 0.0,
+    "lower": true,
+    "drawRange": [
+      2,
+      175
+    ]
+  }
+}

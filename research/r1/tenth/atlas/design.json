@@ -1,0 +1,11 @@
+{
+  "question": "Is an isolated high feature near Parks 1676 visible in independent public lidar surveys? Does its main axis and base support a selectable proxy?",
+  "anchor": [-23.9894, -51.8855],
+  "training": "NYC 2017 NOAA 9306",
+  "holdout": "USGS Post Sandy 2013–14 NOAA 4920, no access to the Washington window until analytic definition frozen",
+  "local_window_radius_m": 15,
+  "vertical_range": [-3, 70],
+  "controls": "Median class 2 ground in 4–10 m annulus. First class 1 non-withheld only for structure. Report reference height, radial offset, orientation modulo 180 degrees, controls 6 m due west and east.",
+  "limitations": "Shared georeferencing assumptions, unclassified points, unknown pedestal changes, no inference of old site or public availability of park objects.",
+  "approved": false
+}

@@ -1,0 +1,20 @@
+{
+  "panels": "196c81c3a66a4e094ebedc5e971394862f20a50fc185aa016cbb7f1595a38b91",
+  "areas": [
+    "charlotte_st",
+    "eastern_pkwy"
+  ],
+  "design": "12 candidate search boxes per area in four columns 2024 / 1996 / 1951 / 1924. 2024 chosen with 24 px old-control exclusion circles. Read unmarked 160 px crops enlarged twice from randomized offsets. Compare pavement, path or hardscape axes. Correct wrong preliminary location descriptions in readings. Reject indistinct, damaged, moved or cropped points. Retain each attempt even if rejected.",
+  "uncertainty": "Conservative reading radius estimated in metres across the visible years, 2 to 8 m depending on width, blur and extent of extrapolation. Excludes physical change and shared source bias.",
+  "comparison": "All development only. No fitting. Use continuous outer edge coordinates. Ground deltas signed from modern reading to older reading by WGS84 geodesic. Context warnings at 4 m RMSE or 7 m p95. No interpretation as registration errors, regardless of magnitude. No reuse of legacy curb points or DCP axes.",
+  "accepted": false,
+  "supplement": {
+    "design": "Four further 160 px windows per area selected from 1924 and 2024 preview maps after first inspection, without jitter. Coordinates and intended feature types fixed in next.json before enlarged readings. These comparisons are exploratory, date-visible and unblinded.",
+    "panels": "4686fe54e4efd30818f0acb684935cde6f986aa409b1376b8e800a68b7d7adb2",
+    "exclusions": {
+      "BX10": "Final 2024 pick too near legacy point. Also crosses a damaged early scan window.",
+      "BK14": "No comparable side street in later images."
+    }
+  },
+  "points_sha256": "83e7eb6d3ec5f5064b3485df09d66b72a2014ab750434012d37dd0f524ff8ea5"
+}

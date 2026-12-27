@@ -1,0 +1,592 @@
+{
+  "utc": "2026-12-27T04:44:03.241100+00:00",
+  "design": "764e6d57a6f0087decf8d68f95afb78e1004067ea0896aed51d03b725fa569c5",
+  "profiles": "69cb5848dc76fdf7318abf65b2e397a6a81df90d2fa9067de914ff0f7cf6ba67",
+  "train": {
+    "2010282": {
+      "ground": {
+        "n": 2383,
+        "percentiles": [
+          24.58,
+          24.97,
+          25.92,
+          26.03,
+          26.06
+        ]
+      },
+      "surface": {
+        "n": 1243,
+        "percentiles": [
+          4.12,
+          4.8,
+          5.48,
+          5.6,
+          5.67
+        ]
+      },
+      "interior": {
+        "n": 126,
+        "percentiles": [
+          0.13,
+          0.44,
+          0.61,
+          0.675,
+          0.71
+        ]
+      },
+      "high_n": 0,
+      "high_xy": null,
+      "narrow_n": 836
+    },
+    "bldg_bx_charlotte_1565_ranch_1985": {
+      "ground": {
+        "n": 1890,
+        "percentiles": [
+          24.78,
+          25.17,
+          25.87,
+          26.0,
+          26.09
+        ]
+      },
+      "surface": {
+        "n": 786,
+        "percentiles": [
+          0.33,
+          4.49,
+          7.95,
+          8.916,
+          9.13
+        ]
+      },
+      "interior": {
+        "n": 666,
+        "percentiles": [
+          -0.19,
+          0.07,
+          0.51,
+          0.64,
+          0.65
+        ]
+      },
+      "high_n": 0,
+      "high_xy": null,
+      "narrow_n": 473
+    },
+    "bldg_bx_charlotte_1565_tenement_1924": {
+      "ground": {
+        "n": 2656,
+        "percentiles": [
+          24.7,
+          25.1,
+          25.89,
+          26.03,
+          26.18
+        ]
+      },
+      "surface": {
+        "n": 1702,
+        "percentiles": [
+          0.24,
+          4.77,
+          8.05,
+          8.97,
+          9.2
+        ]
+      },
+      "interior": {
+        "n": 1401,
+        "percentiles": [
+          -0.22,
+          0.1,
+          0.61,
+          0.75,
+          0.81
+        ]
+      },
+      "high_n": 0,
+      "high_xy": null,
+      "narrow_n": 1288
+    },
+    "3347227": {
+      "ground": {
+        "n": 1841,
+        "percentiles": [
+          42.8,
+          42.98,
+          43.05,
+          43.11,
+          43.2
+        ]
+      },
+      "surface": {
+        "n": 1191,
+        "percentiles": [
+          20.76,
+          21.3,
+          25.43,
+          29.563,
+          31.46
+        ]
+      },
+      "interior": {
+        "n": 87,
+        "percentiles": [
+          -0.13,
+          -0.07,
+          0.044,
+          0.16,
+          0.16
+        ]
+      },
+      "high_n": 1153,
+      "high_xy": [
+        587059.73,
+        4502967.74
+      ],
+      "narrow_n": 664
+    },
+    "C1S": {
+      "ground": {
+        "n": 818,
+        "percentiles": [
+          43.91,
+          43.99,
+          44.123,
+          44.571,
+          44.84
+        ]
+      },
+      "surface": {
+        "n": 506,
+        "percentiles": [
+          0.34,
+          5.7,
+          13.56,
+          15.278,
+          15.59
+        ]
+      },
+      "interior": {
+        "n": 129,
+        "percentiles": [
+          0.04,
+          0.19,
+          0.37,
+          0.5,
+          0.51
+        ]
+      },
+      "high_n": 68,
+      "high_xy": [
+        587033.655,
+        4502877.91
+      ],
+      "narrow_n": 313
+    },
+    "C1": {
+      "ground": {
+        "n": 1567,
+        "percentiles": [
+          43.48,
+          43.78,
+          43.97,
+          44.02,
+          44.05
+        ]
+      },
+      "surface": {
+        "n": 175,
+        "percentiles": [
+          -0.15,
+          3.49,
+          13.536,
+          17.48,
+          17.53
+        ]
+      },
+      "interior": {
+        "n": 221,
+        "percentiles": [
+          -0.21,
+          -0.12,
+          0.02,
+          0.118,
+          0.21
+        ]
+      },
+      "high_n": 27,
+      "high_xy": [
+        587030.1,
+        4502890.6
+      ],
+      "narrow_n": 101
+    },
+    "C1N": {
+      "ground": {
+        "n": 1358,
+        "percentiles": [
+          43.29,
+          43.41,
+          43.57,
+          43.63,
+          43.65
+        ]
+      },
+      "surface": {
+        "n": 125,
+        "percentiles": [
+          -0.026,
+          0.02,
+          0.07,
+          0.098,
+          0.11
+        ]
+      },
+      "interior": {
+        "n": 243,
+        "percentiles": [
+          -0.07,
+          -0.03,
+          0.04,
+          0.08,
+          0.1
+        ]
+      },
+      "high_n": 0,
+      "high_xy": null,
+      "narrow_n": 73
+    },
+    "C2S": {
+      "ground": {
+        "n": 657,
+        "percentiles": [
+          44.37,
+          44.42,
+          44.654,
+          44.764,
+          44.84
+        ]
+      },
+      "surface": {
+        "n": 174,
+        "percentiles": [
+          0.126,
+          4.56,
+          7.31,
+          7.878,
+          8.14
+        ]
+      },
+      "interior": {
+        "n": 81,
+        "percentiles": [
+          0.01,
+          0.12,
+          0.37,
+          0.442,
+          0.45
+        ]
+      },
+      "high_n": 0,
+      "high_xy": null,
+      "narrow_n": 115
+    },
+    "C2": {
+      "ground": {
+        "n": 1367,
+        "percentiles": [
+          44.17,
+          44.35,
+          44.45,
+          44.53,
+          44.57
+        ]
+      },
+      "surface": {
+        "n": 195,
+        "percentiles": [
+          -0.03,
+          0.18,
+          12.912,
+          16.747,
+          16.92
+        ]
+      },
+      "interior": {
+        "n": 206,
+        "percentiles": [
+          -0.08,
+          -0.04,
+          0.005,
+          0.119,
+          0.14
+        ]
+      },
+      "high_n": 32,
+      "high_xy": [
+        587060.95,
+        4502886.535
+      ],
+      "narrow_n": 115
+    },
+    "C2N": {
+      "ground": {
+        "n": 1357,
+        "percentiles": [
+          43.85,
+          44.05,
+          44.24,
+          44.31,
+          44.34
+        ]
+      },
+      "surface": {
+        "n": 119,
+        "percentiles": [
+          -0.032,
+          0.04,
+          0.11,
+          0.146,
+          0.16
+        ]
+      },
+      "interior": {
+        "n": 248,
+        "percentiles": [
+          -0.08,
+          -0.005,
+          0.07,
+          0.11,
+          0.12
+        ]
+      },
+      "high_n": 0,
+      "high_xy": null,
+      "narrow_n": 66
+    },
+    "C3S": {
+      "ground": {
+        "n": 878,
+        "percentiles": [
+          44.43,
+          44.66,
+          45.1,
+          45.2,
+          45.22
+        ]
+      },
+      "surface": {
+        "n": 163,
+        "percentiles": [
+          -0.1,
+          0.17,
+          0.848,
+          8.278,
+          8.41
+        ]
+      },
+      "interior": {
+        "n": 218,
+        "percentiles": [
+          -0.17,
+          -0.05,
+          0.29,
+          0.378,
+          0.41
+        ]
+      },
+      "high_n": 0,
+      "high_xy": null,
+      "narrow_n": 83
+    },
+    "C3": {
+      "ground": {
+        "n": 1214,
+        "percentiles": [
+          44.273,
+          44.38,
+          44.49,
+          44.57,
+          44.61
+        ]
+      },
+      "surface": {
+        "n": 199,
+        "percentiles": [
+          -0.02,
+          0.11,
+          12.87,
+          16.681,
+          16.82
+        ]
+      },
+      "interior": {
+        "n": 190,
+        "percentiles": [
+          -0.06,
+          -0.02,
+          0.04,
+          0.083,
+          0.12
+        ]
+      },
+      "high_n": 33,
+      "high_xy": [
+        587085.42,
+        4502890.64
+      ],
+      "narrow_n": 124
+    },
+    "C3N": {
+      "ground": {
+        "n": 1237,
+        "percentiles": [
+          43.97,
+          44.16,
+          44.31,
+          44.35,
+          44.37
+        ]
+      },
+      "surface": {
+        "n": 124,
+        "percentiles": [
+          -0.017,
+          0.06,
+          0.12,
+          0.14,
+          0.15
+        ]
+      },
+      "interior": {
+        "n": 249,
+        "percentiles": [
+          -0.06,
+          0.02,
+          0.09,
+          0.13,
+          0.15
+        ]
+      },
+      "high_n": 0,
+      "high_xy": null,
+      "narrow_n": 73
+    },
+    "C4S": {
+      "ground": {
+        "n": 933,
+        "percentiles": [
+          44.132,
+          44.3,
+          44.97,
+          45.21,
+          45.33
+        ]
+      },
+      "surface": {
+        "n": 250,
+        "percentiles": [
+          0.079,
+          5.155,
+          5.901,
+          6.306,
+          6.95
+        ]
+      },
+      "interior": {
+        "n": 139,
+        "percentiles": [
+          -0.05,
+          0.04,
+          0.42,
+          0.502,
+          0.51
+        ]
+      },
+      "high_n": 0,
+      "high_xy": null,
+      "narrow_n": 149
+    },
+    "C4": {
+      "ground": {
+        "n": 1049,
+        "percentiles": [
+          43.71,
+          43.97,
+          44.16,
+          44.24,
+          44.3
+        ]
+      },
+      "surface": {
+        "n": 223,
+        "percentiles": [
+          -0.12,
+          0.1,
+          13.288,
+          17.005,
+          17.18
+        ]
+      },
+      "interior": {
+        "n": 160,
+        "percentiles": [
+          -0.19,
+          -0.09,
+          0.0,
+          0.044,
+          0.05
+        ]
+      },
+      "high_n": 32,
+      "high_xy": [
+        587113.18,
+        4502904.555
+      ],
+      "narrow_n": 129
+    },
+    "C4N": {
+      "ground": {
+        "n": 888,
+        "percentiles": [
+          43.66,
+          43.73,
+          43.86,
+          44.12,
+          44.18
+        ]
+      },
+      "surface": {
+        "n": 162,
+        "percentiles": [
+          -0.05,
+          0.0,
+          0.06,
+          0.17,
+          0.18
+        ]
+      },
+      "interior": {
+        "n": 194,
+        "percentiles": [
+          -0.107,
+          -0.05,
+          0.0,
+          0.1,
+          0.12
+        ]
+      },
+      "high_n": 0,
+      "high_xy": null,
+      "narrow_n": 93
+    }
+  },
+  "forecast": {
+    "2010282": "2013\u201314 class 1 first-return p90 within 1 m of 5.46 m, at least 30 samples. The ranch proxy interior ground fraction nGround/(nGround+nSurface) exceeds 2010282 by at least 0.15.",
+    "3347227": "Single 80 ft level inadequate. Median lower than 24.384 m, maximum above 27.8 m, n at least 30. Neither estimates a dimension of the work.",
+    "columns": "All four circles in 4920 contain at least two class 1 first returns at least 12 m above reference, median XY of those points within 2 m of 9306 high median and outer separation 80 to 88 m. Forecast each vertical maximum 14 to 19 m. No northern negative circle at least 12 m. One southern circle (C1) positive in 9306, all three other southern controls negative. Southern controls clipped by study boundary, exclude from pass or fail.",
+    "shadow": "Compute median of four height-scaled 1924 vectors using five per-survey maxima (one Arch and each column, duplicate Arch shared in survey). Also recompute using ground slope from median class 2 under R1D dark tips transferred by vector only from column high medians and Arch centroid, radii 2 m. Require all high groups for a directional comparison. A norm exceeding 1 m is a warning. No solar or historical validation from a smaller residual."
+  },
+  "limits": "No site-specific fitting to the earlier survey, no extra adjustment or point editing. Missing observations are inconclusive. First returns include trees and artifacts. Forecast covers only the two target windows, no prior controls reused as blind."
+}

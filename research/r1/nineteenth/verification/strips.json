@@ -1,0 +1,153 @@
+{
+ "source": "cc0c37673ad646f260e1260e975eba66bbd0022351dbd275dab0d433c6aba89d",
+ "approved": false,
+ "public": false,
+ "charts": {
+  "bkFront": {
+   "triangles": 126,
+   "min_mm": 43175,
+   "max_mm": 46390,
+   "survey": {
+    "sha256": "d9283b11b32952464c18d1cad1372e3dd130c2e9ec1e78b380390f988d2e358f",
+    "mismatch": [
+     {
+      "row": [
+       41,
+       2
+      ],
+      "face": 0,
+      "x": 956,
+      "y": 85
+     }
+    ]
+   },
+   "survey-study": {
+    "sha256": "d9283b11b32952464c18d1cad1372e3dd130c2e9ec1e78b380390f988d2e358f",
+    "mismatch": [
+     {
+      "row": [
+       41,
+       2
+      ],
+      "face": 0,
+      "x": 956,
+      "y": 85
+     }
+    ]
+   },
+   "different_pixels": 0
+  },
+  "bkWing": {
+   "triangles": 154,
+   "min_mm": 43855,
+   "max_mm": 45110,
+   "survey": {
+    "sha256": "31131414eaa77381a752bbb3f5277660fa254a9a91f312d6e13c9e9ea0b8c146",
+    "mismatch": []
+   },
+   "survey-study": {
+    "sha256": "31131414eaa77381a752bbb3f5277660fa254a9a91f312d6e13c9e9ea0b8c146",
+    "mismatch": []
+   },
+   "different_pixels": 0
+  },
+  "bxFront": {
+   "triangles": 162,
+   "min_mm": 28330,
+   "max_mm": 29040,
+   "survey": {
+    "sha256": "cd2741d91b8a2a89ff528e08d0dc8a263cae911d6d87dcb95abc9a0a39423069",
+    "mismatch": []
+   },
+   "survey-study": {
+    "sha256": "cd2741d91b8a2a89ff528e08d0dc8a263cae911d6d87dcb95abc9a0a39423069",
+    "mismatch": []
+   },
+   "different_pixels": 0
+  },
+  "bxCorner": {
+   "triangles": 84,
+   "min_mm": 26425,
+   "max_mm": 27140,
+   "survey": {
+    "sha256": "45269e8e1c4627457903d05374a3dc89ccaedea9c71953f8e1b4dfc956d068bf",
+    "mismatch": []
+   },
+   "survey-study": {
+    "sha256": "fb30fc44ad9d8f65bbdd46aefe3a1ecbfa6c2828c5fb88911ad09c9dcfb545cb",
+    "mismatch": []
+   },
+   "different_pixels": 3302
+  },
+  "bxWalk": {
+   "triangles": 54,
+   "min_mm": 28315,
+   "max_mm": 28585,
+   "survey": {
+    "sha256": "b0e580d377d6c13b880c053cc2eddd94b545175e56c5da4154723b92a5221d5d",
+    "mismatch": []
+   },
+   "survey-study": {
+    "sha256": "b0e580d377d6c13b880c053cc2eddd94b545175e56c5da4154723b92a5221d5d",
+    "mismatch": []
+   },
+   "different_pixels": 0
+  },
+  "bankfront": {
+   "triangles": 78,
+   "min_mm": 12830,
+   "max_mm": 13270,
+   "survey": {
+    "sha256": "aa298b6eeee592d25da06f52a166da7e434af89e73ab154922c7e072dbe93600",
+    "mismatch": []
+   },
+   "survey-study": {
+    "sha256": "aa298b6eeee592d25da06f52a166da7e434af89e73ab154922c7e072dbe93600",
+    "mismatch": []
+   },
+   "different_pixels": 0
+  },
+  "bankcorner": {
+   "triangles": 108,
+   "min_mm": 13030,
+   "max_mm": 13375,
+   "survey": {
+    "sha256": "de319f57cc57baf41b938de13196b717d944db5563b57fc858d7c4d90af7c830",
+    "mismatch": []
+   },
+   "survey-study": {
+    "sha256": "de319f57cc57baf41b938de13196b717d944db5563b57fc858d7c4d90af7c830",
+    "mismatch": []
+   },
+   "different_pixels": 0
+  },
+  "north31": {
+   "triangles": 44,
+   "min_mm": 12420,
+   "max_mm": 12630,
+   "survey": {
+    "sha256": "186c15a33be53e56f37b7d98f4cd83c757f363a16139d96246e64f9ffade2f68",
+    "mismatch": []
+   },
+   "survey-study": {
+    "sha256": "186c15a33be53e56f37b7d98f4cd83c757f363a16139d96246e64f9ffade2f68",
+    "mismatch": []
+   },
+   "different_pixels": 0
+  },
+  "south31": {
+   "triangles": 48,
+   "min_mm": 12265,
+   "max_mm": 12645,
+   "survey": {
+    "sha256": "50849dedc5f1e96b2d327b0a3d0652bddb1eaa512003502677dfafc2755ef87f",
+    "mismatch": []
+   },
+   "survey-study": {
+    "sha256": "50849dedc5f1e96b2d327b0a3d0652bddb1eaa512003502677dfafc2755ef87f",
+    "mismatch": []
+   },
+   "different_pixels": 0
+  }
+ }
+}

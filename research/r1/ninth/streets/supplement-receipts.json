@@ -1,0 +1,415 @@
+[
+  {
+    "id": "metadata-raised",
+    "url": "https://data.cityofnewyork.us/api/views/uh2s-ftgh.json",
+    "sha256": "4e69949cfed4ba80f621130a4c3d2c177962d630378545d5426665eeba0b952a",
+    "utc": "2026-12-27T04:17:29.133654+00:00",
+    "status": 200,
+    "size": 20366
+  },
+  {
+    "id": "charlotte_st-raised",
+    "url": "https://data.cityofnewyork.us/resource/uh2s-ftgh.json?%24select=%2A&%24where=intersects%28wkt_geometry%2C%27POLYGON%28%28-73.89446915+40.83508871%2C-73.89446915+40.83764610%2C-73.89110188+40.83764610%2C-73.89110188+40.83508871%2C-73.89446915+40.83508871%29%29%27%29&%24limit=1000",
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "utc": "2026-12-27T04:17:29.140035+00:00",
+    "status": 200,
+    "size": 3
+  },
+  {
+    "id": "charlotte_st-raised-count",
+    "url": "https://data.cityofnewyork.us/resource/uh2s-ftgh.json?%24select=count%28%2A%29+as+total&%24where=intersects%28wkt_geometry%2C%27POLYGON%28%28-73.89446915+40.83508871%2C-73.89446915+40.83764610%2C-73.89110188+40.83764610%2C-73.89110188+40.83508871%2C-73.89446915+40.83508871%29%29%27%29",
+    "sha256": "09351da7f4dd0c381948062a80998ac1d4771d30146c0e7b0fc9be358be4c39f",
+    "utc": "2026-12-27T04:17:29.145514+00:00",
+    "status": 200,
+    "size": 16
+  },
+  {
+    "id": "eastern_pkwy-raised",
+    "url": "https://data.cityofnewyork.us/resource/uh2s-ftgh.json?%24select=%2A&%24where=intersects%28wkt_geometry%2C%27POLYGON%28%28-73.96979033+40.67096814%2C-73.96979033+40.67352560%2C-73.96643133+40.67352560%2C-73.96643133+40.67096814%2C-73.96979033+40.67096814%29%29%27%29&%24limit=1000",
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "utc": "2026-12-27T04:17:29.818075+00:00",
+    "status": 200,
+    "size": 3
+  },
+  {
+    "id": "eastern_pkwy-raised-count",
+    "url": "https://data.cityofnewyork.us/resource/uh2s-ftgh.json?%24select=count%28%2A%29+as+total&%24where=intersects%28wkt_geometry%2C%27POLYGON%28%28-73.96979033+40.67096814%2C-73.96979033+40.67352560%2C-73.96643133+40.67352560%2C-73.96643133+40.67096814%2C-73.96979033+40.67096814%29%29%27%29",
+    "sha256": "09351da7f4dd0c381948062a80998ac1d4771d30146c0e7b0fc9be358be4c39f",
+    "utc": "2026-12-27T04:17:29.909818+00:00",
+    "status": 200,
+    "size": 16
+  },
+  {
+    "id": "union_square-raised",
+    "url": "https://data.cityofnewyork.us/resource/uh2s-ftgh.json?%24select=%2A&%24where=intersects%28wkt_geometry%2C%27POLYGON%28%28-73.99160070+40.73516842%2C-73.99160070+40.73772586%2C-73.98823847+40.73772586%2C-73.98823847+40.73516842%2C-73.99160070+40.73516842%29%29%27%29&%24limit=1000",
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "utc": "2026-12-27T04:17:29.953498+00:00",
+    "status": 200,
+    "size": 3
+  },
+  {
+    "id": "union_square-raised-count",
+    "url": "https://data.cityofnewyork.us/resource/uh2s-ftgh.json?%24select=count%28%2A%29+as+total&%24where=intersects%28wkt_geometry%2C%27POLYGON%28%28-73.99160070+40.73516842%2C-73.99160070+40.73772586%2C-73.98823847+40.73772586%2C-73.98823847+40.73516842%2C-73.99160070+40.73516842%29%29%27%29",
+    "sha256": "09351da7f4dd0c381948062a80998ac1d4771d30146c0e7b0fc9be358be4c39f",
+    "utc": "2026-12-27T04:17:30.551262+00:00",
+    "status": 200,
+    "size": 16
+  },
+  {
+    "id": "astoria_33_31-raised",
+    "url": "https://data.cityofnewyork.us/resource/uh2s-ftgh.json?%24select=%2A&%24where=intersects%28wkt_geometry%2C%27POLYGON%28%28-73.92356324+40.76230392%2C-73.92356324+40.76486134%2C-73.92019964+40.76486134%2C-73.92019964+40.76230392%2C-73.92356324+40.76230392%29%29%27%29&%24limit=1000",
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "utc": "2026-12-27T04:17:30.739681+00:00",
+    "status": 200,
+    "size": 3
+  },
+  {
+    "id": "astoria_33_31-raised-count",
+    "url": "https://data.cityofnewyork.us/resource/uh2s-ftgh.json?%24select=count%28%2A%29+as+total&%24where=intersects%28wkt_geometry%2C%27POLYGON%28%28-73.92356324+40.76230392%2C-73.92356324+40.76486134%2C-73.92019964+40.76486134%2C-73.92019964+40.76230392%2C-73.92356324+40.76230392%29%29%27%29",
+    "sha256": "09351da7f4dd0c381948062a80998ac1d4771d30146c0e7b0fc9be358be4c39f",
+    "utc": "2026-12-27T04:17:30.738360+00:00",
+    "status": 200,
+    "size": 16
+  },
+  {
+    "id": "metadata-enhanced",
+    "url": "https://data.cityofnewyork.us/api/views/6ax4-q5k4.json",
+    "sha256": "2027937775638ddcea578270c6873bf3cbcb856c3511b8d0855c841385b97ef5",
+    "utc": "2026-12-27T04:17:31.225781+00:00",
+    "status": 200,
+    "size": 17046
+  },
+  {
+    "id": "charlotte_st-enhanced",
+    "url": "https://data.cityofnewyork.us/resource/6ax4-q5k4.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.89446915+40.83508871%2C-73.89446915+40.83764610%2C-73.89110188+40.83764610%2C-73.89110188+40.83508871%2C-73.89446915+40.83508871%29%29%27%29&%24limit=1000",
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "utc": "2026-12-27T04:17:31.245121+00:00",
+    "status": 200,
+    "size": 3
+  },
+  {
+    "id": "charlotte_st-enhanced-count",
+    "url": "https://data.cityofnewyork.us/resource/6ax4-q5k4.json?%24select=count%28%2A%29+as+total&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.89446915+40.83508871%2C-73.89446915+40.83764610%2C-73.89110188+40.83764610%2C-73.89110188+40.83508871%2C-73.89446915+40.83508871%29%29%27%29",
+    "sha256": "09351da7f4dd0c381948062a80998ac1d4771d30146c0e7b0fc9be358be4c39f",
+    "utc": "2026-12-27T04:17:31.333954+00:00",
+    "status": 200,
+    "size": 16
+  },
+  {
+    "id": "eastern_pkwy-enhanced",
+    "url": "https://data.cityofnewyork.us/resource/6ax4-q5k4.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.96979033+40.67096814%2C-73.96979033+40.67352560%2C-73.96643133+40.67352560%2C-73.96643133+40.67096814%2C-73.96979033+40.67096814%29%29%27%29&%24limit=1000",
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "utc": "2026-12-27T04:17:31.574557+00:00",
+    "status": 200,
+    "size": 3
+  },
+  {
+    "id": "eastern_pkwy-enhanced-count",
+    "url": "https://data.cityofnewyork.us/resource/6ax4-q5k4.json?%24select=count%28%2A%29+as+total&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.96979033+40.67096814%2C-73.96979033+40.67352560%2C-73.96643133+40.67352560%2C-73.96643133+40.67096814%2C-73.96979033+40.67096814%29%29%27%29",
+    "sha256": "09351da7f4dd0c381948062a80998ac1d4771d30146c0e7b0fc9be358be4c39f",
+    "utc": "2026-12-27T04:17:31.649707+00:00",
+    "status": 200,
+    "size": 16
+  },
+  {
+    "id": "union_square-enhanced",
+    "url": "https://data.cityofnewyork.us/resource/6ax4-q5k4.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.99160070+40.73516842%2C-73.99160070+40.73772586%2C-73.98823847+40.73772586%2C-73.98823847+40.73516842%2C-73.99160070+40.73516842%29%29%27%29&%24limit=1000",
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "utc": "2026-12-27T04:17:31.711733+00:00",
+    "status": 200,
+    "size": 3
+  },
+  {
+    "id": "union_square-enhanced-count",
+    "url": "https://data.cityofnewyork.us/resource/6ax4-q5k4.json?%24select=count%28%2A%29+as+total&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.99160070+40.73516842%2C-73.99160070+40.73772586%2C-73.98823847+40.73772586%2C-73.98823847+40.73516842%2C-73.99160070+40.73516842%29%29%27%29",
+    "sha256": "09351da7f4dd0c381948062a80998ac1d4771d30146c0e7b0fc9be358be4c39f",
+    "utc": "2026-12-27T04:17:32.124523+00:00",
+    "status": 200,
+    "size": 16
+  },
+  {
+    "id": "astoria_33_31-enhanced",
+    "url": "https://data.cityofnewyork.us/resource/6ax4-q5k4.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.92356324+40.76230392%2C-73.92356324+40.76486134%2C-73.92019964+40.76486134%2C-73.92019964+40.76230392%2C-73.92356324+40.76230392%29%29%27%29&%24limit=1000",
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "utc": "2026-12-27T04:17:32.136715+00:00",
+    "status": 200,
+    "size": 3
+  },
+  {
+    "id": "astoria_33_31-enhanced-count",
+    "url": "https://data.cityofnewyork.us/resource/6ax4-q5k4.json?%24select=count%28%2A%29+as+total&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.92356324+40.76230392%2C-73.92356324+40.76486134%2C-73.92019964+40.76486134%2C-73.92019964+40.76230392%2C-73.92356324+40.76230392%29%29%27%29",
+    "sha256": "09351da7f4dd0c381948062a80998ac1d4771d30146c0e7b0fc9be358be4c39f",
+    "utc": "2026-12-27T04:17:32.164807+00:00",
+    "status": 200,
+    "size": 16
+  },
+  {
+    "id": "metadata-leading",
+    "url": "https://data.cityofnewyork.us/api/views/xc4v-ntf4.json",
+    "sha256": "3b6cc99357910e730bb5e3cbb5ab72696ce217e4e38978ed1cf9b542f79c7f49",
+    "utc": "2026-12-27T04:17:32.375665+00:00",
+    "status": 200,
+    "size": 20596
+  },
+  {
+    "id": "charlotte_st-leading",
+    "url": "https://data.cityofnewyork.us/resource/xc4v-ntf4.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.89446915+40.83508871%2C-73.89446915+40.83764610%2C-73.89110188+40.83764610%2C-73.89110188+40.83508871%2C-73.89446915+40.83508871%29%29%27%29&%24limit=1000",
+    "sha256": "3f555300b8be5f89a1240400511a0e13de48b3e9716838109b54fc73141343c3",
+    "utc": "2026-12-27T04:17:32.608476+00:00",
+    "status": 200,
+    "size": 554
+  },
+  {
+    "id": "charlotte_st-leading-count",
+    "url": "https://data.cityofnewyork.us/resource/xc4v-ntf4.json?%24select=count%28%2A%29+as+total&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.89446915+40.83508871%2C-73.89446915+40.83764610%2C-73.89110188+40.83764610%2C-73.89110188+40.83508871%2C-73.89446915+40.83508871%29%29%27%29",
+    "sha256": "d6cf5b915d2f5d2a66f664f0a74eafc510b837e1f2dc17034da8db4156c1199a",
+    "utc": "2026-12-27T04:17:32.738063+00:00",
+    "status": 200,
+    "size": 16
+  },
+  {
+    "id": "eastern_pkwy-leading",
+    "url": "https://data.cityofnewyork.us/resource/xc4v-ntf4.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.96979033+40.67096814%2C-73.96979033+40.67352560%2C-73.96643133+40.67352560%2C-73.96643133+40.67096814%2C-73.96979033+40.67096814%29%29%27%29&%24limit=1000",
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "utc": "2026-12-27T04:17:32.832672+00:00",
+    "status": 200,
+    "size": 3
+  },
+  {
+    "id": "eastern_pkwy-leading-count",
+    "url": "https://data.cityofnewyork.us/resource/xc4v-ntf4.json?%24select=count%28%2A%29+as+total&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.96979033+40.67096814%2C-73.96979033+40.67352560%2C-73.96643133+40.67352560%2C-73.96643133+40.67096814%2C-73.96979033+40.67096814%29%29%27%29",
+    "sha256": "09351da7f4dd0c381948062a80998ac1d4771d30146c0e7b0fc9be358be4c39f",
+    "utc": "2026-12-27T04:17:33.075665+00:00",
+    "status": 200,
+    "size": 16
+  },
+  {
+    "id": "union_square-leading",
+    "url": "https://data.cityofnewyork.us/resource/xc4v-ntf4.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.99160070+40.73516842%2C-73.99160070+40.73772586%2C-73.98823847+40.73772586%2C-73.98823847+40.73516842%2C-73.99160070+40.73516842%29%29%27%29&%24limit=1000",
+    "sha256": "1e6e3b926ffb92789eb523f2cc35b75d1d5b161194e97440c108dd53bce0a52f",
+    "utc": "2026-12-27T04:17:33.138132+00:00",
+    "status": 200,
+    "size": 283
+  },
+  {
+    "id": "union_square-leading-count",
+    "url": "https://data.cityofnewyork.us/resource/xc4v-ntf4.json?%24select=count%28%2A%29+as+total&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.99160070+40.73516842%2C-73.99160070+40.73772586%2C-73.98823847+40.73772586%2C-73.98823847+40.73516842%2C-73.99160070+40.73516842%29%29%27%29",
+    "sha256": "cc9cddc7209db2656a7e300a6da6b7ec1c893516880fb07d2957dd084555089a",
+    "utc": "2026-12-27T04:17:33.482860+00:00",
+    "status": 200,
+    "size": 16
+  },
+  {
+    "id": "astoria_33_31-leading",
+    "url": "https://data.cityofnewyork.us/resource/xc4v-ntf4.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.92356324+40.76230392%2C-73.92356324+40.76486134%2C-73.92019964+40.76486134%2C-73.92019964+40.76230392%2C-73.92356324+40.76230392%29%29%27%29&%24limit=1000",
+    "sha256": "c2029b67c7de1b71ecd87607142e9193fd420d14ae56672accfd876fb2213c35",
+    "utc": "2026-12-27T04:17:33.568061+00:00",
+    "status": 200,
+    "size": 268
+  },
+  {
+    "id": "astoria_33_31-leading-count",
+    "url": "https://data.cityofnewyork.us/resource/xc4v-ntf4.json?%24select=count%28%2A%29+as+total&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.92356324+40.76230392%2C-73.92356324+40.76486134%2C-73.92019964+40.76486134%2C-73.92019964+40.76230392%2C-73.92356324+40.76230392%29%29%27%29",
+    "sha256": "cc9cddc7209db2656a7e300a6da6b7ec1c893516880fb07d2957dd084555089a",
+    "utc": "2026-12-27T04:17:33.670939+00:00",
+    "status": 200,
+    "size": 16
+  },
+  {
+    "id": "metadata-accessible",
+    "url": "https://data.cityofnewyork.us/api/views/de3m-c5p4.json",
+    "sha256": "e6af3a59af74f87d0f06e86efdcdd449acfa21453943674ac071a763ffe19a71",
+    "utc": "2026-12-27T04:17:33.706370+00:00",
+    "status": 200,
+    "size": 33925
+  },
+  {
+    "id": "charlotte_st-accessible",
+    "url": "https://data.cityofnewyork.us/resource/de3m-c5p4.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.89446915+40.83508871%2C-73.89446915+40.83764610%2C-73.89110188+40.83764610%2C-73.89110188+40.83508871%2C-73.89446915+40.83508871%29%29%27%29&%24limit=1000",
+    "sha256": "af3061afa102ae2431d68ace1c36857c27b5f5ffaebec27d88b037423c3d6b1d",
+    "utc": "2026-12-27T04:17:33.827337+00:00",
+    "status": 200,
+    "size": 434
+  },
+  {
+    "id": "charlotte_st-accessible-count",
+    "url": "https://data.cityofnewyork.us/resource/de3m-c5p4.json?%24select=count%28%2A%29+as+total&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.89446915+40.83508871%2C-73.89446915+40.83764610%2C-73.89110188+40.83764610%2C-73.89110188+40.83508871%2C-73.89446915+40.83508871%29%29%27%29",
+    "sha256": "cc9cddc7209db2656a7e300a6da6b7ec1c893516880fb07d2957dd084555089a",
+    "utc": "2026-12-27T04:17:33.858739+00:00",
+    "status": 200,
+    "size": 16
+  },
+  {
+    "id": "eastern_pkwy-accessible",
+    "url": "https://data.cityofnewyork.us/resource/de3m-c5p4.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.96979033+40.67096814%2C-73.96979033+40.67352560%2C-73.96643133+40.67352560%2C-73.96643133+40.67096814%2C-73.96979033+40.67096814%29%29%27%29&%24limit=1000",
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "utc": "2026-12-27T04:17:33.916070+00:00",
+    "status": 200,
+    "size": 3
+  },
+  {
+    "id": "eastern_pkwy-accessible-count",
+    "url": "https://data.cityofnewyork.us/resource/de3m-c5p4.json?%24select=count%28%2A%29+as+total&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.96979033+40.67096814%2C-73.96979033+40.67352560%2C-73.96643133+40.67352560%2C-73.96643133+40.67096814%2C-73.96979033+40.67096814%29%29%27%29",
+    "sha256": "09351da7f4dd0c381948062a80998ac1d4771d30146c0e7b0fc9be358be4c39f",
+    "utc": "2026-12-27T04:17:34.086506+00:00",
+    "status": 200,
+    "size": 16
+  },
+  {
+    "id": "union_square-accessible",
+    "url": "https://data.cityofnewyork.us/resource/de3m-c5p4.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.99160070+40.73516842%2C-73.99160070+40.73772586%2C-73.98823847+40.73772586%2C-73.98823847+40.73516842%2C-73.99160070+40.73516842%29%29%27%29&%24limit=1000",
+    "sha256": "dd596eaaca58b74f050e06215efb63ce1a9964b68dceffafc6720b477b338a61",
+    "utc": "2026-12-27T04:17:34.189857+00:00",
+    "status": 200,
+    "size": 465
+  },
+  {
+    "id": "union_square-accessible-count",
+    "url": "https://data.cityofnewyork.us/resource/de3m-c5p4.json?%24select=count%28%2A%29+as+total&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.99160070+40.73516842%2C-73.99160070+40.73772586%2C-73.98823847+40.73772586%2C-73.98823847+40.73516842%2C-73.99160070+40.73516842%29%29%27%29",
+    "sha256": "cc9cddc7209db2656a7e300a6da6b7ec1c893516880fb07d2957dd084555089a",
+    "utc": "2026-12-27T04:17:34.204534+00:00",
+    "status": 200,
+    "size": 16
+  },
+  {
+    "id": "astoria_33_31-accessible",
+    "url": "https://data.cityofnewyork.us/resource/de3m-c5p4.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.92356324+40.76230392%2C-73.92356324+40.76486134%2C-73.92019964+40.76486134%2C-73.92019964+40.76230392%2C-73.92356324+40.76230392%29%29%27%29&%24limit=1000",
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "utc": "2026-12-27T04:17:34.325111+00:00",
+    "status": 200,
+    "size": 3
+  },
+  {
+    "id": "astoria_33_31-accessible-count",
+    "url": "https://data.cityofnewyork.us/resource/de3m-c5p4.json?%24select=count%28%2A%29+as+total&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.92356324+40.76230392%2C-73.92356324+40.76486134%2C-73.92019964+40.76486134%2C-73.92019964+40.76230392%2C-73.92356324+40.76230392%29%29%27%29",
+    "sha256": "09351da7f4dd0c381948062a80998ac1d4771d30146c0e7b0fc9be358be4c39f",
+    "utc": "2026-12-27T04:17:34.390382+00:00",
+    "status": 200,
+    "size": 16
+  },
+  {
+    "id": "metadata-plaza",
+    "url": "https://data.cityofnewyork.us/api/views/ue2e-9jm2.json",
+    "sha256": "b3b82bbd8419ce5bd7c64508378b438e5941319a8770bfffd7fe62fdaf83a71c",
+    "utc": "2026-12-27T04:19:13.964449+00:00",
+    "status": 200,
+    "size": 11943
+  },
+  {
+    "id": "charlotte_st-plaza",
+    "url": "https://data.cityofnewyork.us/resource/ue2e-9jm2.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.89446915+40.83508871%2C-73.89446915+40.83764610%2C-73.89110188+40.83764610%2C-73.89110188+40.83508871%2C-73.89446915+40.83508871%29%29%27%29&%24limit=1000",
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "utc": "2026-12-27T04:19:13.966136+00:00",
+    "status": 200,
+    "size": 3
+  },
+  {
+    "id": "charlotte_st-plaza-count",
+    "url": "https://data.cityofnewyork.us/resource/ue2e-9jm2.json?%24select=count%28%2A%29+as+total&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.89446915+40.83508871%2C-73.89446915+40.83764610%2C-73.89110188+40.83764610%2C-73.89110188+40.83508871%2C-73.89446915+40.83508871%29%29%27%29",
+    "sha256": "09351da7f4dd0c381948062a80998ac1d4771d30146c0e7b0fc9be358be4c39f",
+    "utc": "2026-12-27T04:19:13.966383+00:00",
+    "status": 200,
+    "size": 16
+  },
+  {
+    "id": "eastern_pkwy-plaza",
+    "url": "https://data.cityofnewyork.us/resource/ue2e-9jm2.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.96979033+40.67096814%2C-73.96979033+40.67352560%2C-73.96643133+40.67352560%2C-73.96643133+40.67096814%2C-73.96979033+40.67096814%29%29%27%29&%24limit=1000",
+    "sha256": "969d7ac19219f25f44276bca221ed6ea42e8676bb9b9ae18b44ba3967b5bda0d",
+    "utc": "2026-12-27T04:19:14.358083+00:00",
+    "status": 200,
+    "size": 11460
+  },
+  {
+    "id": "eastern_pkwy-plaza-count",
+    "url": "https://data.cityofnewyork.us/resource/ue2e-9jm2.json?%24select=count%28%2A%29+as+total&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.96979033+40.67096814%2C-73.96979033+40.67352560%2C-73.96643133+40.67352560%2C-73.96643133+40.67096814%2C-73.96979033+40.67096814%29%29%27%29",
+    "sha256": "d6cf5b915d2f5d2a66f664f0a74eafc510b837e1f2dc17034da8db4156c1199a",
+    "utc": "2026-12-27T04:19:14.478256+00:00",
+    "status": 200,
+    "size": 16
+  },
+  {
+    "id": "union_square-plaza",
+    "url": "https://data.cityofnewyork.us/resource/ue2e-9jm2.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.99160070+40.73516842%2C-73.99160070+40.73772586%2C-73.98823847+40.73772586%2C-73.98823847+40.73516842%2C-73.99160070+40.73516842%29%29%27%29&%24limit=1000",
+    "sha256": "4e0cabb7ddf3a56ba576541ec18690abf58b0dc48acd5b863305a0edf278c223",
+    "utc": "2026-12-27T04:19:14.498507+00:00",
+    "status": 200,
+    "size": 1495
+  },
+  {
+    "id": "union_square-plaza-count",
+    "url": "https://data.cityofnewyork.us/resource/ue2e-9jm2.json?%24select=count%28%2A%29+as+total&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.99160070+40.73516842%2C-73.99160070+40.73772586%2C-73.98823847+40.73772586%2C-73.98823847+40.73516842%2C-73.99160070+40.73516842%29%29%27%29",
+    "sha256": "cc9cddc7209db2656a7e300a6da6b7ec1c893516880fb07d2957dd084555089a",
+    "utc": "2026-12-27T04:19:14.793584+00:00",
+    "status": 200,
+    "size": 16
+  },
+  {
+    "id": "astoria_33_31-plaza",
+    "url": "https://data.cityofnewyork.us/resource/ue2e-9jm2.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.92356324+40.76230392%2C-73.92356324+40.76486134%2C-73.92019964+40.76486134%2C-73.92019964+40.76230392%2C-73.92356324+40.76230392%29%29%27%29&%24limit=1000",
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "utc": "2026-12-27T04:19:14.979538+00:00",
+    "status": 200,
+    "size": 3
+  },
+  {
+    "id": "astoria_33_31-plaza-count",
+    "url": "https://data.cityofnewyork.us/resource/ue2e-9jm2.json?%24select=count%28%2A%29+as+total&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.92356324+40.76230392%2C-73.92356324+40.76486134%2C-73.92019964+40.76486134%2C-73.92019964+40.76230392%2C-73.92356324+40.76230392%29%29%27%29",
+    "sha256": "09351da7f4dd0c381948062a80998ac1d4771d30146c0e7b0fc9be358be4c39f",
+    "utc": "2026-12-27T04:19:15.077955+00:00",
+    "status": 200,
+    "size": 16
+  },
+  {
+    "id": "curb.xlsx",
+    "url": "https://data.cityofnewyork.us/api/views/5xvt-8cbk/files/aa470d66-53ad-405e-81ca-990e396b1841?download=true&filename=Curbs_Data_Dictionary.xlsx",
+    "sha256": "551ea65621f5c30509c3f66b4198f6fd30daf70aae3fd2157870ad6e13c53e58",
+    "utc": "2026-12-27T04:19:42.637384+00:00",
+    "status": 200,
+    "redirect_host": "sa-core-blob-storage-us-east-1-fedramp-prod.s3-fips.us-east-1.amazonaws.com",
+    "size": 95325
+  },
+  {
+    "id": "sidewalk.xlsx",
+    "url": "https://data.cityofnewyork.us/api/views/52n9-sdep/files/d6c9a71c-f5b2-4b73-948a-891fde0467e7?download=true&filename=Sidewalk_Data%20Dictionary.xlsx",
+    "sha256": "740313dba269ffd6ee0f249b88c0b734768c10063e5fc1320ea3fcc785d53e80",
+    "utc": "2026-12-27T04:19:42.647720+00:00",
+    "status": 200,
+    "redirect_host": "sa-core-blob-storage-us-east-1-fedramp-prod.s3-fips.us-east-1.amazonaws.com",
+    "size": 101135
+  },
+  {
+    "id": "roadbed.xlsx",
+    "url": "https://data.cityofnewyork.us/api/views/i36f-5ih7/files/d32655df-f9e7-4ecc-aa12-e471014cca97?download=true&filename=Roadbed_Data%20Dictionary.xlsx",
+    "sha256": "e1886dc3b66ab86a7a3cb5c4ad63cbb176927be1d3f40d60aacbc2d031d749f5",
+    "utc": "2026-12-27T04:19:42.609386+00:00",
+    "status": 200,
+    "redirect_host": "sa-core-blob-storage-us-east-1-fedramp-prod.s3-fips.us-east-1.amazonaws.com",
+    "size": 101088
+  },
+  {
+    "id": "elevation.xlsx",
+    "url": "https://data.cityofnewyork.us/api/views/9uxf-ng6q/files/73e9030d-dd3d-47f5-968d-6ff08554ffea?download=true&filename=Elevation_Points_Data_Dictionary.xlsx",
+    "sha256": "771738458c967b381c79ea5698e6283775359c8d22ac9eb0102c7624ba93776a",
+    "utc": "2026-12-27T04:19:43.490453+00:00",
+    "status": 200,
+    "redirect_host": "sa-core-blob-storage-us-east-1-fedramp-prod.s3-fips.us-east-1.amazonaws.com",
+    "size": 95369
+  },
+  {
+    "id": "ramp.xlsx",
+    "url": "https://data.cityofnewyork.us/api/views/ufzp-rrqu/files/7ea4e786-66d8-4797-98af-df606a14a039?download=true&filename=Data_Dictionary_Pedestrian_Ramp_Locations_2021.xlsx",
+    "sha256": "7275c33251737c55b72389849ce7d357675dbc15e522f84a7ddaf6bfd00a60da",
+    "utc": "2026-12-27T04:19:43.647014+00:00",
+    "status": 200,
+    "redirect_host": "sa-core-blob-storage-us-east-1-fedramp-prod.s3-fips.us-east-1.amazonaws.com",
+    "size": 70272
+  },
+  {
+    "id": "plan-catalog",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=NYC+Planimetric+Database&limit=100",
+    "sha256": "b032247b1b52b6cfcc7cf17b13e6fe2837f26d2273e85d307ba680cf7f82e67f",
+    "utc": "2026-12-27T04:17:35.447813+00:00",
+    "status": 200,
+    "size": 169460
+  }
+]

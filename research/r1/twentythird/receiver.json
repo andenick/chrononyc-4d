@@ -1,0 +1,10 @@
+{
+  "base":"f5e7c598dece2525f4c5ac6d4deae303f031404b",
+  "question":"Can the historical ground image act as evidence for a viewer shadow? Does receiveShadow alone create a moving shadow?",
+  "hypothesis":"Current terrain is unchanged when a caster is added. Do not double shade the aerial. Test a separate opt-in neutral receiver without photographic, relief, street or weather texture.",
+  "fixture":"160 m square looking north-up at the Arch. Original pilot terrain and 1024 shadow map. Hold lighting fixed within each pair. Compare no caster to a 10 x 10 x 20 m box or the actual Arch GLB with color and depth writes disabled. Compare primary 1924 aerial against receiver at solar 09,12,15 on leap day-of-year 80, local solar noon on 32 and 167, and midnight on 80.",
+  "expected":"Zero ground change on the photo and below the horizon. A neutral receiver should respond to changing solar hour, show no change with base year/texture selection or color sliders, clear on a pilot change and restore the exact original when off. Positive and negative cases must be non-vacuous.",
+  "threshold":"Compare shadow masks against CPU projections for every triangle on a y=-0.18 m plane using the rendered solar vector. 0.25 m per sample. Require at least 94% recall beyond 1.5 m inside the silhouette, no changes more than 1.5 m outside, and nonempty core on each daylight case. Record all differences. A 20 m east shift must fail.",
+  "scope":"Diagnostic only. No exposure, grading, historical claim or camera acceptance. Preserve baseline images, draw limits and all holds.",
+  "accepted":false,"public":false
+}

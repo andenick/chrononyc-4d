@@ -1,0 +1,11 @@
+{
+ "work":"R1M · private municipal roof and frontage challenge",
+ "limits":"No correction or historical acceptance. Shared edges only in source footprints. No legal party-wall claim. No doorway from an address point.",
+ "positive":["1078701","1078690","4008898","4009053","4008438","4430932"],
+ "negative":["4430931","4008581","1016084"],
+ "studies":"Keep 1008440017 roof states separate even when named alike. Test whether 19 East 16 could be the same building as the bank using archival maps, address points, earlier LP-1537 and filing data. Retain aliases with conflicts. Distinguish shared lot 4006160072 from adjacency. Look for dated Astoria development and lot change. Require independent angles before claiming door locations.",
+ "eligibility":"Use R1L viewer rule, lot year strictly earlier than view, inspect same year and adjacent years. Treat transitions as filters only.",
+ "controls":"Measure exact contact at rounded scene precision, not proximity snapping. Read current heights within polygons and pairs of long street-facing edges, with centers inferred geometrically from the protected lot and surveyed shapes. No measured camera claimed.",
+ "elevation":"Archive R1H and R1L already cover these areas partially. Use NOAA 9306 for assessment, 4920 for cross-check, never blind where previously inspected. Analyze first returns, non-withheld classes 1 and 6, 1.5 m inset vs full footprint. Local ground median class 2 within 8 m of footprint outside. At shared edges >=4 m compare signed median on strips 1.5 to 3 m inward on each side excluding ends by 1.5 m. Span central 60% of each street face at 1.5 to 4 m depth for return profile. Report insufficient where <10 samples. No historical heights or structural detail inferred.",
+ "public":false,"accepted":false
+}

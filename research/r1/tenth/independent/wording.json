@@ -1,0 +1,126 @@
+{
+  "app": "7f977573accf803195dff4b96f34ac3d79db64bd73718c939ec67ada85a6af7c",
+  "browser": "156.0.8078.79",
+  "viewport": [
+    1440,
+    900
+  ],
+  "errors": [],
+  "areas": {
+    "charlotte_st": {
+      "scene": "637611007bc12ad871c0cf96d678dacdbc2d4db101a9ffb67fad68a17a103f15",
+      "damaged": {
+        "1924": {
+          "count": 6,
+          "subject_clear": true
+        }
+      },
+      "trials": [
+        {
+          "date": "1985-12-31",
+          "id": "bldg_bx_b2966_2010282",
+          "included": false,
+          "caption": "1565 CHARLOTTE STREET \u00b7 2010282 \u00b7 No supported start by this date",
+          "count": "63 models in scene"
+        },
+        {
+          "date": "1986-01-01",
+          "id": "bldg_bx_b2966_2010282",
+          "included": true,
+          "caption": "1565 CHARLOTTE STREET \u00b7 2010282 \u00b7 In model",
+          "count": "105 models in scene"
+        }
+      ],
+      "frame": {
+        "file": "charlotte_st-count.jpg",
+        "sha256": "72a2c5f5671fea7ac32f8a93c404545168d06c707cd5bce4ee8546783fa309c7"
+      }
+    },
+    "eastern_pkwy": {
+      "scene": "fd48490549c0a20bda26365b85a1db78fe6cbf4305ddcb1cef02fc27c4a22bfd",
+      "damaged": {
+        "1924": {
+          "count": 1,
+          "subject_clear": true
+        }
+      },
+      "trials": [
+        {
+          "date": "1892-10-20",
+          "id": "bldg_bk_gap_arch_1892",
+          "included": false,
+          "caption": "Soldiers' and Sailors' Memorial Arch \u00b7 3347227 \u00b7 Phase withheld",
+          "count": "0 models in scene"
+        },
+        {
+          "date": "1892-10-21",
+          "id": "bldg_bk_gap_arch_1892",
+          "included": true,
+          "caption": "Soldiers' and Sailors' Memorial Arch \u00b7 3347227 \u00b7 1892 study",
+          "count": "1 model in scene"
+        }
+      ],
+      "frame": {
+        "file": "eastern_pkwy-count.jpg",
+        "sha256": "7ebd6d32938400dc012fa19cd7807739870a2422ea610c1db03dd80db804e3d3"
+      }
+    },
+    "union_square": {
+      "scene": "f46711d712ba863c8c211b3e7c23aa1b50b316277d453122abc5a7e8a537904d",
+      "damaged": {
+        "1924": {
+          "count": 54,
+          "subject_clear": true
+        },
+        "1951": {
+          "count": 21,
+          "subject_clear": true
+        }
+      },
+      "trials": [
+        {
+          "date": "2026-12-25",
+          "id": "6rrm-vxj9-1676-0",
+          "included": false,
+          "caption": "Washington \u00b7 1676 \u00b7 Modern inventory only",
+          "count": "280 models in scene"
+        },
+        {
+          "date": "2026-12-26",
+          "id": "6rrm-vxj9-1676-0",
+          "included": true,
+          "caption": "Washington \u00b7 1676 \u00b7 Plinth study",
+          "count": "289 models in scene"
+        }
+      ],
+      "frame": {
+        "file": "union_square-count.jpg",
+        "sha256": "aa2ebdbe0b994abc1e1417de01d2aa6f559d500034c8668bf878be017f5acf86"
+      }
+    },
+    "astoria_33_31": {
+      "scene": "2c16f265ceecbefac1b3850b22f445d1676a620f559c9ec4f4dc31b5b7e91b71",
+      "damaged": {},
+      "trials": [
+        {
+          "date": "1924-12-31",
+          "id": "5zhs-2jue-212751-0",
+          "included": false,
+          "caption": "33-02 31 AVENUE \u00b7 4008898 \u00b7 Construction year uncertain",
+          "count": "270 models in scene"
+        },
+        {
+          "date": "1925-01-01",
+          "id": "5zhs-2jue-212751-0",
+          "included": true,
+          "caption": "33-02 31 AVENUE \u00b7 4008898 \u00b7 In model",
+          "count": "339 models in scene"
+        }
+      ],
+      "frame": {
+        "file": "astoria_33_31-count.jpg",
+        "sha256": "cd3994937b77a3a9e9b7f55304a8d3b0ecf7bcdbc56e2f0687f232b59a9bd97b"
+      }
+    }
+  }
+}

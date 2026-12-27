@@ -1,0 +1,110 @@
+{
+  "axes_sha": "49d391da5872c79e2b01ec54b0efd348373c480b9123ab7d94930219fdf7f082",
+  "picks_sha": "1bde713463ca9fdd344152f8a790004b2631a237b4f3c6cec64ab92aeeb658fd",
+  "proposal": {
+    "diameters": [
+      473.0,
+      318.0
+    ],
+    "shape": 1.487,
+    "water_center_over_length": 1.101,
+    "water_area_over_squared_length": 0.168
+  },
+  "progress": {
+    "diameters": [
+      478.0,
+      318.0
+    ],
+    "shape": 1.503,
+    "water_center_over_length": 1.001,
+    "water_area_over_squared_length": 0.1
+  },
+  "charlotte_st": {
+    "scene_sha": "b58bc53d1ff5f33e3828b396b47b085d756f335bb608b1b075fefefcf5ec0945",
+    "1924": "ef0ddfc2a01ac6f10e5b6039de0d4e408f1e5b0808ef9af6eb1a191c05b2e4cd",
+    "2024": "8fed77324e98cc7ce82d23b9995be3bbf4f680eade73317e57ec5fcdda4d4c54",
+    "charlotte_between_axes_m": 103.924,
+    "charlotte_dcp_to_park_segment_m": 0.0,
+    "widths_ft": {
+      "Boston Road": [
+        "100"
+      ],
+      "Crotona Park East": [
+        "60"
+      ]
+    },
+    "school_frontage_axis_m": 160.737,
+    "centerline_spacing_m": [
+      103.924,
+      102.316,
+      102.234,
+      102.584,
+      103.423
+    ],
+    "alternate_dcp_spacing_m": [
+      103.075,
+      102.572,
+      103.196,
+      103.469,
+      103.423
+    ],
+    "published_offset_m": 97.536,
+    "sensitivity_extra_half_widths_m": {
+      "0": [
+        6.388,
+        4.78,
+        4.698,
+        5.048,
+        5.887
+      ],
+      "50": [
+        -8.852,
+        -10.46,
+        -10.542,
+        -10.192,
+        -9.353
+      ],
+      "80": [
+        -17.996,
+        -19.604,
+        -19.686,
+        -19.336,
+        -18.497
+      ]
+    },
+    "water_tip_to_park_road_m": 119.892,
+    "water_tip_to_school_m": 150.323
+  },
+  "eastern_pkwy": {
+    "scene_sha": "4bb86232a3da3dd6cc40150ca3c1230db96a51ea98ef00c3f9f391080bc9e686",
+    "1924": "d334126dd2274cba916668c2b0b62da636a26b90c77ce1152f7e5bf0f43ed2d8",
+    "2024": "1adecfaa8f0287745e02c5434a3386ed9368b4a66b39a87956c2bfd225394c52",
+    "water_area_m2": 13692.99,
+    "library_gap_with_10px_dilation_m": 29.625,
+    "water_to_arch_and_oval_centers_m": [
+      319.595,
+      389.686
+    ],
+    "min_m_to_water": {
+      "lib": 36.118,
+      "arch": 232.318,
+      "Eastern Parkway": 74.644,
+      "Underhill": 88.694,
+      "Flatbush": 67.576
+    },
+    "arch_pick_to_arch_center_m": 12.703,
+    "oval_inner_to_arch_center_m": 103.29,
+    "absent_labels": [
+      "Sackett Street",
+      "Degraw Street",
+      "Clinton Avenue",
+      "Douglas Street"
+    ],
+    "present_labels": [
+      "Underhill Avenue",
+      "Vanderbilt Avenue",
+      "Flatbush Avenue",
+      "Eastern Parkway"
+    ]
+  }
+}

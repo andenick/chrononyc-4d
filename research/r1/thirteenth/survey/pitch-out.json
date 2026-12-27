@@ -1,0 +1,146 @@
+{
+  "2010282": {
+    "axis": [
+      0.95157678,
+      0.30741117
+    ],
+    "center": [
+      50.2949,
+      -94.64955
+    ],
+    "width": 7.84418,
+    "params": {
+      "gable": {
+        "slope": 0.42,
+        "ridge": 5.6733
+      },
+      "transverse": {
+        "slope": 0.02,
+        "ridge": 5.0202
+      },
+      "flat": {
+        "slope": 0.0,
+        "ridge": 4.95
+      },
+      "inventory": {
+        "slope": 0,
+        "ridge": 5.46
+      }
+    },
+    "tests": {
+      "9306_0.5": {
+        "n": 1036,
+        "mae": {
+          "gable": 0.11448,
+          "transverse": 0.42001,
+          "flat": 0.42054,
+          "inventory": 0.59193
+        },
+        "gain": 0.7274
+      },
+      "9306_1.5": {
+        "n": 636,
+        "mae": {
+          "gable": 0.05757,
+          "transverse": 0.30514,
+          "flat": 0.30959,
+          "inventory": 0.33692
+        },
+        "gain": 0.8113
+      },
+      "4920_0.5": {
+        "n": 177,
+        "mae": {
+          "gable": 0.07629,
+          "transverse": 0.354,
+          "flat": 0.35266,
+          "inventory": 0.51994
+        },
+        "gain": 0.7837
+      },
+      "4920_1.5": {
+        "n": 114,
+        "mae": {
+          "gable": 0.07501,
+          "transverse": 0.3007,
+          "flat": 0.30175,
+          "inventory": 0.32544
+        },
+        "gain": 0.7505
+      }
+    },
+    "eligible": true
+  },
+  "2010285": {
+    "axis": [
+      0.94925016,
+      0.31452206
+    ],
+    "center": [
+      94.879593,
+      -109.770666
+    ],
+    "width": 7.88837,
+    "params": {
+      "gable": {
+        "slope": 0.29,
+        "ridge": 4.8973
+      },
+      "transverse": {
+        "slope": 0.01,
+        "ridge": 4.4375
+      },
+      "flat": {
+        "slope": 0.0,
+        "ridge": 4.4
+      },
+      "inventory": {
+        "slope": 0,
+        "ridge": 4.82
+      }
+    },
+    "tests": {
+      "9306_0.5": {
+        "n": 1441,
+        "mae": {
+          "gable": 0.11252,
+          "transverse": 0.31664,
+          "flat": 0.31729,
+          "inventory": 0.48657
+        },
+        "gain": 0.6446
+      },
+      "9306_1.5": {
+        "n": 888,
+        "mae": {
+          "gable": 0.0496,
+          "transverse": 0.21967,
+          "flat": 0.22279,
+          "inventory": 0.28601
+        },
+        "gain": 0.7742
+      },
+      "4920_0.5": {
+        "n": 186,
+        "mae": {
+          "gable": 0.1035,
+          "transverse": 0.27391,
+          "flat": 0.27419,
+          "inventory": 0.51215
+        },
+        "gain": 0.6221
+      },
+      "4920_1.5": {
+        "n": 118,
+        "mae": {
+          "gable": 0.0967,
+          "transverse": 0.18485,
+          "flat": 0.18686,
+          "inventory": 0.35449
+        },
+        "gain": 0.4769
+      }
+    },
+    "eligible": true
+  }
+}

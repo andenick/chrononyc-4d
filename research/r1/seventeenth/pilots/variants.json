@@ -1,0 +1,229 @@
+{
+  "app": "0dc47cf7411a4e8354af59ce4ad417ea9bda144918200a1c2d75cadd1146a0e5",
+  "plan": {
+    "2009865": {
+      "file": "tilesets/pilot_zone_a_charlotte_st/meshes/bldg_bx_b2939_2009865.glb",
+      "sha256": "a3bdf62794090b803c987fd92f53182da4df28fa0702e36d05ef56c687060863",
+      "nonzero_alpha": 48,
+      "proxy_m2": 1523.97,
+      "projected_m2": 1102.24,
+      "extra_m2": 330.16,
+      "omitted_m2": 751.9,
+      "iou": 0.416409
+    },
+    "3029665": {
+      "file": "review/studies/bldg_bk_central_library_1941-1941.glb",
+      "sha256": "20aaf5d918717d7ad67a35f8c4b0d9c45d031ef7887899c07d2e2f97caafa3e2",
+      "nonzero_alpha": 252,
+      "proxy_m2": 5821.66,
+      "projected_m2": 6031.29,
+      "extra_m2": 211.29,
+      "omitted_m2": 1.66,
+      "iou": 0.964702
+    }
+  },
+  "views": {
+    "bx-2024-07-01-bxFront": {
+      "plan_margin_px_A_B": [
+        17.1,
+        17.1
+      ],
+      "map_width_A_B": [
+        207,
+        207
+      ],
+      "count_A_study": [
+        209430,
+        132683
+      ],
+      "iou": 0.633263,
+      "center_A_study_m": [
+        58.314,
+        67.29
+      ],
+      "edge_LTRB": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "enclosed_voids_px": 0,
+      "iron": {
+        "covered": 2400,
+        "match_2cm": 0,
+        "nearer_over_2cm": 2400,
+        "farther_or_void": 0
+      }
+    },
+    "bx-2024-07-01-bxCorner": {
+      "plan_margin_px_A_B": [
+        54.31,
+        54.31
+      ],
+      "map_width_A_B": [
+        157,
+        157
+      ],
+      "count_A_study": [
+        240942,
+        174540
+      ],
+      "iou": 0.724149,
+      "center_A_study_m": [
+        30.569,
+        38.577
+      ],
+      "edge_LTRB": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "enclosed_voids_px": 0,
+      "iron": {
+        "covered": 2265,
+        "match_2cm": 0,
+        "nearer_over_2cm": 2265,
+        "farther_or_void": 0
+      }
+    },
+    "bx-2024-07-01-eye": {
+      "plan_margin_px_A_B": [
+        -9.92,
+        20.44
+      ],
+      "map_width_A_B": [
+        94,
+        107
+      ],
+      "count_A_study": [
+        291839,
+        221605
+      ],
+      "iou": 0.75934,
+      "center_A_study_m": [
+        6.902,
+        16.0
+      ],
+      "edge_LTRB": [
+        301,
+        720,
+        301,
+        0
+      ],
+      "enclosed_voids_px": 0,
+      "iron": {
+        "covered": 62048,
+        "match_2cm": 62048,
+        "nearer_over_2cm": 0,
+        "farther_or_void": 0
+      }
+    },
+    "bk-2024-07-01-bkFront": {
+      "plan_margin_px_A_B": [
+        -244.9,
+        6.23
+      ],
+      "map_width_A_B": [
+        175,
+        363
+      ],
+      "count_A_study": [
+        280378,
+        215572
+      ],
+      "iou": 0.756079,
+      "center_A_study_m": [
+        50.738,
+        49.044
+      ],
+      "edge_LTRB": [
+        308,
+        0,
+        327,
+        0
+      ],
+      "enclosed_voids_px": 0,
+      "bronze": {
+        "covered": 12115,
+        "match_2cm": 5047,
+        "nearer_over_2cm": 6907,
+        "farther_or_void": 161,
+        "farther_10cm": 118,
+        "farther_10cm_row317": 100,
+        "median_nearer_m": -0.0611
+      }
+    },
+    "bk-2024-07-01-bkWing": {
+      "plan_margin_px_A_B": [
+        -312.14,
+        4.72
+      ],
+      "map_width_A_B": [
+        199,
+        467
+      ],
+      "count_A_study": [
+        252777,
+        181383
+      ],
+      "iou": 0.717561,
+      "center_A_study_m": [
+        55.76,
+        55.76
+      ],
+      "edge_LTRB": [
+        229,
+        0,
+        275,
+        0
+      ],
+      "enclosed_voids_px": 0,
+      "bronze": {
+        "covered": 0,
+        "match_2cm": 0,
+        "nearer_over_2cm": 0,
+        "farther_or_void": 0
+      }
+    },
+    "bk-2024-07-01-eye": {
+      "plan_margin_px_A_B": [
+        -63.84,
+        8.61
+      ],
+      "map_width_A_B": [
+        198,
+        260
+      ],
+      "count_A_study": [
+        294577,
+        345600
+      ],
+      "iou": 0.852364,
+      "center_A_study_m": [
+        6.805,
+        2.679
+      ],
+      "edge_LTRB": [
+        480,
+        720,
+        480,
+        720
+      ],
+      "enclosed_voids_px": 0,
+      "bronze": {
+        "covered": 0,
+        "match_2cm": 0,
+        "nearer_over_2cm": 0,
+        "farther_or_void": 0
+      }
+    }
+  },
+  "differences_by_pass": {
+    "color": 0,
+    "depth": 0,
+    "id": 0,
+    "map": 16,
+    "trace": 16
+  }
+}

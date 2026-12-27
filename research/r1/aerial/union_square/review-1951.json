@@ -1,0 +1,265 @@
+{
+  "slug": "union_square",
+  "year": 1951,
+  "source_png_sha256": "570b44f8cbf117f9d6c88ec4178beaae0811b163526c0dd24b2b0c533dd5db4d",
+  "method": "Modern CSCL crossing vs visually estimated road axes. Not blind, not fit, not surveyed.",
+  "axes": "Reference and observed zero-based pixel centers. Observed minus modern reference in metres.",
+  "accepted": false,
+  "fit_count": 0,
+  "excluded_pixels": 0,
+  "mask_sha256": "b8e2552ec0978e0d07eed81978684fb437145c41a05251469c7cda8f9d72f2ec",
+  "native": {
+    "count": 8,
+    "mean_east_north_m": [
+      5.156,
+      -3.737
+    ],
+    "rmse_m": 6.604,
+    "median_m": 6.136,
+    "p95_m": 8.343,
+    "max_m": 8.343
+  },
+  "east_displacement_negative": {
+    "count": 8,
+    "mean_east_north_m": [
+      25.156,
+      -3.737
+    ],
+    "rmse_m": 25.492,
+    "median_m": 25.216,
+    "p95_m": 27.602,
+    "max_m": 27.602
+  },
+  "quadrants": {
+    "NW": {
+      "count": 1,
+      "mean_east_north_m": [
+        3.851,
+        -2.596
+      ],
+      "rmse_m": 4.644,
+      "median_m": 4.644,
+      "p95_m": 4.644,
+      "max_m": 4.644
+    },
+    "NE": {
+      "count": 1,
+      "mean_east_north_m": [
+        7.53,
+        -1.995
+      ],
+      "rmse_m": 7.79,
+      "median_m": 7.79,
+      "p95_m": 7.79,
+      "max_m": 7.79
+    },
+    "SW": {
+      "count": 2,
+      "mean_east_north_m": [
+        4.528,
+        -3.946
+      ],
+      "rmse_m": 6.038,
+      "median_m": 6.034,
+      "p95_m": 6.271,
+      "max_m": 6.271
+    },
+    "SE": {
+      "count": 4,
+      "mean_east_north_m": [
+        5.202,
+        -4.353
+      ],
+      "rmse_m": 6.959,
+      "median_m": 6.718,
+      "p95_m": 8.343,
+      "max_m": 8.343
+    }
+  },
+  "points": [
+    {
+      "location": "5 Ave / E 16 St",
+      "cscl_features": [
+        "inkn-q76z-1383-0",
+        "inkn-q76z-1915-0",
+        "inkn-q76z-1916-0",
+        "inkn-q76z-95596-0"
+      ],
+      "reference_uv": [
+        121.18733,
+        217.39607
+      ],
+      "observed_uv": [
+        129,
+        222
+      ],
+      "quadrant": "NW",
+      "east_north_m": [
+        3.85109,
+        -2.59609
+      ],
+      "r_m": 4.644
+    },
+    {
+      "location": "Broadway / E 18 St",
+      "cscl_features": [
+        "inkn-q76z-4242-0",
+        "inkn-q76z-4243-0",
+        "inkn-q76z-92200-0",
+        "inkn-q76z-92201-0"
+      ],
+      "reference_uv": [
+        553.72347,
+        121.46173
+      ],
+      "observed_uv": [
+        569,
+        125
+      ],
+      "quadrant": "NE",
+      "east_north_m": [
+        7.53026,
+        -1.99518
+      ],
+      "r_m": 7.79
+    },
+    {
+      "location": "University Pl / E 13 St",
+      "cscl_features": [
+        "inkn-q76z-80044-0",
+        "inkn-q76z-80045-0",
+        "inkn-q76z-80063-0",
+        "inkn-q76z-80064-0"
+      ],
+      "reference_uv": [
+        194.937,
+        767.51809
+      ],
+      "observed_uv": [
+        203,
+        775
+      ],
+      "quadrant": "SW",
+      "east_north_m": [
+        3.97449,
+        -4.21895
+      ],
+      "r_m": 5.796
+    },
+    {
+      "location": "Broadway / E 13 St",
+      "cscl_features": [
+        "inkn-q76z-533-0",
+        "inkn-q76z-534-0",
+        "inkn-q76z-80043-0",
+        "inkn-q76z-80044-0"
+      ],
+      "reference_uv": [
+        422.68956,
+        874.48514
+      ],
+      "observed_uv": [
+        433,
+        881
+      ],
+      "quadrant": "SW",
+      "east_north_m": [
+        5.08232,
+        -3.67364
+      ],
+      "r_m": 6.271
+    },
+    {
+      "location": "Irving Pl / E 16 St",
+      "cscl_features": [
+        "inkn-q76z-81208-0",
+        "inkn-q76z-81209-0",
+        "inkn-q76z-99800-0",
+        "inkn-q76z-99802-0"
+      ],
+      "reference_uv": [
+        955.18174,
+        610.30211
+      ],
+      "observed_uv": [
+        964,
+        621
+      ],
+      "quadrant": "SE",
+      "east_north_m": [
+        4.34678,
+        -6.0324
+      ],
+      "r_m": 7.435
+    },
+    {
+      "location": "Irving Pl / E 15 St",
+      "cscl_features": [
+        "inkn-q76z-81160-0",
+        "inkn-q76z-81161-0",
+        "inkn-q76z-81209-0",
+        "inkn-q76z-81210-0"
+      ],
+      "reference_uv": [
+        876.39058,
+        735.78015
+      ],
+      "observed_uv": [
+        887,
+        741
+      ],
+      "quadrant": "SE",
+      "east_north_m": [
+        5.2297,
+        -2.9434
+      ],
+      "r_m": 6.001
+    },
+    {
+      "location": "4 Ave / E 14 St",
+      "cscl_features": [
+        "inkn-q76z-16521-1",
+        "inkn-q76z-190910-0",
+        "inkn-q76z-19105-0",
+        "inkn-q76z-203432-0"
+      ],
+      "reference_uv": [
+        599.98341,
+        782.70678
+      ],
+      "observed_uv": [
+        614,
+        791
+      ],
+      "quadrant": "SE",
+      "east_north_m": [
+        6.90919,
+        -4.67644
+      ],
+      "r_m": 8.343
+    },
+    {
+      "location": "4 Ave / E 13 St",
+      "cscl_features": [
+        "inkn-q76z-16521-0",
+        "inkn-q76z-16522-0",
+        "inkn-q76z-190911-0",
+        "inkn-q76z-80043-0"
+      ],
+      "reference_uv": [
+        608.23469,
+        961.33273
+      ],
+      "observed_uv": [
+        617,
+        968
+      ],
+      "quadrant": "SE",
+      "east_north_m": [
+        4.32068,
+        -3.75959
+      ],
+      "r_m": 5.727
+    }
+  ]
+}

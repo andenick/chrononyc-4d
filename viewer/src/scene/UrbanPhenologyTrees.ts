@@ -40,8 +40,9 @@ interface TreeAnchor {
   x: number;
   z: number;
   dbhCm: number;
-  plantedEra: number;
-  species: string;
+  start: string;
+  illustrated: boolean;
+  profile: string;
 }
 
 /**
@@ -93,12 +94,19 @@ export class UrbanPhenologyTrees {
       const x = (coords[0] - lon0) * 111320 * cosLat;
       const north = (coords[1] - lat0) * 110540;
       const p = f.properties ?? {};
+      const illustrated=p.source!=="nyc_parks_uvpi_gqnh";
+      const start=illustrated ? String(p.model_start ?? p.planted_era)+"-01-01" : p.observed_on;
+      // Old exports have no status or observation day. Neither the generic
+      // 1955 tag nor a species guess provides evidence of a living tree.
+      if(illustrated){
+        if(!["crotona_park_anchor","charlotte_gardens_infill_anchor","olmsted_1874_allee_anchor","parks_historic_anchor"].includes(p.source))continue;
+      }else if(p.status!=="Alive" || !/^201[56]-/.test(start))continue;
+      if(!/^\d{4}-\d{2}-\d{2}$/.test(start) || !Number.isFinite(Date.parse(start)) ||
+         new Date(start).toISOString().slice(0,10)!==start || !Number.isFinite(x+ north))continue;
       this.trees.push({
-        x,
-        z: -north,
-        dbhCm: Number(p.dbh_cm || 35),
-        plantedEra: Number(p.planted_era || 1950),
-        species: String(p.species_common || "London Planetree"),
+        x, z: -north, start, illustrated,
+        dbhCm: Number(p.dbh_cm) || 35,
+        profile: String(p.render_profile ?? (illustrated ? p.species_common : "")),
       });
     }
     if (!this.trees.length) return;
@@ -116,10 +124,17 @@ export class UrbanPhenologyTrees {
     this.canopies = new THREE.InstancedMesh(cg, cm, this.trees.length);
     this.canopies.castShadow = true;
 
+    this.trunks.count=this.canopies.count=0;
     this.group.add(this.trunks, this.canopies);
   }
 
-  update(year: number, doy: number, gdd10Cum: number, tminC: number, snowCover: number): void {
+  censusCount=0;
+  illustrationCount=0;
+  showIllustrations=false;
+  showCensus=false;
+
+  update(iso: string, doy: number, gdd10Cum: number, tminC: number, snowCover: number): void {
+    this.censusCount=this.illustrationCount=0;
     if (!this.trunks || !this.canopies) return;
     let count = 0;
 
@@ -130,8 +145,9 @@ export class UrbanPhenologyTrees {
 
     for (let i = 0; i < this.trees.length; i++) {
       const tr = this.trees[i];
-      if (year < tr.plantedEra - 5) continue;
-      const prof = SPECIES_PROFILES[tr.species] ?? SPECIES_PROFILES["London Planetree"];
+      if (iso<tr.start || !(tr.illustrated ? this.showIllustrations : this.showCensus)) continue;
+      if(tr.illustrated)this.illustrationCount++;else this.censusCount++;
+      const prof = SPECIES_PROFILES[tr.profile] ?? SPECIES_PROFILES["London Planetree"];
       const scale = Math.max(0.55, Math.min(1.45, tr.dbhCm / 42));
 
       this.dummy.position.set(tr.x, 0, tr.z);
@@ -175,6 +191,8 @@ export class UrbanPhenologyTrees {
 
     this.trunks.count = count;
     this.canopies.count = count;
+    // The instance subset can grow from zero or change after toggling.
+    this.trunks.boundingSphere = this.canopies.boundingSphere = null;
     this.trunks.instanceMatrix.needsUpdate = true;
     this.canopies.instanceMatrix.needsUpdate = true;
     if (this.canopies.instanceColor) {

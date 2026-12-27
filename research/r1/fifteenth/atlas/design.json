@@ -1,0 +1,12 @@
+{
+  "base": "R1N C",
+  "allow_geometry_change": false,
+  "accepted": false,
+  "public": false,
+  "layers": ["1924", "1947", "1951", "1996", "2024"],
+  "tests": [
+    {"slug":"union_square","bin":"1017788","id":"5zhs-2jue-170387-0","point":[81.0203,-55.1049],"first_proxy":1956,"source":"LP-1945","rule":"Keep undivided outline out of historical matches through extension year. Check printed 1912 atlas for pre-extension evidence."},
+    {"slug":"astoria_33_31","bin":"4008898","id":"5zhs-2jue-212751-0","point":[-1.0373,-28.5309],"first_proxy":1925,"source":"R1M and R1J","rule":"Keep southeast independent of neighboring 4008899. Directory numbers do not prove fabric."},
+    {"slug":"astoria_33_31","bin":"4008510","id":"5zhs-2jue-781813-0","point":[-43.9201,107.8891],"negative":[[-53.6416,104.8114],[-54.5096,105.3223]],"first_proxy":1918,"source":"OTI 5zhs-2jue","rule":"Interior and centroid excluded. For physical evidence test consecutive first-return medians with at least 10 valid returns per inset and a 4 m drop in each of two independent flights. Use 1.5 m insets for both shell and void, classes 1,6,2. Do not infer a ground-level court or any historical existence."}
+  ]
+}

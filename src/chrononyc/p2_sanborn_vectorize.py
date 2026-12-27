@@ -13,6 +13,7 @@ from __future__ import annotations
 import base64
 import json
 import os
+import tempfile
 from dataclasses import dataclass
 from datetime import date
 from pathlib import Path
@@ -93,6 +94,8 @@ def slice_sanborn_plate_tiles(
         raise ValueError(f"Invalid tile_size={tile_size} / overlap={overlap}")
 
     west, south, east, north = bounds_wgs84
+    if not (-180 <= west < east <= 180 and -90 <= south < north <= 90):
+        raise ValueError("Expected ordered WGS84 plate bounds")
     step = tile_size - overlap
     tiles: list[dict[str, Any]] = []
 
@@ -242,26 +245,35 @@ def run_sanborn_vectorize(
     if backend not in ("cpu_dry_run", "samgeo2", "gemini_vlm"):
         raise ValueError(f"Unsupported backend '{backend}'")
 
+    if (backend != "cpu_dry_run" or save_raster_to_public) and as_of and as_of > date.today():
+        raise PermissionError("Future cutoff simulations are limited to facts-only dry runs")
     policy = enforce_sanborn_vectorization_policy(spec, save_raster_to_public=save_raster_to_public, as_of=as_of)
+    if backend != "cpu_dry_run":
+        if image_path is None or not Path(image_path).is_file():
+            raise FileNotFoundError(f"image_path is required for {backend}")
+        from PIL import Image
+        with Image.open(image_path) as im:
+            image_size = im.size
+        out_path.parent.mkdir(parents=True, exist_ok=True)
     tiles = slice_sanborn_plate_tiles(image_size, spec.bounds_wgs84, tile_size=768, overlap=96)
     gpu_info: dict[str, Any] | None = None
     raw_records: list[dict[str, Any]] = list(sample_records or [])
-
+    vec_out = None
     if backend == "samgeo2":
         gpu_info = _check_samgeo_gpu(allow_cpu=allow_cpu)
-        if image_path is None or not Path(image_path).is_file():
-            raise FileNotFoundError("image_path is required for backend='samgeo2'")
         from samgeo import SamGeo2
 
         sam = SamGeo2(model_id="sam2-hiera-large", automatic=True)
-        sam.generate(str(image_path))
         vec_out = out_path.with_suffix(".gpkg")
-        sam.objects_to_vector(str(image_path), str(vec_out))
+        # Vectorize only the segmentation mask, never the source sheet.
+        with tempfile.TemporaryDirectory(prefix="chrononyc_sam_") as tmp:
+            mask = str(Path(tmp) / "labels.tif")
+            sam.generate(str(image_path), output=mask, unique=True)
+            sam.raster_to_vector(mask, str(vec_out))
+        if not vec_out.is_file() or not vec_out.stat().st_size:
+            raise RuntimeError("SamGeo2 produced no GeoPackage")
     elif backend == "gemini_vlm":
-        if image_path is None or not Path(image_path).is_file():
-            raise FileNotFoundError("image_path is required for backend='gemini_vlm'")
         import io
-        from PIL import Image
 
         with Image.open(image_path) as im:
             for tile in tiles:
@@ -275,6 +287,7 @@ def run_sanborn_vectorize(
         "policy": policy,
         "backend": backend,
         "gpu_info": gpu_info,
+        "mask_vectors_for_review": str(vec_out) if vec_out else None,
         "tile_size_px": 768,
         "overlap_px": 96,
         "tile_count": len(tiles),

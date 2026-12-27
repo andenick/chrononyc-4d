@@ -1,0 +1,992 @@
+{
+  "crops": {
+    "qn-1924.png": {
+      "raw": "45da724de30c8f1457e29b187f83df797f8544b9351d74453b9f9b560bf64fba",
+      "image": "dccd8f14ff6d74e99d15155d44514df811e50eb4586c4fa12778156f532f3d46",
+      "trace": "8d139f8ec0fb368e99877d98bb5ad37624bcc633fbc325da65bb3be0e7c5b576",
+      "gray_mae": [
+        0.50114,
+        46.05619,
+        67.15395
+      ]
+    },
+    "qn-1951.png": {
+      "raw": "2cea759403134eaad4822e8b1e5d8627fc803a1aa2ef509b93a5598e2600131d",
+      "image": "632c181654bf0a7a57ac06bba6f64aca5c8c947bcf10780da06ce7a8885d19e1",
+      "trace": "f870232dbbf5cae1d3c5807a587a4f4980eeae9d76ec456c1c1307b7de6a86fd",
+      "gray_mae": [
+        0.49807,
+        58.29895,
+        61.16784
+      ]
+    },
+    "qn-2024.png": {
+      "raw": "33b46025f4117248f3335bbcdc2f817c98d7ba80177371e68e0de37712bfd2b7",
+      "image": "a99da362ff072719a182b4c9543f71d248fd9aa220dca6fc84e8ce5238aeb4e5",
+      "trace": "f3310f7a820272ff6ddd42a13ef2e4a5cb1aa7d6e4940846b81d268b1b8f844f",
+      "gray_mae": [
+        0.49874,
+        55.45484,
+        53.2982
+      ]
+    },
+    "mn-1924.png": {
+      "raw": "c014b1a7427c404f5289127979564408788b22dedd63ccfcc46afdf83dbcf2e4",
+      "image": "40a2df43331b996a0945f333c50f3ba3d737a4f7f384f496cc64b837042b7269",
+      "trace": "027ff275b5e96ad283c98eb1544ea1101852b93120684f8f3c02795eea5b489a",
+      "gray_mae": [
+        0.49688,
+        50.25571,
+        64.06349
+      ]
+    },
+    "mn-1951.png": {
+      "raw": "2900d4d4ca11bb49f18d642c26f9931d4a1ac7bc3c98a322f0cb75d357c6b6fc",
+      "image": "74abdf7ccad2dc7e2d5b72b7a34087d4922959a582f3acca9fd5dae76ec9bcc6",
+      "trace": "c4680498dfd240667105325d8f9abd73e7e98458453d5da93b166410760dd99c",
+      "gray_mae": [
+        0.49661,
+        52.72187,
+        58.25102
+      ]
+    },
+    "mn-1996.png": {
+      "raw": "ab313281312acf4e408f98fa438dc414fbea55ff2ff305d0c4a6f6500ffb037b",
+      "image": "14836169a8831ca16b0df7b1db21f6fee20c32a5c5ec44a15e80a00678145e6a",
+      "trace": "e17d66fffc0c035e7e8d72e89bf6182ede4085d80920da71e29ba7db58b5afd2",
+      "gray_mae": [
+        0.50406,
+        86.82201,
+        86.72555
+      ]
+    },
+    "mn-2024.png": {
+      "raw": "9e9f4ebffbd1a53e0748847c56f52512a37852883ebcb517fe3c2e7957269872",
+      "image": "53793927122fe6dd61a81f3e07dc63b7675a19c7c69ebb64b12759ea02f60ff9",
+      "trace": "d14df5025638037bd548204388569c968dd7f0e365ed6b4115a816bd30f5a695",
+      "gray_mae": [
+        0.49508,
+        56.38853,
+        43.98759
+      ]
+    }
+  },
+  "launcher": "896db744c404aa860e23f6ca899f0846a7092f4e993727b522ff11bf0db2136b",
+  "frames": {
+    "qn-2024-07-01-eye225": {
+      "away_from_boundary": 0,
+      "rows": [
+        {
+          "id": "5zhs-2jue-385197-0",
+          "bin": "4009053",
+          "code": 16231254
+        },
+        {
+          "id": "5zhs-2jue-212751-0",
+          "bin": "4008898",
+          "code": 5232078
+        }
+      ],
+      "pixels": {
+        "4009053": 29579,
+        "4008898": 160320
+      },
+      "border": 1146,
+      "a_same": true,
+      "different": 0,
+      "matched_foreground": 11818,
+      "max_mm": 27.657,
+      "over2mm": 147,
+      "inside": [],
+      "azimuth_radius": [
+        225.00009,
+        18.00537
+      ]
+    },
+    "qn-2024-07-01-eye45": {
+      "away_from_boundary": 0,
+      "rows": [
+        {
+          "id": "5zhs-2jue-385197-0",
+          "bin": "4009053",
+          "code": 16231254
+        },
+        {
+          "id": "5zhs-2jue-212751-0",
+          "bin": "4008898",
+          "code": 5232078
+        }
+      ],
+      "pixels": {
+        "4009053": 194538,
+        "4008898": 24570
+      },
+      "border": 1253,
+      "a_same": true,
+      "different": 0,
+      "matched_foreground": 13671,
+      "max_mm": 25.793,
+      "over2mm": 103,
+      "inside": [
+        "4009006"
+      ],
+      "azimuth_radius": [
+        45.00009,
+        18.00537
+      ]
+    },
+    "qn-2024-07-01-plan": {
+      "away_from_boundary": 0,
+      "rows": [
+        {
+          "id": "5zhs-2jue-385197-0",
+          "bin": "4009053",
+          "code": 16231254
+        },
+        {
+          "id": "5zhs-2jue-212751-0",
+          "bin": "4008898",
+          "code": 5232078
+        }
+      ],
+      "pixels": {
+        "4009053": 9504,
+        "4008898": 8547
+      },
+      "border": 115,
+      "a_same": true,
+      "different": 0,
+      "matched_foreground": 1128,
+      "max_mm": 0.0,
+      "over2mm": 0,
+      "north_south_margin_m": [
+        -6.97,
+        -5.1195
+      ],
+      "azimuth_radius": [
+        0.70409,
+        30.00894
+      ]
+    },
+    "qn-2024-07-01-plan126": {
+      "away_from_boundary": 0,
+      "rows": [
+        {
+          "id": "5zhs-2jue-385197-0",
+          "bin": "4009053",
+          "code": 16231254
+        },
+        {
+          "id": "5zhs-2jue-212751-0",
+          "bin": "4008898",
+          "code": 5232078
+        }
+      ],
+      "pixels": {
+        "4009053": 6126,
+        "4008898": 5196
+      },
+      "border": 0,
+      "a_same": null,
+      "different": 0,
+      "matched_foreground": 706,
+      "max_mm": 0.0,
+      "over2mm": 0,
+      "north_south_margin_m": [
+        5.03,
+        6.8805
+      ],
+      "azimuth_radius": [
+        0.70409,
+        42.01252
+      ]
+    },
+    "qn-2024-07-01-street4008898": {
+      "away_from_boundary": 0,
+      "rows": [
+        {
+          "id": "5zhs-2jue-385197-0",
+          "bin": "4009053",
+          "code": 16231254
+        },
+        {
+          "id": "5zhs-2jue-212751-0",
+          "bin": "4008898",
+          "code": 5232078
+        }
+      ],
+      "pixels": {
+        "4009053": 0,
+        "4008898": 56940
+      },
+      "border": 195,
+      "a_same": true,
+      "different": 0,
+      "matched_foreground": 3504,
+      "max_mm": 0.493,
+      "over2mm": 0
+    },
+    "qn-2024-07-01-street4009053": {
+      "away_from_boundary": 0,
+      "rows": [
+        {
+          "id": "5zhs-2jue-385197-0",
+          "bin": "4009053",
+          "code": 16231254
+        },
+        {
+          "id": "5zhs-2jue-212751-0",
+          "bin": "4008898",
+          "code": 5232078
+        }
+      ],
+      "pixels": {
+        "4009053": 48423,
+        "4008898": 0
+      },
+      "border": 0,
+      "a_same": true,
+      "different": 1,
+      "matched_foreground": 3001,
+      "max_mm": 0.484,
+      "over2mm": 0
+    },
+    "qn-2024-07-01-wide135": {
+      "away_from_boundary": 0,
+      "rows": [
+        {
+          "id": "5zhs-2jue-385197-0",
+          "bin": "4009053",
+          "code": 16231254
+        },
+        {
+          "id": "5zhs-2jue-212751-0",
+          "bin": "4008898",
+          "code": 5232078
+        }
+      ],
+      "pixels": {
+        "4009053": 8812,
+        "4008898": 12514
+      },
+      "border": 0,
+      "a_same": null,
+      "different": 1,
+      "matched_foreground": 1334,
+      "max_mm": 15.99,
+      "over2mm": 242
+    },
+    "qn-2024-07-01-wide315": {
+      "away_from_boundary": 0,
+      "rows": [
+        {
+          "id": "5zhs-2jue-385197-0",
+          "bin": "4009053",
+          "code": 16231254
+        },
+        {
+          "id": "5zhs-2jue-212751-0",
+          "bin": "4008898",
+          "code": 5232078
+        }
+      ],
+      "pixels": {
+        "4009053": 11071,
+        "4008898": 10111
+      },
+      "border": 0,
+      "a_same": null,
+      "different": 1,
+      "matched_foreground": 1327,
+      "max_mm": 10.639,
+      "over2mm": 287
+    },
+    "qn-2026-12-26-eye225": {
+      "away_from_boundary": 0,
+      "rows": [
+        {
+          "id": "5zhs-2jue-385197-0",
+          "bin": "4009053",
+          "code": 16231254
+        },
+        {
+          "id": "5zhs-2jue-212751-0",
+          "bin": "4008898",
+          "code": 5232078
+        }
+      ],
+      "pixels": {
+        "4009053": 29579,
+        "4008898": 160320
+      },
+      "border": 1146,
+      "a_same": true,
+      "different": 0,
+      "matched_foreground": 11818,
+      "max_mm": 27.657,
+      "over2mm": 147,
+      "inside": [],
+      "azimuth_radius": [
+        225.00009,
+        18.00537
+      ]
+    },
+    "qn-2026-12-26-eye45": {
+      "away_from_boundary": 0,
+      "rows": [
+        {
+          "id": "5zhs-2jue-385197-0",
+          "bin": "4009053",
+          "code": 16231254
+        },
+        {
+          "id": "5zhs-2jue-212751-0",
+          "bin": "4008898",
+          "code": 5232078
+        }
+      ],
+      "pixels": {
+        "4009053": 194538,
+        "4008898": 24570
+      },
+      "border": 1253,
+      "a_same": true,
+      "different": 0,
+      "matched_foreground": 13671,
+      "max_mm": 25.793,
+      "over2mm": 103,
+      "inside": [
+        "4009006"
+      ],
+      "azimuth_radius": [
+        45.00009,
+        18.00537
+      ]
+    },
+    "qn-2026-12-26-plan": {
+      "away_from_boundary": 0,
+      "rows": [
+        {
+          "id": "5zhs-2jue-385197-0",
+          "bin": "4009053",
+          "code": 16231254
+        },
+        {
+          "id": "5zhs-2jue-212751-0",
+          "bin": "4008898",
+          "code": 5232078
+        }
+      ],
+      "pixels": {
+        "4009053": 9504,
+        "4008898": 8547
+      },
+      "border": 115,
+      "a_same": true,
+      "different": 0,
+      "matched_foreground": 1128,
+      "max_mm": 0.0,
+      "over2mm": 0,
+      "north_south_margin_m": [
+        -6.97,
+        -5.1195
+      ],
+      "azimuth_radius": [
+        0.70409,
+        30.00894
+      ]
+    },
+    "qn-2026-12-26-plan126": {
+      "away_from_boundary": 0,
+      "rows": [
+        {
+          "id": "5zhs-2jue-385197-0",
+          "bin": "4009053",
+          "code": 16231254
+        },
+        {
+          "id": "5zhs-2jue-212751-0",
+          "bin": "4008898",
+          "code": 5232078
+        }
+      ],
+      "pixels": {
+        "4009053": 6126,
+        "4008898": 5196
+      },
+      "border": 0,
+      "a_same": null,
+      "different": 0,
+      "matched_foreground": 706,
+      "max_mm": 0.0,
+      "over2mm": 0,
+      "north_south_margin_m": [
+        5.03,
+        6.8805
+      ],
+      "azimuth_radius": [
+        0.70409,
+        42.01252
+      ]
+    },
+    "qn-2026-12-26-street4008898": {
+      "away_from_boundary": 0,
+      "rows": [
+        {
+          "id": "5zhs-2jue-385197-0",
+          "bin": "4009053",
+          "code": 16231254
+        },
+        {
+          "id": "5zhs-2jue-212751-0",
+          "bin": "4008898",
+          "code": 5232078
+        }
+      ],
+      "pixels": {
+        "4009053": 0,
+        "4008898": 56940
+      },
+      "border": 195,
+      "a_same": true,
+      "different": 0,
+      "matched_foreground": 3504,
+      "max_mm": 0.493,
+      "over2mm": 0
+    },
+    "qn-2026-12-26-street4009053": {
+      "away_from_boundary": 0,
+      "rows": [
+        {
+          "id": "5zhs-2jue-385197-0",
+          "bin": "4009053",
+          "code": 16231254
+        },
+        {
+          "id": "5zhs-2jue-212751-0",
+          "bin": "4008898",
+          "code": 5232078
+        }
+      ],
+      "pixels": {
+        "4009053": 48423,
+        "4008898": 0
+      },
+      "border": 0,
+      "a_same": true,
+      "different": 1,
+      "matched_foreground": 3001,
+      "max_mm": 0.484,
+      "over2mm": 0
+    },
+    "qn-2026-12-26-wide135": {
+      "away_from_boundary": 0,
+      "rows": [
+        {
+          "id": "5zhs-2jue-385197-0",
+          "bin": "4009053",
+          "code": 16231254
+        },
+        {
+          "id": "5zhs-2jue-212751-0",
+          "bin": "4008898",
+          "code": 5232078
+        }
+      ],
+      "pixels": {
+        "4009053": 8812,
+        "4008898": 12514
+      },
+      "border": 0,
+      "a_same": null,
+      "different": 1,
+      "matched_foreground": 1334,
+      "max_mm": 15.99,
+      "over2mm": 242
+    },
+    "qn-2026-12-26-wide315": {
+      "away_from_boundary": 0,
+      "rows": [
+        {
+          "id": "5zhs-2jue-385197-0",
+          "bin": "4009053",
+          "code": 16231254
+        },
+        {
+          "id": "5zhs-2jue-212751-0",
+          "bin": "4008898",
+          "code": 5232078
+        }
+      ],
+      "pixels": {
+        "4009053": 11071,
+        "4008898": 10111
+      },
+      "border": 0,
+      "a_same": null,
+      "different": 1,
+      "matched_foreground": 1327,
+      "max_mm": 10.639,
+      "over2mm": 287
+    },
+    "mn-1874-07-01-eye": {
+      "away_from_boundary": 0,
+      "rows": [],
+      "pixels": {},
+      "border": 0,
+      "a_same": true,
+      "different": 0,
+      "matched_foreground": 0,
+      "max_mm": 0.0,
+      "over2mm": 0
+    },
+    "mn-1874-07-01-plan": {
+      "away_from_boundary": 0,
+      "rows": [],
+      "pixels": {},
+      "border": 0,
+      "a_same": true,
+      "different": 0,
+      "matched_foreground": 0,
+      "max_mm": 0.0,
+      "over2mm": 0,
+      "north_south_margin_m": [
+        19.21078,
+        19.21078
+      ],
+      "azimuth_radius": [
+        0.65954,
+        37.34492
+      ]
+    },
+    "mn-1874-07-01-street1017788": {
+      "away_from_boundary": 0,
+      "rows": [],
+      "pixels": {},
+      "border": 0,
+      "a_same": true,
+      "different": 0,
+      "matched_foreground": 0,
+      "max_mm": 0.0,
+      "over2mm": 0
+    },
+    "mn-1874-07-01-wide245": {
+      "away_from_boundary": 0,
+      "rows": [],
+      "pixels": {},
+      "border": 0,
+      "a_same": null,
+      "different": 0,
+      "matched_foreground": 0,
+      "max_mm": 0.0,
+      "over2mm": 0
+    },
+    "mn-1874-07-01-wide315": {
+      "away_from_boundary": 0,
+      "rows": [],
+      "pixels": {},
+      "border": 0,
+      "a_same": null,
+      "different": 0,
+      "matched_foreground": 0,
+      "max_mm": 0.0,
+      "over2mm": 0
+    },
+    "mn-1890-07-01-eye": {
+      "away_from_boundary": 0,
+      "rows": [],
+      "pixels": {},
+      "border": 0,
+      "a_same": true,
+      "different": 0,
+      "matched_foreground": 0,
+      "max_mm": 0.0,
+      "over2mm": 0
+    },
+    "mn-1890-07-01-plan": {
+      "away_from_boundary": 0,
+      "rows": [],
+      "pixels": {},
+      "border": 0,
+      "a_same": true,
+      "different": 0,
+      "matched_foreground": 0,
+      "max_mm": 0.0,
+      "over2mm": 0,
+      "north_south_margin_m": [
+        19.21078,
+        19.21078
+      ],
+      "azimuth_radius": [
+        0.65954,
+        37.34492
+      ]
+    },
+    "mn-1890-07-01-street1017788": {
+      "away_from_boundary": 0,
+      "rows": [],
+      "pixels": {},
+      "border": 0,
+      "a_same": true,
+      "different": 0,
+      "matched_foreground": 0,
+      "max_mm": 0.0,
+      "over2mm": 0
+    },
+    "mn-1890-07-01-wide245": {
+      "away_from_boundary": 0,
+      "rows": [],
+      "pixels": {},
+      "border": 0,
+      "a_same": null,
+      "different": 0,
+      "matched_foreground": 0,
+      "max_mm": 0.0,
+      "over2mm": 0
+    },
+    "mn-1890-07-01-wide315": {
+      "away_from_boundary": 0,
+      "rows": [],
+      "pixels": {},
+      "border": 0,
+      "a_same": null,
+      "different": 0,
+      "matched_foreground": 0,
+      "max_mm": 0.0,
+      "over2mm": 0
+    },
+    "mn-1904-07-01-eye": {
+      "away_from_boundary": 0,
+      "rows": [],
+      "pixels": {},
+      "border": 0,
+      "a_same": true,
+      "different": 0,
+      "matched_foreground": 0,
+      "max_mm": 0.0,
+      "over2mm": 0
+    },
+    "mn-1904-07-01-plan": {
+      "away_from_boundary": 0,
+      "rows": [],
+      "pixels": {},
+      "border": 0,
+      "a_same": true,
+      "different": 0,
+      "matched_foreground": 0,
+      "max_mm": 0.0,
+      "over2mm": 0,
+      "north_south_margin_m": [
+        19.21078,
+        19.21078
+      ],
+      "azimuth_radius": [
+        0.65954,
+        37.34492
+      ]
+    },
+    "mn-1904-07-01-street1017788": {
+      "away_from_boundary": 0,
+      "rows": [],
+      "pixels": {},
+      "border": 0,
+      "a_same": true,
+      "different": 0,
+      "matched_foreground": 0,
+      "max_mm": 0.0,
+      "over2mm": 0
+    },
+    "mn-1904-07-01-wide245": {
+      "away_from_boundary": 0,
+      "rows": [],
+      "pixels": {},
+      "border": 0,
+      "a_same": null,
+      "different": 0,
+      "matched_foreground": 0,
+      "max_mm": 0.0,
+      "over2mm": 0
+    },
+    "mn-1904-07-01-wide315": {
+      "away_from_boundary": 0,
+      "rows": [],
+      "pixels": {},
+      "border": 0,
+      "a_same": null,
+      "different": 0,
+      "matched_foreground": 0,
+      "max_mm": 0.0,
+      "over2mm": 0
+    },
+    "mn-1951-07-01-eye": {
+      "away_from_boundary": 0,
+      "rows": [],
+      "pixels": {},
+      "border": 0,
+      "a_same": true,
+      "different": 0,
+      "matched_foreground": 0,
+      "max_mm": 0.0,
+      "over2mm": 0
+    },
+    "mn-1951-07-01-plan": {
+      "away_from_boundary": 0,
+      "rows": [],
+      "pixels": {},
+      "border": 0,
+      "a_same": true,
+      "different": 0,
+      "matched_foreground": 0,
+      "max_mm": 0.0,
+      "over2mm": 0,
+      "north_south_margin_m": [
+        19.21078,
+        19.21078
+      ],
+      "azimuth_radius": [
+        0.65954,
+        37.34492
+      ]
+    },
+    "mn-1951-07-01-street1017788": {
+      "away_from_boundary": 0,
+      "rows": [],
+      "pixels": {},
+      "border": 0,
+      "a_same": true,
+      "different": 0,
+      "matched_foreground": 0,
+      "max_mm": 0.0,
+      "over2mm": 0
+    },
+    "mn-1951-07-01-wide245": {
+      "away_from_boundary": 0,
+      "rows": [],
+      "pixels": {},
+      "border": 0,
+      "a_same": null,
+      "different": 0,
+      "matched_foreground": 0,
+      "max_mm": 0.0,
+      "over2mm": 0
+    },
+    "mn-1951-07-01-wide315": {
+      "away_from_boundary": 0,
+      "rows": [],
+      "pixels": {},
+      "border": 0,
+      "a_same": null,
+      "different": 0,
+      "matched_foreground": 0,
+      "max_mm": 0.0,
+      "over2mm": 0
+    },
+    "mn-1956-07-01-eye": {
+      "away_from_boundary": 0,
+      "rows": [
+        {
+          "id": "5zhs-2jue-170387-0",
+          "bin": "1017788",
+          "code": 16231254
+        }
+      ],
+      "pixels": {
+        "1017788": 223865
+      },
+      "border": 1051,
+      "a_same": true,
+      "different": 0,
+      "matched_foreground": 14002,
+      "max_mm": 9.625,
+      "over2mm": 2653
+    },
+    "mn-1956-07-01-plan": {
+      "away_from_boundary": 0,
+      "rows": [
+        {
+          "id": "5zhs-2jue-170387-0",
+          "bin": "1017788",
+          "code": 16231254
+        }
+      ],
+      "pixels": {
+        "1017788": 36299
+      },
+      "border": 0,
+      "a_same": true,
+      "different": 1,
+      "matched_foreground": 2268,
+      "max_mm": 1.0,
+      "over2mm": 0,
+      "north_south_margin_m": [
+        19.21078,
+        19.21078
+      ],
+      "azimuth_radius": [
+        0.65954,
+        37.34492
+      ]
+    },
+    "mn-1956-07-01-street1017788": {
+      "away_from_boundary": 0,
+      "rows": [
+        {
+          "id": "5zhs-2jue-170387-0",
+          "bin": "1017788",
+          "code": 16231254
+        }
+      ],
+      "pixels": {
+        "1017788": 103310
+      },
+      "border": 371,
+      "a_same": true,
+      "different": 1,
+      "matched_foreground": 6413,
+      "max_mm": 0.598,
+      "over2mm": 0
+    },
+    "mn-1956-07-01-wide245": {
+      "away_from_boundary": 0,
+      "rows": [
+        {
+          "id": "5zhs-2jue-170387-0",
+          "bin": "1017788",
+          "code": 16231254
+        }
+      ],
+      "pixels": {
+        "1017788": 40593
+      },
+      "border": 0,
+      "a_same": null,
+      "different": 0,
+      "matched_foreground": 2528,
+      "max_mm": 18.544,
+      "over2mm": 1445
+    },
+    "mn-1956-07-01-wide315": {
+      "away_from_boundary": 0,
+      "rows": [
+        {
+          "id": "5zhs-2jue-170387-0",
+          "bin": "1017788",
+          "code": 16231254
+        }
+      ],
+      "pixels": {
+        "1017788": 37021
+      },
+      "border": 0,
+      "a_same": null,
+      "different": 1,
+      "matched_foreground": 2312,
+      "max_mm": 40.923,
+      "over2mm": 867
+    },
+    "mn-2024-07-01-eye": {
+      "away_from_boundary": 0,
+      "rows": [
+        {
+          "id": "5zhs-2jue-170387-0",
+          "bin": "1017788",
+          "code": 16231254
+        }
+      ],
+      "pixels": {
+        "1017788": 223865
+      },
+      "border": 1051,
+      "a_same": true,
+      "different": 0,
+      "matched_foreground": 14002,
+      "max_mm": 9.625,
+      "over2mm": 2653
+    },
+    "mn-2024-07-01-plan": {
+      "away_from_boundary": 0,
+      "rows": [
+        {
+          "id": "5zhs-2jue-170387-0",
+          "bin": "1017788",
+          "code": 16231254
+        }
+      ],
+      "pixels": {
+        "1017788": 36299
+      },
+      "border": 0,
+      "a_same": true,
+      "different": 1,
+      "matched_foreground": 2268,
+      "max_mm": 1.0,
+      "over2mm": 0,
+      "north_south_margin_m": [
+        19.21078,
+        19.21078
+      ],
+      "azimuth_radius": [
+        0.65954,
+        37.34492
+      ]
+    },
+    "mn-2024-07-01-street1017788": {
+      "away_from_boundary": 0,
+      "rows": [
+        {
+          "id": "5zhs-2jue-170387-0",
+          "bin": "1017788",
+          "code": 16231254
+        }
+      ],
+      "pixels": {
+        "1017788": 103310
+      },
+      "border": 371,
+      "a_same": true,
+      "different": 1,
+      "matched_foreground": 6413,
+      "max_mm": 0.598,
+      "over2mm": 0
+    },
+    "mn-2024-07-01-wide245": {
+      "away_from_boundary": 0,
+      "rows": [
+        {
+          "id": "5zhs-2jue-170387-0",
+          "bin": "1017788",
+          "code": 16231254
+        }
+      ],
+      "pixels": {
+        "1017788": 40593
+      },
+      "border": 0,
+      "a_same": null,
+      "different": 0,
+      "matched_foreground": 2528,
+      "max_mm": 18.544,
+      "over2mm": 1445
+    },
+    "mn-2024-07-01-wide315": {
+      "away_from_boundary": 0,
+      "rows": [
+        {
+          "id": "5zhs-2jue-170387-0",
+          "bin": "1017788",
+          "code": 16231254
+        }
+      ],
+      "pixels": {
+        "1017788": 37021
+      },
+      "border": 0,
+      "a_same": null,
+      "different": 1,
+      "matched_foreground": 2312,
+      "max_mm": 40.923,
+      "over2mm": 867
+    }
+  },
+  "eligible_for_acceptance": false
+}

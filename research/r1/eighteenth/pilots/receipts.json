@@ -1,0 +1,186 @@
+[
+  {
+    "key": "2019",
+    "url": "https://data.cityofnewyork.us/resource/urzf-q2g5.json?%24select=dbn%2Caddress%2Caccessibility%2Cbin%2Cbbl&%24where=dbn+like+%27%25X061%27&%24limit=60",
+    "utc": "2026-12-27T08:15:38.818258+00:00",
+    "http": 200,
+    "bytes": 138,
+    "sha256": "d27157dfc6001552384aa6ab01c818786cfd6ca9a774eb3341a3e958965c7dec"
+  },
+  {
+    "key": "2020",
+    "url": "https://data.cityofnewyork.us/resource/8532-9v5k.json?%24select=dbn%2Caddress%2Caccessibility%2Cbin%2Cbbl&%24where=dbn+like+%27%25X061%27&%24limit=60",
+    "utc": "2026-12-27T08:15:38.853883+00:00",
+    "http": 200,
+    "bytes": 122,
+    "sha256": "e2f4f31dbb0d78d8fee4405064be13acb305102913e3ad92ff1f68fad35da6d4"
+  },
+  {
+    "key": "2021",
+    "url": "https://data.cityofnewyork.us/resource/e7es-jx5j.json?%24select=dbn%2Caddress%2Caccessibility%2Cbin%2Cbbl&%24where=dbn+like+%27%25X061%27&%24limit=60",
+    "utc": "2026-12-27T08:15:39.172830+00:00",
+    "http": 200,
+    "bytes": 122,
+    "sha256": "e2f4f31dbb0d78d8fee4405064be13acb305102913e3ad92ff1f68fad35da6d4"
+  },
+  {
+    "key": "access",
+    "url": "https://www.schools.nyc.gov/school-life/space-and-facilities/building-accessibility",
+    "utc": "2026-12-27T08:17:42.642370+00:00",
+    "http": 200,
+    "bytes": 690956,
+    "sha256": "794ac35ae89123a7553ad77a09dea0c74d8b4b2d95718c886e19494c681d3a0e"
+  },
+  {
+    "key": "admit",
+    "url": "https://www.schools.nyc.gov/enrollment/enrollment-help/meeting-student-needs/students-with-accessibility-needs",
+    "utc": "2026-12-27T08:17:42.846999+00:00",
+    "http": 200,
+    "bytes": 679390,
+    "sha256": "9f3469ae95118380fbe9e3414fd3f26adbbc71821904960f35536bbf61c8a47f"
+  },
+  {
+    "key": "arts",
+    "url": "https://data.cityofnewyork.us/resource/8a4n-zmpj.json?%24select=bldgid%2Cschool_name%2Cartwork_title%2Cartwork_year%2Cmedium&%24where=bldgid%3D%27X061%27&%24limit=60",
+    "utc": "2026-12-27T08:15:37.975212+00:00",
+    "http": 200,
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  {
+    "key": "changes",
+    "url": "https://data.cityofnewyork.us/resource/gzvm-na49.json?%24select=distinct+change_order_project_title%2Cchange_order_project_identifier&%24where=%28upper%28change_order_project_title%29+like+%27%25X061%25%27+OR+upper%28change_order_project_title%29+like+%27%25061X%25%27%29&%24limit=60",
+    "utc": "2026-12-27T08:15:38.719531+00:00",
+    "http": 200,
+    "bytes": 116,
+    "sha256": "2b1e554b3371c0b95697feacd951f69c0212fb49454635c54261220809314391"
+  },
+  {
+    "key": "chdates",
+    "url": "https://data.cityofnewyork.us/resource/gzvm-na49.json?%24select=change_order_project_identifier%2Cchange_order_document_type%2Cchange_order_document_date%2Cchange_order_project_to_status_name%2Cchange_order_project_stage_date%2Cdata_as_of_date&%24where=change_order_project_identifier%3D%27PS061X08%27&%24limit=200",
+    "utc": "2026-12-27T08:15:55.474478+00:00",
+    "http": 200,
+    "bytes": 4538,
+    "sha256": "798828e40baad9ac294b138c9464a589663eba1d4c05e789c978b5b142fcd622"
+  },
+  {
+    "key": "guide",
+    "url": "https://www.schools.nyc.gov/schools/X061",
+    "utc": "2026-12-27T08:15:55.749199+00:00",
+    "http": 200,
+    "bytes": 686896,
+    "sha256": "171cc0ad34513979bea37316b367c6c1a39d9043fc0b0a9ee354840e318ab4b5"
+  },
+  {
+    "key": "h0",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28journal+board+education%29+AND+creator%3A%28new+york%29+AND+year%3A%5B1919+TO+1923%5D&rows=20&output=json&fl%5B%5D=identifier&fl%5B%5D=title",
+    "utc": "2026-12-27T08:14:53.401629+00:00",
+    "http": 200,
+    "bytes": 335,
+    "sha256": "33f66643639d7ddfa171997155fe0fb305969c496d13c82dbbfabfcc7aad2d5d"
+  },
+  {
+    "key": "h1",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28city+record%29+AND+creator%3A%28new+york%29+AND+year%3A%5B1919+TO+1923%5D&rows=20&output=json&fl%5B%5D=identifier&fl%5B%5D=title",
+    "utc": "2026-12-27T08:14:53.492188+00:00",
+    "http": 200,
+    "bytes": 311,
+    "sha256": "bc0c9417dd10cfe0b779a493adc0e79b8ceb8115e15f72c82207138df4b8eb20"
+  },
+  {
+    "key": "h2",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28school+buildings%29+AND+creator%3A%28new+york%29+AND+year%3A%5B1919+TO+1925%5D&rows=20&output=json&fl%5B%5D=identifier&fl%5B%5D=title",
+    "utc": "2026-12-27T08:14:53.607320+00:00",
+    "http": 200,
+    "bytes": 401,
+    "sha256": "86f0eecddc5f225a734713d94870397852161d5036123fabbc5847a172e879a3"
+  },
+  {
+    "key": "new",
+    "url": "https://archive.org/metadata/newschoolbuildin00newy",
+    "utc": "2026-12-27T08:15:39.625678+00:00",
+    "http": 200,
+    "bytes": 19437,
+    "sha256": "7ddb11a0b8decfc429a4aa8fc4726dfc28b0436690e7d5780726cd221ab94c16"
+  },
+  {
+    "key": "plans",
+    "url": "https://data.cityofnewyork.us/resource/bjmk-35w5.json?%24select=building_id%2Cdistrict%2Cdescription%2Cconstr_start_fy%2Cprogram_name&%24where=building_id%3D%27X061%27&%24limit=60",
+    "utc": "2026-12-27T08:15:38.171783+00:00",
+    "http": 200,
+    "bytes": 112,
+    "sha256": "fb95e30046bca177ca2da1d11137cab2b73851b0f18f93b075766975f788d902"
+  },
+  {
+    "key": "pre",
+    "url": "https://data.cityofnewyork.us/resource/xck4-5xd5.json?%24select=schooldbn%2Cbin%2Cbbl%2Cfinal_address%2Caccessibility&%24where=schooldbn+like+%27%25X061%27&%24limit=60",
+    "utc": "2026-12-27T08:15:38.390313+00:00",
+    "http": 200,
+    "bytes": 150,
+    "sha256": "12a6f2d323156507d5d3c74d1001dc51fefba945256e7243ef2583ee408192fd"
+  },
+  {
+    "key": "s0",
+    "url": "https://api.us.socrata.com/api/catalog/v1?q=school+accessibility&domains=data.cityofnewyork.us&limit=15",
+    "utc": "2026-12-27T08:14:52.825710+00:00",
+    "http": 200,
+    "bytes": 221018,
+    "sha256": "b4276e15c203bc9daec4a41fd6001d132fd030ed61a79a5d8fb7d5ccd8dc6650"
+  },
+  {
+    "key": "s1",
+    "url": "https://api.us.socrata.com/api/catalog/v1?q=elevation+contour&domains=data.cityofnewyork.us&limit=15",
+    "utc": "2026-12-27T08:14:52.859923+00:00",
+    "http": 200,
+    "bytes": 129,
+    "sha256": "414c1adb82693b6b4768f90e64ab2978551437ae48040dcc27fbd454549cb963"
+  },
+  {
+    "key": "s2",
+    "url": "https://api.us.socrata.com/api/catalog/v1?q=school+projects&domains=data.cityofnewyork.us&limit=15",
+    "utc": "2026-12-27T08:14:52.710559+00:00",
+    "http": 200,
+    "bytes": 82500,
+    "sha256": "eb963bf88cca5c24cae67242996600536ac08e601d52e8bf1c53c40e1fbfdd61"
+  },
+  {
+    "key": "s3",
+    "url": "https://api.us.socrata.com/api/catalog/v1?q=school+entrances&domains=data.cityofnewyork.us&limit=15",
+    "utc": "2026-12-27T08:14:53.292125+00:00",
+    "http": 200,
+    "bytes": 592656,
+    "sha256": "b24cb470eac8fbde5f7f5be95a7a90534813372e2b69acc953b832f9e72862e8"
+  },
+  {
+    "key": "s4",
+    "url": "https://api.us.socrata.com/api/catalog/v1?q=planimetric+stairs&domains=data.cityofnewyork.us&limit=15",
+    "utc": "2026-12-27T08:14:53.057429+00:00",
+    "http": 200,
+    "bytes": 129,
+    "sha256": "ab8dfc055c8ae50aea79cd10b8aa4c88fced24b95cc95f36a96c7852bf0a71b4"
+  },
+  {
+    "key": "s5",
+    "url": "https://api.us.socrata.com/api/catalog/v1?q=street+grade&domains=data.cityofnewyork.us&limit=15",
+    "utc": "2026-12-27T08:14:53.143954+00:00",
+    "http": 200,
+    "bytes": 165390,
+    "sha256": "c0847ee2c6f6e9edcd795ce8e3b03565e8ac46f73ca55a0ac074a0d38f754e41"
+  },
+  {
+    "key": "school1922",
+    "url": "https://dn720203.ca.archive.org/0/items/newschoolbuildin00newy/newschoolbuildin00newy_djvu.txt",
+    "utc": "2026-12-27T08:15:56.542369+00:00",
+    "http": 200,
+    "bytes": 67683,
+    "sha256": "9337d43f739362849b35f319e25589597cddd186cb303b8bd2f8b1a5952f7170"
+  },
+  {
+    "key": "trees",
+    "url": "https://data.cityofnewyork.us/resource/uvpi-gqnh.json?%24select=tree_id%2Clatitude%2Clongitude%2Cstatus%2Cspc_latin%2Ctree_dbh%2Ccreated_at&%24where=latitude+between+40.8361502+and+40.8371948+AND+longitude+between+-73.8935947+and+-73.8922668&%24limit=120",
+    "utc": "2026-12-27T08:15:55.499347+00:00",
+    "http": 200,
+    "bytes": 2622,
+    "sha256": "5a893766cc8b4e7c35cb7440b3352fadf55159e6f58f525a317f56c489d37ee7"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "stage": "Before image matching, image inspection in this pass, or reading any new R1K manual points. R1J home coordinates, R1I method and R1J raster metadata known.",
+  "hypothesis": "Some fixed patches transfer between 2024 and 1996. Reject any broad claim if fewer than 3 quadrants have passing curb probes per area or if false positives exceed 5 percent on the displaced negative.",
+  "input": "Use verified local private R1J WebP bytes on original scene grids, 2024 template into 1996. No local rectification or coordinate change. R1I curb linework is a contemporary sampling guide only.",
+  "centers_m": {"charlotte_st":[50.2949,-94.6495],"eastern_pkwy":[-118.8057,-55.9221],"union_square":[-23.9894,-51.8855],"astoria_33_31":[0,2]},
+  "grid": "5x5 lattice with 16 m spacing, centered on each R1J home plan. Keep every point. Also sample nearest point on R1I curb within 20 m from each lattice point in reading order (north row first, west to east). Omit curb probes within 10 m of earlier chosen curb probes. Use scene extent to map WGS84 to box coordinates. No adjustment for curb age or missing coverage.",
+  "metric": "Pixel centers. Signed x east, y up, in the viewer grid. Luminance converted to unit grayscale, Gaussian sigma 1 px then Sobel dx,dy with scale 1/8. OpenCV two-channel normalized cross correlation. Primary support 10 m half-width, sensitivity 6 m. Square radius 5 m. Convert to pixels by rounding nearest with mean pitch. Keep integer peaks.",
+  "passes": "Both primary forward and reverse need gradient RMS at least .01 on each patch, score at least .50, margin over any peak at least 2 m away at least .10, no boundary peak. Reverse from forward peak must land within 1 m of source. Smaller forward support must score at least .40 and agree within 1 m with no boundary peak. No tuning. A pass is a relative image patch hypothesis only.",
+  "controls": "Run same screen at each 2024 probe against itself translated by (+3,+4), (-3,-4) and (+2.4,-1.6) native pixels, signs right/up. Bilinear fractional translation. Integer shifts should peak exactly, fractional within 1 px. Negative target shifted +24 px east beyond search radius and a separate distractor in 1996 90 m to east. Test flat zero and periodic stripe negatives. Report every false positive.",
+  "outputs": "Preserve per-point vectors, scores, ambiguity, reverse and scale sensitivity, negative counts. Inspect private images side by side. Report non-independence and limitations. Never approve a mark, apply displacement or publish raster data.",
+  "public": false,
+  "registration_accepted": false
+}

@@ -1,0 +1,2141 @@
+{
+ "utc": "2026-12-27T02:46:22+00:00",
+ "source": "DCP DCM g6zj-tzgn legal street axis endpoint in WGS84 and R1E review mosaics in EPSG:3857. Use local geodesic east and north. Image X east Y down. Pixels measured continuously from upper left edge.",
+ "fit": "None. No changes to live or legacy registration.",
+ "check": "All 20 disjoint from original curb corners. Development only. Read each ground roadway intersection from two mid-axes in shuffled, date-hidden 128 px crops scaled 2x, with no target marks. 2024 diagnostic only. Preserve no-read, occluded and edge cases. No street widths, parcels, roofs or shadows used as ties.",
+ "precision": "Operator ambiguity radius of 2, 4 or 8 native pixels for clear, broad and barely legible. Hypothetical roadway/legal axis discrepancy unbounded. Quality cannot qualify G.",
+ "negative": "Exclude changed Claremont (CP1106) and non-adjusted NGS survey stations. Mirror X and offset observed easting +20 m, check p95>7. No post-hoc refitting.",
+ "limits": "G: at least 12 stable fit + 8 additional blind check points per epoch, distributed. Context RMSE <=4 m and nearest-rank p95 <=7 m. Parcel <=1 m and <=2 m. Never claim success with proxies.",
+ "probes": [
+  {
+   "area": "charlotte_st",
+   "year": 2024,
+   "point": "BX67",
+   "ll": [
+    -73.88880290858734,
+    40.83373758191412
+   ],
+   "arms": [
+    [
+     1,
+     "Hoe Avenue",
+     "60"
+    ],
+    [
+     1,
+     "Hoe Avenue",
+     "60"
+    ],
+    [
+     18,
+     "East 172 Street",
+     "60"
+    ],
+    [
+     18,
+     "East 172 Street",
+     "60"
+    ]
+   ],
+   "top_left": [
+    1200,
+    1000
+   ],
+   "source": "8fed77324e98cc7ce82d23b9995be3bbf4f680eade73317e57ec5fcdda4d4c54",
+   "panel": 0
+  },
+  {
+   "area": "eastern_pkwy",
+   "year": 1924,
+   "point": "BK12",
+   "ll": [
+    -73.97339608185233,
+    40.67283792007228
+   ],
+   "arms": [
+    [
+     2,
+     "President Street",
+     "60"
+    ],
+    [
+     6,
+     "8 Avenue",
+     "70"
+    ],
+    [
+     7,
+     "8 Avenue",
+     "70"
+    ],
+    [
+     11,
+     "President Street",
+     "60"
+    ]
+   ],
+   "top_left": [
+    3,
+    592
+   ],
+   "source": "d334126dd2274cba916668c2b0b62da636a26b90c77ce1152f7e5bf0f43ed2d8",
+   "panel": 1
+  },
+  {
+   "area": "eastern_pkwy",
+   "year": 2024,
+   "point": "BK27",
+   "ll": [
+    -73.97134090268183,
+    40.67126013618809
+   ],
+   "arms": [
+    [
+     110,
+     "Prospect Park West",
+     "100"
+    ],
+    [
+     111,
+     "Prospect Park West",
+     "100"
+    ],
+    [
+     112,
+     "Carroll Street",
+     "60"
+    ]
+   ],
+   "top_left": [
+    259,
+    865
+   ],
+   "source": "1adecfaa8f0287745e02c5434a3386ed9368b4a66b39a87956c2bfd225394c52",
+   "panel": 2
+  },
+  {
+   "area": "eastern_pkwy",
+   "year": 2024,
+   "point": "BK74",
+   "ll": [
+    -73.96278832153574,
+    40.67277309832947
+   ],
+   "arms": [
+    [
+     72,
+     "Washington Avenue",
+     "80"
+    ],
+    [
+     104,
+     "Washington Avenue",
+     "80"
+    ],
+    [
+     105,
+     "Lincoln Place",
+     "50"
+    ]
+   ],
+   "top_left": [
+    1371,
+    590
+   ],
+   "source": "1adecfaa8f0287745e02c5434a3386ed9368b4a66b39a87956c2bfd225394c52",
+   "panel": 3
+  },
+  {
+   "area": "eastern_pkwy",
+   "year": 2024,
+   "point": "BK72",
+   "ll": [
+    -73.96295345100738,
+    40.67358912642273
+   ],
+   "arms": [
+    [
+     92,
+     "St. John's Place",
+     "100"
+    ],
+    [
+     102,
+     "Washington Avenue",
+     "80"
+    ],
+    [
+     103,
+     "St. John's Place",
+     "70"
+    ],
+    [
+     104,
+     "Washington Avenue",
+     "80"
+    ]
+   ],
+   "top_left": [
+    1348,
+    448
+   ],
+   "source": "1adecfaa8f0287745e02c5434a3386ed9368b4a66b39a87956c2bfd225394c52",
+   "panel": 4
+  },
+  {
+   "area": "eastern_pkwy",
+   "year": 1951,
+   "point": "BK27",
+   "ll": [
+    -73.97134090268183,
+    40.67126013618809
+   ],
+   "arms": [
+    [
+     110,
+     "Prospect Park West",
+     "100"
+    ],
+    [
+     111,
+     "Prospect Park West",
+     "100"
+    ],
+    [
+     112,
+     "Carroll Street",
+     "60"
+    ]
+   ],
+   "top_left": [
+    273,
+    875
+   ],
+   "source": "914bf22bc1398159ff72a2fca19bc931a53f28723529c8e02e5b4a0ba942ded5",
+   "panel": 5
+  },
+  {
+   "area": "eastern_pkwy",
+   "year": 1924,
+   "point": "BK27",
+   "ll": [
+    -73.97134090268183,
+    40.67126013618809
+   ],
+   "arms": [
+    [
+     110,
+     "Prospect Park West",
+     "100"
+    ],
+    [
+     111,
+     "Prospect Park West",
+     "100"
+    ],
+    [
+     112,
+     "Carroll Street",
+     "60"
+    ]
+   ],
+   "top_left": [
+    287,
+    850
+   ],
+   "source": "d334126dd2274cba916668c2b0b62da636a26b90c77ce1152f7e5bf0f43ed2d8",
+   "panel": 6
+  },
+  {
+   "area": "eastern_pkwy",
+   "year": 2024,
+   "point": "BK71",
+   "ll": [
+    -73.96313778288547,
+    40.674572503958935
+   ],
+   "arms": [
+    [
+     93,
+     "Sterling Place",
+     "70"
+    ],
+    [
+     97,
+     "Washington Avenue",
+     "80"
+    ],
+    [
+     101,
+     "Sterling Place",
+     "70"
+    ],
+    [
+     102,
+     "Washington Avenue",
+     "80"
+    ]
+   ],
+   "top_left": [
+    1356,
+    287
+   ],
+   "source": "1adecfaa8f0287745e02c5434a3386ed9368b4a66b39a87956c2bfd225394c52",
+   "panel": 7
+  },
+  {
+   "area": "eastern_pkwy",
+   "year": 1924,
+   "point": "BK63",
+   "ll": [
+    -73.96628614862699,
+    40.67618353263049
+   ],
+   "arms": [
+    [
+     70,
+     "Underhill Avenue",
+     "70"
+    ],
+    [
+     71,
+     "Park Place",
+     "70"
+    ],
+    [
+     86,
+     "Park Place",
+     "70"
+    ],
+    [
+     96,
+     "Underhill Avenue",
+     "70"
+    ]
+   ],
+   "top_left": [
+    918,
+    -5
+   ],
+   "source": "d334126dd2274cba916668c2b0b62da636a26b90c77ce1152f7e5bf0f43ed2d8",
+   "panel": 8
+  },
+  {
+   "area": "eastern_pkwy",
+   "year": 1951,
+   "point": "BK12",
+   "ll": [
+    -73.97339608185233,
+    40.67283792007228
+   ],
+   "arms": [
+    [
+     2,
+     "President Street",
+     "60"
+    ],
+    [
+     6,
+     "8 Avenue",
+     "70"
+    ],
+    [
+     7,
+     "8 Avenue",
+     "70"
+    ],
+    [
+     11,
+     "President Street",
+     "60"
+    ]
+   ],
+   "top_left": [
+    -8,
+    581
+   ],
+   "source": "914bf22bc1398159ff72a2fca19bc931a53f28723529c8e02e5b4a0ba942ded5",
+   "panel": 9
+  },
+  {
+   "area": "charlotte_st",
+   "year": 1951,
+   "point": "BX63",
+   "ll": [
+    -73.88979109264137,
+    40.83209044444874
+   ],
+   "arms": [
+    [
+     1,
+     "Hoe Avenue",
+     "60"
+    ],
+    [
+     1,
+     "Hoe Avenue",
+     "60"
+    ],
+    [
+     12,
+     "Jennings Street",
+     "60"
+    ],
+    [
+     12,
+     "Jennings Street",
+     "60"
+    ]
+   ],
+   "top_left": [
+    1046,
+    1364
+   ],
+   "source": "88c03c76e969c544455fa318e118f6c5ffbed8ed2d092dd4bbd77673f1377e35",
+   "panel": 10
+  },
+  {
+   "area": "eastern_pkwy",
+   "year": 1924,
+   "point": "BK57",
+   "ll": [
+    -73.9674881355656,
+    40.67547872949839
+   ],
+   "arms": [
+    [
+     87,
+     "Sterling Place",
+     "70"
+    ],
+    [
+     88,
+     "Sterling Place",
+     "70"
+    ],
+    [
+     89,
+     "Butler Place",
+     "70"
+    ]
+   ],
+   "top_left": [
+    767,
+    135
+   ],
+   "source": "d334126dd2274cba916668c2b0b62da636a26b90c77ce1152f7e5bf0f43ed2d8",
+   "panel": 11
+  },
+  {
+   "area": "charlotte_st",
+   "year": 1924,
+   "point": "BX57",
+   "ll": [
+    -73.89064772320715,
+    40.83437680614841
+   ],
+   "arms": [
+    [
+     14,
+     "Minford Place",
+     "60"
+    ],
+    [
+     14,
+     "Minford Place",
+     "60"
+    ],
+    [
+     18,
+     "East 172 Street",
+     "60"
+    ],
+    [
+     18,
+     "East 172 Street",
+     "60"
+    ]
+   ],
+   "top_left": [
+    944,
+    885
+   ],
+   "source": "ef0ddfc2a01ac6f10e5b6039de0d4e408f1e5b0808ef9af6eb1a191c05b2e4cd",
+   "panel": 12
+  },
+  {
+   "area": "charlotte_st",
+   "year": 1924,
+   "point": "BX63",
+   "ll": [
+    -73.88979109264137,
+    40.83209044444874
+   ],
+   "arms": [
+    [
+     1,
+     "Hoe Avenue",
+     "60"
+    ],
+    [
+     1,
+     "Hoe Avenue",
+     "60"
+    ],
+    [
+     12,
+     "Jennings Street",
+     "60"
+    ],
+    [
+     12,
+     "Jennings Street",
+     "60"
+    ]
+   ],
+   "top_left": [
+    1065,
+    1351
+   ],
+   "source": "ef0ddfc2a01ac6f10e5b6039de0d4e408f1e5b0808ef9af6eb1a191c05b2e4cd",
+   "panel": 13
+  },
+  {
+   "area": "eastern_pkwy",
+   "year": 1951,
+   "point": "BK74",
+   "ll": [
+    -73.96278832153574,
+    40.67277309832947
+   ],
+   "arms": [
+    [
+     72,
+     "Washington Avenue",
+     "80"
+    ],
+    [
+     104,
+     "Washington Avenue",
+     "80"
+    ],
+    [
+     105,
+     "Lincoln Place",
+     "50"
+    ]
+   ],
+   "top_left": [
+    1386,
+    578
+   ],
+   "source": "914bf22bc1398159ff72a2fca19bc931a53f28723529c8e02e5b4a0ba942ded5",
+   "panel": 14
+  },
+  {
+   "area": "charlotte_st",
+   "year": 2024,
+   "point": "BX56",
+   "ll": [
+    -73.89071354423673,
+    40.832409440175326
+   ],
+   "arms": [
+    [
+     12,
+     "Jennings Street",
+     "60"
+    ],
+    [
+     12,
+     "Jennings Street",
+     "60"
+    ],
+    [
+     30,
+     "Southern Boulevard",
+     "100"
+    ],
+    [
+     31,
+     "Southern Boulevard",
+     "100"
+    ]
+   ],
+   "top_left": [
+    909,
+    1278
+   ],
+   "source": "8fed77324e98cc7ce82d23b9995be3bbf4f680eade73317e57ec5fcdda4d4c54",
+   "panel": 15
+  },
+  {
+   "area": "charlotte_st",
+   "year": 1924,
+   "point": "BX23",
+   "ll": [
+    -73.89630999591948,
+    40.83355284043933
+   ],
+   "arms": [
+    [
+     25,
+     "Boston Road",
+     "100"
+    ],
+    [
+     26,
+     "Boston Road",
+     "100"
+    ],
+    [
+     36,
+     "Prospect Avenue",
+     "100"
+    ],
+    [
+     37,
+     "Prospect Avenue",
+     "100"
+    ]
+   ],
+   "top_left": [
+    61,
+    1039
+   ],
+   "source": "ef0ddfc2a01ac6f10e5b6039de0d4e408f1e5b0808ef9af6eb1a191c05b2e4cd",
+   "panel": 16
+  },
+  {
+   "area": "charlotte_st",
+   "year": 2024,
+   "point": "BX27",
+   "ll": [
+    -73.89527258305613,
+    40.83404033506286
+   ],
+   "arms": [
+    [
+     3,
+     "Bristow Street",
+     "60"
+    ],
+    [
+     25,
+     "Boston Road",
+     "100"
+    ],
+    [
+     35,
+     "Boston Road",
+     "100"
+    ]
+   ],
+   "top_left": [
+    210,
+    940
+   ],
+   "source": "8fed77324e98cc7ce82d23b9995be3bbf4f680eade73317e57ec5fcdda4d4c54",
+   "panel": 17
+  },
+  {
+   "area": "eastern_pkwy",
+   "year": 1924,
+   "point": "BK46",
+   "ll": [
+    -73.96950044836503,
+    40.67589785155262
+   ],
+   "arms": [
+    [
+     64,
+     "Vanderbilt Avenue",
+     "100"
+    ],
+    [
+     65,
+     "Sterling Place",
+     "70"
+    ],
+    [
+     66,
+     "Vanderbilt Avenue",
+     "100"
+    ],
+    [
+     87,
+     "Sterling Place",
+     "70"
+    ]
+   ],
+   "top_left": [
+    515,
+    49
+   ],
+   "source": "d334126dd2274cba916668c2b0b62da636a26b90c77ce1152f7e5bf0f43ed2d8",
+   "panel": 18
+  },
+  {
+   "area": "eastern_pkwy",
+   "year": 2024,
+   "point": "BK12",
+   "ll": [
+    -73.97339608185233,
+    40.67283792007228
+   ],
+   "arms": [
+    [
+     2,
+     "President Street",
+     "60"
+    ],
+    [
+     6,
+     "8 Avenue",
+     "70"
+    ],
+    [
+     7,
+     "8 Avenue",
+     "70"
+    ],
+    [
+     11,
+     "President Street",
+     "60"
+    ]
+   ],
+   "top_left": [
+    8,
+    582
+   ],
+   "source": "1adecfaa8f0287745e02c5434a3386ed9368b4a66b39a87956c2bfd225394c52",
+   "panel": 19
+  },
+  {
+   "area": "eastern_pkwy",
+   "year": 1951,
+   "point": "BK46",
+   "ll": [
+    -73.96950044836503,
+    40.67589785155262
+   ],
+   "arms": [
+    [
+     64,
+     "Vanderbilt Avenue",
+     "100"
+    ],
+    [
+     65,
+     "Sterling Place",
+     "70"
+    ],
+    [
+     66,
+     "Vanderbilt Avenue",
+     "100"
+    ],
+    [
+     87,
+     "Sterling Place",
+     "70"
+    ]
+   ],
+   "top_left": [
+    513,
+    73
+   ],
+   "source": "914bf22bc1398159ff72a2fca19bc931a53f28723529c8e02e5b4a0ba942ded5",
+   "panel": 20
+  },
+  {
+   "area": "charlotte_st",
+   "year": 2024,
+   "point": "BX41",
+   "ll": [
+    -73.89313346366687,
+    40.833434580175926
+   ],
+   "arms": [
+    [
+     40,
+     "Louis Nine Boulevard",
+     "100"
+    ],
+    [
+     41,
+     "Louis Nine Boulevard",
+     "100"
+    ],
+    [
+     45,
+     "East 170 Street",
+     "60"
+    ],
+    [
+     46,
+     "East 170 Street",
+     "60"
+    ]
+   ],
+   "top_left": [
+    551,
+    1082
+   ],
+   "source": "8fed77324e98cc7ce82d23b9995be3bbf4f680eade73317e57ec5fcdda4d4c54",
+   "panel": 21
+  },
+  {
+   "area": "eastern_pkwy",
+   "year": 1924,
+   "point": "BK72",
+   "ll": [
+    -73.96295345100738,
+    40.67358912642273
+   ],
+   "arms": [
+    [
+     92,
+     "St. John's Place",
+     "100"
+    ],
+    [
+     102,
+     "Washington Avenue",
+     "80"
+    ],
+    [
+     103,
+     "St. John's Place",
+     "70"
+    ],
+    [
+     104,
+     "Washington Avenue",
+     "80"
+    ]
+   ],
+   "top_left": [
+    1380,
+    457
+   ],
+   "source": "d334126dd2274cba916668c2b0b62da636a26b90c77ce1152f7e5bf0f43ed2d8",
+   "panel": 22
+  },
+  {
+   "area": "eastern_pkwy",
+   "year": 1924,
+   "point": "BK67",
+   "ll": [
+    -73.96333149958011,
+    40.67556249925533
+   ],
+   "arms": [
+    [
+     85,
+     "Washington Avenue",
+     "80"
+    ],
+    [
+     86,
+     "Park Place",
+     "70"
+    ],
+    [
+     99,
+     "Washington Avenue",
+     "80"
+    ],
+    [
+     100,
+     "Park Place",
+     "70"
+    ]
+   ],
+   "top_left": [
+    1316,
+    114
+   ],
+   "source": "d334126dd2274cba916668c2b0b62da636a26b90c77ce1152f7e5bf0f43ed2d8",
+   "panel": 23
+  },
+  {
+   "area": "eastern_pkwy",
+   "year": 2024,
+   "point": "BK46",
+   "ll": [
+    -73.96950044836503,
+    40.67589785155262
+   ],
+   "arms": [
+    [
+     64,
+     "Vanderbilt Avenue",
+     "100"
+    ],
+    [
+     65,
+     "Sterling Place",
+     "70"
+    ],
+    [
+     66,
+     "Vanderbilt Avenue",
+     "100"
+    ],
+    [
+     87,
+     "Sterling Place",
+     "70"
+    ]
+   ],
+   "top_left": [
+    499,
+    61
+   ],
+   "source": "1adecfaa8f0287745e02c5434a3386ed9368b4a66b39a87956c2bfd225394c52",
+   "panel": 24
+  },
+  {
+   "area": "charlotte_st",
+   "year": 1924,
+   "point": "BX21",
+   "ll": [
+    -73.89669216111301,
+    40.83196614387176
+   ],
+   "arms": [
+    [
+     6,
+     "Jennings Street",
+     "60"
+    ],
+    [
+     12,
+     "Jennings Street",
+     "60"
+    ],
+    [
+     38,
+     "Prospect Avenue",
+     "100"
+    ],
+    [
+     39,
+     "Prospect Avenue",
+     "100"
+    ]
+   ],
+   "top_left": [
+    -3,
+    1369
+   ],
+   "source": "ef0ddfc2a01ac6f10e5b6039de0d4e408f1e5b0808ef9af6eb1a191c05b2e4cd",
+   "panel": 25
+  },
+  {
+   "area": "charlotte_st",
+   "year": 2024,
+   "point": "BX37",
+   "ll": [
+    -73.89400064438507,
+    40.83224205350812
+   ],
+   "arms": [
+    [
+     10,
+     "Stebbins Avenue",
+     "60"
+    ],
+    [
+     12,
+     "Jennings Street",
+     "60"
+    ],
+    [
+     12,
+     "Jennings Street",
+     "60"
+    ]
+   ],
+   "top_left": [
+    386,
+    1335
+   ],
+   "source": "8fed77324e98cc7ce82d23b9995be3bbf4f680eade73317e57ec5fcdda4d4c54",
+   "panel": 26
+  },
+  {
+   "area": "eastern_pkwy",
+   "year": 1924,
+   "point": "BK18",
+   "ll": [
+    -73.97233845236738,
+    40.67004199292487
+   ],
+   "arms": [
+    [
+     109,
+     "Prospect Park West",
+     "100"
+    ],
+    [
+     113,
+     "Prospect Park West",
+     "100"
+    ],
+    [
+     115,
+     "Garfield Place",
+     "60"
+    ]
+   ],
+   "top_left": [
+    145,
+    1074
+   ],
+   "source": "d334126dd2274cba916668c2b0b62da636a26b90c77ce1152f7e5bf0f43ed2d8",
+   "panel": 27
+  },
+  {
+   "area": "eastern_pkwy",
+   "year": 1951,
+   "point": "BK67",
+   "ll": [
+    -73.96333149958011,
+    40.67556249925533
+   ],
+   "arms": [
+    [
+     85,
+     "Washington Avenue",
+     "80"
+    ],
+    [
+     86,
+     "Park Place",
+     "70"
+    ],
+    [
+     99,
+     "Washington Avenue",
+     "80"
+    ],
+    [
+     100,
+     "Park Place",
+     "70"
+    ]
+   ],
+   "top_left": [
+    1326,
+    131
+   ],
+   "source": "914bf22bc1398159ff72a2fca19bc931a53f28723529c8e02e5b4a0ba942ded5",
+   "panel": 28
+  },
+  {
+   "area": "charlotte_st",
+   "year": 1951,
+   "point": "BX67",
+   "ll": [
+    -73.88880290858734,
+    40.83373758191412
+   ],
+   "arms": [
+    [
+     1,
+     "Hoe Avenue",
+     "60"
+    ],
+    [
+     1,
+     "Hoe Avenue",
+     "60"
+    ],
+    [
+     18,
+     "East 172 Street",
+     "60"
+    ],
+    [
+     18,
+     "East 172 Street",
+     "60"
+    ]
+   ],
+   "top_left": [
+    1206,
+    987
+   ],
+   "source": "88c03c76e969c544455fa318e118f6c5ffbed8ed2d092dd4bbd77673f1377e35",
+   "panel": 29
+  },
+  {
+   "area": "charlotte_st",
+   "year": 1951,
+   "point": "BX27",
+   "ll": [
+    -73.89527258305613,
+    40.83404033506286
+   ],
+   "arms": [
+    [
+     3,
+     "Bristow Street",
+     "60"
+    ],
+    [
+     25,
+     "Boston Road",
+     "100"
+    ],
+    [
+     35,
+     "Boston Road",
+     "100"
+    ]
+   ],
+   "top_left": [
+    186,
+    950
+   ],
+   "source": "88c03c76e969c544455fa318e118f6c5ffbed8ed2d092dd4bbd77673f1377e35",
+   "panel": 30
+  },
+  {
+   "area": "eastern_pkwy",
+   "year": 2024,
+   "point": "BK67",
+   "ll": [
+    -73.96333149958011,
+    40.67556249925533
+   ],
+   "arms": [
+    [
+     85,
+     "Washington Avenue",
+     "80"
+    ],
+    [
+     86,
+     "Park Place",
+     "70"
+    ],
+    [
+     99,
+     "Washington Avenue",
+     "80"
+    ],
+    [
+     100,
+     "Park Place",
+     "70"
+    ]
+   ],
+   "top_left": [
+    1300,
+    119
+   ],
+   "source": "1adecfaa8f0287745e02c5434a3386ed9368b4a66b39a87956c2bfd225394c52",
+   "panel": 31
+  },
+  {
+   "area": "charlotte_st",
+   "year": 1924,
+   "point": "BX30",
+   "ll": [
+    -73.89494037732533,
+    40.83214240013752
+   ],
+   "arms": [
+    [
+     3,
+     "Bristow Street",
+     "60"
+    ],
+    [
+     3,
+     "Bristow Street",
+     "60"
+    ],
+    [
+     12,
+     "Jennings Street",
+     "60"
+    ],
+    [
+     12,
+     "Jennings Street",
+     "60"
+    ]
+   ],
+   "top_left": [
+    258,
+    1354
+   ],
+   "source": "ef0ddfc2a01ac6f10e5b6039de0d4e408f1e5b0808ef9af6eb1a191c05b2e4cd",
+   "panel": 32
+  },
+  {
+   "area": "eastern_pkwy",
+   "year": 1951,
+   "point": "BK63",
+   "ll": [
+    -73.96628614862699,
+    40.67618353263049
+   ],
+   "arms": [
+    [
+     70,
+     "Underhill Avenue",
+     "70"
+    ],
+    [
+     71,
+     "Park Place",
+     "70"
+    ],
+    [
+     86,
+     "Park Place",
+     "70"
+    ],
+    [
+     96,
+     "Underhill Avenue",
+     "70"
+    ]
+   ],
+   "top_left": [
+    927,
+    30
+   ],
+   "source": "914bf22bc1398159ff72a2fca19bc931a53f28723529c8e02e5b4a0ba942ded5",
+   "panel": 33
+  },
+  {
+   "area": "charlotte_st",
+   "year": 1951,
+   "point": "BX56",
+   "ll": [
+    -73.89071354423673,
+    40.832409440175326
+   ],
+   "arms": [
+    [
+     12,
+     "Jennings Street",
+     "60"
+    ],
+    [
+     12,
+     "Jennings Street",
+     "60"
+    ],
+    [
+     30,
+     "Southern Boulevard",
+     "100"
+    ],
+    [
+     31,
+     "Southern Boulevard",
+     "100"
+    ]
+   ],
+   "top_left": [
+    925,
+    1283
+   ],
+   "source": "88c03c76e969c544455fa318e118f6c5ffbed8ed2d092dd4bbd77673f1377e35",
+   "panel": 34
+  },
+  {
+   "area": "charlotte_st",
+   "year": 2024,
+   "point": "BX63",
+   "ll": [
+    -73.88979109264137,
+    40.83209044444874
+   ],
+   "arms": [
+    [
+     1,
+     "Hoe Avenue",
+     "60"
+    ],
+    [
+     1,
+     "Hoe Avenue",
+     "60"
+    ],
+    [
+     12,
+     "Jennings Street",
+     "60"
+    ],
+    [
+     12,
+     "Jennings Street",
+     "60"
+    ]
+   ],
+   "top_left": [
+    1063,
+    1350
+   ],
+   "source": "8fed77324e98cc7ce82d23b9995be3bbf4f680eade73317e57ec5fcdda4d4c54",
+   "panel": 35
+  },
+  {
+   "area": "charlotte_st",
+   "year": 1951,
+   "point": "BX23",
+   "ll": [
+    -73.89630999591948,
+    40.83355284043933
+   ],
+   "arms": [
+    [
+     25,
+     "Boston Road",
+     "100"
+    ],
+    [
+     26,
+     "Boston Road",
+     "100"
+    ],
+    [
+     36,
+     "Prospect Avenue",
+     "100"
+    ],
+    [
+     37,
+     "Prospect Avenue",
+     "100"
+    ]
+   ],
+   "top_left": [
+    45,
+    1044
+   ],
+   "source": "88c03c76e969c544455fa318e118f6c5ffbed8ed2d092dd4bbd77673f1377e35",
+   "panel": 36
+  },
+  {
+   "area": "charlotte_st",
+   "year": 1924,
+   "point": "BX27",
+   "ll": [
+    -73.89527258305613,
+    40.83404033506286
+   ],
+   "arms": [
+    [
+     3,
+     "Bristow Street",
+     "60"
+    ],
+    [
+     25,
+     "Boston Road",
+     "100"
+    ],
+    [
+     35,
+     "Boston Road",
+     "100"
+    ]
+   ],
+   "top_left": [
+    202,
+    925
+   ],
+   "source": "ef0ddfc2a01ac6f10e5b6039de0d4e408f1e5b0808ef9af6eb1a191c05b2e4cd",
+   "panel": 37
+  },
+  {
+   "area": "eastern_pkwy",
+   "year": 1951,
+   "point": "BK57",
+   "ll": [
+    -73.9674881355656,
+    40.67547872949839
+   ],
+   "arms": [
+    [
+     87,
+     "Sterling Place",
+     "70"
+    ],
+    [
+     88,
+     "Sterling Place",
+     "70"
+    ],
+    [
+     89,
+     "Butler Place",
+     "70"
+    ]
+   ],
+   "top_left": [
+    752,
+    149
+   ],
+   "source": "914bf22bc1398159ff72a2fca19bc931a53f28723529c8e02e5b4a0ba942ded5",
+   "panel": 38
+  },
+  {
+   "area": "charlotte_st",
+   "year": 1951,
+   "point": "BX57",
+   "ll": [
+    -73.89064772320715,
+    40.83437680614841
+   ],
+   "arms": [
+    [
+     14,
+     "Minford Place",
+     "60"
+    ],
+    [
+     14,
+     "Minford Place",
+     "60"
+    ],
+    [
+     18,
+     "East 172 Street",
+     "60"
+    ],
+    [
+     18,
+     "East 172 Street",
+     "60"
+    ]
+   ],
+   "top_left": [
+    941,
+    874
+   ],
+   "source": "88c03c76e969c544455fa318e118f6c5ffbed8ed2d092dd4bbd77673f1377e35",
+   "panel": 39
+  },
+  {
+   "area": "charlotte_st",
+   "year": 1951,
+   "point": "BX21",
+   "ll": [
+    -73.89669216111301,
+    40.83196614387176
+   ],
+   "arms": [
+    [
+     6,
+     "Jennings Street",
+     "60"
+    ],
+    [
+     12,
+     "Jennings Street",
+     "60"
+    ],
+    [
+     38,
+     "Prospect Avenue",
+     "100"
+    ],
+    [
+     39,
+     "Prospect Avenue",
+     "100"
+    ]
+   ],
+   "top_left": [
+    3,
+    1365
+   ],
+   "source": "88c03c76e969c544455fa318e118f6c5ffbed8ed2d092dd4bbd77673f1377e35",
+   "panel": 40
+  },
+  {
+   "area": "charlotte_st",
+   "year": 1924,
+   "point": "BX67",
+   "ll": [
+    -73.88880290858734,
+    40.83373758191412
+   ],
+   "arms": [
+    [
+     1,
+     "Hoe Avenue",
+     "60"
+    ],
+    [
+     1,
+     "Hoe Avenue",
+     "60"
+    ],
+    [
+     18,
+     "East 172 Street",
+     "60"
+    ],
+    [
+     18,
+     "East 172 Street",
+     "60"
+    ]
+   ],
+   "top_left": [
+    1239,
+    1010
+   ],
+   "source": "ef0ddfc2a01ac6f10e5b6039de0d4e408f1e5b0808ef9af6eb1a191c05b2e4cd",
+   "panel": 41
+  },
+  {
+   "area": "charlotte_st",
+   "year": 1924,
+   "point": "BX37",
+   "ll": [
+    -73.89400064438507,
+    40.83224205350812
+   ],
+   "arms": [
+    [
+     10,
+     "Stebbins Avenue",
+     "60"
+    ],
+    [
+     12,
+     "Jennings Street",
+     "60"
+    ],
+    [
+     12,
+     "Jennings Street",
+     "60"
+    ]
+   ],
+   "top_left": [
+    387,
+    1308
+   ],
+   "source": "ef0ddfc2a01ac6f10e5b6039de0d4e408f1e5b0808ef9af6eb1a191c05b2e4cd",
+   "panel": 42
+  },
+  {
+   "area": "eastern_pkwy",
+   "year": 1924,
+   "point": "BK71",
+   "ll": [
+    -73.96313778288547,
+    40.674572503958935
+   ],
+   "arms": [
+    [
+     93,
+     "Sterling Place",
+     "70"
+    ],
+    [
+     97,
+     "Washington Avenue",
+     "80"
+    ],
+    [
+     101,
+     "Sterling Place",
+     "70"
+    ],
+    [
+     102,
+     "Washington Avenue",
+     "80"
+    ]
+   ],
+   "top_left": [
+    1351,
+    297
+   ],
+   "source": "d334126dd2274cba916668c2b0b62da636a26b90c77ce1152f7e5bf0f43ed2d8",
+   "panel": 43
+  },
+  {
+   "area": "eastern_pkwy",
+   "year": 1951,
+   "point": "BK72",
+   "ll": [
+    -73.96295345100738,
+    40.67358912642273
+   ],
+   "arms": [
+    [
+     92,
+     "St. John's Place",
+     "100"
+    ],
+    [
+     102,
+     "Washington Avenue",
+     "80"
+    ],
+    [
+     103,
+     "St. John's Place",
+     "70"
+    ],
+    [
+     104,
+     "Washington Avenue",
+     "80"
+    ]
+   ],
+   "top_left": [
+    1366,
+    452
+   ],
+   "source": "914bf22bc1398159ff72a2fca19bc931a53f28723529c8e02e5b4a0ba942ded5",
+   "panel": 44
+  },
+  {
+   "area": "eastern_pkwy",
+   "year": 2024,
+   "point": "BK63",
+   "ll": [
+    -73.96628614862699,
+    40.67618353263049
+   ],
+   "arms": [
+    [
+     70,
+     "Underhill Avenue",
+     "70"
+    ],
+    [
+     71,
+     "Park Place",
+     "70"
+    ],
+    [
+     86,
+     "Park Place",
+     "70"
+    ],
+    [
+     96,
+     "Underhill Avenue",
+     "70"
+    ]
+   ],
+   "top_left": [
+    922,
+    -3
+   ],
+   "source": "1adecfaa8f0287745e02c5434a3386ed9368b4a66b39a87956c2bfd225394c52",
+   "panel": 45
+  },
+  {
+   "area": "eastern_pkwy",
+   "year": 2024,
+   "point": "BK57",
+   "ll": [
+    -73.9674881355656,
+    40.67547872949839
+   ],
+   "arms": [
+    [
+     87,
+     "Sterling Place",
+     "70"
+    ],
+    [
+     88,
+     "Sterling Place",
+     "70"
+    ],
+    [
+     89,
+     "Butler Place",
+     "70"
+    ]
+   ],
+   "top_left": [
+    775,
+    118
+   ],
+   "source": "1adecfaa8f0287745e02c5434a3386ed9368b4a66b39a87956c2bfd225394c52",
+   "panel": 46
+  },
+  {
+   "area": "eastern_pkwy",
+   "year": 1951,
+   "point": "BK71",
+   "ll": [
+    -73.96313778288547,
+    40.674572503958935
+   ],
+   "arms": [
+    [
+     93,
+     "Sterling Place",
+     "70"
+    ],
+    [
+     97,
+     "Washington Avenue",
+     "80"
+    ],
+    [
+     101,
+     "Sterling Place",
+     "70"
+    ],
+    [
+     102,
+     "Washington Avenue",
+     "80"
+    ]
+   ],
+   "top_left": [
+    1357,
+    291
+   ],
+   "source": "914bf22bc1398159ff72a2fca19bc931a53f28723529c8e02e5b4a0ba942ded5",
+   "panel": 47
+  },
+  {
+   "area": "charlotte_st",
+   "year": 2024,
+   "point": "BX23",
+   "ll": [
+    -73.89630999591948,
+    40.83355284043933
+   ],
+   "arms": [
+    [
+     25,
+     "Boston Road",
+     "100"
+    ],
+    [
+     26,
+     "Boston Road",
+     "100"
+    ],
+    [
+     36,
+     "Prospect Avenue",
+     "100"
+    ],
+    [
+     37,
+     "Prospect Avenue",
+     "100"
+    ]
+   ],
+   "top_left": [
+    58,
+    1038
+   ],
+   "source": "8fed77324e98cc7ce82d23b9995be3bbf4f680eade73317e57ec5fcdda4d4c54",
+   "panel": 48
+  },
+  {
+   "area": "charlotte_st",
+   "year": 1951,
+   "point": "BX41",
+   "ll": [
+    -73.89313346366687,
+    40.833434580175926
+   ],
+   "arms": [
+    [
+     40,
+     "Louis Nine Boulevard",
+     "100"
+    ],
+    [
+     41,
+     "Louis Nine Boulevard",
+     "100"
+    ],
+    [
+     45,
+     "East 170 Street",
+     "60"
+    ],
+    [
+     46,
+     "East 170 Street",
+     "60"
+    ]
+   ],
+   "top_left": [
+    539,
+    1064
+   ],
+   "source": "88c03c76e969c544455fa318e118f6c5ffbed8ed2d092dd4bbd77673f1377e35",
+   "panel": 49
+  },
+  {
+   "area": "charlotte_st",
+   "year": 2024,
+   "point": "BX30",
+   "ll": [
+    -73.89494037732533,
+    40.83214240013752
+   ],
+   "arms": [
+    [
+     3,
+     "Bristow Street",
+     "60"
+    ],
+    [
+     3,
+     "Bristow Street",
+     "60"
+    ],
+    [
+     12,
+     "Jennings Street",
+     "60"
+    ],
+    [
+     12,
+     "Jennings Street",
+     "60"
+    ]
+   ],
+   "top_left": [
+    270,
+    1347
+   ],
+   "source": "8fed77324e98cc7ce82d23b9995be3bbf4f680eade73317e57ec5fcdda4d4c54",
+   "panel": 50
+  },
+  {
+   "area": "charlotte_st",
+   "year": 1924,
+   "point": "BX41",
+   "ll": [
+    -73.89313346366687,
+    40.833434580175926
+   ],
+   "arms": [
+    [
+     40,
+     "Louis Nine Boulevard",
+     "100"
+    ],
+    [
+     41,
+     "Louis Nine Boulevard",
+     "100"
+    ],
+    [
+     45,
+     "East 170 Street",
+     "60"
+    ],
+    [
+     46,
+     "East 170 Street",
+     "60"
+    ]
+   ],
+   "top_left": [
+    524,
+    1053
+   ],
+   "source": "ef0ddfc2a01ac6f10e5b6039de0d4e408f1e5b0808ef9af6eb1a191c05b2e4cd",
+   "panel": 51
+  },
+  {
+   "area": "charlotte_st",
+   "year": 1924,
+   "point": "BX56",
+   "ll": [
+    -73.89071354423673,
+    40.832409440175326
+   ],
+   "arms": [
+    [
+     12,
+     "Jennings Street",
+     "60"
+    ],
+    [
+     12,
+     "Jennings Street",
+     "60"
+    ],
+    [
+     30,
+     "Southern Boulevard",
+     "100"
+    ],
+    [
+     31,
+     "Southern Boulevard",
+     "100"
+    ]
+   ],
+   "top_left": [
+    904,
+    1298
+   ],
+   "source": "ef0ddfc2a01ac6f10e5b6039de0d4e408f1e5b0808ef9af6eb1a191c05b2e4cd",
+   "panel": 52
+  },
+  {
+   "area": "charlotte_st",
+   "year": 2024,
+   "point": "BX21",
+   "ll": [
+    -73.89669216111301,
+    40.83196614387176
+   ],
+   "arms": [
+    [
+     6,
+     "Jennings Street",
+     "60"
+    ],
+    [
+     12,
+     "Jennings Street",
+     "60"
+    ],
+    [
+     38,
+     "Prospect Avenue",
+     "100"
+    ],
+    [
+     39,
+     "Prospect Avenue",
+     "100"
+    ]
+   ],
+   "top_left": [
+    -35,
+    1367
+   ],
+   "source": "8fed77324e98cc7ce82d23b9995be3bbf4f680eade73317e57ec5fcdda4d4c54",
+   "panel": 53
+  },
+  {
+   "area": "charlotte_st",
+   "year": 2024,
+   "point": "BX57",
+   "ll": [
+    -73.89064772320715,
+    40.83437680614841
+   ],
+   "arms": [
+    [
+     14,
+     "Minford Place",
+     "60"
+    ],
+    [
+     14,
+     "Minford Place",
+     "60"
+    ],
+    [
+     18,
+     "East 172 Street",
+     "60"
+    ],
+    [
+     18,
+     "East 172 Street",
+     "60"
+    ]
+   ],
+   "top_left": [
+    932,
+    858
+   ],
+   "source": "8fed77324e98cc7ce82d23b9995be3bbf4f680eade73317e57ec5fcdda4d4c54",
+   "panel": 54
+  },
+  {
+   "area": "eastern_pkwy",
+   "year": 1924,
+   "point": "BK74",
+   "ll": [
+    -73.96278832153574,
+    40.67277309832947
+   ],
+   "arms": [
+    [
+     72,
+     "Washington Avenue",
+     "80"
+    ],
+    [
+     104,
+     "Washington Avenue",
+     "80"
+    ],
+    [
+     105,
+     "Lincoln Place",
+     "50"
+    ]
+   ],
+   "top_left": [
+    1385,
+    597
+   ],
+   "source": "d334126dd2274cba916668c2b0b62da636a26b90c77ce1152f7e5bf0f43ed2d8",
+   "panel": 55
+  },
+  {
+   "area": "eastern_pkwy",
+   "year": 1951,
+   "point": "BK18",
+   "ll": [
+    -73.97233845236738,
+    40.67004199292487
+   ],
+   "arms": [
+    [
+     109,
+     "Prospect Park West",
+     "100"
+    ],
+    [
+     113,
+     "Prospect Park West",
+     "100"
+    ],
+    [
+     115,
+     "Garfield Place",
+     "60"
+    ]
+   ],
+   "top_left": [
+    139,
+    1071
+   ],
+   "source": "914bf22bc1398159ff72a2fca19bc931a53f28723529c8e02e5b4a0ba942ded5",
+   "panel": 56
+  },
+  {
+   "area": "charlotte_st",
+   "year": 1951,
+   "point": "BX37",
+   "ll": [
+    -73.89400064438507,
+    40.83224205350812
+   ],
+   "arms": [
+    [
+     10,
+     "Stebbins Avenue",
+     "60"
+    ],
+    [
+     12,
+     "Jennings Street",
+     "60"
+    ],
+    [
+     12,
+     "Jennings Street",
+     "60"
+    ]
+   ],
+   "top_left": [
+    399,
+    1327
+   ],
+   "source": "88c03c76e969c544455fa318e118f6c5ffbed8ed2d092dd4bbd77673f1377e35",
+   "panel": 57
+  },
+  {
+   "area": "eastern_pkwy",
+   "year": 2024,
+   "point": "BK18",
+   "ll": [
+    -73.97233845236738,
+    40.67004199292487
+   ],
+   "arms": [
+    [
+     109,
+     "Prospect Park West",
+     "100"
+    ],
+    [
+     113,
+     "Prospect Park West",
+     "100"
+    ],
+    [
+     115,
+     "Garfield Place",
+     "60"
+    ]
+   ],
+   "top_left": [
+    138,
+    1052
+   ],
+   "source": "1adecfaa8f0287745e02c5434a3386ed9368b4a66b39a87956c2bfd225394c52",
+   "panel": 58
+  },
+  {
+   "area": "charlotte_st",
+   "year": 1951,
+   "point": "BX30",
+   "ll": [
+    -73.89494037732533,
+    40.83214240013752
+   ],
+   "arms": [
+    [
+     3,
+     "Bristow Street",
+     "60"
+    ],
+    [
+     3,
+     "Bristow Street",
+     "60"
+    ],
+    [
+     12,
+     "Jennings Street",
+     "60"
+    ],
+    [
+     12,
+     "Jennings Street",
+     "60"
+    ]
+   ],
+   "top_left": [
+    257,
+    1328
+   ],
+   "source": "88c03c76e969c544455fa318e118f6c5ffbed8ed2d092dd4bbd77673f1377e35",
+   "panel": 59
+  }
+ ]
+}

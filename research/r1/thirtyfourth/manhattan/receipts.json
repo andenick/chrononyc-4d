@@ -1,0 +1,871 @@
+{
+ "frozen": {
+  "design.json": "d157b5c1b220757b28941f851e1d5a5a1e0d50c8bd35bf2813695960b40c01ad",
+  "reserve.json": "0db9ebe7a73d84646c3e03b7234c2fe99e1725f010329e22c41b005999bf352f",
+  "axis.json": "910cbcdd6a2657a6087521089eb86a99953920a75088c1c0b249d54efff0a46d"
+ },
+ "sources": [
+  {
+   "id": "album",
+   "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22New+York%22+AND+%28%22album%22+OR+%22souvenir%22+OR+%22pictorial%22+OR+%22views%22+OR+%22glimpses%22%29%29+AND+year%3A%5B1880+TO+1910%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:54:19.372987+00:00",
+   "status": 200,
+   "bytes": 25136,
+   "sha256": "31cf9c1eedd8fea8fc625e5a9d7c23edc4da9a496f4535edc262b0caf3353da4"
+  },
+  {
+   "id": "anthem.001r.jpg",
+   "url": "https://archive.org/download/loc-broadsides-ephemer-2020780917-national-anthem-for-the-obsequies-of-the/001r.jpg",
+   "utc": "2026-12-27T14:55:05.361059+00:00",
+   "status": 200,
+   "bytes": 507853,
+   "sha256": "fa0198467b6a484e58117ad14119ba2f0375303e9a3bcc69c8c583a642cf4916"
+  },
+  {
+   "id": "anthem",
+   "url": "https://archive.org/metadata/loc-broadsides-ephemer-2020780917-national-anthem-for-the-obsequies-of-the",
+   "utc": "2026-12-27T14:54:44.490876+00:00",
+   "status": 200,
+   "bytes": 4961,
+   "sha256": "23a5216ec25612c90128675ad325e1fd946be94ebfc1e4a11f896b022510f801"
+  },
+  {
+   "id": "artist",
+   "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22Catalogue%22+AND+%22works+of+art%22%29+AND+creator%3A%28%22art+commission%22+OR+%22new+york%22%29+AND+year%3A%5B1900+TO+1929%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:55:44.742752+00:00",
+   "status": 200,
+   "bytes": 3211,
+   "sha256": "1a58d1c9bcdfb7a68233058ed1041dbe39f64f84d64682b56d04634e9b9c87e2"
+  },
+  {
+   "id": "c437",
+   "url": "https://archive.org/download/cu31924032640827/page/n437_w1200.jpg",
+   "utc": "2026-12-27T14:58:11.197466+00:00",
+   "status": 200,
+   "bytes": 56480,
+   "sha256": "eb81fb628d5a8ae105691a60311bb4b85b08e48bcc787d1b561ad319f21d733a"
+  },
+  {
+   "id": "c438",
+   "url": "https://archive.org/download/cu31924032640827/page/n438_w1200.jpg",
+   "utc": "2026-12-27T14:58:11.918368+00:00",
+   "status": 200,
+   "bytes": 326005,
+   "sha256": "21891159fafa6f6ded165a419225b7c5f576fa04933b646250dc238b203deb33"
+  },
+  {
+   "id": "c439",
+   "url": "https://archive.org/download/cu31924032640827/page/n439_w1200.jpg",
+   "utc": "2026-12-27T14:58:11.559996+00:00",
+   "status": 200,
+   "bytes": 332950,
+   "sha256": "d5578b8b09b4aebed580b87054625c699fed62e2e96c98422ae1dbdcfe488087"
+  },
+  {
+   "id": "c440",
+   "url": "https://archive.org/download/cu31924032640827/page/n440_w1200.jpg",
+   "utc": "2026-12-27T14:57:51.637262+00:00",
+   "status": 200,
+   "bytes": 75602,
+   "sha256": "7afc46a0b212f5927eb86f14302ed4dee982bea9858f42120d8591750161b285"
+  },
+  {
+   "id": "c441",
+   "url": "https://archive.org/download/cu31924032640827/page/n441_w1200.jpg",
+   "utc": "2026-12-27T14:57:51.051058+00:00",
+   "status": 200,
+   "bytes": 56480,
+   "sha256": "eb81fb628d5a8ae105691a60311bb4b85b08e48bcc787d1b561ad319f21d733a"
+  },
+  {
+   "id": "c444",
+   "url": "https://archive.org/download/cu31924032640827/page/n444_w1200.jpg",
+   "utc": "2026-12-27T14:57:51.261280+00:00",
+   "status": 200,
+   "bytes": 327616,
+   "sha256": "7ed57eebf72230470c01ab9513850182c0db1db8e9da3d609dfd3f1599adeb2e"
+  },
+  {
+   "id": "c663",
+   "url": "https://archive.org/download/cu31924032640827/page/n663_w1200.jpg",
+   "utc": "2026-12-27T14:57:52.260357+00:00",
+   "status": 200,
+   "bytes": 320917,
+   "sha256": "494d0d950068d5132ff9219e62c560027fd18958d4262c9336990dc205d9586d"
+  },
+  {
+   "id": "citybiz",
+   "url": "https://archive.org/advancedsearch.php?q=creator%3A%28%22New+York%22+OR+%22Board+of+Estimate%22+OR+%22City+of+New+York%22%29+AND+%28title%3A%28%22city+record%22+OR+%22board+of+estimate%22+OR+%22parks+department%22+OR+%22art+commission%22+OR+%22city+planning%22%29+OR+description%3A%28%22union+square%22+AND+%22park%22%29%29+AND+year%3A%5B1927+TO+1939%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:55:44.659282+00:00",
+   "status": 200,
+   "bytes": 1271,
+   "sha256": "fd9767c17483480c1c2d16a3ff6f2d183d4d5daddc4954d308e2acfb9379e6c6"
+  },
+  {
+   "id": "cornell1",
+   "url": "https://archive.org/metadata/cu31924032640835",
+   "utc": "2026-12-27T14:57:10.008190+00:00",
+   "status": 200,
+   "bytes": 6124,
+   "sha256": "17df92ed645ad7a5a0dd6a03b90498542409c48b3a446d9ceeca3d749fe77fd4"
+  },
+  {
+   "id": "cornell1.txt",
+   "url": "https://archive.org/download/cu31924032640835/cu31924032640835_djvu.txt",
+   "utc": "2026-12-27T14:57:12.403933+00:00",
+   "status": 200,
+   "bytes": 108011,
+   "sha256": "c61001730f8ceea1f6496964814ecac0d2db6607998e25527fa6d58778475214"
+  },
+  {
+   "id": "cornell2",
+   "url": "https://archive.org/metadata/cu31924032640827",
+   "utc": "2026-12-27T14:57:15.804801+00:00",
+   "status": 200,
+   "bytes": 132485,
+   "sha256": "85a001980c4112c25119aa7ba5143fb03ac81eeea723a69dc7ce865508f36dee"
+  },
+  {
+   "id": "cornell2.n",
+   "url": "https://archive.org/download/cu31924032640827/cu31924032640827_page_numbers.json",
+   "utc": "2026-12-27T14:57:21.954819+00:00",
+   "status": 200,
+   "bytes": 123945,
+   "sha256": "d8be09d9ea27f1eda2304d55a3d3725f4b2331f9d82039867007281a784b9e08"
+  },
+  {
+   "id": "cornell2.txt",
+   "url": "https://archive.org/download/cu31924032640827/cu31924032640827_djvu.txt",
+   "utc": "2026-12-27T14:57:18.956920+00:00",
+   "status": 200,
+   "bytes": 378436,
+   "sha256": "ecd2eb1265fe2dc7a2faef4a5dc1504c188f93e3c497e295972405e19c0ad50e"
+  },
+  {
+   "id": "estimate",
+   "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22Board+of+Estimate%22+OR+%22city+record%22+OR+%22Parks+Department%22+OR+%22Park+department%22+OR+%22New+York+City+Department+of+Parks%22%29+AND+year%3A%5B1930+TO+1938%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:54:18.644098+00:00",
+   "status": 200,
+   "bytes": 15175,
+   "sha256": "8d00a93f5e05a499f0121fa88135ec81d9f68e904cf58007605291c940e2a07b"
+  },
+  {
+   "id": "find",
+   "url": "https://archive.org/advancedsearch.php?q=%28title%3A%28%22New+York+Times%22%29+OR+collection%3Apub_new-york-times%29+AND+year%3A1955+AND+identifier%3A%2A1955-02-13%2A&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:56:41.413508+00:00",
+   "status": 200,
+   "bytes": 415,
+   "sha256": "e07e55fe3a2e047a7536b631ae4a2c392f0f31a8b8737e133ef81145a8034e0a"
+  },
+  {
+   "id": "hotel",
+   "url": "https://archive.org/metadata/arkivkopia.se-digmus-tek-TEKA0112527",
+   "utc": "2026-12-27T14:54:39.242965+00:00",
+   "status": 200,
+   "bytes": 2864,
+   "sha256": "53e8c369ee4c5c7772516c5f52fff2f855813955af682dc79716037994ba7a4e"
+  },
+  {
+   "id": "kit",
+   "url": "https://archive.org/advancedsearch.php?q=%28title%3A%28%22New+York+Times%22%29+OR+collection%3Apub_new-york-times%29+AND+date%3A%5B1955-02-12+TO+1955-02-14%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:56:32.853766+00:00",
+   "status": 200,
+   "bytes": 429,
+   "sha256": "cdea267a5a46583d38f036796e6e5a7ecd361f5ed6ae5caef841fcdb44b67352"
+  },
+  {
+   "id": "later",
+   "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22Union+Square%22+OR+%2214th+Street%22%29+AND+year%3A%5B1946+TO+1969%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:54:19.204876+00:00",
+   "status": 200,
+   "bytes": 8899,
+   "sha256": "744d898c07b4564690a4f9f1cc4b6ea1d367983186eb66df075b11224aeacfd9"
+  },
+  {
+   "id": "march",
+   "url": "https://archive.org/metadata/clevelandart-1942.1233-scene-in-union-squar",
+   "utc": "2026-12-27T14:54:40.191713+00:00",
+   "status": 200,
+   "bytes": 3736,
+   "sha256": "5ba53404e3491738c534f1bda1e1438f7eee948399407ddeff824b4fb83a0b94"
+  },
+  {
+   "id": "n10",
+   "url": "https://archive.org/download/statuesblinc/page/n10_w1200.jpg",
+   "utc": "2026-12-27T14:56:04.866907+00:00",
+   "status": 200,
+   "bytes": 395076,
+   "sha256": "8fde172f7241a416ac8d883e13297504e8ebd422e83b8085d9e2333889d7cd2b"
+  },
+  {
+   "id": "n12",
+   "url": "https://archive.org/download/statuesblinc/page/n12_w1200.jpg",
+   "utc": "2026-12-27T14:56:03.454585+00:00",
+   "status": 200,
+   "bytes": 202275,
+   "sha256": "7b814209292adf2c13e3966bad10d1383b68f47f4dbc6e04bfb910a0e285b746"
+  },
+  {
+   "id": "n18",
+   "url": "https://archive.org/download/statuesblinc/page/n18_w1200.jpg",
+   "utc": "2026-12-27T14:56:00.820246+00:00",
+   "status": 200,
+   "bytes": 445012,
+   "sha256": "7a89763a2244319852a06406dcfc699a4d0b052570c4c328c2756e42bc147490"
+  },
+  {
+   "id": "n20",
+   "url": "https://archive.org/download/statuesblinc/page/n20_w1200.jpg",
+   "utc": "2026-12-27T14:55:58.529785+00:00",
+   "status": 200,
+   "bytes": 579554,
+   "sha256": "6be7cca8bfed278332d1354e4f881c2652ff1776899045465bd2267bac62618e"
+  },
+  {
+   "id": "n22",
+   "url": "https://archive.org/download/statuesblinc/page/n22_w1200.jpg",
+   "utc": "2026-12-27T14:55:58.825285+00:00",
+   "status": 200,
+   "bytes": 577574,
+   "sha256": "99753bbee8b734b72d3d2b2aa512c66b3934a0a41d31e94572b2482f95e27502"
+  },
+  {
+   "id": "n24",
+   "url": "https://archive.org/download/statuesblinc/page/n24_w1200.jpg",
+   "utc": "2026-12-27T14:57:30.452375+00:00",
+   "status": 200,
+   "bytes": 486393,
+   "sha256": "ef4bd8acf530f49b208c14af97637b8e74009242b7f910a0e9df8632bf237cd5"
+  },
+  {
+   "id": "n26",
+   "url": "https://archive.org/download/statuesblinc/page/n26_w1200.jpg",
+   "utc": "2026-12-27T14:56:08.678831+00:00",
+   "status": 200,
+   "bytes": 398236,
+   "sha256": "2a9e6ba12ebd45099ad904a9dc4dc1c5535bef1ad8a01fbaf36682f1e7a97fd6"
+  },
+  {
+   "id": "n56",
+   "url": "https://archive.org/download/statuesblinc/page/n56_w1200.jpg",
+   "utc": "2026-12-27T14:56:01.430383+00:00",
+   "status": 200,
+   "bytes": 260113,
+   "sha256": "81c0db79123292fdb5370f01968a89d10678827a6fa026a1733b6371866f8025"
+  },
+  {
+   "id": "n58",
+   "url": "https://archive.org/download/statuesblinc/page/n58_w1200.jpg",
+   "utc": "2026-12-27T14:55:56.709283+00:00",
+   "status": 200,
+   "bytes": 465050,
+   "sha256": "5591ea2755a13bbb2a8c0307479ab7b1dbefc8de3b3a6c45402d55de00762e1f"
+  },
+  {
+   "id": "n6",
+   "url": "https://archive.org/download/statuesblinc/page/n6_w1200.jpg",
+   "utc": "2026-12-27T14:57:26.260982+00:00",
+   "status": 200,
+   "bytes": 418378,
+   "sha256": "fc01ed42f99326fa0477986df3ac3201ccb1f90bce955064da2886170c6ec8a2"
+  },
+  {
+   "id": "n62",
+   "url": "https://archive.org/download/statuesblinc/page/n62_w1200.jpg",
+   "utc": "2026-12-27T14:56:00.165524+00:00",
+   "status": 200,
+   "bytes": 615203,
+   "sha256": "20cf0e3d686bfed43c141c0ae7f1695abe702f42077680104db674486e6e1b3f"
+  },
+  {
+   "id": "n66",
+   "url": "https://archive.org/download/statuesblinc/page/n66_w1200.jpg",
+   "utc": "2026-12-27T14:56:08.604830+00:00",
+   "status": 200,
+   "bytes": 343730,
+   "sha256": "8abef834500a0cf1093d7d68eece482aa8079df4abdf8bdc8f7028dc5855eac5"
+  },
+  {
+   "id": "n68",
+   "url": "https://archive.org/download/statuesblinc/page/n68_w1200.jpg",
+   "utc": "2026-12-27T14:56:01.885891+00:00",
+   "status": 200,
+   "bytes": 506704,
+   "sha256": "9aa7ce89091d5d3f425a580043d29213591f0e395e173700d48da09bd921663e"
+  },
+  {
+   "id": "n70",
+   "url": "https://archive.org/download/statuesblinc/page/n70_w1200.jpg",
+   "utc": "2026-12-27T14:57:27.574618+00:00",
+   "status": 200,
+   "bytes": 536049,
+   "sha256": "1ff9b8aad2fb6b66fa239b6fb87842c5f69db7fa7114a73a5df42ac38d3666f1"
+  },
+  {
+   "id": "n72",
+   "url": "https://archive.org/download/statuesblinc/page/n72_w1200.jpg",
+   "utc": "2026-12-27T14:56:04.763907+00:00",
+   "status": 200,
+   "bytes": 624104,
+   "sha256": "5b4ddcd16e9b5e8474d3640a69c17d8a86d2ff9e5b8facc28bf98e5ca834bb64"
+  },
+  {
+   "id": "n8",
+   "url": "https://archive.org/download/statuesblinc/page/n8_w1200.jpg",
+   "utc": "2026-12-27T14:57:28.438972+00:00",
+   "status": 200,
+   "bytes": 194093,
+   "sha256": "20de4416a98c06c48f3f5bf69a9f672c7a8d20b987cd5bf95340bc6197b3a585"
+  },
+  {
+   "id": "news",
+   "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22Union+Square%22+OR+%2214th+Street%22%29+AND+year%3A%5B1930+TO+1938%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:54:18.966330+00:00",
+   "status": 200,
+   "bytes": 1961,
+   "sha256": "f4ac71a1232b6d70937be86801901a7ed13a8383a48766222f5f223ab97f679c"
+  },
+  {
+   "id": "old",
+   "url": "https://archive.org/advancedsearch.php?q=%28title%3A%28%22Union+Square%22+AND+%28%22New+York%22+OR+%22N+Y%22+OR+%22Manhattan%22%29%29+AND+mediatype%3Aimage%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:54:18.751721+00:00",
+   "status": 200,
+   "bytes": 12688,
+   "sha256": "579084abc0100467198f20bc31b5aceb13eb11bcdd9c45cd9d1efc184b6ea1ba"
+  },
+  {
+   "id": "park",
+   "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&search_context=data.cityofnewyork.us&q=monument&limit=10",
+   "utc": "2026-12-27T14:54:20.171705+00:00",
+   "status": 200,
+   "bytes": 64317,
+   "sha256": "bbe10262e8c2755fd41450a11c5859b5e41142686c2fbe1a1c5efd0782bb4039"
+  },
+  {
+   "id": "parks",
+   "url": "https://archive.org/metadata/annualreportofci1938newy",
+   "utc": "2026-12-27T14:56:49.626662+00:00",
+   "status": 200,
+   "bytes": 27511,
+   "sha256": "1c9a6f33893855fd30fd797880c32af4abfb9f8cfcba9ae141f9f484d9e96fe1"
+  },
+  {
+   "id": "parks.n",
+   "url": "https://archive.org/download/annualreportofci1938newy/annualreportofci1938newy_page_numbers.json",
+   "utc": "2026-12-27T14:56:53.757914+00:00",
+   "status": 200,
+   "bytes": 17733,
+   "sha256": "ca08f3f8f1e325d98d46d4de643464395aedc85c27c94c03c13dfce04990a65c"
+  },
+  {
+   "id": "parks.txt",
+   "url": "https://archive.org/download/annualreportofci1938newy/annualreportofci1938newy_djvu.txt",
+   "utc": "2026-12-27T14:56:50.509422+00:00",
+   "status": 200,
+   "bytes": 207593,
+   "sha256": "000b4e286b343d4a57e0bd9b4c3724a9d5f58a946a3ac3e3fe3984ef6cbac194"
+  },
+  {
+   "id": "permit",
+   "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&search_context=data.cityofnewyork.us&q=DOT+permits&limit=10",
+   "utc": "2026-12-27T14:54:20.020766+00:00",
+   "status": 200,
+   "bytes": 54459,
+   "sha256": "4956195aa4d9822d3493fdfe51b9243ed084dce983ed6c7cd89c9f24b772b4f8"
+  },
+  {
+   "id": "pipe",
+   "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&search_context=data.cityofnewyork.us&q=street+openings&limit=10",
+   "utc": "2026-12-27T14:54:20.139779+00:00",
+   "status": 200,
+   "bytes": 57810,
+   "sha256": "05d945534b8cd853be1ebcec2e0cf67026e810c0ce3c54175ed23746e4e6557d"
+  },
+  {
+   "id": "sewer",
+   "url": "https://data.cityofnewyork.us/resource/tqtj-sjs8.json?%24select=onstreetname%2Cfromstreetname%2Ctostreetname%2Cpermitnumber%2Cpreviouspermitnumber%2Cnextpermitnumber%2Cpermitissuedate%2Cissuedworkstartdate%2Cissuedworkenddate%2Cpermittypedesc%2Cpermitstatusshortdesc%2Capplicationtypeshortdesc%2Cpermitlinearfeet%2Cpermitestimatednumberofcuts&%24where=onstreetname+%3D+%27UNION+SQUARE+SOUTH%27+AND+issuedworkstartdate+between+%272022-01-01T00%3A00%3A00%27+and+%272024-12-31T23%3A59%3A59%27+AND+permittypedesc+like+%27%25SEWER%25%27&%24order=permitnumber",
+   "utc": "2026-12-27T14:55:45.378737+00:00",
+   "status": 200,
+   "bytes": 2537,
+   "sha256": "57d9fe5acecdf47aab8887f30be41d3331745c5277dc72d9d78e0389d4f86a5b"
+  },
+  {
+   "id": "stat",
+   "url": "https://archive.org/advancedsearch.php?q=title%3A%28%28%22statue%22+OR+%22Lincoln%22+OR+%22Washington%22%29+AND+%22Union+Square%22%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:54:18.845287+00:00",
+   "status": 200,
+   "bytes": 13418,
+   "sha256": "dcb20df99d82b5421f14190fdf7e74e43cadc26dedf7514a3d04207d3d3bb95a"
+  },
+  {
+   "id": "statue",
+   "url": "https://archive.org/metadata/statuesblinc",
+   "utc": "2026-12-27T14:54:38.930172+00:00",
+   "status": 200,
+   "bytes": 23404,
+   "sha256": "21d941cbf26a1c7bb5f070b11b1cbfb233a154af6fd0fe76af9f0c1f849ff83c"
+  },
+  {
+   "id": "statue.statuesblinc_djvu.txt",
+   "url": "https://archive.org/download/statuesblinc/statuesblinc_djvu.txt",
+   "utc": "2026-12-27T14:55:06.159358+00:00",
+   "status": 200,
+   "bytes": 67151,
+   "sha256": "29e563b404daf881a7290251175a98f5f13fe6f9ab30156e640b79150d2344d1"
+  },
+  {
+   "id": "stmaps",
+   "url": "https://archive.org/download/statuesblinc/statuesblinc_djvu.xml",
+   "utc": "2026-12-27T14:55:35.611389+00:00",
+   "status": 200,
+   "bytes": 784052,
+   "sha256": "01c6cf0b3bfd6f481d9d97c4d9b2747f438363d8991444164f2332950e839a04"
+  },
+  {
+   "id": "streets",
+   "url": "https://data.cityofnewyork.us/resource/tqtj-sjs8.json?%24select=boroughname%2Constreetname%2Cpermittypedesc%2Ccount%28%2A%29+AS+rows&%24where=onstreetname+like+%27UNION+SQUARE%25%27++AND+issuedworkstartdate+between+%272022-01-01T00%3A00%3A00%27+and+%272024-12-31T23%3A59%3A59%27&%24limit=500&%24group=boroughname%2Constreetname%2Cpermittypedesc",
+   "utc": "2026-12-27T14:55:13.009542+00:00",
+   "status": 200,
+   "bytes": 5533,
+   "sha256": "e506f16c59ffc5b446961e38cc919295a667a881316f56ce57249386fec6ffba"
+  },
+  {
+   "id": "sumter",
+   "url": "https://archive.org/metadata/clevelandart-1942.1471-great-sumter-meeting",
+   "utc": "2026-12-27T14:54:41.314617+00:00",
+   "status": 200,
+   "bytes": 3767,
+   "sha256": "fb2ba5cee125a2ab3cb20f7944266b87d68cf8125e8d2200509edf2db2585894"
+  },
+  {
+   "id": "tamm.150thanniversary00tamm_djvu.txt",
+   "url": "https://archive.org/download/150thanniversary00tamm/150thanniversary00tamm_djvu.txt",
+   "utc": "2026-12-27T14:55:12.067859+00:00",
+   "status": 200,
+   "bytes": 279143,
+   "sha256": "5bb8ac522d6203b94033a195d818bb677e17113133ee4f5d6bdd3f4c755afc88"
+  },
+  {
+   "id": "tamm",
+   "url": "https://archive.org/metadata/150thanniversary00tamm",
+   "utc": "2026-12-27T14:54:43.918423+00:00",
+   "status": 200,
+   "bytes": 35002,
+   "sha256": "8f79b46e852cce8985ba3699d1dd40253eff67da94c8025e99245e71ac9be39e"
+  },
+  {
+   "id": "tamm50",
+   "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22tammany%22+OR+%22union+square%22%29+AND+creator%3A%28%22tammany%22+OR+%22new+york%22%29+AND+year%3A%5B1946+TO+1969%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:55:44.499428+00:00",
+   "status": 200,
+   "bytes": 467,
+   "sha256": "fb2e93ac7d002b2e473fcf15dacef9e266a058a9e716ccb447d549128db32fcc"
+  },
+  {
+   "id": "tammaps",
+   "url": "https://archive.org/download/150thanniversary00tamm/150thanniversary00tamm_page_numbers.json",
+   "utc": "2026-12-27T14:55:43.894943+00:00",
+   "status": 200,
+   "bytes": 24876,
+   "sha256": "1b9b0335ae9bc0e5752ba799ea6c0781a254ce8b13930a1bf24656c1a03858b3"
+  },
+  {
+   "id": "works1",
+   "url": "https://archive.org/metadata/catalogueofworks01newy",
+   "utc": "2026-12-27T14:56:49.207017+00:00",
+   "status": 200,
+   "bytes": 127502,
+   "sha256": "7d79fd981f75b51737b1cce2ba781bdfcc9987c78df54e8679a31547d07d9467"
+  },
+  {
+   "id": "works2",
+   "url": "https://archive.org/metadata/catalogueofworks02newy",
+   "utc": "2026-12-27T14:56:48.389659+00:00",
+   "status": 200,
+   "bytes": 47429,
+   "sha256": "670627084f847e4f461b2a80aee6ecbe9b3857911a9c7e49b19e25e91ac2281a"
+  },
+  {
+   "id": "works3",
+   "url": "https://archive.org/metadata/catalogworksnewyork00artc",
+   "utc": "2026-12-27T14:57:10.758053+00:00",
+   "status": 200,
+   "bytes": 48694,
+   "sha256": "05ee7627239f281e6277b866ce9c40003b1c107d8305ca6343dfb666cf7f1136"
+  },
+  {
+   "id": "works3.n",
+   "url": "https://archive.org/download/catalogworksnewyork00artc/catalogworksnewyork00artc_page_numbers.json",
+   "utc": "2026-12-27T14:57:13.612810+00:00",
+   "status": 200,
+   "bytes": 38836,
+   "sha256": "4da98a7a518429a200174bbcd1901f7ed79a092012c403181b2020a2729acc89"
+  },
+  {
+   "id": "works3.txt",
+   "url": "https://archive.org/download/catalogworksnewyork00artc/catalogworksnewyork00artc_djvu.txt",
+   "utc": "2026-12-27T14:57:12.515698+00:00",
+   "status": 200,
+   "bytes": 116276,
+   "sha256": "f6cb9f592eaeb43891e4ed47aa9b45cdeb16b69b8315b79cceb31327ad9cb2da"
+  },
+  {
+   "id": "shep.75.jpg",
+   "url": "https://archive.org/download/sheppsnewyorkcit00shep_0/page/n75.jpg",
+   "utc": "2026-12-27T13:05:21.999890+00:00",
+   "status": 200,
+   "bytes": 596317,
+   "sha256": "262a7373b9527c241448dbbb5ea132af53ba2095eae46d508270cb2d776da50f"
+  },
+  {
+   "id": "shep.352.jpg",
+   "url": "https://archive.org/download/sheppsnewyorkcit00shep_0/page/n352.jpg",
+   "utc": "2026-12-27T13:05:23.154811+00:00",
+   "status": 200,
+   "bytes": 489634,
+   "sha256": "0ab7ddc384d14b8257a31974a69ade273eb6ff9130e2a0e3ec98431a41213acc"
+  },
+  {
+   "id": "hobb.89.jpg",
+   "url": "https://archive.org/download/illustratednewyo01hobb/page/n89.jpg",
+   "utc": "2026-12-27T13:06:11.288877+00:00",
+   "status": 200,
+   "bytes": 1009140,
+   "sha256": "5be319780785773bbfcf867a3863792828c87acdd67bf5f23183d4ed1d71c16f"
+  },
+  {
+   "id": "hobb.91.jpg",
+   "url": "https://archive.org/download/illustratednewyo01hobb/page/n91.jpg",
+   "utc": "2026-12-27T13:07:16.066903+00:00",
+   "status": 200,
+   "bytes": 846394,
+   "sha256": "cb8de0ca2a4c40a547cbc908ed4f8c23e2e2d5a4fe1a90bde9bad4d5430f7412"
+  },
+  {
+   "id": "ap.txt",
+   "url": "https://archive.org/download/newyorkillustrat01appl/newyorkillustrat01appl_djvu.txt",
+   "utc": "2026-12-27T13:04:00.339260+00:00",
+   "status": 200,
+   "bytes": 425830,
+   "sha256": "7f959f198cc69a50bf0d324407d95aec4cffe33605b4d340266486c37919578d"
+  },
+  {
+   "id": "jenk2.s266.jpg",
+   "url": "https://archive.org/download/greateststreeti00jenk/page/n266_w1200.jpg",
+   "utc": "2026-12-27T14:06:07.413508+00:00",
+   "status": 200,
+   "bytes": 580298,
+   "sha256": "d05d6e1e410a6ff3cf9599e0b5ccaca97b9edef130c5d4060c85a014c5314c82",
+   "size": [
+    1943,
+    3262
+   ],
+   "private_preview_sha256": "70750b55f5a4ed2368628c35874efae52a4a073402905c8c934b6fd14e165300"
+  }
+ ],
+ "prior_sha256": "8b2dd2337235c489e2d117c722d689f5c3380fe36cf04005def994ab35e1d9b3",
+ "test": {
+  "liberty": {
+   "axis": 2.5689,
+   "stress": {
+    "12": [
+     2.2413,
+     2.9656
+    ],
+    "30": [
+     1.8599,
+     3.6701
+    ]
+   },
+   "earlier": [
+    0.4674,
+    0.661
+   ]
+  },
+  "lafayette": {
+   "axis": 2.0362,
+   "stress": {
+    "12": [
+     1.7173,
+     2.45
+    ],
+    "30": [
+     1.3143,
+     3.294
+    ]
+   },
+   "earlier": [
+    0.6866,
+    0.557
+   ]
+  }
+ },
+ "permits": [
+  {
+   "onstreetname": "UNION SQUARE SOUTH",
+   "fromstreetname": "4 AVENUE",
+   "tostreetname": "EAST   14 STREET",
+   "permitnumber": "M012024068B10",
+   "nextpermitnumber": "M012024101A97",
+   "permitissuedate": "2024-03-08T15:01:30.000",
+   "issuedworkstartdate": "2024-03-08T15:01:30.000",
+   "issuedworkenddate": "2024-05-01T23:59:59.000",
+   "permittypedesc": "DEP CONTRACTOR MAJOR INSTALLATION SEWER",
+   "permitstatusshortdesc": "EXPIRED UNDER GUARANTEE",
+   "applicationtypeshortdesc": "New",
+   "permitlinearfeet": "250"
+  },
+  {
+   "onstreetname": "UNION SQUARE SOUTH",
+   "fromstreetname": "4 AVENUE",
+   "tostreetname": "EAST   14 STREET",
+   "permitnumber": "M012024101A97",
+   "previouspermitnumber": "M012024068B10",
+   "nextpermitnumber": "M012024117A20",
+   "permitissuedate": "2024-04-10T15:39:46.000",
+   "issuedworkstartdate": "2024-04-10T15:39:46.000",
+   "issuedworkenddate": "2024-05-01T23:59:59.000",
+   "permittypedesc": "DEP CONTRACTOR MAJOR INSTALLATION SEWER",
+   "permitstatusshortdesc": "EXPIRED UNDER GUARANTEE",
+   "applicationtypeshortdesc": "Amend and Reissue",
+   "permitlinearfeet": "250"
+  },
+  {
+   "onstreetname": "UNION SQUARE SOUTH",
+   "fromstreetname": "4 AVENUE",
+   "tostreetname": "EAST   14 STREET",
+   "permitnumber": "M012024117A20",
+   "previouspermitnumber": "M012024101A97",
+   "nextpermitnumber": "M012024208B46",
+   "permitissuedate": "2024-04-26T08:20:18.000",
+   "issuedworkstartdate": "2024-05-02T00:00:00.000",
+   "issuedworkenddate": "2024-07-30T23:59:59.000",
+   "permittypedesc": "DEP CONTRACTOR MAJOR INSTALLATION SEWER",
+   "permitstatusshortdesc": "EXPIRED UNDER GUARANTEE",
+   "applicationtypeshortdesc": "Renew",
+   "permitlinearfeet": "250"
+  },
+  {
+   "onstreetname": "UNION SQUARE SOUTH",
+   "fromstreetname": "4 AVENUE",
+   "tostreetname": "EAST   14 STREET",
+   "permitnumber": "M012024208B46",
+   "previouspermitnumber": "M012024117A20",
+   "nextpermitnumber": "M012024302B77",
+   "permitissuedate": "2024-07-26T12:53:18.000",
+   "issuedworkstartdate": "2024-07-31T00:00:00.000",
+   "issuedworkenddate": "2024-10-28T23:59:59.000",
+   "permittypedesc": "DEP CONTRACTOR MAJOR INSTALLATION SEWER",
+   "permitstatusshortdesc": "EXPIRED UNDER GUARANTEE",
+   "applicationtypeshortdesc": "Renew",
+   "permitlinearfeet": "250"
+  },
+  {
+   "onstreetname": "UNION SQUARE SOUTH",
+   "fromstreetname": "4 AVENUE",
+   "tostreetname": "EAST   14 STREET",
+   "permitnumber": "M012024302B77",
+   "previouspermitnumber": "M012024208B46",
+   "nextpermitnumber": "M012025006A27",
+   "permitissuedate": "2024-10-28T15:57:01.000",
+   "issuedworkstartdate": "2024-10-29T00:00:00.000",
+   "issuedworkenddate": "2024-12-31T23:59:59.000",
+   "permittypedesc": "DEP CONTRACTOR MAJOR INSTALLATION SEWER",
+   "permitstatusshortdesc": "EXPIRED UNDER GUARANTEE",
+   "applicationtypeshortdesc": "Renew",
+   "permitlinearfeet": "250"
+  }
+ ],
+ "captures": [
+  {
+   "path": "field-c/1280-MN-1951.jpg",
+   "index": "d95e1a90d59b86e5753625fb5f0872e5431f42ee627a19fc16223d0add0162be",
+   "sha256": "6870288a02a4cbb9c20293ec77612830c6a63c0a6b3e6906983833bc9a53b147"
+  },
+  {
+   "path": "field-c/1280-MN-1996.jpg",
+   "index": "d95e1a90d59b86e5753625fb5f0872e5431f42ee627a19fc16223d0add0162be",
+   "sha256": "1b2030d4049c7ac656cd1ee2b384a421a9317bd95190ca6994ae5e37f71c24ff"
+  },
+  {
+   "path": "field-c/1280-MN-2024.jpg",
+   "index": "d95e1a90d59b86e5753625fb5f0872e5431f42ee627a19fc16223d0add0162be",
+   "sha256": "2568d980105762e0d2d36843b380e91ba512ee9bf325d3e651265f61f1eeb732"
+  },
+  {
+   "path": "field-c/1280-MN-latest-card.jpg",
+   "index": "d95e1a90d59b86e5753625fb5f0872e5431f42ee627a19fc16223d0add0162be",
+   "sha256": "2568d980105762e0d2d36843b380e91ba512ee9bf325d3e651265f61f1eeb732"
+  },
+  {
+   "path": "field-c/1280-MN-latest-plate.jpg",
+   "index": "d95e1a90d59b86e5753625fb5f0872e5431f42ee627a19fc16223d0add0162be",
+   "sha256": "80ebe18009ca59a2b97b7c396b3460bc6572938bb4fadc60f48e4356d83df8d8"
+  },
+  {
+   "path": "field-c/1280-MN-latest-zoom.jpg",
+   "index": "d95e1a90d59b86e5753625fb5f0872e5431f42ee627a19fc16223d0add0162be",
+   "sha256": "3440d2db9e7c4872f98f50fb66b87878777501cc99c03f36dbef7362ec4e5619"
+  },
+  {
+   "path": "field-c/1280-MN-new-card.jpg",
+   "index": "d95e1a90d59b86e5753625fb5f0872e5431f42ee627a19fc16223d0add0162be",
+   "sha256": "47a62a9919b9d4641cd86fac751dbc406dadbd8f6e77cbacab23934cc412433b"
+  },
+  {
+   "path": "field-c/1280-MN-new-plate.jpg",
+   "index": "d95e1a90d59b86e5753625fb5f0872e5431f42ee627a19fc16223d0add0162be",
+   "sha256": "3eeae207ad47a2718b14f3d449594479dd6813291724605bff9dac274679e298"
+  },
+  {
+   "path": "field-c/1280-MN-new-zoom.jpg",
+   "index": "d95e1a90d59b86e5753625fb5f0872e5431f42ee627a19fc16223d0add0162be",
+   "sha256": "e7618ab60388baa2bd68b6213c568b6cde3a60cafeb3f4554190496874021fb3"
+  },
+  {
+   "path": "field-c/1280-MN-prior-card.jpg",
+   "index": "d95e1a90d59b86e5753625fb5f0872e5431f42ee627a19fc16223d0add0162be",
+   "sha256": "12c5f698c5d878829c6b38f4ebc00da3abec7ceeae3dc057654995a41195a52e"
+  },
+  {
+   "path": "field-c/1280-MN-prior-plate.jpg",
+   "index": "d95e1a90d59b86e5753625fb5f0872e5431f42ee627a19fc16223d0add0162be",
+   "sha256": "3b36ad563bce4e2580d30db3714899e224d9134436c4f1468a4d436f372873f1"
+  },
+  {
+   "path": "field-c/1280-MN-prior-zoom.jpg",
+   "index": "d95e1a90d59b86e5753625fb5f0872e5431f42ee627a19fc16223d0add0162be",
+   "sha256": "d1eb3fc5f1f2ef9ca4b113b30fd772df838a18e7e54aa588b78e8a872566dcf5"
+  },
+  {
+   "path": "field-c/1280-MN-records.jpg",
+   "index": "d95e1a90d59b86e5753625fb5f0872e5431f42ee627a19fc16223d0add0162be",
+   "sha256": "35e5be539d31d0cb982e5a26dbe2d0517ba830a7e02033dc332f46f9f8eb127a"
+  },
+  {
+   "path": "field-c/1280-MN-register.jpg",
+   "index": "d95e1a90d59b86e5753625fb5f0872e5431f42ee627a19fc16223d0add0162be",
+   "sha256": "5f221774e55dfa606503bec7b8e9afd5bba985b8c3fdcc7a8791faae1cc81447"
+  },
+  {
+   "path": "field-c/320-MN-latest-card.jpg",
+   "index": "d95e1a90d59b86e5753625fb5f0872e5431f42ee627a19fc16223d0add0162be",
+   "sha256": "30a07e81e19eae923331eef67ffbefaa90d52507d9daf8d1d958ee65b5a7f2ff"
+  },
+  {
+   "path": "field-c/320-MN-latest-plate.jpg",
+   "index": "d95e1a90d59b86e5753625fb5f0872e5431f42ee627a19fc16223d0add0162be",
+   "sha256": "9759045451b122609ab7c70c78e5956f69918a797df8f95c61fed685af08d863"
+  },
+  {
+   "path": "field-c/320-MN-latest-zoom.jpg",
+   "index": "d95e1a90d59b86e5753625fb5f0872e5431f42ee627a19fc16223d0add0162be",
+   "sha256": "fef742029288522b1d7e6ad6b369ec65a88e7c85e489870d7eea7f6abc1d8dcf"
+  },
+  {
+   "path": "field-c/320-MN-new-card.jpg",
+   "index": "d95e1a90d59b86e5753625fb5f0872e5431f42ee627a19fc16223d0add0162be",
+   "sha256": "714fef671b908540be8e7dff6c423097126211085f1616e4df5b8d6b019ac8ac"
+  },
+  {
+   "path": "field-c/320-MN-new-plate.jpg",
+   "index": "d95e1a90d59b86e5753625fb5f0872e5431f42ee627a19fc16223d0add0162be",
+   "sha256": "b5842ad3df5cc17f5c84580db825d9f1ec9184f76bb4318c297a4423c4f9c28f"
+  },
+  {
+   "path": "field-c/320-MN-new-zoom.jpg",
+   "index": "d95e1a90d59b86e5753625fb5f0872e5431f42ee627a19fc16223d0add0162be",
+   "sha256": "af9ae2fbf603f8e595633fdb2f0fdd988710861539a212777525bd49abd21bf4"
+  },
+  {
+   "path": "field-c/320-MN-prior-card.jpg",
+   "index": "d95e1a90d59b86e5753625fb5f0872e5431f42ee627a19fc16223d0add0162be",
+   "sha256": "03053ac3c52b3f35d1379847cd76fd5add13352e283ee4cbe9498d836e4ba981"
+  },
+  {
+   "path": "field-c/320-MN-prior-plate.jpg",
+   "index": "d95e1a90d59b86e5753625fb5f0872e5431f42ee627a19fc16223d0add0162be",
+   "sha256": "3aa5ad9500694b0aa9b2a3cd9258ff29d5525d81c9704ca782f1b39654c95a56"
+  },
+  {
+   "path": "field-c/320-MN-prior-zoom.jpg",
+   "index": "d95e1a90d59b86e5753625fb5f0872e5431f42ee627a19fc16223d0add0162be",
+   "sha256": "0545f64ada4253c7c6b09dfa1cffcfd994039f7b4b4ffc7f409f525a06dc5b67"
+  },
+  {
+   "path": "field-c/320-MN-records.jpg",
+   "index": "d95e1a90d59b86e5753625fb5f0872e5431f42ee627a19fc16223d0add0162be",
+   "sha256": "30a07e81e19eae923331eef67ffbefaa90d52507d9daf8d1d958ee65b5a7f2ff"
+  },
+  {
+   "path": "field-c/320-MN-register.jpg",
+   "index": "d95e1a90d59b86e5753625fb5f0872e5431f42ee627a19fc16223d0add0162be",
+   "sha256": "86b346b632b7b3d7f767570ab0ded65baba2c2ab7ab9e429597e647f3f01a8cc"
+  },
+  {
+   "path": "field-c/390-MN-records.jpg",
+   "index": "d95e1a90d59b86e5753625fb5f0872e5431f42ee627a19fc16223d0add0162be",
+   "sha256": "234fbfbc20c573ec92bb1a0df104ddcbc430fe3955af1ff545e07fa835da8c68"
+  },
+  {
+   "path": "links-c/1280-MN-page.jpg",
+   "index": "d95e1a90d59b86e5753625fb5f0872e5431f42ee627a19fc16223d0add0162be",
+   "sha256": "47ac43775c65ec01f7dfcba63ff77021a0347e1493ed658cdcafe1d72b37add0"
+  },
+  {
+   "path": "links-c/1280-MN-top.jpg",
+   "index": "d95e1a90d59b86e5753625fb5f0872e5431f42ee627a19fc16223d0add0162be",
+   "sha256": "c547c34378b76d0039ca938e18ba53e6b8f179e4370d9526a7d3fec8498c8c5b"
+  },
+  {
+   "path": "links-c/1280-MN-trace.jpg",
+   "index": "d95e1a90d59b86e5753625fb5f0872e5431f42ee627a19fc16223d0add0162be",
+   "sha256": "8c418321d6ee7532906be9227bfdfb8dff442da5733239aa1c27200c94f9858e"
+  },
+  {
+   "path": "links-c/320-MN-page.jpg",
+   "index": "d95e1a90d59b86e5753625fb5f0872e5431f42ee627a19fc16223d0add0162be",
+   "sha256": "feaf6c76455bd3151881dfcc03b977f91ac0a4f47198269381af476eeeac09d1"
+  },
+  {
+   "path": "links-c/320-MN-top.jpg",
+   "index": "d95e1a90d59b86e5753625fb5f0872e5431f42ee627a19fc16223d0add0162be",
+   "sha256": "eb5d113f8af5274d75ff9f8590cf2a1c5bd750231af0b8676bef22002e41ee5e"
+  },
+  {
+   "path": "links-c/320-MN-trace.jpg",
+   "index": "d95e1a90d59b86e5753625fb5f0872e5431f42ee627a19fc16223d0add0162be",
+   "sha256": "77ee4a0ac6336e5aef4387bd49e24bb7cd1f42b672b31519a40d033868f6b387"
+  },
+  {
+   "path": "areas-c/union_square-1924-1924.jpg",
+   "index": "77dc5b7bd33a6d2ada6383040b44a4da2342958174e92b51b3abb7c48b23236f",
+   "sha256": "7298e9a111733ba307bf78602af8a57ca6b1c7070ece6184ffc73f7e91d8d118"
+  },
+  {
+   "path": "areas-c/union_square-1924-2026.jpg",
+   "index": "77dc5b7bd33a6d2ada6383040b44a4da2342958174e92b51b3abb7c48b23236f",
+   "sha256": "d9ec0f02c1fb9e27b51168505fc21ce05e017795af378f4f4b9bcd0849e2d10e"
+  },
+  {
+   "path": "areas-c/union_square-1951-2026.jpg",
+   "index": "77dc5b7bd33a6d2ada6383040b44a4da2342958174e92b51b3abb7c48b23236f",
+   "sha256": "5b32b5b7c239d6ffab8e413e318c53f2344e6984ac219c8e4955f38b9dced488"
+  },
+  {
+   "path": "areas-c/union_square-1996-2026.jpg",
+   "index": "77dc5b7bd33a6d2ada6383040b44a4da2342958174e92b51b3abb7c48b23236f",
+   "sha256": "f1bb5dca13175863e117792c1be5bd19eb95f688dacf2bc34737e85a9498d1f8"
+  },
+  {
+   "path": "areas-c/union_square-2024-2026.jpg",
+   "index": "77dc5b7bd33a6d2ada6383040b44a4da2342958174e92b51b3abb7c48b23236f",
+   "sha256": "c8794a9e92a70e0d51fd61933a2ad01dbb1d4eb5fb506071e564e78870694710"
+  }
+ ],
+ "misses": [
+  "Wildcard 1955 issue metadata timed out",
+  "works1 and works2 metadata only, excluded contributor"
+ ],
+ "release": false
+}

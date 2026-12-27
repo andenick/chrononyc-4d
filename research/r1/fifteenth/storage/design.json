@@ -1,0 +1,10 @@
+{
+  "public":false,
+  "accepted":false,
+  "input":"R1N C emitted full site and compact pack with pinned independent QA inventories. Reapply to the R1O staging tree without changing it.",
+  "limits":{"aggregate":47185920,"active":26214400,"max_file":10000000},
+  "coverage":"Retain all files except materials_ktx2_2k/*. Check the source and the exact path inventory including copies and otherwise unreferenced files. Reject links, outside paths, nonmatching hashes, broken pins and ambiguous URL ownership. Track source, per-URL bodies, aliases and archive framing separately. Compact review alone cannot stand in for full.",
+  "cost":"Compute actual byte costs from content. Test raw vs gzip, Brotli, Zstandard and a cross-file solid reference, with independent restoration checks. Compare image-only and already-packed raster/texture totals against aggregate as conditional floors, without assuming hard entropy lower bounds. Contrast active full pilot resources against review and compact per-area paths, loading special modes separately and reporting combinations. Budgets concern bytes, never GPU memory or time.",
+  "challenge":"Remove one mesh, swap one genuine date strip, mutate one compressed body and challenge a traversal path. Every defect must be detected without modifying a source tree or writing an altered archive to disk.",
+  "scope":"Local private diagnostics only. No outbound requests, publishing, uploads, or historical approval."
+}

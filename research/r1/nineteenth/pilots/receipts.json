@@ -1,0 +1,932 @@
+[
+  {
+    "key": "arch0",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22record+and+guide%22%29+AND+year%3A1920&rows=30&output=json&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year",
+    "utc": "2026-12-27T08:37:08.354889+00:00",
+    "sha256": "c66f784b5e0f16dbccf374f456c95fad733bd0c230d26c773b25eab684a4af3d",
+    "http": 200,
+    "public": false,
+    "media": "application/json",
+    "bytes": 282
+  },
+  {
+    "key": "arch1",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22real+estate+record%22%29+AND+year%3A1920&rows=30&output=json&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year",
+    "utc": "2026-12-27T08:37:08.355235+00:00",
+    "sha256": "0984c2686c3b9c32414094bbfd56e53be3b3b36ea5232b36740f37095c8dd5a4",
+    "http": 200,
+    "public": false,
+    "media": "application/json",
+    "bytes": 417
+  },
+  {
+    "key": "arch2",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22Brooklyn+Public+Library%22%29+AND+year%3A%5B1938+TO+1950%5D&rows=30&output=json&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year",
+    "utc": "2026-12-27T08:37:08.357466+00:00",
+    "sha256": "e52985969c69ad8d88c9516de5683066a1ad15aef58c81bd31d2008ba9788c70",
+    "http": 200,
+    "public": false,
+    "media": "application/json",
+    "bytes": 316
+  },
+  {
+    "key": "arch3",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22Brooklyn+Public+Library%22%29+AND+mediatype%3Aimage&rows=30&output=json&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year",
+    "utc": "2026-12-27T08:37:08.605242+00:00",
+    "sha256": "a71d87782600d6da8ed4acf21a88f43a5fa5b4cb437db9439a3c2600ed90b006",
+    "http": 200,
+    "public": false,
+    "media": "application/json",
+    "bytes": 308
+  },
+  {
+    "key": "arch4",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28architectural+record%29+AND+year%3A1941&rows=30&output=json&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year",
+    "utc": "2026-12-27T08:37:08.620477+00:00",
+    "sha256": "02ed94d5ae9eeef334228e5da9eb164c06da2ddf9a27ad7f485600cd91d05166",
+    "http": 200,
+    "public": false,
+    "media": "application/json",
+    "bytes": 3279
+  },
+  {
+    "key": "arch5",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28american+architect%29+AND+year%3A1921&rows=30&output=json&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year",
+    "utc": "2026-12-27T08:37:08.781481+00:00",
+    "sha256": "52d57f120940f7751cc17f4a2f183828ab1685834e2bdc170fff08a6ab5dc846",
+    "http": 200,
+    "public": false,
+    "media": "application/json",
+    "bytes": 5281
+  },
+  {
+    "key": "col",
+    "url": "https://rerecord.library.columbia.edu/",
+    "utc": "2026-12-27T08:37:08.873212+00:00",
+    "sha256": "94d31398d5d7d60eee0767bd4699952cec7e882c5eb9271ec496a16ab5ae4a01",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 54080
+  },
+  {
+    "key": "col0",
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=Crotona&sort=score+desc&operator=AND",
+    "utc": "2026-12-27T08:38:06.507929+00:00",
+    "sha256": "440d01e1fbd0b9114ffac226ee947df4c0fa97c7c83bb588202f93cff048181f",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 120418
+  },
+  {
+    "key": "col1",
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=Crotona+Charlotte+school&sort=score+desc&operator=AND",
+    "utc": "2026-12-27T08:38:06.751258+00:00",
+    "sha256": "509ab5c049b187ecd6ba4fa529a38e367ab059d6610989542012be9ddf8f1537",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 135766
+  },
+  {
+    "key": "col2",
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=Crotona+Park+East&sort=score+desc&operator=AND",
+    "utc": "2026-12-27T08:38:07.009486+00:00",
+    "sha256": "eab540460c95058ad7ffd9caa0db45ae08de5f882d8c44f8904a4ce045fefdc2",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 135903
+  },
+  {
+    "key": "col3",
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=Broadway&sort=score+desc&operator=AND",
+    "utc": "2026-12-27T08:38:07.027029+00:00",
+    "sha256": "d97744493a5b8454386547b95fe267920c3c5cf2b88628da58cd8373fa90b6aa",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 135405
+  },
+  {
+    "key": "cq0",
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=Crotona+Charlotte+school&sort=score+desc&operator=AND&rows=50&start_date_iso=1918&end_date_iso=1922",
+    "utc": "2026-12-27T08:38:34.678852+00:00",
+    "sha256": "db04a6d358219577697bb60e5652032edb55da6f5728a48bf05912b5c41141c7",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 147214
+  },
+  {
+    "key": "cq1",
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=Crotona+school+61&sort=score+desc&operator=AND&rows=50&start_date_iso=1918&end_date_iso=1922",
+    "utc": "2026-12-27T08:38:34.679168+00:00",
+    "sha256": "0e3f178eb5a00a557370e1d86886d3c66edd8e570a84b2eac178ad900f30f1f3",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 148683
+  },
+  {
+    "key": "cq2",
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=Crotona+school+834000&sort=score+desc&operator=AND&rows=50&start_date_iso=1918&end_date_iso=1922",
+    "utc": "2026-12-27T08:38:34.679751+00:00",
+    "sha256": "4cb7cda352440811b4afbfdf620e5059666a674cc9ba2322105f2dec8702680b",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 7714
+  },
+  {
+    "key": "cq3",
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22Public+School+61%22&sort=score+desc&operator=AND&rows=50&start_date_iso=1918&end_date_iso=1922",
+    "utc": "2026-12-27T08:38:35.354395+00:00",
+    "sha256": "783aee2a9ec9ba9eedcbb9127e4fb3215a1c681f2c2f1fb9c4f20c076692c769",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 37616
+  },
+  {
+    "key": "cq4",
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22School+No+61%22&sort=score+desc&operator=AND&rows=50&start_date_iso=1918&end_date_iso=1922",
+    "utc": "2026-12-27T08:38:35.508823+00:00",
+    "sha256": "a64faa364970da55e5bffa804346550ad77b2d317a03097a98f669f907a21cba",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 55571
+  },
+  {
+    "key": "cq5",
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=834%2C000+school+Bronx&sort=score+desc&operator=AND&rows=50&start_date_iso=1918&end_date_iso=1922",
+    "utc": "2026-12-27T08:38:35.614164+00:00",
+    "sha256": "766da3fc5b8d497b6d9445aba80bf56b7daaea30075392162295114b13ba82c5",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 170312
+  },
+  {
+    "key": "cq6",
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=Charlotte+School+61+Bronx&sort=score+desc&operator=AND&rows=50&start_date_iso=1918&end_date_iso=1922",
+    "utc": "2026-12-27T08:38:35.638246+00:00",
+    "sha256": "f431dda456b2dfb99b6c7dca028ec6e9bb6ab9c439d0abbc59a7501ea6d9b073",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 166001
+  },
+  {
+    "key": "cq7",
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=Crotona+Charlotte+school&sort=score+desc&operator=AND&rows=50&volumeno%5B%5D=105",
+    "utc": "2026-12-27T08:38:35.804175+00:00",
+    "sha256": "cf7b35434ce76d186415752791a61a40d734d60e9941e2205d1489a7301c67aa",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 16973
+  },
+  {
+    "key": "cq8",
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=Crotona+Charlotte+school&sort=score+desc&operator=AND&rows=50&volume=105",
+    "utc": "2026-12-27T08:38:36.062524+00:00",
+    "sha256": "c75364ad1e43fefe9e76959b6c3c5c0818e951a908814bce031997bb91b51cf1",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 172862
+  },
+  {
+    "key": "cq9",
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=Charlotte+Crotona+834+000&sort=score+desc&operator=AND&rows=50",
+    "utc": "2026-12-27T08:38:36.225764+00:00",
+    "sha256": "ddaee61030f33f9f1901debab977cb1b7a79079c2b96261a414d61966bb4a1ce",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 175315
+  },
+  {
+    "key": "d0",
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=Crotona+school&sort=score+desc&operator=AND&rows=50&volumeno%5B%5D=103&volumeno%5B%5D=104&volumeno%5B%5D=105&volumeno%5B%5D=106&volumeno%5B%5D=107&volumeno%5B%5D=108&volumeno%5B%5D=109&volumeno%5B%5D=110",
+    "utc": "2026-12-27T08:38:59.853070+00:00",
+    "sha256": "5f0f61603ce64e05d7fcc435d70898bd19a91d32f0dac22c360b0d16d0c1e4fb",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 135535
+  },
+  {
+    "key": "d1",
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=Crotona+Charlotte&sort=score+desc&operator=AND&rows=50&volumeno%5B%5D=103&volumeno%5B%5D=104&volumeno%5B%5D=105&volumeno%5B%5D=106&volumeno%5B%5D=107&volumeno%5B%5D=108&volumeno%5B%5D=109&volumeno%5B%5D=110",
+    "utc": "2026-12-27T08:39:00.028307+00:00",
+    "sha256": "7fda6130c7e192c0194ec66418bdb913538d0634839972bf47c0ee2a22b6e388",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 156746
+  },
+  {
+    "key": "d2",
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22school+61%22&sort=score+desc&operator=AND&rows=50&volumeno%5B%5D=103&volumeno%5B%5D=104&volumeno%5B%5D=105&volumeno%5B%5D=106&volumeno%5B%5D=107&volumeno%5B%5D=108&volumeno%5B%5D=109&volumeno%5B%5D=110",
+    "utc": "2026-12-27T08:39:00.040301+00:00",
+    "sha256": "7bbd7e4ba1072b96684c828b7bf4130e5f0304cd4721de794198b6b20c0d5191",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 22172
+  },
+  {
+    "key": "d3",
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22public+school%22+%22Charlotte%22&sort=score+desc&operator=AND&rows=50&volumeno%5B%5D=103&volumeno%5B%5D=104&volumeno%5B%5D=105&volumeno%5B%5D=106&volumeno%5B%5D=107&volumeno%5B%5D=108&volumeno%5B%5D=109&volumeno%5B%5D=110",
+    "utc": "2026-12-27T08:39:00.229107+00:00",
+    "sha256": "ead25dcb002fcba204b4b40808314ded4cdd49d91baee5326bc732e31721d7b4",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 30611
+  },
+  {
+    "key": "d4",
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22Charlotte+street%22+%22Crotona+park%22&sort=score+desc&operator=AND&rows=50&volumeno%5B%5D=103&volumeno%5B%5D=104&volumeno%5B%5D=105&volumeno%5B%5D=106&volumeno%5B%5D=107&volumeno%5B%5D=108&volumeno%5B%5D=109&volumeno%5B%5D=110",
+    "utc": "2026-12-27T08:39:00.351608+00:00",
+    "sha256": "30949511b11cd5bde5e2dcef97c479fd6f2d3d9ef93a8fcdb38a61b28aa9ad08",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 7916
+  },
+  {
+    "key": "d5",
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22834%2C000%22&sort=score+desc&operator=AND&rows=50&volumeno%5B%5D=103&volumeno%5B%5D=104&volumeno%5B%5D=105&volumeno%5B%5D=106&volumeno%5B%5D=107&volumeno%5B%5D=108&volumeno%5B%5D=109&volumeno%5B%5D=110",
+    "utc": "2026-12-27T08:39:00.421288+00:00",
+    "sha256": "b385c5fbb94bebf822ae082c9087bbaba6b2fa7da14c78ce4168fb0248cfb6a8",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 22403
+  },
+  {
+    "key": "d6",
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22Crotona+Park+East%22&sort=score+desc&operator=AND&rows=50&volumeno%5B%5D=103&volumeno%5B%5D=104&volumeno%5B%5D=105&volumeno%5B%5D=106&volumeno%5B%5D=107&volumeno%5B%5D=108&volumeno%5B%5D=109&volumeno%5B%5D=110",
+    "utc": "2026-12-27T08:39:00.535620+00:00",
+    "sha256": "e53fbb881aea1fcf66a7128c2838ed10f939eb7c2328ec98ee00cc930430b9cf",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 50357
+  },
+  {
+    "key": "ddc",
+    "url": "https://www.nyc.gov/site/ddc/about/press-releases/2021/pr-051121-brooklyn-library.page",
+    "utc": "2026-12-27T08:37:09.262137+00:00",
+    "sha256": null,
+    "http": 404,
+    "public": false,
+    "media": "text/html; charset=utf-8",
+    "note": "Unretained response or cap exceeded"
+  },
+  {
+    "key": "ddcall",
+    "url": "https://www.nyc.gov/site/ddc/about/press-releases.page",
+    "utc": "2026-12-27T08:37:39.915309+00:00",
+    "sha256": null,
+    "http": 404,
+    "public": false,
+    "media": "text/html; charset=utf-8",
+    "note": "Unretained response or cap exceeded"
+  },
+  {
+    "key": "ddcnews",
+    "url": "https://www.nyc.gov/site/ddc/about/news.page",
+    "utc": "2026-12-27T08:38:36.236052+00:00",
+    "sha256": "f535e8be9d0aac03baa47e6b48fff1b1907edb070135afc7f8e9466642339924",
+    "http": 200,
+    "public": false,
+    "media": "text/html;charset=UTF-8",
+    "bytes": 65563
+  },
+  {
+    "key": "ddcpr",
+    "url": "https://www.nyc.gov/site/ddc/about/press.page",
+    "utc": "2026-12-27T08:40:15.475277+00:00",
+    "sha256": null,
+    "http": 404,
+    "public": false,
+    "media": "text/html; charset=utf-8",
+    "note": "Unretained response or cap exceeded"
+  },
+  {
+    "key": "ddcpub",
+    "url": "https://www.nyc.gov/site/ddc/resources/publications.page",
+    "utc": "2026-12-27T08:40:15.085827+00:00",
+    "sha256": "9bb35062d4d5c3e3432d1d2f7e15603dede126d331f86ed749c3ed15dc371af3",
+    "http": 200,
+    "public": false,
+    "media": "text/html;charset=UTF-8",
+    "bytes": 41354
+  },
+  {
+    "key": "designc",
+    "url": "https://www.nyc.gov/site/designcommission/index.page",
+    "utc": "2026-12-27T08:40:15.787122+00:00",
+    "sha256": "0df0fb542863f1ff0e9852b1bc0e04ce43a742cbb295409ae7f7d97aded4d1dc",
+    "http": 200,
+    "public": false,
+    "media": "text/html;charset=UTF-8",
+    "bytes": 31412
+  },
+  {
+    "key": "e0",
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22school+61%22&sort=score+desc&operator=AND&rows=50&volumeno%5B%5D=103&volumeno%5B%5D=104&volumeno%5B%5D=105&volumeno%5B%5D=106&volumeno%5B%5D=107&volumeno%5B%5D=108&volumeno%5B%5D=109&volumeno%5B%5D=110",
+    "utc": "2026-12-27T08:39:35.770847+00:00",
+    "sha256": "7bbd7e4ba1072b96684c828b7bf4130e5f0304cd4721de794198b6b20c0d5191",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 22172
+  },
+  {
+    "key": "e1",
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22p+s+61%22&sort=score+desc&operator=AND&rows=50&volumeno%5B%5D=103&volumeno%5B%5D=104&volumeno%5B%5D=105&volumeno%5B%5D=106&volumeno%5B%5D=107&volumeno%5B%5D=108&volumeno%5B%5D=109&volumeno%5B%5D=110",
+    "utc": "2026-12-27T08:39:35.943287+00:00",
+    "sha256": "0d6dfcade58666cffbd8dcea70f5fc5e0defd53ca4f20b8237f680683b88d276",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 7754
+  },
+  {
+    "key": "e2",
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22school+no+61%22&sort=score+desc&operator=AND&rows=50&volumeno%5B%5D=103&volumeno%5B%5D=104&volumeno%5B%5D=105&volumeno%5B%5D=106&volumeno%5B%5D=107&volumeno%5B%5D=108&volumeno%5B%5D=109&volumeno%5B%5D=110",
+    "utc": "2026-12-27T08:39:35.949348+00:00",
+    "sha256": "65cbaff1b44db687acaa52100b2bde3b98ff60778e60ca0b185a38271d4713d6",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 12435
+  },
+  {
+    "key": "e3",
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22ps+61%22&sort=score+desc&operator=AND&rows=50&volumeno%5B%5D=103&volumeno%5B%5D=104&volumeno%5B%5D=105&volumeno%5B%5D=106&volumeno%5B%5D=107&volumeno%5B%5D=108&volumeno%5B%5D=109&volumeno%5B%5D=110",
+    "utc": "2026-12-27T08:39:35.972575+00:00",
+    "sha256": "382dabf8effc3d8fe30ffe4b30b9ae8bd7c5a1c25a14ff5856765b64dc4b5cdb",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 7744
+  },
+  {
+    "key": "e4",
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22Crotona+Park%22+school+%22Board+of+Education%22&sort=score+desc&operator=AND&rows=50&volumeno%5B%5D=103&volumeno%5B%5D=104&volumeno%5B%5D=105&volumeno%5B%5D=106&volumeno%5B%5D=107&volumeno%5B%5D=108&volumeno%5B%5D=109&volumeno%5B%5D=110",
+    "utc": "2026-12-27T08:39:36.114398+00:00",
+    "sha256": "342859f1f699545cd47fdbb743b8d96165cbe22f8629f406ad4cc5777af53eab",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 11609
+  },
+  {
+    "key": "e5",
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22Charlotte%22+%22Board+of+Education%22&sort=score+desc&operator=AND&rows=50&volumeno%5B%5D=103&volumeno%5B%5D=104&volumeno%5B%5D=105&volumeno%5B%5D=106&volumeno%5B%5D=107&volumeno%5B%5D=108&volumeno%5B%5D=109&volumeno%5B%5D=110",
+    "utc": "2026-12-27T08:39:36.120354+00:00",
+    "sha256": "b61b7e6ac9880e895e6bba4919de8e3c419dabfb78954732c83e3516abe1d740",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 16382
+  },
+  {
+    "key": "hearing",
+    "url": "https://www.nyc.gov/site/lpc/hearings/2017-calendar-archive.page",
+    "utc": "2026-12-27T08:37:39.429537+00:00",
+    "sha256": "bdd4ab3d51320b538a272cdff1eae77df6eaa773d4680243f16a64b58c121aeb",
+    "http": 200,
+    "public": false,
+    "media": "text/html;charset=UTF-8",
+    "bytes": 31198
+  },
+  {
+    "key": "help",
+    "url": "https://rerecord.library.columbia.edu/help.php",
+    "utc": "2026-12-27T08:38:07.468479+00:00",
+    "sha256": "327be078cd4e2f918638ebfac73aedc2ff62d82c19eb6fb8657ddf8ffea8ae11",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 11556
+  },
+  {
+    "key": "i0",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28lockwood+committee%29+AND+year%3A%5B1919+TO+1924%5D&rows=30&output=json&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year",
+    "utc": "2026-12-27T08:39:36.122144+00:00",
+    "sha256": "9f52171f4cc9573e1d9648e489d11dbaedd1e5c318cff4dedc3c05f526d2a886",
+    "http": 200,
+    "public": false,
+    "media": "application/json",
+    "bytes": 540
+  },
+  {
+    "key": "i1",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28joint+legislative+committee%29+AND+subject%3A%28housing%29+AND+year%3A%5B1919+TO+1924%5D&rows=30&output=json&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year",
+    "utc": "2026-12-27T08:39:36.300696+00:00",
+    "sha256": "91f9af45ca4e0e220dfeb5b436049ab841b225444c3a4403c77df0b93077c33c",
+    "http": 200,
+    "public": false,
+    "media": "application/json",
+    "bytes": 474
+  },
+  {
+    "key": "i2",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28architecture%29+AND+subject%3A%28library%29+AND+year%3A%5B1938+TO+1946%5D&rows=30&output=json&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year",
+    "utc": "2026-12-27T08:39:36.304117+00:00",
+    "sha256": "c77a390df1e69988a090a5d93eb8521ef5934ced5b2194adc3c69cd2c6481026",
+    "http": 200,
+    "public": false,
+    "media": "application/json",
+    "bytes": 500
+  },
+  {
+    "key": "i3",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28library+buildings%29+AND+year%3A%5B1938+TO+1946%5D&rows=30&output=json&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year",
+    "utc": "2026-12-27T08:39:36.620064+00:00",
+    "sha256": "e7ba8d5999eec7c8c12877e5702cf2c9b7f6733c1eaa59d8abd4677d9730e666",
+    "http": 200,
+    "public": false,
+    "media": "application/json",
+    "bytes": 1778
+  },
+  {
+    "key": "index0",
+    "url": "https://archive.org/metadata/sim_architectural-record_january-june-1941_89_index",
+    "utc": "2026-12-27T08:37:38.056954+00:00",
+    "sha256": "26912467b9b76fc238e97ccb0fd2bbc79d5b68f9d7a2a85c52e24f9ba186e6c7",
+    "http": 200,
+    "public": false,
+    "media": "application/json",
+    "bytes": 20949
+  },
+  {
+    "key": "index1",
+    "url": "https://archive.org/metadata/sim_architectural-record_july-december-1941_90_index",
+    "utc": "2026-12-27T08:37:38.065086+00:00",
+    "sha256": "b7c4719c50799b5cab7d68469985eae21716860773cfcf05b297e310c0b47116",
+    "http": 200,
+    "public": false,
+    "media": "application/json",
+    "bytes": 17548
+  },
+  {
+    "key": "index2",
+    "url": "https://archive.org/metadata/sim_american-architect-and-architecture_july-december-1921_120_index",
+    "utc": "2026-12-27T08:37:38.290406+00:00",
+    "sha256": "ad136f9e7e7e0296876219d9dd943c56c26cd622efc9f9519ed0410f7d82fb94",
+    "http": 200,
+    "public": false,
+    "media": "application/json",
+    "bytes": 12959
+  },
+  {
+    "key": "index3",
+    "url": "https://archive.org/metadata/sim_american-architect-and-architecture_january-june-1921_119_index",
+    "utc": "2026-12-27T08:37:39.312110+00:00",
+    "sha256": "e828915963524ff56cec265a95aabc22fd9d316ab03f008738093e354ce59ecd",
+    "http": 200,
+    "public": false,
+    "media": "application/json",
+    "bytes": 13431
+  },
+  {
+    "key": "indtxt0",
+    "url": "https://ia801808.us.archive.org/11/items/sim_architectural-record_january-june-1941_89_index/sim_architectural-record_january-june-1941_89_index_djvu.txt",
+    "utc": "2026-12-27T08:38:04.798787+00:00",
+    "sha256": "7b2104d35b18695af9e4c173bc625f2b80b0e6c94cf5998d06e7f8db7963bd21",
+    "http": 200,
+    "public": false,
+    "media": "text/plain; charset=utf-8",
+    "bytes": 48696
+  },
+  {
+    "key": "indtxt1",
+    "url": "https://ia601806.us.archive.org/0/items/sim_architectural-record_july-december-1941_90_index/sim_architectural-record_july-december-1941_90_index_djvu.txt",
+    "utc": "2026-12-27T08:38:04.799950+00:00",
+    "sha256": "89a63463ab0f9f46008a439a47b2dfa0a0a50d3ddf6eb66f78b760a81f33d797",
+    "http": 200,
+    "public": false,
+    "media": "text/plain; charset=utf-8",
+    "bytes": 42739
+  },
+  {
+    "key": "indtxt2",
+    "url": "https://dn721804.ca.archive.org/0/items/sim_american-architect-and-architecture_july-december-1921_120_index/sim_american-architect-and-architecture_july-december-1921_120_index_djvu.txt",
+    "utc": "2026-12-27T08:38:04.799770+00:00",
+    "sha256": "4a7bbf9deed3b37f1829fa444f4ce52bc7733d2be7cc0769f780bdb8fc060640",
+    "http": 200,
+    "public": false,
+    "media": "text/plain; charset=utf-8",
+    "bytes": 31824
+  },
+  {
+    "key": "indtxt3",
+    "url": "https://ia801408.us.archive.org/14/items/sim_american-architect-and-architecture_january-june-1921_119_index/sim_american-architect-and-architecture_january-june-1921_119_index_djvu.txt",
+    "utc": "2026-12-27T08:38:05.855216+00:00",
+    "sha256": "b0fbcb14c70ed7c0d642216863ffb10bfc9ecbac2ef476c1957b797dac534199",
+    "http": 200,
+    "public": false,
+    "media": "text/plain; charset=utf-8",
+    "bytes": 50556
+  },
+  {
+    "key": "land",
+    "url": "https://www.landscapeperformance.org/search/node",
+    "utc": "2026-12-27T08:40:15.591771+00:00",
+    "sha256": "4a53a4ee9dec1587268bf7fed0d5298ee946cddedeb0c555b6238efc9254d159",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=utf-8",
+    "bytes": 19451
+  },
+  {
+    "key": "lock",
+    "url": "https://archive.org/metadata/intermediaterep00lockgoog",
+    "utc": "2026-12-27T08:40:14.492052+00:00",
+    "sha256": "0939b9e3fcf842193a61bceda050532ecf611febec79b2753eb7e058927ff2dd",
+    "http": 200,
+    "public": false,
+    "media": "application/json",
+    "bytes": 5705
+  },
+  {
+    "key": "locktext",
+    "url": "https://ia903200.us.archive.org/5/items/intermediaterep00lockgoog/intermediaterep00lockgoog_djvu.txt",
+    "utc": "2026-12-27T08:40:45.792317+00:00",
+    "sha256": "7632d74358465c4414f567b284fd8db752e53609df34790d2b7ad110bdf99811",
+    "http": 200,
+    "public": false,
+    "media": "text/plain; charset=utf-8",
+    "bytes": 563562
+  },
+  {
+    "key": "lpc",
+    "url": "https://www.nyc.gov/site/lpc/hearings/hearings.page",
+    "utc": "2026-12-27T08:37:09.093627+00:00",
+    "sha256": "325d42632aed314ec92249b114ad746e53d01e6bc076de87a5870a7dd70d3941",
+    "http": 200,
+    "public": false,
+    "media": "text/html;charset=UTF-8",
+    "bytes": 25583
+  },
+  {
+    "key": "lpcarchive",
+    "url": "https://www.nyc.gov/site/lpc/hearings/2018-calendar-archive.page",
+    "utc": "2026-12-27T08:40:14.492348+00:00",
+    "sha256": "277798d0332672e4948faa6569859c1e19679e288ed587a3ec1db200e906edf9",
+    "http": 200,
+    "public": false,
+    "media": "text/html;charset=UTF-8",
+    "bytes": 31379
+  },
+  {
+    "key": "lpch06-27",
+    "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/calendar/06-27-17.pdf",
+    "utc": "2026-12-27T08:38:06.496611+00:00",
+    "sha256": "660b0668aaa9a289831265c564d9d08b52f68aadea1efeae9930ba096c09e274",
+    "http": 200,
+    "public": false,
+    "media": "application/pdf",
+    "bytes": 293508
+  },
+  {
+    "key": "lpch07-11",
+    "url": "https://www.nyc.gov/assets/lpc/downloads/pdf/calendar/07-11-17.pdf",
+    "utc": "2026-12-27T08:38:06.042153+00:00",
+    "sha256": "38374db04900e1031f4930e2a2f6209f952b77b63b22ecdbd330dca28d8c73f4",
+    "http": 200,
+    "public": false,
+    "media": "application/pdf",
+    "bytes": 333228
+  },
+  {
+    "key": "news2018",
+    "url": "https://www.nyc.gov/site/ddc/about/press-releases/2018/press-releases.page",
+    "utc": "2026-12-27T08:40:46.835963+00:00",
+    "sha256": "7d7488ef7f2639641b0a55a71fe99c0d620f85a9f634221dd29ecc6219a401ad",
+    "http": 200,
+    "public": false,
+    "media": "text/html;charset=UTF-8",
+    "bytes": 51614
+  },
+  {
+    "key": "news2019",
+    "url": "https://www.nyc.gov/site/ddc/about/press-releases/2019/press-releases.page",
+    "utc": "2026-12-27T08:40:47.108371+00:00",
+    "sha256": "a333e8e0b2792031cac498135e37eea5548e657721305fea298266c172c20ccf",
+    "http": 200,
+    "public": false,
+    "media": "text/html;charset=UTF-8",
+    "bytes": 46641
+  },
+  {
+    "key": "news2020",
+    "url": "https://www.nyc.gov/site/ddc/about/press-releases/2020/press-releases.page",
+    "utc": "2026-12-27T08:40:47.472200+00:00",
+    "sha256": "4eea42162450514db2dd5a1f214d6340463d6e4bb59d6bc2ff1a8f4232a8d371",
+    "http": 200,
+    "public": false,
+    "media": "text/html;charset=UTF-8",
+    "bytes": 37998
+  },
+  {
+    "key": "news2021",
+    "url": "https://www.nyc.gov/site/ddc/about/press-releases/2021/press-releases.page",
+    "utc": "2026-12-27T08:40:46.816010+00:00",
+    "sha256": "6f123958d9071a2e10c860b2967a9942f533325743ae4da3a270718fd651a9e3",
+    "http": 200,
+    "public": false,
+    "media": "text/html;charset=UTF-8",
+    "bytes": 45408
+  },
+  {
+    "key": "pc",
+    "url": "https://www.nyc.gov/site/designcommission/review/meeting-minutes.page",
+    "utc": "2026-12-27T08:37:09.188805+00:00",
+    "sha256": null,
+    "http": 404,
+    "public": false,
+    "media": "text/html; charset=utf-8",
+    "note": "Unretained response or cap exceeded"
+  },
+  {
+    "key": "pd",
+    "url": "https://www.nyc.gov/site/ddc/projects/public-buildings.page",
+    "utc": "2026-12-27T08:40:16.150662+00:00",
+    "sha256": "92147666ab26d3d134c708d9e9d0e9bc5a1e21cdb0d9dd757c6174f2a3e60851",
+    "http": 200,
+    "public": false,
+    "media": "text/html;charset=UTF-8",
+    "bytes": 25896
+  },
+  {
+    "key": "pdc",
+    "url": "https://www.nyc.gov/site/designcommission/review/meeting-archives.page",
+    "utc": "2026-12-27T08:38:36.599745+00:00",
+    "sha256": null,
+    "http": 404,
+    "public": false,
+    "media": "text/html; charset=utf-8",
+    "note": "Unretained response or cap exceeded"
+  },
+  {
+    "key": "pdcmeet",
+    "url": "https://www.nyc.gov/site/designcommission/design-review/meetings/meetings.page",
+    "utc": "2026-12-27T08:41:13.704024+00:00",
+    "sha256": "f94d790cb7bd08fb8ab955ee3ca23e631a457cf9a9c40ddd4ed7032ab90ca230",
+    "http": 200,
+    "public": false,
+    "media": "text/html;charset=UTF-8",
+    "bytes": 34643
+  },
+  {
+    "key": "pln0",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=Planimetric+Database&limit=45",
+    "utc": "2026-12-27T08:41:12.993601+00:00",
+    "sha256": "74aded0cdc2703e80a86504536ae41b8ecf6fe69f9d3bc9121c8c9ca25710c71",
+    "http": 200,
+    "public": false,
+    "media": "application/json;charset=utf-8",
+    "bytes": 169496
+  },
+  {
+    "key": "pln1",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=Stairs&limit=45",
+    "utc": "2026-12-27T08:41:12.993360+00:00",
+    "sha256": "0f6c2bda816825de42d2407d77b6e7eae7d22e8565a4b0722e653398c51d2535",
+    "http": 200,
+    "public": false,
+    "media": "application/json;charset=utf-8",
+    "bytes": 3754
+  },
+  {
+    "key": "pln2",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=steps&limit=45",
+    "utc": "2026-12-27T08:41:13.001879+00:00",
+    "sha256": "fea2ab4be18737d6e5d9e771ad6e06044eeef5e077db09c5a2c3bfab8bf2317e",
+    "http": 200,
+    "public": false,
+    "media": "application/json;charset=utf-8",
+    "bytes": 132806
+  },
+  {
+    "key": "pln3",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=historical+street+grade&limit=45",
+    "utc": "2026-12-27T08:41:13.477098+00:00",
+    "sha256": "ab9cfed78c66882e6d40ba690690037e7865fd0be7da1a0095acff976456fb74",
+    "http": 200,
+    "public": false,
+    "media": "application/json;charset=utf-8",
+    "bytes": 116001
+  },
+  {
+    "key": "pln4",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=Brooklyn+Public+Library&limit=45",
+    "utc": "2026-12-27T08:41:13.604715+00:00",
+    "sha256": "e3013be18653cb293606e6f835e08208d3c23b61c91e91a56445900068491b7e",
+    "http": 200,
+    "public": false,
+    "media": "application/json;charset=utf-8",
+    "bytes": 305519
+  },
+  {
+    "key": "schoolA",
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22crotona+park+east%22+AND+school&start_date_iso=1918&end_date_iso=1922&rows=50&sort=score+desc&operator=AND&advanced=on",
+    "utc": "2026-12-27T08:37:37.596858+00:00",
+    "sha256": "b6dc561b7b9d9ce731e9fbe56b3be36be6b6aadb0ed7f3f4fcfd4b0540e1ae15",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 24153
+  },
+  {
+    "key": "schoolB",
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22Charlotte+st%22+AND+%22school%22&start_date_iso=1918&end_date_iso=1922&rows=50&sort=score+desc&operator=AND&advanced=on",
+    "utc": "2026-12-27T08:37:37.598857+00:00",
+    "sha256": "ae9a488b6b8795d2fe6a23929dcf9a1b70a89282fd59d6b229329358b8224457",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 24141
+  },
+  {
+    "key": "schoolC",
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22school+61%22+AND+Bronx&start_date_iso=1918&end_date_iso=1922&rows=50&sort=score+desc&operator=AND&advanced=on",
+    "utc": "2026-12-27T08:37:37.601569+00:00",
+    "sha256": "e4c62b8708a617c4361eaaee7cc48777149c28d03cd9800a45b8c728d429ba2a",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 24117
+  },
+  {
+    "key": "schoolD",
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22school%22+AND+%22Crotona%22+AND+%22Charlotte%22&start_date_iso=1918&end_date_iso=1922&rows=50&sort=score+desc&operator=AND&advanced=on",
+    "utc": "2026-12-27T08:37:38.000552+00:00",
+    "sha256": "573582bdde9b434f959e268c3935fe37f9f6592784d4e155446677de6f4d5f0e",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 24185
+  },
+  {
+    "key": "tma",
+    "url": "https://www.toshikomori.com/",
+    "utc": "2026-12-27T08:40:14.495473+00:00",
+    "sha256": "6dc9c7fc93bb488bb0520a6c780a8d3c0fb5486a4711aca49b4c53fac7393023",
+    "http": 200,
+    "public": false,
+    "media": "text/html",
+    "bytes": 114
+  },
+  {
+    "key": "tmas",
+    "url": "https://www.toshikomori.com/sitemap.xml",
+    "utc": "2026-12-27T08:40:14.936029+00:00",
+    "sha256": "89c98758d63b97984b4f233c545d1a149d1339a9d8416abe6f144950dadd73bf",
+    "http": 200,
+    "public": false,
+    "media": "application/xml",
+    "bytes": 163
+  },
+  {
+    "key": "vol",
+    "url": "https://rerecord.library.columbia.edu/volume.php?vol=ldpd_7031148_065",
+    "utc": "2026-12-27T08:38:07.232475+00:00",
+    "sha256": "c6211627f2fd203a4f373aa22e91a7c3577326d4e53d7c29300a0d4b64ff0a68",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 16362
+  },
+  {
+    "key": "x027_00000865",
+    "url": "https://rerecord.library.columbia.edu/document.php?vol=ldpd_7031148_027&page=ldpd_7031148_027_00000865",
+    "utc": "2026-12-27T08:38:59.800277+00:00",
+    "sha256": "633d43a3307ce8aaeef1217faac4f279977afd906d586c5a98fb9bfbd5686014",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 406871
+  },
+  {
+    "key": "x054_00000905.jpg",
+    "url": "https://www1.columbia.edu/sec/cu/lweb/digital/collections/cul/texts/ldpd_7031148_054/gallery/images/ldpd_7031148_054_00000905.jpg",
+    "utc": "2026-12-27T08:40:46.333359+00:00",
+    "sha256": "d3b2ab6817130ed161256044d21d8cf28d6a3e77e1d2c8d662bb6a6c5ba0a6c9",
+    "http": 200,
+    "public": false,
+    "media": "image/jpeg",
+    "bytes": 163759
+  },
+  {
+    "key": "x054_00000905",
+    "url": "https://rerecord.library.columbia.edu/document.php?vol=ldpd_7031148_054&page=ldpd_7031148_054_00000905",
+    "utc": "2026-12-27T08:38:59.343165+00:00",
+    "sha256": "76425a4a47051085960741283a16fbeb6f5e9aabbc45a378d08da1ea6fba1cac",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 379539
+  },
+  {
+    "key": "x063_00000641.jpg",
+    "url": "https://www1.columbia.edu/sec/cu/lweb/digital/collections/cul/texts/ldpd_7031148_063/gallery/images/ldpd_7031148_063_00000641.jpg",
+    "utc": "2026-12-27T08:40:46.330814+00:00",
+    "sha256": "8ad2eb6ced89fbb9d93ed5f74287a5b578c9589060f2de5f7e0e1a23a651b785",
+    "http": 200,
+    "public": false,
+    "media": "image/jpeg",
+    "bytes": 170982
+  },
+  {
+    "key": "x063_00000641",
+    "url": "https://rerecord.library.columbia.edu/document.php?vol=ldpd_7031148_063&page=ldpd_7031148_063_00000641",
+    "utc": "2026-12-27T08:39:35.318418+00:00",
+    "sha256": "66b956ebdfa6064d92decfcda9c74029077c32eba22731f7ce9c1179b1666882",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 371532
+  },
+  {
+    "key": "x065_00001405",
+    "url": "https://rerecord.library.columbia.edu/document.php?vol=ldpd_7031148_065&page=ldpd_7031148_065_00001405",
+    "utc": "2026-12-27T08:38:59.336232+00:00",
+    "sha256": "c1ca2c7915d2d3e01d2879f7277c114faf8b395f9c8d870a2fd928c851e7cddf",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 474354
+  },
+  {
+    "key": "x066_00000566",
+    "url": "https://rerecord.library.columbia.edu/document.php?vol=ldpd_7031148_066&page=ldpd_7031148_066_00000566",
+    "utc": "2026-12-27T08:39:35.319475+00:00",
+    "sha256": "7874bd8d4dd056e406be049cb1505254c19d4217de17ff7da0d3e52371d56562",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 403629
+  },
+  {
+    "key": "x066_00001240.jpg",
+    "url": "https://www1.columbia.edu/sec/cu/lweb/digital/collections/cul/texts/ldpd_7031148_066/gallery/images/ldpd_7031148_066_00001240.jpg",
+    "utc": "2026-12-27T08:40:45.792695+00:00",
+    "sha256": "e97b78bd738a9b7d035f11132e5d85d1f26a831479c42423b69f98cf337f405a",
+    "http": 200,
+    "public": false,
+    "media": "image/jpeg",
+    "bytes": 222022
+  },
+  {
+    "key": "x066_00001240",
+    "url": "https://rerecord.library.columbia.edu/document.php?vol=ldpd_7031148_066&page=ldpd_7031148_066_00001240",
+    "utc": "2026-12-27T08:39:35.316134+00:00",
+    "sha256": "ae0a19a50474486739f5a1e2e463f244d43ac8a23da47a730c1eb42f2e2d79d0",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 405748
+  },
+  {
+    "key": "x066_00001268.jpg",
+    "url": "https://www1.columbia.edu/sec/cu/lweb/digital/collections/cul/texts/ldpd_7031148_066/gallery/images/ldpd_7031148_066_00001268.jpg",
+    "utc": "2026-12-27T08:40:45.795212+00:00",
+    "sha256": "f57365b22f917b19665fb1ded35ea7d54eb5a704097d8c7765cb9724444f7902",
+    "http": 200,
+    "public": false,
+    "media": "image/jpeg",
+    "bytes": 241293
+  },
+  {
+    "key": "x066_00001268",
+    "url": "https://rerecord.library.columbia.edu/document.php?vol=ldpd_7031148_066&page=ldpd_7031148_066_00001268",
+    "utc": "2026-12-27T08:38:59.335833+00:00",
+    "sha256": "e009fde437fa0e15d0d3d19779b427fc6998cceedeb256569b7865b245ecba16",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 407329
+  },
+  {
+    "key": "x070_00001184",
+    "url": "https://rerecord.library.columbia.edu/document.php?vol=ldpd_7031148_070&page=ldpd_7031148_070_00001184",
+    "utc": "2026-12-27T08:39:35.699778+00:00",
+    "sha256": "c25c993902b12406e6dda392ebad2f2075f9f38cd08810441c6a6a76bac7c667",
+    "http": 200,
+    "public": false,
+    "media": "text/html; charset=UTF-8",
+    "bytes": 422534
+  }
+]

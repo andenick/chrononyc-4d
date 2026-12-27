@@ -1,0 +1,8 @@
+{
+ "trigger":"The paired 2026 winter views still lose to wrong years. Both summer controls win. Time, sun, weather, noise and other effects covary.",
+ "mechanism":"The terrain shader mixes a pale color with weight uSnowCover * (1 - 0.42 * road) * 0.88. Differential whitening could dominate the actual ground.",
+ "prediction":"In both 2026 Brooklyn views, suppressing just the terrain snow uniform while keeping the winter scene fixed will make the unshifted source win. The unchanged capture before and after should still lose. Any contrary or unstable result stays open.",
+ "test":"Trace the actual snow, sun, rain, leaf and model parameters in build C. Inject a temporary uniform change around the terrain draw only and restore immediately. Require identical recorded parameters across each triplet except that override, >0.0 original snow, no camera changes, identical full-interior scoring to R1Z. Controls and diagnostic images all retained.",
+ "scope":"Instrumented diagnostics only, never production verification, history or acceptance.",
+ "accepted":false
+}

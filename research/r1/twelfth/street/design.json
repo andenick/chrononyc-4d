@@ -1,0 +1,63 @@
+{
+  "base": "41661c43dc4115c7c2041a96e810447af270be20",
+  "public": false,
+  "accepted": false,
+  "targets": {
+    "charlotte_st": {
+      "2009865": [
+        "1924-06-15",
+        "1951-06-15"
+      ],
+      "2010278": [
+        "1924-06-15",
+        "1996-06-15"
+      ]
+    },
+    "eastern_pkwy": {
+      "3347227": [
+        "1892-10-20",
+        "1892-10-21",
+        "1924-06-15"
+      ],
+      "3029665": [
+        "1941-01-31",
+        "1941-02-01",
+        "1951-06-15"
+      ]
+    },
+    "union_square": {
+      "1017788": [
+        "1951-06-15",
+        "1956-06-15"
+      ],
+      "1078701": [
+        "1890-06-15",
+        "1904-06-15",
+        "1924-06-15"
+      ]
+    },
+    "astoria_33_31": {
+      "4008898": [
+        "1924-06-15",
+        "1927-06-15",
+        "2024-06-15"
+      ],
+      "4009053": [
+        "1924-06-15",
+        "1951-06-15",
+        "2024-06-15"
+      ]
+    }
+  },
+  "source": {
+    "charlotte_st": "a36eac1e4a6ae0e08dd3e8b77ae1c68077743f0d34bfcc9472a4ba4fe576f405",
+    "eastern_pkwy": "8a19252333c9b9ec8094c633b1794aeb17f7452955a674cac01ec17ae227ca8f",
+    "union_square": "7db99697c2e8bde4b0d142cb922e6770eba960b08417b5755c73d87e4cbb9de1",
+    "astoria_33_31": "9bfce161da4701b86716831ad797c5075532e3318ccffa0c12fc9c3873f1ef0e"
+  },
+  "dates": "Plus 2026-12-26 on each. Date snapshots test the admitted model, not an exact day for the aerial. Neutral studio lighting. No historic sun claim.",
+  "camera": "Level 1.65 m z both ends on a flat study plane. Second aimed at mid height. Alternate and blocked recipes distinct. +Z up. 55 degrees horizontal, 3:2, 960x640, near 0.1 m, far 2000 m. Coordinates in a fixed reference grid.",
+  "test": "Each recommended pose, every date, level and elevated aim separately. Verify projection from independent coordinates with max error 1 CSS-free buffer pixel. Check foreground and isolated silhouettes. No subject pixels when held or missing. Preserve failures including approaching/inside faces. Repeat selected views after correcting. Exercise narrow device, navigation and corrupt model. No grading on synthetic references.",
+  "records": "Freeze IDs. Read existing height and stories, separately for DOB legacy, DOB NOW and HPD. No addresses of individuals. Compare all positive filed values without filtering for agreement. Height deltas are diagnostic only. Keep extensions, changing identities and unmeasured facades held.",
+  "history": "Street imagery requires stable object, item-level rights and temporally defensible identity. Cameras lack calibrated acquisition data. Do not fit geometry, infer window spacing or release images from unresolved licenses."
+}

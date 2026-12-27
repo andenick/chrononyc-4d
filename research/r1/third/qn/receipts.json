@@ -1,0 +1,1373 @@
+[
+  {
+    "id": "QNC-ADDR",
+    "url": "https://data.cityofnewyork.us/resource/uf93-f8nk.json?%24select=bin%2Caddresspointid%2Chouse_number%2Cstreet_name%2Cpost_type%2Caddress_status%2Caddress_source%2Chouse_number_suffix%2Chyphen_type%2Cthe_geom&%24where=bin+in+%284008438%2C4008898%2C4008899%2C4008900%2C4008901%2C4008902%2C4008903%2C4008904%2C4008929%2C4008930%2C4008931%2C4009004%2C4009005%2C4009006%2C4009053%2C4430931%2C4430932%2C4436882%2C4436883%2C4436884%29&%24limit=350",
+    "sha256": "8abaf57696dbecfa9efaaf8271148a5b815f42f3875102c5db0976c35b0a76cf",
+    "note": "Public source for 06-02, 07-02. See decision for scope and limits. 29 rows.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:40:21+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-ANNUAL",
+    "url": "https://archive.org/download/reportbychiefeng00newy/reportbychiefeng00newy_djvu.txt",
+    "sha256": "8917a7f68e8e7e5e435b7f949ecd3c63a48961fbf3b409ce395f1c536f49ba12",
+    "note": "Public source for 08-01. See decision for scope and limits.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:42:46+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-ARTDOT",
+    "url": "https://www.nyc.gov/html/dot/html/pedestrians/dotart.shtml",
+    "sha256": "66c363d7fd354eaf625d1e720aa36d948584f671c7210fd90fbc00fc1ec6e9ac",
+    "note": "Discovery or auxiliary check only. No scene claim.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:43:58+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-ARTMETA",
+    "url": "https://data.cityofnewyork.us/api/views/3r2x-bnmj.json",
+    "sha256": "56e5aaca2d16352d78b6f41e766cda424271353dd7272dd0f06dba48ed7ff454",
+    "note": "Discovery or auxiliary check only. No scene claim.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:45:34+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-ARTS",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=DOT+Art&limit=12",
+    "sha256": "29bda4b855944041ac658cbc34a1b19f372ef9dcd66078219a93140183e9d869",
+    "note": "Discovery or auxiliary check only. No scene claim.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:43:57+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-BIKE3",
+    "url": "https://data.cityofnewyork.us/resource/mzxg-pwib.json?%24select=segmentid%2Cthe_geom%2Cfromstreet%2Ctostreet%2Cfacilitycl%2Cbikedir%2Cinstdate%2Cret_date%2Cstatus&%24where=segmentid+in+%28%270067779%27%2C%270067781%27%2C%270067896%27%29&%24limit=24",
+    "sha256": "13d86f6c16b2867b27aa5d6338a92757e75525221cbf4ccfaf7fdf5ca6ee0061",
+    "note": "Public source for 13-01, 15-01. See decision for scope and limits. 6 rows.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:38:45+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-BMETA",
+    "url": "https://data.cityofnewyork.us/api/views/mzxg-pwib.json",
+    "sha256": "0d85af717bba0277f251bf4652a14e0703951c0c5ab07dda8cddaa23a6a39f24",
+    "note": "Discovery or auxiliary check only. No scene claim.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:38:44+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-BNEW",
+    "url": "https://data.cityofnewyork.us/resource/w9ak-ipjd.json?%24select=bin%2Chouse_no%2Cstreet_name%2Cexisting_height%2Cexisting_stories%2Cproposed_height%2Cproposed_no_of_stories%2Cfiling_date%2Cwork_on_floor&%24where=bin+in+%28%274008438%27%2C%274008898%27%2C%274008899%27%2C%274008900%27%2C%274008901%27%2C%274008902%27%2C%274008903%27%2C%274008904%27%2C%274008929%27%2C%274008930%27%2C%274008931%27%2C%274009004%27%2C%274009005%27%2C%274009006%27%2C%274009053%27%2C%274430931%27%2C%274430932%27%2C%274436882%27%2C%274436883%27%2C%274436884%27%29&%24limit=350",
+    "sha256": "58d5abde9e356b7f6e69283dd17d292d73e09e56e32861995a8028d5160e8ebe",
+    "note": "Public source for 07-02. See decision for scope and limits. 13 rows.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:40:21+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-BOARD",
+    "url": "https://www.nyc.gov/html/dot/downloads/pdf/31-ave-vernon-blvd-51-st-boards-may2024.pdf",
+    "sha256": "ba80a343f5ede5ca975ebe3b8ca631b4fda2b0f665532f96aed6f319c2c499fb",
+    "note": "Discovery or auxiliary check only. No scene claim.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:42:44+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-BPL",
+    "url": "https://www.bklynlibrary.org/brooklyncollection/newspapers",
+    "sha256": null,
+    "note": "No usable body. 403. No inference from failure.",
+    "http": 403,
+    "retrieved_at": "2026-12-27T01:42:45+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-BUREAU",
+    "url": "https://www.queensbp.org/topographical-bureau/",
+    "sha256": null,
+    "note": "No usable body. ProxyError. No inference from failure.",
+    "http": null,
+    "retrieved_at": "2026-12-27T01:41:38+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false,
+    "error": "ProxyError"
+  },
+  {
+    "id": "QNC-CAL",
+    "url": "https://www.31staveopenstreet.org/events",
+    "sha256": "dabc1a4b55a39e6c7a6757205a4b273273b64e81cca0548fd486eba97814fd82",
+    "note": "Public source for 15-01. See decision for scope and limits.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:39:20+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-CANCEL",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=Open+Street+Cancellations&limit=12",
+    "sha256": "12a152af9c5a22883a39c9d49c4485e277ac86c95151fd852a6f5705a7d45cb6",
+    "note": "Public source for 15-01. See decision for scope and limits.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:43:57+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-CB",
+    "url": "https://www.nyc.gov/site/queenscb1/index.page",
+    "sha256": "f92f604c16bfb8d0c9a74252a250e0f9a8f9fc14d2618efd87092d30a2d09897",
+    "note": "Discovery or auxiliary check only. No scene claim.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:41:37+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-CB1",
+    "url": "https://www.nyc.gov/site/queenscb1/meetings/2023-meetings.page",
+    "sha256": null,
+    "note": "No usable body. 404. No inference from failure.",
+    "http": 404,
+    "retrieved_at": "2026-12-27T01:42:45+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-CERT",
+    "url": "https://data.cityofnewyork.us/resource/bs8b-p36w.json?%24select=bin%2Cbin_number%2Cjob_type%2Cc_o_issue_date%2Cissue_type%2Cjob_number%2Chouse_number%2Cstreet_name%2Cblock%2Clot&%24where=bin_number+in+%28%274008438%27%2C%274008898%27%2C%274008899%27%2C%274008900%27%2C%274008901%27%2C%274008902%27%2C%274008903%27%2C%274008904%27%2C%274008929%27%2C%274008930%27%2C%274008931%27%2C%274009004%27%2C%274009005%27%2C%274009006%27%2C%274009053%27%2C%274430931%27%2C%274430932%27%2C%274436882%27%2C%274436883%27%2C%274436884%27%29+or+bin+in+%28%274008438%27%2C%274008898%27%2C%274008899%27%2C%274008900%27%2C%274008901%27%2C%274008902%27%2C%274008903%27%2C%274008904%27%2C%274008929%27%2C%274008930%27%2C%274008931%27%2C%274009004%27%2C%274009005%27%2C%274009006%27%2C%274009053%27%2C%274430931%27%2C%274430932%27%2C%274436882%27%2C%274436883%27%2C%274436884%27%29&%24limit=350",
+    "sha256": "47af4ea92f914c0b6bbdd3aba38b022677d5222e98c9bc2e77c817e7a1cc4204",
+    "note": "Public source for 06-02, 07-02. See decision for scope and limits. 3 rows.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:40:21+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-CHECK",
+    "url": "https://www.nyc.gov/html/dot/downloads/pdf/31-ave-31-st-steinway-ph3-street-design-checklist.pdf",
+    "sha256": "83a1d0994b267963e7392047d45d733becfbec6ec6b547e4ff343745e0f3b0c1",
+    "note": "Public source for 12-01, 13-01. See decision for scope and limits.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:42:44+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-CHURCHIA",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28Presbyterian%29+AND+title%3A%28Astoria+OR+%22Long+Island+City%22%29+AND+year%3A%5B1890+TO+1940%5D+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=35&output=json",
+    "sha256": "2e7c7652a336f8b11182c9cc53abd7fd0e91b551d2bfda7876a01ad1199b2842",
+    "note": "Public source for 03-01, 09-01. See decision for scope and limits.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:41:36+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-CITYHIS",
+    "url": "https://www.nyc.gov/site/planning/data-maps/open-data/digital-city-map.page",
+    "sha256": null,
+    "note": "No usable body. 404. No inference from failure.",
+    "http": 404,
+    "retrieved_at": "2026-12-27T01:45:34+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-CITYMAP",
+    "url": "https://www.nyc.gov/site/planning/data-maps/digital-city-map.page",
+    "sha256": null,
+    "note": "No usable body. 404. No inference from failure.",
+    "http": 404,
+    "retrieved_at": "2026-12-27T01:43:58+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-CMETA",
+    "url": "https://data.cityofnewyork.us/api/views/wqhs-q6wd.json",
+    "sha256": "0411a4ba7b3945d492ae6abc9d63c899c9a3aaff5f53ce8046296f9b66b94f12",
+    "note": "Discovery or auxiliary check only. No scene claim.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:39:19+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-CO",
+    "url": "https://data.cityofnewyork.us/api/views/bs8b-p36w.json",
+    "sha256": "aefe63fd9f67462e8ea620bb064e999b0d4cf035871210314b614c968ebfaf41",
+    "note": "Discovery or auxiliary check only. No scene claim.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:39:20+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-CORMETA",
+    "url": "https://data.cityofnewyork.us/api/views/if4c-w48d.json",
+    "sha256": "0fe8b5bfc0ba8feb71e2abd5967c947bfc729bdc3c0400972352ff4c0e05712b",
+    "note": "Public source for 13-01. See decision for scope and limits.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:40:21+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-D24",
+    "url": "https://archive.org/metadata/newyorkcitytelep1924newy",
+    "sha256": "bdfedcebdcb8bcf20ef307cf1f4799ea46452d46d7d846e8f1e26c462addea96",
+    "note": "Public source for 03-01. Metadata or OCR inspection only.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:40:22+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-D27",
+    "url": "https://archive.org/metadata/brooklynqueensst1927newy",
+    "sha256": "f77e8a8c2405486544e3498398201f4accc5358aa7cc85effb8ba26177275409",
+    "note": "Public source for 03-01. Metadata or OCR inspection only.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:40:22+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-D27B",
+    "url": "https://archive.org/metadata/brooklynqueenss1927newy_0",
+    "sha256": "972f11400c3e0e74dfd17a53725fee2d16f33cf113e571d6533494924b961d5c",
+    "note": "Public source for 03-01. Metadata or OCR inspection only.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:40:22+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-DIR",
+    "url": "https://www.loc.gov/collections/united-states-telephone-directory-collection/?fo=json&q=Queens+New+York&c=50",
+    "sha256": null,
+    "note": "No usable body. 403. No inference from failure.",
+    "http": 403,
+    "retrieved_at": "2026-12-27T01:39:21+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-DIRIA",
+    "url": "https://archive.org/advancedsearch.php?q=%28title%3A%28Queens%29+OR+title%3A%28Long+Island+City%29%29+AND+%28title%3A%28directory%29+OR+title%3A%28telephone%29%29+AND+year%3A%5B1924+TO+1931%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=40&output=json",
+    "sha256": "a1199a9518255c1fed3b43e2336188420200dd79e219b7ca1652dedbaed0ee87",
+    "note": "Public source for 03-01. See decision for scope and limits.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:39:21+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-DOBJOB",
+    "url": "https://data.cityofnewyork.us/api/views/ic3t-wcy2.json",
+    "sha256": "efc64b7eca5e2042203fa92d92eea7454c97de3bd56aef359dc4c92ba821d6d5",
+    "note": "Discovery or auxiliary check only. No scene claim.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:39:20+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-DOTCUR",
+    "url": "https://www.nyc.gov/html/dot/html/about/current-projects.shtml",
+    "sha256": "4ac690239ff97c13d1c0b7e2aa9bd8321e834f707990fea52ef87145978d5f4e",
+    "note": "Public source for 12-01. See decision for scope and limits.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:39:20+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-DOTPDF",
+    "url": "https://www.nyc.gov/html/dot/downloads/pdf/31-ave-vernon-blvd-51-st-jun2024.pdf",
+    "sha256": "a86a948e5f8664fc81fdfd6b939520e43626a1f3e748541f60fae06118e6616c",
+    "note": "Public source for 11-01, 12-01. See decision for scope and limits.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:38:45+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-ELT",
+    "url": "https://www.nycsubway.org/wiki/The_Dual_System_of_Rapid_Transit_(1912)",
+    "sha256": "99088ff62439116dee72eb6fec0ca196fa38de38206858623894fce327c16712",
+    "note": "Discovery or auxiliary check only. No scene claim.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:43:58+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-EVT",
+    "url": "https://data.cityofnewyork.us/api/views/uiay-nctu.json",
+    "sha256": "5da43500b7752c5572862ee69afb6f5fb6605d56602e4a332e42d50e1b81ce51",
+    "note": "Public source for 15-01. See decision for scope and limits.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:39:19+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-EX",
+    "url": "https://www.nyc.gov/mayors-office/news/2026/05/mayor-mamdani-announces-expanded-bike-boulevard-vision-for-31st-",
+    "sha256": "9e0a1b0a9fd1c314c78fe6cd3124d37d1664af0f715b0564c6ddebc4e7768e87",
+    "note": "Public source for 12-01. See decision for scope and limits.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:42:44+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-GUIDES",
+    "url": "https://www.davidrumsey.com/luna/servlet/as/search?q=%22Long+Island+City%22+AND+%22Queens%22&start=0&length=15",
+    "sha256": "7d986e4d387ca050fecfa8beebb4865e51d33aac98b952271519ec40c22dbd66",
+    "note": "Public source for 01-01. See decision for scope and limits.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:43:58+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-GUIDES2",
+    "url": "https://www.davidrumsey.com/luna/servlet/as/search?q=%22Queens%22+AND+%28%22Bromley%22+OR+%22Hyde%22%29&start=0&length=25",
+    "sha256": "463981343f955533973c07336e3b4e0b4dcbfede1a75b2f02412df68a0272b7b",
+    "note": "Public source for 01-01. See decision for scope and limits.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:44:24+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-GUIDES3",
+    "url": "https://www.davidrumsey.com/luna/servlet/as/search?q=%22Astoria%22+AND+%22Queens%22&start=0&length=25",
+    "sha256": "35e618b63845f59fa95abb957f8a7fad1ec764faa82a66df8998a1afc2da838c",
+    "note": "Public source for 01-01. See decision for scope and limits.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:44:24+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-HIST",
+    "url": "https://www.31staveopenstreet.org/work-1/history",
+    "sha256": "dd70eca6e27112eef30ac68f5370b2d96cbeab7acb01a6b800e9001a09ebc961",
+    "note": "Discovery or auxiliary check only. No scene claim.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:39:20+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-HISTN",
+    "url": "https://guides.loc.gov/new-york-city-newspapers/queens",
+    "sha256": null,
+    "note": "No usable body. 404. No inference from failure.",
+    "http": 404,
+    "retrieved_at": "2026-12-27T01:44:25+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-HNEW",
+    "url": "https://www.nysl.nysed.gov/nysnp/allny.htm",
+    "sha256": null,
+    "note": "No usable body. 503. No inference from failure.",
+    "http": 503,
+    "retrieved_at": "2026-12-27T01:41:37+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-HOLDINGS",
+    "url": "https://www.nysl.nysed.gov/nysnp/all/queens.htm",
+    "sha256": null,
+    "note": "No usable body. 503. No inference from failure.",
+    "http": 503,
+    "retrieved_at": "2026-12-27T01:41:37+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-IMETA",
+    "url": "https://data.cityofnewyork.us/api/views/79sh-heg3.json",
+    "sha256": "1c9154d18a86f2d7dc01d61c00ed8d365812f8df03fc15b717a0923026526a27",
+    "note": "Discovery or auxiliary check only. No scene claim.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:39:19+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-INTMETA",
+    "url": "https://data.cityofnewyork.us/api/views/shr7-eqdc.json",
+    "sha256": "0cff2175ed9d5ee15f749df137f2ca0f850e525b00e9771ae2a7495683368b5c",
+    "note": "Discovery or auxiliary check only. No scene claim.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:40:21+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-JOB",
+    "url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24select=bin__%2Cjob__%2Cdoc__%2Cjob_type%2Cjob_status_descrp%2Chouse__%2Cstreet_name%2Cblock%2Clot%2Capproved%2Cfully_permitted%2Csignoff_date%2Cstreet_frontage%2Cexistingno_of_stories%2Cproposed_no_of_stories%2Cexisting_height%2Cproposed_height&%24where=bin__+in+%28%274008438%27%2C%274008898%27%2C%274008899%27%2C%274008900%27%2C%274008901%27%2C%274008902%27%2C%274008903%27%2C%274008904%27%2C%274008929%27%2C%274008930%27%2C%274008931%27%2C%274009004%27%2C%274009005%27%2C%274009006%27%2C%274009053%27%2C%274430931%27%2C%274430932%27%2C%274436882%27%2C%274436883%27%2C%274436884%27%29&%24limit=350",
+    "sha256": "57eb0c746810d1525145266c47b277060287846fb745441457ee39f30aa1f1a9",
+    "note": "Public source for 06-02, 07-02. See decision for scope and limits. 103 rows.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:40:21+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-KAL",
+    "url": "https://data.cityofnewyork.us/resource/3r2x-bnmj.json?%24select=title%2Cyear%2Csite_location%2Cinstallation%2Cremoval%2Cborough%2Clatitude%2Clongitude&%24where=upper%28title%29+like+%27%25KALEIDOSCOPE%25%27+OR+upper%28site_location%29+like+%27%2531%25AVE%25%27&%24limit=350",
+    "sha256": "ab109c5b781ae992214289fb9155f303283ea8da6f06dbb8d9b4bc96e8045dc9",
+    "note": "Public source for 11-01. See decision for scope and limits. 6 rows.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:44:24+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-Kbike",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=Bicycle+Routes&limit=12",
+    "sha256": "bed92bb12a7530de68d20f901d222bb0bd69ab29f2f843943ed49a43e2b38b70",
+    "note": "Discovery or auxiliary check only. No scene claim.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:38:44+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-Kcurb",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=curb+line&limit=12",
+    "sha256": "3a343158f5b69f91f24647627db9f5c7ffb78a96416574165af44eacbca1e356",
+    "note": "Discovery or auxiliary check only. No scene claim.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:38:43+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-Kevent",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=Open+Streets&limit=12",
+    "sha256": "37168b2d8d500c9858a2b47ab97f668842ac82762e01a5476e0a398ce42ae2c3",
+    "note": "Discovery or auxiliary check only. No scene claim.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:38:44+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-Kmark",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=pavement+markings&limit=12",
+    "sha256": "9ff82f088b819dcf2fb27c7a13296ed805d3a6e333b2a992f4241dd9420cf069",
+    "note": "Discovery or auxiliary check only. No scene claim.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:38:44+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-Kroad",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=street+improvement+projects&limit=12",
+    "sha256": "96861447a987de3dad471057d254ed7b6640b89025b06848d1829bc1b40ab624",
+    "note": "Discovery or auxiliary check only. No scene claim.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:38:44+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-Kside",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=Sidewalk&limit=12",
+    "sha256": "1492a89c482b5c976159e721ae7567fc87f0b3cfa0c5c0ff3e1ae8b5aff5cc9f",
+    "note": "Discovery or auxiliary check only. No scene claim.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:38:44+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-Kstreet",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=street+lighting&limit=12",
+    "sha256": "1e48c60c112188a56ba5cf4d033fb78b131ffa48b8d1a01857e4a072b45b1472",
+    "note": "Discovery or auxiliary check only. No scene claim.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:38:43+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-LAMP",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=Streetlight&limit=12",
+    "sha256": "8b532744b3b7672f97882fe5ef5048cc7b1d35a1b6bfdf5f2059734ab8fdcd7a",
+    "note": "Public source for 16-02. See decision for scope and limits.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:43:57+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-LFORM",
+    "url": "https://www.nycstreetdesign.info/lighting",
+    "sha256": "46407379170e67f971b4d9dd7d405ccfcde7db84c9348354218fc6e71dca51f6",
+    "note": "Public source for 16-02. See decision for scope and limits.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:41:37+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-LIBNY",
+    "url": "https://www.loc.gov/collections/sanborn-maps/?fo=json&fa=location%3Along+island+city&c=30",
+    "sha256": null,
+    "note": "No usable body. 403. No inference from failure.",
+    "http": 403,
+    "retrieved_at": "2026-12-27T01:39:21+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-LINEMETA",
+    "url": "https://data.cityofnewyork.us/api/views/anc7-97cy.json",
+    "sha256": "2efd101810e4cc3e1ab740dddbebffc030912d0349cd38774946002cac9011ec",
+    "note": "Public source for 08-01. See decision for scope and limits.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:45:34+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-M129718",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Harlem_129718_1897_62500_geo.tif",
+    "sha256": "e4aacc8e1778f225680b125c9c906f1bf048c1128551715e89acf0e204c9a570",
+    "note": "Public source for 10-01. See decision for scope and limits.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:38:42+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-M129719",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Harlem_129719_1897_62500_geo.tif",
+    "sha256": "7fde7c3f0a6f8e2ef733c1108add57106b72e3bba9b9efd37fdfc1f35ad37465",
+    "note": "Public source for 10-01. See decision for scope and limits.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:41:38+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-M129720",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Harlem_129720_1897_62500_geo.tif",
+    "sha256": "a1283ed5baa92509913e40da4ca6cda218b52e9fe80038ceb647aec0eed46d15",
+    "note": "Public source for 10-01. See decision for scope and limits.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:41:38+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-M129722",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Harlem_129722_1897_62500_geo.tif",
+    "sha256": "53670983b9cd7f843422953d8595033d17ec93839cf4adadd9e4d925b1b209eb",
+    "note": "Public source for 10-01. See decision for scope and limits.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:38:42+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-M137165",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Central%20Park_137165_1995_24000_geo.tif",
+    "sha256": "def16bc576300fc7707ba1c590e971e79e9e54c7f8c5f66813ba29fad66db0a2",
+    "note": "Public source for 08-01, 10-01. See decision for scope and limits.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:38:42+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-MAPIA",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28Long+Island+City+OR+Queens%29+AND+title%3A%28atlas%29+AND+year%3A%5B1888+TO+1935%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=40&output=json",
+    "sha256": "13d3073839e07974d5a470764afafb271300884cea9e08fa9711584280b3df63",
+    "note": "Public source for 01-01. See decision for scope and limits.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:39:21+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-MUSE",
+    "url": "https://www.nytransitmuseum.org/archives/",
+    "sha256": null,
+    "note": "No usable body. 403. No inference from failure.",
+    "http": 403,
+    "retrieved_at": "2026-12-27T01:41:37+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-NEWS",
+    "url": "https://www.loc.gov/newspapers/?fo=json&q=%22Long+Island+City%22&fa=location%3Aqueens+county&c=30",
+    "sha256": null,
+    "note": "No usable body. 403. No inference from failure.",
+    "http": 403,
+    "retrieved_at": "2026-12-27T01:39:21+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-NEWSIA",
+    "url": "https://archive.org/advancedsearch.php?q=%28title%3A%28Long+Island+Star+Journal%29+OR+title%3A%28Long+Island+Daily+Star%29+OR+title%3A%28Queens+Evening+News%29+OR+title%3A%28Astoria+Herald%29%29+AND+mediatype%3Atexts+AND+year%3A%5B1920+TO+1935%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=35&output=json",
+    "sha256": "832923cbbf2653a5967ec75dbdaf9dc33f3a287b123eec0f3e3288f1bee3deba",
+    "note": "Public source for 09-01. See decision for scope and limits.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:41:36+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-NEWST",
+    "url": "https://www.nyshistoricnewspapers.org/",
+    "sha256": null,
+    "note": "No usable body. 403. No inference from failure.",
+    "http": 403,
+    "retrieved_at": "2026-12-27T01:40:22+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-NSD",
+    "url": "https://www.nyc.gov/html/dot/html/infrastructure/street-design.shtml",
+    "sha256": null,
+    "note": "No usable body. 404. No inference from failure.",
+    "http": 404,
+    "retrieved_at": "2026-12-27T01:44:24+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-NYCB1",
+    "url": "https://www.nyc.gov/site/queenscb1/meetings/board-meetings.page",
+    "sha256": null,
+    "note": "No usable body. 404. No inference from failure.",
+    "http": 404,
+    "retrieved_at": "2026-12-27T01:39:21+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-NYS",
+    "url": "https://www.nysl.nysed.gov/nysnp/all/451.htm",
+    "sha256": null,
+    "note": "No usable body. 503. No inference from failure.",
+    "http": 503,
+    "retrieved_at": "2026-12-27T01:39:21+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-NYS2",
+    "url": "https://www.nysl.nysed.gov/nysnp/all/454.htm",
+    "sha256": null,
+    "note": "No usable body. 503. No inference from failure.",
+    "http": 503,
+    "retrieved_at": "2026-12-27T01:39:21+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-NYSALT",
+    "url": "https://www.nysl.nysed.gov/nysnp/all/456.htm",
+    "sha256": null,
+    "note": "No usable body. 503. No inference from failure.",
+    "http": 503,
+    "retrieved_at": "2026-12-27T01:41:37+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-NYSQUEENS",
+    "url": "https://www.nysl.nysed.gov/nysnp/all/456.htm",
+    "sha256": null,
+    "note": "No usable body. 503. No inference from failure.",
+    "http": 503,
+    "retrieved_at": "2026-12-27T01:40:23+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-OLD",
+    "url": "https://data.cityofnewyork.us/resource/ipkp-snf6.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.9231+40.76265%2C-73.9231+40.76435%2C-73.9199+40.76435%2C-73.9199+40.76265%2C-73.9231+40.76265%29%29%27%29&%24limit=100",
+    "sha256": "7c17a47e451ebdce0bc021793626b6eaaca90c235e6311e1e2161ddeb53fe5f3",
+    "note": "Public source for 06-02. See decision for scope and limits. 3 rows.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:40:21+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-OLDMETA",
+    "url": "https://data.cityofnewyork.us/api/views/ipkp-snf6.json",
+    "sha256": "60b39dd0f3007122dc1713e86122c538df9832656c328df7d6263ae0bdf39ce2",
+    "note": "Discovery or auxiliary check only. No scene claim.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:40:22+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-OPENDATA",
+    "url": "https://data.cityofnewyork.us/api/views/5zhs-2jue.json",
+    "sha256": "ffffca660f2eceef76793b76a8a81cc1145abb6c97e9f6c6eb5f15030c701550",
+    "note": "Discovery or auxiliary check only. No scene claim.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:40:23+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-OS",
+    "url": "https://www.nyc.gov/html/dot/html/pedestrians/openstreets.shtml",
+    "sha256": "560d931c77248f9162d5b020d2e00186d412822f5967b0cd5429c329f5130505",
+    "note": "Discovery or auxiliary check only. No scene claim.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:40:23+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-P2022",
+    "url": "https://www.nyc.gov/html/dot/html/about/projects-2022.shtml",
+    "sha256": "62a5d584e48012c8686aa3d4037b1298e0a0c45c79bd312757e6127490cdc020",
+    "note": "Discovery or auxiliary check only. No scene claim.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:40:22+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-P2023",
+    "url": "https://www.nyc.gov/html/dot/html/about/projects-2023.shtml",
+    "sha256": "5d2499c8727ae025f7a387b472ab8678d7a397a6feae372c666527561b7cca54",
+    "note": "Discovery or auxiliary check only. No scene claim.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:40:22+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-P2024",
+    "url": "https://www.nyc.gov/html/dot/html/about/projects-2024.shtml",
+    "sha256": "67479fd23dd595d60c6ba4d7285568701e952340c02a0242652b4afab29504a1",
+    "note": "Discovery or auxiliary check only. No scene claim.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:40:22+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-P2025",
+    "url": "https://www.nyc.gov/html/dot/html/about/projects-2025.shtml",
+    "sha256": "5b75fc221391ca9db23ab180d942feb5f6661e158125ee90ecfac9f71f7a9515",
+    "note": "Discovery or auxiliary check only. No scene claim.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:40:22+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-PARCELQ",
+    "url": "https://www.arcgis.com/sharing/rest/search?q=title%3A%22Queens%22+AND+title%3A%22Atlas%22+AND+type%3A%22Web+Map%22&num=20&f=json",
+    "sha256": "aef8924284d674b68b67a779f4143f023a8443c9da43ac1c4772e5f4e82d62c4",
+    "note": "Discovery or auxiliary check only. No scene claim.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:42:46+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-PH2",
+    "url": "https://www.nyc.gov/html/dot/downloads/pdf/31-ave-phase-ii-steinway-st-51-st-may2026.pdf",
+    "sha256": "b1ecab7b75635c12e76aad5c655d501869c4cdce3b9bde2e5cea48426ecaa487",
+    "note": "Public source for 12-01. See decision for scope and limits.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:42:44+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-PHONE",
+    "url": "https://data.cityofnewyork.us/api/views/tbgj-tdd6.json",
+    "sha256": "d4da78dc3dc96e364eeceef6891f0f9d536cc06003ab1dff9f0821d184e7ba02",
+    "note": "Public source for 16-02. See decision for scope and limits.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:39:19+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-POLES",
+    "url": "https://data.cityofnewyork.us/resource/tbgj-tdd6.json?%24select=id%2Cstatus%2Cinstallation_date%2Cpole_type%2Clatitude%2Clongitude%2Con_street%2Ccross_street_1%2Ccross_street_2&%24where=longitude+between+-73.9231+and+-73.9199+and+latitude+between+40.76265+and+40.76435&%24limit=350",
+    "sha256": null,
+    "note": "No usable body. 400. No inference from failure. Corrected query in POST.",
+    "http": 400,
+    "retrieved_at": "2026-12-27T01:40:21+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-POST",
+    "url": "https://data.cityofnewyork.us/resource/tbgj-tdd6.json?%24select=id%2Cstatus%2Cinstallation_date%2Cpole_type%2Clatitude%2Clongitude%2Con_street%2Ccross_street_1%2Ccross_street_2&%24where=longitude+between+%27-73.9199%27+and+%27-73.9231%27+and+latitude+between+%2740.76265%27+and+%2740.76435%27&%24limit=350",
+    "sha256": "3cb6c6969bfbe1b91eee4c45e88ac2dd9f27a82e57f099c906bc32944238653d",
+    "note": "Public source for 16-02. See decision for scope and limits. 1 rows.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:41:36+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-PRESSBOOK",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22Brooklyn+Daily+Eagle+Almanac%22%29+AND+year%3A%5B1923+TO+1932%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=20&output=json",
+    "sha256": "6c3c9f36ab86ed8952c18f473a099186bb780edbe3ab35eecbc5a30277bf3268",
+    "note": "Public source for 09-01. See decision for scope and limits.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:43:58+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-PRESSIA",
+    "url": "https://archive.org/advancedsearch.php?q=%28title%3A%28%22Long+Island+City%22%29+OR+title%3A%28%22Queens+County%22%29%29+AND+%28subject%3Anewspapers+OR+subject%3Aperiodicals%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=25&output=json",
+    "sha256": "1953ad4b48b027a74b969b305bd79e00fcff42ceb937d25c74cdb2ba783acc8e",
+    "note": "Public source for 09-01. See decision for scope and limits.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:42:46+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-PUB",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=Public+Art&limit=12",
+    "sha256": "eaaeeef27384f8255c76a74ec2b2738a0ed8ebfc0890854294b1e5e7982fdbb8",
+    "note": "Discovery or auxiliary check only. No scene claim.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:43:57+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-QHIST",
+    "url": "https://www.nyshistoricnewspapers.org/?a=cl&cl=CL1&sp=lij",
+    "sha256": null,
+    "note": "No usable body. 403. No inference from failure.",
+    "http": 403,
+    "retrieved_at": "2026-12-27T01:40:23+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-QNMAP",
+    "url": "https://www.loc.gov/maps/?fo=json&q=%22Long+Island+City%22+Queens&dates=1890%2F1930&c=40",
+    "sha256": null,
+    "note": "No usable body. 403. No inference from failure.",
+    "http": 403,
+    "retrieved_at": "2026-12-27T01:39:21+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-QNSPRESS",
+    "url": "https://queenseagle.com/",
+    "sha256": "76c291d43c60cb8889accfcf7362951ea01eae466ed4c1cb1f3ad98f8640a406",
+    "note": "Discovery or auxiliary check only. No scene claim.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:42:45+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-QUEENSLOC",
+    "url": "https://chroniclingamerica.loc.gov/search/titles/results/?state=New+York&county=Queens&format=json&rows=20",
+    "sha256": null,
+    "note": "No usable body. 503. No inference from failure.",
+    "http": 503,
+    "retrieved_at": "2026-12-27T01:42:45+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-RACKBC",
+    "url": "https://data.cityofnewyork.us/resource/592z-n7dk.json?%24select=site_id%2Cgroup_id%2Constreet%2Cfromstreet%2Ctostreet%2Cside_of_st%2Cracktype%2Cdate_inst%2Clatitude%2Clongitude&%24where=group_id+in+%28%27BC1111%27%2C%27BC1112%27%2C%27BC1113%27%2C%27BC1114%27%2C%27BC1115%27%2C%27BC1116%27%29&%24limit=350",
+    "sha256": "7592aaad72e87663f8d9062acb0d5c1d164061c5cd60530346bc083bdffef2bf",
+    "note": "Public source for 16-01. See decision for scope and limits. 11 rows.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:41:36+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-RACKG",
+    "url": "https://data.cityofnewyork.us/resource/592z-n7dk.json?%24select=site_id%2Cgroup_id%2Constreet%2Cfromstreet%2Ctostreet%2Cside_of_st%2Cracktype%2Cdate_inst%2Clatitude%2Clongitude&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.9231+40.76265%2C-73.9231+40.76435%2C-73.9199+40.76435%2C-73.9199+40.76265%2C-73.9231+40.76265%29%29%27%29&%24limit=350",
+    "sha256": "db80d22386dff10507fe3467a165610f6c1e58b80e1a8e4cac38ab5e0fa04a7c",
+    "note": "Public source for 16-01. See decision for scope and limits. 33 rows.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:40:21+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-RAILIA",
+    "url": "https://archive.org/advancedsearch.php?q=%28title%3A%28Rapid+Transit%29+OR+title%3A%28Dual+System%29%29+AND+%28title%3A%28New+York%29%29+AND+year%3A%5B1913+TO+1924%5D+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=35&output=json",
+    "sha256": "c11565f4674b10e43406c191c1b62f042c7323f24a43a595633ee5b88efda795",
+    "note": "Discovery or auxiliary check only. No scene claim.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:41:36+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-RAILMETA",
+    "url": "https://data.cityofnewyork.us/api/views/dwer-xbgx.json",
+    "sha256": "cf760d568d8a643cab26c6f39500702b819d5e8ec188ff25dfdac058ad61ad73",
+    "note": "Public source for 08-01. See decision for scope and limits.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:45:34+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-RAMPT",
+    "url": "https://data.cityofnewyork.us/resource/ufzp-rrqu.json?%24select=the_geom%2Ccornerid%2Crampid%2Cramp_onstr%2Cgeocyclora%2Cstname1%2Cstname2%2Cramp_width%2Cramp_length%2Cdws_conditions%2Cobstacles_ramp%2Cobstacles_landing&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.9231+40.76265%2C-73.9231+40.76435%2C-73.9199+40.76435%2C-73.9199+40.76265%2C-73.9231+40.76265%29%29%27%29&%24limit=350",
+    "sha256": "17ac070f1d3fbb30d3a4135cb07dfb75e1c44feb605013d361d978cbdd42b744",
+    "note": "Public source for 16-01. See decision for scope and limits. 32 rows.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:39:20+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-RCK",
+    "url": "https://data.cityofnewyork.us/api/views/592z-n7dk.json",
+    "sha256": "94cbba9c8ef1eeb02f0879281ff95d2cdafe999bc21ba56d61db215b38ad169b",
+    "note": "Public source for 16-01. See decision for scope and limits.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:39:20+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-RMETA",
+    "url": "https://data.cityofnewyork.us/api/views/ufzp-rrqu.json",
+    "sha256": "473b78ba425be595b886c8d284be617d0de77058a0631cea8f836cee75dd32d3",
+    "note": "Public source for 16-01. See decision for scope and limits.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:38:42+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-SEATMETA",
+    "url": "https://data.cityofnewyork.us/api/views/esmy-s8q5.json",
+    "sha256": "2d4fb8233598e2fef4d20516c6a77e083fc23a5fbb8e32c57248a4742a773771",
+    "note": "Discovery or auxiliary check only. No scene claim.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:38:44+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-SEP",
+    "url": "https://www.nyc.gov/html/dot/downloads/pdf/31-ave-vernon-blvd-51-st-sep2023.pdf",
+    "sha256": "93a48320fb2d298d7217762b833dc398d7d38ca5e6d276ec2d1d4c046204c9b0",
+    "note": "Public source for 11-01, 15-01. See decision for scope and limits.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:42:44+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-SIDE",
+    "url": "https://data.cityofnewyork.us/api/views/vfx9-tbb6.json",
+    "sha256": "3e4b571f36fd5a7430242739c2779135b9d24b7fd0263ae8a525119d9488bc9b",
+    "note": "Discovery or auxiliary check only. No scene claim.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:39:19+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-SIP34",
+    "url": "https://data.cityofnewyork.us/resource/tqtj-sjs8.json?%24select=permitnumber%2Cpermittypedesc%2Cissuedworkstartdate%2Cissuedworkenddate%2Cpermitstatusshortdesc%2Constreetname%2Cfromstreetname%2Ctostreetname&%24where=boroughname%3D%27QUEENS%27+and+%28onstreetname+in+%28%2731+AVENUE%27%2C%2731ST+AVENUE%27%2C%2731+AVE%27%29+and+%28fromstreetname+in+%28%2733+STREET%27%2C%2734+STREET%27%2C%2732+STREET%27%29+or+tostreetname+in+%28%2733+STREET%27%2C%2734+STREET%27%2C%2732+STREET%27%29%29+or+onstreetname%3D%2734+STREET%27+and+%28fromstreetname%3D%2731+AVENUE%27+or+tostreetname%3D%2731+AVENUE%27%29%29+and+issuedworkstartdate+between+%272022-01-01%27+and+%272022-12-31%27+and+%28permittypedesc+like+%27%25CURB%25%27+or+permittypedesc+like+%27%25RAMP%25%27+or+permittypedesc+like+%27%25MARKING%25%27+or+permittypedesc+like+%27%25PAVING%25%27%29&%24limit=350",
+    "sha256": "360c55b404341599af70d0f1c3af4d23c282d959d1b1d44aeabbbd481109a253",
+    "note": "Public source for 11-01. See decision for scope and limits. 23 rows.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:41:36+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-SIPC",
+    "url": "https://data.cityofnewyork.us/resource/if4c-w48d.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.9231+40.76265%2C-73.9231+40.76435%2C-73.9199+40.76435%2C-73.9199+40.76265%2C-73.9231+40.76265%29%29%27%29&%24limit=350",
+    "sha256": "7b629731ff4739b1d2346811d3aa7cd2516213d63a2a0af054610398f1c9ff91",
+    "note": "Public source for 13-01. See decision for scope and limits. 2 rows.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:40:21+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-SIPCOR",
+    "url": "https://data.cityofnewyork.us/resource/wqhs-q6wd.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.9231+40.76265%2C-73.9231+40.76435%2C-73.9199+40.76435%2C-73.9199+40.76265%2C-73.9231+40.76265%29%29%27%29&%24limit=350",
+    "sha256": null,
+    "note": "No usable body. 400. No inference from failure. Corrected query in SIPC.",
+    "http": 400,
+    "retrieved_at": "2026-12-27T01:39:20+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-SIPI",
+    "url": "https://data.cityofnewyork.us/resource/shr7-eqdc.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.9231+40.76265%2C-73.9231+40.76435%2C-73.9199+40.76435%2C-73.9199+40.76265%2C-73.9231+40.76265%29%29%27%29&%24limit=350",
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "note": "Discovery or auxiliary check only. No scene claim. 0 rows.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:40:21+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-SIPINT",
+    "url": "https://data.cityofnewyork.us/resource/79sh-heg3.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.9231+40.76265%2C-73.9231+40.76435%2C-73.9199+40.76435%2C-73.9199+40.76265%2C-73.9231+40.76265%29%29%27%29&%24limit=350",
+    "sha256": null,
+    "note": "No usable body. 400. No inference from failure. Corrected query in SIPI.",
+    "http": 400,
+    "retrieved_at": "2026-12-27T01:39:20+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-SIPN",
+    "url": "https://data.cityofnewyork.us/resource/if4c-w48d.json?%24select=pjct_name%2Csip_year%2Cend_date&%24where=upper%28pjct_name%29+like+%27%2531%25AV%25%27+and+sip_year+in+%28%272022%27%2C%272023%27%2C%272024%27%2C%272025%27%29&%24limit=350",
+    "sha256": "d5ff94bdd3db56f3c5976a67ca30cbe47304c1bb96c5da0600aee6919d3455b1",
+    "note": "Public source for 13-01. See decision for scope and limits. 4 rows.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:41:36+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-STP",
+    "url": "https://data.cityofnewyork.us/resource/tqtj-sjs8.json?%24select=permitnumber%2Cpermittypedesc%2Cissuedworkstartdate%2Cissuedworkenddate%2Cpermitstatusshortdesc%2Constreetname%2Cfromstreetname%2Ctostreetname&%24where=boroughname%3D%27QUEENS%27+and+onstreetname+in+%28%2731+AVENUE%27%2C%2731ST+AVENUE%27%2C%2731+AVE%27%29+and+%28fromstreetname+in+%28%2733+STREET%27%2C%2734+STREET%27%2C%2732+STREET%27%29+or+tostreetname+in+%28%2733+STREET%27%2C%2734+STREET%27%2C%2732+STREET%27%29%29&%24limit=300",
+    "sha256": "4cba9f7bbadd52e1c2292d899121aee9ab020aa01a1efe8db2d9683afdbc85fb",
+    "note": "Discovery or auxiliary check only. No scene claim. 300 rows. Reached 300-row cap. Replaced by SIP34.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:40:21+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-STREET",
+    "url": "https://data.cityofnewyork.us/api/views/inkn-q76z.json",
+    "sha256": "7fbe04c00a854c5b8d7624d6c0b901a0d86b3d9473c026b0f2045874cb0fac98",
+    "note": "Discovery or auxiliary check only. No scene claim.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:38:45+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-STWORK",
+    "url": "https://data.cityofnewyork.us/api/views/tqtj-sjs8.json",
+    "sha256": "b3c3b52f61317a831c4bc1c323db6217b3af3c736ca5f3e37ab473ad2ffe46ed",
+    "note": "Discovery or auxiliary check only. No scene claim.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:39:19+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-T24",
+    "url": "https://archive.org/download/newyorkcitytelep1924newy/newyorkcitytelep1924newy_djvu.txt",
+    "sha256": "cf494d5797a70392e76be298723e3462956f4149971a7c60445536152e3159ec",
+    "note": "Public source for 03-01. Metadata or OCR inspection only.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:41:38+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-T27",
+    "url": "https://archive.org/download/brooklynqueensst1927newy/brooklynqueensst1927newy_djvu.txt",
+    "sha256": "3daf93ae683f0cd18118d494ed0635f03438befe842df59582047db7b852548b",
+    "note": "Public source for 03-01. Metadata or OCR inspection only.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:41:38+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-T27B",
+    "url": "https://archive.org/download/brooklynqueenss1927newy_0/brooklynqueenss1927newy_0_djvu.txt",
+    "sha256": "fab163001f7695c912cbadc9a2bc4a001e8cc3ad361359adc2916266fbb9b95d",
+    "note": "Public source for 03-01. Metadata or OCR inspection only.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:41:39+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-TD31",
+    "url": "https://archive.org/advancedsearch.php?q=year%3A1931+AND+title%3A%28Brooklyn+OR+Queens%29+AND+%28title%3Adirectory+OR+title%3Atelephone%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=35&output=json",
+    "sha256": "8c38fab05b5d79d256f656ce7e7ab5ac3fbb4d015a4247a18d2bd60cd7866f81",
+    "note": "Public source for 03-01. See decision for scope and limits.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:41:36+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-TRANSIT",
+    "url": "https://www.nycsubway.org/wiki/BMT_Astoria_Line",
+    "sha256": "ae12ea3a64c998baff2aef153d46df5642a7d33da2c559482d2fb56fb624d090",
+    "note": "Public source for 08-01. See decision for scope and limits.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:41:37+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-TRH",
+    "url": "https://www.nycsubway.org/wiki/IRT_Flushing_Line",
+    "sha256": "f7723fc10c827c209af300eabe24126d56d509e9c076d85f990acfeba56cee3d",
+    "note": "Discovery or auxiliary check only. No scene claim.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:42:45+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-WALKMETA",
+    "url": "https://data.cityofnewyork.us/api/views/52n9-sdep.json",
+    "sha256": "d5b6017a98dace3e2b798acb2df2ce425d72ea1efbcdc2a34d75f9810914643d",
+    "note": "Public source for 16-01. See decision for scope and limits.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:40:21+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-WALKS",
+    "url": "https://data.cityofnewyork.us/resource/vfx9-tbb6.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.9231+40.76265%2C-73.9231+40.76435%2C-73.9199+40.76435%2C-73.9199+40.76265%2C-73.9231+40.76265%29%29%27%29&%24limit=350",
+    "sha256": null,
+    "note": "No usable body. 400. No inference from failure. Corrected query in WALKT.",
+    "http": 400,
+    "retrieved_at": "2026-12-27T01:39:20+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-WALKT",
+    "url": "https://data.cityofnewyork.us/resource/52n9-sdep.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.9231+40.76265%2C-73.9231+40.76435%2C-73.9199+40.76435%2C-73.9199+40.76265%2C-73.9231+40.76265%29%29%27%29&%24limit=350",
+    "sha256": "1d6daf971d287acdf9ac0ecc4feedc82e1f242fac0c7cd147d9d71e7229e9c6a",
+    "note": "Public source for 16-01. See decision for scope and limits. 10 rows.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T01:40:21+00:00",
+    "method": "bounded public GET",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-hist-gahs",
+    "url": "https://astorialic.org/collections/",
+    "sha256": "c3597b0222de4b12938dc02085816e0eb4092c7ee16bed9d28534ba311cffbb0",
+    "note": "Original public source rehashed. Used in 01-01.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T00:28:40+00:00",
+    "method": "verified cache",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-QNST",
+    "url": "https://data.cityofnewyork.us/resource/inkn-q76z.json?%24select=physicalid%2Cl_low_hn%2Cl_high_hn%2Cr_low_hn%2Cr_high_hn%2Cfull_street_name%2Cthe_geom%2Cstreetwidth%2Ctrafdir%2Cmodified_date&%24limit=1000&%24where=physicalid+in+%289130%2C9131%2C24511%2C190748%29&%24order=physicalid",
+    "sha256": "447eeded4e29b2dd9ba8c5a3330764bf107945687ef9ad57d1c4ab3048b5f475",
+    "note": "Original public source rehashed. Used in 01-01, 06-02, 07-02, 08-01, 16-01, 16-02.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T00:28:30+00:00",
+    "method": "verified cache",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-FP",
+    "url": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=bin%2Cdoitt_id%2Cbase_bbl%2Cmappluto_bbl%2Cconstruction_year%2Cheight_roof%2Cground_elevation%2Cthe_geom&%24limit=1000&%24where=bin+in+%284009053%2C4008438%2C4008898%2C4430932%2C2010278%2C2009865%2C3347227%2C3029665%2C3029628%2C3029351%2C1016130%2C1017788%2C1017839%29+or+mappluto_bbl+in+%28%271008440017%27%2C%272029660032%27%2C%272029770020%27%29&%24order=doitt_id",
+    "sha256": "1c426980245add9ca926c42e671dd0827f6b2da9b590f19cb8efd5184d87f7ac",
+    "note": "Original public source rehashed. Used in 07-02.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T00:28:28+00:00",
+    "method": "verified cache",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-QNLINES",
+    "url": "https://data.cityofnewyork.us/resource/anc7-97cy.json?%24select=the_geom%2Csource_id%2Cstatus&%24limit=1000&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.926+40.761%2C-73.926+40.7664%2C-73.919+40.7664%2C-73.919+40.761%2C-73.926+40.761%29%29%27%29&%24order=source_id",
+    "sha256": "d2975bb1d297e69dbafb7235a05d9968b5ce2e94ec886b03ad7afd409f21bb1c",
+    "note": "Original public source rehashed. Used in 08-01.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T00:29:58+00:00",
+    "method": "verified cache",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-QNRAILBIG",
+    "url": "https://data.cityofnewyork.us/resource/dwer-xbgx.json?%24select=the_geom%2Csource_id%2Cstatus&%24limit=1000&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.926+40.761%2C-73.926+40.7664%2C-73.919+40.7664%2C-73.919+40.761%2C-73.926+40.761%29%29%27%29&%24order=source_id",
+    "sha256": "a85db25278e27f8c53f94e68dedab5ce44d3bf83109005c29f777552d632a24e",
+    "note": "Original public source rehashed. Used in 08-01.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T00:29:58+00:00",
+    "method": "verified cache",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-CENTRAL",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Central%20Park_122894_1947_24000_geo.tif",
+    "sha256": "6d0f5fe2f26fdc92784673b670a85e1528a2f06958f5b2f76cdd6730a3c47365",
+    "note": "Original public source rehashed. Used in 08-01, 10-01.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T00:33:17+00:00",
+    "method": "verified cache",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-IAQNEWS",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28Astoria+AND+Presbyterian%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&rows=25&output=json",
+    "sha256": "46d66a7c4c854a3013f462c880e63925c98557dcfbfca02a4a969c0681a31058",
+    "note": "Original public source rehashed. Used in 09-01.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T00:30:34+00:00",
+    "method": "verified cache",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-QNTOPO",
+    "url": "https://tnmaccess.nationalmap.gov/api/v1/products?datasets=Historical+Topographic+Maps&bbox=-73.92475%2C40.76118%2C-73.919%2C40.766&max=100",
+    "sha256": "7e6d3bed707ad00d7be688371bb91a14ab111b02da86dcef0e67e1cd7f0f1a7b",
+    "note": "Original public source rehashed. Used in 10-01.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T00:30:29+00:00",
+    "method": "verified cache",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-hist-neighbors",
+    "url": "https://www.31staveopenstreet.org/reimagining-31st-ave",
+    "sha256": "9c92038009b0d160a30152ea69410d6edcc1f26a28b89afbb1049945c1ef9c11",
+    "note": "Original public source rehashed. Used in 11-01.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T00:28:40+00:00",
+    "method": "verified cache",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-DOT25",
+    "url": "https://www.nyc.gov/html/dot/html/pr2025/nyc-dot-celebrates-transformation-of-astorias-31st-avenue.shtml",
+    "sha256": "e286f368ebe4d79359e5d86b221961c58e40f3c24b2993cb28de7ffbc008b437",
+    "note": "Original public source rehashed. Used in 13-01.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T00:28:34+00:00",
+    "method": "verified cache",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-QNEV",
+    "url": "https://data.cityofnewyork.us/resource/uiay-nctu.json?%24select=object_id%2Cappronstre%2Capprfromst%2Capprtostre%2Creviewstat%2Capprstartd%2Capprenddat%2Capprdayswe%2Capprsatope%2Capprsatclo%2Capprsunope%2Capprsunclo%2Csegmentidt%2Csegmentidf&%24limit=1000&%24where=object_id+in+%28214%2C215%29+or+%28upper%28boroughname%29+like+%27Q%25%27+and+appronstre+like+%2731+%25%27%29&%24order=object_id",
+    "sha256": "07b058586e2552527d4c6b91ba9321e29b6e697812d5135c96619571e1681c75",
+    "note": "Original public source rehashed. Used in 15-01.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T00:28:30+00:00",
+    "method": "verified cache",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-QNSEAT",
+    "url": "https://data.cityofnewyork.us/resource/esmy-s8q5.json?%24select=asset_id%2Con_street%2Cfrom_street%2Cto_street%2Cinstallation_date%2Casset_subtype%2Clatitude%2Clongitude&%24limit=1000&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.923+40.7625%2C-73.923+40.764%2C-73.92+40.764%2C-73.92+40.7625%2C-73.923+40.7625%29%29%27%29&%24order=asset_id",
+    "sha256": "82c7b5f19925c8c128b371e81bc6932e70fb98b03db2f580ab8466e8d89d9e7b",
+    "note": "Original public source rehashed. Used in 16-01.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T00:28:30+00:00",
+    "method": "verified cache",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-QTREE",
+    "url": "https://data.cityofnewyork.us/resource/uvpi-gqnh.json?%24select=tree_id%2Cstatus%2Cspc_latin%2Cspc_common%2Clongitude%2Clatitude%2Ccreated_at&%24limit=1000&%24where=longitude+between+-73.923+and+-73.920+and+latitude+between+40.7625+and+40.764&%24order=tree_id",
+    "sha256": "fe83a89fdd6d08033d40f91dfb72b083d89ede1b393cdccdff093e38897973e8",
+    "note": "Original public source rehashed. Used in 16-02.",
+    "http": 200,
+    "retrieved_at": "2026-12-27T00:29:58+00:00",
+    "method": "verified cache",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-O1924",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer",
+    "sha256": "45da724de30c8f1457e29b187f83df797f8544b9351d74453b9f9b560bf64fba",
+    "note": "NYC OTI CC BY 4.0. Digest identifies local pass3 review/astoria_33_31/1924.webp, not the service. All 36 original z18 response digests reverified in research/r1/second/tiles/receipts.json, x 77241–77246 y 98509–98514.",
+    "http": null,
+    "retrieved_at": null,
+    "method": "verified private derivative",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-O1951",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer",
+    "sha256": "2cea759403134eaad4822e8b1e5d8627fc803a1aa2ef509b93a5598e2600131d",
+    "note": "NYC OTI CC BY 4.0. Digest identifies local pass3 review/astoria_33_31/1951.webp, not the service. All 36 original z18 response digests reverified in research/r1/second/tiles/receipts.json, x 77241–77246 y 98509–98514.",
+    "http": null,
+    "retrieved_at": null,
+    "method": "verified private derivative",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-O1996",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer",
+    "sha256": "0ad2dd1da330f4cc6a661bcf03e86dbfe33dd72cd3afe9117dff84e649248207",
+    "note": "NYC OTI CC BY 4.0. Digest identifies local pass3 review/astoria_33_31/1996.webp, not the service. All 36 original z18 response digests reverified in research/r1/second/tiles/receipts.json, x 77241–77246 y 98509–98514.",
+    "http": null,
+    "retrieved_at": null,
+    "method": "verified private derivative",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "QNC-O2024",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+    "sha256": "33b46025f4117248f3335bbcdc2f817c98d7ba80177371e68e0de37712bfd2b7",
+    "note": "NYC OTI CC BY 4.0. Digest identifies local pass3 review/astoria_33_31/2024.webp, not the service. All 36 original z18 response digests reverified in research/r1/second/tiles/receipts.json, x 77241–77246 y 98509–98514.",
+    "http": null,
+    "retrieved_at": null,
+    "method": "verified private derivative",
+    "export_allowed_public_tiles": false
+  }
+]

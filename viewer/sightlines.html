@@ -1,0 +1,68 @@
+<!doctype html><html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: blob:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<link rel="icon" href="data:,"><title>ChronoNYC 4D · Sightlines</title>
+<style>/*CSS*/</style>
+<header><b>ChronoNYC <i>4D</i></b><nav id="areas" aria-label="Study area"></nav><small id="private">Private study</small></header>
+<main hidden>
+<section id="stage">
+  <div class="heading"><div><small id="code">Elevation studies</small><h1 id="title"></h1></div>
+    <select id="pose" aria-label="Viewpoint"></select>
+  </div>
+  <div class="bar" id="mode" role="group" aria-label="Evidence layer">
+    <button value="study">Study</button><button value="old">Original</button>
+    <button value="points">Laser survey</button><button value="both">Overlay</button><button value="section">Section</button>
+  </div>
+  <div class="frame">
+    <canvas width="900" height="560" id="scene" aria-label="Three-dimensional comparison"></canvas>
+    <span id="layer"></span><span id="badge"></span>
+    <span id="interrupt" hidden>Graphics interrupted. Waiting for recovery.</span>
+  </div>
+  <div class="bar" id="movement">
+    <button id="back" aria-label="Rotate 30 degrees counterclockwise">−30°</button>
+    <input type="range" id="angle" min="0" max="359" value="0" aria-label="Orbit bearing clockwise from north">
+    <button id="forward" aria-label="Rotate 30 degrees clockwise">+30°</button>
+    <output id="bearing" for="angle"></output>
+  </div>
+  <p id="remark" role="status"></p>
+  <div class="row">
+    <select id="survey" aria-label="Laser survey"></select>
+    <label><input id="context" type="checkbox"> Nearby models</label>
+    <label><input id="grade" type="checkbox"> Local ground test</label>
+  </div>
+  <p id="counts"></p>
+</section>
+<aside>
+  <div class="heading"><h2>View on the map</h2><small>220 m · N ↑</small></div>
+  <div id="years" class="bar" role="group" aria-label="Aerial year"></div>
+  <canvas width="900" height="560" id="plan" aria-label="Aerial and camera footprint"></canvas>
+  <div class="row">
+    <label><input type="checkbox" id="ray" checked> Camera</label>
+    <label><input type="checkbox" id="streets"> Street edges</label>
+    <label><input type="checkbox" id="outline" checked> Targets</label>
+  </div>
+  <label><input type="checkbox" id="levels"> Surveyed spot heights</label>
+  <div class="row" hidden id="levelsRow"><button id="prevSpot">Previous</button><strong id="spotCount"></strong><button id="nextSpot">Next</button></div>
+  <p id="spot" role="status" hidden></p>
+  <p id="dates"></p>
+  <p id="key"></p>
+  <hr>
+  <h2>What to look for</h2>
+  <p id="notes"></p>
+  <details><summary>Measurements and limits</summary>
+    <p id="coords"></p>
+    <p>The 2026 study uses schematic building envelopes. A survey can contain trees, equipment and occlusion. Gaps are unobserved. Vertical offsets use separate local apron medians in NAVD88. The local ground test shifts the camera alone. No path, current access or historic position has been verified.</p>
+    <p>Section samples the highest visible model face every 1/900 of the cut width. Fill extends to the assumed zero plane and cannot identify openings. Returns within 1.5 m of the center line are projected at 1:1 scale. No terrain is interpolated. Overlay shows all returns through the faces. Lighting is illustrative.</p>
+  </details>
+</aside>
+</main>
+<div id="loading" role="status">Preparing the local observations…</div>
+<footer>NYC OTI aerials, projected and cropped under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">CC BY 4.0</a>. NYC Open Data · OTI 2022 planimetry and DOT 2021 ramp inventory, clipped and projected for comparison. Incomplete coverage. No City endorsement. NOAA Digital Coast · USGS Post Sandy and NYC Topobathy. No historical approval.</footer>
+<script>/*JS*/</script>
+<script>Sightlines.start(/*DATA*/null).catch(error=>{
+document.querySelector("main").hidden=true;
+document.querySelector("#loading").hidden=false;
+document.querySelector("#loading").textContent="Unable to verify this study. Use the intact file on loopback in a WebGL 2 browser.";
+console.error(error);
+});</script>
+</html>

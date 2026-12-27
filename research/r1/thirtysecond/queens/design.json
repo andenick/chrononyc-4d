@@ -1,0 +1,10 @@
+{
+ "base":"0a3f1740485aaef4207fbace3ec539cd7194ffa5",
+ "areas-c":"727948269a716fba20e6a7e8fd732a4f5e21a59ce0579760d7aa9de93c3dad95",
+ "field-d":"cfa188a1c6a8167349e21378b591f1ca6852666fbb6b0a81808dde0807e49d94",
+ "scene":"023f32154577624e40954d51e8458c3dc6a9ec6d061e51de895a3481c62e76a8",
+ "question":"Were Jamaica / Patterson and Fourth / Rapelje already identifiable together before CP417? Which control points support interpreting the 1924 discrepancy at block 623?",
+ "search":"New searches of published period sources, inspect actual images with rights. Separate station, lot, branch and street. Reject unrelated wards, wrong-crossing evidence, retrospective titles and unattributed aliases.",
+ "fit":"Diagnostic model selection test only. Use pre-existing independent R1K manual raw crossing pixel centers. Always hold out 33 Street at 31 Avenue and Broadway at 33 Street for 1924,1951,1996 vs 2024. Train global mean and inverse squared distance local vector without fitted parameters at all other available intersections. Report holdout unshifted, both corrections and sign-reversed challenge. Apply leave-one-out within training too. No rotation, datum or registration change. R1K locations were seen previously, no blind acceptance.",
+ "visual":"Read historical frames alongside R1AE areas-c and field-d. Test map evidence against individual corners, clip limitations, movement of pale photo band and held selection. Wrong-year, held and competing controls persist. Keep all open."
+}

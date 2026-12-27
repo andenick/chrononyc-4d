@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<title>Street sightlines · ChronoNYC</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:1480px;padding:26px 4vw 48px;background:#f5f1e7;color:#203237;font:16px/1.43 system-ui,sans-serif}header,nav,.tools,.head,.meta{display:flex;flex-wrap:wrap;gap:9px;align-items:center;justify-content:space-between}header{border-bottom:1px solid #909891;padding-bottom:13px;font:600 13px monospace;letter-spacing:.07em}
+h1{font:clamp(34px,5vw,62px)/1.1 Georgia;margin:20px 0 10px;letter-spacing:-.04em}p{margin:6px 0 14px}
+nav{margin:20px 0 12px}button,select{border-radius:5px;min-height:44px;max-width:100%;font:inherit;border:1px solid #afb5ad;color:inherit;background:#fffcf6;padding:7px 12px;cursor:pointer}button:hover,button[aria-pressed=true]{background:#135550;color:white;border-color:#135550}button:disabled{color:#8b958e;background:transparent;border-color:#cad0cd;cursor:default}
+nav button{flex:auto}select{min-width:0;flex:1 1 240px}
+.tools{border-bottom:1px solid #aeb5ab;padding-bottom:14px;margin-bottom:14px}#years{display:flex;gap:5px}.views{display:grid;grid-template-columns:1fr 1fr;gap:18px}section{min-width:0}.head{min-height:44px;margin:0 0 9px}
+.label{color:#326863;font:bold 13px monospace;text-transform:uppercase;letter-spacing:.065em}.picture{background:#172f40;aspect-ratio:1.5;position:relative;overflow:hidden;border-radius:7px}img{display:block;max-width:100%;width:100%;height:100%;object-fit:contain}.picture img{position:absolute;inset:0}#photo{background:#ddd3bb}.meta{margin:9px 0 16px;font-size:14px}.meta strong{font-size:15px}.field{border-top:1px solid #b4bcb3;padding-top:12px}.field p{max-width:90ch}#tip{font:22px/1.38 Georgia}footer,summary{font-size:14px;color:#485a5d}summary{cursor:pointer;padding:12px 0}footer{border-top:1px solid #b4bcb3;margin-top:16px;padding-top:14px}
+[hidden]{display:none!important}dialog{border:0;padding:10px;border-radius:8px;background:#eee4d3;max-width:95vw}dialog img{height:80dvh;max-width:92vw}dialog::backdrop{background:#092128dc}dialog button{display:block;margin:4px auto 0}
+:focus-visible{outline:3px solid #b34712;outline-offset:1px}
+@media(max-width:800px){.views{grid-template-columns:1fr;gap:3px}body{padding-top:15px;font-size:15px}nav{display:grid;grid-template-columns:1fr 1fr;gap:6px}nav button{font-size:14px;padding:5px}#years{width:100%}#years button{padding:5px;flex:auto}.head{margin-bottom:6px}h1{margin-top:13px}.meta{margin:6px 0}.tools{margin-bottom:8px;padding-bottom:9px}.field{margin-top:15px}}
+</style>
+<header><span>CHRONONYC / 4D</span><span>R1 · PRIVATE REVIEW</span></header>
+<h1>Street sightlines</h1>
+<p>Compare the same corner across four aerial surveys. In 2024, switch between the building outline and a second model.</p>
+<nav id="areas" aria-label="Place"></nav>
+<div class="tools"><select id="pose" aria-label="Camera position"></select><div id="years"></div></div>
+<div class="views">
+<section><div class="head"><span id="title" class="label"></span><button id="alt"></button></div>
+<div class="picture"><img id="model" alt="Street model captured in the viewer"></div>
+<div class="meta"><strong id="status"></strong><span id="coverage"></span></div></section>
+<section><div class="head"><span id="ref" class="label"></span><span><button id="lines">Sightline</button> <button id="wurts">1907 plate</button></span></div>
+<div class="picture" id="photo"><img id="image" alt="Aerial reference"></div>
+<div class="meta"><span id="credit"></span><button id="open">Enlarge plate</button></div></section>
+</div>
+<div class="field" aria-live="polite"><p id="tip"></p><p id="scope"></p></div>
+<details><summary>What can these views establish?</summary><p>These are in-app captures. The gold baseline uses one height per footprint. Flat ground, a 1.65 m eye and a 55° horizontal angle are assumptions. The model uses July 1 as a comparison date. The year on each mosaic does not establish its exact exposure date. Aerials can help check a plan, but cannot identify a door. A blank area may reflect incomplete evidence. Do not infer vacancy or sidewalk access.</p>
+<p>The camera dot and white sector show a virtual direction. The outline follows the model record even during the optional mesh comparison. The image of the bank is a separate, earlier exposure. Both proposed camera angles are uncalibrated. The primary files include the untouched model, identity, depth and aerial captures. This book uses compressed aerial copies.</p></details>
+<footer>NYC Office of Technology and Innovation · projected aerials, CC BY 4.0. Wurts Bros., Union Square Savings Bank, <i>Architecture</i>, May 1907, plate XLI, via Internet Archive. US public domain. No historical certification or release.</footer>
+<dialog id="large" aria-label="Wurts original plate"><img id="original" alt="Four columns facing Union Square East with five openings receding along East 15th"><button id="close">Close</button></dialog>
+<script>
+const book=/*packet*/null;
+const $=id=>document.getElementById(id);
+const areas={bx:"Charlotte Street",bk:"Eastern Parkway",mn:"Union Square",qn:"Astoria"};
+const stations={bxFront:"School · north front",bxCorner:"School · corner",bkFront:"Library · entrance",bkWing:"Library · north wing",bankfront:"Bank · west front",bankcorner:"Bank · corner",sensitivity:"Bank · second angle",north31:"33-01 · north side",south31:"33-02 · south side",eye:"Original control",eye45:"Control · 45°",eye225:"Control · 225°"};
+let tag="mn",year=2024,pose="bankcorner",alt=true,lines=true,plate=true;
+const pressed=(node,x)=>node.setAttribute("aria-pressed",String(x));
+function group(id,options,fn){
+ for(const [value,title] of Object.entries(options)){
+ const b=document.createElement("button");b.textContent=title;b.dataset.key=value;b.onclick=()=>fn(value);$(id).append(b);
+ }}
+group("areas",areas,k=>{tag=k;pose="";alt=true;plate=false;year=2024;render()});
+group("years",{1924:1924,1951:1951,1996:1996,2024:2024},k=>{year=Number(k);alt=false;plate=false;render()});
+$("pose").onchange=()=>{pose=$("pose").value;render()};
+$("alt").onclick=()=>{alt=!alt;render()};
+$("lines").onclick=()=>{lines=!lines;render()};
+$("wurts").onclick=()=>{plate=!plate;render()};
+$("open").onclick=()=>{$("original").src=book.images[book.photo];$("large").showModal()};
+$("close").onclick=()=>$("large").close();
+function render(){
+ const choices=Object.values(book.entries).filter(r=>r.tag===tag&&r.year===year);
+ if(!choices.some(r=>r.key===pose))pose=choices[0].key;
+ $("pose").replaceChildren(...choices.map(r=>new Option(stations[r.key],r.key,false,r.key===pose)));
+ for(const b of $("areas").children)pressed(b,b.dataset.key===tag);
+ for(const b of $("years").children)pressed(b,Number(b.dataset.key)===year);
+ const item=choices.find(r=>r.key===pose),mode=alt&&item.studies?"studies":"frames",frame=item[mode];
+ $("alt").disabled=!item.studies;
+ $("alt").textContent={mn:"Colonnade",qn:"Hide neighbors",bx:"Pilot mesh",bk:"Pilot mesh"}[tag];
+ pressed($("alt"),alt);pressed($("lines"),lines);pressed($("wurts"),plate);
+ $("title").textContent=year+(alt?" / Study":" / Baseline");
+ $("model").src=book.images[frame.color];
+ $("status").textContent=frame.status;
+ $("coverage").textContent=frame.target.toLocaleString("en-US")+" target pixels";
+ $("ref").textContent=plate?"Wurts / 1907":year+" / Aerial";
+ $("credit").textContent=plate?"May 1907 issue · original exposure date unknown":item.box[2]+" m across · NYC OTI · provisional alignment";
+ $("image").src=book.images[plate?book.photo:lines?frame.trace:frame.map];
+ $("image").alt=plate?"Wurts photograph of Union Square Savings Bank":"Aerial of "+areas[tag]+" in "+year;
+ $("lines").hidden=plate;$("wurts").hidden=tag!=="mn";$("open").hidden=!plate;
+ $("tip").textContent={
+ bx:"The main entrance faces north. The pilot omits much of the rear projection visible from above.",
+ bk:"The entrance study restores the portal between the two pylons. The plaza rises toward the library, which the level model cannot show.",
+ mn:"Compare four columns on the west front with five openings along East 15th. Changing the viewing angle changes their apparent spacing.",
+ qn:"33-01 and 33-02 face each other across 31st Avenue. Reintroduce the neighbors at the 45° control to see what blocks it."
+ }[tag];
+ $("scope").textContent={
+ bx:"The park camera lies inside a dedicated children’s area. Virtual comparison only. Trees may obstruct the view.",
+ bk:year===1924?"The 1941 library is withheld. The earlier structure remains unresolved.":"The portal is schematic. The February 1941 public inspection preceded limited service.",
+ mn:year<1956?"A bank stood here. The model includes a 1955 rear extension and is withheld in this year.":"The column and opening counts come from the print. Sizes, details and materials are estimates. The rear is probably too tall.",
+ qn:year===1924?"The evidence does not establish the south building by July 1.":"The original 45° viewpoint is inside BIN 4009006. Removing a neighbor does not establish a clear view on the ground."
+ }[tag];
+}
+render();
+</script></html>

@@ -1,0 +1,3406 @@
+{
+  "public": false,
+  "accepted": false,
+  "design": "4b87c40d01159ee07b43d415c2430a0d854183dec27479bd2654e26d807a4a46",
+  "frames": {
+    "bx-2024-07-01-eye": {
+      "input": {
+        "area": "charlotte_st",
+        "key": "eye",
+        "eye": [
+          60.151,
+          46.04443,
+          1.65
+        ],
+        "target": [
+          60.151,
+          72.04485,
+          1.65
+        ],
+        "date": "2024-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 6.889084,
+          "code": 10,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 64.84347,
+          "code": 181,
+          "inside": []
+        },
+        "axis": [
+          [
+            6.901776,
+            10
+          ]
+        ],
+        "targets": {
+          "10": {
+            "bin": "2009865",
+            "id": "bldg_bx_b2939_2009865",
+            "alone": 291831,
+            "retained": 291831,
+            "blocked": {},
+            "fraction": 1.0,
+            "frame": 0.8444184,
+            "clipped": 1529
+          }
+        },
+        "admitted": 177,
+        "front": 291831,
+        "seen": 1,
+        "axis_first": "bldg_bx_b2939_2009865"
+      },
+      "ids": "38bc9bef5615b163dcae60a2b8b1e4f241d887d8b40e12768bb23c88f9954552",
+      "depth": "30763dc13216c0e1b1b5045f7b3aa3cc65a0dffce495825d2e14a69794223b38"
+    },
+    "bk-2024-07-01-eye": {
+      "input": {
+        "area": "eastern_pkwy",
+        "key": "eye",
+        "eye": [
+          -4.22414,
+          -112.00499,
+          1.65
+        ],
+        "target": [
+          34.6668,
+          -150.89475,
+          1.65
+        ],
+        "date": "2024-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 6.804304,
+          "code": 95,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 73.377123,
+          "code": 91,
+          "inside": []
+        },
+        "axis": [
+          [
+            6.804712,
+            95
+          ]
+        ],
+        "targets": {
+          "95": {
+            "bin": "3029665",
+            "id": "bldg_bk_central_library_1941",
+            "alone": 294582,
+            "retained": 294582,
+            "blocked": {},
+            "fraction": 1.0,
+            "frame": 0.8523785,
+            "clipped": 1541
+          }
+        },
+        "admitted": 92,
+        "front": 294582,
+        "seen": 1,
+        "axis_first": "bldg_bk_central_library_1941"
+      },
+      "ids": "f7bc3394d91b8242a8c344baebb62f0ee75c9f93b387a6dccfb7ca3972c88b2a",
+      "depth": "63363b6346371fce9e269402b87925f732c12873c292930829eff0ab4141f36f"
+    },
+    "mn-2024-07-01-eye": {
+      "input": {
+        "area": "union_square",
+        "key": "eye",
+        "eye": [
+          56.6443,
+          -57.57859,
+          1.65
+        ],
+        "target": [
+          88.63225,
+          -57.21035,
+          1.65
+        ],
+        "date": "2024-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 6.441114,
+          "code": 41,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 105.754054,
+          "code": 298,
+          "inside": []
+        },
+        "axis": [
+          [
+            11.221667,
+            41
+          ],
+          [
+            45.678646,
+            197
+          ],
+          [
+            58.039464,
+            12
+          ],
+          [
+            72.193671,
+            52
+          ],
+          [
+            87.047332,
+            82
+          ]
+        ],
+        "targets": {
+          "41": {
+            "bin": "1017788",
+            "id": "5zhs-2jue-170387-0",
+            "alone": 223864,
+            "retained": 223864,
+            "blocked": {},
+            "fraction": 1.0,
+            "frame": 0.6477546,
+            "clipped": 1051
+          }
+        },
+        "admitted": 276,
+        "front": 237880,
+        "seen": 10,
+        "axis_first": "5zhs-2jue-170387-0"
+      },
+      "ids": "5c7dcc50ee96ca95637a7f869cf5a8b59caa4f915a84d83275e4009f0bc48a20",
+      "depth": "94f397da976aa717dfc4bab93fbb3745a4b77574b9da0160504a8f9171a951c8"
+    },
+    "qn-2024-07-01-eye45": {
+      "input": {
+        "area": "astoria_33_31",
+        "key": "eye45",
+        "eye": [
+          24.71240971006196,
+          6.432044172386624,
+          1.65
+        ],
+        "target": [
+          12.14183267,
+          -6.45130139,
+          1.65
+        ],
+        "date": "2024-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": -1.065528,
+          "code": 472,
+          "inside": [
+            472
+          ]
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 44.960471,
+          "code": 785,
+          "inside": []
+        },
+        "axis": [
+          [
+            0.0,
+            472
+          ],
+          [
+            4.568718,
+            315
+          ],
+          [
+            142.592802,
+            82
+          ],
+          [
+            176.454769,
+            371
+          ],
+          [
+            203.671556,
+            266
+          ]
+        ],
+        "targets": {
+          "176": {
+            "bin": "4008898",
+            "id": "5zhs-2jue-212751-0",
+            "alone": 35123,
+            "retained": 0,
+            "blocked": {
+              "472": 35123
+            },
+            "fraction": 0.0,
+            "frame": 0.0,
+            "clipped": 0
+          },
+          "315": {
+            "bin": "4009053",
+            "id": "5zhs-2jue-385197-0",
+            "alone": 194538,
+            "retained": 0,
+            "blocked": {
+              "472": 194538
+            },
+            "fraction": 0.0,
+            "frame": 0.0,
+            "clipped": 1253
+          }
+        },
+        "admitted": 747,
+        "front": 345600,
+        "seen": 1,
+        "axis_first": "5zhs-2jue-557825-0"
+      },
+      "ids": "15d0f262eb516441053442b9304d7d5ea680988c560ed6fb6c9b4900a60c42e9",
+      "depth": "27edb5782ef59227d5cab8ded0321c12dcf51f331f5ee185300cc087f42d363d"
+    },
+    "qn-2024-07-01-eye225": {
+      "input": {
+        "area": "astoria_33_31",
+        "key": "eye225",
+        "eye": [
+          -0.428744370061958,
+          -19.334646952386628,
+          1.65
+        ],
+        "target": [
+          12.14183267,
+          -6.45130139,
+          1.65
+        ],
+        "date": "2024-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 1.174294,
+          "code": 176,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 68.81981,
+          "code": 785,
+          "inside": []
+        },
+        "axis": [
+          [
+            29.445008,
+            315
+          ],
+          [
+            31.431282,
+            472
+          ],
+          [
+            62.683844,
+            357
+          ],
+          [
+            74.731246,
+            525
+          ],
+          [
+            86.953401,
+            683
+          ]
+        ],
+        "targets": {
+          "176": {
+            "bin": "4008898",
+            "id": "5zhs-2jue-212751-0",
+            "alone": 160320,
+            "retained": 160320,
+            "blocked": {},
+            "fraction": 1.0,
+            "frame": 0.4638889,
+            "clipped": 1146
+          },
+          "315": {
+            "bin": "4009053",
+            "id": "5zhs-2jue-385197-0",
+            "alone": 29577,
+            "retained": 29577,
+            "blocked": {},
+            "fraction": 1.0,
+            "frame": 0.0855816,
+            "clipped": 0
+          }
+        },
+        "admitted": 747,
+        "front": 203132,
+        "seen": 39,
+        "axis_first": "5zhs-2jue-385197-0"
+      },
+      "ids": "62f21920c50c3b0d77522c7ef6edd4f12226a718816e8c9e5180068b76751cd9",
+      "depth": "b16e18b3298c6e93539ec116e4e839ea38ac9938c01d3a905bb65429bf27beb7"
+    },
+    "bx-2024-07-01-bxFront": {
+      "input": {
+        "area": "charlotte_st",
+        "key": "bxFront",
+        "eye": [
+          65,
+          145,
+          1.65
+        ],
+        "target": [
+          59,
+          88,
+          11.5
+        ],
+        "bin": "2009865",
+        "date": "2024-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 55.993298,
+          "code": 10,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 149.732688,
+          "code": 181,
+          "inside": []
+        },
+        "axis": [
+          [
+            58.314441,
+            10
+          ]
+        ],
+        "targets": {
+          "10": {
+            "bin": "2009865",
+            "id": "bldg_bx_b2939_2009865",
+            "alone": 209419,
+            "retained": 209419,
+            "blocked": {},
+            "fraction": 1.0,
+            "frame": 0.6059578,
+            "clipped": 343
+          }
+        },
+        "admitted": 177,
+        "front": 209419,
+        "seen": 1,
+        "axis_first": "bldg_bx_b2939_2009865"
+      },
+      "ids": "b9d2d161b8e4a2ec7138a6462a6f6d2597f5639b38d045c19dd81d31f6c314aa",
+      "depth": "3eb4bfda497f16efe9e10fe97976b4963dcedcc34b2b2f8f7bb4d3f6aae31068"
+    },
+    "bx-2024-07-01-bxCorner": {
+      "input": {
+        "area": "charlotte_st",
+        "key": "bxCorner",
+        "eye": [
+          5,
+          103,
+          1.65
+        ],
+        "target": [
+          42,
+          80,
+          10
+        ],
+        "bin": "2009865",
+        "date": "2024-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 29.745009,
+          "code": 10,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 96.893,
+          "code": 181,
+          "inside": []
+        },
+        "axis": [
+          [
+            30.604318,
+            10
+          ]
+        ],
+        "targets": {
+          "10": {
+            "bin": "2009865",
+            "id": "bldg_bx_b2939_2009865",
+            "alone": 240940,
+            "retained": 240940,
+            "blocked": {},
+            "fraction": 1.0,
+            "frame": 0.6971644,
+            "clipped": 391
+          }
+        },
+        "admitted": 177,
+        "front": 243682,
+        "seen": 10,
+        "axis_first": "bldg_bx_b2939_2009865"
+      },
+      "ids": "c0e7986af5bf7b061a8e3e12e94d2058deb47797e34275e5b17243fed55982ce",
+      "depth": "d66fd1d7b89c39c6a0560a70d0038d33af7732d3652068fcf6c5e337a31ff3e0"
+    },
+    "bk-2024-07-01-bkFront": {
+      "input": {
+        "area": "eastern_pkwy",
+        "key": "bkFront",
+        "eye": [
+          -37,
+          -84.5,
+          1.65
+        ],
+        "target": [
+          4.2,
+          -109.8,
+          10.5
+        ],
+        "bin": "3029665",
+        "date": "2024-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 47.524793,
+          "code": 95,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 57.99189,
+          "code": 94,
+          "inside": []
+        },
+        "axis": [
+          [
+            50.744428,
+            95
+          ]
+        ],
+        "targets": {
+          "95": {
+            "bin": "3029665",
+            "id": "bldg_bk_central_library_1941",
+            "alone": 280377,
+            "retained": 280377,
+            "blocked": {},
+            "fraction": 1.0,
+            "frame": 0.811276,
+            "clipped": 1150
+          }
+        },
+        "admitted": 92,
+        "front": 280377,
+        "seen": 1,
+        "axis_first": "bldg_bk_central_library_1941"
+      },
+      "ids": "891e7fd941b1399ad703c220a8803866dc9121d7e5ace60da8f68f3124a98673",
+      "depth": "dbe41e4f9f120fb92ee83ecd38f61b5632518ed90d09f135ce1aadb3b50f54fd"
+    },
+    "bk-2024-07-01-bkWing": {
+      "input": {
+        "area": "eastern_pkwy",
+        "key": "bkWing",
+        "eye": [
+          42,
+          -35,
+          1.65
+        ],
+        "target": [
+          47,
+          -89.8,
+          11
+        ],
+        "bin": "3029665",
+        "date": "2024-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 4.233044,
+          "code": 2,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 107.175577,
+          "code": 91,
+          "inside": []
+        },
+        "axis": [
+          [
+            55.773317,
+            95
+          ]
+        ],
+        "targets": {
+          "95": {
+            "bin": "3029665",
+            "id": "bldg_bk_central_library_1941",
+            "alone": 252764,
+            "retained": 252764,
+            "blocked": {},
+            "fraction": 1.0,
+            "frame": 0.7313773,
+            "clipped": 728
+          }
+        },
+        "admitted": 92,
+        "front": 252764,
+        "seen": 1,
+        "axis_first": "bldg_bk_central_library_1941"
+      },
+      "ids": "b1547e785fb9c782bca2afeb91955c6796a3dbe79e91bc8082328933b607c3cc",
+      "depth": "8590dfc0e441979b295bf2b75770f9dfc030209e8e54f6755c14ff051171788d"
+    },
+    "mn-2024-07-01-bankfront": {
+      "input": {
+        "area": "union_square",
+        "key": "bankfront",
+        "eye": [
+          39,
+          -32,
+          1.65
+        ],
+        "target": [
+          64.6118,
+          -45.95685,
+          9
+        ],
+        "bin": "1017788",
+        "date": "2024-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 21.819204,
+          "code": 16,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 119.734015,
+          "code": 298,
+          "inside": []
+        },
+        "axis": [
+          [
+            30.079569,
+            41
+          ],
+          [
+            80.929022,
+            12
+          ]
+        ],
+        "targets": {
+          "41": {
+            "bin": "1017788",
+            "id": "5zhs-2jue-170387-0",
+            "alone": 158994,
+            "retained": 149328,
+            "blocked": {
+              "197": 9666
+            },
+            "fraction": 0.9392053,
+            "frame": 0.4320833,
+            "clipped": 0
+          }
+        },
+        "admitted": 276,
+        "front": 314191,
+        "seen": 3,
+        "axis_first": "5zhs-2jue-170387-0"
+      },
+      "ids": "9d6e141b828497723068607427e3c3a17273aef426460456dbb238295366b758",
+      "depth": "9f9948fafaafa8e10de59f171c0b37ea2da581e3f0f6353dcc224ec7cda45529"
+    },
+    "mn-2024-07-01-bankcorner": {
+      "input": {
+        "area": "union_square",
+        "key": "bankcorner",
+        "eye": [
+          24,
+          -62,
+          1.65
+        ],
+        "target": [
+          63.2938,
+          -55.0402,
+          8.5
+        ],
+        "bin": "1017788",
+        "date": "2024-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 7.89955,
+          "code": 16,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 86.215518,
+          "code": 298,
+          "inside": []
+        },
+        "axis": [
+          [
+            40.489061,
+            41
+          ],
+          [
+            67.641779,
+            197
+          ],
+          [
+            104.875834,
+            81
+          ],
+          [
+            118.263899,
+            82
+          ],
+          [
+            172.269087,
+            230
+          ]
+        ],
+        "targets": {
+          "41": {
+            "bin": "1017788",
+            "id": "5zhs-2jue-170387-0",
+            "alone": 123809,
+            "retained": 123809,
+            "blocked": {},
+            "fraction": 1.0,
+            "frame": 0.3582436,
+            "clipped": 0
+          }
+        },
+        "admitted": 276,
+        "front": 212346,
+        "seen": 8,
+        "axis_first": "5zhs-2jue-170387-0"
+      },
+      "ids": "3bf13870fd6d579ebaeb38bfebc5f597ae991340d124898107317327fbe70dfc",
+      "depth": "fb54a8089cb9fb65dad881f789d7d454af651fb42e6025e09ca135134fd8cb38"
+    },
+    "qn-2024-07-01-north31": {
+      "input": {
+        "area": "astoria_33_31",
+        "key": "north31",
+        "eye": [
+          13.25568,
+          -16.35766,
+          1.65
+        ],
+        "target": [
+          17.8539,
+          3.10045,
+          3.85
+        ],
+        "bin": "4009053",
+        "date": "2024-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 5.327582,
+          "code": 183,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 54.832442,
+          "code": 785,
+          "inside": []
+        },
+        "axis": [
+          [
+            20.114713,
+            315
+          ]
+        ],
+        "targets": {
+          "176": {
+            "bin": "4008898",
+            "id": "5zhs-2jue-212751-0",
+            "alone": 0,
+            "retained": 0,
+            "blocked": {},
+            "fraction": null,
+            "frame": 0.0,
+            "clipped": 0
+          },
+          "315": {
+            "bin": "4009053",
+            "id": "5zhs-2jue-385197-0",
+            "alone": 67004,
+            "retained": 54154,
+            "blocked": {
+              "472": 12850
+            },
+            "fraction": 0.8082204,
+            "frame": 0.1566956,
+            "clipped": 0
+          }
+        },
+        "admitted": 747,
+        "front": 172822,
+        "seen": 9,
+        "axis_first": "5zhs-2jue-385197-0"
+      },
+      "ids": "e6a3f47b6cd8e2360ea3e8e200d7ebe92407425a939bc9673062b7d4cde73051",
+      "depth": "c048466d1b06d4c8993abcd3314a842876c7ad00aa320156b4b9a0219ebc9692"
+    },
+    "qn-2024-07-01-south31": {
+      "input": {
+        "area": "astoria_33_31",
+        "key": "south31",
+        "eye": [
+          10.4483,
+          0.47283,
+          1.65
+        ],
+        "target": [
+          5.4375,
+          -17.84865,
+          5.25
+        ],
+        "bin": "4008898",
+        "date": "2024-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 6.339945,
+          "code": 315,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 57.53166,
+          "code": 785,
+          "inside": []
+        },
+        "axis": [
+          [
+            19.332479,
+            176
+          ],
+          [
+            30.728293,
+            183
+          ],
+          [
+            61.906317,
+            213
+          ]
+        ],
+        "targets": {
+          "176": {
+            "bin": "4008898",
+            "id": "5zhs-2jue-212751-0",
+            "alone": 94974,
+            "retained": 94974,
+            "blocked": {},
+            "fraction": 1.0,
+            "frame": 0.274809,
+            "clipped": 0
+          },
+          "315": {
+            "bin": "4009053",
+            "id": "5zhs-2jue-385197-0",
+            "alone": 0,
+            "retained": 0,
+            "blocked": {},
+            "fraction": null,
+            "frame": 0.0,
+            "clipped": 0
+          }
+        },
+        "admitted": 747,
+        "front": 193964,
+        "seen": 37,
+        "axis_first": "5zhs-2jue-212751-0"
+      },
+      "ids": "4850bbb15854b1bb7c9261a38c9788c9485f48e5358495531520375c26014ac4",
+      "depth": "a34b85109fd87f6868e50f9fb57a19b7a6ae8027ca58f3827a6f95e03993d196"
+    },
+    "bx-1924-07-01-eye": {
+      "input": {
+        "area": "charlotte_st",
+        "key": "eye",
+        "eye": [
+          60.151,
+          46.04443,
+          1.65
+        ],
+        "target": [
+          60.151,
+          72.04485,
+          1.65
+        ],
+        "date": "1924-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 6.889084,
+          "code": 10,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 64.84347,
+          "code": 181,
+          "inside": []
+        },
+        "axis": [
+          [
+            6.901776,
+            10
+          ]
+        ],
+        "targets": {
+          "10": {
+            "bin": "2009865",
+            "id": "bldg_bx_b2939_2009865",
+            "alone": 291831,
+            "retained": 291831,
+            "blocked": {},
+            "fraction": 1.0,
+            "frame": 0.8444184,
+            "clipped": 1529
+          }
+        },
+        "admitted": 20,
+        "front": 291831,
+        "seen": 1,
+        "axis_first": "bldg_bx_b2939_2009865"
+      },
+      "ids": "38bc9bef5615b163dcae60a2b8b1e4f241d887d8b40e12768bb23c88f9954552",
+      "depth": "30763dc13216c0e1b1b5045f7b3aa3cc65a0dffce495825d2e14a69794223b38"
+    },
+    "bk-1924-07-01-eye": {
+      "input": {
+        "area": "eastern_pkwy",
+        "key": "eye",
+        "eye": [
+          -4.22414,
+          -112.00499,
+          1.65
+        ],
+        "target": [
+          34.6668,
+          -150.89475,
+          1.65
+        ],
+        "date": "1924-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 87.793934,
+          "code": 2,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 6.804304,
+          "code": 95,
+          "inside": []
+        },
+        "axis": [],
+        "targets": {},
+        "admitted": 54,
+        "front": 14397,
+        "seen": 1,
+        "axis_first": null
+      },
+      "ids": "2ab6512067f12a66348e0790080df7a0bb12c73deca225c8083980992105dfa2",
+      "depth": "46d3f43b2e2e8246a19ded11eb7994cb3c6f785600ef5b335cb314a4a549174e"
+    },
+    "mn-1924-07-01-eye": {
+      "input": {
+        "area": "union_square",
+        "key": "eye",
+        "eye": [
+          56.6443,
+          -57.57859,
+          1.65
+        ],
+        "target": [
+          88.63225,
+          -57.21035,
+          1.65
+        ],
+        "date": "1924-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 22.435939,
+          "code": 197,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 6.441114,
+          "code": 41,
+          "inside": []
+        },
+        "axis": [
+          [
+            45.678646,
+            197
+          ],
+          [
+            58.039464,
+            12
+          ],
+          [
+            72.193671,
+            52
+          ],
+          [
+            96.537232,
+            272
+          ],
+          [
+            115.984078,
+            68
+          ]
+        ],
+        "targets": {},
+        "admitted": 207,
+        "front": 184175,
+        "seen": 7,
+        "axis_first": "5zhs-2jue-606934-0"
+      },
+      "ids": "f910760b6cfbe54589243c217b4ca55a86347141030d7f59ec6c9bf88524016d",
+      "depth": "6121b35d0962f3e6625912f23befd3560d0faa8bedf975b9ca5eace45ec3ddcf"
+    },
+    "qn-1924-07-01-eye45": {
+      "input": {
+        "area": "astoria_33_31",
+        "key": "eye45",
+        "eye": [
+          24.71240971006196,
+          6.432044172386624,
+          1.65
+        ],
+        "target": [
+          12.14183267,
+          -6.45130139,
+          1.65
+        ],
+        "date": "1924-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 1.065528,
+          "code": 315,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": -1.065528,
+          "code": 472,
+          "inside": [
+            472
+          ]
+        },
+        "axis": [
+          [
+            4.568718,
+            315
+          ],
+          [
+            349.790606,
+            422
+          ]
+        ],
+        "targets": {
+          "315": {
+            "bin": "4009053",
+            "id": "5zhs-2jue-385197-0",
+            "alone": 194538,
+            "retained": 194538,
+            "blocked": {},
+            "fraction": 1.0,
+            "frame": 0.5628993,
+            "clipped": 1253
+          }
+        },
+        "admitted": 267,
+        "front": 205288,
+        "seen": 23,
+        "axis_first": "5zhs-2jue-385197-0"
+      },
+      "ids": "24f9d0028333baa1448245e18809e884c87653bc62adbea6e2ad6c75ff8980d6",
+      "depth": "83e8a992361087e0d09212b0d70753a22634748bf622de10fea4c30285499e7f"
+    },
+    "qn-1924-07-01-eye225": {
+      "input": {
+        "area": "astoria_33_31",
+        "key": "eye225",
+        "eye": [
+          -0.428744370061958,
+          -19.334646952386628,
+          1.65
+        ],
+        "target": [
+          12.14183267,
+          -6.45130139,
+          1.65
+        ],
+        "date": "1924-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 28.190491,
+          "code": 325,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 1.174294,
+          "code": 176,
+          "inside": []
+        },
+        "axis": [
+          [
+            29.445008,
+            315
+          ],
+          [
+            185.1457,
+            196
+          ],
+          [
+            214.699198,
+            441
+          ],
+          [
+            232.174676,
+            80
+          ],
+          [
+            255.532853,
+            192
+          ]
+        ],
+        "targets": {
+          "315": {
+            "bin": "4009053",
+            "id": "5zhs-2jue-385197-0",
+            "alone": 29577,
+            "retained": 29577,
+            "blocked": {},
+            "fraction": 1.0,
+            "frame": 0.0855816,
+            "clipped": 0
+          }
+        },
+        "admitted": 267,
+        "front": 83091,
+        "seen": 19,
+        "axis_first": "5zhs-2jue-385197-0"
+      },
+      "ids": "4d0ac8fb1ea28aacbb94232385f79ea3b88a30c44d1a4c444ced3e6b3cfea1c6",
+      "depth": "d5c3a82d97562abb0986ad4a9ecd0b7a83ad2ab4a82d56a61b429cd7dd4d6208"
+    },
+    "bx-1924-07-01-bxFront": {
+      "input": {
+        "area": "charlotte_st",
+        "key": "bxFront",
+        "eye": [
+          65,
+          145,
+          1.65
+        ],
+        "target": [
+          59,
+          88,
+          11.5
+        ],
+        "bin": "2009865",
+        "date": "1924-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 55.993298,
+          "code": 10,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 149.732688,
+          "code": 181,
+          "inside": []
+        },
+        "axis": [
+          [
+            58.314441,
+            10
+          ]
+        ],
+        "targets": {
+          "10": {
+            "bin": "2009865",
+            "id": "bldg_bx_b2939_2009865",
+            "alone": 209419,
+            "retained": 209419,
+            "blocked": {},
+            "fraction": 1.0,
+            "frame": 0.6059578,
+            "clipped": 343
+          }
+        },
+        "admitted": 20,
+        "front": 209419,
+        "seen": 1,
+        "axis_first": "bldg_bx_b2939_2009865"
+      },
+      "ids": "b9d2d161b8e4a2ec7138a6462a6f6d2597f5639b38d045c19dd81d31f6c314aa",
+      "depth": "3eb4bfda497f16efe9e10fe97976b4963dcedcc34b2b2f8f7bb4d3f6aae31068"
+    },
+    "bx-1924-07-01-bxCorner": {
+      "input": {
+        "area": "charlotte_st",
+        "key": "bxCorner",
+        "eye": [
+          5,
+          103,
+          1.65
+        ],
+        "target": [
+          42,
+          80,
+          10
+        ],
+        "bin": "2009865",
+        "date": "1924-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 29.745009,
+          "code": 10,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 96.893,
+          "code": 181,
+          "inside": []
+        },
+        "axis": [
+          [
+            30.604318,
+            10
+          ]
+        ],
+        "targets": {
+          "10": {
+            "bin": "2009865",
+            "id": "bldg_bx_b2939_2009865",
+            "alone": 240940,
+            "retained": 240940,
+            "blocked": {},
+            "fraction": 1.0,
+            "frame": 0.6971644,
+            "clipped": 391
+          }
+        },
+        "admitted": 20,
+        "front": 242814,
+        "seen": 3,
+        "axis_first": "bldg_bx_b2939_2009865"
+      },
+      "ids": "708b4f31433922e2ed84851bec0632fd638997f09809c086af9d6e71834b4598",
+      "depth": "8e2f4a7dee45b13b1f82e562d14354f871dac70faa009241e089f17c93b414a9"
+    },
+    "bk-1924-07-01-bkFront": {
+      "input": {
+        "area": "eastern_pkwy",
+        "key": "bkFront",
+        "eye": [
+          -37,
+          -84.5,
+          1.65
+        ],
+        "target": [
+          4.2,
+          -109.8,
+          10.5
+        ],
+        "bin": "3029665",
+        "date": "1924-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 74.541345,
+          "code": 92,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 47.524793,
+          "code": 95,
+          "inside": []
+        },
+        "axis": [],
+        "targets": {},
+        "admitted": 54,
+        "front": 13163,
+        "seen": 4,
+        "axis_first": null
+      },
+      "ids": "732960944e4bf40b5ea52a58b29531a3a3f27d2f95639a86710d5a4a91b7d057",
+      "depth": "491fd4089728b6d464b2ee350e927f0d4736c5efe129c263d4dac2297f7ef894"
+    },
+    "bk-1924-07-01-bkWing": {
+      "input": {
+        "area": "eastern_pkwy",
+        "key": "bkWing",
+        "eye": [
+          42,
+          -35,
+          1.65
+        ],
+        "target": [
+          47,
+          -89.8,
+          11
+        ],
+        "bin": "3029665",
+        "date": "1924-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 4.233044,
+          "code": 2,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 5.730071,
+          "code": 5,
+          "inside": []
+        },
+        "axis": [],
+        "targets": {},
+        "admitted": 54,
+        "front": 0,
+        "seen": 0,
+        "axis_first": null
+      },
+      "ids": "b34860e0385c307a65c096dc0656048eecdf5d6896f6d8273faf330c06593cea",
+      "depth": "b34860e0385c307a65c096dc0656048eecdf5d6896f6d8273faf330c06593cea"
+    },
+    "mn-1924-07-01-bankfront": {
+      "input": {
+        "area": "union_square",
+        "key": "bankfront",
+        "eye": [
+          39,
+          -32,
+          1.65
+        ],
+        "target": [
+          64.6118,
+          -45.95685,
+          9
+        ],
+        "bin": "1017788",
+        "date": "1924-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 21.819204,
+          "code": 16,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 29.164929,
+          "code": 41,
+          "inside": []
+        },
+        "axis": [
+          [
+            80.929022,
+            12
+          ]
+        ],
+        "targets": {},
+        "admitted": 207,
+        "front": 237570,
+        "seen": 3,
+        "axis_first": "5zhs-2jue-115587-0"
+      },
+      "ids": "a4d92111fcfdf4d47653913423b401f68a9898626c09bb505c4d2c67f5cfe496",
+      "depth": "654989a4db3e999fa72ae82cf1af4662a366e43c476d4375d0c4fd109793c13d"
+    },
+    "mn-1924-07-01-bankcorner": {
+      "input": {
+        "area": "union_square",
+        "key": "bankcorner",
+        "eye": [
+          24,
+          -62,
+          1.65
+        ],
+        "target": [
+          63.2938,
+          -55.0402,
+          8.5
+        ],
+        "bin": "1017788",
+        "date": "1924-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 7.89955,
+          "code": 16,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 29.267908,
+          "code": 37,
+          "inside": []
+        },
+        "axis": [
+          [
+            67.641779,
+            197
+          ],
+          [
+            104.875834,
+            81
+          ],
+          [
+            172.269087,
+            230
+          ],
+          [
+            235.557657,
+            75
+          ]
+        ],
+        "targets": {},
+        "admitted": 207,
+        "front": 191323,
+        "seen": 7,
+        "axis_first": "5zhs-2jue-606934-0"
+      },
+      "ids": "9b0d0675171b6dafba7f476f0f9df028632c4a4acc8fb8eb87f5537469f79e46",
+      "depth": "e78ba867fd58fc421ed3bce050fe8ecd78870e041198647a3427a7f6ce2159d8"
+    },
+    "qn-1924-07-01-north31": {
+      "input": {
+        "area": "astoria_33_31",
+        "key": "north31",
+        "eye": [
+          13.25568,
+          -16.35766,
+          1.65
+        ],
+        "target": [
+          17.8539,
+          3.10045,
+          3.85
+        ],
+        "bin": "4009053",
+        "date": "1924-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 19.286235,
+          "code": 315,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 5.327582,
+          "code": 183,
+          "inside": []
+        },
+        "axis": [
+          [
+            20.114713,
+            315
+          ]
+        ],
+        "targets": {
+          "315": {
+            "bin": "4009053",
+            "id": "5zhs-2jue-385197-0",
+            "alone": 67004,
+            "retained": 67004,
+            "blocked": {},
+            "fraction": 1.0,
+            "frame": 0.1938773,
+            "clipped": 0
+          }
+        },
+        "admitted": 267,
+        "front": 115496,
+        "seen": 16,
+        "axis_first": "5zhs-2jue-385197-0"
+      },
+      "ids": "45bfacfe66c672dda69af6a21e5b9946ebcde6c0312b885d2767c05322b9a092",
+      "depth": "b7d56740c4c4fcd68202ff933b40d22371a3ad6ec6f4b41b665714cc7fdfefac"
+    },
+    "qn-1924-07-01-south31": {
+      "input": {
+        "area": "astoria_33_31",
+        "key": "south31",
+        "eye": [
+          10.4483,
+          0.47283,
+          1.65
+        ],
+        "target": [
+          5.4375,
+          -17.84865,
+          5.25
+        ],
+        "bin": "4008898",
+        "date": "1924-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 6.339945,
+          "code": 315,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 10.136693,
+          "code": 472,
+          "inside": []
+        },
+        "axis": [],
+        "targets": {
+          "315": {
+            "bin": "4009053",
+            "id": "5zhs-2jue-385197-0",
+            "alone": 0,
+            "retained": 0,
+            "blocked": {},
+            "fraction": null,
+            "frame": 0.0,
+            "clipped": 0
+          }
+        },
+        "admitted": 267,
+        "front": 36352,
+        "seen": 34,
+        "axis_first": null
+      },
+      "ids": "590a69971308ed8c45e011638c95009361f6751cbf1cf1cb8ce1c240d2401d02",
+      "depth": "e3f7d1aa95f0a0f07adefa3f760313384553611a26ba3ad5a32ad19bca20c79e"
+    },
+    "bx-1951-07-01-eye": {
+      "input": {
+        "area": "charlotte_st",
+        "key": "eye",
+        "eye": [
+          60.151,
+          46.04443,
+          1.65
+        ],
+        "target": [
+          60.151,
+          72.04485,
+          1.65
+        ],
+        "date": "1951-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 6.889084,
+          "code": 10,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 64.84347,
+          "code": 181,
+          "inside": []
+        },
+        "axis": [
+          [
+            6.901776,
+            10
+          ]
+        ],
+        "targets": {
+          "10": {
+            "bin": "2009865",
+            "id": "bldg_bx_b2939_2009865",
+            "alone": 291831,
+            "retained": 291831,
+            "blocked": {},
+            "fraction": 1.0,
+            "frame": 0.8444184,
+            "clipped": 1529
+          }
+        },
+        "admitted": 32,
+        "front": 291831,
+        "seen": 1,
+        "axis_first": "bldg_bx_b2939_2009865"
+      },
+      "ids": "38bc9bef5615b163dcae60a2b8b1e4f241d887d8b40e12768bb23c88f9954552",
+      "depth": "30763dc13216c0e1b1b5045f7b3aa3cc65a0dffce495825d2e14a69794223b38"
+    },
+    "bk-1951-07-01-eye": {
+      "input": {
+        "area": "eastern_pkwy",
+        "key": "eye",
+        "eye": [
+          -4.22414,
+          -112.00499,
+          1.65
+        ],
+        "target": [
+          34.6668,
+          -150.89475,
+          1.65
+        ],
+        "date": "1951-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 6.804304,
+          "code": 95,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 73.377123,
+          "code": 91,
+          "inside": []
+        },
+        "axis": [
+          [
+            6.804712,
+            95
+          ]
+        ],
+        "targets": {
+          "95": {
+            "bin": "3029665",
+            "id": "bldg_bk_central_library_1941",
+            "alone": 294582,
+            "retained": 294582,
+            "blocked": {},
+            "fraction": 1.0,
+            "frame": 0.8523785,
+            "clipped": 1541
+          }
+        },
+        "admitted": 83,
+        "front": 294582,
+        "seen": 1,
+        "axis_first": "bldg_bk_central_library_1941"
+      },
+      "ids": "f7bc3394d91b8242a8c344baebb62f0ee75c9f93b387a6dccfb7ca3972c88b2a",
+      "depth": "63363b6346371fce9e269402b87925f732c12873c292930829eff0ab4141f36f"
+    },
+    "mn-1951-07-01-eye": {
+      "input": {
+        "area": "union_square",
+        "key": "eye",
+        "eye": [
+          56.6443,
+          -57.57859,
+          1.65
+        ],
+        "target": [
+          88.63225,
+          -57.21035,
+          1.65
+        ],
+        "date": "1951-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 22.435939,
+          "code": 197,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 6.441114,
+          "code": 41,
+          "inside": []
+        },
+        "axis": [
+          [
+            45.678646,
+            197
+          ],
+          [
+            58.039464,
+            12
+          ],
+          [
+            72.193671,
+            52
+          ],
+          [
+            96.537232,
+            272
+          ],
+          [
+            115.984078,
+            68
+          ]
+        ],
+        "targets": {},
+        "admitted": 235,
+        "front": 184964,
+        "seen": 9,
+        "axis_first": "5zhs-2jue-606934-0"
+      },
+      "ids": "f528e7b7fb4b5d1f798732531f8817b207f28282a7b1aacf9dcd219bc742c583",
+      "depth": "df246a8a182ba4c7f5de71d6a099519a2ed223915844131a8c8af3d4c22fa14a"
+    },
+    "qn-1951-07-01-eye45": {
+      "input": {
+        "area": "astoria_33_31",
+        "key": "eye45",
+        "eye": [
+          24.71240971006196,
+          6.432044172386624,
+          1.65
+        ],
+        "target": [
+          12.14183267,
+          -6.45130139,
+          1.65
+        ],
+        "date": "1951-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": -1.065528,
+          "code": 472,
+          "inside": [
+            472
+          ]
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 39.357396,
+          "code": 95,
+          "inside": []
+        },
+        "axis": [
+          [
+            0.0,
+            472
+          ],
+          [
+            4.568718,
+            315
+          ],
+          [
+            176.454769,
+            371
+          ],
+          [
+            203.671556,
+            266
+          ],
+          [
+            234.948713,
+            587
+          ]
+        ],
+        "targets": {
+          "176": {
+            "bin": "4008898",
+            "id": "5zhs-2jue-212751-0",
+            "alone": 35123,
+            "retained": 0,
+            "blocked": {
+              "472": 35123
+            },
+            "fraction": 0.0,
+            "frame": 0.0,
+            "clipped": 0
+          },
+          "315": {
+            "bin": "4009053",
+            "id": "5zhs-2jue-385197-0",
+            "alone": 194538,
+            "retained": 0,
+            "blocked": {
+              "472": 194538
+            },
+            "fraction": 0.0,
+            "frame": 0.0,
+            "clipped": 1253
+          }
+        },
+        "admitted": 652,
+        "front": 345600,
+        "seen": 1,
+        "axis_first": "5zhs-2jue-557825-0"
+      },
+      "ids": "15d0f262eb516441053442b9304d7d5ea680988c560ed6fb6c9b4900a60c42e9",
+      "depth": "27edb5782ef59227d5cab8ded0321c12dcf51f331f5ee185300cc087f42d363d"
+    },
+    "qn-1951-07-01-eye225": {
+      "input": {
+        "area": "astoria_33_31",
+        "key": "eye225",
+        "eye": [
+          -0.428744370061958,
+          -19.334646952386628,
+          1.65
+        ],
+        "target": [
+          12.14183267,
+          -6.45130139,
+          1.65
+        ],
+        "date": "1951-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 1.174294,
+          "code": 176,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 64.88503,
+          "code": 324,
+          "inside": []
+        },
+        "axis": [
+          [
+            29.445008,
+            315
+          ],
+          [
+            31.431282,
+            472
+          ],
+          [
+            62.683844,
+            357
+          ],
+          [
+            74.731246,
+            525
+          ],
+          [
+            86.953401,
+            683
+          ]
+        ],
+        "targets": {
+          "176": {
+            "bin": "4008898",
+            "id": "5zhs-2jue-212751-0",
+            "alone": 160320,
+            "retained": 160320,
+            "blocked": {},
+            "fraction": 1.0,
+            "frame": 0.4638889,
+            "clipped": 1146
+          },
+          "315": {
+            "bin": "4009053",
+            "id": "5zhs-2jue-385197-0",
+            "alone": 29577,
+            "retained": 29577,
+            "blocked": {},
+            "fraction": 1.0,
+            "frame": 0.0855816,
+            "clipped": 0
+          }
+        },
+        "admitted": 652,
+        "front": 203128,
+        "seen": 37,
+        "axis_first": "5zhs-2jue-385197-0"
+      },
+      "ids": "4085568b19845c0b90eafd633f3379848457684d709aa73a12f17b7e6379311b",
+      "depth": "a9816878d98e6cdf1fe4ae5573d03bb0ceedf857b92748e7a5d61fdcff9d0588"
+    },
+    "bx-1951-07-01-bxFront": {
+      "input": {
+        "area": "charlotte_st",
+        "key": "bxFront",
+        "eye": [
+          65,
+          145,
+          1.65
+        ],
+        "target": [
+          59,
+          88,
+          11.5
+        ],
+        "bin": "2009865",
+        "date": "1951-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 55.993298,
+          "code": 10,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 149.732688,
+          "code": 181,
+          "inside": []
+        },
+        "axis": [
+          [
+            58.314441,
+            10
+          ]
+        ],
+        "targets": {
+          "10": {
+            "bin": "2009865",
+            "id": "bldg_bx_b2939_2009865",
+            "alone": 209419,
+            "retained": 209419,
+            "blocked": {},
+            "fraction": 1.0,
+            "frame": 0.6059578,
+            "clipped": 343
+          }
+        },
+        "admitted": 32,
+        "front": 209419,
+        "seen": 1,
+        "axis_first": "bldg_bx_b2939_2009865"
+      },
+      "ids": "b9d2d161b8e4a2ec7138a6462a6f6d2597f5639b38d045c19dd81d31f6c314aa",
+      "depth": "3eb4bfda497f16efe9e10fe97976b4963dcedcc34b2b2f8f7bb4d3f6aae31068"
+    },
+    "bx-1951-07-01-bxCorner": {
+      "input": {
+        "area": "charlotte_st",
+        "key": "bxCorner",
+        "eye": [
+          5,
+          103,
+          1.65
+        ],
+        "target": [
+          42,
+          80,
+          10
+        ],
+        "bin": "2009865",
+        "date": "1951-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 29.745009,
+          "code": 10,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 96.893,
+          "code": 181,
+          "inside": []
+        },
+        "axis": [
+          [
+            30.604318,
+            10
+          ]
+        ],
+        "targets": {
+          "10": {
+            "bin": "2009865",
+            "id": "bldg_bx_b2939_2009865",
+            "alone": 240940,
+            "retained": 240940,
+            "blocked": {},
+            "fraction": 1.0,
+            "frame": 0.6971644,
+            "clipped": 391
+          }
+        },
+        "admitted": 32,
+        "front": 242814,
+        "seen": 3,
+        "axis_first": "bldg_bx_b2939_2009865"
+      },
+      "ids": "708b4f31433922e2ed84851bec0632fd638997f09809c086af9d6e71834b4598",
+      "depth": "8e2f4a7dee45b13b1f82e562d14354f871dac70faa009241e089f17c93b414a9"
+    },
+    "bk-1951-07-01-bkFront": {
+      "input": {
+        "area": "eastern_pkwy",
+        "key": "bkFront",
+        "eye": [
+          -37,
+          -84.5,
+          1.65
+        ],
+        "target": [
+          4.2,
+          -109.8,
+          10.5
+        ],
+        "bin": "3029665",
+        "date": "1951-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 47.524793,
+          "code": 95,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 57.99189,
+          "code": 94,
+          "inside": []
+        },
+        "axis": [
+          [
+            50.744428,
+            95
+          ]
+        ],
+        "targets": {
+          "95": {
+            "bin": "3029665",
+            "id": "bldg_bk_central_library_1941",
+            "alone": 280377,
+            "retained": 280377,
+            "blocked": {},
+            "fraction": 1.0,
+            "frame": 0.811276,
+            "clipped": 1150
+          }
+        },
+        "admitted": 83,
+        "front": 280377,
+        "seen": 1,
+        "axis_first": "bldg_bk_central_library_1941"
+      },
+      "ids": "891e7fd941b1399ad703c220a8803866dc9121d7e5ace60da8f68f3124a98673",
+      "depth": "dbe41e4f9f120fb92ee83ecd38f61b5632518ed90d09f135ce1aadb3b50f54fd"
+    },
+    "bk-1951-07-01-bkWing": {
+      "input": {
+        "area": "eastern_pkwy",
+        "key": "bkWing",
+        "eye": [
+          42,
+          -35,
+          1.65
+        ],
+        "target": [
+          47,
+          -89.8,
+          11
+        ],
+        "bin": "3029665",
+        "date": "1951-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 4.233044,
+          "code": 2,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 19.242213,
+          "code": 1,
+          "inside": []
+        },
+        "axis": [
+          [
+            55.773317,
+            95
+          ]
+        ],
+        "targets": {
+          "95": {
+            "bin": "3029665",
+            "id": "bldg_bk_central_library_1941",
+            "alone": 252764,
+            "retained": 252764,
+            "blocked": {},
+            "fraction": 1.0,
+            "frame": 0.7313773,
+            "clipped": 728
+          }
+        },
+        "admitted": 83,
+        "front": 252764,
+        "seen": 1,
+        "axis_first": "bldg_bk_central_library_1941"
+      },
+      "ids": "b1547e785fb9c782bca2afeb91955c6796a3dbe79e91bc8082328933b607c3cc",
+      "depth": "8590dfc0e441979b295bf2b75770f9dfc030209e8e54f6755c14ff051171788d"
+    },
+    "mn-1951-07-01-bankfront": {
+      "input": {
+        "area": "union_square",
+        "key": "bankfront",
+        "eye": [
+          39,
+          -32,
+          1.65
+        ],
+        "target": [
+          64.6118,
+          -45.95685,
+          9
+        ],
+        "bin": "1017788",
+        "date": "1951-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 21.819204,
+          "code": 16,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 29.164929,
+          "code": 41,
+          "inside": []
+        },
+        "axis": [
+          [
+            80.929022,
+            12
+          ]
+        ],
+        "targets": {},
+        "admitted": 235,
+        "front": 237570,
+        "seen": 3,
+        "axis_first": "5zhs-2jue-115587-0"
+      },
+      "ids": "a4d92111fcfdf4d47653913423b401f68a9898626c09bb505c4d2c67f5cfe496",
+      "depth": "654989a4db3e999fa72ae82cf1af4662a366e43c476d4375d0c4fd109793c13d"
+    },
+    "mn-1951-07-01-bankcorner": {
+      "input": {
+        "area": "union_square",
+        "key": "bankcorner",
+        "eye": [
+          24,
+          -62,
+          1.65
+        ],
+        "target": [
+          63.2938,
+          -55.0402,
+          8.5
+        ],
+        "bin": "1017788",
+        "date": "1951-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 7.89955,
+          "code": 16,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 29.267908,
+          "code": 37,
+          "inside": []
+        },
+        "axis": [
+          [
+            67.641779,
+            197
+          ],
+          [
+            104.875834,
+            81
+          ],
+          [
+            172.269087,
+            230
+          ],
+          [
+            235.557657,
+            75
+          ]
+        ],
+        "targets": {},
+        "admitted": 235,
+        "front": 192000,
+        "seen": 8,
+        "axis_first": "5zhs-2jue-606934-0"
+      },
+      "ids": "249e9e829e23d7a69e6f260b5e181d9a785fb43680ebdb491f6f7b8e181f8757",
+      "depth": "77c245fc32555feeca346eb4d1bf62d32919194aa10203914124885bf0699b16"
+    },
+    "qn-1951-07-01-north31": {
+      "input": {
+        "area": "astoria_33_31",
+        "key": "north31",
+        "eye": [
+          13.25568,
+          -16.35766,
+          1.65
+        ],
+        "target": [
+          17.8539,
+          3.10045,
+          3.85
+        ],
+        "bin": "4009053",
+        "date": "1951-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 5.327582,
+          "code": 183,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 54.250631,
+          "code": 95,
+          "inside": []
+        },
+        "axis": [
+          [
+            20.114713,
+            315
+          ]
+        ],
+        "targets": {
+          "176": {
+            "bin": "4008898",
+            "id": "5zhs-2jue-212751-0",
+            "alone": 0,
+            "retained": 0,
+            "blocked": {},
+            "fraction": null,
+            "frame": 0.0,
+            "clipped": 0
+          },
+          "315": {
+            "bin": "4009053",
+            "id": "5zhs-2jue-385197-0",
+            "alone": 67004,
+            "retained": 54154,
+            "blocked": {
+              "472": 12850
+            },
+            "fraction": 0.8082204,
+            "frame": 0.1566956,
+            "clipped": 0
+          }
+        },
+        "admitted": 652,
+        "front": 172795,
+        "seen": 10,
+        "axis_first": "5zhs-2jue-385197-0"
+      },
+      "ids": "e1b77d18ba8b408111ab0900dd19e773419fb48244434e42017b49eb72188fee",
+      "depth": "4ed81e1440dddb80310badf3accf9b043025cbd861da15b8bb0820ba7f9156df"
+    },
+    "qn-1951-07-01-south31": {
+      "input": {
+        "area": "astoria_33_31",
+        "key": "south31",
+        "eye": [
+          10.4483,
+          0.47283,
+          1.65
+        ],
+        "target": [
+          5.4375,
+          -17.84865,
+          5.25
+        ],
+        "bin": "4008898",
+        "date": "1951-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 6.339945,
+          "code": 315,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 53.647818,
+          "code": 95,
+          "inside": []
+        },
+        "axis": [
+          [
+            19.332479,
+            176
+          ],
+          [
+            30.728293,
+            183
+          ],
+          [
+            61.906317,
+            213
+          ]
+        ],
+        "targets": {
+          "176": {
+            "bin": "4008898",
+            "id": "5zhs-2jue-212751-0",
+            "alone": 94974,
+            "retained": 94974,
+            "blocked": {},
+            "fraction": 1.0,
+            "frame": 0.274809,
+            "clipped": 0
+          },
+          "315": {
+            "bin": "4009053",
+            "id": "5zhs-2jue-385197-0",
+            "alone": 0,
+            "retained": 0,
+            "blocked": {},
+            "fraction": null,
+            "frame": 0.0,
+            "clipped": 0
+          }
+        },
+        "admitted": 652,
+        "front": 192557,
+        "seen": 35,
+        "axis_first": "5zhs-2jue-212751-0"
+      },
+      "ids": "9e10836c87b8765a307a661763bddab51b989ada484d0d5a08b08facd2e181c0",
+      "depth": "20d3f4878a8bd995f3fcd70e4a273701e005642d7b23e8824837690362b73109"
+    },
+    "bx-1996-07-01-eye": {
+      "input": {
+        "area": "charlotte_st",
+        "key": "eye",
+        "eye": [
+          60.151,
+          46.04443,
+          1.65
+        ],
+        "target": [
+          60.151,
+          72.04485,
+          1.65
+        ],
+        "date": "1996-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 6.889084,
+          "code": 10,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 64.84347,
+          "code": 181,
+          "inside": []
+        },
+        "axis": [
+          [
+            6.901776,
+            10
+          ]
+        ],
+        "targets": {
+          "10": {
+            "bin": "2009865",
+            "id": "bldg_bx_b2939_2009865",
+            "alone": 291831,
+            "retained": 291831,
+            "blocked": {},
+            "fraction": 1.0,
+            "frame": 0.8444184,
+            "clipped": 1529
+          }
+        },
+        "admitted": 153,
+        "front": 291831,
+        "seen": 1,
+        "axis_first": "bldg_bx_b2939_2009865"
+      },
+      "ids": "38bc9bef5615b163dcae60a2b8b1e4f241d887d8b40e12768bb23c88f9954552",
+      "depth": "30763dc13216c0e1b1b5045f7b3aa3cc65a0dffce495825d2e14a69794223b38"
+    },
+    "bk-1996-07-01-eye": {
+      "input": {
+        "area": "eastern_pkwy",
+        "key": "eye",
+        "eye": [
+          -4.22414,
+          -112.00499,
+          1.65
+        ],
+        "target": [
+          34.6668,
+          -150.89475,
+          1.65
+        ],
+        "date": "1996-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 6.804304,
+          "code": 95,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 73.377123,
+          "code": 91,
+          "inside": []
+        },
+        "axis": [
+          [
+            6.804712,
+            95
+          ]
+        ],
+        "targets": {
+          "95": {
+            "bin": "3029665",
+            "id": "bldg_bk_central_library_1941",
+            "alone": 294582,
+            "retained": 294582,
+            "blocked": {},
+            "fraction": 1.0,
+            "frame": 0.8523785,
+            "clipped": 1541
+          }
+        },
+        "admitted": 86,
+        "front": 294582,
+        "seen": 1,
+        "axis_first": "bldg_bk_central_library_1941"
+      },
+      "ids": "f7bc3394d91b8242a8c344baebb62f0ee75c9f93b387a6dccfb7ca3972c88b2a",
+      "depth": "63363b6346371fce9e269402b87925f732c12873c292930829eff0ab4141f36f"
+    },
+    "mn-1996-07-01-eye": {
+      "input": {
+        "area": "union_square",
+        "key": "eye",
+        "eye": [
+          56.6443,
+          -57.57859,
+          1.65
+        ],
+        "target": [
+          88.63225,
+          -57.21035,
+          1.65
+        ],
+        "date": "1996-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 6.441114,
+          "code": 41,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 99.446939,
+          "code": 191,
+          "inside": []
+        },
+        "axis": [
+          [
+            11.221667,
+            41
+          ],
+          [
+            45.678646,
+            197
+          ],
+          [
+            58.039464,
+            12
+          ],
+          [
+            72.193671,
+            52
+          ],
+          [
+            87.047332,
+            82
+          ]
+        ],
+        "targets": {
+          "41": {
+            "bin": "1017788",
+            "id": "5zhs-2jue-170387-0",
+            "alone": 223864,
+            "retained": 223864,
+            "blocked": {},
+            "fraction": 1.0,
+            "frame": 0.6477546,
+            "clipped": 1051
+          }
+        },
+        "admitted": 266,
+        "front": 237880,
+        "seen": 10,
+        "axis_first": "5zhs-2jue-170387-0"
+      },
+      "ids": "5c7dcc50ee96ca95637a7f869cf5a8b59caa4f915a84d83275e4009f0bc48a20",
+      "depth": "94f397da976aa717dfc4bab93fbb3745a4b77574b9da0160504a8f9171a951c8"
+    },
+    "qn-1996-07-01-eye45": {
+      "input": {
+        "area": "astoria_33_31",
+        "key": "eye45",
+        "eye": [
+          24.71240971006196,
+          6.432044172386624,
+          1.65
+        ],
+        "target": [
+          12.14183267,
+          -6.45130139,
+          1.65
+        ],
+        "date": "1996-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": -1.065528,
+          "code": 472,
+          "inside": [
+            472
+          ]
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 39.357396,
+          "code": 95,
+          "inside": []
+        },
+        "axis": [
+          [
+            0.0,
+            472
+          ],
+          [
+            4.568718,
+            315
+          ],
+          [
+            176.454769,
+            371
+          ],
+          [
+            203.671556,
+            266
+          ],
+          [
+            234.948713,
+            587
+          ]
+        ],
+        "targets": {
+          "176": {
+            "bin": "4008898",
+            "id": "5zhs-2jue-212751-0",
+            "alone": 35123,
+            "retained": 0,
+            "blocked": {
+              "472": 35123
+            },
+            "fraction": 0.0,
+            "frame": 0.0,
+            "clipped": 0
+          },
+          "315": {
+            "bin": "4009053",
+            "id": "5zhs-2jue-385197-0",
+            "alone": 194538,
+            "retained": 0,
+            "blocked": {
+              "472": 194538
+            },
+            "fraction": 0.0,
+            "frame": 0.0,
+            "clipped": 1253
+          }
+        },
+        "admitted": 716,
+        "front": 345600,
+        "seen": 1,
+        "axis_first": "5zhs-2jue-557825-0"
+      },
+      "ids": "15d0f262eb516441053442b9304d7d5ea680988c560ed6fb6c9b4900a60c42e9",
+      "depth": "27edb5782ef59227d5cab8ded0321c12dcf51f331f5ee185300cc087f42d363d"
+    },
+    "qn-1996-07-01-eye225": {
+      "input": {
+        "area": "astoria_33_31",
+        "key": "eye225",
+        "eye": [
+          -0.428744370061958,
+          -19.334646952386628,
+          1.65
+        ],
+        "target": [
+          12.14183267,
+          -6.45130139,
+          1.65
+        ],
+        "date": "1996-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 1.174294,
+          "code": 176,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 68.249999,
+          "code": 95,
+          "inside": []
+        },
+        "axis": [
+          [
+            29.445008,
+            315
+          ],
+          [
+            31.431282,
+            472
+          ],
+          [
+            62.683844,
+            357
+          ],
+          [
+            74.731246,
+            525
+          ],
+          [
+            86.953401,
+            683
+          ]
+        ],
+        "targets": {
+          "176": {
+            "bin": "4008898",
+            "id": "5zhs-2jue-212751-0",
+            "alone": 160320,
+            "retained": 160320,
+            "blocked": {},
+            "fraction": 1.0,
+            "frame": 0.4638889,
+            "clipped": 1146
+          },
+          "315": {
+            "bin": "4009053",
+            "id": "5zhs-2jue-385197-0",
+            "alone": 29577,
+            "retained": 29577,
+            "blocked": {},
+            "fraction": 1.0,
+            "frame": 0.0855816,
+            "clipped": 0
+          }
+        },
+        "admitted": 716,
+        "front": 203128,
+        "seen": 37,
+        "axis_first": "5zhs-2jue-385197-0"
+      },
+      "ids": "4085568b19845c0b90eafd633f3379848457684d709aa73a12f17b7e6379311b",
+      "depth": "a9816878d98e6cdf1fe4ae5573d03bb0ceedf857b92748e7a5d61fdcff9d0588"
+    },
+    "bx-1996-07-01-bxFront": {
+      "input": {
+        "area": "charlotte_st",
+        "key": "bxFront",
+        "eye": [
+          65,
+          145,
+          1.65
+        ],
+        "target": [
+          59,
+          88,
+          11.5
+        ],
+        "bin": "2009865",
+        "date": "1996-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 55.993298,
+          "code": 10,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 149.732688,
+          "code": 181,
+          "inside": []
+        },
+        "axis": [
+          [
+            58.314441,
+            10
+          ]
+        ],
+        "targets": {
+          "10": {
+            "bin": "2009865",
+            "id": "bldg_bx_b2939_2009865",
+            "alone": 209419,
+            "retained": 209419,
+            "blocked": {},
+            "fraction": 1.0,
+            "frame": 0.6059578,
+            "clipped": 343
+          }
+        },
+        "admitted": 153,
+        "front": 209419,
+        "seen": 1,
+        "axis_first": "bldg_bx_b2939_2009865"
+      },
+      "ids": "b9d2d161b8e4a2ec7138a6462a6f6d2597f5639b38d045c19dd81d31f6c314aa",
+      "depth": "3eb4bfda497f16efe9e10fe97976b4963dcedcc34b2b2f8f7bb4d3f6aae31068"
+    },
+    "bx-1996-07-01-bxCorner": {
+      "input": {
+        "area": "charlotte_st",
+        "key": "bxCorner",
+        "eye": [
+          5,
+          103,
+          1.65
+        ],
+        "target": [
+          42,
+          80,
+          10
+        ],
+        "bin": "2009865",
+        "date": "1996-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 29.745009,
+          "code": 10,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 96.893,
+          "code": 181,
+          "inside": []
+        },
+        "axis": [
+          [
+            30.604318,
+            10
+          ]
+        ],
+        "targets": {
+          "10": {
+            "bin": "2009865",
+            "id": "bldg_bx_b2939_2009865",
+            "alone": 240940,
+            "retained": 240940,
+            "blocked": {},
+            "fraction": 1.0,
+            "frame": 0.6971644,
+            "clipped": 391
+          }
+        },
+        "admitted": 153,
+        "front": 242865,
+        "seen": 8,
+        "axis_first": "bldg_bx_b2939_2009865"
+      },
+      "ids": "551318b75eaf2268609afd7007cd071773fe4d7a3b9f4d38ece1dec5a1aa875c",
+      "depth": "1959cfd8e8dc061e6823607e2930774bc83faa030c00e55f6cb9fada05e057cb"
+    },
+    "bk-1996-07-01-bkFront": {
+      "input": {
+        "area": "eastern_pkwy",
+        "key": "bkFront",
+        "eye": [
+          -37,
+          -84.5,
+          1.65
+        ],
+        "target": [
+          4.2,
+          -109.8,
+          10.5
+        ],
+        "bin": "3029665",
+        "date": "1996-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 47.524793,
+          "code": 95,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 57.99189,
+          "code": 94,
+          "inside": []
+        },
+        "axis": [
+          [
+            50.744428,
+            95
+          ]
+        ],
+        "targets": {
+          "95": {
+            "bin": "3029665",
+            "id": "bldg_bk_central_library_1941",
+            "alone": 280377,
+            "retained": 280377,
+            "blocked": {},
+            "fraction": 1.0,
+            "frame": 0.811276,
+            "clipped": 1150
+          }
+        },
+        "admitted": 86,
+        "front": 280377,
+        "seen": 1,
+        "axis_first": "bldg_bk_central_library_1941"
+      },
+      "ids": "891e7fd941b1399ad703c220a8803866dc9121d7e5ace60da8f68f3124a98673",
+      "depth": "dbe41e4f9f120fb92ee83ecd38f61b5632518ed90d09f135ce1aadb3b50f54fd"
+    },
+    "bk-1996-07-01-bkWing": {
+      "input": {
+        "area": "eastern_pkwy",
+        "key": "bkWing",
+        "eye": [
+          42,
+          -35,
+          1.65
+        ],
+        "target": [
+          47,
+          -89.8,
+          11
+        ],
+        "bin": "3029665",
+        "date": "1996-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 4.233044,
+          "code": 2,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 19.242213,
+          "code": 1,
+          "inside": []
+        },
+        "axis": [
+          [
+            55.773317,
+            95
+          ]
+        ],
+        "targets": {
+          "95": {
+            "bin": "3029665",
+            "id": "bldg_bk_central_library_1941",
+            "alone": 252764,
+            "retained": 252764,
+            "blocked": {},
+            "fraction": 1.0,
+            "frame": 0.7313773,
+            "clipped": 728
+          }
+        },
+        "admitted": 86,
+        "front": 252764,
+        "seen": 1,
+        "axis_first": "bldg_bk_central_library_1941"
+      },
+      "ids": "b1547e785fb9c782bca2afeb91955c6796a3dbe79e91bc8082328933b607c3cc",
+      "depth": "8590dfc0e441979b295bf2b75770f9dfc030209e8e54f6755c14ff051171788d"
+    },
+    "mn-1996-07-01-bankfront": {
+      "input": {
+        "area": "union_square",
+        "key": "bankfront",
+        "eye": [
+          39,
+          -32,
+          1.65
+        ],
+        "target": [
+          64.6118,
+          -45.95685,
+          9
+        ],
+        "bin": "1017788",
+        "date": "1996-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 21.819204,
+          "code": 16,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 85.890178,
+          "code": 13,
+          "inside": []
+        },
+        "axis": [
+          [
+            30.079569,
+            41
+          ],
+          [
+            80.929022,
+            12
+          ]
+        ],
+        "targets": {
+          "41": {
+            "bin": "1017788",
+            "id": "5zhs-2jue-170387-0",
+            "alone": 158994,
+            "retained": 149328,
+            "blocked": {
+              "197": 9666
+            },
+            "fraction": 0.9392053,
+            "frame": 0.4320833,
+            "clipped": 0
+          }
+        },
+        "admitted": 266,
+        "front": 314191,
+        "seen": 3,
+        "axis_first": "5zhs-2jue-170387-0"
+      },
+      "ids": "9d6e141b828497723068607427e3c3a17273aef426460456dbb238295366b758",
+      "depth": "9f9948fafaafa8e10de59f171c0b37ea2da581e3f0f6353dcc224ec7cda45529"
+    },
+    "mn-1996-07-01-bankcorner": {
+      "input": {
+        "area": "union_square",
+        "key": "bankcorner",
+        "eye": [
+          24,
+          -62,
+          1.65
+        ],
+        "target": [
+          63.2938,
+          -55.0402,
+          8.5
+        ],
+        "bin": "1017788",
+        "date": "1996-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 7.89955,
+          "code": 16,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 86.215518,
+          "code": 298,
+          "inside": []
+        },
+        "axis": [
+          [
+            40.489061,
+            41
+          ],
+          [
+            67.641779,
+            197
+          ],
+          [
+            104.875834,
+            81
+          ],
+          [
+            118.263899,
+            82
+          ],
+          [
+            172.269087,
+            230
+          ]
+        ],
+        "targets": {
+          "41": {
+            "bin": "1017788",
+            "id": "5zhs-2jue-170387-0",
+            "alone": 123809,
+            "retained": 123809,
+            "blocked": {},
+            "fraction": 1.0,
+            "frame": 0.3582436,
+            "clipped": 0
+          }
+        },
+        "admitted": 266,
+        "front": 212346,
+        "seen": 8,
+        "axis_first": "5zhs-2jue-170387-0"
+      },
+      "ids": "3bf13870fd6d579ebaeb38bfebc5f597ae991340d124898107317327fbe70dfc",
+      "depth": "fb54a8089cb9fb65dad881f789d7d454af651fb42e6025e09ca135134fd8cb38"
+    },
+    "qn-1996-07-01-north31": {
+      "input": {
+        "area": "astoria_33_31",
+        "key": "north31",
+        "eye": [
+          13.25568,
+          -16.35766,
+          1.65
+        ],
+        "target": [
+          17.8539,
+          3.10045,
+          3.85
+        ],
+        "bin": "4009053",
+        "date": "1996-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 5.327582,
+          "code": 183,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 54.250631,
+          "code": 95,
+          "inside": []
+        },
+        "axis": [
+          [
+            20.114713,
+            315
+          ]
+        ],
+        "targets": {
+          "176": {
+            "bin": "4008898",
+            "id": "5zhs-2jue-212751-0",
+            "alone": 0,
+            "retained": 0,
+            "blocked": {},
+            "fraction": null,
+            "frame": 0.0,
+            "clipped": 0
+          },
+          "315": {
+            "bin": "4009053",
+            "id": "5zhs-2jue-385197-0",
+            "alone": 67004,
+            "retained": 54154,
+            "blocked": {
+              "472": 12850
+            },
+            "fraction": 0.8082204,
+            "frame": 0.1566956,
+            "clipped": 0
+          }
+        },
+        "admitted": 716,
+        "front": 172795,
+        "seen": 10,
+        "axis_first": "5zhs-2jue-385197-0"
+      },
+      "ids": "e1b77d18ba8b408111ab0900dd19e773419fb48244434e42017b49eb72188fee",
+      "depth": "4ed81e1440dddb80310badf3accf9b043025cbd861da15b8bb0820ba7f9156df"
+    },
+    "qn-1996-07-01-south31": {
+      "input": {
+        "area": "astoria_33_31",
+        "key": "south31",
+        "eye": [
+          10.4483,
+          0.47283,
+          1.65
+        ],
+        "target": [
+          5.4375,
+          -17.84865,
+          5.25
+        ],
+        "bin": "4008898",
+        "date": "1996-07-01",
+        "hfov": 55,
+        "up": [
+          0,
+          0,
+          1
+        ]
+      },
+      "prediction": {
+        "clearance": {
+          "signed_m": 6.339945,
+          "code": 315,
+          "inside": []
+        },
+        "other_epoch_or_withheld": {
+          "signed_m": 53.647818,
+          "code": 95,
+          "inside": []
+        },
+        "axis": [
+          [
+            19.332479,
+            176
+          ],
+          [
+            30.728293,
+            183
+          ],
+          [
+            61.906317,
+            213
+          ]
+        ],
+        "targets": {
+          "176": {
+            "bin": "4008898",
+            "id": "5zhs-2jue-212751-0",
+            "alone": 94974,
+            "retained": 94974,
+            "blocked": {},
+            "fraction": 1.0,
+            "frame": 0.274809,
+            "clipped": 0
+          },
+          "315": {
+            "bin": "4009053",
+            "id": "5zhs-2jue-385197-0",
+            "alone": 0,
+            "retained": 0,
+            "blocked": {},
+            "fraction": null,
+            "frame": 0.0,
+            "clipped": 0
+          }
+        },
+        "admitted": 716,
+        "front": 192557,
+        "seen": 35,
+        "axis_first": "5zhs-2jue-212751-0"
+      },
+      "ids": "9e10836c87b8765a307a661763bddab51b989ada484d0d5a08b08facd2e181c0",
+      "depth": "20d3f4878a8bd995f3fcd70e4a273701e005642d7b23e8824837690362b73109"
+    }
+  }
+}

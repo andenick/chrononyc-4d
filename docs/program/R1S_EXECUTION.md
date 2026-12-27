@@ -1,0 +1,38 @@
+# Street approaches · R1 investigation 19
+
+**Keep terrain optional. R1 remains open, 0/6.** We can draw surveyed ground under part of a view. The 6 m strips leave gaps beneath buildings and disagree where they overlap. No historical entrance or route is accepted.
+
+[School and library](R1S_PILOTS.md) · [Union Square and Astoria](R1S_ATLAS.md) · [Independent validation](R1S_VALIDATION.md) · [Replay guide](R1S_REPLAY.md) · [Frozen experiment](../../research/r1/nineteenth/terrain/design.json)
+
+## Inspect the outcome
+
+Open the private **Approaches** comparison. Slide the divider below the library image. Left shows the street without terrain. Right adds the 2017 test surface. The camera is fixed 1.65 m above the 2017 observer ground for both. Select Flat squares and Shared corners to compare the two fits. The diagram identifies missing squares and the select menu exposes returns even at positions that are invisible in the street view. The colored strip is a test area. Do not read a path or right of access into its shape.
+
+In **Explore** open Check street sightlines in 2024, expand Ground profile and select Terrain test. Tap a square in the scene, angled strip or coverage grid. You can also use the record selector. Changing to Level model or a historical year removes the test. An aerial from another year in the book changes only the reference.
+
+| Location | What I inspected | What remains unresolved |
+|---|---|---|
+| Charlotte Street | The three viewpoints reveal distinct seams. At the corner the 18 gray squares stop at or beyond the footprint limit. In front, 81 of 81 squares have usable returns even though angled triangles separate. The 1924 and 1951 roofs differ from the 1996 and 2024 surroundings. | The corner still exposes distant volumes under the building. Two December 1920 bid reports name Bronx School 61 without securing the present site or an entrance. The 101 overlapping survey samples can differ by 10.16 cm between fits. |
+| Eastern Parkway | The portal has 63 supported squares of 69. The six missing squares include the full 13 m section. A closed shape in 1951 and later aerials does not measure the plaza rise. No nearby city spot elevation landed inside the tested strips. | The old and new grades diverge by the steps. The study landing remains too high against the modern reference. Nine of 252 testable portal returns miss by over 20 cm, with 29 further points uncovered. The wing has a different gap. |
+| Union Square | I compared the two bank views with the 1907 print and four aerial dates. The colonnade and east return are visible. At the corner a ground square centered 35 m forward and 2 m left overlaps one screen row at the base. | Roof breaks, rear height and a missing historical boundary still prevent reconstruction of the added lot. The street view cannot settle the footprint in 1907. |
+| Astoria | The north view retains two red squares on the right. The south view has all 24. The current neighbor hides the north side wall. The early aerials are too coarse to resolve either doorstep. | Jamaica Avenue and Patterson Avenue are distinct search leads. The directory and proposed street scheme have no verified automatic crosswalk at the 33rd Street corner. |
+
+## Why there are three builds
+
+* **A**, `20a86fe`. Reserve every fifth half-metre strip in local eastings. Freeze the R1R observer, aim and building zero. Only terrain elevations are under test. Of 456 squares, exclude 18 at the wall, six for wide spread and three for low count. Draw 429 independent median surfaces. Reviewers saw seams, under-building views and gaps at the steps.
+* **B**, `e2ef5be`. Share corners only in edge-connected groups whose medians span at most 150 mm. No extra triangles or smoothing across missing neighbors. Mismatched edges drop from 627 to 82 out of 677. All 17 gaps over 15 cm remain. Median absolute withheld error falls from 2.00 to 1.72 cm, but nine errors exceed 20 cm compared with eight in A. Review found one angled triangle centroid obscured at the library and wedges even over fully sampled positions.
+* **C**, final. Add a separate coverage grid and an alternate selection route for every square. The 18 sets of color, ID, depth, trace and clean aerial records and all 18 picks match B exactly. The grid exposes missing support and excluded squares independently of the height projection. The draft book reported the matched count as its own denominator. Visual inspection at the portal caught 252/252. The corrected display uses 252/281. Tests now compare the denominator for both methods and all nine positions with the independent survey file.
+
+## Evidence and limits
+
+[Screen measurements](../../research/r1/nineteenth/terrain/metrics.json) compare each terrain pass with a no-terrain control using identical world and projection matrices. All 18 frames per candidate hit the requested center building. The final fit produced 299,585 terrain pixels across those views. Recovering world coordinates from forward depth gives at most 1.935 mm vertical discrepancy against the assigned triangles. This measures the renderer, not survey accuracy. No pixel changed outside the terrain mask in color, ID or depth. No neighbor lost pixels. The ground replaced 383 target pixels at the plain library, 222 in the detailed library and 25 in each bank corner view. The latter are a single row. The detailed library differences occupy rows 398–399 and can include much farther parts of the same model. The gaps are still visible. See Evidence/QA/overlap and sheets.
+
+TypeScript and review builds passed. The B full pilot run recorded 66/66/138/165 and 187/101/121/223 calls, both 3D and map picks for LP-00821 and LP-01963, and 49 lazy textures with no console or page errors. C changed the private strip and labels. Its 48 emulated layouts passed across the three packages. B retained the 36 R1R captures with revised chart UI. The offline book passed 188 reference selections without WebGL or network access via in-memory HTML. The initial selector test assumed that the leftmost first square and the first record had the same ID. They use opposite lateral orders. QA now reads the clicked ID.
+
+Final results include research 22/22, Wave 6 5/5 + 11/11, policy 279 tiles and five protected structures with zero violations, 293 tests versus 288 at baseline and six independent terrain fixtures. The existing policy budgets remain 14.68 MB active and 19.01 MB total. The compact build uses 47,051,478 bytes. **The default full tree still exceeds 45 MiB at 81,026,202 bytes.** Clean replay matched all 451 default files, 63 compact files and standalone bytes. Vite still flags chunk size and pytest reports an anyio deprecation. The protected and public asset paths are unchanged.
+
+## Replan inside R1
+
+1. Fit a common local grid for the three school observers. Predeclare a new external check or an untouched spatial block before fitting. Retain today’s projected gaps. Require the same XYZ at overlaps and quantify newly missing support. Keep the old cameras and 1920–22 conflicts.
+2. At the library, separate plaza treads from slopes using dated plans or independent controls. A low median cannot outweigh local failures. Preserve the 13 m break and the existing 1941 study. Seek street-level evidence for all four areas, with primary source identifiers and independent camera matching.
+3. Revisit the bank dividing line and 31st Avenue historic segment identifiers. Reconcile the [program](PROGRAM.md) inventory, all dates, 48 shot families and missing objects. Physical devices, historical visual verification of every output, GPU/vault work, human and community reviews, and the full delivery budget remain open. No release, outreach or Drive upload.

@@ -1,0 +1,358 @@
+{
+  "2w2g-fk3i": {
+    "sha256": "421254780e4b7f869f821a71174ebf37c9dd8007968d3849028309aee906a1ab",
+    "size": 19342,
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/api/views/2w2g-fk3i.json",
+    "utc": "2026-12-27T13:31:31.128415+00:00"
+  },
+  "KU1062": {
+    "sha256": "122152839111299cfec118b8afc3c7bb4c5d8d9f3d17a8aef5fa9faf15bf0117",
+    "size": 5426,
+    "status": 200,
+    "url": "https://www.ngs.noaa.gov/cgi-bin/ds_mark.prl?PidBox=KU1062",
+    "utc": "2026-12-27T13:32:22.620319+00:00"
+  },
+  "KU1065": {
+    "sha256": "6afa844cb6c71e2d518491ad573c8bd33a81d999f97e061f034ebeb607a52c4e",
+    "size": 5307,
+    "status": 200,
+    "url": "https://www.ngs.noaa.gov/cgi-bin/ds_mark.prl?PidBox=KU1065",
+    "utc": "2026-12-27T13:32:22.456675+00:00"
+  },
+  "KU3920": {
+    "sha256": "0b107519983f7d05e245ccf6d92bbaca37219faf7ce51d11cd5261467c9cc9f2",
+    "size": 3934,
+    "status": 200,
+    "url": "https://www.ngs.noaa.gov/cgi-bin/ds_mark.prl?PidBox=KU3920",
+    "utc": "2026-12-27T13:32:28.703087+00:00"
+  },
+  "KU3930": {
+    "sha256": "a2862d6e6e00a5ff04e766d8d9f28dcf4b8e7d1195546c47c348309749dbf11e",
+    "size": 6666,
+    "status": 200,
+    "url": "https://www.ngs.noaa.gov/cgi-bin/ds_mark.prl?PidBox=KU3930",
+    "utc": "2026-12-27T13:32:22.412301+00:00"
+  },
+  "KU3991": {
+    "sha256": "00491bfd7cc0f976e1b73a157d5cf341cebe277db1c928dba8984b4d16308cfa",
+    "size": 5881,
+    "status": 200,
+    "url": "https://www.ngs.noaa.gov/cgi-bin/ds_mark.prl?PidBox=KU3991",
+    "utc": "2026-12-27T13:33:03.413383+00:00"
+  },
+  "Queenstopographical": {
+    "sha256": "74a26c2678d385456228eb840de85d778a10aaca77470ad25777f59c9d5a6173",
+    "size": 129,
+    "status": 200,
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=Queens+topographical&limit=8",
+    "utc": "2026-12-27T13:30:12.278765+00:00"
+  },
+  "archive": {
+    "sha256": "5f7762ce939249ba3fad80167377306f5aaf204e600fb8b11bfd4745a2a04d2c",
+    "size": 50718,
+    "status": 200,
+    "url": "https://www.nyc.gov/site/finance/property/property-assessment-roll-archives.page",
+    "utc": "2026-12-27T13:32:57.661041+00:00"
+  },
+  "assessmentrolls": {
+    "sha256": "a2c9e68fdc50664372449f87d25f571149f3ad7eb12aa04b1d16c2bdfdb42521",
+    "size": 114579,
+    "status": 200,
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=assessment+rolls&limit=8",
+    "utc": "2026-12-27T13:30:13.044870+00:00"
+  },
+  "basins": {
+    "sha256": "a6a3b66ba8557a1597fa6a9a026066583b0d4b842a0f082fa19169996a38cdeb",
+    "size": 3912,
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/2w2g-fk3i.json?%24where=within_circle%28the_geom%2C40.76357%2C-73.92188%2C145%29&%24limit=100",
+    "utc": "2026-12-27T13:31:32.908475+00:00"
+  },
+  "benchmark": {
+    "sha256": null,
+    "size": null,
+    "status": 200,
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=benchmark&limit=8",
+    "utc": "2026-12-27T13:30:13.380178+00:00"
+  },
+  "blocks": {
+    "sha256": "986b418f0cb5845dffdb5fa42964c326572cf05cad6ec55d8d0ec63743c90572",
+    "size": 20304,
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/akq4-haa2.json?%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.92295+40.76265%2C-73.92058+40.76265%2C-73.92058+40.76444%2C-73.92295+40.76444%2C-73.92295+40.76265%29%29%27%29&%24limit=1500",
+    "utc": "2026-12-27T13:32:15.863072+00:00"
+  },
+  "boro": {
+    "sha256": "95332f14c1616632081b61c1dd3457301aff448ce1e496478f1deb697fe0e7d0",
+    "size": 16463,
+    "status": 404,
+    "url": "https://www.nyc.gov/site/queensbp/borough-services/topographical-services.page",
+    "utc": "2026-12-27T13:30:14.824750+00:00"
+  },
+  "borough": {
+    "sha256": "431188da721fee0fd681bb2376544f518a25ee39e7194bb89d3430380f2f1e2c",
+    "size": 153268,
+    "status": 200,
+    "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Queens%22+AND+%28%22borough%22+OR+%22topographic%22+OR+%22final+map%22%29+AND+%22survey%22&num=25",
+    "utc": "2026-12-27T13:30:14.080508+00:00"
+  },
+  "bound": {
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "size": 3,
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/bhci-bpwh.json?%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.92295+40.76265%2C-73.92058+40.76265%2C-73.92058+40.76444%2C-73.92295+40.76444%2C-73.92295+40.76265%29%29%27%29&%24limit=1500",
+    "utc": "2026-12-27T13:32:15.351223+00:00"
+  },
+  "bsin-59hv": {
+    "sha256": "5a3fc0b284a3b6c9ead2c15e0e51087bbff76294607c6e5f8d5a76214bea7336",
+    "size": 55948,
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/api/views/bsin-59hv.json",
+    "utc": "2026-12-27T13:31:30.596976+00:00"
+  },
+  "dcm": {
+    "sha256": null,
+    "status": "proxy tunnel HTTP 403",
+    "url": "https://dcm.planning.nyc.gov/",
+    "utc": "2026-12-27T13:30Z"
+  },
+  "east": {
+    "sha256": "eaa4335a7e73ac9409462e64f2402d40b8c6f2631ade924cbab429d25c52db88",
+    "size": 16547,
+    "status": 200,
+    "url": "https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/Roadbed_2022/FeatureServer/20/query?geometry=-73.92270%2C40.76268%2C-73.92101%2C40.76310&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&outFields=%2A&f=geojson",
+    "utc": "2026-12-27T13:32:58.730236+00:00"
+  },
+  "elevationcontrol": {
+    "sha256": "db1295d57365513cba14f6b977ec08d15a71d646daf95db25193f30534143254",
+    "size": 266701,
+    "status": 200,
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=elevation+control&limit=8",
+    "utc": "2026-12-27T13:30:13.372038+00:00"
+  },
+  "faces": {
+    "sha256": "4d6d072f6f28d9a1512af3ac4e7da3e14d68fb37ac209608af6a16a2e323dee1",
+    "size": 214978,
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/sif6-3bej.json?%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.92295+40.76265%2C-73.92058+40.76265%2C-73.92058+40.76444%2C-73.92295+40.76444%2C-73.92295+40.76265%29%29%27%29&%24limit=1500",
+    "utc": "2026-12-27T13:32:15.894090+00:00"
+  },
+  "finalsection": {
+    "sha256": "9a24919c5b7cfea19d1a7bf306f2a98a80245ddc8686c0fde8458ef4cacc4703",
+    "size": 47076,
+    "status": 200,
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=final+section&limit=8",
+    "utc": "2026-12-27T13:30:12.366200+00:00"
+  },
+  "grade": {
+    "sha256": "85a525936d1d67c9ef26ddb5cf5d8acc77aab860dad0c33cc4d838fbcf138455",
+    "size": 111942,
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/bsin-59hv.json?%24where=within_circle%28the_geom%2C40.76357%2C-73.92188%2C145%29&%24limit=300",
+    "utc": "2026-12-27T13:31:31.765225+00:00"
+  },
+  "grades": {
+    "sha256": "10593a77f9e283c50e8a382a7499e8e5d5cba8ad5d50a1f45e9673f8093b9b9f",
+    "size": 168673,
+    "status": 200,
+    "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22Queens%22+AND+%22street%22+AND+%28%22grade%22+OR+%22contours%22+OR+%22survey%22%29+AND+type%3A%22Feature+Service%22&num=25",
+    "utc": "2026-12-27T13:30:13.723341+00:00"
+  },
+  "historicaltaxmap": {
+    "sha256": "5f4f2a5e5ff5974d509168a508c483888cd98c42cc1306a3187b5e8f8d181a2d",
+    "size": 148915,
+    "status": 200,
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=historical+tax+map&limit=8",
+    "utc": "2026-12-27T13:30:13.022019+00:00"
+  },
+  "ia": {
+    "sha256": "a3b50d5e2fe55265d5f688fe331e359cbc7ffc2442119fd558fa5769b3da80d2",
+    "size": 5170,
+    "status": 200,
+    "url": "https://archive.org/advancedsearch.php?q=%28title%3A%28%22assessment%22%29+OR+title%3A%28%22taxes%22%29+OR+title%3A%28%22tax+rolls%22%29%29+AND+%28subject%3A%28%22New+York%22%29+OR+title%3A%28%22Long+Island+City%22%29+OR+title%3A%28%22Queens%22%29%29+AND+date%3A%5B1880+TO+1925%5D&output=json&rows=80&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date",
+    "utc": "2026-12-27T13:30:15.281991+00:00"
+  },
+  "ia2": {
+    "sha256": "727836c389a96d779049649f0a4e98ea7ec2a3c2317ba7b1aa0683f966261216",
+    "size": 3537,
+    "status": 200,
+    "url": "https://archive.org/advancedsearch.php?q=%28title%3A%28%22Queens%22%29+OR+title%3A%28%22Long+Island+City%22%29%29+AND+%28title%3A%28%22borough+president%22%29+OR+title%3A%28%22board+of+estimate%22%29+OR+title%3A%28%22street%22%29+OR+title%3A%28%22annual+report%22%29%29+AND+date%3A%5B1880+TO+1925%5D&output=json&rows=80&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date",
+    "utc": "2026-12-27T13:30:15.503765+00:00"
+  },
+  "landuse": {
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "size": 3,
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/r9ca-6t4q.json?%24where=bbl+in+%28%274006230038%27%2C%274006230039%27%2C%274006250108%27%29",
+    "utc": "2026-12-27T13:31:31.426107+00:00"
+  },
+  "lot": {
+    "sha256": "bd5fb92928a8689d26e6b6587ffce225fd30db1817ee3c104e6b08ce55c9d49b",
+    "size": 54623,
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/i38t-6if2.json?%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.92295+40.76265%2C-73.92058+40.76265%2C-73.92058+40.76444%2C-73.92295+40.76444%2C-73.92295+40.76265%29%29%27%29&%24limit=1500",
+    "utc": "2026-12-27T13:32:15.590035+00:00"
+  },
+  "monumentsurvey": {
+    "sha256": "9ff82f088b819dcf2fb27c7a13296ed805d3a6e333b2a992f4241dd9420cf069",
+    "size": 129,
+    "status": 200,
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=monument+survey&limit=8",
+    "utc": "2026-12-27T13:30:12.210746+00:00"
+  },
+  "nearall": {
+    "sha256": "dfd2fef23bee00c52d6cecf510d5bf806b7e5be1048ac657f4e7448dca4a7ecd",
+    "size": 15004,
+    "status": 200,
+    "url": "https://geodesy.noaa.gov/api/nde/radial?lat=40.76357&lon=-73.92188&radius=1&includeSuppressed=true",
+    "utc": "2026-12-27T13:32:57.749986+00:00"
+  },
+  "ngs": {
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "size": 2,
+    "status": 200,
+    "url": "https://geodesy.noaa.gov/api/nde/bounds?minlat=40.758&minlon=-73.929&maxlat=40.769&maxlon=-73.915",
+    "utc": "2026-12-27T13:31:32.437119+00:00"
+  },
+  "ngs2": {
+    "sha256": "dfd2fef23bee00c52d6cecf510d5bf806b7e5be1048ac657f4e7448dca4a7ecd",
+    "size": 15004,
+    "status": 200,
+    "url": "https://geodesy.noaa.gov/api/nde/radial?lat=40.76357&lon=-73.92188&radius=1",
+    "utc": "2026-12-27T13:31:32.569340+00:00"
+  },
+  "ngs3": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0,
+    "status": 405,
+    "url": "https://geodesy.noaa.gov/api/nde/",
+    "utc": "2026-12-27T13:31:32.463530+00:00"
+  },
+  "north": {
+    "sha256": "fc757714e5a571e19c359433c5131cdea931b244af551e54e67ef3aad013b670",
+    "size": 59164,
+    "status": 200,
+    "url": "https://services6.arcgis.com/yG5s3afENB5iO9fj/arcgis/rest/services/Roadbed_2022/FeatureServer/20/query?geometry=-73.92270%2C40.76268%2C-73.92114%2C40.76470&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&outFields=%2A&f=geojson",
+    "utc": "2026-12-27T13:32:58.690371+00:00"
+  },
+  "nycmap": {
+    "sha256": "3c325e22c9edd2313bc6907d83da0bfb1ba7293570449a3cbbb6c2b65d3fc2a9",
+    "size": 24920,
+    "status": 200,
+    "url": "https://zola.planning.nyc.gov/",
+    "utc": "2026-12-27T13:30:14.593287+00:00"
+  },
+  "office": {
+    "sha256": "2f102d0c2ff28c6e9ef6dcd3eb5873f7e4953abe0daf2ae1eaa554e1dab38c97",
+    "size": 239400,
+    "status": 200,
+    "url": "https://www.queensbp.nyc.gov/",
+    "utc": "2026-12-27T13:30:14.270035+00:00"
+  },
+  "q": {
+    "sha256": "2f102d0c2ff28c6e9ef6dcd3eb5873f7e4953abe0daf2ae1eaa554e1dab38c97",
+    "size": 239400,
+    "status": 200,
+    "url": "https://www.queensbp.nyc.gov/",
+    "utc": "2026-12-27T13:30:14.280603+00:00"
+  },
+  "rgy2-tti8": {
+    "sha256": "e03b192bba86daef3e72a7e9a42dbdebbc3fd0eca7650291557660539442319e",
+    "size": 3542,
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/api/views/rgy2-tti8.json",
+    "utc": "2026-12-27T13:31:30.694457+00:00"
+  },
+  "roll": {
+    "sha256": "9ebe22732ec34ce78f99f12883b971ca351b0a5f9df1067b340d6032a1f21a09",
+    "size": 31047,
+    "status": 200,
+    "url": "https://www.nyc.gov/site/finance/property/property-assessments.page",
+    "utc": "2026-12-27T13:32:22.890667+00:00"
+  },
+  "rollX": {
+    "sha256": "94d492141877afe0196051a53402afb7717efbcb2ec05ca7e6f9cfc9cc8f94b4",
+    "size": 72343,
+    "status": 200,
+    "url": "https://sa-core-blob-storage-us-east-1-fedramp-prod.s3-fips.us-east-1.amazonaws.com/files/_b6d3c78a-a629-4150-8894-964025909ec6/blob?response-cache-control=private%2C%20must-revalidate%2C%20max-age%3D1209600&response-content-disposition=attachment%3B%20filename%3DProperty_Valuation_and_Assessment_Data.xlsx&response-content-type=application%2Foctet-stream&response-expires=Sun%2C%2010%20Jan%202027%2013%3A32%3A22%20GMT&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20261227T133222Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Credential=AKIA2XNZFBVSBLVKNH77%2F20261227%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=b4aad5a97e6996302d39c10da4aaa9719091b8b961812fc0ee5f18e4ef446180",
+    "utc": "2026-12-27T13:32:23.689846+00:00"
+  },
+  "sewermaps": {
+    "sha256": "285d0a708af98187d44fd27852c8c825d3c78fb7ffc7abf8f91d4a6c0c2bddda",
+    "size": 37392,
+    "status": 200,
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=sewer+maps&limit=8",
+    "utc": "2026-12-27T13:30:13.530984+00:00"
+  },
+  "streetgrades": {
+    "sha256": "ff2ccfab55eefdf33552cb19a07627a7a2dd91c97d8ee7585e1455edce4fef52",
+    "size": 72636,
+    "status": 200,
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=street+grades&limit=8",
+    "utc": "2026-12-27T13:30:12.879314+00:00"
+  },
+  "survey": {
+    "sha256": "beae441c965074330f438cd0614a6fc67f7fcb1db8a8b47a033f317b6b074879",
+    "size": 37068,
+    "status": 200,
+    "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%22New+York+City%22+AND+%28%22Survey+Monuments%22+OR+%22Benchmarks%22%29&num=25",
+    "utc": "2026-12-27T13:30:13.709064+00:00"
+  },
+  "tax": {
+    "sha256": "b13a6f4fb0385511f5010c366f02de34c51c69a9472e1488534f39c472b65e23",
+    "size": 122651,
+    "status": 200,
+    "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=%28%22Queens%22+OR+%22New+York+City%22%29+AND+%28%22historic+tax+lot%22+OR+%22tax+blocks%22+OR+%22assessment+rolls%22%29&num=25",
+    "utc": "2026-12-27T13:30:13.820344+00:00"
+  },
+  "taxc": {
+    "sha256": "61d9d9ec61678582ddca473300f6aecf3665d2ae8b4e76867eb81a972a286479",
+    "size": 128888,
+    "status": 200,
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=Department+of+Finance+Digital+Tax+Map&limit=20",
+    "utc": "2026-12-27T13:31:31.659849+00:00"
+  },
+  "taxfaces": {
+    "sha256": "fdafadf2622dd0a1b9cd53844c249f85524f9ebf05142caaae55fbdc87c7a192",
+    "size": 31631,
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/api/views/sif6-3bej.json",
+    "utc": "2026-12-27T13:32:58.358214+00:00"
+  },
+  "taxlots": {
+    "sha256": "7b3307f0a423f320c4830ade15204eaa517718c2fb4c728968c92dfc468ccb4e",
+    "size": 23247,
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/api/views/i38t-6if2.json",
+    "utc": "2026-12-27T13:32:58.246000+00:00"
+  },
+  "taxmap": {
+    "sha256": "21dce676ee221b72aa6042f7a634aa69c38ec1c326cea182028db9654668cce7",
+    "size": 917,
+    "status": 200,
+    "url": "https://propertyinformationportal.nyc.gov/",
+    "utc": "2026-12-27T13:30:15.083693+00:00"
+  },
+  "text": {
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "size": 3,
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/uamn-5779.json?%24where=within_box%28the_geom%2C40.76460%2C-73.92290%2C40.76253%2C-73.92038%29&%24limit=1500",
+    "utc": "2026-12-27T13:32:15.945412+00:00"
+  },
+  "topo": {
+    "sha256": "32f2fa940d4b4fe19aca1e53a24e5aac29c57b7c5ee78588325b87f1b649c864",
+    "size": 146,
+    "status": 403,
+    "url": "https://www.queensbp.nyc.gov/topography/",
+    "utc": "2026-12-27T13:31:30.449699+00:00"
+  },
+  "z": {
+    "sha256": "c7ea3ef89087172875a1aed7469f83d2ba42021a47afb97afa6fe0e476c5bcbc",
+    "size": 37534,
+    "status": 200,
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=Tax+Lot+History&limit=20",
+    "utc": "2026-12-27T13:31:31.890560+00:00"
+  }
+}

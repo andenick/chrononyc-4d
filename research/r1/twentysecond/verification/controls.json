@@ -1,0 +1,224 @@
+{
+  "public": false,
+  "accepted": false,
+  "pilots": {
+    "charlotte_st": {
+      "gap": {
+        "start": [
+          -277.0569899995653,
+          -259.1961283393888
+        ],
+        "outside": []
+      },
+      "bounded_core_m2": {
+        "removed": 0.4467,
+        "area": 362.2113,
+        "supported": 113.7681,
+        "roadbed": 113.7681
+      },
+      "curb_crossings": [],
+      "old_curb_sha256": "f90b8c446c42698ef5c9be335d2c261cc466f8789f07b36fff0aad826e4b8daf",
+      "old_curb_to_axis_m": {
+        "14225004563": 7.456,
+        "14225005601": 10.1027
+      },
+      "illustrative_lights": {
+        "n": 29,
+        "min_gap": 2.5531,
+        "within3m": [
+          {
+            "id": 25,
+            "gap": 2.5531,
+            "axis": 4.9756
+          }
+        ]
+      },
+      "trees": {
+        "n": 242,
+        "min_gap": 3.9007,
+        "within3m": []
+      },
+      "near_illustration_render": [],
+      "pins": {
+        "streetlights.json": "e0df098adf99880af99f22f419964f922695a811da145fbcdaff52ec36f1ba5d",
+        "charlotte_st_trees.geojson": "e63ff591f316eeb7f4abda3028d697ba454b446a8ec22b819f68c292e9a3a0da",
+        "aerial_gcps.json": "6df036d059c82e6b5c6e99e91b7306455e727cfa16f82c3b9d15585669b7fded"
+      },
+      "nearest3": [
+        14225004602,
+        14225002010,
+        14225006748
+      ],
+      "nearest3_distance_m": [
+        9.6734,
+        10.4185,
+        10.5653
+      ],
+      "1924": {
+        "n": 16,
+        "held": 3,
+        "held_rmse": 2.178,
+        "held_max": 3.0833,
+        "displayed_fit_max": 5.1445,
+        "displayed_fit_rmse": 2.9084,
+        "published_loo": 3.56
+      },
+      "1951": {
+        "n": 16,
+        "held": 3,
+        "held_rmse": 2.0694,
+        "held_max": 2.7808,
+        "displayed_fit_max": 6.778,
+        "displayed_fit_rmse": 2.6589,
+        "published_loo": 3.32
+      }
+    },
+    "eastern_pkwy": {
+      "gap": {
+        "start": [
+          -24.096494937827117,
+          -60.71125249678971
+        ],
+        "outside": [
+          {
+            "length": 15.3458,
+            "along_track": [
+              0.0,
+              15.3458
+            ]
+          }
+        ]
+      },
+      "bounded_core_m2": {
+        "removed": 1.2268,
+        "area": 125.8828,
+        "supported": 87.8076,
+        "roadbed": 80.923
+      },
+      "curb_crossings": [
+        {
+          "id": "19225019619",
+          "kind": "LineString",
+          "intersections": "POINT (-8.750728829735378 -60.71125249678971)"
+        }
+      ],
+      "old_curb_sha256": "09f70d0dbc36c36bfb3f68ae16b2c2ba1a99983210d81057b438fbb1b11ef2bf",
+      "old_curb_to_axis_m": {
+        "19225019067": 111.8291,
+        "19225019069": 113.6946,
+        "19225019070": 89.959,
+        "19225019082": 72.5416,
+        "19225019084": 64.9396
+      },
+      "illustrative_lights": {
+        "n": 28,
+        "min_gap": 1.5653,
+        "within3m": [
+          {
+            "id": 21,
+            "gap": 1.5653,
+            "axis": 3.9878
+          },
+          {
+            "id": 19,
+            "gap": 2.2451,
+            "axis": 4.6676
+          },
+          {
+            "id": 12,
+            "gap": 2.2729,
+            "axis": 4.6954
+          }
+        ]
+      },
+      "trees": {
+        "n": 272,
+        "min_gap": 0.4863,
+        "within3m": [
+          {
+            "id": "illustration-262",
+            "gap": 0.4863,
+            "axis": 1.4738
+          },
+          {
+            "id": "illustration-245",
+            "gap": 0.7798,
+            "axis": 0.0977
+          },
+          {
+            "id": "illustration-220",
+            "gap": 1.6735,
+            "axis": 4.096
+          }
+        ]
+      },
+      "near_illustration_render": [
+        {
+          "index": 220,
+          "source": "olmsted_1874_allee_anchor",
+          "start": 1874,
+          "axis": 4.3581,
+          "head_gap": 1.9356,
+          "trunk_radius": 0.4452
+        },
+        {
+          "index": 242,
+          "source": "olmsted_1874_allee_anchor",
+          "start": 1874,
+          "axis": 5.3337,
+          "head_gap": 2.9112,
+          "trunk_radius": 0.4452
+        },
+        {
+          "index": 245,
+          "source": "olmsted_1874_allee_anchor",
+          "start": 1874,
+          "axis": 0.2606,
+          "head_gap": 0.6169,
+          "trunk_radius": 0.4452
+        },
+        {
+          "index": 262,
+          "source": "parks_historic_anchor",
+          "start": 1940,
+          "axis": 1.1878,
+          "head_gap": 0.2003,
+          "trunk_radius": 0.3886
+        }
+      ],
+      "pins": {
+        "streetlights.json": "d8254dab3670ba9e28970bcd1a0ed40333497af62b5616348718ae80e1f2fabe",
+        "eastern_pkwy_trees.geojson": "a4c7818235d209eaf46af61b9b04cff29ec511d168812e14429b9ac6b408e430",
+        "aerial_gcps.json": "6df036d059c82e6b5c6e99e91b7306455e727cfa16f82c3b9d15585669b7fded"
+      },
+      "nearest3": [
+        19225000276,
+        19225004394,
+        19225019394
+      ],
+      "nearest3_distance_m": [
+        26.2251,
+        27.2644,
+        36.444
+      ],
+      "1924": {
+        "n": 16,
+        "held": 3,
+        "held_rmse": 1.7524,
+        "held_max": 2.7977,
+        "displayed_fit_max": 2.5654,
+        "displayed_fit_rmse": 1.4429,
+        "published_loo": 1.54
+      },
+      "1951": {
+        "n": 16,
+        "held": 3,
+        "held_rmse": 1.4089,
+        "held_max": 1.465,
+        "displayed_fit_max": 3.434,
+        "displayed_fit_rmse": 1.765,
+        "published_loo": 2.02
+      }
+    }
+  }
+}

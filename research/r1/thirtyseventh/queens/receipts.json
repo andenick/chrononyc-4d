@@ -1,0 +1,523 @@
+{
+ "alias0": {
+  "url": "https://data.cityofnewyork.us/resource/g6zj-tzgn.json?%24select=borough%2Cstreet_nm%2Cold_st_nm%2Cstreetwidt%2Crecord_st%2Cbuild_stat&%24where=upper%28old_st_nm%29+like+%27%25BRIEL%25%27&%24limit=140",
+  "utc": "2026-12-27T16:27:01.950507+00:00",
+  "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "status": 200,
+  "size": 3
+ },
+ "alias1": {
+  "url": "https://data.cityofnewyork.us/resource/g6zj-tzgn.json?%24select=borough%2Cstreet_nm%2Cold_st_nm%2Cstreetwidt%2Crecord_st%2Cbuild_stat&%24where=upper%28old_st_nm%29+like+%27%25RAPEL%25%27&%24limit=140",
+  "utc": "2026-12-27T16:27:02.482235+00:00",
+  "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "status": 200,
+  "size": 3
+ },
+ "alias2": {
+  "url": "https://data.cityofnewyork.us/resource/g6zj-tzgn.json?%24select=borough%2Cstreet_nm%2Cold_st_nm%2Cstreetwidt%2Crecord_st%2Cbuild_stat&%24where=upper%28old_st_nm%29+like+%27%25JAMAICA%25%27&%24limit=140",
+  "utc": "2026-12-27T16:27:02.486800+00:00",
+  "sha256": "e407a368eb9d09a9efcc7995ceb429969f28d1ad63aa7d0163a5cac790f630ed",
+  "status": 200,
+  "size": 1126
+ },
+ "alias3": {
+  "url": "https://data.cityofnewyork.us/resource/g6zj-tzgn.json?%24select=borough%2Cstreet_nm%2Cold_st_nm%2Cstreetwidt%2Crecord_st%2Cbuild_stat&%24where=upper%28old_st_nm%29+like+%27%25PATTERSON%25%27&%24limit=140",
+  "utc": "2026-12-27T16:27:02.565855+00:00",
+  "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "status": 200,
+  "size": 3
+ },
+ "ash": {
+  "url": "https://data.cityofnewyork.us/resource/yjxr-fw8i.json?%24select=year%2Cbble%2Cperiod%2Ceasement%2Cblock%2Clot%2Cstaddr%2Cltdepth%2Cltfront%2Cblddepth%2Cbldfront%2Cstories%2Cbldgcl%2Cbin&%24where=boro%3D%274%27+and+%28%28block%3D623+and+lot+in%2838%2C39%29%29+or+%28block%3D625+and+lot+in+%28108%2C79%29%29+or+%28block%3D626+and+lot+in+%287%2C11%29%29%29&%24limit=1300",
+  "utc": "2026-12-27T16:26:11.490283+00:00",
+  "sha256": "1d35f34b5d728641a636ddb9cf8b25f41d8740bd5aba2335553b2643f23f3737",
+  "status": 200,
+  "size": 11638
+ },
+ "book54_459": {
+  "url": "https://archive.org/download/realestaterecord54newy/page/459_w1200.jpg",
+  "utc": "2026-12-27T16:27:48.550448+00:00",
+  "sha256": null,
+  "status": 200
+ },
+ "book54_495": {
+  "url": "https://archive.org/download/realestaterecord54newy/page/495_w1200.jpg",
+  "utc": "2026-12-27T16:27:48.632093+00:00",
+  "sha256": null,
+  "status": 200
+ },
+ "book59_771": {
+  "url": "https://archive.org/download/realestaterecord59newy/page/771_w1200.jpg",
+  "utc": "2026-12-27T16:27:48.656725+00:00",
+  "sha256": "4f5cba4603d52291179f600e3bf695c7fbe693851201dc1c8dfd3548b2286d8c",
+  "status": 200,
+  "size": 606721
+ },
+ "book93_982": {
+  "url": "https://archive.org/download/realestaterecord93newy/page/982_w1200.jpg",
+  "utc": "2026-12-27T16:27:59.623505+00:00",
+  "sha256": "9cbaa31ebd15efef8231b8f4e7711de0fae043fde89b30933efd25edaeb7f32b",
+  "status": 200,
+  "size": 544901
+ },
+ "ch": {
+  "url": "https://data.cityofnewyork.us/resource/inkn-q76z.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.9231+40.76262%2C-73.9201+40.76262%2C-73.9201+40.76454%2C-73.9231+40.76454%2C-73.9231+40.76262%29%29%27%29&%24limit=500",
+  "utc": "2026-12-27T16:27:01.948989+00:00",
+  "sha256": "c03d8e22bc5a438cf8ce9ddfb49ea4da5902e32ce8e8c7ff1cd46074e7c9c4bf",
+  "status": 200,
+  "size": 12841
+ },
+ "col0": {
+  "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22Queens%22+AND+%22renumbering%22&rows=16",
+  "utc": "2026-12-27T16:26:14.307137+00:00",
+  "sha256": "ceaf139cebf3f23c26a6e29827bec86424b6c7a8484ce1986f22286e5887c534",
+  "status": 200,
+  "size": 19350
+ },
+ "col1": {
+  "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22Long+Island+City%22+AND+%22numbering%22&rows=16",
+  "utc": "2026-12-27T16:26:14.485389+00:00",
+  "sha256": null,
+  "status": 200
+ },
+ "col2": {
+  "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22house+numbering%22+AND+%22Queens%22&rows=16",
+  "utc": "2026-12-27T16:26:14.695966+00:00",
+  "sha256": "e76516e82a81d7e5a24195d014e8f143d10385c643c5b7dd04809c613c52d129",
+  "status": 200,
+  "size": 36433
+ },
+ "col3": {
+  "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22Fourth+avenue%22+AND+%22Jamaica+avenue%22+AND+%22assessment%22&rows=16",
+  "utc": "2026-12-27T16:26:14.910916+00:00",
+  "sha256": "8b6475ce48e77fa856f251d553941bbd07d99bda125c8a76329bc5c3f8eb8c4f",
+  "status": 200,
+  "size": 7929
+ },
+ "col4": {
+  "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%2231st+avenue%22+AND+%2233d+street%22+AND+%22Queens%22&rows=16",
+  "utc": "2026-12-27T16:26:15.060228+00:00",
+  "sha256": "5a159eb146d42f55067f7d48e1388d0029dae60f31734c04e90ada25aa66c03f",
+  "status": 200,
+  "size": 7869
+ },
+ "col5": {
+  "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22Briell%22+AND+%22100%22&rows=16",
+  "utc": "2026-12-27T16:26:15.216014+00:00",
+  "sha256": "d44d512bda7c8a19dd1d828ac1391dd6edc0268eb803a2efef3c47b21201440f",
+  "status": 200,
+  "size": 93738
+ },
+ "col6": {
+  "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22First+Ward%22+AND+%22paving%22+AND+%22Queens%22&rows=16",
+  "utc": "2026-12-27T16:26:15.297708+00:00",
+  "sha256": "ffb572c1786bb53185c486d1fd3b34b7f96306dcce60036d58fcec0b777e699a",
+  "status": 200,
+  "size": 7835
+ },
+ "col7": {
+  "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22Rapelje%22+AND+%22Jamaica%22+AND+%22Fourth%22&rows=16",
+  "utc": "2026-12-27T16:26:15.346739+00:00",
+  "sha256": "97a485077c0f3797daa7674d9b4ae575d2342c600543bf0f9edf0ba790eac5cd",
+  "status": 200,
+  "size": 7819
+ },
+ "corner0": {
+  "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22Briell+st%22+AND+%22Jamaica%22&rows=24",
+  "utc": "2026-12-27T16:27:02.994936+00:00",
+  "sha256": "e74a4b4a6fdf2bda80803b812bfd6369b1047c585caa1706e05572cdd02e551a",
+  "status": 200,
+  "size": 37355
+ },
+ "corner1": {
+  "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22Rapelje+av%22+AND+%22Jamaica%22&rows=24",
+  "utc": "2026-12-27T16:27:03.023901+00:00",
+  "sha256": "670329afd5de3ec79e8c11ad9d7fc22b855c19f9376e26cbad541730aed95ecb",
+  "status": 200,
+  "size": 89620
+ },
+ "corner2": {
+  "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22Briell+st%22+AND+%22n+Jamaica%22&rows=24",
+  "utc": "2026-12-27T16:27:03.218757+00:00",
+  "sha256": "a86743606543ffcbfbb9b8b887bc125903f261ef11c25a2fcce654ed654fdcd2",
+  "status": 200,
+  "size": 10881
+ },
+ "corner3": {
+  "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22Briell+street%22+AND+%22Jamaica+avenue%22&rows=24",
+  "utc": "2026-12-27T16:27:03.468509+00:00",
+  "sha256": "62b82a9010baa2bc408397112645ef69ab567ed5346875fc18e367975e40fb6e",
+  "status": 200,
+  "size": 20467
+ },
+ "corner4": {
+  "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22Briell+st%22+AND+%22Broadway%22&rows=24",
+  "utc": "2026-12-27T16:27:03.609347+00:00",
+  "sha256": "0b4f3b9ead9360928cb98ce433df942a9f7ee0bf2109f40982ff10b3ecf4bdad",
+  "status": 200,
+  "size": 37670
+ },
+ "corner5": {
+  "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22Briell%22+AND+%22Astoria%22+AND+%22150%22&rows=24",
+  "utc": "2026-12-27T16:27:03.615863+00:00",
+  "sha256": "d3ee6891e1d374b6a50d05b29b77ce266bf3039b27ff6fb02aeae65e04280a34",
+  "status": 200,
+  "size": 7795
+ },
+ "corner6": {
+  "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22Briell%22+AND+%22Armac%22&rows=24",
+  "utc": "2026-12-27T16:27:03.694255+00:00",
+  "sha256": "8c269c70ef0c5e5d4af392916ce6836e161259daa60efd9f7b6ee2cbb853cdea",
+  "status": 200,
+  "size": 10856
+ },
+ "corner7": {
+  "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22Briell%22+AND+%22Graham%22+AND+%22street%22&rows=24",
+  "utc": "2026-12-27T16:27:03.838986+00:00",
+  "sha256": "8d1bd5ed6642a46cb09fcc6f90766ef2692e9bcc4b1f11569084dd33e7d10f2f",
+  "status": 200,
+  "size": 7807
+ },
+ "corner8": {
+  "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22Briell%22+AND+%22Patterson%22&rows=24",
+  "utc": "2026-12-27T16:27:03.942861+00:00",
+  "sha256": "e1105ccbadf686c8be0de6025287014435425deeded076e406b306d2ae039446",
+  "status": 200,
+  "size": 37135
+ },
+ "corner9": {
+  "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22Jamaica%22+AND+%22Briell%22+AND+%22Queens%22&rows=24",
+  "utc": "2026-12-27T16:27:04.015387+00:00",
+  "sha256": "5801fce4505b6ffa4f2079593b63efa756087342f0df5530b1b1275e0f797d82",
+  "status": 200,
+  "size": 7813
+ },
+ "cscl": {
+  "url": "https://data.cityofnewyork.us/resource/inkn-q76z.json?%24select=%2A&%24where=within_box%28the_geom%2C40.76454%2C-73.9231%2C40.76262%2C-73.9201%29&%24limit=500",
+  "utc": "2026-12-27T16:26:11.489861+00:00",
+  "sha256": "b2c9b6af25101f097efee3ae65f9213eb06b9a280abc335d6b03b59d65b95443",
+  "status": 200,
+  "size": 3011
+ },
+ "dcm": {
+  "url": "https://data.cityofnewyork.us/resource/g6zj-tzgn.json?%24select=%2A&%24where=within_box%28the_geom%2C40.76454%2C-73.9231%2C40.76262%2C-73.9201%29&%24limit=500",
+  "utc": "2026-12-27T16:26:11.489405+00:00",
+  "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "status": 200,
+  "size": 3
+ },
+ "ia0": {
+  "url": "https://archive.org/advancedsearch.php?q=%22Local+Board%22+AND+%22Long+Island+City%22+AND+%22Queens%22&output=json&rows=25&fl%5B%5D=identifier&fl%5B%5D=date&fl%5B%5D=title",
+  "utc": "2026-12-27T16:25:16.411963+00:00",
+  "sha256": "8cf25a79c043ebececd79bbfba014f0276b89d785c75036466ad9b4ba08ef3ca",
+  "status": 200,
+  "size": 547
+ },
+ "ia1": {
+  "url": "https://archive.org/advancedsearch.php?q=%22First+Ward%22+AND+%22assessment%22+AND+%22Astoria%22&output=json&rows=25&fl%5B%5D=identifier&fl%5B%5D=date&fl%5B%5D=title",
+  "utc": "2026-12-27T16:25:16.418823+00:00",
+  "sha256": "c496904a89a6bf5bfd4c4be5be971db586bd866ac18e5e7ec50ef163aa1b8c6f",
+  "status": 200,
+  "size": 487
+ },
+ "ia2": {
+  "url": "https://archive.org/advancedsearch.php?q=%22renumbering%22+AND+%22Queens%22&output=json&rows=25&fl%5B%5D=identifier&fl%5B%5D=date&fl%5B%5D=title",
+  "utc": "2026-12-27T16:25:16.578231+00:00",
+  "sha256": "e694888925788f5030bcf7233a74d4fa82fefb1e3977f24dc0fa77f9e3d2b14d",
+  "status": 200,
+  "size": 354
+ },
+ "ia3": {
+  "url": "https://archive.org/advancedsearch.php?q=%22street+names%22+AND+%22Long+Island+City%22+AND+%22Maps%22&output=json&rows=25&fl%5B%5D=identifier&fl%5B%5D=date&fl%5B%5D=title",
+  "utc": "2026-12-27T16:25:17.096515+00:00",
+  "sha256": "531426524ed12c5216a6868308c0f96e37b1ecfd54a6d9f985a311f3050fcce8",
+  "status": 200,
+  "size": 542
+ },
+ "ia4": {
+  "url": "https://archive.org/advancedsearch.php?q=%22Queens%22+AND+creator%3A%28Sanborn%29+AND+date%3A%5B1888+TO+1930%5D&output=json&rows=25&fl%5B%5D=identifier&fl%5B%5D=date&fl%5B%5D=title",
+  "utc": "2026-12-27T16:25:17.218115+00:00",
+  "sha256": "9000abe887b15f186021b3932cd3498ee17036a60b6a1487565a921f1f15ab93",
+  "status": 200,
+  "size": 384
+ },
+ "ia5": {
+  "url": "https://archive.org/advancedsearch.php?q=%22city+record%22+AND+%22New+York%22+AND+date%3A%5B1920+TO+1923%5D&output=json&rows=25&fl%5B%5D=identifier&fl%5B%5D=date&fl%5B%5D=title",
+  "utc": "2026-12-27T16:25:17.300899+00:00",
+  "sha256": "0f69fa1d025d08db96858a0aaa6a5412218e0ac09ad2b2beb8fdd1a28a6abd05",
+  "status": 200,
+  "size": 523
+ },
+ "ia6": {
+  "url": "https://archive.org/advancedsearch.php?q=%22Astoria%22+AND+%22map%22+AND+%22Long+Island+City%22+AND+date%3A%5B1888+TO+1930%5D&output=json&rows=25&fl%5B%5D=identifier&fl%5B%5D=date&fl%5B%5D=title",
+  "utc": "2026-12-27T16:25:17.769699+00:00",
+  "sha256": "d79b57ded388658b185424f378d1e57cdaafe0373f9e81ea182d1db0ad3253a8",
+  "status": 200,
+  "size": 570
+ },
+ "ia7": {
+  "url": "https://archive.org/advancedsearch.php?q=%22Patterson+Avenue%22+AND+%22Queens%22+AND+%22Rapelje%22&output=json&rows=25&fl%5B%5D=identifier&fl%5B%5D=date&fl%5B%5D=title",
+  "utc": "2026-12-27T16:25:17.846205+00:00",
+  "sha256": "cee61625e919fcdea3f1a20583b397f37c8797a722a36e5c329e8f99086330f6",
+  "status": 200,
+  "size": 495
+ },
+ "legal": {
+  "url": "https://data.cityofnewyork.us/resource/8h5j-fqxa.json?%24select=block%2Clot%2Cstreet_name%2Cstreet_number%2Ccount%28%2A%29+as+n&%24where=borough%3D4+and+%28%28block%3D623+and+lot+in+%2837%2C38%2C39%29%29+or+%28block%3D625+and+lot+in+%28108%2C8%2C79%2C80%2C81%2C82%2C83%2C84%29%29+or+%28block%3D626+and+lot+in+%2811%2C10%2C9%2C8%2C7%29%29%29&%24limit=500&%24group=block%2Clot%2Cstreet_name%2Cstreet_number",
+  "utc": "2026-12-27T16:25:19.013053+00:00",
+  "sha256": "b47d26c3d7949331e403d08ed960b86dc658852bf2396eeee1a049d64842a03d",
+  "status": 200,
+  "size": 2838
+ },
+ "loc0": {
+  "url": "https://www.loc.gov/maps/?q=Astoria+Queens+Sanborn&fo=json&c=6",
+  "utc": "2026-12-27T16:25:18.087783+00:00",
+  "sha256": "16bc9ee18c2a6ffefc11c84998b35277e91ceed49762afd85a229c8dfeca35dd",
+  "status": 403,
+  "size": 6012
+ },
+ "loc1": {
+  "url": "https://www.loc.gov/maps/?q=Long+Island+City+ward&fo=json&c=6",
+  "utc": "2026-12-27T16:25:18.238946+00:00",
+  "sha256": "a4c6eee80c53b7c07ff5ee078e59d90db03432d2a30b9f69c2d25d775702e970",
+  "status": 403,
+  "size": 6019
+ },
+ "loc2": {
+  "url": "https://www.loc.gov/maps/?q=Queens+Astoria+map+1898&fo=json&c=6",
+  "utc": "2026-12-27T16:25:18.259601+00:00",
+  "sha256": "c042d30e651b2112992edae61208389d1aa02d14f2d333324d37137b259855b2",
+  "status": 403,
+  "size": 6014
+ },
+ "map": {
+  "url": "https://nycplanning.github.io/dcm/",
+  "utc": "2026-12-27T16:25:18.445336+00:00",
+  "sha256": "70d613e3acfba24fd2876fcbacaf639e1e111ef4d54baf70761c47673f37d6a3",
+  "status": 404,
+  "size": 9115
+ },
+ "map0": {
+  "url": "https://archive.org/advancedsearch.php?q=%22Queens+Borough%22+AND+%22street+names%22&output=json&rows=90&fl%5B%5D=identifier&fl%5B%5D=date&fl%5B%5D=title",
+  "utc": "2026-12-27T16:26:13.070713+00:00",
+  "sha256": "237850b597fa34aa7acc29e0e397f8c77a717da60b223e6762b72384fb363a6e",
+  "status": 200,
+  "size": 463
+ },
+ "map1": {
+  "url": "https://archive.org/advancedsearch.php?q=%22First+Ward%22+AND+%22Queens%22&output=json&rows=90&fl%5B%5D=identifier&fl%5B%5D=date&fl%5B%5D=title",
+  "utc": "2026-12-27T16:26:13.119236+00:00",
+  "sha256": "8f092831a89755e0b7e2c7989b8514d05ce6465a74408b17ed069b34b141b4df",
+  "status": 200,
+  "size": 895
+ },
+ "map2": {
+  "url": "https://archive.org/advancedsearch.php?q=%22Long+Island+City%22+AND+%22numbering%22&output=json&rows=90&fl%5B%5D=identifier&fl%5B%5D=date&fl%5B%5D=title",
+  "utc": "2026-12-27T16:26:13.292042+00:00",
+  "sha256": "ff5bd5ed8f9e52f9a56ce22c70fb417a38115c311a33e925495f1ddd290bc027",
+  "status": 200,
+  "size": 771
+ },
+ "map3": {
+  "url": "https://archive.org/advancedsearch.php?q=%22city+record%22+AND+date%3A%5B1918+TO+1923%5D&output=json&rows=90&fl%5B%5D=identifier&fl%5B%5D=date&fl%5B%5D=title",
+  "utc": "2026-12-27T16:26:13.579466+00:00",
+  "sha256": "2e40f3329d9b799a6313013268b8945d5aacc759f9cc66c4bd9cef69063b6e79",
+  "status": 200,
+  "size": 8570
+ },
+ "map4": {
+  "url": "https://archive.org/advancedsearch.php?q=%22Astoria%22+AND+%22Long+Island+City%22+AND+mediatype%3Atexts+AND+date%3A%5B1910+TO+1930%5D&output=json&rows=90&fl%5B%5D=identifier&fl%5B%5D=date&fl%5B%5D=title",
+  "utc": "2026-12-27T16:26:13.754309+00:00",
+  "sha256": "25caa09a1b94c65eda2c0d08e1d20f3a0cad8c2cb968940edd93e230afd85700",
+  "status": 200,
+  "size": 543
+ },
+ "map5": {
+  "url": "https://archive.org/advancedsearch.php?q=%22Queens%22+AND+%22public+improvements%22&output=json&rows=90&fl%5B%5D=identifier&fl%5B%5D=date&fl%5B%5D=title",
+  "utc": "2026-12-27T16:26:13.788993+00:00",
+  "sha256": "90d53fbad62579ce30dbe7232d806b9a43ac754bc95d2035fb824bd15b7bb4c7",
+  "status": 200,
+  "size": 423
+ },
+ "map6": {
+  "url": "https://archive.org/advancedsearch.php?q=%22Borough+of+Queens%22+AND+title%3A%28report%29+AND+date%3A%5B1918+TO+1930%5D&output=json&rows=90&fl%5B%5D=identifier&fl%5B%5D=date&fl%5B%5D=title",
+  "utc": "2026-12-27T16:26:14.237421+00:00",
+  "sha256": "07b738bd5ca852facd8a1a8d463b631c9e7375bde4c0fade490dd979c8eda36a",
+  "status": 200,
+  "size": 459
+ },
+ "ny0": {
+  "url": "https://api.us.socrata.com/api/catalog/v1?q=Property+Address+Directory&domains=data.cityofnewyork.us&limit=5",
+  "utc": "2026-12-27T16:25:14.818151+00:00",
+  "sha256": "bfac8becca58c133680d15d1fb1cd78d72acfbe84d23201289060954541589b5",
+  "status": 200,
+  "size": 38511
+ },
+ "ny1": {
+  "url": "https://api.us.socrata.com/api/catalog/v1?q=historical+property+assessment&domains=data.cityofnewyork.us&limit=5",
+  "utc": "2026-12-27T16:25:14.819775+00:00",
+  "sha256": "8927c316d98bea37616c69134563461b138a2c60fd65e02e82ca09b2fc8173ae",
+  "status": 200,
+  "size": 41147
+ },
+ "ny2": {
+  "url": "https://api.us.socrata.com/api/catalog/v1?q=Queens+street+numbering&domains=data.cityofnewyork.us&limit=5",
+  "utc": "2026-12-27T16:25:14.823847+00:00",
+  "sha256": "96f521d2edd8dba4bd7a8f45361ee74978c4329507e6e9e7bbe12fdee187b284",
+  "status": 200,
+  "size": 28555
+ },
+ "ny3": {
+  "url": "https://api.us.socrata.com/api/catalog/v1?q=Queens+alteration+maps&domains=data.cityofnewyork.us&limit=5",
+  "utc": "2026-12-27T16:25:15.431828+00:00",
+  "sha256": "e5887f759060e08fec562b30e421b024ef7ed2e02dcd1960f56f9c51b4ec8235",
+  "status": 200,
+  "size": 88316
+ },
+ "ny4": {
+  "url": "https://api.us.socrata.com/api/catalog/v1?q=Street+Name+Changes&domains=data.cityofnewyork.us&limit=5",
+  "utc": "2026-12-27T16:25:15.511086+00:00",
+  "sha256": "15c627778dace9cdce7baa87ed5f472c85bd9dc86075ce1856706a25b83212b1",
+  "status": 200,
+  "size": 27846
+ },
+ "ny5": {
+  "url": "https://api.us.socrata.com/api/catalog/v1?q=street+centerline+address+range&domains=data.cityofnewyork.us&limit=5",
+  "utc": "2026-12-27T16:25:15.568735+00:00",
+  "sha256": "f36df80bc7f51270a8c721773522bfa12a7499e52ecf6210674f2820e1e5c8ed",
+  "status": 200,
+  "size": 36457
+ },
+ "ny6": {
+  "url": "https://api.us.socrata.com/api/catalog/v1?q=historical+tax+map&domains=data.cityofnewyork.us&limit=5",
+  "utc": "2026-12-27T16:25:15.759393+00:00",
+  "sha256": "0e5c3f5fc5ec641578fb75cb713a67d2c2a21715c0810e92e31f0edd31069bb5",
+  "status": 200,
+  "size": 109712
+ },
+ "ny7": {
+  "url": "https://api.us.socrata.com/api/catalog/v1?q=NYC+address+assignment&domains=data.cityofnewyork.us&limit=5",
+  "utc": "2026-12-27T16:25:15.761937+00:00",
+  "sha256": "29306ed41602249be6a1f44fa45559252083903741699dbaea2e556b2ab75741",
+  "status": 200,
+  "size": 45782
+ },
+ "ny8": {
+  "url": "https://api.us.socrata.com/api/catalog/v1?q=Queens+tax+lot+addresses&domains=data.cityofnewyork.us&limit=5",
+  "utc": "2026-12-27T16:25:15.972458+00:00",
+  "sha256": "634646e0274b50a2988c643f31459ba2aec427c2d49b02b0cb8a510b6b4f6080",
+  "status": 200,
+  "size": 102889
+ },
+ "ny9": {
+  "url": "https://api.us.socrata.com/api/catalog/v1?q=curb+location&domains=data.cityofnewyork.us&limit=5",
+  "utc": "2026-12-27T16:25:16.396767+00:00",
+  "sha256": "17b2f627941ff185ec0cfacf65738340ab9a9e9d99cee59ec6e1d81bb47f1ac0",
+  "status": 200,
+  "size": 52699
+ },
+ "ocr14_489": {
+  "url": "https://rerecord.library.columbia.edu/document.php?vol=ldpd_7031148_014&page=ldpd_7031148_014_00000489",
+  "utc": "2026-12-27T16:27:04.229781+00:00",
+  "sha256": null,
+  "status": 200
+ },
+ "old": {
+  "url": "https://data.cityofnewyork.us/resource/g6zj-tzgn.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.9231+40.76262%2C-73.9201+40.76262%2C-73.9201+40.76454%2C-73.9231+40.76454%2C-73.9231+40.76262%29%29%27%29&%24limit=500",
+  "utc": "2026-12-27T16:27:01.949529+00:00",
+  "sha256": "728401bc3a65647da721ae99d68cd73be5bb689e745175d77a0c73469ba18fd2",
+  "status": 200,
+  "size": 5916
+ },
+ "p14_489": {
+  "url": "https://www1.columbia.edu/sec/cu/lweb/digital/collections/cul/texts/ldpd_7031148_014/gallery/images/ldpd_7031148_014_00000489.jpg",
+  "utc": "2026-12-27T16:27:04.031917+00:00",
+  "sha256": "40bd7577749bd1d8c716cb2e5760fc9dc78c70f087fb0b4c20c4321a310fa7c4",
+  "status": 200,
+  "size": 281779
+ },
+ "p14_525": {
+  "url": "https://www1.columbia.edu/sec/cu/lweb/digital/collections/cul/texts/ldpd_7031148_014/gallery/images/ldpd_7031148_014_00000525.jpg",
+  "utc": "2026-12-27T16:27:48.102303+00:00",
+  "sha256": "e2006c1e14370f87d4c002f3ada563e3c3e7fff32d7107fb6f61d7a6c6248576",
+  "status": 200,
+  "size": 265179
+ },
+ "p19_805": {
+  "url": "https://www1.columbia.edu/sec/cu/lweb/digital/collections/cul/texts/ldpd_7031148_019/gallery/images/ldpd_7031148_019_00000805.jpg",
+  "utc": "2026-12-27T16:27:48.110669+00:00",
+  "sha256": "2a5a06010659e420cabbd22f00c6fc47a082d167766820690e7e1cb7dd3e183f",
+  "status": 200,
+  "size": 260509
+ },
+ "p53_1208": {
+  "url": "https://www1.columbia.edu/sec/cu/lweb/digital/collections/cul/texts/ldpd_7031148_053/gallery/images/ldpd_7031148_053_00001208.jpg",
+  "utc": "2026-12-27T16:27:48.112878+00:00",
+  "sha256": "15a2fb9d9b167a22873f1c6c53d77b0f1d18542ba09a5dc589fafdf32fa66348",
+  "status": 200,
+  "size": 197287
+ },
+ "points": {
+  "url": "https://data.cityofnewyork.us/resource/uf93-f8nk.json?%24select=bin%2Caddresspointid%2Cstreet_name%2Cpost_type%2Chouse_number%2Caddress_source%2Caddress_status%2Cthe_geom&%24where=within_circle%28the_geom%2C40.76358%2C-73.92186%2C150%29&%24limit=500",
+  "utc": "2026-12-27T16:25:19.196047+00:00",
+  "sha256": "0a45101a8e5aad8ebc7e64dbe32065af5e58f1e1099297f6e4508c6693eb9e8f",
+  "status": 200,
+  "size": 38591
+ },
+ "qtopo": {
+  "url": "https://queensbp.nyc.gov/topographical-bureau/",
+  "utc": "2026-12-27T16:25:18.443314+00:00",
+  "sha256": "32f2fa940d4b4fe19aca1e53a24e5aac29c57b7c5ee78588325b87f1b649c864",
+  "status": 403,
+  "size": 146
+ },
+ "tax": {
+  "url": "https://www.nyc.gov/site/finance/property/property-digital-tax-map.page",
+  "utc": "2026-12-27T16:25:18.390900+00:00",
+  "sha256": "e10f8cfaa8d1933cec966e6860b1a936671f2b24dd9df71f49580ee960faaeaa",
+  "status": 200,
+  "size": 21956
+ },
+ "viewbc8t-ecyu": {
+  "url": "https://data.cityofnewyork.us/api/views/bc8t-ecyu.json",
+  "utc": "2026-12-27T16:26:12.370636+00:00",
+  "sha256": "95dfb46e9fff8b82eeb47b6854ba389506814fb74a0b1cfddb14a34e4e6e5d35",
+  "status": 200,
+  "size": 4056
+ },
+ "viewg6zj-tzgn": {
+  "url": "https://data.cityofnewyork.us/api/views/g6zj-tzgn.json",
+  "utc": "2026-12-27T16:26:12.583180+00:00",
+  "sha256": "5470d42914187fef774a5b143132d6619a8c5e7cd52867ff06a1460ba044ef2a",
+  "status": 200,
+  "size": 21709
+ },
+ "viewinkn-q76z": {
+  "url": "https://data.cityofnewyork.us/api/views/inkn-q76z.json",
+  "utc": "2026-12-27T16:26:12.964976+00:00",
+  "sha256": "92ffe676c573a6433e06c0dce8ed18e31e832eddd1789b16a44e72667be0ddd9",
+  "status": 200,
+  "size": 71407
+ },
+ "viewuf93-f8nk": {
+  "url": "https://data.cityofnewyork.us/api/views/uf93-f8nk.json",
+  "utc": "2026-12-27T16:26:12.377300+00:00",
+  "sha256": "23650719da34f8dcd1e97a99165153a66c1f084d18544528899f120b7d0d2c6c",
+  "status": 200,
+  "size": 48770
+ },
+ "viewyjxr-fw8i": {
+  "url": "https://data.cityofnewyork.us/api/views/yjxr-fw8i.json",
+  "utc": "2026-12-27T16:26:12.190513+00:00",
+  "sha256": "56d13956abf15a07e6df8e213e210921206b88229ba96ca5b144c14d3f00687b",
+  "status": 200,
+  "size": 69582
+ },
+ "ward": {
+  "url": "https://www.nyc.gov/site/records/historical-records/collections.page",
+  "utc": "2026-12-27T16:25:18.741213+00:00",
+  "sha256": "ae75eaaf2b812c5d1929d72d226c872219f8767c70d9fe64ec41abbadeb9404c",
+  "status": 200,
+  "size": 20315
+ }
+}

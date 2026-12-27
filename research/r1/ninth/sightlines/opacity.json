@@ -1,0 +1,42 @@
+{
+  "eastern_pkwy": {
+    "before": {
+      "app": "7e0a6ba171965a90d71ec79c0f3c39516a55371835e599ea047a8ae868541b49",
+      "frames": "b2f5bc0023ad90bdb86938c97e83aeabdd34781b8b9123f06f5641e2a086952e"
+    },
+    "after": {
+      "app": "472346d2d544dc1dc754f6b1810e493208492ea702bade29ac66e4d8728cf45a",
+      "frames": "8633c5342ad21cdd2f7030b94d0ed1d1580e0a4787b1245fe373c3a5b258666e"
+    },
+    "unchanged": 133,
+    "changes": {
+      "orbit": 11,
+      "earlier": 12,
+      "pose": 4,
+      "raised": 3
+    },
+    "orbit_hits_before": 1,
+    "orbit_hits_after": 24,
+    "orbit_min_pixels": 3873
+  },
+  "union_square": {
+    "before": {
+      "app": "7e0a6ba171965a90d71ec79c0f3c39516a55371835e599ea047a8ae868541b49",
+      "frames": "f663a1f0f924141ad6bb100291633049919c0e530e1685998ba8bb40109ef0e1"
+    },
+    "after": {
+      "app": "472346d2d544dc1dc754f6b1810e493208492ea702bade29ac66e4d8728cf45a",
+      "frames": "1643e0976b0ba77db669e2091f5f4b485ef9aaf0b34127b465a939130532fc6e"
+    },
+    "unchanged": 150,
+    "changes": {
+      "orbit": 11,
+      "earlier": 12,
+      "pose": 5,
+      "raised": 3
+    },
+    "orbit_hits_before": 1,
+    "orbit_hits_after": 24,
+    "orbit_min_pixels": 9808
+  }
+}

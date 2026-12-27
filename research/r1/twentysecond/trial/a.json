@@ -1,0 +1,676 @@
+{
+  "probe": "2d7a77b776670b60552b5a2caf6458a0154e46d2e17ffb27e42860732d4de980",
+  "areas": {
+    "bx": {
+      "rect": {
+        "west_m": -277.0569899995653,
+        "east_m": 416.92203720052777,
+        "south_m": -352.06543056771284,
+        "north_m": 337.05171060477824
+      },
+      "x": 39.43539838172711,
+      "y": -5.487962106938539,
+      "width": 260,
+      "u": 467,
+      "v": 509,
+      "cases": {
+        "1899": {
+          "params": [
+            1899,
+            1924,
+            1,
+            false,
+            1,
+            ""
+          ],
+          "off": "531614e27b429a428bee6bfc643efd28283459e4b464d09e20bc93eea3ad2bee",
+          "on": "531614e27b429a428bee6bfc643efd28283459e4b464d09e20bc93eea3ad2bee",
+          "changed": 0,
+          "comparison": 0,
+          "allowed": false,
+          "fail": false
+        },
+        "1900": {
+          "params": [
+            1900,
+            1924,
+            1,
+            false,
+            1,
+            ""
+          ],
+          "off": "531614e27b429a428bee6bfc643efd28283459e4b464d09e20bc93eea3ad2bee",
+          "on": "ccb1562065485a9f3746d1a492e2f479095e5764460375803e3e7066429817be",
+          "changed": 4402,
+          "comparison": 0,
+          "allowed": true,
+          "fail": false
+        },
+        "1924": {
+          "params": [
+            1924,
+            1924,
+            1,
+            false,
+            1,
+            ""
+          ],
+          "off": "531614e27b429a428bee6bfc643efd28283459e4b464d09e20bc93eea3ad2bee",
+          "on": "ccb1562065485a9f3746d1a492e2f479095e5764460375803e3e7066429817be",
+          "changed": 4402,
+          "comparison": 0,
+          "allowed": true,
+          "fail": false
+        },
+        "1940": {
+          "params": [
+            1940,
+            1924,
+            1,
+            false,
+            1,
+            ""
+          ],
+          "off": "e499205bfc507fd1a60d670331141491e3469d6e02d9d0f2e245ef604b2edc9f",
+          "on": "64ef04b3b0edfeebba7b0149e9173987550943f902085a3be607d803166716b1",
+          "changed": 4431,
+          "comparison": 0,
+          "allowed": true,
+          "fail": false
+        },
+        "1941": {
+          "params": [
+            1941,
+            1924,
+            1,
+            false,
+            1,
+            ""
+          ],
+          "off": "e499205bfc507fd1a60d670331141491e3469d6e02d9d0f2e245ef604b2edc9f",
+          "on": "64ef04b3b0edfeebba7b0149e9173987550943f902085a3be607d803166716b1",
+          "changed": 4431,
+          "comparison": 0,
+          "allowed": true,
+          "fail": false
+        },
+        "1948": {
+          "params": [
+            1948,
+            1924,
+            1,
+            false,
+            1,
+            ""
+          ],
+          "off": "e499205bfc507fd1a60d670331141491e3469d6e02d9d0f2e245ef604b2edc9f",
+          "on": "64ef04b3b0edfeebba7b0149e9173987550943f902085a3be607d803166716b1",
+          "changed": 4431,
+          "comparison": 0,
+          "allowed": true,
+          "fail": false
+        },
+        "1950": {
+          "params": [
+            1950,
+            1924,
+            1,
+            false,
+            1,
+            ""
+          ],
+          "off": "e499205bfc507fd1a60d670331141491e3469d6e02d9d0f2e245ef604b2edc9f",
+          "on": "64ef04b3b0edfeebba7b0149e9173987550943f902085a3be607d803166716b1",
+          "changed": 4431,
+          "comparison": 0,
+          "allowed": true,
+          "fail": false
+        },
+        "1951": {
+          "params": [
+            1951,
+            1924,
+            1,
+            false,
+            1,
+            ""
+          ],
+          "off": "e499205bfc507fd1a60d670331141491e3469d6e02d9d0f2e245ef604b2edc9f",
+          "on": "e499205bfc507fd1a60d670331141491e3469d6e02d9d0f2e245ef604b2edc9f",
+          "changed": 0,
+          "comparison": 0,
+          "allowed": false,
+          "fail": false
+        },
+        "base1951": {
+          "params": [
+            1924,
+            1951,
+            1,
+            false,
+            1,
+            ""
+          ],
+          "off": "05cdae8ec77bb56de62b1ed1acd1943e611097f8b97087d09b7ff2db7eedb1d2",
+          "on": "78eda980646c12b427e251124f024a548c7af76689b86e70db2beb04ddfc6c8a",
+          "changed": 4299,
+          "comparison": 0,
+          "allowed": false,
+          "fail": true
+        },
+        "base1996": {
+          "params": [
+            1924,
+            1996,
+            1,
+            false,
+            1,
+            ""
+          ],
+          "off": "3734fb8ca8cb6c72f329002162f0ed7f9581e387336c540bcfe7d49e75dc79ab",
+          "on": "562eb108b58e1f31693eebf56ec7013b228a8a69e281a0537f6ebd1062e764d8",
+          "changed": 4416,
+          "comparison": 0,
+          "allowed": false,
+          "fail": true
+        },
+        "base2024": {
+          "params": [
+            1924,
+            2024,
+            1,
+            false,
+            1,
+            ""
+          ],
+          "off": "9ff3207619cb270180b273d4551a6e0a05842d224dd5f1c5d615c0af12cf299a",
+          "on": "9f8fb84a719e6a8ce5ea0cb80ce5a7bd8e9067f4befe916b3face5df62e663f8",
+          "changed": 4417,
+          "comparison": 0,
+          "allowed": false,
+          "fail": true
+        },
+        "all2024": {
+          "params": [
+            1924,
+            1924,
+            0,
+            false,
+            1,
+            ""
+          ],
+          "off": "4f641c1f58dba4f88d11db16bc4fca5f4079eb7431957d49a291bde7cddb3d05",
+          "on": "a66e242a60e198e687782427e6dab58a22a28ef4853e95f2832c45954e2f7e45",
+          "changed": 4417,
+          "comparison": 4417,
+          "allowed": false,
+          "fail": true
+        },
+        "half": {
+          "params": [
+            1924,
+            1924,
+            0.5,
+            false,
+            1,
+            ""
+          ],
+          "off": "d2edbc552359ebb1694e9fe7124e3b4b299d039a85630edb25f6da758201ae72",
+          "on": "cfce0ad0fa0946f75bdf16fba563cbf90a8e1dd9eff0310f37de69b8b6c98a9d",
+          "changed": 4394,
+          "comparison": 1593,
+          "allowed": true,
+          "fail": true
+        },
+        "through": {
+          "params": [
+            1924,
+            1924,
+            0.64,
+            false,
+            1,
+            ""
+          ],
+          "off": "83cd62f2bbb5163ba630d3a0fe362e042b545c6815844e63ea0fc2e758927b1a",
+          "on": "b677acd41075bd05366e78ea7f777308f9aec619379cf2ccf5f618bb23bc2e6e",
+          "changed": 4384,
+          "comparison": 31,
+          "allowed": true,
+          "fail": true
+        },
+        "lens": {
+          "params": [
+            1924,
+            1924,
+            0.5,
+            true,
+            1,
+            ""
+          ],
+          "off": "6478cfae2f9a7eb0bb957c44e756bc0296db91f9de2b398f26ca0efb6b1c2a71",
+          "on": "266112311e062ad3271e8951419373d967f130206118cf41d2f53db39a9a0633",
+          "changed": 4377,
+          "comparison": 3824,
+          "allowed": true,
+          "fail": true
+        },
+        "zero": {
+          "params": [
+            1924,
+            1924,
+            1,
+            false,
+            0,
+            ""
+          ],
+          "off": "25cb7fd3c7fd8733f900368474211d4475b3bef7d7393c6a5997572526644205",
+          "on": "25cb7fd3c7fd8733f900368474211d4475b3bef7d7393c6a5997572526644205",
+          "changed": 0,
+          "comparison": 0,
+          "allowed": false,
+          "fail": false
+        },
+        "year": {
+          "params": [
+            1924,
+            1924,
+            1,
+            false,
+            1,
+            "year"
+          ],
+          "off": "531614e27b429a428bee6bfc643efd28283459e4b464d09e20bc93eea3ad2bee",
+          "on": "ccb1562065485a9f3746d1a492e2f479095e5764460375803e3e7066429817be",
+          "changed": 4402,
+          "comparison": 0,
+          "allowed": false,
+          "fail": true
+        },
+        "within": {
+          "params": [
+            1924,
+            1924,
+            1,
+            false,
+            1,
+            "within"
+          ],
+          "off": "531614e27b429a428bee6bfc643efd28283459e4b464d09e20bc93eea3ad2bee",
+          "on": "ccb1562065485a9f3746d1a492e2f479095e5764460375803e3e7066429817be",
+          "changed": 4402,
+          "comparison": 0,
+          "allowed": false,
+          "fail": true
+        },
+        "layer": {
+          "params": [
+            1924,
+            1924,
+            1,
+            false,
+            1,
+            "layer"
+          ],
+          "off": "531614e27b429a428bee6bfc643efd28283459e4b464d09e20bc93eea3ad2bee",
+          "on": "ccb1562065485a9f3746d1a492e2f479095e5764460375803e3e7066429817be",
+          "changed": 4402,
+          "comparison": 0,
+          "allowed": false,
+          "fail": true
+        },
+        "clock": {
+          "params": [
+            1924,
+            1924,
+            1,
+            false,
+            1,
+            "clock"
+          ],
+          "off": "531614e27b429a428bee6bfc643efd28283459e4b464d09e20bc93eea3ad2bee",
+          "on": "ccb1562065485a9f3746d1a492e2f479095e5764460375803e3e7066429817be",
+          "changed": 4402,
+          "comparison": 0,
+          "allowed": true,
+          "fail": false
+        }
+      }
+    },
+    "bk": {
+      "rect": {
+        "west_m": -438.5117781301994,
+        "east_m": 257.16240217961894,
+        "south_m": -362.2622067256444,
+        "north_m": 328.5390843937006
+      },
+      "x": -24.096494937827117,
+      "y": -60.71125249678971,
+      "width": 300,
+      "u": 610,
+      "v": 577,
+      "cases": {
+        "1899": {
+          "params": [
+            1899,
+            1924,
+            1,
+            false,
+            1,
+            ""
+          ],
+          "off": "4889e397865aa30576534fc6d6f960709202a6370f2660bda80c5a2280f1305b",
+          "on": "4889e397865aa30576534fc6d6f960709202a6370f2660bda80c5a2280f1305b",
+          "changed": 0,
+          "comparison": 0,
+          "allowed": false,
+          "fail": false
+        },
+        "1900": {
+          "params": [
+            1900,
+            1924,
+            1,
+            false,
+            1,
+            ""
+          ],
+          "off": "4889e397865aa30576534fc6d6f960709202a6370f2660bda80c5a2280f1305b",
+          "on": "a3ebac0276c5a3c64ffff0c49fb5dce3ff92c72aa1c6cbde7ae347eb8f9054de",
+          "changed": 2101,
+          "comparison": 0,
+          "allowed": true,
+          "fail": false
+        },
+        "1924": {
+          "params": [
+            1924,
+            1924,
+            1,
+            false,
+            1,
+            ""
+          ],
+          "off": "4889e397865aa30576534fc6d6f960709202a6370f2660bda80c5a2280f1305b",
+          "on": "a3ebac0276c5a3c64ffff0c49fb5dce3ff92c72aa1c6cbde7ae347eb8f9054de",
+          "changed": 2101,
+          "comparison": 0,
+          "allowed": true,
+          "fail": false
+        },
+        "1940": {
+          "params": [
+            1940,
+            1924,
+            1,
+            false,
+            1,
+            ""
+          ],
+          "off": "4605bf442949232022e53d4c39e9794e526b2879869a985f0fb1407e1e231155",
+          "on": "f8aa9ae3e07d9174e9f91c8ec752cb67436503ddbb83173574e0c5a3c216112e",
+          "changed": 2137,
+          "comparison": 0,
+          "allowed": true,
+          "fail": false
+        },
+        "1941": {
+          "params": [
+            1941,
+            1924,
+            1,
+            false,
+            1,
+            ""
+          ],
+          "off": "4605bf442949232022e53d4c39e9794e526b2879869a985f0fb1407e1e231155",
+          "on": "f8aa9ae3e07d9174e9f91c8ec752cb67436503ddbb83173574e0c5a3c216112e",
+          "changed": 2137,
+          "comparison": 0,
+          "allowed": true,
+          "fail": false
+        },
+        "1948": {
+          "params": [
+            1948,
+            1924,
+            1,
+            false,
+            1,
+            ""
+          ],
+          "off": "4605bf442949232022e53d4c39e9794e526b2879869a985f0fb1407e1e231155",
+          "on": "f8aa9ae3e07d9174e9f91c8ec752cb67436503ddbb83173574e0c5a3c216112e",
+          "changed": 2137,
+          "comparison": 0,
+          "allowed": true,
+          "fail": false
+        },
+        "1950": {
+          "params": [
+            1950,
+            1924,
+            1,
+            false,
+            1,
+            ""
+          ],
+          "off": "4605bf442949232022e53d4c39e9794e526b2879869a985f0fb1407e1e231155",
+          "on": "f8aa9ae3e07d9174e9f91c8ec752cb67436503ddbb83173574e0c5a3c216112e",
+          "changed": 2137,
+          "comparison": 0,
+          "allowed": true,
+          "fail": false
+        },
+        "1951": {
+          "params": [
+            1951,
+            1924,
+            1,
+            false,
+            1,
+            ""
+          ],
+          "off": "4605bf442949232022e53d4c39e9794e526b2879869a985f0fb1407e1e231155",
+          "on": "4605bf442949232022e53d4c39e9794e526b2879869a985f0fb1407e1e231155",
+          "changed": 0,
+          "comparison": 0,
+          "allowed": false,
+          "fail": false
+        },
+        "base1951": {
+          "params": [
+            1924,
+            1951,
+            1,
+            false,
+            1,
+            ""
+          ],
+          "off": "06e076b01365016be994a35edd54313c7ce68d014da547aa822d15b0b2fc53d5",
+          "on": "55bd9192e3d36b4328f123a6778637768d0424141d519d353b7d4682a07027b4",
+          "changed": 2196,
+          "comparison": 0,
+          "allowed": false,
+          "fail": true
+        },
+        "base1996": {
+          "params": [
+            1924,
+            1996,
+            1,
+            false,
+            1,
+            ""
+          ],
+          "off": "0b129dce20ebe2cdff5bac273b0c3f50215c18729dc17f7614488d1822393c1f",
+          "on": "8b3ed76221de7f52967197cdb85463f2e9df8f0523b176abccad210673a7666f",
+          "changed": 2181,
+          "comparison": 0,
+          "allowed": false,
+          "fail": true
+        },
+        "base2024": {
+          "params": [
+            1924,
+            2024,
+            1,
+            false,
+            1,
+            ""
+          ],
+          "off": "ed3daef0edbd22afefc1c365c839a6bf78e9706694e9130fce19a43b98999a35",
+          "on": "fd15a454211b8a6ed895559f92c6b52f31e8995b3a053151b05d1bc52cc2819b",
+          "changed": 2183,
+          "comparison": 0,
+          "allowed": false,
+          "fail": true
+        },
+        "all2024": {
+          "params": [
+            1924,
+            1924,
+            0,
+            false,
+            1,
+            ""
+          ],
+          "off": "2530659371128014df380d8335f621b5bc5a38681b5db8e5e924b27784dc7dfc",
+          "on": "20aa13dbfcd5358f44911a656089e5793b0b6ef4a5f312e8e47b11f6da174927",
+          "changed": 2183,
+          "comparison": 2183,
+          "allowed": false,
+          "fail": true
+        },
+        "half": {
+          "params": [
+            1924,
+            1924,
+            0.5,
+            false,
+            1,
+            ""
+          ],
+          "off": "fc1be8cbb7bb834d2f195d7fb605816976e43ed5c22f76ae2c2b9929f6468dfd",
+          "on": "c540fffb9c02e29b96989fcdba7e2784779305aed170faeb874953eb27dfbd5b",
+          "changed": 2183,
+          "comparison": 2183,
+          "allowed": false,
+          "fail": true
+        },
+        "through": {
+          "params": [
+            1924,
+            1924,
+            0.64,
+            false,
+            1,
+            ""
+          ],
+          "off": "9ebe610c5299b98076ea659a922d6d9c979fa9b2c39e17545cf0146892c9c13d",
+          "on": "c7826c6282e9f3593a6a38634d5fe5bc73d08774c8f7343fc8155fcf0e5488eb",
+          "changed": 2166,
+          "comparison": 1640,
+          "allowed": true,
+          "fail": true
+        },
+        "lens": {
+          "params": [
+            1924,
+            1924,
+            0.5,
+            true,
+            1,
+            ""
+          ],
+          "off": "87f3bd67bbe4ef17c78ecc81d397e5c773eadc186eddb266d1efd774e9e38739",
+          "on": "358cebe0e02d2b63e4ea5366320933606e4eba4380f5f3531f71f7a8f6080b86",
+          "changed": 2088,
+          "comparison": 892,
+          "allowed": true,
+          "fail": true
+        },
+        "zero": {
+          "params": [
+            1924,
+            1924,
+            1,
+            false,
+            0,
+            ""
+          ],
+          "off": "003e549ea5eba85a3800d0e1e4d5ffc234fad22a25c7d245eaada05df40903d9",
+          "on": "003e549ea5eba85a3800d0e1e4d5ffc234fad22a25c7d245eaada05df40903d9",
+          "changed": 0,
+          "comparison": 0,
+          "allowed": false,
+          "fail": false
+        },
+        "year": {
+          "params": [
+            1924,
+            1924,
+            1,
+            false,
+            1,
+            "year"
+          ],
+          "off": "4889e397865aa30576534fc6d6f960709202a6370f2660bda80c5a2280f1305b",
+          "on": "a3ebac0276c5a3c64ffff0c49fb5dce3ff92c72aa1c6cbde7ae347eb8f9054de",
+          "changed": 2101,
+          "comparison": 0,
+          "allowed": false,
+          "fail": true
+        },
+        "within": {
+          "params": [
+            1924,
+            1924,
+            1,
+            false,
+            1,
+            "within"
+          ],
+          "off": "4889e397865aa30576534fc6d6f960709202a6370f2660bda80c5a2280f1305b",
+          "on": "a3ebac0276c5a3c64ffff0c49fb5dce3ff92c72aa1c6cbde7ae347eb8f9054de",
+          "changed": 2101,
+          "comparison": 0,
+          "allowed": false,
+          "fail": true
+        },
+        "layer": {
+          "params": [
+            1924,
+            1924,
+            1,
+            false,
+            1,
+            "layer"
+          ],
+          "off": "4889e397865aa30576534fc6d6f960709202a6370f2660bda80c5a2280f1305b",
+          "on": "a3ebac0276c5a3c64ffff0c49fb5dce3ff92c72aa1c6cbde7ae347eb8f9054de",
+          "changed": 2101,
+          "comparison": 0,
+          "allowed": false,
+          "fail": true
+        },
+        "clock": {
+          "params": [
+            1924,
+            1924,
+            1,
+            false,
+            1,
+            "clock"
+          ],
+          "off": "4889e397865aa30576534fc6d6f960709202a6370f2660bda80c5a2280f1305b",
+          "on": "a3ebac0276c5a3c64ffff0c49fb5dce3ff92c72aa1c6cbde7ae347eb8f9054de",
+          "changed": 2101,
+          "comparison": 0,
+          "allowed": true,
+          "fail": false
+        }
+      }
+    }
+  },
+  "errors": []
+}

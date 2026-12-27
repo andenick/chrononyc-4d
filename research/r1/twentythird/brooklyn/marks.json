@@ -1,0 +1,10 @@
+{
+ "basis":"Frozen after visual inspection, before numeric transfer or lidar reads. Coordinates zero-based pixel centers on unmodified z18 65x65 native cuts from native.tile_cut. Do not choose based on agreement.",
+ "1648":{"base":[41,34],"tip":[42,23],"height_ft":17.5,"alternative_lower":[41,36],"alternative_upper":[42,25],"reason":"Light stepped pad below thin upright. Upper extent fades near diagonal light edge. Alternative lower pad and upper dark core."},
+ "1454":{"base":null,"tip":null,"reason":"Horse/statuary indistinguishable from tree and paths, installation there on this date unconfirmed."},
+ "1509":{"base":null,"tip":null,"reason":"Continuous canopy-like dark mass and inconsistent catalog dimensions."},
+ "70":{"base":null,"tip":null,"reason":"1932 later than photo. Reject as nearest oval alternative."},
+ "854":{"reason":"Memorial dates after 1924. Small short dark spot in nearby northern open space cannot identify it."},
+ "990":{"reason":"Memorial dates after 1924. Tree-confounded."},
+ "controls":"Warren expect 4.3 to 6.3 m on modern surveys, Slocum 7.5 to 10 m, Stranahan unclear. Use fixed 2.5 m disk around catalog position and shifted disks ±10 m east, median surrounding ground annulus 2.5–5 m, ground at proposed receiver within 2 m. Require at least 5 first returns above 3 m and displaced controls below 3 m for clean modern support. No refits. Clip max above 30 only for local terrain lookup. Transferred Arch height 29.6m plus 0.31m grade case from R1M. Four pixels in reduced product equivalent to about six native. Hold if elevation or endpoints uncertain."
+}

@@ -1,0 +1,57 @@
+{
+  "app": "e27561574d04b41b667620dc943b2735906d71660b64347734f12c068d62ef40",
+  "browser": "156.0.8078.79",
+  "viewport": [
+    1440,
+    900
+  ],
+  "errors": [],
+  "areas": {
+    "eastern_pkwy": {
+      "bin": "3347227",
+      "scene": "578f6bf4e2eb498ddf1332abbe7c800336ea8caf5bf2651b67e5f999abc81b6c",
+      "date": "1905-06-15",
+      "excluded": "1892-10-21",
+      "color_digests": [
+        "b445e948ea3466d350f1888cec38a7f07971d244145a0135d731df246d82ff92",
+        "6679c85dd8aae6e7cb370b249907dc0fbde7c2cbe8d71519fe375ea221b8b033",
+        "b445e948ea3466d350f1888cec38a7f07971d244145a0135d731df246d82ff92"
+      ],
+      "change_8": 20114,
+      "change_total": 22042,
+      "mask_check": {
+        "predicted": 114418,
+        "observed": 114661,
+        "iou": 0.9978458613502176,
+        "disagreement": 247,
+        "interior": 0,
+        "shifted_iou": 0.9574549897888558
+      },
+      "predicted_mask_change": 949,
+      "reverted": true
+    },
+    "union_square": {
+      "bin": "1078701",
+      "scene": "d144d1d8ebefff1fdc26f074afa7340880ea3d6e17d24c1f61c815436ff30476",
+      "date": "2026-12-26",
+      "excluded": "1910-06-15",
+      "color_digests": [
+        "e37f8026110f9c70ae19f5b399839f674254eb92eb0bba37a527b3f544ada721",
+        "0f6c52a92f563c79f898d0eb4b672aaf2ab18ed4e6f0d4cc11145391899b3440",
+        "e37f8026110f9c70ae19f5b399839f674254eb92eb0bba37a527b3f544ada721"
+      ],
+      "change_8": 22646,
+      "change_total": 35283,
+      "mask_check": {
+        "predicted": 47673,
+        "observed": 48027,
+        "iou": 0.9925876571999667,
+        "disagreement": 356,
+        "interior": 0,
+        "shifted_iou": 0.8834133669211998
+      },
+      "predicted_mask_change": 855,
+      "reverted": true
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "stage":"R1P diagnostic only",
+  "base":"fa639bc",
+  "rounds":0,
+  "frames":"720 x 480. Z up. Nominal eye 1.65 m, 55 degrees horizontal. GLB bounding centers for pilot orbits. Flat local datum. No weather, material, ground or historical acceptance.",
+  "controls":{
+    "V-BX-07":["2009865","1924-07-01","2026-12-26","ORBIT 70 15 at 12 bearings, EYE 180 26 and sidewalk alternative, plan. Test school mesh extent against claimed footprint."],
+    "V-BK-06":["3029665","1941-01-31","1941-02-01","1951-07-01","EYE 315 55, sidewalk alternative, ORBIT 105 22 at 12 bearings, plan. No subject on Jan 31, no assertion that the site is empty."],
+    "V-MN-02 east supplement":["1017788","1874-07-01","1890-07-01","1904-07-01","1951-07-01","1956-07-01","2024-07-01","EYE 270 32, alternative and plan. Withhold combined shape through 1955. No pre-1907 substitute."],
+    "V-QN-05":["4009053","4008898","2024-07-01","2026-12-26","Pair midpoint EYE 045 and 225 at 18 m plus sidewalk alternatives and PLAN 90. Test both IDs, blockers, address parity and absence of simulated entrances."]
+  },
+  "tests":["3 stable frames per isolated view, independent projected interior samples >=99% ID agreement and p95 forward depth residual <=0.05 m on correct hits. Zero phantom hits for withheld shapes. Endpoints and camera direction must agree. Introduce negative controls including wrong year and wrong ID.","Report clipping and mismatch. Fix study presentation separately from recipe and rerender. Show fixed source and evidence limits. Fail closed on substituted bytes. No camera family acceptance by isolated pass."],
+  "hold":"HELD"
+}

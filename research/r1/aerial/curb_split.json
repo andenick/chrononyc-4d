@@ -1,0 +1,34 @@
+{
+  "purpose": "Candidate registration only. Spatial check windows fixed before curb fitting. No production acceptance.",
+  "source": "5xvt-8cbk",
+  "source_url": "https://data.cityofnewyork.us/resource/5xvt-8cbk.json",
+  "coordinates": "native 1024px, zero-based centers",
+  "epochs": [1924,1951,1996,2024],
+  "fit": "Translation only. Maximize normalized edge energy along projected curb normals in noncheck support. No scale, rotation, shear or local warping. No use of check offsets in search or solver.",
+  "max_translation_px": 40,
+  "exclusion_radius_px": 160,
+  "support_border_px": 50,
+  "check_rule": "Read native curb bends within each held-out crossing. Exclude obstructed observations explicitly. Require all 8 observed and at least 4 distinct blocks. Regressions or RMSE >4 m or p95 >7 m fail context screen. Curb vintage and precision block G.",
+  "areas": {
+    "union_square": {
+      "rows": 180,
+      "canonical_sha256": "08771220e57ca1fc3e41bc179943ab39ba1b0cf400f353b0e88f33dd9613dbab",
+      "checks": [
+        ["Fifth Ave at E 16",110,203,130,236],
+        ["Park Ave South at E 18",805,229,839,267],
+        ["University Pl at E 13",190,756,200,783],
+        ["Irving Pl at E 15",870,723,885,754]
+      ]
+    },
+    "astoria_33_31": {
+      "rows": 99,
+      "canonical_sha256": "c8ae83e8a6d29bef156e61936696c0bb14c6a51826e166911d985a8777dddab1",
+      "checks": [
+        ["30 Dr at 30 St",210,77,220,105],
+        ["31 Ave at 33 St",509,497,514,533],
+        ["31 Ave at 35 St",792,653,795,687],
+        ["Broadway at 32 St",39,917,43,951]
+      ]
+    }
+  }
+}

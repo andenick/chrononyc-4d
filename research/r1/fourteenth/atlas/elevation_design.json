@@ -1,0 +1,6 @@
+{
+  "premise":"OTI crops and filings already seen. Inspect whether the two Queens lots have measurably different roof levels, and whether 1084306 was low and 1087833 high in NOAA flights predating the new East 14 tower. Modern and former outlines overlap, use intersection only for East 14.",
+  "study":"Use R1M profiles prefilter. Inset footprint by 2 m to mitigate edge effects, first returns classes 1 and 6 non-withheld. Relative height is upper return median minus local median ground class 2 within 8 m exterior. Queens compare absolute medians independently on each side of administrative divisions in contemporaneous flights. Distinguish an inferred roof change from a datum change. Do not infer distinct buildings or merge by similarity. Report count, GPS time and 10th/50th/90th. Under 30 samples uninformative.",
+  "test":"No fitting. If same-signed inter-BIN median difference exceeds 0.5 m in BOTH flights and each group has at least 30 points, record distinct median surface levels. Otherwise roof separation unresolved. Manhattan test whether median height on overlap supports predecessor (<15 m versus current 87.17 m) and tower (>35 m) on 1087833 in each flight. Withhold direct height acceptance.",
+  "public":false,"accepted":false
+}

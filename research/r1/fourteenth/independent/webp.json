@@ -1,0 +1,1703 @@
+{
+  "approved": false,
+  "public": false,
+  "inputs": "e0e5dda15f38422cb128551efc4ecf6a9333d2c86fd6f90b1ba8094a053ac843",
+  "cases": {
+    "2126638": {
+      "1924": {
+        "mae": 0.89356,
+        "p99": 3,
+        "max_delta": 7,
+        "interior": 0.887,
+        "shifts": [
+          14.905,
+          14.9151,
+          11.0625,
+          10.9805
+        ],
+        "wrong_neighbor": 60.4947,
+        "next_year": 1996,
+        "next_error": 53.3595
+      },
+      "1951": {
+        "mae": 1.26058,
+        "p99": 4,
+        "max_delta": 13,
+        "interior": 1.2491,
+        "shifts": [
+          22.8008,
+          22.6251,
+          16.3446,
+          16.3452
+        ],
+        "wrong_neighbor": 71.6144,
+        "next_year": 2001,
+        "next_error": 63.0048
+      },
+      "1996": {
+        "mae": 2.29619,
+        "p99": 8,
+        "max_delta": 22,
+        "interior": 2.2828,
+        "shifts": [
+          28.3701,
+          28.1683,
+          26.7266,
+          26.6126
+        ],
+        "wrong_neighbor": 49.0896,
+        "next_year": 2001,
+        "next_error": 39.3813
+      },
+      "2001": {
+        "mae": 1.91161,
+        "p99": 7,
+        "max_delta": 30,
+        "interior": 1.9042,
+        "shifts": [
+          24.7013,
+          24.5927,
+          23.2323,
+          23.1765
+        ],
+        "wrong_neighbor": 50.1411,
+        "next_year": 1996,
+        "next_error": 39.4522
+      },
+      "2006": {
+        "mae": 1.74562,
+        "p99": 6,
+        "max_delta": 13,
+        "interior": 1.7327,
+        "shifts": [
+          24.0731,
+          23.8148,
+          19.7524,
+          19.6258
+        ],
+        "wrong_neighbor": 54.9846,
+        "next_year": 2012,
+        "next_error": 29.1333
+      },
+      "2008": {
+        "mae": 1.80725,
+        "p99": 7,
+        "max_delta": 13,
+        "interior": 1.8053,
+        "shifts": [
+          22.6447,
+          22.6081,
+          19.7999,
+          19.7165
+        ],
+        "wrong_neighbor": 53.3795,
+        "next_year": 2020,
+        "next_error": 29.468
+      },
+      "2010": {
+        "mae": 2.15782,
+        "p99": 8,
+        "max_delta": 31,
+        "interior": 2.1581,
+        "shifts": [
+          27.2667,
+          27.108,
+          23.6672,
+          23.4773
+        ],
+        "wrong_neighbor": 58.1992,
+        "next_year": 2014,
+        "next_error": 29.8574
+      },
+      "2012": {
+        "mae": 2.14649,
+        "p99": 8,
+        "max_delta": 25,
+        "interior": 2.1483,
+        "shifts": [
+          28.9558,
+          28.777,
+          25.4352,
+          25.2172
+        ],
+        "wrong_neighbor": 65.9448,
+        "next_year": 2006,
+        "next_error": 29.1166
+      },
+      "2014": {
+        "mae": 2.01709,
+        "p99": 8,
+        "max_delta": 21,
+        "interior": 2.0145,
+        "shifts": [
+          24.0969,
+          23.9141,
+          21.4148,
+          21.3299
+        ],
+        "wrong_neighbor": 52.6907,
+        "next_year": 2020,
+        "next_error": 23.1729
+      },
+      "2016": {
+        "mae": 2.145,
+        "p99": 8,
+        "max_delta": 22,
+        "interior": 2.1382,
+        "shifts": [
+          31.5776,
+          31.3619,
+          28.355,
+          28.1736
+        ],
+        "wrong_neighbor": 65.1972,
+        "next_year": 2018,
+        "next_error": 26.1616
+      },
+      "2018": {
+        "mae": 2.03696,
+        "p99": 7,
+        "max_delta": 18,
+        "interior": 2.0223,
+        "shifts": [
+          27.7672,
+          27.5936,
+          26.3467,
+          26.1014
+        ],
+        "wrong_neighbor": 64.0863,
+        "next_year": 2016,
+        "next_error": 26.1221
+      },
+      "2020": {
+        "mae": 1.98819,
+        "p99": 8,
+        "max_delta": 22,
+        "interior": 1.9753,
+        "shifts": [
+          23.4683,
+          23.3552,
+          22.1394,
+          22.0607
+        ],
+        "wrong_neighbor": 54.0693,
+        "next_year": 2014,
+        "next_error": 23.1899
+      },
+      "2022": {
+        "mae": 1.94969,
+        "p99": 7,
+        "max_delta": 16,
+        "interior": 1.9434,
+        "shifts": [
+          25.2392,
+          25.1131,
+          21.8808,
+          21.7489
+        ],
+        "wrong_neighbor": 51.1842,
+        "next_year": 2024,
+        "next_error": 33.8463
+      },
+      "2024": {
+        "mae": 1.98532,
+        "p99": 7,
+        "max_delta": 19,
+        "interior": 1.9809,
+        "shifts": [
+          26.2826,
+          26.1885,
+          23.7597,
+          23.702
+        ],
+        "wrong_neighbor": 56.3285,
+        "next_year": 2020,
+        "next_error": 30.455
+      }
+    },
+    "2124572": {
+      "1924": {
+        "mae": 0.94437,
+        "p99": 3,
+        "max_delta": 7,
+        "interior": 0.9391,
+        "shifts": [
+          15.9135,
+          16.0039,
+          14.4929,
+          14.4535
+        ],
+        "wrong_neighbor": 60.5644,
+        "next_year": 2022,
+        "next_error": 51.2127
+      },
+      "1951": {
+        "mae": 1.22147,
+        "p99": 4,
+        "max_delta": 14,
+        "interior": 1.2113,
+        "shifts": [
+          14.9133,
+          14.8985,
+          14.5129,
+          14.5716
+        ],
+        "wrong_neighbor": 71.5133,
+        "next_year": 2001,
+        "next_error": 54.8183
+      },
+      "1996": {
+        "mae": 2.19889,
+        "p99": 8,
+        "max_delta": 20,
+        "interior": 2.1743,
+        "shifts": [
+          26.6811,
+          26.5964,
+          25.9226,
+          25.7854
+        ],
+        "wrong_neighbor": 49.0754,
+        "next_year": 2001,
+        "next_error": 42.4652
+      },
+      "2001": {
+        "mae": 1.75611,
+        "p99": 7,
+        "max_delta": 20,
+        "interior": 1.7346,
+        "shifts": [
+          23.6185,
+          23.5357,
+          22.0427,
+          21.999
+        ],
+        "wrong_neighbor": 50.1449,
+        "next_year": 1996,
+        "next_error": 42.5539
+      },
+      "2006": {
+        "mae": 1.85986,
+        "p99": 7,
+        "max_delta": 17,
+        "interior": 1.8517,
+        "shifts": [
+          27.0158,
+          26.8914,
+          25.7068,
+          25.6664
+        ],
+        "wrong_neighbor": 54.979,
+        "next_year": 2001,
+        "next_error": 43.2775
+      },
+      "2008": {
+        "mae": 1.93068,
+        "p99": 7,
+        "max_delta": 20,
+        "interior": 1.9186,
+        "shifts": [
+          27.3887,
+          27.2092,
+          25.8393,
+          25.6977
+        ],
+        "wrong_neighbor": 53.3903,
+        "next_year": 2020,
+        "next_error": 35.5387
+      },
+      "2010": {
+        "mae": 2.1229,
+        "p99": 8,
+        "max_delta": 28,
+        "interior": 2.114,
+        "shifts": [
+          29.1723,
+          29.082,
+          28.0753,
+          27.949
+        ],
+        "wrong_neighbor": 58.216,
+        "next_year": 2008,
+        "next_error": 35.7355
+      },
+      "2012": {
+        "mae": 2.26715,
+        "p99": 9,
+        "max_delta": 24,
+        "interior": 2.257,
+        "shifts": [
+          33.7879,
+          33.6304,
+          31.7286,
+          31.5968
+        ],
+        "wrong_neighbor": 65.9602,
+        "next_year": 2020,
+        "next_error": 38.2696
+      },
+      "2014": {
+        "mae": 1.99997,
+        "p99": 8,
+        "max_delta": 20,
+        "interior": 1.9976,
+        "shifts": [
+          25.7794,
+          25.6048,
+          25.5093,
+          25.4256
+        ],
+        "wrong_neighbor": 52.7295,
+        "next_year": 2020,
+        "next_error": 25.3359
+      },
+      "2016": {
+        "mae": 2.13765,
+        "p99": 8,
+        "max_delta": 21,
+        "interior": 2.1125,
+        "shifts": [
+          33.1916,
+          32.9309,
+          32.6109,
+          32.3044
+        ],
+        "wrong_neighbor": 65.2363,
+        "next_year": 2022,
+        "next_error": 31.4605
+      },
+      "2018": {
+        "mae": 2.10352,
+        "p99": 8,
+        "max_delta": 20,
+        "interior": 2.0822,
+        "shifts": [
+          34.046,
+          33.9076,
+          32.8021,
+          32.6501
+        ],
+        "wrong_neighbor": 64.1115,
+        "next_year": 2024,
+        "next_error": 30.2235
+      },
+      "2020": {
+        "mae": 1.95379,
+        "p99": 8,
+        "max_delta": 24,
+        "interior": 1.9413,
+        "shifts": [
+          28.2141,
+          28.031,
+          26.3765,
+          26.2654
+        ],
+        "wrong_neighbor": 54.1156,
+        "next_year": 2014,
+        "next_error": 25.3463
+      },
+      "2022": {
+        "mae": 1.9309,
+        "p99": 7,
+        "max_delta": 17,
+        "interior": 1.9132,
+        "shifts": [
+          26.5512,
+          26.4767,
+          25.1077,
+          24.8905
+        ],
+        "wrong_neighbor": 51.218,
+        "next_year": 2024,
+        "next_error": 30.0465
+      },
+      "2024": {
+        "mae": 1.94903,
+        "p99": 7,
+        "max_delta": 15,
+        "interior": 1.9354,
+        "shifts": [
+          28.7737,
+          28.5152,
+          27.2221,
+          27.0761
+        ],
+        "wrong_neighbor": 56.3595,
+        "next_year": 2020,
+        "next_error": 28.7766
+      }
+    },
+    "3395389": {
+      "1924": {
+        "mae": 1.30264,
+        "p99": 5,
+        "max_delta": 9,
+        "interior": 1.2998,
+        "shifts": [
+          20.3692,
+          20.2906,
+          17.7136,
+          17.8142
+        ],
+        "wrong_neighbor": 64.5882,
+        "next_year": 2022,
+        "next_error": 67.3628
+      },
+      "1951": {
+        "mae": 1.3016,
+        "p99": 4,
+        "max_delta": 12,
+        "interior": 1.2844,
+        "shifts": [
+          16.1847,
+          16.1322,
+          13.9268,
+          14.0199
+        ],
+        "wrong_neighbor": 53.1488,
+        "next_year": 2001,
+        "next_error": 45.3475
+      },
+      "1996": {
+        "mae": 2.08496,
+        "p99": 7,
+        "max_delta": 22,
+        "interior": 2.0663,
+        "shifts": [
+          24.1557,
+          24.1126,
+          23.4994,
+          23.3488
+        ],
+        "wrong_neighbor": 57.6179,
+        "next_year": 2001,
+        "next_error": 35.7912
+      },
+      "2001": {
+        "mae": 1.59726,
+        "p99": 6,
+        "max_delta": 23,
+        "interior": 1.5852,
+        "shifts": [
+          17.5757,
+          17.5134,
+          17.969,
+          17.9639
+        ],
+        "wrong_neighbor": 56.7582,
+        "next_year": 1996,
+        "next_error": 35.7573
+      },
+      "2006": {
+        "mae": 1.78962,
+        "p99": 7,
+        "max_delta": 18,
+        "interior": 1.7847,
+        "shifts": [
+          21.713,
+          21.6512,
+          21.9782,
+          21.7114
+        ],
+        "wrong_neighbor": 54.676,
+        "next_year": 2001,
+        "next_error": 37.1945
+      },
+      "2008": {
+        "mae": 1.84992,
+        "p99": 7,
+        "max_delta": 20,
+        "interior": 1.8443,
+        "shifts": [
+          25.6975,
+          25.6296,
+          25.8806,
+          25.745
+        ],
+        "wrong_neighbor": 68.842,
+        "next_year": 2006,
+        "next_error": 37.3385
+      },
+      "2010": {
+        "mae": 1.95017,
+        "p99": 7,
+        "max_delta": 26,
+        "interior": 1.9476,
+        "shifts": [
+          24.6415,
+          24.5588,
+          22.7427,
+          22.4915
+        ],
+        "wrong_neighbor": 70.5043,
+        "next_year": 2012,
+        "next_error": 24.3367
+      },
+      "2012": {
+        "mae": 2.09501,
+        "p99": 8,
+        "max_delta": 32,
+        "interior": 2.0901,
+        "shifts": [
+          25.8299,
+          25.588,
+          24.5183,
+          24.114
+        ],
+        "wrong_neighbor": 71.8727,
+        "next_year": 2010,
+        "next_error": 24.331
+      },
+      "2014": {
+        "mae": 1.94233,
+        "p99": 8,
+        "max_delta": 26,
+        "interior": 1.9404,
+        "shifts": [
+          23.8256,
+          23.6407,
+          22.6564,
+          22.5425
+        ],
+        "wrong_neighbor": 60.4022,
+        "next_year": 2024,
+        "next_error": 23.041
+      },
+      "2016": {
+        "mae": 2.13572,
+        "p99": 8,
+        "max_delta": 24,
+        "interior": 2.1273,
+        "shifts": [
+          32.2122,
+          31.9395,
+          30.9887,
+          30.8931
+        ],
+        "wrong_neighbor": 74.192,
+        "next_year": 2014,
+        "next_error": 25.5547
+      },
+      "2018": {
+        "mae": 2.09988,
+        "p99": 7,
+        "max_delta": 17,
+        "interior": 2.0935,
+        "shifts": [
+          29.3186,
+          29.1157,
+          26.4458,
+          26.5863
+        ],
+        "wrong_neighbor": 72.8063,
+        "next_year": 2020,
+        "next_error": 27.4513
+      },
+      "2020": {
+        "mae": 1.99291,
+        "p99": 7,
+        "max_delta": 19,
+        "interior": 1.9879,
+        "shifts": [
+          23.3316,
+          23.2104,
+          21.9871,
+          21.941
+        ],
+        "wrong_neighbor": 60.1889,
+        "next_year": 2024,
+        "next_error": 22.9897
+      },
+      "2022": {
+        "mae": 1.90723,
+        "p99": 7,
+        "max_delta": 16,
+        "interior": 1.9018,
+        "shifts": [
+          22.6055,
+          22.4557,
+          21.699,
+          21.6894
+        ],
+        "wrong_neighbor": 59.1006,
+        "next_year": 2024,
+        "next_error": 28.0444
+      },
+      "2024": {
+        "mae": 1.86761,
+        "p99": 7,
+        "max_delta": 15,
+        "interior": 1.8643,
+        "shifts": [
+          23.3451,
+          23.1126,
+          21.9416,
+          21.8486
+        ],
+        "wrong_neighbor": 65.193,
+        "next_year": 2020,
+        "next_error": 22.9709
+      }
+    },
+    "3349056": {
+      "1924": {
+        "mae": 1.21347,
+        "p99": 4,
+        "max_delta": 9,
+        "interior": 1.2112,
+        "shifts": [
+          23.7437,
+          23.6913,
+          23.4796,
+          23.4923
+        ],
+        "wrong_neighbor": 64.5136,
+        "next_year": 2022,
+        "next_error": 57.808
+      },
+      "1951": {
+        "mae": 1.2429,
+        "p99": 4,
+        "max_delta": 11,
+        "interior": 1.2337,
+        "shifts": [
+          18.4416,
+          18.1241,
+          18.4403,
+          18.3628
+        ],
+        "wrong_neighbor": 53.1656,
+        "next_year": 1996,
+        "next_error": 53.5016
+      },
+      "1996": {
+        "mae": 2.04739,
+        "p99": 8,
+        "max_delta": 18,
+        "interior": 2.0405,
+        "shifts": [
+          28.7775,
+          28.9355,
+          29.3992,
+          29.2255
+        ],
+        "wrong_neighbor": 57.5771,
+        "next_year": 2022,
+        "next_error": 50.8673
+      },
+      "2001": {
+        "mae": 1.63693,
+        "p99": 6,
+        "max_delta": 23,
+        "interior": 1.621,
+        "shifts": [
+          27.0177,
+          26.924,
+          26.6743,
+          26.6531
+        ],
+        "wrong_neighbor": 56.7489,
+        "next_year": 2006,
+        "next_error": 44.7077
+      },
+      "2006": {
+        "mae": 1.90414,
+        "p99": 7,
+        "max_delta": 14,
+        "interior": 1.895,
+        "shifts": [
+          31.1311,
+          31.1804,
+          30.7864,
+          30.5918
+        ],
+        "wrong_neighbor": 54.6947,
+        "next_year": 2008,
+        "next_error": 42.1724
+      },
+      "2008": {
+        "mae": 2.15971,
+        "p99": 8,
+        "max_delta": 17,
+        "interior": 2.1489,
+        "shifts": [
+          36.0475,
+          36.1204,
+          36.0358,
+          35.8912
+        ],
+        "wrong_neighbor": 68.8641,
+        "next_year": 2006,
+        "next_error": 42.1375
+      },
+      "2010": {
+        "mae": 2.20692,
+        "p99": 8,
+        "max_delta": 35,
+        "interior": 2.202,
+        "shifts": [
+          32.3283,
+          32.538,
+          31.827,
+          31.6716
+        ],
+        "wrong_neighbor": 70.4985,
+        "next_year": 2012,
+        "next_error": 21.2007
+      },
+      "2012": {
+        "mae": 2.22786,
+        "p99": 8,
+        "max_delta": 22,
+        "interior": 2.2203,
+        "shifts": [
+          31.2077,
+          31.3494,
+          30.2788,
+          30.0718
+        ],
+        "wrong_neighbor": 71.8469,
+        "next_year": 2010,
+        "next_error": 21.1722
+      },
+      "2014": {
+        "mae": 1.93505,
+        "p99": 7,
+        "max_delta": 25,
+        "interior": 1.9329,
+        "shifts": [
+          26.6516,
+          26.6919,
+          25.65,
+          25.5624
+        ],
+        "wrong_neighbor": 60.4292,
+        "next_year": 2024,
+        "next_error": 24.2733
+      },
+      "2016": {
+        "mae": 2.28472,
+        "p99": 8,
+        "max_delta": 20,
+        "interior": 2.2689,
+        "shifts": [
+          37.8189,
+          37.9645,
+          37.2569,
+          37.0982
+        ],
+        "wrong_neighbor": 74.1704,
+        "next_year": 2014,
+        "next_error": 30.8472
+      },
+      "2018": {
+        "mae": 2.1451,
+        "p99": 8,
+        "max_delta": 28,
+        "interior": 2.1287,
+        "shifts": [
+          34.0427,
+          34.1308,
+          34.6326,
+          34.593
+        ],
+        "wrong_neighbor": 72.8056,
+        "next_year": 2020,
+        "next_error": 27.7829
+      },
+      "2020": {
+        "mae": 1.99968,
+        "p99": 8,
+        "max_delta": 24,
+        "interior": 1.9928,
+        "shifts": [
+          27.5092,
+          27.5562,
+          28.0989,
+          28.0841
+        ],
+        "wrong_neighbor": 60.2234,
+        "next_year": 2024,
+        "next_error": 25.6517
+      },
+      "2022": {
+        "mae": 1.87445,
+        "p99": 7,
+        "max_delta": 16,
+        "interior": 1.8612,
+        "shifts": [
+          26.2376,
+          26.4571,
+          26.2452,
+          26.1814
+        ],
+        "wrong_neighbor": 59.1167,
+        "next_year": 2024,
+        "next_error": 28.7273
+      },
+      "2024": {
+        "mae": 1.88849,
+        "p99": 7,
+        "max_delta": 14,
+        "interior": 1.8854,
+        "shifts": [
+          28.2696,
+          28.3982,
+          28.7054,
+          28.6493
+        ],
+        "wrong_neighbor": 65.2097,
+        "next_year": 2014,
+        "next_error": 24.3185
+      }
+    },
+    "1084306": {
+      "1924": {
+        "mae": 1.16565,
+        "p99": 4,
+        "max_delta": 8,
+        "interior": 1.1619,
+        "shifts": [
+          15.3112,
+          15.4039,
+          17.2733,
+          17.221
+        ],
+        "wrong_neighbor": 45.9019,
+        "next_year": 1951,
+        "next_error": 47.6717
+      },
+      "1951": {
+        "mae": 1.16103,
+        "p99": 4,
+        "max_delta": 18,
+        "interior": 1.1409,
+        "shifts": [
+          14.0186,
+          14.1374,
+          13.4029,
+          13.3447
+        ],
+        "wrong_neighbor": 52.2112,
+        "next_year": 1924,
+        "next_error": 47.7027
+      },
+      "1996": {
+        "mae": 2.34517,
+        "p99": 9,
+        "max_delta": 23,
+        "interior": 2.316,
+        "shifts": [
+          37.6635,
+          37.5373,
+          39.4644,
+          39.5981
+        ],
+        "wrong_neighbor": 78.5316,
+        "next_year": 2014,
+        "next_error": 66.7013
+      },
+      "2001": {
+        "mae": 2.11398,
+        "p99": 8,
+        "max_delta": 23,
+        "interior": 2.0974,
+        "shifts": [
+          28.3458,
+          28.2236,
+          29.8466,
+          29.8433
+        ],
+        "wrong_neighbor": 58.6522,
+        "next_year": 2014,
+        "next_error": 35.9757
+      },
+      "2006": {
+        "mae": 2.02597,
+        "p99": 7,
+        "max_delta": 15,
+        "interior": 2.0113,
+        "shifts": [
+          28.151,
+          28.189,
+          30.0777,
+          30.1115
+        ],
+        "wrong_neighbor": 52.5916,
+        "next_year": 2012,
+        "next_error": 43.0299
+      },
+      "2008": {
+        "mae": 1.98596,
+        "p99": 7,
+        "max_delta": 17,
+        "interior": 1.9786,
+        "shifts": [
+          29.7344,
+          29.8148,
+          31.1102,
+          31.2608
+        ],
+        "wrong_neighbor": 65.9745,
+        "next_year": 2020,
+        "next_error": 39.1148
+      },
+      "2010": {
+        "mae": 2.29004,
+        "p99": 9,
+        "max_delta": 35,
+        "interior": 2.2846,
+        "shifts": [
+          28.4239,
+          28.3723,
+          29.4656,
+          29.5495
+        ],
+        "wrong_neighbor": 60.6109,
+        "next_year": 2012,
+        "next_error": 19.3873
+      },
+      "2012": {
+        "mae": 2.0916,
+        "p99": 8,
+        "max_delta": 24,
+        "interior": 2.0819,
+        "shifts": [
+          25.1684,
+          25.11,
+          26.3517,
+          26.4847
+        ],
+        "wrong_neighbor": 50.8746,
+        "next_year": 2010,
+        "next_error": 19.4126
+      },
+      "2014": {
+        "mae": 2.28958,
+        "p99": 9,
+        "max_delta": 29,
+        "interior": 2.2779,
+        "shifts": [
+          30.2991,
+          30.2345,
+          31.5725,
+          31.7107
+        ],
+        "wrong_neighbor": 57.9613,
+        "next_year": 2010,
+        "next_error": 32.1405
+      },
+      "2016": {
+        "mae": 2.10001,
+        "p99": 7,
+        "max_delta": 21,
+        "interior": 2.083,
+        "shifts": [
+          28.2195,
+          28.2794,
+          29.6314,
+          29.6573
+        ],
+        "wrong_neighbor": 51.0355,
+        "next_year": 2012,
+        "next_error": 27.4801
+      },
+      "2018": {
+        "mae": 2.07712,
+        "p99": 8,
+        "max_delta": 21,
+        "interior": 2.0634,
+        "shifts": [
+          32.433,
+          32.4015,
+          34.4196,
+          34.5444
+        ],
+        "wrong_neighbor": 68.6721,
+        "next_year": 2016,
+        "next_error": 32.2286
+      },
+      "2020": {
+        "mae": 1.99892,
+        "p99": 8,
+        "max_delta": 16,
+        "interior": 1.9929,
+        "shifts": [
+          25.8162,
+          25.8766,
+          27.1525,
+          27.1918
+        ],
+        "wrong_neighbor": 54.1783,
+        "next_year": 2024,
+        "next_error": 32.7252
+      },
+      "2022": {
+        "mae": 1.75732,
+        "p99": 7,
+        "max_delta": 16,
+        "interior": 1.7391,
+        "shifts": [
+          22.1676,
+          22.1933,
+          23.3387,
+          23.2358
+        ],
+        "wrong_neighbor": 55.3495,
+        "next_year": 2024,
+        "next_error": 26.0591
+      },
+      "2024": {
+        "mae": 1.80345,
+        "p99": 7,
+        "max_delta": 19,
+        "interior": 1.7891,
+        "shifts": [
+          21.7925,
+          21.8591,
+          23.2969,
+          23.1971
+        ],
+        "wrong_neighbor": 58.5224,
+        "next_year": 2022,
+        "next_error": 25.9526
+      }
+    },
+    "1087833": {
+      "1924": {
+        "mae": 1.06263,
+        "p99": 4,
+        "max_delta": 8,
+        "interior": 1.0576,
+        "shifts": [
+          16.7872,
+          16.8972,
+          18.1702,
+          18.1566
+        ],
+        "wrong_neighbor": 45.9445,
+        "next_year": 1951,
+        "next_error": 52.2629
+      },
+      "1951": {
+        "mae": 1.10443,
+        "p99": 4,
+        "max_delta": 11,
+        "interior": 1.0903,
+        "shifts": [
+          16.0679,
+          16.0226,
+          15.9462,
+          15.9909
+        ],
+        "wrong_neighbor": 52.2133,
+        "next_year": 1924,
+        "next_error": 52.2884
+      },
+      "1996": {
+        "mae": 2.57045,
+        "p99": 9,
+        "max_delta": 22,
+        "interior": 2.5524,
+        "shifts": [
+          49.7679,
+          49.8769,
+          49.2105,
+          49.3061
+        ],
+        "wrong_neighbor": 78.5463,
+        "next_year": 2001,
+        "next_error": 54.4221
+      },
+      "2001": {
+        "mae": 2.0218,
+        "p99": 8,
+        "max_delta": 25,
+        "interior": 2.0051,
+        "shifts": [
+          28.2314,
+          28.1944,
+          27.5293,
+          27.5083
+        ],
+        "wrong_neighbor": 58.5897,
+        "next_year": 2014,
+        "next_error": 46.3787
+      },
+      "2006": {
+        "mae": 1.95071,
+        "p99": 7,
+        "max_delta": 16,
+        "interior": 1.9341,
+        "shifts": [
+          25.9154,
+          26.0778,
+          26.1716,
+          26.1542
+        ],
+        "wrong_neighbor": 52.6137,
+        "next_year": 2012,
+        "next_error": 34.5258
+      },
+      "2008": {
+        "mae": 2.07539,
+        "p99": 7,
+        "max_delta": 27,
+        "interior": 2.0607,
+        "shifts": [
+          37.2261,
+          37.4275,
+          37.8826,
+          37.7131
+        ],
+        "wrong_neighbor": 65.9451,
+        "next_year": 2012,
+        "next_error": 38.9224
+      },
+      "2010": {
+        "mae": 2.27255,
+        "p99": 9,
+        "max_delta": 35,
+        "interior": 2.2543,
+        "shifts": [
+          32.952,
+          33.1775,
+          33.0384,
+          32.8741
+        ],
+        "wrong_neighbor": 60.6047,
+        "next_year": 2012,
+        "next_error": 24.5049
+      },
+      "2012": {
+        "mae": 2.19106,
+        "p99": 8,
+        "max_delta": 23,
+        "interior": 2.1804,
+        "shifts": [
+          28.846,
+          28.9932,
+          28.7105,
+          28.6131
+        ],
+        "wrong_neighbor": 50.8613,
+        "next_year": 2010,
+        "next_error": 24.5582
+      },
+      "2014": {
+        "mae": 2.24974,
+        "p99": 8,
+        "max_delta": 28,
+        "interior": 2.2342,
+        "shifts": [
+          31.5981,
+          31.7369,
+          31.4997,
+          31.2966
+        ],
+        "wrong_neighbor": 57.9236,
+        "next_year": 2010,
+        "next_error": 26.0285
+      },
+      "2016": {
+        "mae": 2.19419,
+        "p99": 8,
+        "max_delta": 25,
+        "interior": 2.1702,
+        "shifts": [
+          32.8548,
+          32.9312,
+          32.7976,
+          32.7149
+        ],
+        "wrong_neighbor": 51.0445,
+        "next_year": 2012,
+        "next_error": 25.6503
+      },
+      "2018": {
+        "mae": 2.18946,
+        "p99": 8,
+        "max_delta": 32,
+        "interior": 2.162,
+        "shifts": [
+          37.6295,
+          37.8344,
+          37.5373,
+          37.2041
+        ],
+        "wrong_neighbor": 68.694,
+        "next_year": 2014,
+        "next_error": 30.0736
+      },
+      "2020": {
+        "mae": 1.96155,
+        "p99": 7,
+        "max_delta": 19,
+        "interior": 1.9444,
+        "shifts": [
+          26.5579,
+          26.71,
+          27.1541,
+          27.0983
+        ],
+        "wrong_neighbor": 54.2071,
+        "next_year": 2016,
+        "next_error": 34.4533
+      },
+      "2022": {
+        "mae": 1.89326,
+        "p99": 7,
+        "max_delta": 17,
+        "interior": 1.8771,
+        "shifts": [
+          25.5473,
+          25.6562,
+          24.8439,
+          24.7517
+        ],
+        "wrong_neighbor": 55.3674,
+        "next_year": 2024,
+        "next_error": 26.5141
+      },
+      "2024": {
+        "mae": 1.95532,
+        "p99": 7,
+        "max_delta": 19,
+        "interior": 1.9429,
+        "shifts": [
+          26.395,
+          26.4693,
+          25.7404,
+          25.6781
+        ],
+        "wrong_neighbor": 58.5522,
+        "next_year": 2022,
+        "next_error": 26.4173
+      }
+    },
+    "4542385": {
+      "1924": {
+        "mae": 1.03076,
+        "p99": 4,
+        "max_delta": 8,
+        "interior": 1.0242,
+        "shifts": [
+          20.0252,
+          20.1676,
+          18.0564,
+          17.8873
+        ],
+        "wrong_neighbor": 39.4477,
+        "next_year": 2010,
+        "next_error": 50.5938
+      },
+      "1951": {
+        "mae": 1.18951,
+        "p99": 4,
+        "max_delta": 13,
+        "interior": 1.1771,
+        "shifts": [
+          22.7549,
+          22.9758,
+          19.9284,
+          19.9688
+        ],
+        "wrong_neighbor": 38.1561,
+        "next_year": 2008,
+        "next_error": 49.7517
+      },
+      "1996": {
+        "mae": 2.27824,
+        "p99": 8,
+        "max_delta": 18,
+        "interior": 2.2634,
+        "shifts": [
+          36.7388,
+          36.7594,
+          36.465,
+          36.6671
+        ],
+        "wrong_neighbor": 51.4867,
+        "next_year": 2010,
+        "next_error": 50.8457
+      },
+      "2001": {
+        "mae": 1.69714,
+        "p99": 7,
+        "max_delta": 23,
+        "interior": 1.6825,
+        "shifts": [
+          30.4618,
+          30.4388,
+          29.0693,
+          29.1316
+        ],
+        "wrong_neighbor": 53.1225,
+        "next_year": 2008,
+        "next_error": 40.4116
+      },
+      "2006": {
+        "mae": 1.81401,
+        "p99": 7,
+        "max_delta": 15,
+        "interior": 1.8085,
+        "shifts": [
+          33.4786,
+          33.5748,
+          32.8596,
+          32.8565
+        ],
+        "wrong_neighbor": 56.6129,
+        "next_year": 2008,
+        "next_error": 32.5456
+      },
+      "2008": {
+        "mae": 1.92808,
+        "p99": 7,
+        "max_delta": 17,
+        "interior": 1.9178,
+        "shifts": [
+          27.193,
+          27.2431,
+          26.3572,
+          26.3908
+        ],
+        "wrong_neighbor": 43.0617,
+        "next_year": 2010,
+        "next_error": 31.1341
+      },
+      "2010": {
+        "mae": 2.09133,
+        "p99": 8,
+        "max_delta": 21,
+        "interior": 2.0854,
+        "shifts": [
+          26.516,
+          26.502,
+          26.3012,
+          26.3922
+        ],
+        "wrong_neighbor": 42.258,
+        "next_year": 2008,
+        "next_error": 31.1085
+      },
+      "2012": {
+        "mae": 2.25183,
+        "p99": 8,
+        "max_delta": 24,
+        "interior": 2.2462,
+        "shifts": [
+          33.3925,
+          33.3364,
+          31.3014,
+          31.4227
+        ],
+        "wrong_neighbor": 50.7922,
+        "next_year": 2014,
+        "next_error": 27.8478
+      },
+      "2014": {
+        "mae": 2.20067,
+        "p99": 8,
+        "max_delta": 23,
+        "interior": 2.1971,
+        "shifts": [
+          35.9244,
+          35.9331,
+          34.3364,
+          34.5031
+        ],
+        "wrong_neighbor": 54.5511,
+        "next_year": 2012,
+        "next_error": 27.8684
+      },
+      "2016": {
+        "mae": 2.44791,
+        "p99": 9,
+        "max_delta": 21,
+        "interior": 2.4407,
+        "shifts": [
+          44.2333,
+          44.3073,
+          43.4592,
+          43.5347
+        ],
+        "wrong_neighbor": 64.7381,
+        "next_year": 2020,
+        "next_error": 28.7067
+      },
+      "2018": {
+        "mae": 2.14757,
+        "p99": 8,
+        "max_delta": 27,
+        "interior": 2.1426,
+        "shifts": [
+          36.416,
+          36.3706,
+          36.5082,
+          36.4125
+        ],
+        "wrong_neighbor": 52.97,
+        "next_year": 2022,
+        "next_error": 25.2228
+      },
+      "2020": {
+        "mae": 2.12999,
+        "p99": 8,
+        "max_delta": 22,
+        "interior": 2.1252,
+        "shifts": [
+          31.9046,
+          31.9115,
+          31.6022,
+          31.6356
+        ],
+        "wrong_neighbor": 47.8352,
+        "next_year": 2016,
+        "next_error": 28.6906
+      },
+      "2022": {
+        "mae": 1.98546,
+        "p99": 7,
+        "max_delta": 15,
+        "interior": 1.9809,
+        "shifts": [
+          31.1876,
+          31.1412,
+          30.4669,
+          30.4664
+        ],
+        "wrong_neighbor": 47.7103,
+        "next_year": 2018,
+        "next_error": 25.2732
+      },
+      "2024": {
+        "mae": 1.96831,
+        "p99": 7,
+        "max_delta": 17,
+        "interior": 1.9654,
+        "shifts": [
+          34.3253,
+          34.3717,
+          33.2734,
+          33.3235
+        ],
+        "wrong_neighbor": 54.0817,
+        "next_year": 2020,
+        "next_error": 30.9712
+      }
+    },
+    "4538214": {
+      "1924": {
+        "mae": 1.02521,
+        "p99": 4,
+        "max_delta": 7,
+        "interior": 1.0163,
+        "shifts": [
+          20.0874,
+          20.1038,
+          17.198,
+          17.3335
+        ],
+        "wrong_neighbor": 39.4694,
+        "next_year": 2010,
+        "next_error": 51.3953
+      },
+      "1951": {
+        "mae": 1.1909,
+        "p99": 4,
+        "max_delta": 11,
+        "interior": 1.1773,
+        "shifts": [
+          21.9703,
+          22.1411,
+          19.4831,
+          19.4767
+        ],
+        "wrong_neighbor": 38.1373,
+        "next_year": 2008,
+        "next_error": 52.4543
+      },
+      "1996": {
+        "mae": 2.21211,
+        "p99": 8,
+        "max_delta": 22,
+        "interior": 2.1971,
+        "shifts": [
+          35.8587,
+          35.9537,
+          35.7234,
+          35.5796
+        ],
+        "wrong_neighbor": 51.4895,
+        "next_year": 2010,
+        "next_error": 52.3667
+      },
+      "2001": {
+        "mae": 1.63331,
+        "p99": 6,
+        "max_delta": 19,
+        "interior": 1.6196,
+        "shifts": [
+          28.8006,
+          28.7859,
+          27.6524,
+          27.6986
+        ],
+        "wrong_neighbor": 53.1421,
+        "next_year": 2008,
+        "next_error": 41.8393
+      },
+      "2006": {
+        "mae": 1.82759,
+        "p99": 7,
+        "max_delta": 12,
+        "interior": 1.8249,
+        "shifts": [
+          33.8778,
+          33.8604,
+          33.2245,
+          33.327
+        ],
+        "wrong_neighbor": 56.5985,
+        "next_year": 2008,
+        "next_error": 36.1135
+      },
+      "2008": {
+        "mae": 1.97518,
+        "p99": 7,
+        "max_delta": 18,
+        "interior": 1.9647,
+        "shifts": [
+          27.9631,
+          27.8555,
+          26.8359,
+          26.9834
+        ],
+        "wrong_neighbor": 43.0484,
+        "next_year": 2010,
+        "next_error": 32.8655
+      },
+      "2010": {
+        "mae": 2.12959,
+        "p99": 8,
+        "max_delta": 22,
+        "interior": 2.1209,
+        "shifts": [
+          27.0406,
+          27.0108,
+          26.5274,
+          26.6934
+        ],
+        "wrong_neighbor": 42.2606,
+        "next_year": 2008,
+        "next_error": 32.8884
+      },
+      "2012": {
+        "mae": 2.25466,
+        "p99": 8,
+        "max_delta": 26,
+        "interior": 2.2493,
+        "shifts": [
+          33.3163,
+          33.3278,
+          31.4224,
+          31.5041
+        ],
+        "wrong_neighbor": 50.7873,
+        "next_year": 2014,
+        "next_error": 27.2115
+      },
+      "2014": {
+        "mae": 2.21645,
+        "p99": 8,
+        "max_delta": 23,
+        "interior": 2.2108,
+        "shifts": [
+          35.6789,
+          35.6838,
+          34.004,
+          34.0991
+        ],
+        "wrong_neighbor": 54.5663,
+        "next_year": 2012,
+        "next_error": 27.2101
+      },
+      "2016": {
+        "mae": 2.45924,
+        "p99": 9,
+        "max_delta": 23,
+        "interior": 2.4437,
+        "shifts": [
+          44.619,
+          44.5625,
+          43.7545,
+          43.8379
+        ],
+        "wrong_neighbor": 64.7413,
+        "next_year": 2020,
+        "next_error": 30.2776
+      },
+      "2018": {
+        "mae": 2.11067,
+        "p99": 7,
+        "max_delta": 17,
+        "interior": 2.1058,
+        "shifts": [
+          36.5612,
+          36.5485,
+          36.4603,
+          36.5524
+        ],
+        "wrong_neighbor": 52.9769,
+        "next_year": 2022,
+        "next_error": 24.3339
+      },
+      "2020": {
+        "mae": 2.14511,
+        "p99": 8,
+        "max_delta": 21,
+        "interior": 2.1378,
+        "shifts": [
+          32.7406,
+          32.6949,
+          32.132,
+          32.2468
+        ],
+        "wrong_neighbor": 47.8528,
+        "next_year": 2016,
+        "next_error": 30.2996
+      },
+      "2022": {
+        "mae": 1.99653,
+        "p99": 7,
+        "max_delta": 15,
+        "interior": 1.9896,
+        "shifts": [
+          32.3667,
+          32.2333,
+          31.1887,
+          31.2291
+        ],
+        "wrong_neighbor": 47.7243,
+        "next_year": 2018,
+        "next_error": 24.3674
+      },
+      "2024": {
+        "mae": 1.96685,
+        "p99": 7,
+        "max_delta": 16,
+        "interior": 1.9593,
+        "shifts": [
+          35.3008,
+          35.2818,
+          34.0439,
+          34.0882
+        ],
+        "wrong_neighbor": 54.0983,
+        "next_year": 2020,
+        "next_error": 31.7211
+      }
+    }
+  }
+}

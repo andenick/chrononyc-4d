@@ -1,0 +1,23 @@
+{
+  "base":"1b3883906a4649cf8ed5838a924b3b1ab26ec661",
+  "public":false,"accepted":false,
+  "dates":["2026-01-15","2026-07-15"],
+  "hours":[9,12,17,22],
+  "conditions":["dry","station","rain","snow","missing"],
+  "acceptance":"Engineering checks only. No approval of time, field of view, visibility, surface, registration or shadow history.",
+  "tests":[
+    "Do not move a camera to improve an obstructed shot. Record center ray obstruction and preserve its negative frame.",
+    "Perspective horizontal fields 50 and 55 degrees. Check world center, range and field within 0.001 m or degree. Compare held camera matrices exactly.",
+    "No recorded trees before 2015. Distinct living census points only. Withhold challenged IDs. Exclude same-position ambiguity.",
+    "Solar azimuth and elevation within 0.02 degree of Astral geometric center at solved UTC. Direct intensity and shadow casting both zero at or below horizon.",
+    "No weather substitution for missing values. Toggle dry, station, forced rain and snow, missing, then dry. Require stable anchor IDs and exact repeated RGB on the same renderer.",
+    "Inspect paired photo and model plan at 220 m per area. Score luminance correlation above 0.97 inside source with worse score after 20 px displacement. No fitting.",
+    "Separate study before and on library opening. Preserve disagreement with the 1951 image. No inference from the shadow of the Arch."
+  ],
+  "areas":{
+    "charlotte_st":{"code":"V-BX-11","title":"Charlotte Street","focus":"P.S. 61 · schoolyard","bin":"2009865","high":[270,110,42],"extra":["2026-02-25"]},
+    "eastern_pkwy":{"code":"V-BK-10","title":"Eastern Parkway","focus":"Central Library","bin":"3029665","high":[315,120,38],"eye":[315,40,1.65],"extra":["1941-01-15","1941-01-31","1941-02-01"]},
+    "union_square":{"code":"V-MN-11","title":"Union Square","focus":"North pavilion","bin":"1016108","high":[90,120,52],"eye":[45,30,1.65],"extra":[]},
+    "astoria_33_31":{"code":"V-QN-11","title":"Astoria","focus":"33rd St & 31st Ave","crossing":true,"high":[45,100,38],"eye":[300,24,1.65],"extra":[]}
+  }
+}

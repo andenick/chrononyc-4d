@@ -1,0 +1,521 @@
+{
+  "public": false,
+  "accepted": false,
+  "station": {
+    "1941-01-15": {
+      "TMAX": {
+        "value": -3.3,
+        "trace": false,
+        "source": "0",
+        "quality": "",
+        "time": ""
+      },
+      "TMIN": {
+        "value": -7.8,
+        "trace": false,
+        "source": "0",
+        "quality": "",
+        "time": ""
+      },
+      "PRCP": {
+        "value": 0.3,
+        "trace": false,
+        "source": "0",
+        "quality": "",
+        "time": ""
+      },
+      "SNOW": {
+        "value": 3.0,
+        "trace": false,
+        "source": "0",
+        "quality": "",
+        "time": ""
+      },
+      "SNWD": {
+        "value": null,
+        "trace": true,
+        "source": "0",
+        "quality": "",
+        "time": ""
+      }
+    },
+    "1941-01-31": {
+      "TMAX": {
+        "value": 1.7,
+        "trace": false,
+        "source": "0",
+        "quality": "",
+        "time": ""
+      },
+      "TMIN": {
+        "value": -6.1,
+        "trace": false,
+        "source": "0",
+        "quality": "",
+        "time": ""
+      },
+      "PRCP": {
+        "value": 0.0,
+        "trace": false,
+        "source": "0",
+        "quality": "",
+        "time": ""
+      },
+      "SNOW": {
+        "value": 0.0,
+        "trace": false,
+        "source": "0",
+        "quality": "",
+        "time": ""
+      },
+      "SNWD": {
+        "value": 76.0,
+        "trace": false,
+        "source": "0",
+        "quality": "",
+        "time": ""
+      }
+    },
+    "1941-02-01": {
+      "TMAX": {
+        "value": 2.2,
+        "trace": false,
+        "source": "0",
+        "quality": "",
+        "time": ""
+      },
+      "TMIN": {
+        "value": -6.1,
+        "trace": false,
+        "source": "0",
+        "quality": "",
+        "time": ""
+      },
+      "PRCP": {
+        "value": 0.0,
+        "trace": false,
+        "source": "0",
+        "quality": "",
+        "time": ""
+      },
+      "SNOW": {
+        "value": 0.0,
+        "trace": false,
+        "source": "0",
+        "quality": "",
+        "time": ""
+      },
+      "SNWD": {
+        "value": 51.0,
+        "trace": false,
+        "source": "0",
+        "quality": "",
+        "time": ""
+      }
+    },
+    "2026-01-15": {
+      "TMAX": {
+        "value": 8.3,
+        "trace": false,
+        "source": "1",
+        "quality": "",
+        "time": "2400"
+      },
+      "TMIN": {
+        "value": -4.4,
+        "trace": false,
+        "source": "1",
+        "quality": "",
+        "time": "2400"
+      },
+      "PRCP": {
+        "value": 0.0,
+        "trace": false,
+        "source": "1",
+        "quality": "",
+        "time": "2400"
+      },
+      "SNOW": {
+        "value": 0.0,
+        "trace": false,
+        "source": "1",
+        "quality": "",
+        "time": ""
+      },
+      "SNWD": {
+        "value": 0.0,
+        "trace": false,
+        "source": "1",
+        "quality": "",
+        "time": "2400"
+      }
+    },
+    "2026-02-25": {
+      "TMAX": {
+        "value": 6.7,
+        "trace": false,
+        "source": "1",
+        "quality": "",
+        "time": "2400"
+      },
+      "TMIN": {
+        "value": -3.3,
+        "trace": false,
+        "source": "1",
+        "quality": "",
+        "time": "2400"
+      },
+      "PRCP": {
+        "value": 2.3,
+        "trace": false,
+        "source": "1",
+        "quality": "",
+        "time": "2400"
+      },
+      "SNOW": {
+        "value": 36.0,
+        "trace": false,
+        "source": "1",
+        "quality": "",
+        "time": ""
+      },
+      "SNWD": {
+        "value": 279.0,
+        "trace": false,
+        "source": "1",
+        "quality": "",
+        "time": "2400"
+      }
+    },
+    "2026-07-15": {
+      "TMAX": {
+        "value": 35.0,
+        "trace": false,
+        "source": "1",
+        "quality": "",
+        "time": "2400"
+      },
+      "TMIN": {
+        "value": 23.9,
+        "trace": false,
+        "source": "1",
+        "quality": "",
+        "time": "2400"
+      },
+      "PRCP": {
+        "value": 6.9,
+        "trace": false,
+        "source": "1",
+        "quality": "",
+        "time": "2400"
+      },
+      "SNOW": {
+        "value": 0.0,
+        "trace": false,
+        "source": "1",
+        "quality": "",
+        "time": ""
+      },
+      "SNWD": {
+        "value": 0.0,
+        "trace": false,
+        "source": "1",
+        "quality": "",
+        "time": "2400"
+      }
+    }
+  },
+  "source": "410206b5c0e612dfd43665aee8211e0cac62b139d9d5badbd050e9d078444be1",
+  "areas": {
+    "charlotte_st": {
+      "anchor": [
+        60.24604040456018,
+        74.11885281376695
+      ],
+      "wgs84": [
+        -73.8927855139308,
+        40.8363674194182
+      ],
+      "north": 1.778456251549931e-11,
+      "poses": {
+        "plan": {
+          "span": 219.99993008477023,
+          "center": [
+            60.24604040456018,
+            74.11885281376695
+          ]
+        },
+        "high": {
+          "eye": [
+            -49.75392463745433,
+            74.11803415309703,
+            42
+          ],
+          "aim": [
+            60.24604040456018,
+            74.11885281376695,
+            0
+          ],
+          "hfov": 50
+        },
+        "detail": {
+          "eye": [
+            32.81161042856752,
+            -28.27047981932992,
+            65
+          ],
+          "aim": [
+            60.24604040456018,
+            74.11885281376695,
+            1.65
+          ],
+          "hfov": 50
+        }
+      },
+      "scene": "6bcd86bd680189301a63707ae92e42eeebbeb431a51323d48415620506b29722",
+      "trees": 726,
+      "excluded": {
+        "not_living": 51,
+        "later": 8
+      },
+      "sources": {
+        "tilesets/pilot_zone_a_charlotte_st/meshes/bldg_bx_b2939_2009865.glb": "a3bdf62794090b803c987fd92f53182da4df28fa0702e36d05ef56c687060863",
+        "tilesets/pilot_zone_a_charlotte_st/meshes/bldg_bx_charlotte_1565_tenement_1924.glb": "8b0f25455e2e3ca6cb1b8d684a691cad697d57f5c4c1dd52ea01c95d61494633",
+        "tilesets/pilot_zone_a_charlotte_st/meshes/bldg_bx_charlotte_1565_ruin_1977.glb": "03b41eabb156fc5f70456302c4332f9b8922f03d6b52c28ac9cfaef3ae2e3626",
+        "tilesets/pilot_zone_a_charlotte_st/meshes/bldg_bx_charlotte_1565_ranch_1985.glb": "2428c7cb40b352708d4cb8af41f9139290131bd56e62a83a95023fbfca911b74",
+        "review/charlotte_st/1924.webp": "ef0ddfc2a01ac6f10e5b6039de0d4e408f1e5b0808ef9af6eb1a191c05b2e4cd",
+        "review/charlotte_st/1951.webp": "88c03c76e969c544455fa318e118f6c5ffbed8ed2d092dd4bbd77673f1377e35",
+        "review/charlotte_st/1996.webp": "fb73a5ce790d046e3f5d213ae96f9e72e3c5251f2883b7056f6b015c5b328bee",
+        "review/charlotte_st/2024.webp": "8fed77324e98cc7ce82d23b9995be3bbf4f680eade73317e57ec5fcdda4d4c54"
+      }
+    },
+    "eastern_pkwy": {
+      "anchor": [
+        32.88911715184922,
+        -139.15279715428306
+      ],
+      "wgs84": [
+        -73.96811083443933,
+        40.67224687991936
+      ],
+      "north": 7.742424658697778e-10,
+      "poses": {
+        "plan": {
+          "span": 219.99960138339924,
+          "center": [
+            32.88911715184922,
+            -139.15279715428306
+          ]
+        },
+        "high": {
+          "eye": [
+            -51.96451150048068,
+            -54.30228238602581,
+            38
+          ],
+          "aim": [
+            32.88911715184922,
+            -139.15279715428306,
+            0
+          ],
+          "hfov": 50
+        },
+        "eye": {
+          "eye": [
+            4.604789524698447,
+            -110.86929139478087,
+            1.65
+          ],
+          "aim": [
+            32.88911715184922,
+            -139.15279715428306,
+            1.65
+          ],
+          "hfov": 55
+        },
+        "detail": {
+          "eye": [
+            -46.307542651661606,
+            -59.958983136254176,
+            22
+          ],
+          "aim": [
+            32.88911715184922,
+            -139.15279715428306,
+            11
+          ],
+          "hfov": 50
+        }
+      },
+      "scene": "92fab312749ae63f4ae81ad5a6df3a793c668a846535f9e7ad301408832e9e96",
+      "trees": 1083,
+      "excluded": {
+        "not_living": 40,
+        "later": 1,
+        "shared": 3
+      },
+      "sources": {
+        "tilesets/pilot_zone_b_eastern_pkwy/meshes/bldg_bk_mt_prospect_reservoir_1856.glb": "38554b17bf74143ec3f4717dc387b053377342442eebaab426b33a9139766fe3",
+        "tilesets/pilot_zone_b_eastern_pkwy/meshes/bldg_bk_gap_arch_1892.glb": "d46e2353ea1a245a5c635a2de56b5831c48a50366cd14891ad7b52b97ce1b457",
+        "review/studies/bldg_bk_gap_arch_1892-1892.glb": "b57ff7241e6c48a2d40e576eef0a7d9a6f3872f949416f1cd7011865b4d29b48",
+        "review/studies/bldg_bk_gap_arch_1892-1898.glb": "5fd060893a9a4661cd1d5bfc339b2a0ddb79579725f6c3f8655db2acb7e0f379",
+        "review/studies/bldg_bk_gap_arch_1892-1900.glb": "068081ab75d40b5d089ded02f87edbd27f0bdb5907f093a335815e1054362ed2",
+        "review/studies/bldg_bk_gap_arch_1892-1901.glb": "17404a79808db996e54a372bcf6c8243ce8fd8b0334c28dcc207c154d37e8519",
+        "tilesets/pilot_zone_b_eastern_pkwy/meshes/bldg_bk_gap_bailey_fountain_1932.glb": "a6ac57d66d04345d7118743be96c70ad4135312cacb49e036e40d665c0a89f01",
+        "tilesets/pilot_zone_b_eastern_pkwy/meshes/bldg_bk_gap_mckim_columns_1901.glb": "b333dee23fd1a91f9137ed6bdeac5c0b04d74a771e86a86a58ae1d20ded93030",
+        "tilesets/pilot_zone_b_eastern_pkwy/meshes/bldg_bk_central_library_1941.glb": "6d9b63f11d9d8cdbfaaa84e83ed1107d43338ed4b79a96cde7fdafdf4838a919",
+        "review/studies/bldg_bk_central_library_1941-1941.glb": "20aaf5d918717d7ad67a35f8c4b0d9c45d031ef7887899c07d2e2f97caafa3e2",
+        "review/eastern_pkwy/1924.webp": "d334126dd2274cba916668c2b0b62da636a26b90c77ce1152f7e5bf0f43ed2d8",
+        "review/eastern_pkwy/1951.webp": "914bf22bc1398159ff72a2fca19bc931a53f28723529c8e02e5b4a0ba942ded5",
+        "review/eastern_pkwy/1996.webp": "5252bb282ce8247ce34f483d099fb2ee58d977a9ed8d9bb7ee2b4bb65f07da77",
+        "review/eastern_pkwy/2024.webp": "1adecfaa8f0287745e02c5434a3386ed9368b4a66b39a87956c2bfd225394c52"
+      }
+    },
+    "union_square": {
+      "anchor": [
+        40.76190417775873,
+        68.50648031583837
+      ],
+      "wgs84": [
+        -73.98991958799344,
+        40.736447153724995
+      ],
+      "north": -0.01150518544299733,
+      "poses": {
+        "plan": {
+          "span": 219.93169666480102,
+          "center": [
+            40.76190417775873,
+            68.50648031583837
+          ]
+        },
+        "high": {
+          "eye": [
+            160.71672331995796,
+            69.88664364814764,
+            52
+          ],
+          "aim": [
+            40.76190417775873,
+            68.50648031583837,
+            0
+          ],
+          "hfov": 50
+        },
+        "eye": {
+          "eye": [
+            61.72313734469935,
+            89.95567575283349,
+            1.65
+          ],
+          "aim": [
+            40.76190417775873,
+            68.50648031583837,
+            1.65
+          ],
+          "hfov": 55
+        },
+        "detail": {
+          "eye": [
+            58.07721753732767,
+            32.462248703464866,
+            21
+          ],
+          "aim": [
+            40.76190417775873,
+            68.50648031583837,
+            1.65
+          ],
+          "hfov": 50
+        }
+      },
+      "scene": "829eb4d8ce83d7243d14b5e7601a2d42a097fbed9279a2c9c01741dbd57a42ec",
+      "trees": 471,
+      "excluded": {
+        "not_living": 18,
+        "later": 20,
+        "edge": 18
+      },
+      "sources": {
+        "review/union_square/1924.webp": "c014b1a7427c404f5289127979564408788b22dedd63ccfcc46afdf83dbcf2e4",
+        "review/union_square/1951.webp": "2900d4d4ca11bb49f18d642c26f9931d4a1ac7bc3c98a322f0cb75d357c6b6fc",
+        "review/union_square/1996.webp": "ab313281312acf4e408f98fa438dc414fbea55ff2ff305d0c4a6f6500ffb037b",
+        "review/union_square/2024.webp": "9e9f4ebffbd1a53e0748847c56f52512a37852883ebcb517fe3c2e7957269872"
+      },
+      "roof_triangles": 56
+    },
+    "astoria_33_31": {
+      "anchor": [
+        0,
+        0
+      ],
+      "wgs84": [
+        -73.921881438,
+        40.763582639
+      ],
+      "north": -0.012287018258413539,
+      "poses": {
+        "plan": {
+          "span": 219.9344212453959,
+          "center": [
+            0,
+            0
+          ]
+        },
+        "high": {
+          "eye": [
+            69.8157215899555,
+            71.55281801149249,
+            38
+          ],
+          "aim": [
+            0,
+            0,
+            0
+          ],
+          "hfov": 50
+        },
+        "eye": {
+          "eye": [
+            -20.924241866800003,
+            11.740218576975167,
+            1.65
+          ],
+          "aim": [
+            0,
+            0,
+            1.65
+          ],
+          "hfov": 55
+        },
+        "detail": {
+          "eye": [
+            -28.183522835490294,
+            58.550579234957695,
+            43
+          ],
+          "aim": [
+            0,
+            0,
+            1.65
+          ],
+          "hfov": 50
+        }
+      },
+      "scene": "7587ef6008ebdcb66369c0c8cda5fda7ee13330166dfc06e88f486a1a88066d6",
+      "trees": 428,
+      "excluded": {
+        "not_living": 28,
+        "edge": 11,
+        "later": 13
+      },
+      "sources": {
+        "review/astoria_33_31/1924.webp": "45da724de30c8f1457e29b187f83df797f8544b9351d74453b9f9b560bf64fba",
+        "review/astoria_33_31/1951.webp": "2cea759403134eaad4822e8b1e5d8627fc803a1aa2ef509b93a5598e2600131d",
+        "review/astoria_33_31/1996.webp": "0ad2dd1da330f4cc6a661bcf03e86dbfe33dd72cd3afe9117dff84e649248207",
+        "review/astoria_33_31/2024.webp": "33b46025f4117248f3335bbcdc2f817c98d7ba80177371e68e0de37712bfd2b7"
+      }
+    }
+  },
+  "payload": "5f374736160ecd890ad2462236d0f0501f58cf7d387e3f4b08cb04a4bee0a55a"
+}

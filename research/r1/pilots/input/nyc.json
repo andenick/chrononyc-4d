@@ -1,0 +1,321 @@
+{
+  "5zhs-2jue": {
+    "export_allowed_public_tiles": false,
+    "response_sha256": "97d6b14d1f8d3a22925860f3fa3e1b878d75226be315da9234fd241d49839cd6",
+    "retrieved_at": "2026-12-27T00:34:42.470862+00:00",
+    "rows": [
+      {
+        "base_bbl": "2029660032",
+        "bin": "2010282",
+        "construction_year": "1985",
+        "geom_source": "Photogrammetric",
+        "height_roof": "17.9",
+        "last_edited_date": "2017-08-22T19:34:41.000Z",
+        "mappluto_bbl": "2029660032",
+        "the_geom": {
+          "coordinates": [
+            [
+              [
+                [
+                  -73.892831779192,
+                  40.83479396472
+                ],
+                [
+                  -73.892920278812,
+                  40.834772249539
+                ],
+                [
+                  -73.892941825283,
+                  40.83482290707
+                ],
+                [
+                  -73.892970133869,
+                  40.834889461004
+                ],
+                [
+                  -73.89297521754,
+                  40.834901411686
+                ],
+                [
+                  -73.892944933225,
+                  40.834908842379
+                ],
+                [
+                  -73.892886717767,
+                  40.834923126908
+                ],
+                [
+                  -73.892866469383,
+                  40.83487552145
+                ],
+                [
+                  -73.892831779192,
+                  40.83479396472
+                ]
+              ]
+            ]
+          ],
+          "type": "MultiPolygon"
+        }
+      }
+    ],
+    "url": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=bin%2Cthe_geom%2Cconstruction_year%2Cheight_roof%2Cgeom_source%2Cbase_bbl%2Cmappluto_bbl%2Clast_edited_date&%24where=bin%3D%272010282%27&%24limit=100"
+  },
+  "64uk-42ks": {
+    "export_allowed_public_tiles": false,
+    "response_sha256": "67f3efa39fa7a748983d4de823b0da72d97af5c7cb25dba2f9f9ddb5ce6471a4",
+    "retrieved_at": "2026-12-27T00:34:43.046289+00:00",
+    "rows": [
+      {
+        "address": "1565 CHARLOTTE STREET",
+        "bbl": "2029660032.00000000",
+        "block": "2966",
+        "latitude": "40.8348177",
+        "longitude": "-73.8929604",
+        "lot": "32",
+        "numfloors": "1.0000000",
+        "yearalter1": "0",
+        "yearalter2": "0",
+        "yearbuilt": "1985"
+      }
+    ],
+    "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=address%2Cbbl%2Cblock%2Clot%2Cnumfloors%2Cyearbuilt%2Cyearalter1%2Cyearalter2%2Clongitude%2Clatitude&%24where=bbl+in+%282029660032%2C2029770020%29&%24limit=100"
+  },
+  "6rrm-vxj9": {
+    "export_allowed_public_tiles": false,
+    "response_sha256": "203332e351307a91b06d84464c011343e5a17545041bc1da616bd8145204b973",
+    "retrieved_at": "2026-12-27T00:34:44.637754+00:00",
+    "rows": [
+      {
+        "architect": "Edgerton Swarthout; H. Craig Severance (advisor)",
+        "dedicated": "1932-01-01 00:00:00",
+        "location": "North side of Grand Army Plaza",
+        "name": "Bailey Fountain",
+        "number": "70",
+        "parkname": "Grand Army Plaza",
+        "shape": {
+          "coordinates": [
+            -73.97008649875772,
+            40.67387349831321
+          ],
+          "type": "Point"
+        }
+      },
+      {
+        "architect": "Stanford White",
+        "dedicated": "1901-01-01 00:00:00",
+        "location": "Soldiers and Sailors Memorial Arch, south fa\u00e7ade, east pier",
+        "name": "The Navy: American Sailors At Sea Urged On By the Genius of Patriotism",
+        "number": "1090",
+        "parkname": "Grand Army Plaza",
+        "shape": {
+          "coordinates": [
+            -73.9697723620284,
+            40.67295969684177
+          ],
+          "type": "Point"
+        }
+      },
+      {
+        "architect": "John Hemingway Duncan",
+        "dedicated": "1892-10-21 00:00:00",
+        "name": "Soldiers and Sailors Memorial Arch",
+        "number": "1463",
+        "parkname": "Grand Army Plaza",
+        "shape": {
+          "coordinates": [
+            -73.969868670526,
+            40.672966274253355
+          ],
+          "type": "Point"
+        }
+      },
+      {
+        "architect": "Stanford White",
+        "dedicated": "1898-01-01 00:00:00",
+        "location": "Atop Soldiers and Sailors Memorial Arch",
+        "name": "Quadriga: the Triumphal Progress of Columbia",
+        "number": "1632",
+        "parkname": "Grand Army Plaza",
+        "shape": {
+          "coordinates": [
+            -73.96987757909551,
+            40.67300512931268
+          ],
+          "type": "Point"
+        }
+      },
+      {
+        "dedicated": "1896-06-26 00:00:00",
+        "location": "West of the Arch on sidewalk near Union Street",
+        "name": "General Gouverneur Kemble Warren",
+        "number": "1648",
+        "parkname": "Grand Army Plaza",
+        "shape": {
+          "coordinates": [
+            -73.97065426404018,
+            40.67301352923283
+          ],
+          "type": "Point"
+        }
+      },
+      {
+        "dedicated": "1901-01-01 00:00:00",
+        "location": "Soldiers and Sailors Memorial Arch, west pier, inside archway",
+        "name": "Abraham Lincoln",
+        "number": "912",
+        "parkname": "Grand Army Plaza",
+        "shape": {
+          "coordinates": [
+            -73.96995125316133,
+            40.672986452082704
+          ],
+          "type": "Point"
+        }
+      },
+      {
+        "dedicated": "1996-06-25 00:00:00",
+        "location": "Plaza Street and St. Johns Place",
+        "name": "Henry W. Maxwell Memorial",
+        "number": "990",
+        "parkname": "Grand Army Plaza",
+        "shape": {
+          "coordinates": [
+            -73.9689021245749,
+            40.673925197129165
+          ],
+          "type": "Point"
+        }
+      },
+      {
+        "architect": "Stanford White",
+        "dedicated": "1901-01-01 00:00:00",
+        "location": "Grand Army Plaza entrance between Prospect Park West and Flatbush Avenue",
+        "name": "Four Eagles",
+        "number": "289",
+        "parkname": "Prospect Park",
+        "shape": {
+          "coordinates": [
+            -73.96989955013588,
+            40.67226237842104
+          ],
+          "type": "Point"
+        }
+      },
+      {
+        "architect": "Stanford White",
+        "dedicated": "1891-06-06 00:00:00",
+        "location": "Entrance between East Drive and Flatbush Avenue",
+        "name": "James S.T. Stranahan",
+        "number": "1509",
+        "parkname": "Prospect Park",
+        "shape": {
+          "coordinates": [
+            -73.96954166635103,
+            40.6721448345298
+          ],
+          "type": "Point"
+        }
+      },
+      {
+        "architect": "Stanford White",
+        "dedicated": "1900-01-01 00:00:00",
+        "location": "Soldiers and Sailors Memorial Arch, south fa\u00e7ade, west pier",
+        "name": "The Army: Genius of Patriotism Urging American Soldiers On To Victory",
+        "number": "52",
+        "parkname": "Grand Army Plaza",
+        "shape": {
+          "coordinates": [
+            -73.96998996238189,
+            40.6729352129678
+          ],
+          "type": "Point"
+        }
+      },
+      {
+        "architect": "Stanford White",
+        "dedicated": "1905-05-30 00:00:00",
+        "location": "East Plaza Street, east of Soldiers and Sailors Memorial Arch",
+        "name": "General Henry Warner Slocum",
+        "number": "1454",
+        "parkname": "Prospect Park",
+        "shape": {
+          "coordinates": [
+            -73.96912721729754,
+            40.673433777327226
+          ],
+          "type": "Point"
+        }
+      },
+      {
+        "dedicated": "1965-05-31 00:00:00",
+        "installation": "2010-05-01T00:00:00.000",
+        "name": "John F. Kennedy Memorial",
+        "number": "854",
+        "parkname": "Grand Army Plaza",
+        "shape": {
+          "coordinates": [
+            -73.97017167905742,
+            40.67426317418763
+          ],
+          "type": "Point"
+        }
+      },
+      {
+        "dedicated": "1901-01-01 00:00:00",
+        "location": "Soldiers and Sailors Memorial Arch, east pier, inside archway",
+        "name": "Ulysses Simpson Grant",
+        "number": "621",
+        "parkname": "Grand Army Plaza",
+        "shape": {
+          "coordinates": [
+            -73.96981443615093,
+            40.673005379315796
+          ],
+          "type": "Point"
+        }
+      }
+    ],
+    "url": "https://data.cityofnewyork.us/resource/6rrm-vxj9.json?%24select=name%2Cparkname%2Cshape%2Cnumber%2Clocation%2Cdedicated%2Carchitect%2Cinstallation&%24where=within_circle%28shape%2C40.67238%2C-73.96985%2C250%29&%24limit=100"
+  },
+  "ipkp-snf6": {
+    "export_allowed_public_tiles": false,
+    "response_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "retrieved_at": "2026-12-27T00:34:43.870058+00:00",
+    "rows": [],
+    "url": "https://data.cityofnewyork.us/resource/ipkp-snf6.json?%24select=bin%2Cconstruction_year%2Cdemolition_year%2Cbase_bbl&%24where=bin%3D%272010282%27+OR+base_bbl%3D%272029660032%27+OR+base_bbl%3D%272029770020%27&%24limit=100"
+  },
+  "qexa-qpj6": {
+    "export_allowed_public_tiles": false,
+    "response_sha256": "e54f94ab691bed1c1078ceaab82f7703367eabbaf0d402f3c6519bd298f8c42c",
+    "retrieved_at": "2026-12-27T00:34:44.193232+00:00",
+    "rows": [
+      {
+        "desdate": "1975-11-25T00:00:00.000",
+        "lp_number": "LP-00901",
+        "scen_lm_na": "Prospect Park"
+      }
+    ],
+    "url": "https://data.cityofnewyork.us/resource/qexa-qpj6.json?%24select=scen_lm_na%2Clp_number%2Cdesdate&%24where=upper%28scen_lm_na%29+like+%27%25PROSPECT%25%27+OR+lp_number%3D%27LP-00902%27&%24limit=100"
+  },
+  "uf93-f8nk": {
+    "export_allowed_public_tiles": false,
+    "response_sha256": "a47b0521b3550a6e4baa2339e6ad842597b0f19357ae50ea94298436e450c92a",
+    "retrieved_at": "2026-12-27T00:34:43.487755+00:00",
+    "rows": [
+      {
+        "bin": "2010282",
+        "house_number": "1565",
+        "street_name": "CHARLOTTE",
+        "the_geom": {
+          "coordinates": [
+            -73.892869486993,
+            40.834853882129
+          ],
+          "type": "Point"
+        }
+      }
+    ],
+    "url": "https://data.cityofnewyork.us/resource/uf93-f8nk.json?%24select=house_number%2Cstreet_name%2Cbin%2Cthe_geom%2Caddress_status&%24where=bin%3D%272010282%27&%24limit=100"
+  }
+}

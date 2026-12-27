@@ -1,0 +1,6 @@
+{
+  "scope": "Post-primary diagnostic. Frozen rules and primary outputs predate all new R1K comparison data reads. Area plans and Atlas design seeds seen before this diagnostic, no manual results yet.",
+  "metric": "Use 2024 manual pixel as center on R1J image pair. Round outer-edge coordinate minus 0.5 to nearest integer center. No registration, fit, recentering or patch changes. Use same gradient and screening thresholds as design.json. Include every row with observed modern and 1996 manual readings. Keep missing outcomes. Omit comparison when 10 m support plus twice 5 m radius extends outside the image.",
+  "report": "Record any passing patch delta next to manual signed delta on the scene grid, discrepancy in metres, and support. Keep failures with reason even where the peak appears similar. Inspect each accepted patch for apparent roof or shadow contamination. Neither comparison is ground truth.",
+  "accepted": false
+}

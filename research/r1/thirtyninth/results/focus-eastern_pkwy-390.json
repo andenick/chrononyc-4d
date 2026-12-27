@@ -1,0 +1,58 @@
+{
+  "bldg_bk_gap_arch_1892": {
+    "model": "d46e2353ea1a245a5c635a2de56b5831c48a50366cd14891ad7b52b97ce1b457",
+    "first": {
+      "box": [
+        79.94,
+        89.98,
+        318.71,
+        351.55
+      ],
+      "clearance": 16.483,
+      "inside": true,
+      "interior": 37018,
+      "subject": 37018,
+      "terrain": 0,
+      "neighbor": 0,
+      "unclassified": 0,
+      "panelOverSubject": 0,
+      "usable": 1.0,
+      "exactRepeat": true,
+      "draws": [
+        60,
+        60,
+        60
+      ],
+      "passed": true
+    },
+    "other": {
+      "box": [
+        107.43,
+        119.41,
+        271.87,
+        343.29
+      ],
+      "clearance": 24.738,
+      "inside": true,
+      "interior": 22746,
+      "subject": 22746,
+      "terrain": 0,
+      "neighbor": 0,
+      "unclassified": 0,
+      "panelOverSubject": 0,
+      "usable": 1.0,
+      "exactRepeat": true,
+      "draws": [
+        24,
+        24,
+        24
+      ],
+      "passed": true
+    },
+    "return": {
+      "sameCanvas": true,
+      "sameCamera": true,
+      "sameInventory": false
+    }
+  }
+}

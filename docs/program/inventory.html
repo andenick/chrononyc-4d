@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ChronoNYC 4D · Modern records</title>
+<style>
+*{box-sizing:border-box}
+body{background:#f1efe9;color:#173c37;font:15px/1.5 system-ui,sans-serif;margin:0}
+header{background:#153737;color:#fff;font-weight:600}
+header p,main{max-width:1280px;padding:18px 24px;margin:auto}
+header b{color:#a0e7d7}
+h1{font:normal clamp(30px,4vw,46px)/1.1 Georgia,serif;margin:14px 0}
+main>p{max-width:84ch}
+nav{display:flex;gap:8px;flex-wrap:wrap;padding:14px 0}
+input,select,button{font:inherit;border:1px solid #829c92;background:#fff;border-radius:5px;min-height:44px;padding:7px 12px;color:inherit;cursor:pointer;max-width:100%}
+input{flex:1;cursor:text;min-width:200px}
+button:hover{background:#d6ede2}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,370px),1fr));gap:18px;margin-top:12px}
+article{background:white;border:1px solid #d4dcd5;overflow-wrap:anywhere;padding:12px}
+img{display:block;width:100%;height:auto}
+strong{font-size:17px}
+small{display:block;color:#426159;font-size:13px}
+.labels{display:grid;grid-template-columns:1fr 1fr;font-weight:600;font-size:13px;padding-top:10px}
+.tag{color:#9a411c}
+footer{margin:20px 0;padding-top:14px;border-top:1px solid #a7b8ac}
+</style>
+<header><p>ChronoNYC <b>4D</b>　　 Private review · R1 open</p></header>
+<main><h1>Modern records outside the main layer</h1>
+<p>306 records have a line or boundary. Another 392 have metadata alone. Twelve entrance records are excluded for rights review. Inspect the 2024 image at left and the same view with the selected record at right. An orange line has no implied historic date.</p>
+<nav><select id="area" aria-label="Area"><option value="">All areas</option><option value="charlotte_st">Charlotte Street</option><option value="eastern_pkwy">Eastern Parkway</option><option value="union_square">Union Square</option><option value="astoria_33_31">Astoria</option></select>
+<select id="kind" aria-label="Type"><option value="">All types</option><option value="lines" selected>With geometry</option></select>
+<select id="width" aria-label="Captured layout"><option value="1440">Desktop</option><option value="390">Phone simulation</option></select>
+<input type="search" id="find" placeholder="Search an address, ID or BIN" aria-label="Filter records">
+<button id="clear">Reset</button></nav>
+<strong id="count" aria-live="polite"></strong>
+<section class="grid"></section>
+<footer>NYC Office of Technology and Innovation · 2024 aerial mosaic under CC BY 4.0 (creativecommons.org/licenses/by/4.0/). These paired thumbnails show the projected source and the canvas without controls. The projection score compares grayscale intensity away from the expected stroke. Inspect original sources for precise work. All historical decisions remain open.</footer>
+</main>
+<script>
+const rows=/*DATA*/[];
+const get=id=>document.getElementById(id);
+for(const k of new Set(rows.map(r=>r.group)))get('kind').add(new Option(k,k));
+function filter(){
+ const layout=get('width').value,area=get('area').value,kind=get('kind').value;
+ const query=get('find').value.trim().toLowerCase().split(/\s+/);
+ const grid=document.querySelector('.grid');grid.replaceChildren();
+ for(const r of rows){
+   if(area&&r.area!==area)continue;
+   if(kind&&(kind==='lines'?!r[layout]:r.group!==kind))continue;
+   if(!query.every(t=>[r.name,r.id,r.source,r.group].join(' ').toLowerCase().includes(t)))continue;
+   const card=document.createElement('article');
+   function add(tag,text){
+     const el=document.createElement(tag);el.textContent=text;card.append(el);return el;
+   }
+   const site=Array.from(get('area').options).find(o=>o.value===r.area).text;
+   add('small',site+' · '+r.group).className='tag';
+   add('strong',r.name);
+   add('small',r.id+' · '+r.source);
+   const photo=r[layout];
+   if(photo){
+     const label=add('div','');label.className='labels';
+     for(const name of ['Source','Selected in app']){
+       const span=document.createElement('span');span.textContent=name;label.append(span);
+     }
+     const img=add('img','');img.loading='lazy';img.alt=r.name+', 2024 source and highlighted record';
+     img.style.aspectRatio=layout==='390'?'780 / 405':'2184 / 833';
+     img.src=photo.url;
+     add('small','Projection '+photo.correlation.toFixed(4)+' · Edge match '+(photo.hit*100).toFixed(1)+'%');
+   }
+   add('p',r.note);
+   grid.append(card);
+ }
+ get('count').textContent=grid.children.length+' records';
+}
+for(const key of ['width','area','kind','find'])get(key).oninput=filter;
+get('clear').onclick=()=>{get('area').value=get('find').value='';get('kind').value='lines';filter()};
+filter();
+</script>
+</html>

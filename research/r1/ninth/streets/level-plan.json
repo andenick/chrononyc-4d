@@ -1,0 +1,7 @@
+{
+  "stage":"Supplementary, declared after inspecting the private aerials and camera classifications, before matching 300000 spot heights to the point packet.",
+  "claim":"Can a government spot elevation be treated as surveyed ground at a street review location?",
+  "test":"For every spot, take all packed non-withheld ground returns within nominal radius 1.5 m of the projected spot. Require >=5 per layer. Report OTI feet × 1200/3937 minus the local median recompounded with that survey's reference Z. Separate both survey dates, do not add ellipsoid offsets or interpolate. Report unsupported counts and flag differences over 0.25 m or a local 10th–90th spread over 0.20 m. These are screening triggers, not licence to move a surface, or an accuracy standard.",
+  "counterexample":"Separately, check for the rejected sidewalk's possible contribution to the Brooklyn ramp misses by intersecting its uncorrected projected shape locally. Never promote the invalid geometry to the app.",
+  "accepted":false,"public":false
+}

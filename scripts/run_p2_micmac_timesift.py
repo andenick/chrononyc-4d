@@ -24,7 +24,7 @@ def main() -> int:
     ap.add_argument("--pilot", choices=("charlotte_st", "eastern_pkwy"), default="charlotte_st")
     ap.add_argument("--vault-usgs", type=Path, required=True, help="Vault USGS EROS stereo frames dir")
     ap.add_argument("--work-dir", type=Path, default=Path("/tmp/chrononyc_micmac"))
-    ap.add_argument("--gcp-path", type=Path, default=REPO_ROOT / "data/curated/aerial_gcps.json")
+    ap.add_argument("--gcp-path", type=Path, help="MicMac 3D ground control XML, paired with SaisieAppuis.xml")
     ap.add_argument("--epochs", type=int, nargs="+", default=list(DEFAULT_EPOCHS))
     ap.add_argument("--plan-only", action="store_true")
     ap.add_argument("--execute", action="store_true")
@@ -60,7 +60,7 @@ def main() -> int:
         epochs=args.epochs,
         vault_usgs_dir=args.vault_usgs,
         work_dir=args.work_dir,
-        gcp_path=args.gcp_path,
+        gcp_path=args.gcp_path or args.vault_usgs / "Appuis.xml",
     )
     if args.execute and not args.plan_only:
         dag["execution"] = execute_micmac_dag(dag)

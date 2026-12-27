@@ -1,0 +1,782 @@
+[
+  {
+    "id": "MN3-ABOUT",
+    "url": "https://grownyc.org/about/",
+    "sha256": "9abededdffe3da0ecd2061a75c93b3148d19dfc384419a7ac46183f8e32f27ba",
+    "note": "Organization history distinguishes original 59th Street site.",
+    "utc": "2026-12-27T01:39:21.240908+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-APERTURE",
+    "url": "https://data.ny.gov/resource/i9wp-a4ja.json?%24where=stop_name%3D%2714+St-Union+Sq%27+OR+station_id%3D%2712%27&%24select=%2A&%24limit=1000",
+    "sha256": "aa6c4d838689ff394cf57b16bc652177e27cef3475ae18721e1894918496f1f1",
+    "note": "Union Square and station 12 negative control. Filter by stop name before count.",
+    "utc": "2026-12-27T01:39:19.323354+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-ART",
+    "url": "https://data.cityofnewyork.us/resource/6rrm-vxj9.json?%24where=parknumber%3D%27M089%27&%24select=name%2Cnumber%2Cname2%2Cname3%2Cdedicated%2Cdescrip%2Cinscribed%2Cdimen%2Csponsor%2Cinstallation%2Crededication%2Ccast%2Ccontractor%2Csystem&%24limit=1000",
+    "sha256": "fd8f5b2600b8c06254a00327af1154c42d7f1a61b6a931744d3778c2c770f578",
+    "note": "Parks object aliases, inscription, measurements and system identifiers.",
+    "utc": "2026-12-27T01:39:19.055668+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-BIDS",
+    "url": "https://data.cityofnewyork.us/api/views/44u4-tcks.json",
+    "sha256": null,
+    "note": "404 dataset lead. No rows retained.",
+    "utc": "2026-12-27T01:41:26.274451+00:00",
+    "http": 404,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-BK1889",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Brooklyn_8033200_1889_62500_geo.tif",
+    "sha256": "5d26065f80148708a474f7776ef8fa09d3a71386ec5f88ceab3d605e83414b87",
+    "note": "USGS 8033200 1:62,500. Read survey margin and local grid.",
+    "utc": "2026-12-27T01:38:21.931352+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-BK1995",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Brooklyn_137132_1995_24000_geo.tif",
+    "sha256": "61850e27806a792af88006a1af0d7b9899d0ff910ac9d9be7cb82660f54af5ff",
+    "note": "USGS 137132 1:24,000. Read source chronology, datum, network and cartographic caveats.",
+    "utc": "2026-12-27T01:38:21.933780+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-BL19",
+    "url": "https://archive.org/download/ldpd_6072313_000/page/n19.jpg",
+    "sha256": "a4d9de2af362208e0346b16dd62f53ee6f780e32869ecf7cb12720bec57cf8fb",
+    "note": "Plate 11, south side of 14th Street. Visual inspection only.",
+    "utc": "2026-12-27T01:42:41.456350+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-BL2",
+    "url": "https://archive.org/download/ldpd_6072313_000/page/n2.jpg",
+    "sha256": "0116a27e11766d969b33f7ff5cfb3d9fc5d1f54793c63966b2e3811abb22e79b",
+    "note": "Title page dated 1891. Columbia University copy.",
+    "utc": "2026-12-27T01:41:23.363814+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-BL22",
+    "url": "https://archive.org/download/ldpd_6072313_000/page/n22.jpg",
+    "sha256": "b8814b15c80f01abcff6dbd7307a905f65b405424d7219ce0042bfe3fe22281a",
+    "note": "Plate 14. Block numbers and geometry checked directly, no local revision date verified.",
+    "utc": "2026-12-27T01:42:41.458398+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-BL5",
+    "url": "https://archive.org/download/ldpd_6072313_000/page/n5.jpg",
+    "sha256": "c85b953ddc5723bfe24f7fb89a504c266a8ef5dd016a4a464d9c80a1063a1c12",
+    "note": "Street index. Union Square points to 14.",
+    "utc": "2026-12-27T01:41:51.616978+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-BL6",
+    "url": "https://archive.org/download/ldpd_6072313_000/page/n6.jpg",
+    "sha256": "982a593d647603212edcf0968013aefeb64885032e64b8845d5943f3289c872d",
+    "note": "Block index for Manhattan sections.",
+    "utc": "2026-12-27T01:41:51.618020+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-BRONXDIR",
+    "url": "https://archive.org/download/trowsgeneraldir1905p1trow/trowsgeneraldir1905p1trow_djvu.txt",
+    "sha256": "1c989c49e1570c8d466a3cbc72fcba2a0b943c9dd243df648ee468f9426d609d",
+    "note": "Previously receipted text evidence. Original response digest carried forward.",
+    "utc": "2026-12-27T00:33:44+00:00",
+    "http": 200,
+    "origin": "prior",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-CAPPARK",
+    "url": "https://data.cityofnewyork.us/api/views/5zyy-xmm3.json",
+    "sha256": null,
+    "note": "404 dataset lead. No rows retained.",
+    "utc": "2026-12-27T01:40:47.194577+00:00",
+    "http": 404,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-CIT",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28city+record%29+AND+year%3A%5B1987+TO+1993%5D+AND+creator%3A%28new+york%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&rows=30&output=json",
+    "sha256": "a218eac0074dc22bb3b6ad6786cfa5c2d1ad7552115c626581e7d6bb2c6805b8",
+    "note": "Exact 1987–93 creator/title query returned no archive matches. Not an absence test.",
+    "utc": "2026-12-27T01:38:24.184532+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-DCPPUBPDF",
+    "url": "https://archive.org/download/unionsquarestree00newy/unionsquarestree00newy.pdf",
+    "sha256": "51b87472caed76046ae00478734afef9eb5a47e2b880c093aa9866d666c5a158",
+    "note": "DCP 1976 study, printed pp. 6, 13, 22, 27. Review only. No redistribution.",
+    "utc": "2026-12-27T01:40:39.484366+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-DIRNY",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22Manhattan%22%29+AND+title%3A%28directory%29+AND+year%3A%5B1900+TO+1905%5D+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&rows=30&output=json",
+    "sha256": "a89e77f8a65556d9f79a46b7b0e39e69d5dc9d5a79022464ff5dde585b5d2cc2",
+    "note": "Directory search by title. Match year against title pages.",
+    "utc": "2026-12-27T01:39:57.980081+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-DPP1TXT",
+    "url": "https://archive.org/download/annualreportofbo00newy_6/annualreportofbo00newy_6_djvu.txt",
+    "sha256": "42997fba50d794e5a060477769df29932044b664e3623c0fcd5e74cf79326126",
+    "note": "Year ending May 1, 1872. Internal title overrides the generic 1871 catalog record.",
+    "utc": "2026-12-27T01:39:53.981947+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-DPP2TXT",
+    "url": "https://archive.org/download/annualreportofbo00newy_5/annualreportofbo00newy_5_djvu.txt",
+    "sha256": "1cd49b07b31aed6c83ea86d479e51e797576b7161010410bd2e40ca94364829d",
+    "note": "Year ending 1871. OCR 15113–15125. Hedge removed.",
+    "utc": "2026-12-27T01:39:53.987223+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-DPPPDF",
+    "url": "https://archive.org/download/generalreportofb00newy/generalreportofb00newy.pdf",
+    "sha256": "f0a95c599a67bf4fdfb4d221cee0ad2e28997a6f1cd124b4ce175ba278bf09c9",
+    "note": "Inspected low-text page thumbnails for plan leads. No signed north plaza plan confirmed.",
+    "utc": "2026-12-27T01:39:55.512411+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-DPPTXT",
+    "url": "https://archive.org/download/generalreportofb00newy/generalreportofb00newy_djvu.txt",
+    "sha256": "8d717159a779ee5e511acd25b84e148a8dfa7272d24f607d8b7e703643fa2f15",
+    "note": "Report for May 1872 to December 1873, pp. 17–19, 56–57 and 470–71.",
+    "utc": "2026-12-27T01:39:53.978312+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-FOR_META",
+    "url": "https://data.cityofnewyork.us/api/views/hn5i-inap.json",
+    "sha256": "20cf88cec1a63946ac691283f599962c2fcdd9255d32823ff38939f48a686f4d",
+    "note": "Public metadata for dataset interpretation.",
+    "utc": "2026-12-27T01:38:21.938448+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-FP",
+    "url": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=bin%2Cdoitt_id%2Cbase_bbl%2Cmappluto_bbl%2Cconstruction_year%2Cheight_roof%2Cground_elevation%2Cthe_geom&%24limit=1000&%24where=bin+in+%284009053%2C4008438%2C4008898%2C4430932%2C2010278%2C2009865%2C3347227%2C3029665%2C3029628%2C3029351%2C1016130%2C1017788%2C1017839%29+or+mappluto_bbl+in+%28%271008440017%27%2C%272029660032%27%2C%272029770020%27%29&%24order=doitt_id",
+    "sha256": "1c426980245add9ca926c42e671dd0827f6b2da9b590f19cb8efd5184d87f7ac",
+    "note": "Previously receipted open_data evidence. Original response digest carried forward.",
+    "utc": "2026-12-27T00:28:28+00:00",
+    "http": 200,
+    "origin": "prior",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-GROW",
+    "url": "https://grownyc.org/locations/union-square-greenmarket/",
+    "sha256": "01feaaf6951da6a17dcf2f0ee1dbe6e86092bd49b431fc61a231b01a8d77ee49",
+    "note": "Live location snapshot. Market exceptions listed separately from compost.",
+    "utc": "2026-12-27T01:38:23.330982+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-GROW_HIST",
+    "url": "https://grownyc.org/about/history/",
+    "sha256": null,
+    "note": "404 history path. About page available independently.",
+    "utc": "2026-12-27T01:38:23.450849+00:00",
+    "http": 404,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-HISTORY",
+    "url": "https://grownyc.org/history/",
+    "sha256": null,
+    "note": "404. No page content retained.",
+    "utc": "2026-12-27T01:39:21.848172+00:00",
+    "http": 404,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-JOB",
+    "url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=bin__+in+%28%271016130%27%2C%271017788%27%2C%271017839%27%2C%271016108%27%29&%24select=bin__%2Cjob__%2Chouse__%2Cstreet_name%2Cjob_type%2Cexisting_height%2Cexistingno_of_stories%2Cproposed_height%2Cproposed_no_of_stories%2Cpre__filing_date%2Cjob_description%2Cjob_status_descrp&%24limit=1000",
+    "sha256": "077e7c803f9d3ac30213f7389e984ec9f769a54f647053db804ffb2044037228",
+    "note": "DOB legacy records by four BINs. Filing and permitting evidence only.",
+    "utc": "2026-12-27T01:40:41.386338+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-LABOR",
+    "url": "https://www.dol.gov/general/laborday/history",
+    "sha256": null,
+    "note": "403 DOL history page. No content retained, no retry.",
+    "utc": "2026-12-27T01:38:23.486419+00:00",
+    "http": 403,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-LIB",
+    "url": "https://data.cityofnewyork.us/resource/gysc-yn4h.json?%24q=Union+Square&%24limit=25",
+    "sha256": "bd6fcb1a427121305fe41e6c1d31cc77f1f391e616b95bd386720483884f4dfd",
+    "note": "Catalog only. 1973, 1974 park studies and February 1988 cultural investigation identified.",
+    "utc": "2026-12-27T01:44:34.900044+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-LIBCITY",
+    "url": "https://data.cityofnewyork.us/resource/gysc-yn4h.json?%24q=City+Record+index&%24limit=10",
+    "sha256": "58f78b1d94f69ef20dfd5a7008559bfee1fc2ef8fadf3e123e887e62ff43898c",
+    "note": "Search found one unrelated court publication.",
+    "utc": "2026-12-27T01:44:35.272389+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-LOC",
+    "url": "https://www.loc.gov/maps/?all=true&fa=location%3Anew+york%7Clocation%3Amanhattan&dates=1870%2F1899&fo=json&c=35",
+    "sha256": null,
+    "note": "403 public map catalog query. No media retained, no retry.",
+    "utc": "2026-12-27T01:38:26.411631+00:00",
+    "http": 403,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-LPC1537",
+    "url": "https://s-media.nyc.gov/agencies/lpc/lp/1537.pdf",
+    "sha256": "7eb1dc25e35780affa86f5271818dd388e586d6b9a567d4cec82df0af098c56b",
+    "note": "Previously receipted text evidence. Original response digest carried forward.",
+    "utc": "2026-12-27T00:33:19+00:00",
+    "http": 200,
+    "origin": "prior",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-LPC1539",
+    "url": "https://s-media.nyc.gov/agencies/lpc/lp/1539.pdf",
+    "sha256": "e84a4c9f0516ad2674553866bacd6d666f58e7f28537a702e3905e3672f7b9b9",
+    "note": "Previously receipted text evidence. Original response digest carried forward.",
+    "utc": "2026-12-27T00:28:32+00:00",
+    "http": 200,
+    "origin": "prior",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-LPC1945",
+    "url": "https://s-media.nyc.gov/agencies/lpc/lp/1945.pdf",
+    "sha256": "ddaa0897abfd68a227176dedb38c33d140f30af64993752109fe8fda0d738f49",
+    "note": "Previously receipted text evidence. Original response digest carried forward.",
+    "utc": "2026-12-27T00:28:33+00:00",
+    "http": 200,
+    "origin": "prior",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-LPC2490",
+    "url": "https://s-media.nyc.gov/agencies/lpc/lp/2490.pdf",
+    "sha256": "6d2b1f47a0c326e4968f833e251d3363c8b95269786ca2876a8f75c447bf3d16",
+    "note": "Previously receipted text evidence. Original response digest carried forward.",
+    "utc": "2026-12-27T00:28:33+00:00",
+    "http": 200,
+    "origin": "prior",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-M089",
+    "url": "https://data.cityofnewyork.us/resource/enfh-gkve.json?%24where=gispropnum%3D%27M089%27&%24select=the_geom%2Cgispropnum%2Cacres&%24limit=1000",
+    "sha256": null,
+    "note": "400 invalid geometry column. PROP returns multipolygon.",
+    "utc": "2026-12-27T01:38:21.935521+00:00",
+    "http": 400,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-MAP1891",
+    "url": "https://archive.org/metadata/ldpd_6072313_000",
+    "sha256": "7cbfee79d5ba0ad5307b2e076cd3b067f90929521c3e2cdbbb70debdd0065f80",
+    "note": "Bromley atlas metadata. Columbia copy listed as unrestricted online access.",
+    "utc": "2026-12-27T01:40:42.296747+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-MARKET",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28greenmarket%29+AND+year%3A%5B1976+TO+1997%5D+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&rows=30&output=json",
+    "sha256": "6063f19aa28e580ac07dbddc7d65e942c5b5b663ac6f504b91a1d98515674142",
+    "note": "One cookbook record. No schedule match.",
+    "utc": "2026-12-27T01:38:24.472095+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-MFORMS",
+    "url": "https://data.cityofnewyork.us/resource/hn5i-inap.json?%24select=count%28%2A%29+as+n&%24limit=1000&%24where=intersects%28location%2C%27POLYGON%28%28-73.99335+40.73325%2C-73.99335+40.7384%2C-73.98745+40.7384%2C-73.98745+40.73325%2C-73.99335+40.73325%29%29%27%29",
+    "sha256": "ba2a249e5f2d00e0c9f1079023e6479733755a666f0fb391b0d9d52ac4240de1",
+    "note": "Previously receipted open_data evidence. Original response digest carried forward.",
+    "utc": "2026-12-27T00:29:58+00:00",
+    "http": 200,
+    "origin": "prior",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-MNMAP",
+    "url": "https://tnmaccess.nationalmap.gov/api/v1/products?datasets=Historical%20Topographic%20Maps&bbox=-73.9905,40.7358,-73.9903,40.7359&max=200",
+    "sha256": "2db4accb46dad6c753331c8e6aa0d29afadd05ddaadd35d9c58960487be21037",
+    "note": "Previously receipted metadata evidence. Original response digest carried forward.",
+    "utc": "2026-12-27T00:33:19+00:00",
+    "http": 200,
+    "origin": "prior",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-MON",
+    "url": "https://data.cityofnewyork.us/resource/6rrm-vxj9.json?%24select=name%2Cnumber%2Cparkname%2Cparknumber%2Cborough%2Cdedicated%2Cinstallation%2Crededication%2Cmaterials%2Cdimen%2Cshape%2Clocation%2Cfeaturestatus&%24limit=1000&%24where=upper%28parkname%29+like+%27%25GRAND+ARMY%25%27+or+parknumber%3D%27M089%27+or+upper%28parkname%29+like+%27%25UNION+SQUARE%25%27&%24order=number",
+    "sha256": "b4234d3e0e37358032cc782a98bde935fd29743c24377b13d801a5880a39434f",
+    "note": "Previously receipted open_data evidence. Original response digest carried forward.",
+    "utc": "2026-12-27T00:28:29+00:00",
+    "http": 200,
+    "origin": "prior",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-MTA",
+    "url": "https://data.ny.gov/resource/i9wp-a4ja.json?%24select=station_id%2Ccomplex_id%2Cstop_name%2Centrance_type%2Centry_allowed%2Cexit_allowed%2Centrance_latitude%2Centrance_longitude&%24limit=1000&%24where=intersects%28entrance_georeference%2C%27POLYGON%28%28-73.99335+40.73325%2C-73.99335+40.7384%2C-73.98745+40.7384%2C-73.98745+40.73325%2C-73.99335+40.73325%29%29%27%29&%24order=entrance_latitude",
+    "sha256": "4355e8d189a1e51db52ca015c329357a03719187dd7d2eefb20a17bbd0718a80",
+    "note": "Previously receipted open_data evidence. Original response digest carried forward.",
+    "utc": "2026-12-27T00:28:29+00:00",
+    "http": 200,
+    "origin": "prior",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-MTA_META",
+    "url": "https://data.ny.gov/api/views/i9wp-a4ja.json",
+    "sha256": "d2650cec22234158ff04e04a34981697f9d5fead3eca2f4447af09aff48571bb",
+    "note": "Public metadata for dataset interpretation.",
+    "utc": "2026-12-27T01:38:22.755292+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-MTREE",
+    "url": "https://data.cityofnewyork.us/resource/uvpi-gqnh.json?%24select=tree_id%2Cstatus%2Cspc_latin%2Cspc_common%2Clongitude%2Clatitude%2Ccreated_at&%24limit=1000&%24where=longitude+between+-73.99335+and+-73.98745+and+latitude+between+40.73325+and+40.7384&%24order=tree_id",
+    "sha256": "80be079689ad094c2c43429d9fe62b9dcebda1963ad37961ad1ceabe670336ba",
+    "note": "Previously receipted open_data evidence. Original response digest carried forward.",
+    "utc": "2026-12-27T00:29:58+00:00",
+    "http": 200,
+    "origin": "prior",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-NLTPDF",
+    "url": "https://archive.org/download/per_ojbcu0ufcnkc_national-labor-tribune_1882-09-09/google-OJBCU0UFcNkC-1882-09-09.pdf",
+    "sha256": "1b2ef47b0fac4bdc920dbee0927a3be6efc1793586c73d7efb3335bd383cd38b",
+    "note": "September 9, 1882. Scan 1 right sheet p. 1 far-right column United Labor.",
+    "utc": "2026-12-27T01:40:39.791282+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-NLTTXT",
+    "url": "https://archive.org/download/per_ojbcu0ufcnkc_national-labor-tribune_1882-09-09/google-OJBCU0UFcNkC-1882-09-09_djvu.txt",
+    "sha256": "ebf70086c748fa9fbe8c4e1bf8782848cbce18e0df880da13f055bd504e26971",
+    "note": "OCR lines 1950–1989. No stand tie. Same newspaper as NLTPDF.",
+    "utc": "2026-12-27T01:39:53.989851+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-NPS",
+    "url": "https://npgallery.nps.gov/GetAsset/302e65da-7340-4c19-afbc-8209c2d12b19",
+    "sha256": "7bb0a34735159bad5839d88dfdb7b95661b5e4e6be520ebbe445aef29e26ba4e",
+    "note": "Previously receipted text evidence. Original response digest carried forward.",
+    "utc": "2026-12-27T00:28:34+00:00",
+    "http": 200,
+    "origin": "prior",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-PARKJOB",
+    "url": "https://data.cityofnewyork.us/resource/4hcv-tc5r.json?%24where=upper%28title%29+like+%27%25UNION+SQUARE%25%27+OR+parkid%3D%27M089%27&%24select=parkid%2Ctitle%2Csummary%2Ctrackerid%2Cprocurementstart%2Cprocurementactualcompletion%2Cconstructionstart%2Cconstructionactualcompletion&%24limit=1000",
+    "sha256": "eb868a116538a552c180595cc905227fbabd0c2420ad2dca24754f86ca3cb9d9",
+    "note": "Two M089 projects. Neither is an object-specific restoration contract.",
+    "utc": "2026-12-27T01:44:34.896387+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-PDCM",
+    "url": "https://data.cityofnewyork.us/resource/2pg3-gcaa.json?%24select=title%2Cdate_created%2Cdate_dedicated%2Cacquisition%2Cpdc_records%2Caddress%2Clocation_name%2Clongitude%2Clatitude%2Cmanaging_city_agency&%24where=upper%28location_name%29+like+%27%25UNION+SQUARE%25%27+OR+upper%28address%29+like+%27%25UNION+SQUARE%25%27&%24limit=1500",
+    "sha256": "f9ef3bc1c632126eb206cd00052f2403d523e324de6eeed325a8421ba3241ace",
+    "note": "Previously receipted civic_facts evidence. Original response digest carried forward.",
+    "utc": "2026-12-27T01:06:17.968281+00:00",
+    "http": 200,
+    "origin": "prior",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-PDCREV",
+    "url": "https://data.cityofnewyork.us/resource/tfrc-rjtr.json?%24where=upper%28title%29+like+%27%25UNION+SQUARE%25%27&%24select=title%2Cproject_id%2Cdate%2Caction%2Ccertificate_number&%24limit=1000",
+    "sha256": "9e4869231bc88bc9ad28a862d83c7b5f9698dda5d19b593d353ea1ca696bc99e",
+    "note": "Monthly design review entries distinguish consent dates from work completion.",
+    "utc": "2026-12-27T01:44:34.896968+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-PDCYEAR",
+    "url": "https://data.cityofnewyork.us/resource/5fsv-ze7v.json?%24where=upper%28title%29+like+%27%25UNION+SQUARE%25%27&%24select=title%2Cproject_id%2Cmeeting_date%2Clead_agency%2Cresult&%24limit=1000",
+    "sha256": "6ab83ab7bb208a759ab124c99e4e96695b1cbfc67d5c8f0635f22d1981e2cc39",
+    "note": "Annual design review lists tree guard approval. No planting schedule.",
+    "utc": "2026-12-27T01:44:34.900272+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-PROJ",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=NYC+Parks+Capital+Projects&limit=6",
+    "sha256": "35ff3207484d6e8efba3be1083289b00bcc140bc400309444560b399fa2d2263",
+    "note": "Catalogue points to 4hcv-tc5r for Parks capital projects.",
+    "utc": "2026-12-27T01:44:11.417093+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-PROP",
+    "url": "https://data.cityofnewyork.us/resource/enfh-gkve.json?%24where=gispropnum%3D%27M089%27&%24select=%2A&%24limit=1000",
+    "sha256": "79b4ed643b44b9a3b5312414ea1e100bea9a662f18386840371965ff72275f04",
+    "note": "M089 current multipolygon only. No historic acreage inference.",
+    "utc": "2026-12-27T01:39:19.049063+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-RECORD",
+    "url": "https://data.cityofnewyork.us/resource/dg92-zbpx.json?%24select=min%28start_date%29+as+first_issue%2Cmax%28start_date%29+as+last_issue%2Ccount%28%2A%29+as+n&%24limit=1000",
+    "sha256": "403c4ae85742bfe3994aac546bda63ed5510169f891929e8dca93b1f571db388",
+    "note": "Previously receipted open_data evidence. Original response digest carried forward.",
+    "utc": "2026-12-27T00:28:31+00:00",
+    "http": 200,
+    "origin": "prior",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-ROOF",
+    "url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24where=bin__+in+%28%271016130%27%2C%271017788%27%2C%271017839%27%2C%271016108%27%29&%24select=bin__%2Cjob__%2Chouse__%2Cstreet_name%2Cjob_type%2Cexisting_height%2Cexistingno_of_stories%2Cproposed_height%2Cproposed_no_of_stories%2Cpre__filing_date%2Cjob_description%2Cjob_status_descr&%24limit=1000",
+    "sha256": null,
+    "note": "400 select-field error. Superseded by JOB.",
+    "utc": "2026-12-27T01:39:19.062357+00:00",
+    "http": 400,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-SCAN1850",
+    "url": "https://archive.org/download/manualofcorpora1850newy/manualofcorpora1850newy.pdf",
+    "sha256": "3d2bcbfdc9369e93b255f5b0257464cc735b40da4ad005b58a2fa25035864113",
+    "note": "Checked low-text thumbnails. No verified original Hayward attribution.",
+    "utc": "2026-12-27T01:44:11.415914+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-STA",
+    "url": "https://data.ny.gov/resource/39hk-dx4f.json?%24where=station_id+in+%28%2712%27%2C%2715%27%2C%27406%27%2C%27117%27%29+or+complex_id%3D%27607%27&%24select=station_id%2Ccomplex_id%2Cstop_name%2Cdivision%2Cline%2Cdaytime_routes%2Cgtfs_stop_id&%24limit=1000",
+    "sha256": "5ae22859555598ecf6a44a0625bc76b3e4b6e4b44c95f055afef5c9e599aaac8",
+    "note": "Master includes station 12 and Herald Square as negative control.",
+    "utc": "2026-12-27T01:39:19.311447+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-TIMES05",
+    "url": "https://archive.org/download/sim_new-york-times_1882-09-05_31_9671/sim_new-york-times_1882-09-05_31_9671_djvu.txt",
+    "sha256": "8bf393666e9bca22f6f737df2135e1854246091493e57e2844a4e78ed04c9d63",
+    "note": "Previously receipted text evidence. Original response digest carried forward.",
+    "utc": "2026-12-27T00:36:37+00:00",
+    "http": 200,
+    "origin": "prior",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-TIMES06",
+    "url": "https://archive.org/download/sim_new-york-times_1882-09-06_31_9672/sim_new-york-times_1882-09-06_31_9672_djvu.txt",
+    "sha256": "4e8f6fb4caff41cdb7f814f6dbaed3c6e74ffd028c7967469087228f690c7bd5",
+    "note": "Previously receipted text evidence. Original response digest carried forward.",
+    "utc": "2026-12-27T00:36:37+00:00",
+    "http": 200,
+    "origin": "prior",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-TREE",
+    "url": "https://data.cityofnewyork.us/resource/hn5i-inap.json?%24where=intersects%28location%2C%27POLYGON%28%28-73.99335+40.73325%2C-73.99335+40.7384%2C-73.98745+40.7384%2C-73.98745+40.73325%2C-73.99335+40.73325%29%29%27%29&%24select=objectid%2Ctpstructure%2Ctpcondition%2Cplanteddate%2Ccreateddate%2Cupdateddate%2Clocation&%24limit=1000",
+    "sha256": "a8632691a63075b70eba1ee6eeffb3e955098e2f90666a2499f5c082e1620aff",
+    "note": "Forestry point snapshot. Mixed structure and condition categories.",
+    "utc": "2026-12-27T01:39:19.052161+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-TROW",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28trow%29+AND+title%3A%28directory%29+AND+year%3A%5B1901+TO+1904%5D+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&rows=30&output=json",
+    "sha256": "0681ca1dca77b290e7098a034188156b0956b6dc731ca9b7ab646d3ccc13c134",
+    "note": "Two Queens results. Rejected for Manhattan.",
+    "utc": "2026-12-27T01:38:24.006070+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-U1976_TEXT",
+    "url": "https://archive.org/download/unionsquarestree00newy/unionsquarestree00newy_djvu.txt",
+    "sha256": "e6be19ae94c81ed5515b173ef10361e462b632e5ea2ce82992aa9bf562f75359",
+    "note": "Previously receipted open_ocr_facts_only evidence. Original response digest carried forward.",
+    "utc": "2026-12-27T01:06:54.958250+00:00",
+    "http": 200,
+    "origin": "prior",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-V1850TXT",
+    "url": "https://archive.org/download/manualofcorpora1850newy/manualofcorpora1850newy_djvu.txt",
+    "sha256": "496c4de492edf65e57555ca32a9ca52d2eabe09543aa9497ac0cc6970f2232e9",
+    "note": "Union Place street bounds, lines 49173–75.",
+    "utc": "2026-12-27T01:40:37.123991+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-V1851TXT",
+    "url": "https://archive.org/download/manualofcorpora1851newy/manualofcorpora1851newy_djvu.txt",
+    "sha256": "a66667136f46547c9592f7cacaae6fb258e87c3c7347da20af2d4c1818c0517b",
+    "note": "Manual OCR spot-check for Union Square and Union Place. Plate attribution unresolved.",
+    "utc": "2026-12-27T01:40:37.125030+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-V1852TXT",
+    "url": "https://archive.org/download/manualofcorpora1852newy/manualofcorpora1852newy_djvu.txt",
+    "sha256": "87b02621e420a02f0321c0ec01509f96934b3bda2e454da596ec16dd20b4a2fd",
+    "note": "Manual OCR spot-check for Union Square and Union Place. Plate attribution unresolved.",
+    "utc": "2026-12-27T01:40:37.127695+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-V1853TXT",
+    "url": "https://archive.org/download/manualofcorpora1853newy/manualofcorpora1853newy_djvu.txt",
+    "sha256": "5db07ae8c602a8dd0fb52da735b395d7d278b4bd64488858e1ea817eee72cc5f",
+    "note": "Manual OCR spot-check for Union Square and Union Place. Plate attribution unresolved.",
+    "utc": "2026-12-27T01:40:37.129242+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-V1854TXT",
+    "url": "https://archive.org/download/manualofcorpora1854newy/manualofcorpora1854newy_djvu.txt",
+    "sha256": "f1e02831b15719e29bc7fd2e20ee1647deeca673de7b57dcc12267fee631381c",
+    "note": "Manual OCR spot-check for Union Square and Union Place. Plate attribution unresolved.",
+    "utc": "2026-12-27T01:40:38.301717+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-V1855TXT",
+    "url": "https://archive.org/download/manualofcorpora1855newy/manualofcorpora1855newy_djvu.txt",
+    "sha256": "0c365497e12a999cfb68ab7d91e259fb0af3a1a47139f2e07d3316ab6384a9f6",
+    "note": "Manual OCR spot-check for Union Square and Union Place. Plate attribution unresolved.",
+    "utc": "2026-12-27T01:40:38.876581+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-Y1903TXT",
+    "url": "https://archive.org/download/trowsgeneraldir1903p1trow/trowsgeneraldir1903p1trow_djvu.txt",
+    "sha256": "f7e4201bde0270daca2d028fb6616f205d0b73f7a1642d06c5b7e0da4dac7cc7",
+    "note": "Historical part 1 OCR. Only aggregate address and business category checks.",
+    "utc": "2026-12-27T01:41:21.241720+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-Y1904TXT",
+    "url": "https://archive.org/download/trowsgeneraldir1904p1trow/trowsgeneraldir1904p1trow_djvu.txt",
+    "sha256": "77f70888558ef653417e4766c8861a3482568bb4c2c6618cfbd8a5c334b86a42",
+    "note": "Historical part 1 OCR. Only aggregate address and business category checks.",
+    "utc": "2026-12-27T01:41:22.313548+00:00",
+    "http": 200,
+    "origin": "new",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-hist-east1890",
+    "url": "https://api-collections.nypl.org/manifests/98b0c150-c553-012f-71cc-58d385a7bc34",
+    "sha256": "b48af916e9c74030235ddf9664d9e09bd26130bec88b651252004be6175bbae6",
+    "note": "Prior catalog citation only. No image requested or used for comparison.",
+    "utc": "2026-12-27T00:28:38+00:00",
+    "http": 200,
+    "origin": "prior",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-hist-east1928",
+    "url": "https://api-collections.nypl.org/manifests/9e38f200-c553-012f-fc1c-58d385a7bc34",
+    "sha256": "2f1a200c87f0c4900d32e44d50ea7ecd7c28afe2ba32682b1c9c70760c34b36b",
+    "note": "Prior catalog citation only. No image requested or used for comparison.",
+    "utc": "2026-12-27T00:28:39+00:00",
+    "http": 200,
+    "origin": "prior",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-hist-east1933",
+    "url": "https://api-collections.nypl.org/manifests/a0065540-c553-012f-9fe5-58d385a7bc34",
+    "sha256": "934a8d09ebd6f0da63676a27de6cc8b96b1e49cda73b065f3ea9a0aec35d9f8f",
+    "note": "Prior catalog citation only. No image requested or used for comparison.",
+    "utc": "2026-12-27T00:28:39+00:00",
+    "http": 200,
+    "origin": "prior",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-hist-fountain",
+    "url": "https://api-collections.nypl.org/manifests/93df9c70-c553-012f-df5c-58d385a7bc34",
+    "sha256": "fd1240b0476f2616151a29ee2cc08b7773aafd883098fbba8ce85b6ae41f29aa",
+    "note": "Prior catalog citation only. No image requested or used for comparison.",
+    "utc": "2026-12-27T00:28:38+00:00",
+    "http": 200,
+    "origin": "prior",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-hist-klein",
+    "url": "https://api-collections.nypl.org/manifests/97d3ab70-c553-012f-3a1b-58d385a7bc34",
+    "sha256": "66fdcd0da8126906dac67f6a1d4ef748ccdc4cd8ab9f392bfaa021c5254fc35d",
+    "note": "Prior catalog citation only. No image requested or used for comparison.",
+    "utc": "2026-12-27T00:28:39+00:00",
+    "http": 200,
+    "origin": "prior",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-hist-south1924",
+    "url": "https://api-collections.nypl.org/manifests/a2ea4800-c553-012f-e243-58d385a7bc34",
+    "sha256": "3cb5eb602366ab93b3436f4d408481490d78c4e1d45d4bd675303af7db46d7ed",
+    "note": "Prior catalog citation only. No image requested or used for comparison.",
+    "utc": "2026-12-27T00:28:39+00:00",
+    "http": 200,
+    "origin": "prior",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-hist-west1874",
+    "url": "https://api-collections.nypl.org/manifests/a9c6b6e0-c553-012f-b0d0-58d385a7bc34",
+    "sha256": "b7cfdc187a06601fe6ebf94b934d59ce37bdbe1d39aeccafb31da294a37984d9",
+    "note": "Prior catalog citation only. No image requested or used for comparison.",
+    "utc": "2026-12-27T00:28:38+00:00",
+    "http": 200,
+    "origin": "prior",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-hist-west1924",
+    "url": "https://api-collections.nypl.org/manifests/a94b6210-c553-012f-a2a6-58d385a7bc34",
+    "sha256": "f069c60d70c7fb1a2dc70798b5e2e33d0ae3350edf5887675c8fbac2e01643f3",
+    "note": "Prior catalog citation only. No image requested or used for comparison.",
+    "utc": "2026-12-27T00:28:39+00:00",
+    "http": 200,
+    "origin": "prior",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MN3-hist-west1928",
+    "url": "https://api-collections.nypl.org/manifests/a527d580-c553-012f-3e17-58d385a7bc34",
+    "sha256": "1365cca5a0a36ca19d285516779d16d49feec4bf3a1da2799bb99904939b3af2",
+    "note": "Prior catalog citation only. No image requested or used for comparison.",
+    "utc": "2026-12-27T00:28:39+00:00",
+    "http": 200,
+    "origin": "prior",
+    "export_allowed_public_tiles": false
+  }
+]

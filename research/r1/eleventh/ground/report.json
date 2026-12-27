@@ -1,0 +1,2651 @@
+{
+  "charlotte_st": {
+    "accepted": false,
+    "fitted": false,
+    "width": 1355,
+    "height": 1536,
+    "marks": [
+      {
+        "id": "BX01",
+        "label": "Upper left play field · path fork",
+        "feature": "North arm joins east-west loop",
+        "reason": "Bare track in 1924 lacks a comparable fork. Curved paths may have shifted.",
+        "uncertainty_m": 4,
+        "ref": [
+          196.0,
+          118.0
+        ],
+        "quadrant": "NW",
+        "observations": {
+          "1924": {
+            "state": "missing",
+            "delta": null
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              -0.53779,
+              -6.427672
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              0.0,
+              -0.26782
+            ]
+          }
+        }
+      },
+      {
+        "id": "BX02",
+        "label": "South pond · footpaths",
+        "feature": "Path from south meets straight pond edge walk",
+        "reason": "Narrow approach in 2024 replaces broad apron. Earlier south bank and approach vary in width.",
+        "uncertainty_m": 6,
+        "ref": [
+          349.5,
+          324.5
+        ],
+        "quadrant": "NW",
+        "observations": {
+          "1924": {
+            "state": "observed",
+            "delta": [
+              -2.688951,
+              5.624213
+            ]
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              -3.226741,
+              -2.142557
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              4.302321,
+              4.017295
+            ]
+          }
+        }
+      },
+      {
+        "id": "BX03",
+        "label": "Court precinct · east",
+        "feature": "Southeast basketball slab corner above red area",
+        "reason": "Adjacent paving and surfaces changed. Earlier bright strip and paths give no same corner. Weak court edge identity even in 1996.",
+        "uncertainty_m": 5,
+        "ref": [
+          1017.0,
+          290.5
+        ],
+        "quadrant": "NE",
+        "observations": {
+          "1924": {
+            "state": "missing",
+            "delta": null
+          },
+          "1951": {
+            "state": "missing",
+            "delta": null
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              2.957846,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "id": "BX04",
+        "label": "East park entry",
+        "feature": "Curved west path meets east boundary walk",
+        "reason": "Similar three-way entry through 1951. Fringe truncation and no matching west stem in 1924. 1951 gate may have been relocated.",
+        "uncertainty_m": 4,
+        "ref": [
+          1328.0,
+          61.5
+        ],
+        "quadrant": "NE",
+        "observations": {
+          "1924": {
+            "state": "missing",
+            "delta": null
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              -8.066853,
+              -9.909327
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              1.344475,
+              -0.535639
+            ]
+          }
+        }
+      },
+      {
+        "id": "BX05",
+        "label": "Diagonal park gate",
+        "feature": "Park rim meets divided approach at diagonal crossing",
+        "reason": "Read through median and markings. Earlier approach widths differ at the park entrance.",
+        "uncertainty_m": 5,
+        "ref": [
+          286.5,
+          716.0
+        ],
+        "quadrant": "NW",
+        "observations": {
+          "1924": {
+            "state": "observed",
+            "delta": [
+              -3.764531,
+              -2.410377
+            ]
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              -1.882266,
+              -0.26782
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              5.915692,
+              0.803459
+            ]
+          }
+        }
+      },
+      {
+        "id": "BX06",
+        "label": "Main bend",
+        "feature": "Broad avenues at diagonal crossing",
+        "reason": "Wedges shift in 1996 and 1951. Washout and unequal branches in 1924 prevent a defensible center.",
+        "uncertainty_m": 7,
+        "ref": [
+          451.5,
+          819.0
+        ],
+        "quadrant": "SW",
+        "observations": {
+          "1924": {
+            "state": "missing",
+            "delta": null
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              1.07558,
+              -3.749475
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              -1.344475,
+              7.49895
+            ]
+          }
+        }
+      },
+      {
+        "id": "BX07",
+        "label": "Southwest trapezoid",
+        "feature": "Lower east stem at two nearby crossings",
+        "reason": "Barely visible stem in 1951. Northwest wedge differs in 1924 with deep shade on the south.",
+        "uncertainty_m": 7,
+        "ref": [
+          84.0,
+          1201.5
+        ],
+        "quadrant": "SW",
+        "observations": {
+          "1924": {
+            "state": "missing",
+            "delta": null
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              0.0,
+              0.26782
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              3.495636,
+              1.071279
+            ]
+          }
+        }
+      },
+      {
+        "id": "BX08",
+        "label": "Lower fork",
+        "feature": "Southern east-west crossing over avenue",
+        "reason": "1951 west stem pale and east stem dark. Intersect approach axes through changing central median.",
+        "uncertainty_m": 7,
+        "ref": [
+          671.5,
+          1350.5
+        ],
+        "quadrant": "SW",
+        "observations": {
+          "1924": {
+            "state": "observed",
+            "delta": [
+              -4.571217,
+              4.285114
+            ]
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              1.613371,
+              -0.535639
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              -0.806685,
+              -0.26782
+            ]
+          }
+        }
+      },
+      {
+        "id": "BX09",
+        "label": "Southeast bend",
+        "feature": "Kink of through road where two northern legs meet",
+        "reason": "Western leg in shadow in 2024. Earlier pale fork broader and opening between arms differs. 2024 mark grazes roof shadow. Approach axes are ambiguous.",
+        "uncertainty_m": 6,
+        "ref": [
+          829.0,
+          1275.0
+        ],
+        "quadrant": "SE",
+        "observations": {
+          "1924": {
+            "state": "observed",
+            "delta": [
+              6.722377,
+              -6.963311
+            ]
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              -4.571217,
+              -3.749475
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              5.109007,
+              -2.946016
+            ]
+          }
+        }
+      },
+      {
+        "id": "BX11",
+        "label": "West park curve",
+        "feature": "Path from north meets sweeping drive",
+        "reason": "Branch obscured in 1996 and 1951. Different path junction in 1924. Reject continuity.",
+        "uncertainty_m": 6,
+        "ref": [
+          113.5,
+          490.0
+        ],
+        "quadrant": "NW",
+        "observations": {
+          "1924": {
+            "state": "missing",
+            "delta": null
+          },
+          "1951": {
+            "state": "missing",
+            "delta": null
+          },
+          "1996": {
+            "state": "missing",
+            "delta": null
+          }
+        }
+      },
+      {
+        "id": "BX12",
+        "label": "Curved park rim",
+        "feature": "Narrow drive across south walk at curved road",
+        "reason": "Drive may be a private entrance. Different lot and drive pattern earlier. Reject continuity.",
+        "uncertainty_m": 6,
+        "ref": [
+          445.5,
+          545.0
+        ],
+        "quadrant": "NW",
+        "observations": {
+          "1924": {
+            "state": "missing",
+            "delta": null
+          },
+          "1951": {
+            "state": "missing",
+            "delta": null
+          },
+          "1996": {
+            "state": "missing",
+            "delta": null
+          }
+        }
+      },
+      {
+        "id": "BX13",
+        "label": "West fork",
+        "feature": "Southern street projects into diagonal avenue",
+        "reason": "Modern arm enters through a curved flare. Older broad pale mouths lack lane divisions.",
+        "uncertainty_m": 7,
+        "ref": [
+          390.0,
+          899.5
+        ],
+        "quadrant": "SW",
+        "observations": {
+          "1924": {
+            "state": "observed",
+            "delta": [
+              2.151161,
+              -2.410377
+            ]
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              6.722377,
+              -3.481655
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              8.066853,
+              1.606918
+            ]
+          }
+        }
+      },
+      {
+        "id": "BX14",
+        "label": "East arm",
+        "feature": "Diagonal southern street projects into main road",
+        "reason": "Southern stem meets a former divided strip. Opposing northern branch absent. Do not anchor to markings. 1951 mark near dark strip may be north of road center.",
+        "uncertainty_m": 7,
+        "ref": [
+          953.5,
+          644.0
+        ],
+        "quadrant": "NE",
+        "observations": {
+          "1924": {
+            "state": "observed",
+            "delta": [
+              -4.571217,
+              -5.356393
+            ]
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              1.07558,
+              -1.606918
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              7.797958,
+              3.213836
+            ]
+          }
+        }
+      },
+      {
+        "id": "BX15",
+        "label": "Pond walk",
+        "feature": "Western path joins walk parallel to pond edge",
+        "reason": "Wide pale pavement in 1951. Earlier junction shaped as narrow split. Shoreline and path may move together.",
+        "uncertainty_m": 5,
+        "ref": [
+          322.5,
+          240.5
+        ],
+        "quadrant": "NW",
+        "observations": {
+          "1924": {
+            "state": "observed",
+            "delta": [
+              -5.377902,
+              -5.892032
+            ]
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              -4.302321,
+              -8.570229
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              0.268895,
+              -2.142557
+            ]
+          }
+        }
+      },
+      {
+        "id": "BX16",
+        "label": "Lower crossing",
+        "feature": "Southern stem joins lower east-west street",
+        "reason": "1951 and 1924 stems are broad or partly shaded. No clear northern leg.",
+        "uncertainty_m": 6,
+        "ref": [
+          176.5,
+          1421.5
+        ],
+        "quadrant": "SW",
+        "observations": {
+          "1924": {
+            "state": "observed",
+            "delta": [
+              2.420056,
+              2.142557
+            ]
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              0.0,
+              1.874738
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              -1.613371,
+              0.26782
+            ]
+          }
+        }
+      }
+    ],
+    "stats": {
+      "1924": {
+        "all": {
+          "attempted": 15,
+          "observed": 8,
+          "masked": 0,
+          "missing": 7,
+          "rmse": 6.3825,
+          "median": 6.2498,
+          "p95": 9.6787,
+          "maximum": 9.6787,
+          "mean_east": -1.21,
+          "mean_north": -1.3726
+        },
+        "NW": {
+          "attempted": 6,
+          "observed": 3,
+          "masked": 0,
+          "missing": 3,
+          "rmse": 6.3896,
+          "median": 6.234,
+          "p95": 7.9773,
+          "maximum": 7.9773,
+          "mean_east": -3.9438,
+          "mean_north": -0.8927
+        },
+        "NE": {
+          "attempted": 3,
+          "observed": 1,
+          "masked": 0,
+          "missing": 2,
+          "rmse": 7.0418,
+          "median": 7.0418,
+          "p95": 7.0418,
+          "maximum": 7.0418,
+          "mean_east": -4.5712,
+          "mean_north": -5.3564
+        },
+        "SW": {
+          "attempted": 5,
+          "observed": 3,
+          "masked": 0,
+          "missing": 2,
+          "rmse": 4.4775,
+          "median": 3.2322,
+          "p95": 6.2656,
+          "maximum": 6.2656,
+          "mean_east": 0.0,
+          "mean_north": 1.3391
+        },
+        "SE": {
+          "attempted": 1,
+          "observed": 1,
+          "masked": 0,
+          "missing": 0,
+          "rmse": 9.6787,
+          "median": 9.6787,
+          "p95": 9.6787,
+          "maximum": 9.6787,
+          "mean_east": 6.7224,
+          "mean_north": -6.9633
+        }
+      },
+      "1951": {
+        "all": {
+          "attempted": 15,
+          "observed": 12,
+          "masked": 0,
+          "missing": 3,
+          "rmse": 6.008,
+          "median": 3.887,
+          "p95": 12.7777,
+          "maximum": 12.7777,
+          "mean_east": -1.0084,
+          "mean_north": -3.1915
+        },
+        "NW": {
+          "attempted": 6,
+          "observed": 4,
+          "masked": 0,
+          "missing": 2,
+          "rmse": 6.1681,
+          "median": 5.1617,
+          "p95": 9.5895,
+          "maximum": 9.5895,
+          "mean_east": -2.4873,
+          "mean_north": -4.3521
+        },
+        "NE": {
+          "attempted": 3,
+          "observed": 2,
+          "masked": 0,
+          "missing": 1,
+          "rmse": 9.1381,
+          "median": 7.3557,
+          "p95": 12.7777,
+          "maximum": 12.7777,
+          "mean_east": -3.4956,
+          "mean_north": -5.7581
+        },
+        "SW": {
+          "attempted": 5,
+          "observed": 5,
+          "masked": 0,
+          "missing": 0,
+          "rmse": 3.975,
+          "median": 1.8747,
+          "p95": 7.5705,
+          "maximum": 7.5705,
+          "mean_east": 1.8823,
+          "mean_north": -1.1248
+        },
+        "SE": {
+          "attempted": 1,
+          "observed": 1,
+          "masked": 0,
+          "missing": 0,
+          "rmse": 5.9122,
+          "median": 5.9122,
+          "p95": 5.9122,
+          "maximum": 5.9122,
+          "mean_east": -4.5712,
+          "mean_north": -3.7495
+        }
+      },
+      "1996": {
+        "all": {
+          "attempted": 15,
+          "observed": 13,
+          "masked": 0,
+          "missing": 2,
+          "rmse": 5.0706,
+          "median": 3.6561,
+          "p95": 8.4343,
+          "maximum": 8.4343,
+          "mean_east": 2.7303,
+          "mean_north": 0.9477
+        },
+        "NW": {
+          "attempted": 6,
+          "observed": 4,
+          "masked": 0,
+          "missing": 2,
+          "rmse": 4.3308,
+          "median": 4.0228,
+          "p95": 5.97,
+          "maximum": 5.97,
+          "mean_east": 2.6217,
+          "mean_north": 0.6026
+        },
+        "NE": {
+          "attempted": 3,
+          "observed": 3,
+          "masked": 0,
+          "missing": 0,
+          "rmse": 5.2275,
+          "median": 2.9578,
+          "p95": 8.4343,
+          "maximum": 8.4343,
+          "mean_east": 4.0334,
+          "mean_north": 0.8927
+        },
+        "SW": {
+          "attempted": 5,
+          "observed": 5,
+          "masked": 0,
+          "missing": 0,
+          "rmse": 5.3378,
+          "median": 3.6561,
+          "p95": 8.2253,
+          "maximum": 8.2253,
+          "mean_east": 1.5596,
+          "mean_north": 2.0354
+        },
+        "SE": {
+          "attempted": 1,
+          "observed": 1,
+          "masked": 0,
+          "missing": 0,
+          "rmse": 5.8975,
+          "median": 5.8975,
+          "p95": 5.8975,
+          "maximum": 5.8975,
+          "mean_east": 5.109,
+          "mean_north": -2.946
+        }
+      }
+    }
+  },
+  "eastern_pkwy": {
+    "accepted": false,
+    "fitted": false,
+    "width": 1536,
+    "height": 1287,
+    "marks": [
+      {
+        "id": "BK01",
+        "label": "Northwest grid",
+        "feature": "North stem meets tree-lined road",
+        "reason": "Shade covers near lane. Older white gap may be a different passage. No defensible 1924 line.",
+        "uncertainty_m": 6,
+        "ref": [
+          80.5,
+          229.5
+        ],
+        "quadrant": "NW",
+        "observations": {
+          "1924": {
+            "state": "missing",
+            "delta": null
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              0.324641,
+              -4.52639
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              7.142105,
+              1.939882
+            ]
+          }
+        }
+      },
+      {
+        "id": "BK02",
+        "label": "Northwest wedge",
+        "feature": "Northwest wedge on broad arterial",
+        "reason": "Short connecting stem meeting arterial. Skew and shadow make road axes ambiguous.",
+        "uncertainty_m": 6,
+        "ref": [
+          319.0,
+          144.0
+        ],
+        "quadrant": "NW",
+        "observations": {
+          "1924": {
+            "state": "observed",
+            "delta": [
+              -3.246411,
+              -3.55645
+            ]
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              1.947847,
+              -15.195739
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              0.649282,
+              -0.323314
+            ]
+          }
+        }
+      },
+      {
+        "id": "BK03",
+        "label": "North plaza neck",
+        "feature": "Two major axes at north neck",
+        "reason": "Approach paths and channelization changed. 1924 broad junction lacks two legible midlines. 1951 mark may fall on triangular channelization.",
+        "uncertainty_m": 8,
+        "ref": [
+          472.0,
+          334.5
+        ],
+        "quadrant": "NW",
+        "observations": {
+          "1924": {
+            "state": "missing",
+            "delta": null
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              6.168182,
+              2.586509
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              -6.168182,
+              3.55645
+            ]
+          }
+        }
+      },
+      {
+        "id": "BK04",
+        "label": "Central island",
+        "feature": "Center of teardrop basin",
+        "reason": "Shape differs between surveys. 1924 shows an oval lawn or enclosure without a basin.",
+        "uncertainty_m": 4,
+        "ref": [
+          495.0,
+          470.0
+        ],
+        "quadrant": "NW",
+        "observations": {
+          "1924": {
+            "state": "missing",
+            "delta": null
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              -1.947847,
+              -4.203077
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              0.324641,
+              -0.323314
+            ]
+          }
+        }
+      },
+      {
+        "id": "BK05",
+        "label": "Parkway museum edge",
+        "feature": "Main carriageway at cross-axis to museum",
+        "reason": "Infer center from north street and median break. North and south access paths differ by epoch. 1924 mark may identify service road instead. Reject lane equivalence.",
+        "uncertainty_m": 7,
+        "ref": [
+          1235.5,
+          775.5
+        ],
+        "quadrant": "SE",
+        "observations": {
+          "1924": {
+            "state": "observed",
+            "delta": [
+              7.466746,
+              9.376094
+            ]
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              0.649282,
+              -6.142958
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              4.220335,
+              -1.616568
+            ]
+          }
+        }
+      },
+      {
+        "id": "BK06",
+        "label": "Eastern arterial",
+        "feature": "Main carriageway crossing eastern arterial",
+        "reason": "Multiple divided lanes. Abrupt tonal discontinuity through intersection in 1924. Do not bridge it.",
+        "uncertainty_m": 7,
+        "ref": [
+          1474.0,
+          836.5
+        ],
+        "quadrant": "SE",
+        "observations": {
+          "1924": {
+            "state": "missing",
+            "delta": null
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              -5.843541,
+              -3.879763
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              -2.272488,
+              -3.55645
+            ]
+          }
+        }
+      },
+      {
+        "id": "BK07",
+        "label": "Museum lot edge",
+        "feature": "Southwest paved parking edge at museum",
+        "reason": "Parking lot replaced earlier open surface. Boundary paths obscured. Keep only later readings.",
+        "uncertainty_m": 5,
+        "ref": [
+          1172.5,
+          1099.5
+        ],
+        "quadrant": "SE",
+        "observations": {
+          "1924": {
+            "state": "missing",
+            "delta": null
+          },
+          "1951": {
+            "state": "missing",
+            "delta": null
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              -0.973923,
+              3.233136
+            ]
+          }
+        }
+      },
+      {
+        "id": "BK08",
+        "label": "South plaza",
+        "feature": "Park approach meets transverse plaza drive",
+        "reason": "Northern fork carries different flows. Earlier pale surface lacks stable transverse axis.",
+        "uncertainty_m": 8,
+        "ref": [
+          541.5,
+          684.5
+        ],
+        "quadrant": "SW",
+        "observations": {
+          "1924": {
+            "state": "missing",
+            "delta": null
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              -1.298565,
+              -8.08284
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              -9.414593,
+              2.909822
+            ]
+          }
+        }
+      },
+      {
+        "id": "BK09",
+        "label": "Park entrance loop",
+        "feature": "Crown of park loop in line with splitter",
+        "reason": "Use loop apex only. 1924 stripe and missing splitter exclude earlier comparison.",
+        "uncertainty_m": 7,
+        "ref": [
+          551.5,
+          933.5
+        ],
+        "quadrant": "SW",
+        "observations": {
+          "1924": {
+            "state": "missing",
+            "delta": null
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              3.571053,
+              3.233136
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              -5.843541,
+              3.233136
+            ]
+          }
+        }
+      },
+      {
+        "id": "BK10",
+        "label": "Library walk",
+        "feature": "Walk at south tip of library grounds meets sidewalk",
+        "reason": "Different library site and horizontal band in 1924. Sidewalk margins and apparent path vary.",
+        "uncertainty_m": 5,
+        "ref": [
+          768.0,
+          917.5
+        ],
+        "quadrant": "SE",
+        "observations": {
+          "1924": {
+            "state": "missing",
+            "delta": null
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              -2.92177,
+              -6.789586
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              2.92177,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "id": "BK11",
+        "label": "Lower park edge",
+        "feature": "Residential tee meets park boundary road",
+        "reason": "Dark tree and pale roadway complicate center choice. Earlier view has no central painted line. 1951 center may include a median or shoulder.",
+        "uncertainty_m": 6,
+        "ref": [
+          269.0,
+          1022.5
+        ],
+        "quadrant": "SW",
+        "observations": {
+          "1924": {
+            "state": "observed",
+            "delta": [
+              -5.843541,
+              3.879763
+            ]
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              12.336363,
+              2.263195
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              -0.324641,
+              -0.646627
+            ]
+          }
+        }
+      },
+      {
+        "id": "BK12",
+        "label": "Southwest edge",
+        "feature": "Residential tee on park edge south of diagonal block",
+        "reason": "Southern image edge cuts road continuation. 1951 and 1924 approaches differ in contrast. 1924 reading may be on the walk or at a building gap. Reject street continuity.",
+        "uncertainty_m": 6,
+        "ref": [
+          132.5,
+          1229.0
+        ],
+        "quadrant": "SW",
+        "observations": {
+          "1924": {
+            "state": "observed",
+            "delta": [
+              -9.414593,
+              -7.436213
+            ]
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              3.246411,
+              -0.323314
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              -0.973923,
+              -8.08284
+            ]
+          }
+        }
+      },
+      {
+        "id": "BK13",
+        "label": "Upper grid",
+        "feature": "Diagonal arterial crosses oblique street at upper edge",
+        "reason": "North approach cropped. Dark west opening and wide east wedge in 1924. Modern turn lanes complicate comparison.",
+        "uncertainty_m": 7,
+        "ref": [
+          261.5,
+          32.0
+        ],
+        "quadrant": "NW",
+        "observations": {
+          "1924": {
+            "state": "observed",
+            "delta": [
+              1.947847,
+              -0.323314
+            ]
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              -2.272488,
+              -1.616568
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              3.895694,
+              0.646627
+            ]
+          }
+        }
+      },
+      {
+        "id": "BK15",
+        "label": "Southwest plaza",
+        "feature": "Western arc meets southwest approach from left",
+        "reason": "Street and park return descend into deep shade. Even 1924 bright plaza interrupts the arc. Extrapolated.",
+        "uncertainty_m": 8,
+        "ref": [
+          384.5,
+          668.5
+        ],
+        "quadrant": "SW",
+        "observations": {
+          "1924": {
+            "state": "observed",
+            "delta": [
+              -1.947847,
+              -1.939882
+            ]
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              0.324641,
+              -6.142958
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              1.298565,
+              -0.969941
+            ]
+          }
+        }
+      },
+      {
+        "id": "BK16",
+        "label": "Park corner",
+        "feature": "Western park road projected to plaza transverse axis",
+        "reason": "1924 lacks clear channel. Later movements and broad forks make center uncertain. Shares an approach with western arc.",
+        "uncertainty_m": 8,
+        "ref": [
+          447.5,
+          680.5
+        ],
+        "quadrant": "SW",
+        "observations": {
+          "1924": {
+            "state": "missing",
+            "delta": null
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              0.324641,
+              -8.406153
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              -2.597129,
+              -4.849704
+            ]
+          }
+        }
+      }
+    ],
+    "stats": {
+      "1924": {
+        "all": {
+          "attempted": 15,
+          "observed": 6,
+          "masked": 0,
+          "missing": 9,
+          "rmse": 7.8681,
+          "median": 5.9148,
+          "p95": 11.9972,
+          "maximum": 11.9972,
+          "mean_east": -1.8396,
+          "mean_north": -0.0
+        },
+        "NW": {
+          "attempted": 5,
+          "observed": 2,
+          "masked": 0,
+          "missing": 3,
+          "rmse": 3.6801,
+          "median": 3.3949,
+          "p95": 4.8153,
+          "maximum": 4.8153,
+          "mean_east": -0.6493,
+          "mean_north": -1.9399
+        },
+        "NE": {
+          "attempted": 0,
+          "observed": 0,
+          "masked": 0,
+          "missing": 0
+        },
+        "SW": {
+          "attempted": 6,
+          "observed": 3,
+          "masked": 0,
+          "missing": 3,
+          "rmse": 8.179,
+          "median": 7.0142,
+          "p95": 11.9972,
+          "maximum": 11.9972,
+          "mean_east": -5.7353,
+          "mean_north": -1.8321
+        },
+        "SE": {
+          "attempted": 4,
+          "observed": 1,
+          "masked": 0,
+          "missing": 3,
+          "rmse": 11.986,
+          "median": 11.986,
+          "p95": 11.986,
+          "maximum": 11.986,
+          "mean_east": 7.4667,
+          "mean_north": 9.3761
+        }
+      },
+      "1951": {
+        "all": {
+          "attempted": 15,
+          "observed": 14,
+          "masked": 0,
+          "missing": 1,
+          "rmse": 7.737,
+          "median": 6.4329,
+          "p95": 15.3201,
+          "maximum": 15.3201,
+          "mean_east": 1.0435,
+          "mean_north": -4.0876
+        },
+        "NW": {
+          "attempted": 5,
+          "observed": 5,
+          "masked": 0,
+          "missing": 0,
+          "rmse": 8.1151,
+          "median": 4.6325,
+          "p95": 15.3201,
+          "maximum": 15.3201,
+          "mean_east": 0.8441,
+          "mean_north": -4.5911
+        },
+        "NE": {
+          "attempted": 0,
+          "observed": 0,
+          "masked": 0,
+          "missing": 0
+        },
+        "SW": {
+          "attempted": 6,
+          "observed": 6,
+          "masked": 0,
+          "missing": 0,
+          "rmse": 7.8186,
+          "median": 7.169,
+          "p95": 12.5422,
+          "maximum": 12.5422,
+          "mean_east": 3.0841,
+          "mean_north": -2.9098
+        },
+        "SE": {
+          "attempted": 4,
+          "observed": 3,
+          "masked": 0,
+          "missing": 1,
+          "rmse": 6.8797,
+          "median": 7.0142,
+          "p95": 7.3916,
+          "maximum": 7.3916,
+          "mean_east": -2.7053,
+          "mean_north": -5.6041
+        }
+      },
+      "1996": {
+        "all": {
+          "attempted": 15,
+          "observed": 15,
+          "masked": 0,
+          "missing": 0,
+          "rmse": 5.3001,
+          "median": 4.2205,
+          "p95": 9.854,
+          "maximum": 9.854,
+          "mean_east": -0.5411,
+          "mean_north": -0.3233
+        },
+        "NW": {
+          "attempted": 5,
+          "observed": 5,
+          "masked": 0,
+          "missing": 0,
+          "rmse": 4.9355,
+          "median": 3.949,
+          "p95": 7.4009,
+          "maximum": 7.4009,
+          "mean_east": 1.1687,
+          "mean_north": 1.0993
+        },
+        "NE": {
+          "attempted": 0,
+          "observed": 0,
+          "masked": 0,
+          "missing": 0
+        },
+        "SW": {
+          "attempted": 6,
+          "observed": 6,
+          "masked": 0,
+          "missing": 0,
+          "rmse": 6.3429,
+          "median": 6.0898,
+          "p95": 9.854,
+          "maximum": 9.854,
+          "mean_east": -2.9759,
+          "mean_north": -1.401
+        },
+        "SE": {
+          "attempted": 4,
+          "observed": 4,
+          "masked": 0,
+          "missing": 0,
+          "rmse": 3.8136,
+          "median": 3.7986,
+          "p95": 4.5193,
+          "maximum": 4.5193,
+          "mean_east": 0.9739,
+          "mean_north": -0.485
+        }
+      }
+    }
+  },
+  "union_square": {
+    "accepted": false,
+    "fitted": false,
+    "width": 1460,
+    "height": 1520,
+    "marks": [
+      {
+        "id": "MN01",
+        "label": "Fifth Ave at E 18 St",
+        "feature": "Pavement axis crossing",
+        "reason": "1924 and 1951 crossing in deep shadow. Later axis inferred through broken sun patches.",
+        "uncertainty_m": 5.5,
+        "ref": [
+          420.0,
+          141.5
+        ],
+        "quadrant": "NW",
+        "observations": {
+          "1924": {
+            "state": "missing",
+            "delta": null
+          },
+          "1951": {
+            "state": "missing",
+            "delta": null
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              -1.343084,
+              4.563362
+            ]
+          }
+        }
+      },
+      {
+        "id": "MN02",
+        "label": "Fifth Ave at E 17 St",
+        "feature": "Pavement axis crossing",
+        "reason": "1924 seam at junction. 1951 shadow hides cross street. 2024 partially shaded.",
+        "uncertainty_m": 5,
+        "ref": [
+          343.0,
+          281.0
+        ],
+        "quadrant": "NW",
+        "observations": {
+          "1924": {
+            "state": "missing",
+            "delta": null
+          },
+          "1951": {
+            "state": "missing",
+            "delta": null
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              -2.014626,
+              1.140841
+            ]
+          }
+        }
+      },
+      {
+        "id": "MN03",
+        "label": "Fifth Ave at E 15 St",
+        "feature": "Pavement axis crossing",
+        "reason": "1924 and 1951 west approach lost to shade or glare. 1996 strong skew in lit corner, inferred between both approaches.",
+        "uncertainty_m": 6,
+        "ref": [
+          174.0,
+          573.5
+        ],
+        "quadrant": "NW",
+        "observations": {
+          "1924": {
+            "state": "missing",
+            "delta": null
+          },
+          "1951": {
+            "state": "missing",
+            "delta": null
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              0.671542,
+              -3.194353
+            ]
+          }
+        }
+      },
+      {
+        "id": "MN04",
+        "label": "Fifth Ave at E 14 St",
+        "feature": "Pavement axis crossing",
+        "reason": "1924 shadow covers west and center. 1951 broad east approach visible and west partly lost. Axis sensitive to carriageway width.",
+        "uncertainty_m": 7,
+        "ref": [
+          87.5,
+          754.0
+        ],
+        "quadrant": "NW",
+        "observations": {
+          "1924": {
+            "state": "missing",
+            "delta": null
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              0.223847,
+              0.684504
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              -1.343084,
+              1.369009
+            ]
+          }
+        }
+      },
+      {
+        "id": "MN05",
+        "label": "Broadway at E 19 St",
+        "feature": "Pavement axis crossing",
+        "reason": "1924 east mouth and Broadway edges legible across shade transition. 1951 west joins shadow. Modern Broadway narrowed.",
+        "uncertainty_m": 6,
+        "ref": [
+          760.5,
+          133.5
+        ],
+        "quadrant": "NE",
+        "observations": {
+          "1924": {
+            "state": "observed",
+            "delta": [
+              2.686168,
+              -4.107026
+            ]
+          },
+          "1951": {
+            "state": "missing",
+            "delta": null
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              3.581558,
+              -2.053513
+            ]
+          }
+        }
+      },
+      {
+        "id": "MN06",
+        "label": "Broadway at E 18 St",
+        "feature": "Pavement axis crossing",
+        "reason": "1924 lower junction distinct from seam above. 1951 visible mosaic break. Modern Broadway pavement reallocated.",
+        "uncertainty_m": 6,
+        "ref": [
+          734.0,
+          300.5
+        ],
+        "quadrant": "NE",
+        "observations": {
+          "1924": {
+            "state": "observed",
+            "delta": [
+              4.029252,
+              -7.529547
+            ]
+          },
+          "1951": {
+            "state": "missing",
+            "delta": null
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              2.014626,
+              -2.966185
+            ]
+          }
+        }
+      },
+      {
+        "id": "MN07",
+        "label": "Park Ave S at E 20 St",
+        "feature": "Pavement axis crossing",
+        "reason": "Broad street. Early west approach in shade with east corners defining cross axis. Later divided median and crossing setbacks.",
+        "uncertainty_m": 7,
+        "ref": [
+          1188.0,
+          171.0
+        ],
+        "quadrant": "NE",
+        "observations": {
+          "1924": {
+            "state": "observed",
+            "delta": [
+              -0.671542,
+              -5.247866
+            ]
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              0.671542,
+              -4.335194
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              -0.223847,
+              -2.053513
+            ]
+          }
+        }
+      },
+      {
+        "id": "MN08",
+        "label": "Park Ave S at E 19 St",
+        "feature": "Pavement axis crossing",
+        "reason": "1924 southeast mouth visible, north partly shadowed. 1951 seam cuts crossing. 2024 deep shade.",
+        "uncertainty_m": 7,
+        "ref": [
+          1107.5,
+          314.0
+        ],
+        "quadrant": "NE",
+        "observations": {
+          "1924": {
+            "state": "observed",
+            "delta": [
+              3.581558,
+              -1.369009
+            ]
+          },
+          "1951": {
+            "state": "missing",
+            "delta": null
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              0.671542,
+              -1.140841
+            ]
+          }
+        }
+      },
+      {
+        "id": "MN09",
+        "label": "Union Sq E at E 17 St",
+        "feature": "Pavement axis crossing",
+        "reason": "1924 broad open junction by park walk. 1951 no clear west mouth. Skew, islands and plaza edge undermine stability.",
+        "uncertainty_m": 7.5,
+        "ref": [
+          951.0,
+          606.5
+        ],
+        "quadrant": "NE",
+        "observations": {
+          "1924": {
+            "state": "observed",
+            "delta": [
+              2.686168,
+              -6.160539
+            ]
+          },
+          "1951": {
+            "state": "missing",
+            "delta": null
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              1.566931,
+              2.053513
+            ]
+          }
+        }
+      },
+      {
+        "id": "MN10",
+        "label": "Irving Pl at E 17 St",
+        "feature": "Pavement axis crossing",
+        "reason": "1924 northwest corner bright and southeast return visible. 1951 west approach lost. Later shade between approaches.",
+        "uncertainty_m": 6,
+        "ref": [
+          1262.0,
+          766.0
+        ],
+        "quadrant": "SE",
+        "observations": {
+          "1924": {
+            "state": "observed",
+            "delta": [
+              5.596184,
+              -3.878858
+            ]
+          },
+          "1951": {
+            "state": "missing",
+            "delta": null
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              -1.343084,
+              -0.912672
+            ]
+          }
+        }
+      },
+      {
+        "id": "MN11",
+        "label": "Irving Pl at E 16 St",
+        "feature": "Pavement axis crossing",
+        "reason": "1924 east mouth and southwest line bracket crossing. 1951 west in shade with indistinct south corner. Modern center dark.",
+        "uncertainty_m": 6.5,
+        "ref": [
+          1182.0,
+          909.5
+        ],
+        "quadrant": "SE",
+        "observations": {
+          "1924": {
+            "state": "observed",
+            "delta": [
+              3.133863,
+              -1.825345
+            ]
+          },
+          "1951": {
+            "state": "missing",
+            "delta": null
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              -1.343084,
+              -1.369009
+            ]
+          }
+        }
+      },
+      {
+        "id": "MN12",
+        "label": "University Pl at E 14 St",
+        "feature": "Pavement axis crossing",
+        "reason": "1924 and 1951 open space merges with roadway. Later use through avenue by park corner, realignment possible.",
+        "uncertainty_m": 5.5,
+        "ref": [
+          443.0,
+          939.5
+        ],
+        "quadrant": "SW",
+        "observations": {
+          "1924": {
+            "state": "missing",
+            "delta": null
+          },
+          "1951": {
+            "state": "missing",
+            "delta": null
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              2.910016,
+              -0.912672
+            ]
+          }
+        }
+      },
+      {
+        "id": "MN13",
+        "label": "University Pl at E 12 St",
+        "feature": "Pavement axis crossing",
+        "reason": "Early west street in shade, east corners clearer. Offset between approaches. Later south corner in shade.",
+        "uncertainty_m": 6.5,
+        "ref": [
+          242.0,
+          1254.0
+        ],
+        "quadrant": "SW",
+        "observations": {
+          "1924": {
+            "state": "observed",
+            "delta": [
+              2.686168,
+              -0.912672
+            ]
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              3.805405,
+              -1.369009
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              1.566931,
+              -0.456336
+            ]
+          }
+        }
+      },
+      {
+        "id": "MN14",
+        "label": "University Pl at E 11 St",
+        "feature": "Pavement axis crossing",
+        "reason": "1924 south edges converge. 1951 east mouth in bright light and loose west corner. 2024 central shade.",
+        "uncertainty_m": 5.5,
+        "ref": [
+          145.5,
+          1408.0
+        ],
+        "quadrant": "SW",
+        "observations": {
+          "1924": {
+            "state": "observed",
+            "delta": [
+              2.238474,
+              -0.456336
+            ]
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              5.148489,
+              2.281681
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              -0.223847,
+              0.228168
+            ]
+          }
+        }
+      },
+      {
+        "id": "MN15",
+        "label": "Broadway at E 13 St",
+        "feature": "Pavement axis crossing",
+        "reason": "1924 east approach partly washed out, west edge readable. 1951 west disappears. Broadway narrowing could move the perceived axis.",
+        "uncertainty_m": 6.5,
+        "ref": [
+          593.0,
+          1235.5
+        ],
+        "quadrant": "SW",
+        "observations": {
+          "1924": {
+            "state": "observed",
+            "delta": [
+              2.910016,
+              0.228168
+            ]
+          },
+          "1951": {
+            "state": "missing",
+            "delta": null
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              0.447695,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "id": "MN16",
+        "label": "Broadway at E 12 St",
+        "feature": "Pavement axis crossing",
+        "reason": "Early shadow consumes crossing in both 1924 and 1951. Modern road allocation differs.",
+        "uncertainty_m": 5,
+        "ref": [
+          562.0,
+          1423.5
+        ],
+        "quadrant": "SW",
+        "observations": {
+          "1924": {
+            "state": "missing",
+            "delta": null
+          },
+          "1951": {
+            "state": "missing",
+            "delta": null
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              0.895389,
+              -0.684504
+            ]
+          }
+        }
+      },
+      {
+        "id": "MN17",
+        "label": "Fourth Ave at E 13 St",
+        "feature": "Pavement axis crossing",
+        "reason": "Skewed crossing. 1951 merge with west shadow. Dividers or painted refuge change apparent roadway center.",
+        "uncertainty_m": 6,
+        "ref": [
+          797.0,
+          1342.5
+        ],
+        "quadrant": "SE",
+        "observations": {
+          "1924": {
+            "state": "observed",
+            "delta": [
+              0.447695,
+              -1.369009
+            ]
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              2.910016,
+              -1.140841
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              0.895389,
+              -1.369009
+            ]
+          }
+        }
+      },
+      {
+        "id": "MN18",
+        "label": "Third Ave at E 14 St",
+        "feature": "Pavement axis crossing",
+        "reason": "1924 elevated structure covers ground. Similar dark longitudinal band in 1951, elevation unresolved. 2024 strong shadow on east.",
+        "uncertainty_m": 7,
+        "ref": [
+          1306.5,
+          1400.0
+        ],
+        "quadrant": "SE",
+        "observations": {
+          "1924": {
+            "state": "missing",
+            "delta": null
+          },
+          "1951": {
+            "state": "missing",
+            "delta": null
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              0.447695,
+              0.912672
+            ]
+          }
+        }
+      }
+    ],
+    "stats": {
+      "1924": {
+        "all": {
+          "attempted": 18,
+          "observed": 11,
+          "masked": 0,
+          "missing": 7,
+          "rmse": 4.9383,
+          "median": 3.8343,
+          "p95": 8.5398,
+          "maximum": 8.5398,
+          "mean_east": 2.6658,
+          "mean_north": -2.9662
+        },
+        "NW": {
+          "attempted": 4,
+          "observed": 0,
+          "masked": 0,
+          "missing": 4
+        },
+        "NE": {
+          "attempted": 5,
+          "observed": 5,
+          "masked": 0,
+          "missing": 0,
+          "rmse": 6.0807,
+          "median": 5.2907,
+          "p95": 8.5398,
+          "maximum": 8.5398,
+          "mean_east": 2.4623,
+          "mean_north": -4.8828
+        },
+        "SW": {
+          "attempted": 5,
+          "observed": 3,
+          "masked": 0,
+          "missing": 2,
+          "rmse": 2.6949,
+          "median": 2.837,
+          "p95": 2.9189,
+          "maximum": 2.9189,
+          "mean_east": 2.6116,
+          "mean_north": -0.3803
+        },
+        "SE": {
+          "attempted": 4,
+          "observed": 3,
+          "masked": 0,
+          "missing": 1,
+          "rmse": 4.531,
+          "median": 3.6267,
+          "p95": 6.809,
+          "maximum": 6.809,
+          "mean_east": 3.0592,
+          "mean_north": -2.3577
+        }
+      },
+      "1951": {
+        "all": {
+          "attempted": 18,
+          "observed": 5,
+          "masked": 0,
+          "missing": 13,
+          "rmse": 3.9396,
+          "median": 4.0442,
+          "p95": 5.6314,
+          "maximum": 5.6314,
+          "mean_east": 2.5519,
+          "mean_north": -0.7758
+        },
+        "NW": {
+          "attempted": 4,
+          "observed": 1,
+          "masked": 0,
+          "missing": 3,
+          "rmse": 0.7202,
+          "median": 0.7202,
+          "p95": 0.7202,
+          "maximum": 0.7202,
+          "mean_east": 0.2238,
+          "mean_north": 0.6845
+        },
+        "NE": {
+          "attempted": 5,
+          "observed": 1,
+          "masked": 0,
+          "missing": 4,
+          "rmse": 4.3869,
+          "median": 4.3869,
+          "p95": 4.3869,
+          "maximum": 4.3869,
+          "mean_east": 0.6715,
+          "mean_north": -4.3352
+        },
+        "SW": {
+          "attempted": 5,
+          "observed": 2,
+          "masked": 0,
+          "missing": 3,
+          "rmse": 4.9025,
+          "median": 4.8378,
+          "p95": 5.6314,
+          "maximum": 5.6314,
+          "mean_east": 4.4769,
+          "mean_north": 0.4563
+        },
+        "SE": {
+          "attempted": 4,
+          "observed": 1,
+          "masked": 0,
+          "missing": 3,
+          "rmse": 3.1257,
+          "median": 3.1257,
+          "p95": 3.1257,
+          "maximum": 3.1257,
+          "mean_east": 2.91,
+          "mean_north": -1.1408
+        }
+      },
+      "1996": {
+        "all": {
+          "attempted": 18,
+          "observed": 18,
+          "masked": 0,
+          "missing": 0,
+          "rmse": 2.4549,
+          "median": 1.9178,
+          "p95": 4.7569,
+          "maximum": 4.7569,
+          "mean_east": 0.4353,
+          "mean_north": -0.3803
+        },
+        "NW": {
+          "attempted": 4,
+          "observed": 4,
+          "masked": 0,
+          "missing": 0,
+          "rmse": 3.2527,
+          "median": 2.7897,
+          "p95": 4.7569,
+          "maximum": 4.7569,
+          "mean_east": -1.0073,
+          "mean_north": 0.9697
+        },
+        "NE": {
+          "attempted": 5,
+          "observed": 5,
+          "masked": 0,
+          "missing": 0,
+          "rmse": 2.9187,
+          "median": 2.5831,
+          "p95": 4.1285,
+          "maximum": 4.1285,
+          "mean_east": 1.5222,
+          "mean_north": -1.2321
+        },
+        "SW": {
+          "attempted": 5,
+          "observed": 5,
+          "masked": 0,
+          "missing": 0,
+          "rmse": 1.6455,
+          "median": 1.1271,
+          "p95": 3.0498,
+          "maximum": 3.0498,
+          "mean_east": 1.1192,
+          "mean_north": -0.3651
+        },
+        "SE": {
+          "attempted": 4,
+          "observed": 4,
+          "masked": 0,
+          "missing": 0,
+          "rmse": 1.5831,
+          "median": 1.6298,
+          "p95": 1.9178,
+          "maximum": 1.9178,
+          "mean_east": -0.3358,
+          "mean_north": -0.6845
+        }
+      }
+    }
+  },
+  "astoria_33_31": {
+    "accepted": false,
+    "fitted": false,
+    "width": 1323,
+    "height": 1331,
+    "marks": [
+      {
+        "id": "QN01",
+        "label": "29 St at 30 Dr",
+        "feature": "Pavement axis crossing",
+        "reason": "1924 possible T or undeveloped connection. 1951 dark crossing though four mouths visible. Upper scene edge.",
+        "uncertainty_m": 7,
+        "ref": [
+          189.5,
+          86.5
+        ],
+        "quadrant": "NW",
+        "observations": {
+          "1924": {
+            "state": "missing",
+            "delta": null
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              -2.012442,
+              7.30423
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              0.447209,
+              0.456514
+            ]
+          }
+        }
+      },
+      {
+        "id": "QN02",
+        "label": "33 St at 30 Ave",
+        "feature": "Pavement axis crossing",
+        "reason": "1924 and 1951 north approach lost at crop limit. Later box and crossings visible with short northern arm.",
+        "uncertainty_m": 5.5,
+        "ref": [
+          1049.0,
+          31.5
+        ],
+        "quadrant": "NE",
+        "observations": {
+          "1924": {
+            "state": "missing",
+            "delta": null
+          },
+          "1951": {
+            "state": "missing",
+            "delta": null
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              -0.223605,
+              -1.5978
+            ]
+          }
+        }
+      },
+      {
+        "id": "QN03",
+        "label": "34 St at 30 Ave",
+        "feature": "Pavement axis crossing",
+        "reason": "1924 south corner partly washed out. 1951 diffuse dark road with brighter curbs. 1996 skewed box and 2024 broad painted crossing.",
+        "uncertainty_m": 6,
+        "ref": [
+          1199.0,
+          124.0
+        ],
+        "quadrant": "NE",
+        "observations": {
+          "1924": {
+            "state": "observed",
+            "delta": [
+              3.577674,
+              -2.282572
+            ]
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              2.236046,
+              6.162944
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              1.788837,
+              -2.739086
+            ]
+          }
+        }
+      },
+      {
+        "id": "QN04",
+        "label": "29 St at 31 Ave",
+        "feature": "Pavement axis crossing",
+        "reason": "West approach short. 1924 southeast glare and indistinct east edge. 1951 east and west approaches dark but bounded.",
+        "uncertainty_m": 6,
+        "ref": [
+          57.0,
+          298.5
+        ],
+        "quadrant": "NW",
+        "observations": {
+          "1924": {
+            "state": "observed",
+            "delta": [
+              1.788837,
+              -5.021658
+            ]
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              -0.670814,
+              6.391201
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              -0.223605,
+              -2.054315
+            ]
+          }
+        }
+      },
+      {
+        "id": "QN05",
+        "label": "30 St at 31 Ave",
+        "feature": "Pavement axis crossing",
+        "reason": "1924 northeast corner interrupted by bright patch. 1951 west boundary changes brightness and east mouth fuzzy. Later pavement repair.",
+        "uncertainty_m": 6,
+        "ref": [
+          212.0,
+          388.0
+        ],
+        "quadrant": "NW",
+        "observations": {
+          "1924": {
+            "state": "observed",
+            "delta": [
+              4.695697,
+              -4.336887
+            ]
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              0.0,
+              4.336887
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              -1.788837,
+              -2.054315
+            ]
+          }
+        }
+      },
+      {
+        "id": "QN06",
+        "label": "32 St at 31 Ave",
+        "feature": "Pavement axis crossing",
+        "reason": "1924 shadow or open parcel merges southwest approach. 1951 broad unmarked junction, four short curb returns.",
+        "uncertainty_m": 6,
+        "ref": [
+          514.0,
+          569.0
+        ],
+        "quadrant": "NW",
+        "observations": {
+          "1924": {
+            "state": "missing",
+            "delta": null
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              -1.118023,
+              6.391201
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              -0.670814,
+              -2.282572
+            ]
+          }
+        }
+      },
+      {
+        "id": "QN07",
+        "label": "34 St at 31 Ave",
+        "feature": "Pavement axis crossing",
+        "reason": "1924 northwest overexposed, but south roadway edges distinct. 1951 pale corner returns in dark street field.",
+        "uncertainty_m": 5.5,
+        "ref": [
+          813.5,
+          753.0
+        ],
+        "quadrant": "SE",
+        "observations": {
+          "1924": {
+            "state": "observed",
+            "delta": [
+              10.062209,
+              0.456514
+            ]
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              0.0,
+              5.70643
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              0.894419,
+              -1.369543
+            ]
+          }
+        }
+      },
+      {
+        "id": "QN08",
+        "label": "36 St at 31 Ave",
+        "feature": "Pavement axis crossing",
+        "reason": "1924 long diagonal approach with undeveloped adjacent lots. 1951 opposite corners clear enough to infer axes.",
+        "uncertainty_m": 5,
+        "ref": [
+          1115.5,
+          925.0
+        ],
+        "quadrant": "SE",
+        "observations": {
+          "1924": {
+            "state": "observed",
+            "delta": [
+              15.205115,
+              -5.249915
+            ]
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              0.223605,
+              1.826058
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              0.0,
+              -3.423858
+            ]
+          }
+        }
+      },
+      {
+        "id": "QN09",
+        "label": "37 St at 31 Ave",
+        "feature": "Pavement axis crossing",
+        "reason": "1924 east approach clipped and upper corner washed out. 1951 east arm short with visible boundaries.",
+        "uncertainty_m": 5,
+        "ref": [
+          1270.5,
+          1021.5
+        ],
+        "quadrant": "SE",
+        "observations": {
+          "1924": {
+            "state": "missing",
+            "delta": null
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              -0.894419,
+              6.162944
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              0.0,
+              -0.913029
+            ]
+          }
+        }
+      },
+      {
+        "id": "QN10",
+        "label": "33 St at Broadway",
+        "feature": "Pavement axis crossing",
+        "reason": "1924 bright margins at four corners. 1951 dark crossing bracketed by pale returns. 2024 northwest corner obscured.",
+        "uncertainty_m": 5,
+        "ref": [
+          309.5,
+          1239.5
+        ],
+        "quadrant": "SW",
+        "observations": {
+          "1924": {
+            "state": "observed",
+            "delta": [
+              5.590116,
+              -4.793401
+            ]
+          },
+          "1951": {
+            "state": "observed",
+            "delta": [
+              -2.459651,
+              5.478173
+            ]
+          },
+          "1996": {
+            "state": "observed",
+            "delta": [
+              -0.894419,
+              -1.141286
+            ]
+          }
+        }
+      }
+    ],
+    "stats": {
+      "1924": {
+        "all": {
+          "attempted": 10,
+          "observed": 6,
+          "masked": 0,
+          "missing": 4,
+          "rmse": 9.1444,
+          "median": 6.8779,
+          "p95": 16.0859,
+          "maximum": 16.0859,
+          "mean_east": 6.8199,
+          "mean_north": -3.538
+        },
+        "NW": {
+          "attempted": 4,
+          "observed": 2,
+          "masked": 0,
+          "missing": 2,
+          "rmse": 5.8854,
+          "median": 5.8614,
+          "p95": 6.392,
+          "maximum": 6.392,
+          "mean_east": 3.2423,
+          "mean_north": -4.6793
+        },
+        "NE": {
+          "attempted": 2,
+          "observed": 1,
+          "masked": 0,
+          "missing": 1,
+          "rmse": 4.2438,
+          "median": 4.2438,
+          "p95": 4.2438,
+          "maximum": 4.2438,
+          "mean_east": 3.5777,
+          "mean_north": -2.2826
+        },
+        "SW": {
+          "attempted": 1,
+          "observed": 1,
+          "masked": 0,
+          "missing": 0,
+          "rmse": 7.3638,
+          "median": 7.3638,
+          "p95": 7.3638,
+          "maximum": 7.3638,
+          "mean_east": 5.5901,
+          "mean_north": -4.7934
+        },
+        "SE": {
+          "attempted": 3,
+          "observed": 2,
+          "masked": 0,
+          "missing": 1,
+          "rmse": 13.4204,
+          "median": 13.0792,
+          "p95": 16.0859,
+          "maximum": 16.0859,
+          "mean_east": 12.6337,
+          "mean_north": -2.3967
+        }
+      },
+      "1951": {
+        "all": {
+          "attempted": 10,
+          "observed": 9,
+          "masked": 0,
+          "missing": 1,
+          "rmse": 5.9008,
+          "median": 6.2275,
+          "p95": 7.5764,
+          "maximum": 7.5764,
+          "mean_east": -0.5217,
+          "mean_north": 5.5289
+        },
+        "NW": {
+          "attempted": 4,
+          "observed": 4,
+          "masked": 0,
+          "missing": 0,
+          "rmse": 6.3167,
+          "median": 6.4573,
+          "p95": 7.5764,
+          "maximum": 7.5764,
+          "mean_east": -0.9503,
+          "mean_north": 6.1059
+        },
+        "NE": {
+          "attempted": 2,
+          "observed": 1,
+          "masked": 0,
+          "missing": 1,
+          "rmse": 6.556,
+          "median": 6.556,
+          "p95": 6.556,
+          "maximum": 6.556,
+          "mean_east": 2.236,
+          "mean_north": 6.1629
+        },
+        "SW": {
+          "attempted": 1,
+          "observed": 1,
+          "masked": 0,
+          "missing": 0,
+          "rmse": 6.005,
+          "median": 6.005,
+          "p95": 6.005,
+          "maximum": 6.005,
+          "mean_east": -2.4597,
+          "mean_north": 5.4782
+        },
+        "SE": {
+          "attempted": 3,
+          "observed": 3,
+          "masked": 0,
+          "missing": 0,
+          "rmse": 4.991,
+          "median": 5.7064,
+          "p95": 6.2275,
+          "maximum": 6.2275,
+          "mean_east": -0.2236,
+          "mean_north": 4.5651
+        }
+      },
+      "1996": {
+        "all": {
+          "attempted": 10,
+          "observed": 10,
+          "masked": 0,
+          "missing": 0,
+          "rmse": 2.2,
+          "median": 1.8511,
+          "p95": 3.4239,
+          "maximum": 3.4239,
+          "mean_east": -0.0671,
+          "mean_north": -1.7119
+        },
+        "NW": {
+          "attempted": 4,
+          "observed": 4,
+          "masked": 0,
+          "missing": 0,
+          "rmse": 2.1071,
+          "median": 2.2228,
+          "p95": 2.724,
+          "maximum": 2.724,
+          "mean_east": -0.559,
+          "mean_north": -1.4837
+        },
+        "NE": {
+          "attempted": 2,
+          "observed": 2,
+          "masked": 0,
+          "missing": 0,
+          "rmse": 2.5793,
+          "median": 2.4424,
+          "p95": 3.2715,
+          "maximum": 3.2715,
+          "mean_east": 0.7826,
+          "mean_north": -2.1684
+        },
+        "SW": {
+          "attempted": 1,
+          "observed": 1,
+          "masked": 0,
+          "missing": 0,
+          "rmse": 1.45,
+          "median": 1.45,
+          "p95": 1.45,
+          "maximum": 1.45,
+          "mean_east": -0.8944,
+          "mean_north": -1.1413
+        },
+        "SE": {
+          "attempted": 3,
+          "observed": 3,
+          "masked": 0,
+          "missing": 0,
+          "rmse": 2.2533,
+          "median": 1.6357,
+          "p95": 3.4239,
+          "maximum": 3.4239,
+          "mean_east": 0.2981,
+          "mean_north": -1.9021
+        }
+      }
+    }
+  }
+}

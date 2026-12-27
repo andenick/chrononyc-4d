@@ -1,0 +1,769 @@
+{
+  "public": false,
+  "accepted": false,
+  "pilots": {
+    "charlotte_st": {
+      "rect": [
+        -277.0569899995653,
+        -352.06543056771284,
+        416.92203720052777,
+        337.05171060477824
+      ],
+      "xy": [
+        [
+          -277.05699,
+          -259.19613
+        ],
+        [
+          -174.04448,
+          -194.5914
+        ],
+        [
+          -104.91766,
+          -148.15675
+        ],
+        [
+          -53.41141,
+          -88.93574
+        ],
+        [
+          -9.36,
+          -35.09846
+        ],
+        [
+          39.4354,
+          -5.48796
+        ],
+        [
+          183.78846,
+          7.29839
+        ],
+        [
+          250.88213,
+          20.75771
+        ],
+        [
+          312.5541,
+          49.02228
+        ],
+        [
+          416.92204,
+          131.79709
+        ]
+      ],
+      "screen_uniform_xz": [
+        [
+          -277.05699,
+          259.19613
+        ],
+        [
+          -174.04448,
+          194.5914
+        ],
+        [
+          -104.91766,
+          148.15675
+        ],
+        [
+          -53.41141,
+          88.93574
+        ],
+        [
+          -9.36,
+          35.09846
+        ],
+        [
+          39.4354,
+          5.48796
+        ],
+        [
+          183.78846,
+          -7.29839
+        ],
+        [
+          250.88213,
+          -20.75771
+        ],
+        [
+          312.5541,
+          -49.02228
+        ],
+        [
+          416.92204,
+          -131.79709
+        ]
+      ],
+      "fallback_displacement_m": 1.2591,
+      "direct": {
+        "0": {
+          "length": 824.3922,
+          "supported": 258.5735,
+          "roadbed": 258.5735,
+          "sidewalk": 0.0,
+          "curb_points": 0
+        },
+        "-1.65": {
+          "length": 823.2466,
+          "supported": 255.7398,
+          "roadbed": 255.7398,
+          "sidewalk": 0.0,
+          "curb_points": 0
+        },
+        "1.65": {
+          "length": 823.1687,
+          "supported": 261.3879,
+          "roadbed": 261.3879,
+          "sidewalk": 0.0,
+          "curb_points": 0
+        },
+        "-2.3675": {
+          "length": 822.7485,
+          "supported": 254.5076,
+          "roadbed": 254.5076,
+          "sidewalk": 0.0,
+          "curb_points": 0
+        },
+        "-0.9325": {
+          "length": 823.7448,
+          "supported": 256.972,
+          "roadbed": 256.972,
+          "sidewalk": 0.0,
+          "curb_points": 0
+        },
+        "0.9325": {
+          "length": 823.7007,
+          "supported": 260.164,
+          "roadbed": 260.164,
+          "sidewalk": 0.0,
+          "curb_points": 0
+        },
+        "2.3675": {
+          "length": 822.6367,
+          "supported": 262.6117,
+          "roadbed": 262.6117,
+          "sidewalk": 0.0,
+          "curb_points": 0
+        },
+        "core_m2": {
+          "area": 362.658,
+          "supported": 113.7681,
+          "roadbed": 113.7681,
+          "sidewalk": 0.0
+        },
+        "splat_GT127_samples": {
+          "n": 3298,
+          "rgba": [
+            3298,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "plus20E": {
+        "0": {
+          "length": 798.8656,
+          "supported": 238.2313,
+          "roadbed": 163.7643,
+          "sidewalk": 17.9179,
+          "curb_points": 1
+        },
+        "-1.65": {
+          "length": 797.7201,
+          "supported": 235.4016,
+          "roadbed": 163.0643,
+          "sidewalk": 5.6033,
+          "curb_points": 1
+        },
+        "1.65": {
+          "length": 799.9856,
+          "supported": 241.0419,
+          "roadbed": 165.3076,
+          "sidewalk": 52.1462,
+          "curb_points": 1
+        },
+        "-2.3675": {
+          "length": 797.2219,
+          "supported": 234.1712,
+          "roadbed": 162.8438,
+          "sidewalk": 3.7098,
+          "curb_points": 1
+        },
+        "-0.9325": {
+          "length": 798.2182,
+          "supported": 236.6321,
+          "roadbed": 163.2862,
+          "sidewalk": 10.5073,
+          "curb_points": 1
+        },
+        "0.9325": {
+          "length": 799.4985,
+          "supported": 239.8197,
+          "roadbed": 164.5073,
+          "sidewalk": 27.2123,
+          "curb_points": 1
+        },
+        "2.3675": {
+          "length": 800.4726,
+          "supported": 242.2641,
+          "roadbed": 166.438,
+          "sidewalk": 68.0929,
+          "curb_points": 1
+        },
+        "core_m2": {
+          "area": 352.6354,
+          "supported": 104.8176,
+          "roadbed": 72.2785,
+          "sidewalk": 12.0717
+        },
+        "splat_GT127_samples": {
+          "n": 3298,
+          "rgba": [
+            2764,
+            521,
+            0,
+            0
+          ]
+        }
+      },
+      "flippedNS": {
+        "0": {
+          "length": 824.3922,
+          "supported": 328.4772,
+          "roadbed": 59.8463,
+          "sidewalk": 54.0147,
+          "curb_points": 6
+        },
+        "-1.65": {
+          "length": 823.1687,
+          "supported": 327.9948,
+          "roadbed": 55.0889,
+          "sidewalk": 50.6001,
+          "curb_points": 6
+        },
+        "1.65": {
+          "length": 823.2466,
+          "supported": 328.9405,
+          "roadbed": 68.0023,
+          "sidewalk": 53.101,
+          "curb_points": 6
+        },
+        "-2.3675": {
+          "length": 822.6367,
+          "supported": 327.785,
+          "roadbed": 53.4265,
+          "sidewalk": 49.7447,
+          "curb_points": 6
+        },
+        "-0.9325": {
+          "length": 823.7007,
+          "supported": 328.2046,
+          "roadbed": 57.1338,
+          "sidewalk": 51.7667,
+          "curb_points": 6
+        },
+        "0.9325": {
+          "length": 823.7448,
+          "supported": 328.739,
+          "roadbed": 64.4471,
+          "sidewalk": 53.3215,
+          "curb_points": 6
+        },
+        "2.3675": {
+          "length": 822.7485,
+          "supported": 329.1419,
+          "roadbed": 71.5149,
+          "sidewalk": 52.9637,
+          "curb_points": 6
+        },
+        "core_m2": {
+          "area": 362.658,
+          "supported": 144.5257,
+          "roadbed": 27.1176,
+          "sidewalk": 22.8574
+        },
+        "splat_GT127_samples": {
+          "n": 3298,
+          "rgba": [
+            2076,
+            158,
+            1059,
+            0
+          ]
+        }
+      },
+      "inventory": {
+        "total": 183,
+        "geo": 183,
+        "records": 183,
+        "missing_geo": [],
+        "missing_scene": [],
+        "ornaments": [
+          "chimneys",
+          "fire_escapes",
+          "stoops",
+          "striped_awnings",
+          "water_towers",
+          "window_trim"
+        ],
+        "lamps": 29
+      },
+      "geo": {
+        "bldg_bx_charlotte_1565_tenement_1924": {
+          "axis_m": 0.0,
+          "head_m2": 0.0,
+          "gap_m": 5.2006
+        },
+        "bldg_bx_charlotte_1565_ruin_1977": {
+          "axis_m": 0.0,
+          "head_m2": 0.0,
+          "gap_m": 5.2006
+        }
+      },
+      "glb": {
+        "bldg_bx_charlotte_1565_tenement_1924": {
+          "axis_m": 0.0,
+          "head_m2": 0.0,
+          "gap_m": 4.7335
+        },
+        "bldg_bx_charlotte_1565_ruin_1977": {
+          "axis_m": 0.0,
+          "head_m2": 0.0,
+          "gap_m": 5.2006
+        }
+      },
+      "scene": {
+        "bldg_bx_charlotte_1565_tenement_1924": {
+          "axis_m": 0.0,
+          "head_m2": 0.0,
+          "gap_m": 5.2091
+        },
+        "bldg_bx_charlotte_1565_ruin_1977": {
+          "axis_m": 0.0,
+          "head_m2": 0.0,
+          "gap_m": 5.2091
+        }
+      },
+      "dates": {
+        "1899": {
+          "eligible": 2,
+          "overlapping": [],
+          "neighbors": []
+        },
+        "1900": {
+          "eligible": 2,
+          "overlapping": [],
+          "neighbors": []
+        },
+        "1916": {
+          "eligible": 15,
+          "overlapping": [],
+          "neighbors": []
+        },
+        "1924": {
+          "eligible": 20,
+          "overlapping": [],
+          "neighbors": []
+        },
+        "1948": {
+          "eligible": 32,
+          "overlapping": [],
+          "neighbors": []
+        },
+        "1950": {
+          "eligible": 32,
+          "overlapping": [],
+          "neighbors": []
+        },
+        "1951": {
+          "eligible": 32,
+          "overlapping": [],
+          "neighbors": []
+        },
+        "2024": {
+          "eligible": 177,
+          "overlapping": [],
+          "neighbors": []
+        }
+      },
+      "pins": {
+        "tileset.json": "5831c6cdba1dd3c2f7459a984158c56ae8d9b5fc5c25b572442dae7df294816d",
+        "scene.json": "64b0edf08af3f397ec3ee4a24e8b5f46fc279cc74f167b6d82af520606705d42",
+        "terrain_meta.json": "42a7932aab654a234cac7781007b967ba6c5e57de17cf401b7c5f9d8b903f5a9",
+        "charlotte_st_buildings.geojson": "2092a48a374e9a83db27b802fcd872d3d629a314c60272efb704b44f27945745",
+        "streetscape_splat.png": "bad7501c8a4c1d4b9ca800b2574092b52677d1ab1bb8ad9e5178010338f1fde4",
+        "maps_manifest.json": "8f8cb15694dea5518e3b733ad33ede877b4fd986482995e73782d44a74f0c535",
+        "charlotte_st.geojson": "06814b631cc8b86705efe290c6534459dcf59494a15d1d4f973fb41d94bf3aa2",
+        "EvidenceHolds.ts": "d5c31fa28514c58b3c3705d36c432c1ae1bb208ca614e2d652a24536595188af",
+        "TimelineHolds.ts": "7fedf2be5cd7a38e4e8acb46098a93f841c789168fa4348e5b94cce22e8df062",
+        "GLBs": "e6e0f697d0fdcdb4ace0512ff21b97102ae6d264c5b9a0d3f61e4a14c6a4be3a"
+      }
+    },
+    "eastern_pkwy": {
+      "rect": [
+        -438.5117781301994,
+        -362.2622067256444,
+        257.16240217961894,
+        328.5390843937006
+      ],
+      "xy": [
+        [
+          -24.09649,
+          -60.71125
+        ],
+        [
+          -0.31857,
+          -60.71125
+        ],
+        [
+          30.25305,
+          -62.06047
+        ],
+        [
+          60.82467,
+          -64.08431
+        ],
+        [
+          91.39629,
+          -68.80658
+        ],
+        [
+          121.96791,
+          -74.87808
+        ],
+        [
+          152.53953,
+          -82.29879
+        ],
+        [
+          187.86673,
+          -91.06873
+        ],
+        [
+          223.87331,
+          -99.83867
+        ],
+        [
+          257.1624,
+          -107.934
+        ]
+      ],
+      "screen_uniform_xz": [
+        [
+          -24.09649,
+          60.71125
+        ],
+        [
+          -0.31857,
+          60.71125
+        ],
+        [
+          30.25305,
+          62.06047
+        ],
+        [
+          60.82467,
+          64.08431
+        ],
+        [
+          91.39629,
+          68.80658
+        ],
+        [
+          121.96791,
+          74.87808
+        ],
+        [
+          152.53953,
+          82.29879
+        ],
+        [
+          187.86673,
+          91.06873
+        ],
+        [
+          223.87331,
+          99.83867
+        ],
+        [
+          257.1624,
+          107.934
+        ]
+      ],
+      "fallback_displacement_m": 0.6013,
+      "direct": {
+        "0": {
+          "length": 286.298,
+          "supported": 199.5629,
+          "roadbed": 184.2171,
+          "sidewalk": 0.0,
+          "curb_points": 1
+        },
+        "-1.65": {
+          "length": 285.9043,
+          "supported": 199.5708,
+          "roadbed": 186.5899,
+          "sidewalk": 0.0,
+          "curb_points": 2
+        },
+        "1.65": {
+          "length": 286.2904,
+          "supported": 199.5547,
+          "roadbed": 195.2504,
+          "sidewalk": 0.0,
+          "curb_points": 1
+        },
+        "-2.3675": {
+          "length": 285.7331,
+          "supported": 199.5743,
+          "roadbed": 175.3947,
+          "sidewalk": 0.0,
+          "curb_points": 4
+        },
+        "-0.9325": {
+          "length": 286.0755,
+          "supported": 199.5674,
+          "roadbed": 184.3708,
+          "sidewalk": 0.0,
+          "curb_points": 1
+        },
+        "0.9325": {
+          "length": 286.2937,
+          "supported": 199.5582,
+          "roadbed": 199.5582,
+          "sidewalk": 0.0,
+          "curb_points": 0
+        },
+        "2.3675": {
+          "length": 286.287,
+          "supported": 199.5512,
+          "roadbed": 176.3371,
+          "sidewalk": 0.0,
+          "curb_points": 1
+        },
+        "core_m2": {
+          "area": 127.1096,
+          "supported": 88.9478,
+          "roadbed": 81.6255,
+          "sidewalk": 0.0
+        },
+        "splat_GT127_samples": {
+          "n": 1145,
+          "rgba": [
+            1145,
+            0,
+            0,
+            559
+          ]
+        }
+      },
+      "plus20E": {
+        "0": {
+          "length": 265.7152,
+          "supported": 178.9558,
+          "roadbed": 114.7118,
+          "sidewalk": 10.9872,
+          "curb_points": 1
+        },
+        "-1.65": {
+          "length": 265.7227,
+          "supported": 178.9638,
+          "roadbed": 142.0402,
+          "sidewalk": 0.0,
+          "curb_points": 1
+        },
+        "1.65": {
+          "length": 265.7075,
+          "supported": 178.9477,
+          "roadbed": 90.3828,
+          "sidewalk": 61.4237,
+          "curb_points": 1
+        },
+        "-2.3675": {
+          "length": 265.7259,
+          "supported": 178.9672,
+          "roadbed": 156.2214,
+          "sidewalk": 0.0,
+          "curb_points": 1
+        },
+        "-0.9325": {
+          "length": 265.7194,
+          "supported": 178.9603,
+          "roadbed": 131.9214,
+          "sidewalk": 0.0,
+          "curb_points": 1
+        },
+        "0.9325": {
+          "length": 265.7108,
+          "supported": 178.9512,
+          "roadbed": 99.2968,
+          "sidewalk": 43.4769,
+          "curb_points": 1
+        },
+        "2.3675": {
+          "length": 265.7042,
+          "supported": 178.9443,
+          "roadbed": 82.8376,
+          "sidewalk": 78.1898,
+          "curb_points": 1
+        },
+        "core_m2": {
+          "area": 118.0548,
+          "supported": 79.8807,
+          "roadbed": 52.8706,
+          "sidewalk": 13.3859
+        },
+        "splat_GT127_samples": {
+          "n": 1145,
+          "rgba": [
+            1145,
+            0,
+            0,
+            558
+          ]
+        }
+      },
+      "flippedNS": {
+        "0": {
+          "length": 286.298,
+          "supported": 0.0,
+          "roadbed": 0.0,
+          "sidewalk": 0.0,
+          "curb_points": 0
+        },
+        "-1.65": {
+          "length": 286.2904,
+          "supported": 0.0,
+          "roadbed": 0.0,
+          "sidewalk": 0.0,
+          "curb_points": 0
+        },
+        "1.65": {
+          "length": 285.9043,
+          "supported": 0.0,
+          "roadbed": 0.0,
+          "sidewalk": 0.0,
+          "curb_points": 0
+        },
+        "-2.3675": {
+          "length": 286.287,
+          "supported": 0.0,
+          "roadbed": 0.0,
+          "sidewalk": 0.0,
+          "curb_points": 0
+        },
+        "-0.9325": {
+          "length": 286.2937,
+          "supported": 0.0,
+          "roadbed": 0.0,
+          "sidewalk": 0.0,
+          "curb_points": 0
+        },
+        "0.9325": {
+          "length": 286.0755,
+          "supported": 0.0,
+          "roadbed": 0.0,
+          "sidewalk": 0.0,
+          "curb_points": 0
+        },
+        "2.3675": {
+          "length": 285.7331,
+          "supported": 0.0,
+          "roadbed": 0.0,
+          "sidewalk": 0.0,
+          "curb_points": 0
+        },
+        "core_m2": {
+          "area": 127.1096,
+          "supported": 0.0,
+          "roadbed": 0.0,
+          "sidewalk": 0.0
+        },
+        "splat_GT127_samples": {
+          "n": 1145,
+          "rgba": [
+            887,
+            261,
+            0,
+            0
+          ]
+        }
+      },
+      "inventory": {
+        "total": 96,
+        "geo": 96,
+        "records": 95,
+        "missing_geo": [],
+        "missing_scene": [
+          "bldg_bk_b1183_3029669"
+        ],
+        "ornaments": [
+          "chimneys",
+          "fire_escapes",
+          "stoops",
+          "striped_awnings",
+          "water_towers",
+          "window_trim"
+        ],
+        "lamps": 28
+      },
+      "geo": {},
+      "glb": {},
+      "scene": {},
+      "dates": {
+        "1899": {
+          "eligible": 2,
+          "overlapping": [],
+          "neighbors": []
+        },
+        "1900": {
+          "eligible": 3,
+          "overlapping": [],
+          "neighbors": []
+        },
+        "1916": {
+          "eligible": 29,
+          "overlapping": [],
+          "neighbors": []
+        },
+        "1924": {
+          "eligible": 54,
+          "overlapping": [],
+          "neighbors": []
+        },
+        "1948": {
+          "eligible": 83,
+          "overlapping": [],
+          "neighbors": []
+        },
+        "1950": {
+          "eligible": 83,
+          "overlapping": [],
+          "neighbors": []
+        },
+        "1951": {
+          "eligible": 83,
+          "overlapping": [],
+          "neighbors": []
+        },
+        "2024": {
+          "eligible": 92,
+          "overlapping": [],
+          "neighbors": []
+        }
+      },
+      "pins": {
+        "tileset.json": "db1295560f40e56f47951e5d8b65abf0ed9c8a1e0164e4579c1c0521ec6733ad",
+        "scene.json": "ae3bd797a671541891efa3a9b000eb29736972ea5e1d1703e9b746d46f0c094c",
+        "terrain_meta.json": "fdf20bdcd5425dfc5575102a3f731a59b7ba5af8d1b7a0a6beebd114ae13ff78",
+        "eastern_pkwy_buildings.geojson": "236cf074d02f1a7111ea35fe1a0426cbf89efa889860f3fa950824896cdc0116",
+        "streetscape_splat.png": "1f6026e38769112e835af5423fb6b81edf9a400b50ed2c09445a62b2bd230a55",
+        "maps_manifest.json": "5fa2ccde5851d7c7adf1f2596776bd162b3592a1dba58c4ae78011a2dc79694f",
+        "eastern_pkwy.geojson": "96ef7da1855f83aab9b837a92c38662c55d7e2e2fd48746424d6ebf27eba9136",
+        "EvidenceHolds.ts": "d5c31fa28514c58b3c3705d36c432c1ae1bb208ca614e2d652a24536595188af",
+        "TimelineHolds.ts": "7fedf2be5cd7a38e4e8acb46098a93f841c789168fa4348e5b94cce22e8df062",
+        "GLBs": "41c9f72bd79e83da035cc488b74030530a152919a21a88e944156cbe04cd2761"
+      }
+    }
+  }
+}

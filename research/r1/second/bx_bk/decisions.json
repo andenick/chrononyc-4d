@@ -1,0 +1,406 @@
+[
+  {
+    "id": "F-BX01-01",
+    "area": "charlotte_st",
+    "camera_ids": [
+      "V-BX-01",
+      "V-BX-02"
+    ],
+    "disposition": "partial",
+    "evidence": [
+      "NYPLVOL",
+      "BRONX",
+      "BRONX2",
+      "BRONX3",
+      "PLATE41",
+      "PLATE42",
+      "PLATE42REC",
+      "VOL14",
+      "VOL15",
+      "V15REC",
+      "INDEX15",
+      "SHEETS15"
+    ],
+    "finding": "Volume 14 plate 41 is NYPL 2003330 at Crotona Park East, Wilkins, Intervale, Freeman and Prospect. The unrelated 2002993 has the same plate number. Plate 42 is 2003331 at Crotona Park East, Minford and Wendover. Plate 61 is 2003350. Volume 15 plate 99 is 2002948 at Crotona Park, Waterloo, E 176th and Boston.",
+    "limit": "Catalog descriptions name Atlas 52 (1901) and Atlas 53.1 (1915). No index or stamps verified. Keep block 2978 partial and avoid treating sheet bounds as visible coverage.",
+    "accepted_for_geometry": false,
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "F-BX01-02",
+    "area": "charlotte_st",
+    "camera_ids": [
+      "V-BX-01"
+    ],
+    "disposition": "conflict",
+    "evidence": [
+      "FP2",
+      "FPLOT",
+      "PLUTO",
+      "BIS2",
+      "NOW2",
+      "NOWTYPE",
+      "CO",
+      "COALT",
+      "CONOW",
+      "PERM",
+      "PERMHIST",
+      "mbs8b-p36w",
+      "mbty7-2jhb",
+      "me98g-f8hy",
+      "mipu4-2q9a",
+      "mpkdm-hqz6",
+      "TITLE2",
+      "QTY"
+    ],
+    "finding": "BIN 2127567 at 1400 Stebbins has no construction year and PLUTO year 0. DOB NOW gives three New Building filings X01491615-I1, S5 and S6 on Dec 23–24 2026 pending examiner assignment. ACRIS has a deed recorded March 14 1966 against 2965/13.",
+    "limit": "The deed describes a lot and the filings describe proposed work. No original occupancy date or independent roof match. Keep 1940 suppressed.",
+    "accepted_for_geometry": false,
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "F-BX02-01",
+    "area": "charlotte_st",
+    "camera_ids": [
+      "V-BX-02",
+      "V-BX-12"
+    ],
+    "disposition": "partial",
+    "evidence": [
+      "IXBR",
+      "V1910a",
+      "V1910b",
+      "V1910c",
+      "V1917",
+      "V1922a",
+      "V1922b",
+      "V1927"
+    ],
+    "finding": "Exact number before Charlotte in OCR matched 1516 seven times in the 1917 item and four times in 1922–23 part 2. One 1425 match occurs in part 1 of 1922–23. No 1565 or 1443 exact matches in these seven texts.",
+    "limit": "These are text occurrences only. The 1919, 1925 and 1940 street sequences remain unverified. Do not infer parity or absence.",
+    "accepted_for_geometry": false,
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "F-BX03-01",
+    "area": "charlotte_st",
+    "camera_ids": [
+      "V-BX-02",
+      "V-BX-03",
+      "V-BX-04"
+    ],
+    "disposition": "partial",
+    "evidence": [
+      "TRADEXML",
+      "mkrealestaterecord104newy",
+      "realestaterecord104newy_scandata.xml",
+      "realestaterecord104newy_toc.xml"
+    ],
+    "finding": "Real Estate Record vol 104 OCR XML object 186 has printed 180 and 1443 Charlotte. Object 236 has printed 230, September 27 1919 and 1516. Later objects 384 and 386 also reference 1516.",
+    "limit": "Page numbers read from OCR headers. No alteration record links these five-story buildings to 1565. Preserve the five-versus-six story conflict.",
+    "accepted_for_geometry": false,
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "F-BX05-01",
+    "area": "charlotte_st",
+    "camera_ids": [
+      "V-BX-02",
+      "V-BX-03",
+      "V-BX-04",
+      "V-BX-12"
+    ],
+    "disposition": "disabled",
+    "evidence": [
+      "local:decisions"
+    ],
+    "finding": "ADR-019 remains disabled. No restricted series accessed.",
+    "limit": "No image joins. Use the independent public instrument checks.",
+    "accepted_for_geometry": false,
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "F-BX07-01",
+    "area": "charlotte_st",
+    "camera_ids": [
+      "V-BX-01",
+      "V-BX-10"
+    ],
+    "disposition": "unresolved",
+    "evidence": [
+      "SURVEY",
+      "FLIGHT",
+      "mg6zj-tzgn"
+    ],
+    "finding": "The catalog samples returned no identified historic surveyed 2966 block corners. DCM street centerline metadata alone cannot produce ground control.",
+    "limit": "No two sealed independent faces per year. Keep prior residuals diagnostic.",
+    "accepted_for_geometry": false,
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "F-BX07-02",
+    "area": "charlotte_st",
+    "camera_ids": [
+      "V-BX-03",
+      "V-BX-04",
+      "V-BX-10"
+    ],
+    "disposition": "unresolved",
+    "evidence": [
+      "EROS",
+      "FLIGHT"
+    ],
+    "finding": "The public LandsatLook STAC catalog lists Landsat and EO-1 products. No aerial single-frame collection was present in that catalog.",
+    "limit": "No 1954, 1966, 1974 or 1980 flight-index search on EROS EarthExplorer was verified. No borders, stereo or grade estimate.",
+    "accepted_for_geometry": false,
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "F-BX09-01",
+    "area": "charlotte_st",
+    "camera_ids": [
+      "V-BX-03",
+      "V-BX-04",
+      "V-BX-12"
+    ],
+    "disposition": "partial",
+    "evidence": [
+      "CARTERCASE",
+      "DOCSEARCH",
+      "ADJACENT",
+      "FRAME176402",
+      "JC",
+      "JCTOUR"
+    ],
+    "finding": "Carter Library SSO_148878_045_02 PDF pp.117 and 120 names a planned Boston Road and Charlotte Street segment around 09:25 with a possible elevated stop. DocsTeach 51642, NARA 176402, is another October 5 1977 JC-WHSP photo. A brick wall and doorway are visible.",
+    "limit": "The plan does not confirm the actual stop. No precise address, roofline, consecutive negative sequence or shared camera solve. Do not locate 1565 or identify people.",
+    "accepted_for_geometry": false,
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "F-BX11-01",
+    "area": "charlotte_st",
+    "camera_ids": [
+      "V-BX-05",
+      "V-BX-12"
+    ],
+    "disposition": "community",
+    "evidence": [
+      "local:packet",
+      "local:decisions"
+    ],
+    "finding": "P3 packet distinguishes participation from publication and identifies pilot-wide 1974–83 dimming. Hostos descriptions previously reviewed supply no individual consent.",
+    "limit": "Keep consent and resident review open. Revision checklist in report. No external contact.",
+    "accepted_for_geometry": false,
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "F-BX13-01",
+    "area": "charlotte_st",
+    "camera_ids": [
+      "V-BX-01",
+      "V-BX-02",
+      "V-BX-08",
+      "V-BX-12"
+    ],
+    "disposition": "partial",
+    "evidence": [
+      "QTY",
+      "TITLE2",
+      "DEEDSET",
+      "SPLIT1985",
+      "SPLIT1986",
+      "DOFMAP",
+      "msmk3-tmxj"
+    ],
+    "finding": "The 2966/32 chain includes two deeds and an easement recorded December 30 1985 with 1565 Charlotte. The October 16 agreement remains separate. 2977/322 also appears in that agreement and has a deed recorded December 9 1994. No 2977/20 legal row in the filter.",
+    "limit": "The map metadata does not provide dated historic splits. Do not imply continuous identity with a 1977 site.",
+    "accepted_for_geometry": false,
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "F-BX13-02",
+    "area": "charlotte_st",
+    "camera_ids": [
+      "V-BX-02",
+      "V-BX-04",
+      "V-BX-08",
+      "V-BX-10"
+    ],
+    "disposition": "conflict",
+    "evidence": [
+      "FPLOT",
+      "HISTLOT",
+      "PLUTO",
+      "AP2",
+      "PERM",
+      "PERMHIST",
+      "BIS2"
+    ],
+    "finding": "AP 2018531 maps 1565 to BIN 2010282. AP 2019034 maps 1425 to 2088011. BBL 2029770322 contains both 2088011 and 2117978 with inventory year 1988. Both permit datasets report NB 200680325 issued 2003-05-22 for 2088011.",
+    "limit": "Duplicate permit feeds are one event. Historical footprint filter is empty. Hold all three proxy placements and the 1988 versus 2003 building chronology.",
+    "accepted_for_geometry": false,
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "F-BK02-01",
+    "area": "eastern_pkwy",
+    "camera_ids": [
+      "V-BK-04"
+    ],
+    "disposition": "partial",
+    "evidence": [
+      "WATERBOOK",
+      "mkbrooklynwaterwor00broo",
+      "brooklynwaterwor00broo_scandata.xml",
+      "brooklynwaterwor00broo_toc.xml"
+    ],
+    "finding": "The 1867 book was inspected at plates 49–54. Plate 51 shows the irregular reservoir and separate gatehouse. Plate 54 shows the section. Text supports 20 ft water depth, 4 ft freeboard, 20 ft crest and 1.5H to 1V slopes.",
+    "limit": "No conversion from historical high water to modern datum. Use pixel observations only.",
+    "accepted_for_geometry": false,
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "F-BK02-02",
+    "area": "eastern_pkwy",
+    "camera_ids": [
+      "V-BK-04"
+    ],
+    "disposition": "unresolved",
+    "evidence": [
+      "IXWATER",
+      "PARKGEOM",
+      "PARK2",
+      "WATERBOOK"
+    ],
+    "finding": "B159 is 7.79 acres in Parks, acquired March 7 1940. Memoir reports 11.08 acres of grounds. The IA title search yielded no Mount Prospect and Brooklyn match.",
+    "limit": "No verified last-service, draining, demolition or grading order. Keep all event dates distinct.",
+    "accepted_for_geometry": false,
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "F-BK03-01",
+    "area": "eastern_pkwy",
+    "camera_ids": [
+      "V-BK-01",
+      "V-BK-11"
+    ],
+    "disposition": "unresolved",
+    "evidence": [
+      "SURVEY",
+      "FLIGHT"
+    ],
+    "finding": "Catalog search found no usable radial junction survey or source flight sheet for the plaza.",
+    "limit": "No independent face seals or exposure boundaries established. No historical registration pass.",
+    "accepted_for_geometry": false,
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "F-BK03-02",
+    "area": "eastern_pkwy",
+    "camera_ids": [
+      "V-BK-02"
+    ],
+    "disposition": "unresolved",
+    "evidence": [
+      "MON2",
+      "FLIGHT"
+    ],
+    "finding": "The monument register distinguishes 1463, 289 and 70. Four Eagles is a separate group, Bailey has 1932 dedication, later than the 1924 target.",
+    "limit": "Neither the group point nor the later fountain supplies a dated upright with verified height and same-exposure tip. No new sun estimate.",
+    "accepted_for_geometry": false,
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "F-BK03-03",
+    "area": "eastern_pkwy",
+    "camera_ids": [
+      "V-BK-04"
+    ],
+    "disposition": "partial",
+    "evidence": [
+      "WATERBOOK",
+      "PARK2"
+    ],
+    "finding": "Plate 51 places stairs at Flatbush, gatehouse on the diagonal basin edge and influent on another edge. Ground outline and structure anchors traced in sheet pixels.",
+    "limit": "No validated conversion of the historic street grid, no held-out wall corners or fitted world transform. Do not move the basin to a dark pixel centroid.",
+    "accepted_for_geometry": false,
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "F-BK05-01",
+    "area": "eastern_pkwy",
+    "camera_ids": [
+      "V-BK-05"
+    ],
+    "disposition": "partial",
+    "evidence": [
+      "SCENIC",
+      "PARK2",
+      "MON2",
+      "IXPS",
+      "PROSPECT",
+      "PARKARCH"
+    ],
+    "finding": "Decoded six ground boxes all lie in Parks B040 and none in B073. The Four Eagles point cannot measure the four bases and two pavilions.",
+    "limit": "No dated foundation layout. Retain the previous curb collision and two pavilion omissions as active blockers.",
+    "accepted_for_geometry": false,
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "F-BK05-02",
+    "area": "eastern_pkwy",
+    "camera_ids": [
+      "V-BK-05"
+    ],
+    "disposition": "conflict",
+    "evidence": [
+      "SCENIC",
+      "ALLSCENIC",
+      "LP0901",
+      "LP0902",
+      "NYS",
+      "NYC_LPC",
+      "LAND",
+      "SCENICLP",
+      "GOVNYC"
+    ],
+    "finding": "The scenic GIS entry LP-00901 covers all six modeled bases under inferred EPSG:2263. The official 0901 PDF title is General Grant National Memorial Interior in Manhattan. The 0902 URL returned 404.",
+    "limit": "Preserve disagreement. Neither identifier can replace the other automatically. A signed Prospect Park designation map and historic footprint plan remain required.",
+    "accepted_for_geometry": false,
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "F-BK05-03",
+    "area": "eastern_pkwy",
+    "camera_ids": [
+      "V-BK-05"
+    ],
+    "disposition": "unresolved",
+    "evidence": [
+      "MON2",
+      "PARK2"
+    ],
+    "finding": "Parks monument 70 is assigned to north Grand Army Plaza and dedicated in 1932. The B040 property polygon does not define the basin rim.",
+    "limit": "No new basin dimensions, plumbing plan or seasonal schedule. Keep the 20.16 m discrepancy and plume hold.",
+    "accepted_for_geometry": false,
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "F-BK08-01",
+    "area": "eastern_pkwy",
+    "camera_ids": [
+      "V-BK-09"
+    ],
+    "disposition": "unresolved",
+    "evidence": [
+      "IXPARK",
+      "BKOPER",
+      "BKGUIDE"
+    ],
+    "finding": "The 1912 Bureau of Franchises report describes Nassau Electric alignment matters including Eastern Parkway extension and Alabama Avenue. The 1890 elevated guide includes other Eastern Parkway references.",
+    "limit": "Those references do not locate a Flatbush surface turnout east into the study corridor. Keep PSC subway and Flatbush car evidence separate and rails Class C.",
+    "accepted_for_geometry": false,
+    "export_allowed_public_tiles": false
+  }
+]

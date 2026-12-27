@@ -1,0 +1,100 @@
+{
+  "rounds": 0,
+  "approved": false,
+  "captures": {
+    "areas-c": {
+      "report": "727948269a716fba20e6a7e8fd732a4f5e21a59ce0579760d7aa9de93c3dad95",
+      "count": 20,
+      "index": "77dc5b7bd33a6d2ada6383040b44a4da2342958174e92b51b3abb7c48b23236f"
+    },
+    "pairs": {
+      "report": "52dbc3ba9db8743d9278fb51c1cccf1fbfe609369abeee99f2224a2500b47a8b",
+      "count": 54,
+      "index": "9495898e8a36194caf42e3517b184606f8d0232dece567c0e516d74ca3d3e100"
+    },
+    "drift": {
+      "report": "695f046225b9d5f50f5eb53f1441f98f646b8316a3756afe839193d487f86f78",
+      "count": 26,
+      "index": "41d90933f282ceccd2512b254f5d1d06425ab48540d34a65b40f7886d72388e0"
+    },
+    "snow": {
+      "report": "81b7fb38e6312fff2b2b77bfd068d40777838a9560cd3d6b20bb3e34b0792c14",
+      "count": 36,
+      "index": "41d90933f282ceccd2512b254f5d1d06425ab48540d34a65b40f7886d72388e0"
+    },
+    "draft": {
+      "report": "8f58d95e19efcbc4a7573261b62cb13930d6ceba2e5dc06534d02f019c7bb21d",
+      "count": 24,
+      "index": "95e16c7c536a8fd5ec2fe611bc1043356cd6cca659cda76e3e4cb384259dc6fd"
+    },
+    "links-a": {
+      "report": "1bd0c0563fd9dd31c3c223ca7b8eb850c050d8f1c6265c8170e7b1fcda30b530",
+      "count": 30,
+      "index": "aa85e0ba0c3a2abd3b9c058fe957049e9e54021c593f33010c603c688756ffbf"
+    },
+    "field-a": {
+      "report": "9e48635da7aaf3ec3c1e5fbf7798b9153a5ef1d14dd5e44d844b238aeb52dd00",
+      "count": 161,
+      "index": "aa85e0ba0c3a2abd3b9c058fe957049e9e54021c593f33010c603c688756ffbf",
+      "minimumCropDeviation": 13.842
+    },
+    "links-b": {
+      "report": "85d7ae062f222bd6b9f56092c9188889c2ab90771975584da541535111befea9",
+      "count": 30,
+      "index": "69fb552ad27b8b5d826d425d3927e648fa566bedb7ed1167874872acd9ffa955"
+    },
+    "field-b": {
+      "report": "d1718163726417441b1d66e4e599e04ade404366bb5a9439c60c1bed7cd91fb4",
+      "count": 161,
+      "index": "69fb552ad27b8b5d826d425d3927e648fa566bedb7ed1167874872acd9ffa955",
+      "minimumCropDeviation": 13.842
+    },
+    "links-c": {
+      "report": "efd104111acdae8c46858fff15c65f56ec8630bab95a0e2b57525541caf3473f",
+      "count": 30,
+      "index": "d95e1a90d59b86e5753625fb5f0872e5431f42ee627a19fc16223d0add0162be"
+    },
+    "field-c": {
+      "report": "bda20fdd01ef3e51cd1c34d0e10e9c52669625147277a683f4d6c50267b74c66",
+      "count": 161,
+      "index": "d95e1a90d59b86e5753625fb5f0872e5431f42ee627a19fc16223d0add0162be",
+      "minimumCropDeviation": 13.842
+    }
+  },
+  "coverage": {
+    "astoria_33_31": {
+      "referenced": 53,
+      "observations": 106
+    },
+    "charlotte_st": {
+      "referenced": 47,
+      "observations": 84
+    },
+    "eastern_pkwy": {
+      "referenced": 57,
+      "observations": 80
+    },
+    "union_square": {
+      "referenced": 83,
+      "observations": 134
+    }
+  },
+  "full": 82412297,
+  "compact": 47176421,
+  "diagnostic": {
+    "counts": {
+      "True": 42,
+      "False": 18
+    },
+    "scores": "b247f0245a1729c10a0f2891650480918690dac5ca215a8916694f2bf33dc01b",
+    "detail": "9b60ed5d754429cbd03c893bdedec237816ce6a1144750686c8d9d7cc36d7819"
+  },
+  "display": {
+    "sha256": "0c6fbdb90a8c0c5715c291f4067a3ee4ec52e69ec478aeca272258a6b769f08f",
+    "minimum": {
+      "left": 0.99791,
+      "right": 0.99595,
+      "plate": 0.94547
+    }
+  }
+}

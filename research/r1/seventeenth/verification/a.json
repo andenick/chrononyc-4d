@@ -1,0 +1,8370 @@
+{
+  "public": false,
+  "accepted": false,
+  "reference": "23047987ca70fbcca47cfd1a2206a53fc050b1bee99ba47305013b5a276a7dfb",
+  "app": "b4750c75abf4d775be21182df6d31e77c1233175c640870dbf549f196a4d1c39",
+  "manifest": "4c00f62b1d37e9d963f3085d0b7fb730e8bd3aa58f929ccfadbda8bae32bc5e8",
+  "frames": {
+    "bx-2024-07-01-eye": {
+      "common_mm": {
+        "n": 291831,
+        "abs_sum": 4,
+        "over_2": 0,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximum": 1
+      },
+      "stable_mm": {
+        "n": 291100,
+        "abs_sum": 0,
+        "over_2": 0,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximum": 0
+      },
+      "interior_accuracy": 1.0,
+      "different": 8,
+      "interior_errors": 0,
+      "project": true,
+      "precision": true,
+      "items": {
+        "10": {
+          "bin": "2009865",
+          "expected": 291831,
+          "browser": 291839,
+          "iou": 0.99997259,
+          "common_mm": {
+            "n": 291831,
+            "abs_sum": 4,
+            "over_2": 0,
+            "over_10": 0,
+            "over_50": 0,
+            "over_1000": 0,
+            "p50": 0,
+            "p95": 0,
+            "p99": 0,
+            "maximum": 1
+          },
+          "accuracy": 1.0,
+          "project": true
+        }
+      },
+      "tiny": [],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        554,
+        402,
+        10,
+        7022,
+        7021
+      ],
+      "center4": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "negative": {
+        "shift": 1696,
+        "bias_p95": 250
+      },
+      "capture": "ddb3c0077ab1583b84ee6edf8dfecfae6db6c37c44fa3fef8425c57276ab2eaf",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 1.021405182655144e-14,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 2.220446049250313e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            360,
+            339
+          ],
+          [
+            360,
+            140
+          ]
+        ]
+      },
+      "focus": 10,
+      "center": 10,
+      "center_depth_mm": 6902,
+      "predicted_center_depth_mm": 6902,
+      "center4_predicted": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "axis_code": 10,
+      "axis_bin": "2009865",
+      "inside_bins": []
+    },
+    "bk-2024-07-01-eye": {
+      "common_mm": {
+        "n": 294576,
+        "abs_sum": 1228,
+        "over_2": 0,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximum": 1
+      },
+      "stable_mm": {
+        "n": 293855,
+        "abs_sum": 1225,
+        "over_2": 0,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximum": 1
+      },
+      "interior_accuracy": 1.0,
+      "different": 7,
+      "interior_errors": 0,
+      "project": true,
+      "precision": true,
+      "items": {
+        "95": {
+          "bin": "3029665",
+          "expected": 294582,
+          "browser": 294577,
+          "iou": 0.99997624,
+          "common_mm": {
+            "n": 294576,
+            "abs_sum": 1228,
+            "over_2": 0,
+            "over_10": 0,
+            "over_50": 0,
+            "over_1000": 0,
+            "p50": 0,
+            "p95": 0,
+            "p99": 0,
+            "maximum": 1
+          },
+          "accuracy": 1.0,
+          "project": true
+        }
+      },
+      "tiny": [],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        63,
+        0,
+        95,
+        6673,
+        6672
+      ],
+      "center4": [
+        95,
+        95,
+        95,
+        95
+      ],
+      "negative": {
+        "shift": 1677,
+        "bias_p95": 250
+      },
+      "capture": "322adabc58c30e089a4a56c4b5363707a3550fa4222e4297cbb222315df092c4",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 2.842170943040401e-14,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 2.220446049250313e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            289,
+            169
+          ],
+          [
+            430,
+            310
+          ]
+        ]
+      },
+      "focus": 95,
+      "center": 95,
+      "center_depth_mm": 6805,
+      "predicted_center_depth_mm": 6805,
+      "center4_predicted": [
+        95,
+        95,
+        95,
+        95
+      ],
+      "axis_code": 95,
+      "axis_bin": "3029665",
+      "inside_bins": []
+    },
+    "mn-2024-07-01-eye": {
+      "common_mm": {
+        "n": 237814,
+        "abs_sum": 454599,
+        "over_2": 46263,
+        "over_10": 8371,
+        "over_50": 137,
+        "over_1000": 0,
+        "p50": 1,
+        "p95": 9,
+        "p99": 13,
+        "maximum": 85
+      },
+      "stable_mm": {
+        "n": 225538,
+        "abs_sum": 307595,
+        "over_2": 35870,
+        "over_10": 265,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 1,
+        "p95": 7,
+        "p99": 9,
+        "maximum": 11
+      },
+      "interior_accuracy": 1.0,
+      "different": 68,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "12": {
+          "bin": "1017789",
+          "expected": 5773,
+          "browser": 5773,
+          "iou": 1.0
+        },
+        "41": {
+          "bin": "1017788",
+          "expected": 223864,
+          "browser": 223865,
+          "iou": 0.99999553,
+          "common_mm": {
+            "n": 223864,
+            "abs_sum": 307148,
+            "over_2": 35949,
+            "over_10": 532,
+            "over_50": 0,
+            "over_1000": 0,
+            "p50": 1,
+            "p95": 7,
+            "p99": 9,
+            "maximum": 11
+          },
+          "accuracy": 1.0,
+          "project": true
+        },
+        "52": {
+          "bin": "1017790",
+          "expected": 1853,
+          "browser": 1853,
+          "iou": 1.0
+        },
+        "72": {
+          "bin": "1017793",
+          "expected": 1547,
+          "browser": 1547,
+          "iou": 1.0
+        },
+        "73": {
+          "bin": "1017799",
+          "expected": 21,
+          "browser": 41,
+          "iou": 0.51219512
+        },
+        "89": {
+          "bin": "1017792",
+          "expected": 357,
+          "browser": 357,
+          "iou": 1.0
+        },
+        "104": {
+          "bin": "1017796",
+          "expected": 66,
+          "browser": 0,
+          "iou": 0.0
+        },
+        "135": {
+          "bin": "1017797",
+          "expected": 0,
+          "browser": 45,
+          "iou": 0.0
+        },
+        "222": {
+          "bin": "1017798",
+          "expected": 44,
+          "browser": 44,
+          "iou": 1.0
+        },
+        "238": {
+          "bin": "1017795",
+          "expected": 3015,
+          "browser": 3016,
+          "iou": 0.99966844
+        },
+        "271": {
+          "bin": "1017791",
+          "expected": 1340,
+          "browser": 1340,
+          "iou": 1.0
+        }
+      },
+      "tiny": [
+        73,
+        104,
+        135,
+        222
+      ],
+      "big_fail": [],
+      "presence_diff": [
+        104,
+        135
+      ],
+      "worst_xy_code_expected_actual": [
+        712,
+        203,
+        222,
+        172355,
+        172270
+      ],
+      "center4": [
+        41,
+        41,
+        41,
+        41
+      ],
+      "negative": {
+        "shift": 7236,
+        "bias_p95": 258
+      },
+      "capture": "bca1eec5eb1b9290eaf9df27c827726a64d1ed30534eb048732611a006e2c06f",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 5.684341886080802e-14,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 2.220446049250313e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            260,
+            241
+          ],
+          [
+            459,
+            238
+          ]
+        ]
+      },
+      "focus": 41,
+      "center": 41,
+      "center_depth_mm": 11237,
+      "predicted_center_depth_mm": 11237,
+      "center4_predicted": [
+        41,
+        41,
+        41,
+        41
+      ],
+      "axis_code": 41,
+      "axis_bin": "1017788",
+      "inside_bins": []
+    },
+    "qn-2024-07-01-eye45": {
+      "common_mm": {
+        "n": 345600,
+        "abs_sum": 60928,
+        "over_2": 0,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 1,
+        "maximum": 1
+      },
+      "stable_mm": {
+        "n": 345600,
+        "abs_sum": 60928,
+        "over_2": 0,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 1,
+        "maximum": 1
+      },
+      "interior_accuracy": 1.0,
+      "different": 0,
+      "interior_errors": 0,
+      "project": true,
+      "precision": true,
+      "items": {
+        "176": {
+          "bin": "4008898",
+          "expected": 0,
+          "browser": 0,
+          "iou": 1.0,
+          "common_mm": null,
+          "accuracy": null,
+          "project": true
+        },
+        "315": {
+          "bin": "4009053",
+          "expected": 0,
+          "browser": 0,
+          "iou": 1.0,
+          "common_mm": null,
+          "accuracy": null,
+          "project": true
+        },
+        "472": {
+          "bin": "4009006",
+          "expected": 345600,
+          "browser": 345600,
+          "iou": 1.0
+        }
+      },
+      "tiny": [],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        20,
+        0,
+        472,
+        5865,
+        5864
+      ],
+      "center4": [
+        472,
+        472,
+        472,
+        472
+      ],
+      "negative": {
+        "shift": 1920,
+        "bias_p95": 251
+      },
+      "capture": "3edb3734a77c34caf8c6bfaa1664a0fd2cfe3af4f0664eb77662944cbdf8e126",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 7.105427357601002e-15,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 2.3592239273284576e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            408,
+            190
+          ],
+          [
+            311,
+            289
+          ]
+        ]
+      },
+      "focus": 315,
+      "center": 472,
+      "center_depth_mm": 4555,
+      "predicted_center_depth_mm": 4555,
+      "center4_predicted": [
+        472,
+        472,
+        472,
+        472
+      ],
+      "axis_code": 472,
+      "axis_bin": "4009006",
+      "inside_bins": [
+        "4009006"
+      ]
+    },
+    "qn-2024-07-01-eye225": {
+      "common_mm": {
+        "n": 203125,
+        "abs_sum": 293998,
+        "over_2": 8804,
+        "over_10": 3783,
+        "over_50": 586,
+        "over_1000": 37,
+        "p50": 0,
+        "p95": 2,
+        "p99": 21,
+        "maximum": 1252
+      },
+      "stable_mm": {
+        "n": 193790,
+        "abs_sum": 77625,
+        "over_2": 2123,
+        "over_10": 90,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 3,
+        "maximum": 11
+      },
+      "interior_accuracy": 1.0,
+      "different": 13,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "124": {
+          "bin": "4008573",
+          "expected": 416,
+          "browser": 415,
+          "iou": 0.99759615
+        },
+        "160": {
+          "bin": "4009010",
+          "expected": 9,
+          "browser": 9,
+          "iou": 1.0
+        },
+        "172": {
+          "bin": "4009012",
+          "expected": 79,
+          "browser": 79,
+          "iou": 1.0
+        },
+        "175": {
+          "bin": "4009013",
+          "expected": 69,
+          "browser": 69,
+          "iou": 1.0
+        },
+        "176": {
+          "bin": "4008898",
+          "expected": 160320,
+          "browser": 160320,
+          "iou": 1.0,
+          "common_mm": {
+            "n": 160320,
+            "abs_sum": 59520,
+            "over_2": 0,
+            "over_10": 0,
+            "over_50": 0,
+            "over_1000": 0,
+            "p50": 0,
+            "p95": 1,
+            "p99": 1,
+            "maximum": 1
+          },
+          "accuracy": 1.0,
+          "project": true
+        },
+        "191": {
+          "bin": "4008577",
+          "expected": 1156,
+          "browser": 1155,
+          "iou": 0.99913495
+        },
+        "210": {
+          "bin": "4008574",
+          "expected": 895,
+          "browser": 895,
+          "iou": 1.0
+        },
+        "246": {
+          "bin": "4009025",
+          "expected": 30,
+          "browser": 30,
+          "iou": 1.0
+        },
+        "247": {
+          "bin": "4009014",
+          "expected": 64,
+          "browser": 64,
+          "iou": 1.0
+        },
+        "287": {
+          "bin": "4008565",
+          "expected": 77,
+          "browser": 77,
+          "iou": 1.0
+        },
+        "307": {
+          "bin": "4008558",
+          "expected": 33,
+          "browser": 33,
+          "iou": 1.0
+        },
+        "310": {
+          "bin": "4008572",
+          "expected": 550,
+          "browser": 549,
+          "iou": 0.99818182
+        },
+        "315": {
+          "bin": "4009053",
+          "expected": 29577,
+          "browser": 29579,
+          "iou": 0.99986477,
+          "common_mm": {
+            "n": 29576,
+            "abs_sum": 21663,
+            "over_2": 1702,
+            "over_10": 561,
+            "over_50": 0,
+            "over_1000": 0,
+            "p50": 0,
+            "p95": 4,
+            "p99": 20,
+            "maximum": 37
+          },
+          "accuracy": 1.0,
+          "project": true
+        },
+        "331": {
+          "bin": "4008557",
+          "expected": 60,
+          "browser": 60,
+          "iou": 1.0
+        },
+        "333": {
+          "bin": "4008566",
+          "expected": 204,
+          "browser": 204,
+          "iou": 1.0
+        },
+        "341": {
+          "bin": "4009011",
+          "expected": 88,
+          "browser": 88,
+          "iou": 1.0
+        },
+        "357": {
+          "bin": "4009007",
+          "expected": 116,
+          "browser": 117,
+          "iou": 0.99145299
+        },
+        "365": {
+          "bin": "4008563",
+          "expected": 36,
+          "browser": 36,
+          "iou": 1.0
+        },
+        "415": {
+          "bin": "4008570",
+          "expected": 385,
+          "browser": 385,
+          "iou": 1.0
+        },
+        "436": {
+          "bin": "4008553",
+          "expected": 465,
+          "browser": 465,
+          "iou": 1.0
+        },
+        "446": {
+          "bin": "4009015",
+          "expected": 50,
+          "browser": 50,
+          "iou": 1.0
+        },
+        "472": {
+          "bin": "4009006",
+          "expected": 3023,
+          "browser": 3023,
+          "iou": 0.99933862
+        },
+        "473": {
+          "bin": "4008578",
+          "expected": 1735,
+          "browser": 1734,
+          "iou": 0.99942363
+        },
+        "486": {
+          "bin": "4008567",
+          "expected": 127,
+          "browser": 127,
+          "iou": 1.0
+        },
+        "523": {
+          "bin": "4008560",
+          "expected": 35,
+          "browser": 35,
+          "iou": 1.0
+        },
+        "525": {
+          "bin": "4009008",
+          "expected": 36,
+          "browser": 36,
+          "iou": 1.0
+        },
+        "534": {
+          "bin": "4009019",
+          "expected": 37,
+          "browser": 37,
+          "iou": 1.0
+        },
+        "558": {
+          "bin": "4009029",
+          "expected": 93,
+          "browser": 93,
+          "iou": 1.0
+        },
+        "626": {
+          "bin": "4008575",
+          "expected": 634,
+          "browser": 634,
+          "iou": 1.0
+        },
+        "627": {
+          "bin": "4008576",
+          "expected": 1707,
+          "browser": 1708,
+          "iou": 0.99941452
+        },
+        "643": {
+          "bin": "4008564",
+          "expected": 186,
+          "browser": 185,
+          "iou": 0.99462366
+        },
+        "654": {
+          "bin": "4008569",
+          "expected": 196,
+          "browser": 197,
+          "iou": 0.99492386
+        },
+        "656": {
+          "bin": "4008559",
+          "expected": 101,
+          "browser": 101,
+          "iou": 1.0
+        },
+        "669": {
+          "bin": "4008571",
+          "expected": 256,
+          "browser": 256,
+          "iou": 1.0
+        },
+        "683": {
+          "bin": "4009009",
+          "expected": 26,
+          "browser": 26,
+          "iou": 1.0
+        },
+        "690": {
+          "bin": "4008568",
+          "expected": 256,
+          "browser": 256,
+          "iou": 1.0
+        },
+        "698": {
+          "bin": "4009020",
+          "expected": 1,
+          "browser": 1,
+          "iou": 1.0
+        },
+        "721": {
+          "bin": "4542391",
+          "expected": 1,
+          "browser": 1,
+          "iou": 1.0
+        },
+        "722": {
+          "bin": "4008556",
+          "expected": 3,
+          "browser": 3,
+          "iou": 1.0
+        }
+      },
+      "tiny": [
+        160,
+        172,
+        175,
+        246,
+        247,
+        287,
+        307,
+        331,
+        333,
+        341,
+        357,
+        365,
+        446,
+        486,
+        523,
+        525,
+        534,
+        558,
+        643,
+        654,
+        656,
+        683,
+        698,
+        721,
+        722
+      ],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        202,
+        209,
+        534,
+        187727,
+        186475
+      ],
+      "center4": [
+        315,
+        315,
+        315,
+        315
+      ],
+      "negative": {
+        "shift": 8379,
+        "bias_p95": 251
+      },
+      "capture": "86a0734bd70d6276427d9ea4c4e8d78b096cab7f907d23e9e45eb148ea625684",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 5.995204332975845e-15,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 1.6653345369377348e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            311,
+            289
+          ],
+          [
+            408,
+            190
+          ]
+        ]
+      },
+      "focus": 176,
+      "center": 315,
+      "center_depth_mm": 29450,
+      "predicted_center_depth_mm": 29450,
+      "center4_predicted": [
+        315,
+        315,
+        315,
+        315
+      ],
+      "axis_code": 315,
+      "axis_bin": "4009053",
+      "inside_bins": []
+    },
+    "bx-2024-07-01-bxFront": {
+      "common_mm": {
+        "n": 209415,
+        "abs_sum": 62131,
+        "over_2": 2152,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 3,
+        "maximum": 9
+      },
+      "stable_mm": {
+        "n": 207690,
+        "abs_sum": 61526,
+        "over_2": 2122,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 3,
+        "maximum": 9
+      },
+      "interior_accuracy": 1.0,
+      "different": 19,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "10": {
+          "bin": "2009865",
+          "expected": 209419,
+          "browser": 209430,
+          "iou": 0.99990928,
+          "common_mm": {
+            "n": 209415,
+            "abs_sum": 62131,
+            "over_2": 2152,
+            "over_10": 0,
+            "over_50": 0,
+            "over_1000": 0,
+            "p50": 0,
+            "p95": 1,
+            "p99": 3,
+            "maximum": 9
+          },
+          "accuracy": 1.0,
+          "project": true
+        }
+      },
+      "tiny": [],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        82,
+        337,
+        10,
+        53090,
+        53081
+      ],
+      "center4": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "negative": {
+        "shift": 2793,
+        "bias_p95": 250
+      },
+      "capture": "a1d74ff8789812d6f394721735018f95b89bbb1a02b641c384f661e1f23f5301",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 6.394884621840902e-14,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 2.220446049250313e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            370,
+            140
+          ],
+          [
+            349,
+            339
+          ]
+        ]
+      },
+      "focus": 10,
+      "center": 10,
+      "center_depth_mm": 58314,
+      "predicted_center_depth_mm": 58314,
+      "center4_predicted": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "axis_code": 10,
+      "axis_bin": "2009865",
+      "inside_bins": []
+    },
+    "bx-2024-07-01-bxCorner": {
+      "common_mm": {
+        "n": 243671,
+        "abs_sum": 261250,
+        "over_2": 20674,
+        "over_10": 121,
+        "over_50": 2,
+        "over_1000": 2,
+        "p50": 1,
+        "p95": 4,
+        "p99": 7,
+        "maximum": 2178
+      },
+      "stable_mm": {
+        "n": 240500,
+        "abs_sum": 248467,
+        "over_2": 19776,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 1,
+        "p95": 4,
+        "p99": 6,
+        "maximum": 10
+      },
+      "interior_accuracy": 1.0,
+      "different": 21,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "5": {
+          "bin": "2010289",
+          "expected": 41,
+          "browser": 41,
+          "iou": 1.0
+        },
+        "10": {
+          "bin": "2009865",
+          "expected": 240940,
+          "browser": 240942,
+          "iou": 0.9999253,
+          "common_mm": {
+            "n": 240932,
+            "abs_sum": 252043,
+            "over_2": 18986,
+            "over_10": 100,
+            "over_50": 2,
+            "over_1000": 2,
+            "p50": 1,
+            "p95": 4,
+            "p99": 7,
+            "maximum": 2178
+          },
+          "accuracy": 1.0,
+          "project": true
+        },
+        "11": {
+          "bin": "2127570",
+          "expected": 77,
+          "browser": 77,
+          "iou": 1.0
+        },
+        "17": {
+          "bin": "2109861",
+          "expected": 48,
+          "browser": 48,
+          "iou": 1.0
+        },
+        "24": {
+          "bin": "2109862",
+          "expected": 16,
+          "browser": 16,
+          "iou": 1.0
+        },
+        "36": {
+          "bin": "2010298",
+          "expected": 16,
+          "browser": 16,
+          "iou": 1.0
+        },
+        "115": {
+          "bin": "2115519",
+          "expected": 16,
+          "browser": 16,
+          "iou": 1.0
+        },
+        "134": {
+          "bin": "2113511",
+          "expected": 93,
+          "browser": 93,
+          "iou": 1.0
+        },
+        "154": {
+          "bin": "2126608",
+          "expected": 1781,
+          "browser": 1778,
+          "iou": 0.99831555
+        },
+        "162": {
+          "bin": "2010520",
+          "expected": 654,
+          "browser": 657,
+          "iou": 0.99543379
+        }
+      },
+      "tiny": [
+        5,
+        11,
+        17,
+        24,
+        36,
+        115,
+        134
+      ],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        280,
+        184,
+        10,
+        37343,
+        39521
+      ],
+      "center4": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "negative": {
+        "shift": 3821,
+        "bias_p95": 252
+      },
+      "capture": "5da749e99485e3378a49b88088aef807ce44240c951b11e825309f52143af7d5",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 2.842170943040401e-14,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 2.636779683484747e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            275,
+            187
+          ],
+          [
+            444,
+            292
+          ]
+        ]
+      },
+      "focus": 10,
+      "center": 10,
+      "center_depth_mm": 30569,
+      "predicted_center_depth_mm": 30568,
+      "center4_predicted": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "axis_code": 10,
+      "axis_bin": "2009865",
+      "inside_bins": []
+    },
+    "bk-2024-07-01-bkFront": {
+      "common_mm": {
+        "n": 280372,
+        "abs_sum": 81881,
+        "over_2": 63,
+        "over_10": 63,
+        "over_50": 23,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 1,
+        "maximum": 159
+      },
+      "stable_mm": {
+        "n": 279205,
+        "abs_sum": 77998,
+        "over_2": 1,
+        "over_10": 1,
+        "over_50": 1,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 1,
+        "maximum": 145
+      },
+      "interior_accuracy": 1.0,
+      "different": 11,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "95": {
+          "bin": "3029665",
+          "expected": 280377,
+          "browser": 280378,
+          "iou": 0.99996077,
+          "common_mm": {
+            "n": 280372,
+            "abs_sum": 81881,
+            "over_2": 63,
+            "over_10": 63,
+            "over_50": 23,
+            "over_1000": 0,
+            "p50": 0,
+            "p95": 1,
+            "p99": 1,
+            "maximum": 159
+          },
+          "accuracy": 1.0,
+          "project": true
+        }
+      },
+      "tiny": [],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        719,
+        34,
+        95,
+        57102,
+        57261
+      ],
+      "center4": [
+        95,
+        95,
+        95,
+        95
+      ],
+      "negative": {
+        "shift": 1745,
+        "bias_p95": 251
+      },
+      "capture": "3da039f5ecb6fbab3d9877f831023a2b911d52df4656eeba2499577137bd653a",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 1.4210854715202004e-14,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 1.942890293094024e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            275,
+            187
+          ],
+          [
+            444,
+            292
+          ]
+        ]
+      },
+      "focus": 95,
+      "center": 95,
+      "center_depth_mm": 50738,
+      "predicted_center_depth_mm": 50737,
+      "center4_predicted": [
+        95,
+        95,
+        95,
+        95
+      ],
+      "axis_code": 95,
+      "axis_bin": "3029665",
+      "inside_bins": []
+    },
+    "bk-2024-07-01-bkWing": {
+      "common_mm": {
+        "n": 252757,
+        "abs_sum": 77770,
+        "over_2": 1,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 1,
+        "maximum": 3
+      },
+      "stable_mm": {
+        "n": 251290,
+        "abs_sum": 77309,
+        "over_2": 0,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 1,
+        "maximum": 1
+      },
+      "interior_accuracy": 1.0,
+      "different": 27,
+      "interior_errors": 0,
+      "project": true,
+      "precision": true,
+      "items": {
+        "95": {
+          "bin": "3029665",
+          "expected": 252764,
+          "browser": 252777,
+          "iou": 0.99989319,
+          "common_mm": {
+            "n": 252757,
+            "abs_sum": 77770,
+            "over_2": 1,
+            "over_10": 0,
+            "over_50": 0,
+            "over_1000": 0,
+            "p50": 0,
+            "p95": 1,
+            "p99": 1,
+            "maximum": 3
+          },
+          "accuracy": 1.0,
+          "project": true
+        }
+      },
+      "tiny": [],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        340,
+        29,
+        95,
+        59129,
+        59132
+      ],
+      "center4": [
+        95,
+        95,
+        95,
+        95
+      ],
+      "negative": {
+        "shift": 1513,
+        "bias_p95": 251
+      },
+      "capture": "898ebfbece556eb597d71ea01f9b9c5a0099a7bc5978e45e5e4ea3bdb8cd76c9",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 1.4210854715202004e-14,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 3.3306690738754696e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            350,
+            140
+          ],
+          [
+            369,
+            339
+          ]
+        ]
+      },
+      "focus": 95,
+      "center": 95,
+      "center_depth_mm": 55760,
+      "predicted_center_depth_mm": 55759,
+      "center4_predicted": [
+        95,
+        95,
+        95,
+        95
+      ],
+      "axis_code": 95,
+      "axis_bin": "3029665",
+      "inside_bins": []
+    },
+    "mn-2024-07-01-bankfront": {
+      "common_mm": {
+        "n": 314176,
+        "abs_sum": 323986,
+        "over_2": 42219,
+        "over_10": 652,
+        "over_50": 20,
+        "over_1000": 20,
+        "p50": 0,
+        "p95": 4,
+        "p99": 7,
+        "maximum": 3373
+      },
+      "stable_mm": {
+        "n": 303400,
+        "abs_sum": 248345,
+        "over_2": 38994,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 4,
+        "p99": 7,
+        "maximum": 9
+      },
+      "interior_accuracy": 1.0,
+      "different": 21,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "37": {
+          "bin": "1083247",
+          "expected": 80918,
+          "browser": 80911,
+          "iou": 0.99988878
+        },
+        "41": {
+          "bin": "1017788",
+          "expected": 149328,
+          "browser": 149334,
+          "iou": 0.99987947,
+          "common_mm": {
+            "n": 149322,
+            "abs_sum": 35843,
+            "over_2": 5,
+            "over_10": 5,
+            "over_50": 5,
+            "over_1000": 5,
+            "p50": 0,
+            "p95": 1,
+            "p99": 1,
+            "maximum": 3373
+          },
+          "accuracy": 1.0,
+          "project": true
+        },
+        "197": {
+          "bin": "1080796",
+          "expected": 83945,
+          "browser": 83946,
+          "iou": 0.99996426
+        }
+      },
+      "tiny": [],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        527,
+        80,
+        41,
+        32054,
+        35427
+      ],
+      "center4": [
+        41,
+        41,
+        41,
+        41
+      ],
+      "negative": {
+        "shift": 5521,
+        "bias_p95": 250
+      },
+      "capture": "a2e5e3d3b4c15bc34c259ce25c8aa33d419db1a255e01de4e56e3f2ddd159cdd",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 1.7763568394002505e-15,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 8.326672684688674e-17
+        },
+        "records": true,
+        "markers": [
+          [
+            273,
+            192
+          ],
+          [
+            446,
+            287
+          ]
+        ]
+      },
+      "focus": 41,
+      "center": 41,
+      "center_depth_mm": 30074,
+      "predicted_center_depth_mm": 30074,
+      "center4_predicted": [
+        41,
+        41,
+        41,
+        41
+      ],
+      "axis_code": 41,
+      "axis_bin": "1017788",
+      "inside_bins": []
+    },
+    "mn-2024-07-01-bankcorner": {
+      "common_mm": {
+        "n": 212312,
+        "abs_sum": 243745,
+        "over_2": 22771,
+        "over_10": 158,
+        "over_50": 3,
+        "over_1000": 3,
+        "p50": 1,
+        "p95": 4,
+        "p99": 7,
+        "maximum": 3830
+      },
+      "stable_mm": {
+        "n": 206180,
+        "abs_sum": 219444,
+        "over_2": 21153,
+        "over_10": 57,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 1,
+        "p95": 4,
+        "p99": 7,
+        "maximum": 11
+      },
+      "interior_accuracy": 1.0,
+      "different": 48,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "12": {
+          "bin": "1017789",
+          "expected": 17952,
+          "browser": 17957,
+          "iou": 0.9991649
+        },
+        "37": {
+          "bin": "1083247",
+          "expected": 16916,
+          "browser": 16926,
+          "iou": 0.99940919
+        },
+        "41": {
+          "bin": "1017788",
+          "expected": 123809,
+          "browser": 123795,
+          "iou": 0.99985462,
+          "common_mm": {
+            "n": 123793,
+            "abs_sum": 115768,
+            "over_2": 11527,
+            "over_10": 0,
+            "over_50": 0,
+            "over_1000": 0,
+            "p50": 1,
+            "p95": 4,
+            "p99": 5,
+            "maximum": 8
+          },
+          "accuracy": 1.0,
+          "project": true
+        },
+        "52": {
+          "bin": "1017790",
+          "expected": 3109,
+          "browser": 3107,
+          "iou": 0.99871383
+        },
+        "107": {
+          "bin": "1017813",
+          "expected": 181,
+          "browser": 181,
+          "iou": 1.0
+        },
+        "197": {
+          "bin": "1080796",
+          "expected": 49435,
+          "browser": 49441,
+          "iou": 0.99971686
+        },
+        "271": {
+          "bin": "1017791",
+          "expected": 925,
+          "browser": 922,
+          "iou": 0.99244876
+        },
+        "272": {
+          "bin": "1017815",
+          "expected": 19,
+          "browser": 18,
+          "iou": 0.94736842
+        }
+      },
+      "tiny": [
+        107,
+        272
+      ],
+      "big_fail": [
+        271
+      ],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        128,
+        249,
+        197,
+        59979,
+        56149
+      ],
+      "center4": [
+        41,
+        41,
+        41,
+        41
+      ],
+      "negative": {
+        "shift": 7819,
+        "bias_p95": 254
+      },
+      "capture": "50cc50452e8004f1ef647f1a048cdf2bd709b0ae1b43c9281d541c0a0d391cec",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 1.4210854715202004e-14,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 1.1102230246251565e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            261,
+            257
+          ],
+          [
+            458,
+            222
+          ]
+        ]
+      },
+      "focus": 41,
+      "center": 41,
+      "center_depth_mm": 40522,
+      "predicted_center_depth_mm": 40522,
+      "center4_predicted": [
+        41,
+        41,
+        41,
+        41
+      ],
+      "axis_code": 41,
+      "axis_bin": "1017788",
+      "inside_bins": []
+    },
+    "qn-2024-07-01-north31": {
+      "common_mm": {
+        "n": 172799,
+        "abs_sum": 38349,
+        "over_2": 2021,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 3,
+        "maximum": 5
+      },
+      "stable_mm": {
+        "n": 168066,
+        "abs_sum": 35391,
+        "over_2": 1750,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 3,
+        "maximum": 5
+      },
+      "interior_accuracy": 1.0,
+      "different": 41,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "118": {
+          "bin": "4430931",
+          "expected": 22552,
+          "browser": 22555,
+          "iou": 0.99968968
+        },
+        "176": {
+          "bin": "4008898",
+          "expected": 0,
+          "browser": 0,
+          "iou": 1.0,
+          "common_mm": null,
+          "accuracy": null,
+          "project": true
+        },
+        "186": {
+          "bin": "4008580",
+          "expected": 6185,
+          "browser": 6187,
+          "iou": 0.99903054
+        },
+        "295": {
+          "bin": "4008581",
+          "expected": 2138,
+          "browser": 2137,
+          "iou": 0.99766355
+        },
+        "315": {
+          "bin": "4009053",
+          "expected": 54154,
+          "browser": 54153,
+          "iou": 0.99979689,
+          "common_mm": {
+            "n": 54148,
+            "abs_sum": 3272,
+            "over_2": 0,
+            "over_10": 0,
+            "over_50": 0,
+            "over_1000": 0,
+            "p50": 0,
+            "p95": 1,
+            "p99": 1,
+            "maximum": 1
+          },
+          "accuracy": 1.0,
+          "project": true
+        },
+        "373": {
+          "bin": "4430932",
+          "expected": 6330,
+          "browser": 6333,
+          "iou": 0.99952629
+        },
+        "472": {
+          "bin": "4009006",
+          "expected": 75816,
+          "browser": 75817,
+          "iou": 0.99980217
+        },
+        "509": {
+          "bin": "4008526",
+          "expected": 279,
+          "browser": 277,
+          "iou": 0.99283154
+        },
+        "581": {
+          "bin": "4008579",
+          "expected": 2409,
+          "browser": 2409,
+          "iou": 0.99917012
+        },
+        "648": {
+          "bin": "4009005",
+          "expected": 2959,
+          "browser": 2966,
+          "iou": 0.99763992
+        }
+      },
+      "tiny": [],
+      "big_fail": [
+        509
+      ],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        255,
+        273,
+        581,
+        67853,
+        67848
+      ],
+      "center4": [
+        315,
+        315,
+        315,
+        315
+      ],
+      "negative": {
+        "shift": 7866,
+        "bias_p95": 251
+      },
+      "capture": "bd36cb986a35fba65cfc506a3f529d756191a89417c64616d0d9d74752364efa",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 5.329070518200751e-15,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 1.1102230246251565e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            342,
+            314
+          ],
+          [
+            377,
+            165
+          ]
+        ]
+      },
+      "focus": 315,
+      "center": 315,
+      "center_depth_mm": 20108,
+      "predicted_center_depth_mm": 20108,
+      "center4_predicted": [
+        315,
+        315,
+        315,
+        315
+      ],
+      "axis_code": 315,
+      "axis_bin": "4009053",
+      "inside_bins": []
+    },
+    "qn-2024-07-01-south31": {
+      "common_mm": {
+        "n": 193920,
+        "abs_sum": 331445,
+        "over_2": 16570,
+        "over_10": 7496,
+        "over_50": 1035,
+        "over_1000": 2,
+        "p50": 0,
+        "p95": 7,
+        "p99": 28,
+        "maximum": 5517
+      },
+      "stable_mm": {
+        "n": 176684,
+        "abs_sum": 40750,
+        "over_2": 4155,
+        "over_10": 11,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 4,
+        "maximum": 17
+      },
+      "interior_accuracy": 1.0,
+      "different": 52,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "9": {
+          "bin": "4008890",
+          "expected": 12,
+          "browser": 11,
+          "iou": 0.91666667
+        },
+        "51": {
+          "bin": "4008889",
+          "expected": 22,
+          "browser": 24,
+          "iou": 0.91666667
+        },
+        "82": {
+          "bin": "4542385",
+          "expected": 3576,
+          "browser": 3574,
+          "iou": 0.99944072
+        },
+        "86": {
+          "bin": "4538214",
+          "expected": 250,
+          "browser": 250,
+          "iou": 1.0
+        },
+        "109": {
+          "bin": "4008897",
+          "expected": 470,
+          "browser": 466,
+          "iou": 0.99148936
+        },
+        "119": {
+          "bin": "4008452",
+          "expected": 91,
+          "browser": 93,
+          "iou": 0.97849462
+        },
+        "155": {
+          "bin": "4008332",
+          "expected": 257,
+          "browser": 257,
+          "iou": 1.0
+        },
+        "168": {
+          "bin": "4008928",
+          "expected": 653,
+          "browser": 657,
+          "iou": 0.99391172
+        },
+        "176": {
+          "bin": "4008898",
+          "expected": 94974,
+          "browser": 94962,
+          "iou": 0.99981048,
+          "common_mm": {
+            "n": 94959,
+            "abs_sum": 80227,
+            "over_2": 8451,
+            "over_10": 1919,
+            "over_50": 0,
+            "over_1000": 0,
+            "p50": 0,
+            "p95": 5,
+            "p99": 15,
+            "maximum": 31
+          },
+          "accuracy": 1.0,
+          "project": true
+        },
+        "183": {
+          "bin": "4008899",
+          "expected": 58419,
+          "browser": 58426,
+          "iou": 0.99977751
+        },
+        "208": {
+          "bin": "4008886",
+          "expected": 17,
+          "browser": 16,
+          "iou": 0.94117647
+        },
+        "213": {
+          "bin": "4008896",
+          "expected": 1221,
+          "browser": 1227,
+          "iou": 0.99511002
+        },
+        "232": {
+          "bin": "4008883",
+          "expected": 9,
+          "browser": 6,
+          "iou": 0.66666667
+        },
+        "266": {
+          "bin": "4008450",
+          "expected": 611,
+          "browser": 610,
+          "iou": 0.99836334
+        },
+        "282": {
+          "bin": "4008885",
+          "expected": 21,
+          "browser": 22,
+          "iou": 0.95454545
+        },
+        "283": {
+          "bin": "4008878",
+          "expected": 40,
+          "browser": 39,
+          "iou": 0.975
+        },
+        "292": {
+          "bin": "4008445",
+          "expected": 438,
+          "browser": 438,
+          "iou": 1.0
+        },
+        "299": {
+          "bin": "4008399",
+          "expected": 126,
+          "browser": 126,
+          "iou": 1.0
+        },
+        "304": {
+          "bin": "4008891",
+          "expected": 38,
+          "browser": 38,
+          "iou": 1.0
+        },
+        "315": {
+          "bin": "4009053",
+          "expected": 0,
+          "browser": 0,
+          "iou": 1.0,
+          "common_mm": null,
+          "accuracy": null,
+          "project": true
+        },
+        "335": {
+          "bin": "4008457",
+          "expected": 34,
+          "browser": 34,
+          "iou": 1.0
+        },
+        "349": {
+          "bin": "4008888",
+          "expected": 87,
+          "browser": 88,
+          "iou": 0.98863636
+        },
+        "363": {
+          "bin": "4008895",
+          "expected": 501,
+          "browser": 502,
+          "iou": 0.99007937
+        },
+        "371": {
+          "bin": "4008449",
+          "expected": 2366,
+          "browser": 2368,
+          "iou": 0.99915541
+        },
+        "376": {
+          "bin": "4008876",
+          "expected": 16,
+          "browser": 17,
+          "iou": 0.94117647
+        },
+        "442": {
+          "bin": "4008454",
+          "expected": 62,
+          "browser": 63,
+          "iou": 0.98412698
+        },
+        "443": {
+          "bin": "4008894",
+          "expected": 287,
+          "browser": 286,
+          "iou": 0.98269896
+        },
+        "456": {
+          "bin": "4008893",
+          "expected": 62,
+          "browser": 60,
+          "iou": 0.96774194
+        },
+        "498": {
+          "bin": "4008884",
+          "expected": 44,
+          "browser": 45,
+          "iou": 0.97777778
+        },
+        "500": {
+          "bin": "4008877",
+          "expected": 27,
+          "browser": 27,
+          "iou": 1.0
+        },
+        "501": {
+          "bin": "4008887",
+          "expected": 17,
+          "browser": 16,
+          "iou": 0.94117647
+        },
+        "506": {
+          "bin": "4008453",
+          "expected": 66,
+          "browser": 64,
+          "iou": 0.96969697
+        },
+        "508": {
+          "bin": "4008456",
+          "expected": 68,
+          "browser": 69,
+          "iou": 0.98550725
+        },
+        "540": {
+          "bin": "4008455",
+          "expected": 46,
+          "browser": 45,
+          "iou": 0.97826087
+        },
+        "566": {
+          "bin": "4008879",
+          "expected": 104,
+          "browser": 104,
+          "iou": 0.98095238
+        },
+        "587": {
+          "bin": "4008451",
+          "expected": 229,
+          "browser": 228,
+          "iou": 0.99563319
+        },
+        "668": {
+          "bin": "4008880",
+          "expected": 7,
+          "browser": 9,
+          "iou": 0.77777778
+        },
+        "695": {
+          "bin": "4008929",
+          "expected": 28696,
+          "browser": 28699,
+          "iou": 0.99989547
+        }
+      },
+      "tiny": [
+        9,
+        51,
+        86,
+        119,
+        208,
+        232,
+        282,
+        283,
+        299,
+        304,
+        335,
+        349,
+        376,
+        442,
+        456,
+        498,
+        500,
+        501,
+        506,
+        508,
+        540,
+        566,
+        587,
+        668
+      ],
+      "big_fail": [
+        109,
+        168,
+        363,
+        443
+      ],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        635,
+        346,
+        266,
+        188658,
+        183141
+      ],
+      "center4": [
+        176,
+        176,
+        176,
+        176
+      ],
+      "negative": {
+        "shift": 11201,
+        "bias_p95": 254
+      },
+      "capture": "e52fe1f7d77a57d438f897c20ff45676cbc7c9f19104ad503eeef9775d17c90f",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 1.7763568394002505e-15,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 3.3306690738754696e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            379,
+            169
+          ],
+          [
+            340,
+            310
+          ]
+        ]
+      },
+      "focus": 176,
+      "center": 176,
+      "center_depth_mm": 19326,
+      "predicted_center_depth_mm": 19326,
+      "center4_predicted": [
+        176,
+        176,
+        176,
+        176
+      ],
+      "axis_code": 176,
+      "axis_bin": "4008898",
+      "inside_bins": []
+    },
+    "bx-1924-07-01-eye": {
+      "common_mm": {
+        "n": 291831,
+        "abs_sum": 4,
+        "over_2": 0,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximum": 1
+      },
+      "stable_mm": {
+        "n": 291100,
+        "abs_sum": 0,
+        "over_2": 0,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximum": 0
+      },
+      "interior_accuracy": 1.0,
+      "different": 8,
+      "interior_errors": 0,
+      "project": true,
+      "precision": true,
+      "items": {
+        "10": {
+          "bin": "2009865",
+          "expected": 291831,
+          "browser": 291839,
+          "iou": 0.99997259,
+          "common_mm": {
+            "n": 291831,
+            "abs_sum": 4,
+            "over_2": 0,
+            "over_10": 0,
+            "over_50": 0,
+            "over_1000": 0,
+            "p50": 0,
+            "p95": 0,
+            "p99": 0,
+            "maximum": 1
+          },
+          "accuracy": 1.0,
+          "project": true
+        }
+      },
+      "tiny": [],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        554,
+        402,
+        10,
+        7022,
+        7021
+      ],
+      "center4": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "negative": {
+        "shift": 1696,
+        "bias_p95": 250
+      },
+      "capture": "fd5ce8f5fcb513dc9db0c9340a10035555ea7da3caaf3f1868beedcdce2b7970",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 1.021405182655144e-14,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 2.220446049250313e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            360,
+            339
+          ],
+          [
+            360,
+            140
+          ]
+        ]
+      },
+      "focus": 10,
+      "center": 10,
+      "center_depth_mm": 6902,
+      "predicted_center_depth_mm": 6902,
+      "center4_predicted": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "axis_code": 10,
+      "axis_bin": "2009865",
+      "inside_bins": []
+    },
+    "bk-1924-07-01-eye": {
+      "common_mm": {
+        "n": 14395,
+        "abs_sum": 63789,
+        "over_2": 7074,
+        "over_10": 591,
+        "over_50": 201,
+        "over_1000": 0,
+        "p50": 2,
+        "p95": 7,
+        "p99": 77,
+        "maximum": 86
+      },
+      "stable_mm": {
+        "n": 12410,
+        "abs_sum": 33408,
+        "over_2": 5707,
+        "over_10": 91,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 2,
+        "p95": 6,
+        "p99": 7,
+        "maximum": 28
+      },
+      "interior_accuracy": 1.0,
+      "different": 14,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "19": {
+          "bin": "3029667",
+          "expected": 14397,
+          "browser": 14407,
+          "iou": 0.99902839
+        }
+      },
+      "tiny": [],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        24,
+        139,
+        19,
+        330184,
+        330098
+      ],
+      "center4": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "negative": {
+        "shift": 884,
+        "bias_p95": 256
+      },
+      "capture": "0621d7955b35a2192f7ff0220127ca1d07f8b177c1969f8a90800737e4a62ca5",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 2.842170943040401e-14,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 2.220446049250313e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            289,
+            169
+          ],
+          [
+            430,
+            310
+          ]
+        ]
+      },
+      "focus": 0,
+      "center": 0,
+      "center_depth_mm": 0,
+      "predicted_center_depth_mm": 0,
+      "center4_predicted": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "axis_code": 0,
+      "axis_bin": null,
+      "inside_bins": []
+    },
+    "mn-1924-07-01-eye": {
+      "common_mm": {
+        "n": 184107,
+        "abs_sum": 199436,
+        "over_2": 14945,
+        "over_10": 6400,
+        "over_50": 44,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 3,
+        "p99": 13,
+        "maximum": 85
+      },
+      "stable_mm": {
+        "n": 174037,
+        "abs_sum": 108846,
+        "over_2": 7154,
+        "over_10": 264,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 2,
+        "p99": 3,
+        "maximum": 11
+      },
+      "interior_accuracy": 1.0,
+      "different": 68,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "12": {
+          "bin": "1017789",
+          "expected": 79222,
+          "browser": 79221,
+          "iou": 0.99998738
+        },
+        "52": {
+          "bin": "1017790",
+          "expected": 1853,
+          "browser": 1853,
+          "iou": 1.0
+        },
+        "73": {
+          "bin": "1017799",
+          "expected": 21,
+          "browser": 41,
+          "iou": 0.51219512
+        },
+        "89": {
+          "bin": "1017792",
+          "expected": 1450,
+          "browser": 1449,
+          "iou": 0.99931034
+        },
+        "104": {
+          "bin": "1017796",
+          "expected": 1612,
+          "browser": 1546,
+          "iou": 0.95905707
+        },
+        "135": {
+          "bin": "1017797",
+          "expected": 0,
+          "browser": 45,
+          "iou": 0.0
+        },
+        "197": {
+          "bin": "1080796",
+          "expected": 99973,
+          "browser": 99973,
+          "iou": 1.0
+        },
+        "222": {
+          "bin": "1017798",
+          "expected": 44,
+          "browser": 44,
+          "iou": 1.0
+        }
+      },
+      "tiny": [
+        73,
+        135,
+        222
+      ],
+      "big_fail": [
+        104
+      ],
+      "presence_diff": [
+        135
+      ],
+      "worst_xy_code_expected_actual": [
+        712,
+        203,
+        222,
+        172355,
+        172270
+      ],
+      "center4": [
+        197,
+        197,
+        197,
+        197
+      ],
+      "negative": {
+        "shift": 4834,
+        "bias_p95": 253
+      },
+      "capture": "d28e43478a3a039861d3a4bababe8fa095dc8bfb41fb5de5677329b6eccfc11a",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 5.684341886080802e-14,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 2.220446049250313e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            260,
+            241
+          ],
+          [
+            459,
+            238
+          ]
+        ]
+      },
+      "focus": 0,
+      "center": 197,
+      "center_depth_mm": 45743,
+      "predicted_center_depth_mm": 45740,
+      "center4_predicted": [
+        197,
+        197,
+        197,
+        197
+      ],
+      "axis_code": 197,
+      "axis_bin": "1080796",
+      "inside_bins": []
+    },
+    "qn-1924-07-01-eye45": {
+      "common_mm": {
+        "n": 205279,
+        "abs_sum": 109345,
+        "over_2": 2418,
+        "over_10": 1460,
+        "over_50": 176,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 7,
+        "maximum": 78
+      },
+      "stable_mm": {
+        "n": 201145,
+        "abs_sum": 63692,
+        "over_2": 40,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 1,
+        "maximum": 3
+      },
+      "interior_accuracy": 1.0,
+      "different": 12,
+      "interior_errors": 0,
+      "project": true,
+      "precision": true,
+      "items": {
+        "21": {
+          "bin": "4542436",
+          "expected": 98,
+          "browser": 98,
+          "iou": 1.0
+        },
+        "28": {
+          "bin": "4542437",
+          "expected": 56,
+          "browser": 56,
+          "iou": 1.0
+        },
+        "33": {
+          "bin": "4542434",
+          "expected": 98,
+          "browser": 98,
+          "iou": 1.0
+        },
+        "37": {
+          "bin": "4542432",
+          "expected": 119,
+          "browser": 119,
+          "iou": 1.0
+        },
+        "55": {
+          "bin": "4542431",
+          "expected": 160,
+          "browser": 161,
+          "iou": 0.99378882
+        },
+        "58": {
+          "bin": "4542430",
+          "expected": 1053,
+          "browser": 1054,
+          "iou": 0.99905123
+        },
+        "65": {
+          "bin": "4542435",
+          "expected": 89,
+          "browser": 89,
+          "iou": 1.0
+        },
+        "81": {
+          "bin": "4542433",
+          "expected": 141,
+          "browser": 140,
+          "iou": 0.9929078
+        },
+        "119": {
+          "bin": "4008452",
+          "expected": 990,
+          "browser": 990,
+          "iou": 1.0
+        },
+        "223": {
+          "bin": "4008872",
+          "expected": 401,
+          "browser": 397,
+          "iou": 0.99002494
+        },
+        "256": {
+          "bin": "4008917",
+          "expected": 186,
+          "browser": 186,
+          "iou": 1.0
+        },
+        "264": {
+          "bin": "4008871",
+          "expected": 544,
+          "browser": 544,
+          "iou": 1.0
+        },
+        "315": {
+          "bin": "4009053",
+          "expected": 194538,
+          "browser": 194538,
+          "iou": 1.0,
+          "common_mm": {
+            "n": 194538,
+            "abs_sum": 56230,
+            "over_2": 0,
+            "over_10": 0,
+            "over_50": 0,
+            "over_1000": 0,
+            "p50": 0,
+            "p95": 1,
+            "p99": 1,
+            "maximum": 1
+          },
+          "accuracy": 1.0,
+          "project": true
+        },
+        "428": {
+          "bin": "4008916",
+          "expected": 414,
+          "browser": 414,
+          "iou": 1.0
+        },
+        "442": {
+          "bin": "4008454",
+          "expected": 82,
+          "browser": 82,
+          "iou": 1.0
+        },
+        "464": {
+          "bin": "4008914",
+          "expected": 542,
+          "browser": 542,
+          "iou": 1.0
+        },
+        "478": {
+          "bin": "4008918",
+          "expected": 229,
+          "browser": 229,
+          "iou": 1.0
+        },
+        "498": {
+          "bin": "4008884",
+          "expected": 3337,
+          "browser": 3335,
+          "iou": 0.99940066
+        },
+        "506": {
+          "bin": "4008453",
+          "expected": 57,
+          "browser": 57,
+          "iou": 1.0
+        },
+        "508": {
+          "bin": "4008456",
+          "expected": 78,
+          "browser": 78,
+          "iou": 1.0
+        },
+        "540": {
+          "bin": "4008455",
+          "expected": 30,
+          "browser": 30,
+          "iou": 1.0
+        },
+        "566": {
+          "bin": "4008879",
+          "expected": 1798,
+          "browser": 1799,
+          "iou": 0.99722376
+        },
+        "602": {
+          "bin": "4008915",
+          "expected": 248,
+          "browser": 248,
+          "iou": 1.0
+        }
+      },
+      "tiny": [
+        21,
+        28,
+        33,
+        37,
+        55,
+        65,
+        81,
+        256,
+        442,
+        478,
+        506,
+        508,
+        540,
+        602
+      ],
+      "big_fail": [
+        223
+      ],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        165,
+        187,
+        566,
+        215511,
+        215433
+      ],
+      "center4": [
+        315,
+        315,
+        315,
+        315
+      ],
+      "negative": {
+        "shift": 4760,
+        "bias_p95": 251
+      },
+      "capture": "7afd86765c2ff179fe7b3c615a1614586c888bd365a88372c7a6b484681c0f41",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 7.105427357601002e-15,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 2.3592239273284576e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            408,
+            190
+          ],
+          [
+            311,
+            289
+          ]
+        ]
+      },
+      "focus": 315,
+      "center": 315,
+      "center_depth_mm": 4555,
+      "predicted_center_depth_mm": 4555,
+      "center4_predicted": [
+        315,
+        315,
+        315,
+        315
+      ],
+      "axis_code": 315,
+      "axis_bin": "4009053",
+      "inside_bins": []
+    },
+    "qn-1924-07-01-eye225": {
+      "common_mm": {
+        "n": 83078,
+        "abs_sum": 177021,
+        "over_2": 23451,
+        "over_10": 2459,
+        "over_50": 126,
+        "over_1000": 0,
+        "p50": 1,
+        "p95": 7,
+        "p99": 20,
+        "maximum": 248
+      },
+      "stable_mm": {
+        "n": 72433,
+        "abs_sum": 94993,
+        "over_2": 16663,
+        "over_10": 90,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 5,
+        "p99": 8,
+        "maximum": 11
+      },
+      "interior_accuracy": 1.0,
+      "different": 22,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "191": {
+          "bin": "4008577",
+          "expected": 1156,
+          "browser": 1155,
+          "iou": 0.99913495
+        },
+        "196": {
+          "bin": "4009045",
+          "expected": 252,
+          "browser": 252,
+          "iou": 1.0
+        },
+        "233": {
+          "bin": "4009051",
+          "expected": 3572,
+          "browser": 3573,
+          "iou": 0.99972012
+        },
+        "315": {
+          "bin": "4009053",
+          "expected": 29577,
+          "browser": 29579,
+          "iou": 0.99986477,
+          "common_mm": {
+            "n": 29576,
+            "abs_sum": 21663,
+            "over_2": 1702,
+            "over_10": 561,
+            "over_50": 0,
+            "over_1000": 0,
+            "p50": 0,
+            "p95": 4,
+            "p99": 20,
+            "maximum": 37
+          },
+          "accuracy": 1.0,
+          "project": true
+        },
+        "331": {
+          "bin": "4008557",
+          "expected": 90,
+          "browser": 90,
+          "iou": 1.0
+        },
+        "333": {
+          "bin": "4008566",
+          "expected": 573,
+          "browser": 573,
+          "iou": 1.0
+        },
+        "365": {
+          "bin": "4008563",
+          "expected": 288,
+          "browser": 288,
+          "iou": 1.0
+        },
+        "446": {
+          "bin": "4009015",
+          "expected": 252,
+          "browser": 250,
+          "iou": 0.99206349
+        },
+        "463": {
+          "bin": "4009030",
+          "expected": 40,
+          "browser": 40,
+          "iou": 1.0
+        },
+        "473": {
+          "bin": "4008578",
+          "expected": 1735,
+          "browser": 1734,
+          "iou": 0.99942363
+        },
+        "495": {
+          "bin": "4009048",
+          "expected": 3646,
+          "browser": 3647,
+          "iou": 0.9997258
+        },
+        "523": {
+          "bin": "4008560",
+          "expected": 35,
+          "browser": 35,
+          "iou": 1.0
+        },
+        "568": {
+          "bin": "4009052",
+          "expected": 21201,
+          "browser": 21203,
+          "iou": 0.99981136
+        },
+        "594": {
+          "bin": "4008562",
+          "expected": 4,
+          "browser": 4,
+          "iou": 1.0
+        },
+        "654": {
+          "bin": "4008569",
+          "expected": 3809,
+          "browser": 3810,
+          "iou": 0.99973753
+        },
+        "656": {
+          "bin": "4008559",
+          "expected": 101,
+          "browser": 101,
+          "iou": 1.0
+        },
+        "658": {
+          "bin": "4009050",
+          "expected": 12310,
+          "browser": 12307,
+          "iou": 0.99943145
+        },
+        "680": {
+          "bin": "4009049",
+          "expected": 4412,
+          "browser": 4410,
+          "iou": 0.99954669
+        },
+        "698": {
+          "bin": "4009020",
+          "expected": 38,
+          "browser": 38,
+          "iou": 1.0
+        }
+      },
+      "tiny": [
+        196,
+        331,
+        446,
+        463,
+        523,
+        594,
+        656,
+        698
+      ],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        203,
+        198,
+        446,
+        151272,
+        151024
+      ],
+      "center4": [
+        315,
+        315,
+        315,
+        315
+      ],
+      "negative": {
+        "shift": 6419,
+        "bias_p95": 254
+      },
+      "capture": "e9867e52d4a8ea14a64bad4019fed0bbf1f8859bd293e0e8932d4c189dfd76f0",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 5.995204332975845e-15,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 1.6653345369377348e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            311,
+            289
+          ],
+          [
+            408,
+            190
+          ]
+        ]
+      },
+      "focus": 0,
+      "center": 315,
+      "center_depth_mm": 29450,
+      "predicted_center_depth_mm": 29450,
+      "center4_predicted": [
+        315,
+        315,
+        315,
+        315
+      ],
+      "axis_code": 315,
+      "axis_bin": "4009053",
+      "inside_bins": []
+    },
+    "bx-1924-07-01-bxFront": {
+      "common_mm": {
+        "n": 209415,
+        "abs_sum": 62131,
+        "over_2": 2152,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 3,
+        "maximum": 9
+      },
+      "stable_mm": {
+        "n": 207690,
+        "abs_sum": 61526,
+        "over_2": 2122,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 3,
+        "maximum": 9
+      },
+      "interior_accuracy": 1.0,
+      "different": 19,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "10": {
+          "bin": "2009865",
+          "expected": 209419,
+          "browser": 209430,
+          "iou": 0.99990928,
+          "common_mm": {
+            "n": 209415,
+            "abs_sum": 62131,
+            "over_2": 2152,
+            "over_10": 0,
+            "over_50": 0,
+            "over_1000": 0,
+            "p50": 0,
+            "p95": 1,
+            "p99": 3,
+            "maximum": 9
+          },
+          "accuracy": 1.0,
+          "project": true
+        }
+      },
+      "tiny": [],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        82,
+        337,
+        10,
+        53090,
+        53081
+      ],
+      "center4": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "negative": {
+        "shift": 2793,
+        "bias_p95": 250
+      },
+      "capture": "7718c26721eaeef7ff5af0e6252c8604e058e93d0619bc594211745b73fb537e",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 6.394884621840902e-14,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 2.220446049250313e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            370,
+            140
+          ],
+          [
+            349,
+            339
+          ]
+        ]
+      },
+      "focus": 10,
+      "center": 10,
+      "center_depth_mm": 58314,
+      "predicted_center_depth_mm": 58314,
+      "center4_predicted": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "axis_code": 10,
+      "axis_bin": "2009865",
+      "inside_bins": []
+    },
+    "bx-1924-07-01-bxCorner": {
+      "common_mm": {
+        "n": 242806,
+        "abs_sum": 260864,
+        "over_2": 20401,
+        "over_10": 164,
+        "over_50": 2,
+        "over_1000": 2,
+        "p50": 1,
+        "p95": 4,
+        "p99": 7,
+        "maximum": 2178
+      },
+      "stable_mm": {
+        "n": 238895,
+        "abs_sum": 244136,
+        "over_2": 18911,
+        "over_10": 11,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 1,
+        "p95": 4,
+        "p99": 6,
+        "maximum": 12
+      },
+      "interior_accuracy": 1.0,
+      "different": 18,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "10": {
+          "bin": "2009865",
+          "expected": 240940,
+          "browser": 240942,
+          "iou": 0.9999253,
+          "common_mm": {
+            "n": 240932,
+            "abs_sum": 252043,
+            "over_2": 18986,
+            "over_10": 100,
+            "over_50": 2,
+            "over_1000": 2,
+            "p50": 1,
+            "p95": 4,
+            "p99": 7,
+            "maximum": 2178
+          },
+          "accuracy": 1.0,
+          "project": true
+        },
+        "121": {
+          "bin": "2010506",
+          "expected": 155,
+          "browser": 155,
+          "iou": 1.0
+        },
+        "162": {
+          "bin": "2010520",
+          "expected": 1719,
+          "browser": 1719,
+          "iou": 1.0
+        }
+      },
+      "tiny": [
+        121
+      ],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        280,
+        184,
+        10,
+        37343,
+        39521
+      ],
+      "center4": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "negative": {
+        "shift": 3473,
+        "bias_p95": 252
+      },
+      "capture": "b790e81dc2181433748e0235ccbb231c627a963ced86ae0b7080f51920593192",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 2.842170943040401e-14,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 2.636779683484747e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            275,
+            187
+          ],
+          [
+            444,
+            292
+          ]
+        ]
+      },
+      "focus": 10,
+      "center": 10,
+      "center_depth_mm": 30569,
+      "predicted_center_depth_mm": 30568,
+      "center4_predicted": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "axis_code": 10,
+      "axis_bin": "2009865",
+      "inside_bins": []
+    },
+    "bk-1924-07-01-bkFront": {
+      "common_mm": {
+        "n": 13160,
+        "abs_sum": 205911,
+        "over_2": 5656,
+        "over_10": 1635,
+        "over_50": 518,
+        "over_1000": 4,
+        "p50": 2,
+        "p95": 42,
+        "p99": 118,
+        "maximum": 74857
+      },
+      "stable_mm": {
+        "n": 9585,
+        "abs_sum": 20354,
+        "over_2": 3242,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 2,
+        "p95": 5,
+        "p99": 6,
+        "maximum": 7
+      },
+      "interior_accuracy": 1.0,
+      "different": 9,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "19": {
+          "bin": "3029667",
+          "expected": 10478,
+          "browser": 10480,
+          "iou": 0.99961836
+        },
+        "79": {
+          "bin": "3029629",
+          "expected": 405,
+          "browser": 405,
+          "iou": 1.0
+        },
+        "85": {
+          "bin": "3029642",
+          "expected": 1863,
+          "browser": 1864,
+          "iou": 0.99732047
+        },
+        "90": {
+          "bin": "3029640",
+          "expected": 417,
+          "browser": 418,
+          "iou": 0.99760766
+        }
+      },
+      "tiny": [],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        273,
+        308,
+        19,
+        482134,
+        407277
+      ],
+      "center4": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "negative": {
+        "shift": 1445,
+        "bias_p95": 265
+      },
+      "capture": "b6915f7b398a4ec7111f4c87518ceffa4856e18863b38ab1f1ffc144a3b1e798",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 1.4210854715202004e-14,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 1.942890293094024e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            275,
+            187
+          ],
+          [
+            444,
+            292
+          ]
+        ]
+      },
+      "focus": 0,
+      "center": 0,
+      "center_depth_mm": 0,
+      "predicted_center_depth_mm": 0,
+      "center4_predicted": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "axis_code": 0,
+      "axis_bin": null,
+      "inside_bins": []
+    },
+    "bk-1924-07-01-bkWing": {
+      "common_mm": null,
+      "stable_mm": null,
+      "interior_accuracy": null,
+      "different": 0,
+      "interior_errors": 0,
+      "project": true,
+      "precision": true,
+      "items": {},
+      "tiny": [],
+      "big_fail": [],
+      "presence_diff": [],
+      "center4": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "negative": {
+        "shift": 0,
+        "bias_p95": null
+      },
+      "capture": "f89657d0f5c714fef493cc13ec843fb380424d419e3b8460af2e3d5b831a1f92",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 1.4210854715202004e-14,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 3.3306690738754696e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            350,
+            140
+          ],
+          [
+            369,
+            339
+          ]
+        ]
+      },
+      "focus": 0,
+      "center": 0,
+      "center_depth_mm": 0,
+      "predicted_center_depth_mm": 0,
+      "center4_predicted": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "axis_code": 0,
+      "axis_bin": null,
+      "inside_bins": []
+    },
+    "mn-1924-07-01-bankfront": {
+      "common_mm": {
+        "n": 237554,
+        "abs_sum": 510231,
+        "over_2": 35480,
+        "over_10": 6753,
+        "over_50": 565,
+        "over_1000": 16,
+        "p50": 0,
+        "p95": 9,
+        "p99": 30,
+        "maximum": 2281
+      },
+      "stable_mm": {
+        "n": 218525,
+        "abs_sum": 234458,
+        "over_2": 20884,
+        "over_10": 4,
+        "over_50": 1,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 7,
+        "p99": 9,
+        "maximum": 575
+      },
+      "interior_accuracy": 1.0,
+      "different": 16,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "12": {
+          "bin": "1017789",
+          "expected": 42907,
+          "browser": 42908,
+          "iou": 0.99988348
+        },
+        "69": {
+          "bin": "1084936",
+          "expected": 73612,
+          "browser": 73609,
+          "iou": 0.99993208
+        },
+        "197": {
+          "bin": "1080796",
+          "expected": 121051,
+          "browser": 121041,
+          "iou": 0.99991739
+        }
+      },
+      "tiny": [],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        40,
+        209,
+        197,
+        34186,
+        36467
+      ],
+      "center4": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "negative": {
+        "shift": 6130,
+        "bias_p95": 259
+      },
+      "capture": "9e24abd342988443b6b3ada0e5270a53d668f406d08c727c0e513465017ac75c",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 1.7763568394002505e-15,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 8.326672684688674e-17
+        },
+        "records": true,
+        "markers": [
+          [
+            273,
+            192
+          ],
+          [
+            446,
+            287
+          ]
+        ]
+      },
+      "focus": 0,
+      "center": 12,
+      "center_depth_mm": 80915,
+      "predicted_center_depth_mm": 80915,
+      "center4_predicted": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "axis_code": 12,
+      "axis_bin": "1017789",
+      "inside_bins": []
+    },
+    "mn-1924-07-01-bankcorner": {
+      "common_mm": {
+        "n": 191301,
+        "abs_sum": 273017,
+        "over_2": 22134,
+        "over_10": 141,
+        "over_50": 10,
+        "over_1000": 10,
+        "p50": 1,
+        "p95": 4,
+        "p99": 7,
+        "maximum": 3830
+      },
+      "stable_mm": {
+        "n": 185668,
+        "abs_sum": 232997,
+        "over_2": 20467,
+        "over_10": 57,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 1,
+        "p95": 4,
+        "p99": 7,
+        "maximum": 11
+      },
+      "interior_accuracy": 1.0,
+      "different": 31,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "12": {
+          "bin": "1017789",
+          "expected": 53944,
+          "browser": 53938,
+          "iou": 0.99970342
+        },
+        "52": {
+          "bin": "1017790",
+          "expected": 3109,
+          "browser": 3108,
+          "iou": 0.99903537
+        },
+        "89": {
+          "bin": "1017792",
+          "expected": 3042,
+          "browser": 3044,
+          "iou": 0.99868637
+        },
+        "104": {
+          "bin": "1017796",
+          "expected": 307,
+          "browser": 305,
+          "iou": 0.99348534
+        },
+        "107": {
+          "bin": "1017813",
+          "expected": 185,
+          "browser": 185,
+          "iou": 1.0
+        },
+        "197": {
+          "bin": "1080796",
+          "expected": 130654,
+          "browser": 130662,
+          "iou": 0.99987755
+        },
+        "272": {
+          "bin": "1017815",
+          "expected": 82,
+          "browser": 80,
+          "iou": 0.97560976
+        }
+      },
+      "tiny": [
+        107,
+        272
+      ],
+      "big_fail": [
+        104
+      ],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        128,
+        249,
+        197,
+        59979,
+        56149
+      ],
+      "center4": [
+        197,
+        197,
+        197,
+        197
+      ],
+      "negative": {
+        "shift": 5269,
+        "bias_p95": 252
+      },
+      "capture": "f46a8463ab9930f4a8216c002f64ff932de41cf5f6e64c0b903d8d6d9102967c",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 1.4210854715202004e-14,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 1.1102230246251565e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            261,
+            257
+          ],
+          [
+            458,
+            222
+          ]
+        ]
+      },
+      "focus": 0,
+      "center": 197,
+      "center_depth_mm": 67696,
+      "predicted_center_depth_mm": 67697,
+      "center4_predicted": [
+        197,
+        197,
+        197,
+        197
+      ],
+      "axis_code": 197,
+      "axis_bin": "1080796",
+      "inside_bins": []
+    },
+    "qn-1924-07-01-north31": {
+      "common_mm": {
+        "n": 115468,
+        "abs_sum": 140347,
+        "over_2": 11428,
+        "over_10": 2249,
+        "over_50": 347,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 4,
+        "p99": 23,
+        "maximum": 119
+      },
+      "stable_mm": {
+        "n": 106764,
+        "abs_sum": 56347,
+        "over_2": 6470,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 3,
+        "p99": 4,
+        "maximum": 6
+      },
+      "interior_accuracy": 1.0,
+      "different": 44,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "18": {
+          "bin": "4542449",
+          "expected": 567,
+          "browser": 566,
+          "iou": 0.99823633
+        },
+        "80": {
+          "bin": "4009043",
+          "expected": 404,
+          "browser": 405,
+          "iou": 0.99753086
+        },
+        "118": {
+          "bin": "4430931",
+          "expected": 22552,
+          "browser": 22555,
+          "iou": 0.99968968
+        },
+        "186": {
+          "bin": "4008580",
+          "expected": 6185,
+          "browser": 6187,
+          "iou": 0.99903054
+        },
+        "192": {
+          "bin": "4009042",
+          "expected": 342,
+          "browser": 342,
+          "iou": 0.9941691
+        },
+        "196": {
+          "bin": "4009045",
+          "expected": 2739,
+          "browser": 2737,
+          "iou": 0.99926981
+        },
+        "253": {
+          "bin": "4008527",
+          "expected": 363,
+          "browser": 364,
+          "iou": 0.99725275
+        },
+        "315": {
+          "bin": "4009053",
+          "expected": 67004,
+          "browser": 67007,
+          "iou": 0.999806,
+          "common_mm": {
+            "n": 66999,
+            "abs_sum": 46690,
+            "over_2": 7049,
+            "over_10": 562,
+            "over_50": 0,
+            "over_1000": 0,
+            "p50": 0,
+            "p95": 4,
+            "p99": 10,
+            "maximum": 29
+          },
+          "accuracy": 1.0,
+          "project": true
+        },
+        "373": {
+          "bin": "4430932",
+          "expected": 6330,
+          "browser": 6333,
+          "iou": 0.99952629
+        },
+        "441": {
+          "bin": "4009044",
+          "expected": 589,
+          "browser": 589,
+          "iou": 0.99661017
+        },
+        "446": {
+          "bin": "4009015",
+          "expected": 4883,
+          "browser": 4875,
+          "iou": 0.9979525
+        },
+        "447": {
+          "bin": "4009152",
+          "expected": 82,
+          "browser": 83,
+          "iou": 0.98795181
+        },
+        "460": {
+          "bin": "4008507",
+          "expected": 436,
+          "browser": 434,
+          "iou": 0.99541284
+        },
+        "471": {
+          "bin": "4009018",
+          "expected": 361,
+          "browser": 360,
+          "iou": 0.99722992
+        },
+        "581": {
+          "bin": "4008579",
+          "expected": 2409,
+          "browser": 2409,
+          "iou": 0.99917012
+        },
+        "731": {
+          "bin": "4519122",
+          "expected": 250,
+          "browser": 249,
+          "iou": 0.996
+        }
+      },
+      "tiny": [
+        447,
+        731
+      ],
+      "big_fail": [
+        192
+      ],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        651,
+        305,
+        447,
+        341237,
+        341356
+      ],
+      "center4": [
+        315,
+        315,
+        315,
+        315
+      ],
+      "negative": {
+        "shift": 7391,
+        "bias_p95": 251
+      },
+      "capture": "165d0174bae676747808b1190d45471f9afb1c5a10a194086671b86b062ab9be",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 5.329070518200751e-15,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 1.1102230246251565e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            342,
+            314
+          ],
+          [
+            377,
+            165
+          ]
+        ]
+      },
+      "focus": 315,
+      "center": 315,
+      "center_depth_mm": 20108,
+      "predicted_center_depth_mm": 20108,
+      "center4_predicted": [
+        315,
+        315,
+        315,
+        315
+      ],
+      "axis_code": 315,
+      "axis_bin": "4009053",
+      "inside_bins": []
+    },
+    "qn-1924-07-01-south31": {
+      "common_mm": {
+        "n": 36320,
+        "abs_sum": 94816,
+        "over_2": 4523,
+        "over_10": 1393,
+        "over_50": 201,
+        "over_1000": 0,
+        "p50": 1,
+        "p95": 8,
+        "p99": 30,
+        "maximum": 603
+      },
+      "stable_mm": {
+        "n": 29386,
+        "abs_sum": 23605,
+        "over_2": 1092,
+        "over_10": 5,
+        "over_50": 1,
+        "over_1000": 0,
+        "p50": 1,
+        "p95": 2,
+        "p99": 6,
+        "maximum": 420
+      },
+      "interior_accuracy": 1.0,
+      "different": 50,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "21": {
+          "bin": "4542436",
+          "expected": 137,
+          "browser": 137,
+          "iou": 1.0
+        },
+        "26": {
+          "bin": "4542386",
+          "expected": 110,
+          "browser": 110,
+          "iou": 1.0
+        },
+        "28": {
+          "bin": "4542437",
+          "expected": 87,
+          "browser": 87,
+          "iou": 1.0
+        },
+        "33": {
+          "bin": "4542434",
+          "expected": 157,
+          "browser": 157,
+          "iou": 1.0
+        },
+        "37": {
+          "bin": "4542432",
+          "expected": 184,
+          "browser": 194,
+          "iou": 0.94845361
+        },
+        "55": {
+          "bin": "4542431",
+          "expected": 231,
+          "browser": 221,
+          "iou": 0.95670996
+        },
+        "58": {
+          "bin": "4542430",
+          "expected": 1022,
+          "browser": 1023,
+          "iou": 0.99902248
+        },
+        "65": {
+          "bin": "4542435",
+          "expected": 120,
+          "browser": 120,
+          "iou": 1.0
+        },
+        "81": {
+          "bin": "4542433",
+          "expected": 198,
+          "browser": 198,
+          "iou": 1.0
+        },
+        "119": {
+          "bin": "4008452",
+          "expected": 2857,
+          "browser": 2867,
+          "iou": 0.99512025
+        },
+        "144": {
+          "bin": "4008911",
+          "expected": 7928,
+          "browser": 7934,
+          "iou": 0.99899181
+        },
+        "223": {
+          "bin": "4008872",
+          "expected": 155,
+          "browser": 155,
+          "iou": 1.0
+        },
+        "232": {
+          "bin": "4008883",
+          "expected": 9,
+          "browser": 6,
+          "iou": 0.66666667
+        },
+        "256": {
+          "bin": "4008917",
+          "expected": 213,
+          "browser": 213,
+          "iou": 1.0
+        },
+        "264": {
+          "bin": "4008871",
+          "expected": 701,
+          "browser": 703,
+          "iou": 0.99715505
+        },
+        "272": {
+          "bin": "4008913",
+          "expected": 490,
+          "browser": 489,
+          "iou": 0.99795918
+        },
+        "283": {
+          "bin": "4008878",
+          "expected": 40,
+          "browser": 39,
+          "iou": 0.975
+        },
+        "292": {
+          "bin": "4008445",
+          "expected": 438,
+          "browser": 438,
+          "iou": 1.0
+        },
+        "315": {
+          "bin": "4009053",
+          "expected": 0,
+          "browser": 0,
+          "iou": 1.0,
+          "common_mm": null,
+          "accuracy": null,
+          "project": true
+        },
+        "428": {
+          "bin": "4008916",
+          "expected": 471,
+          "browser": 471,
+          "iou": 1.0
+        },
+        "435": {
+          "bin": "4008912",
+          "expected": 1167,
+          "browser": 1165,
+          "iou": 0.9982862
+        },
+        "442": {
+          "bin": "4008454",
+          "expected": 62,
+          "browser": 63,
+          "iou": 0.98412698
+        },
+        "464": {
+          "bin": "4008914",
+          "expected": 603,
+          "browser": 602,
+          "iou": 0.99834163
+        },
+        "478": {
+          "bin": "4008918",
+          "expected": 256,
+          "browser": 256,
+          "iou": 1.0
+        },
+        "498": {
+          "bin": "4008884",
+          "expected": 3906,
+          "browser": 3907,
+          "iou": 0.99923234
+        },
+        "503": {
+          "bin": "4008955",
+          "expected": 366,
+          "browser": 363,
+          "iou": 0.99180328
+        },
+        "506": {
+          "bin": "4008453",
+          "expected": 66,
+          "browser": 64,
+          "iou": 0.96969697
+        },
+        "508": {
+          "bin": "4008456",
+          "expected": 68,
+          "browser": 69,
+          "iou": 0.98550725
+        },
+        "540": {
+          "bin": "4008455",
+          "expected": 46,
+          "browser": 45,
+          "iou": 0.97826087
+        },
+        "566": {
+          "bin": "4008879",
+          "expected": 1633,
+          "browser": 1637,
+          "iou": 0.996337
+        },
+        "602": {
+          "bin": "4008915",
+          "expected": 292,
+          "browser": 293,
+          "iou": 0.99658703
+        },
+        "612": {
+          "bin": "4008947",
+          "expected": 2961,
+          "browser": 2960,
+          "iou": 0.99831252
+        },
+        "664": {
+          "bin": "4008905",
+          "expected": 9217,
+          "browser": 9219,
+          "iou": 0.99978306
+        },
+        "699": {
+          "bin": "4008326",
+          "expected": 150,
+          "browser": 150,
+          "iou": 1.0
+        },
+        "743": {
+          "bin": "4519114",
+          "expected": 11,
+          "browser": 11,
+          "iou": 1.0
+        }
+      },
+      "tiny": [
+        21,
+        26,
+        28,
+        33,
+        37,
+        55,
+        65,
+        81,
+        223,
+        232,
+        256,
+        283,
+        442,
+        506,
+        508,
+        540,
+        699,
+        743
+      ],
+      "big_fail": [
+        503
+      ],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        550,
+        367,
+        232,
+        172791,
+        173394
+      ],
+      "center4": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "negative": {
+        "shift": 5853,
+        "bias_p95": 254
+      },
+      "capture": "11309adc9d8e21352a4158d41edbc504b99b0653fd6934c3b6b17f5fdec9f8c1",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 1.7763568394002505e-15,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 3.3306690738754696e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            379,
+            169
+          ],
+          [
+            340,
+            310
+          ]
+        ]
+      },
+      "focus": 0,
+      "center": 0,
+      "center_depth_mm": 0,
+      "predicted_center_depth_mm": 0,
+      "center4_predicted": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "axis_code": 0,
+      "axis_bin": null,
+      "inside_bins": []
+    },
+    "bx-1951-07-01-eye": {
+      "common_mm": {
+        "n": 291831,
+        "abs_sum": 4,
+        "over_2": 0,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximum": 1
+      },
+      "stable_mm": {
+        "n": 291100,
+        "abs_sum": 0,
+        "over_2": 0,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximum": 0
+      },
+      "interior_accuracy": 1.0,
+      "different": 8,
+      "interior_errors": 0,
+      "project": true,
+      "precision": true,
+      "items": {
+        "10": {
+          "bin": "2009865",
+          "expected": 291831,
+          "browser": 291839,
+          "iou": 0.99997259,
+          "common_mm": {
+            "n": 291831,
+            "abs_sum": 4,
+            "over_2": 0,
+            "over_10": 0,
+            "over_50": 0,
+            "over_1000": 0,
+            "p50": 0,
+            "p95": 0,
+            "p99": 0,
+            "maximum": 1
+          },
+          "accuracy": 1.0,
+          "project": true
+        }
+      },
+      "tiny": [],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        554,
+        402,
+        10,
+        7022,
+        7021
+      ],
+      "center4": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "negative": {
+        "shift": 1696,
+        "bias_p95": 250
+      },
+      "capture": "dd0de690e02420e781eeddf45af0018d3f9f99d8fdc311c61a7dc1d7ea6f4a7a",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 1.021405182655144e-14,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 2.220446049250313e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            360,
+            339
+          ],
+          [
+            360,
+            140
+          ]
+        ]
+      },
+      "focus": 10,
+      "center": 10,
+      "center_depth_mm": 6902,
+      "predicted_center_depth_mm": 6902,
+      "center4_predicted": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "axis_code": 10,
+      "axis_bin": "2009865",
+      "inside_bins": []
+    },
+    "bk-1951-07-01-eye": {
+      "common_mm": {
+        "n": 294576,
+        "abs_sum": 1228,
+        "over_2": 0,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximum": 1
+      },
+      "stable_mm": {
+        "n": 293855,
+        "abs_sum": 1225,
+        "over_2": 0,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximum": 1
+      },
+      "interior_accuracy": 1.0,
+      "different": 7,
+      "interior_errors": 0,
+      "project": true,
+      "precision": true,
+      "items": {
+        "95": {
+          "bin": "3029665",
+          "expected": 294582,
+          "browser": 294577,
+          "iou": 0.99997624,
+          "common_mm": {
+            "n": 294576,
+            "abs_sum": 1228,
+            "over_2": 0,
+            "over_10": 0,
+            "over_50": 0,
+            "over_1000": 0,
+            "p50": 0,
+            "p95": 0,
+            "p99": 0,
+            "maximum": 1
+          },
+          "accuracy": 1.0,
+          "project": true
+        }
+      },
+      "tiny": [],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        63,
+        0,
+        95,
+        6673,
+        6672
+      ],
+      "center4": [
+        95,
+        95,
+        95,
+        95
+      ],
+      "negative": {
+        "shift": 1677,
+        "bias_p95": 250
+      },
+      "capture": "bf15d4fb12ff77c25ffd6300e7006c175f45ae67a6606cdbad86ae9392a84062",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 2.842170943040401e-14,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 2.220446049250313e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            289,
+            169
+          ],
+          [
+            430,
+            310
+          ]
+        ]
+      },
+      "focus": 95,
+      "center": 95,
+      "center_depth_mm": 6805,
+      "predicted_center_depth_mm": 6805,
+      "center4_predicted": [
+        95,
+        95,
+        95,
+        95
+      ],
+      "axis_code": 95,
+      "axis_bin": "3029665",
+      "inside_bins": []
+    },
+    "mn-1951-07-01-eye": {
+      "common_mm": {
+        "n": 184897,
+        "abs_sum": 232404,
+        "over_2": 16523,
+        "over_10": 7225,
+        "over_50": 137,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 4,
+        "p99": 13,
+        "maximum": 85
+      },
+      "stable_mm": {
+        "n": 172608,
+        "abs_sum": 107510,
+        "over_2": 7154,
+        "over_10": 264,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 2,
+        "p99": 3,
+        "maximum": 11
+      },
+      "interior_accuracy": 1.0,
+      "different": 67,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "12": {
+          "bin": "1017789",
+          "expected": 79222,
+          "browser": 79221,
+          "iou": 0.99998738
+        },
+        "52": {
+          "bin": "1017790",
+          "expected": 1853,
+          "browser": 1853,
+          "iou": 1.0
+        },
+        "72": {
+          "bin": "1017793",
+          "expected": 1547,
+          "browser": 1547,
+          "iou": 1.0
+        },
+        "73": {
+          "bin": "1017799",
+          "expected": 21,
+          "browser": 41,
+          "iou": 0.51219512
+        },
+        "89": {
+          "bin": "1017792",
+          "expected": 357,
+          "browser": 357,
+          "iou": 1.0
+        },
+        "104": {
+          "bin": "1017796",
+          "expected": 607,
+          "browser": 541,
+          "iou": 0.89126853
+        },
+        "135": {
+          "bin": "1017797",
+          "expected": 0,
+          "browser": 45,
+          "iou": 0.0
+        },
+        "197": {
+          "bin": "1080796",
+          "expected": 99973,
+          "browser": 99973,
+          "iou": 1.0
+        },
+        "222": {
+          "bin": "1017798",
+          "expected": 44,
+          "browser": 44,
+          "iou": 1.0
+        },
+        "271": {
+          "bin": "1017791",
+          "expected": 1340,
+          "browser": 1340,
+          "iou": 1.0
+        }
+      },
+      "tiny": [
+        73,
+        135,
+        222
+      ],
+      "big_fail": [
+        104
+      ],
+      "presence_diff": [
+        135
+      ],
+      "worst_xy_code_expected_actual": [
+        712,
+        203,
+        222,
+        172355,
+        172270
+      ],
+      "center4": [
+        197,
+        197,
+        197,
+        197
+      ],
+      "negative": {
+        "shift": 5735,
+        "bias_p95": 253
+      },
+      "capture": "abd1a98f4e7da3cf32558cdc6f79f3b221a657240067a47b727acc005f03e3b6",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 5.684341886080802e-14,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 2.220446049250313e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            260,
+            241
+          ],
+          [
+            459,
+            238
+          ]
+        ]
+      },
+      "focus": 0,
+      "center": 197,
+      "center_depth_mm": 45743,
+      "predicted_center_depth_mm": 45740,
+      "center4_predicted": [
+        197,
+        197,
+        197,
+        197
+      ],
+      "axis_code": 197,
+      "axis_bin": "1080796",
+      "inside_bins": []
+    },
+    "qn-1951-07-01-eye45": {
+      "common_mm": {
+        "n": 345600,
+        "abs_sum": 60928,
+        "over_2": 0,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 1,
+        "maximum": 1
+      },
+      "stable_mm": {
+        "n": 345600,
+        "abs_sum": 60928,
+        "over_2": 0,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 1,
+        "maximum": 1
+      },
+      "interior_accuracy": 1.0,
+      "different": 0,
+      "interior_errors": 0,
+      "project": true,
+      "precision": true,
+      "items": {
+        "176": {
+          "bin": "4008898",
+          "expected": 0,
+          "browser": 0,
+          "iou": 1.0,
+          "common_mm": null,
+          "accuracy": null,
+          "project": true
+        },
+        "315": {
+          "bin": "4009053",
+          "expected": 0,
+          "browser": 0,
+          "iou": 1.0,
+          "common_mm": null,
+          "accuracy": null,
+          "project": true
+        },
+        "472": {
+          "bin": "4009006",
+          "expected": 345600,
+          "browser": 345600,
+          "iou": 1.0
+        }
+      },
+      "tiny": [],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        20,
+        0,
+        472,
+        5865,
+        5864
+      ],
+      "center4": [
+        472,
+        472,
+        472,
+        472
+      ],
+      "negative": {
+        "shift": 1920,
+        "bias_p95": 251
+      },
+      "capture": "1c483f8867dfe98f5ce3e11b8692bc82224ba3afdf84d84be3cf1e29206b3581",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 7.105427357601002e-15,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 2.3592239273284576e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            408,
+            190
+          ],
+          [
+            311,
+            289
+          ]
+        ]
+      },
+      "focus": 315,
+      "center": 472,
+      "center_depth_mm": 4555,
+      "predicted_center_depth_mm": 4555,
+      "center4_predicted": [
+        472,
+        472,
+        472,
+        472
+      ],
+      "axis_code": 472,
+      "axis_bin": "4009006",
+      "inside_bins": [
+        "4009006"
+      ]
+    },
+    "qn-1951-07-01-eye225": {
+      "common_mm": {
+        "n": 203121,
+        "abs_sum": 293620,
+        "over_2": 8800,
+        "over_10": 3779,
+        "over_50": 583,
+        "over_1000": 37,
+        "p50": 0,
+        "p95": 2,
+        "p99": 21,
+        "maximum": 1252
+      },
+      "stable_mm": {
+        "n": 193790,
+        "abs_sum": 77625,
+        "over_2": 2123,
+        "over_10": 90,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 3,
+        "maximum": 11
+      },
+      "interior_accuracy": 1.0,
+      "different": 13,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "124": {
+          "bin": "4008573",
+          "expected": 416,
+          "browser": 415,
+          "iou": 0.99759615
+        },
+        "160": {
+          "bin": "4009010",
+          "expected": 9,
+          "browser": 9,
+          "iou": 1.0
+        },
+        "172": {
+          "bin": "4009012",
+          "expected": 79,
+          "browser": 79,
+          "iou": 1.0
+        },
+        "175": {
+          "bin": "4009013",
+          "expected": 69,
+          "browser": 69,
+          "iou": 1.0
+        },
+        "176": {
+          "bin": "4008898",
+          "expected": 160320,
+          "browser": 160320,
+          "iou": 1.0,
+          "common_mm": {
+            "n": 160320,
+            "abs_sum": 59520,
+            "over_2": 0,
+            "over_10": 0,
+            "over_50": 0,
+            "over_1000": 0,
+            "p50": 0,
+            "p95": 1,
+            "p99": 1,
+            "maximum": 1
+          },
+          "accuracy": 1.0,
+          "project": true
+        },
+        "191": {
+          "bin": "4008577",
+          "expected": 1156,
+          "browser": 1155,
+          "iou": 0.99913495
+        },
+        "210": {
+          "bin": "4008574",
+          "expected": 895,
+          "browser": 895,
+          "iou": 1.0
+        },
+        "246": {
+          "bin": "4009025",
+          "expected": 30,
+          "browser": 30,
+          "iou": 1.0
+        },
+        "247": {
+          "bin": "4009014",
+          "expected": 64,
+          "browser": 64,
+          "iou": 1.0
+        },
+        "287": {
+          "bin": "4008565",
+          "expected": 77,
+          "browser": 77,
+          "iou": 1.0
+        },
+        "307": {
+          "bin": "4008558",
+          "expected": 33,
+          "browser": 33,
+          "iou": 1.0
+        },
+        "310": {
+          "bin": "4008572",
+          "expected": 550,
+          "browser": 549,
+          "iou": 0.99818182
+        },
+        "315": {
+          "bin": "4009053",
+          "expected": 29577,
+          "browser": 29579,
+          "iou": 0.99986477,
+          "common_mm": {
+            "n": 29576,
+            "abs_sum": 21663,
+            "over_2": 1702,
+            "over_10": 561,
+            "over_50": 0,
+            "over_1000": 0,
+            "p50": 0,
+            "p95": 4,
+            "p99": 20,
+            "maximum": 37
+          },
+          "accuracy": 1.0,
+          "project": true
+        },
+        "331": {
+          "bin": "4008557",
+          "expected": 60,
+          "browser": 60,
+          "iou": 1.0
+        },
+        "333": {
+          "bin": "4008566",
+          "expected": 204,
+          "browser": 204,
+          "iou": 1.0
+        },
+        "341": {
+          "bin": "4009011",
+          "expected": 88,
+          "browser": 88,
+          "iou": 1.0
+        },
+        "357": {
+          "bin": "4009007",
+          "expected": 116,
+          "browser": 117,
+          "iou": 0.99145299
+        },
+        "365": {
+          "bin": "4008563",
+          "expected": 36,
+          "browser": 36,
+          "iou": 1.0
+        },
+        "415": {
+          "bin": "4008570",
+          "expected": 385,
+          "browser": 385,
+          "iou": 1.0
+        },
+        "436": {
+          "bin": "4008553",
+          "expected": 465,
+          "browser": 465,
+          "iou": 1.0
+        },
+        "446": {
+          "bin": "4009015",
+          "expected": 50,
+          "browser": 50,
+          "iou": 1.0
+        },
+        "472": {
+          "bin": "4009006",
+          "expected": 3023,
+          "browser": 3023,
+          "iou": 0.99933862
+        },
+        "473": {
+          "bin": "4008578",
+          "expected": 1735,
+          "browser": 1734,
+          "iou": 0.99942363
+        },
+        "486": {
+          "bin": "4008567",
+          "expected": 127,
+          "browser": 127,
+          "iou": 1.0
+        },
+        "523": {
+          "bin": "4008560",
+          "expected": 35,
+          "browser": 35,
+          "iou": 1.0
+        },
+        "525": {
+          "bin": "4009008",
+          "expected": 36,
+          "browser": 36,
+          "iou": 1.0
+        },
+        "534": {
+          "bin": "4009019",
+          "expected": 37,
+          "browser": 37,
+          "iou": 1.0
+        },
+        "558": {
+          "bin": "4009029",
+          "expected": 93,
+          "browser": 93,
+          "iou": 1.0
+        },
+        "626": {
+          "bin": "4008575",
+          "expected": 634,
+          "browser": 634,
+          "iou": 1.0
+        },
+        "627": {
+          "bin": "4008576",
+          "expected": 1707,
+          "browser": 1708,
+          "iou": 0.99941452
+        },
+        "643": {
+          "bin": "4008564",
+          "expected": 186,
+          "browser": 185,
+          "iou": 0.99462366
+        },
+        "654": {
+          "bin": "4008569",
+          "expected": 196,
+          "browser": 197,
+          "iou": 0.99492386
+        },
+        "656": {
+          "bin": "4008559",
+          "expected": 101,
+          "browser": 101,
+          "iou": 1.0
+        },
+        "669": {
+          "bin": "4008571",
+          "expected": 256,
+          "browser": 256,
+          "iou": 1.0
+        },
+        "683": {
+          "bin": "4009009",
+          "expected": 26,
+          "browser": 26,
+          "iou": 1.0
+        },
+        "690": {
+          "bin": "4008568",
+          "expected": 256,
+          "browser": 256,
+          "iou": 1.0
+        },
+        "698": {
+          "bin": "4009020",
+          "expected": 1,
+          "browser": 1,
+          "iou": 1.0
+        }
+      },
+      "tiny": [
+        160,
+        172,
+        175,
+        246,
+        247,
+        287,
+        307,
+        331,
+        333,
+        341,
+        357,
+        365,
+        446,
+        486,
+        523,
+        525,
+        534,
+        558,
+        643,
+        654,
+        656,
+        683,
+        698
+      ],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        202,
+        209,
+        534,
+        187727,
+        186475
+      ],
+      "center4": [
+        315,
+        315,
+        315,
+        315
+      ],
+      "negative": {
+        "shift": 8375,
+        "bias_p95": 251
+      },
+      "capture": "f87c037d2c92ca842ed368ea747549b4f3af384ee47c4a1ed74a3d4f224716b5",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 5.995204332975845e-15,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 1.6653345369377348e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            311,
+            289
+          ],
+          [
+            408,
+            190
+          ]
+        ]
+      },
+      "focus": 176,
+      "center": 315,
+      "center_depth_mm": 29450,
+      "predicted_center_depth_mm": 29450,
+      "center4_predicted": [
+        315,
+        315,
+        315,
+        315
+      ],
+      "axis_code": 315,
+      "axis_bin": "4009053",
+      "inside_bins": []
+    },
+    "bx-1951-07-01-bxFront": {
+      "common_mm": {
+        "n": 209415,
+        "abs_sum": 62131,
+        "over_2": 2152,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 3,
+        "maximum": 9
+      },
+      "stable_mm": {
+        "n": 207690,
+        "abs_sum": 61526,
+        "over_2": 2122,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 3,
+        "maximum": 9
+      },
+      "interior_accuracy": 1.0,
+      "different": 19,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "10": {
+          "bin": "2009865",
+          "expected": 209419,
+          "browser": 209430,
+          "iou": 0.99990928,
+          "common_mm": {
+            "n": 209415,
+            "abs_sum": 62131,
+            "over_2": 2152,
+            "over_10": 0,
+            "over_50": 0,
+            "over_1000": 0,
+            "p50": 0,
+            "p95": 1,
+            "p99": 3,
+            "maximum": 9
+          },
+          "accuracy": 1.0,
+          "project": true
+        }
+      },
+      "tiny": [],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        82,
+        337,
+        10,
+        53090,
+        53081
+      ],
+      "center4": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "negative": {
+        "shift": 2793,
+        "bias_p95": 250
+      },
+      "capture": "cb797e90364562381212be6042531df0068dcb1d6654a1bd4de45cddb3beeda5",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 6.394884621840902e-14,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 2.220446049250313e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            370,
+            140
+          ],
+          [
+            349,
+            339
+          ]
+        ]
+      },
+      "focus": 10,
+      "center": 10,
+      "center_depth_mm": 58314,
+      "predicted_center_depth_mm": 58314,
+      "center4_predicted": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "axis_code": 10,
+      "axis_bin": "2009865",
+      "inside_bins": []
+    },
+    "bx-1951-07-01-bxCorner": {
+      "common_mm": {
+        "n": 242806,
+        "abs_sum": 260864,
+        "over_2": 20401,
+        "over_10": 164,
+        "over_50": 2,
+        "over_1000": 2,
+        "p50": 1,
+        "p95": 4,
+        "p99": 7,
+        "maximum": 2178
+      },
+      "stable_mm": {
+        "n": 238895,
+        "abs_sum": 244136,
+        "over_2": 18911,
+        "over_10": 11,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 1,
+        "p95": 4,
+        "p99": 6,
+        "maximum": 12
+      },
+      "interior_accuracy": 1.0,
+      "different": 18,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "10": {
+          "bin": "2009865",
+          "expected": 240940,
+          "browser": 240942,
+          "iou": 0.9999253,
+          "common_mm": {
+            "n": 240932,
+            "abs_sum": 252043,
+            "over_2": 18986,
+            "over_10": 100,
+            "over_50": 2,
+            "over_1000": 2,
+            "p50": 1,
+            "p95": 4,
+            "p99": 7,
+            "maximum": 2178
+          },
+          "accuracy": 1.0,
+          "project": true
+        },
+        "121": {
+          "bin": "2010506",
+          "expected": 155,
+          "browser": 155,
+          "iou": 1.0
+        },
+        "162": {
+          "bin": "2010520",
+          "expected": 1719,
+          "browser": 1719,
+          "iou": 1.0
+        }
+      },
+      "tiny": [
+        121
+      ],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        280,
+        184,
+        10,
+        37343,
+        39521
+      ],
+      "center4": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "negative": {
+        "shift": 3473,
+        "bias_p95": 252
+      },
+      "capture": "f29ca0286cb5b1e0a380c2d407d7ee90a2dd26505d908aec14b97b7642072225",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 2.842170943040401e-14,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 2.636779683484747e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            275,
+            187
+          ],
+          [
+            444,
+            292
+          ]
+        ]
+      },
+      "focus": 10,
+      "center": 10,
+      "center_depth_mm": 30569,
+      "predicted_center_depth_mm": 30568,
+      "center4_predicted": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "axis_code": 10,
+      "axis_bin": "2009865",
+      "inside_bins": []
+    },
+    "bk-1951-07-01-bkFront": {
+      "common_mm": {
+        "n": 280372,
+        "abs_sum": 81881,
+        "over_2": 63,
+        "over_10": 63,
+        "over_50": 23,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 1,
+        "maximum": 159
+      },
+      "stable_mm": {
+        "n": 279205,
+        "abs_sum": 77998,
+        "over_2": 1,
+        "over_10": 1,
+        "over_50": 1,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 1,
+        "maximum": 145
+      },
+      "interior_accuracy": 1.0,
+      "different": 11,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "95": {
+          "bin": "3029665",
+          "expected": 280377,
+          "browser": 280378,
+          "iou": 0.99996077,
+          "common_mm": {
+            "n": 280372,
+            "abs_sum": 81881,
+            "over_2": 63,
+            "over_10": 63,
+            "over_50": 23,
+            "over_1000": 0,
+            "p50": 0,
+            "p95": 1,
+            "p99": 1,
+            "maximum": 159
+          },
+          "accuracy": 1.0,
+          "project": true
+        }
+      },
+      "tiny": [],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        719,
+        34,
+        95,
+        57102,
+        57261
+      ],
+      "center4": [
+        95,
+        95,
+        95,
+        95
+      ],
+      "negative": {
+        "shift": 1745,
+        "bias_p95": 251
+      },
+      "capture": "4ca0eed848d0573d46f37835c362520d9d76168d37731491a594adfee5707393",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 1.4210854715202004e-14,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 1.942890293094024e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            275,
+            187
+          ],
+          [
+            444,
+            292
+          ]
+        ]
+      },
+      "focus": 95,
+      "center": 95,
+      "center_depth_mm": 50738,
+      "predicted_center_depth_mm": 50737,
+      "center4_predicted": [
+        95,
+        95,
+        95,
+        95
+      ],
+      "axis_code": 95,
+      "axis_bin": "3029665",
+      "inside_bins": []
+    },
+    "bk-1951-07-01-bkWing": {
+      "common_mm": {
+        "n": 252757,
+        "abs_sum": 77770,
+        "over_2": 1,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 1,
+        "maximum": 3
+      },
+      "stable_mm": {
+        "n": 251290,
+        "abs_sum": 77309,
+        "over_2": 0,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 1,
+        "maximum": 1
+      },
+      "interior_accuracy": 1.0,
+      "different": 27,
+      "interior_errors": 0,
+      "project": true,
+      "precision": true,
+      "items": {
+        "95": {
+          "bin": "3029665",
+          "expected": 252764,
+          "browser": 252777,
+          "iou": 0.99989319,
+          "common_mm": {
+            "n": 252757,
+            "abs_sum": 77770,
+            "over_2": 1,
+            "over_10": 0,
+            "over_50": 0,
+            "over_1000": 0,
+            "p50": 0,
+            "p95": 1,
+            "p99": 1,
+            "maximum": 3
+          },
+          "accuracy": 1.0,
+          "project": true
+        }
+      },
+      "tiny": [],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        340,
+        29,
+        95,
+        59129,
+        59132
+      ],
+      "center4": [
+        95,
+        95,
+        95,
+        95
+      ],
+      "negative": {
+        "shift": 1513,
+        "bias_p95": 251
+      },
+      "capture": "8028996c4441367630cfb7e839c0e5633ca2c7da23f117e199e84476667f1710",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 1.4210854715202004e-14,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 3.3306690738754696e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            350,
+            140
+          ],
+          [
+            369,
+            339
+          ]
+        ]
+      },
+      "focus": 95,
+      "center": 95,
+      "center_depth_mm": 55760,
+      "predicted_center_depth_mm": 55759,
+      "center4_predicted": [
+        95,
+        95,
+        95,
+        95
+      ],
+      "axis_code": 95,
+      "axis_bin": "3029665",
+      "inside_bins": []
+    },
+    "mn-1951-07-01-bankfront": {
+      "common_mm": {
+        "n": 237554,
+        "abs_sum": 510231,
+        "over_2": 35480,
+        "over_10": 6753,
+        "over_50": 565,
+        "over_1000": 16,
+        "p50": 0,
+        "p95": 9,
+        "p99": 30,
+        "maximum": 2281
+      },
+      "stable_mm": {
+        "n": 218525,
+        "abs_sum": 234458,
+        "over_2": 20884,
+        "over_10": 4,
+        "over_50": 1,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 7,
+        "p99": 9,
+        "maximum": 575
+      },
+      "interior_accuracy": 1.0,
+      "different": 16,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "12": {
+          "bin": "1017789",
+          "expected": 42907,
+          "browser": 42908,
+          "iou": 0.99988348
+        },
+        "69": {
+          "bin": "1084936",
+          "expected": 73612,
+          "browser": 73609,
+          "iou": 0.99993208
+        },
+        "197": {
+          "bin": "1080796",
+          "expected": 121051,
+          "browser": 121041,
+          "iou": 0.99991739
+        }
+      },
+      "tiny": [],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        40,
+        209,
+        197,
+        34186,
+        36467
+      ],
+      "center4": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "negative": {
+        "shift": 6130,
+        "bias_p95": 259
+      },
+      "capture": "ccb6d5bd01c9a6c46bca866bed239345495c00a20dff198e6af59d604e2c3b40",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 1.7763568394002505e-15,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 8.326672684688674e-17
+        },
+        "records": true,
+        "markers": [
+          [
+            273,
+            192
+          ],
+          [
+            446,
+            287
+          ]
+        ]
+      },
+      "focus": 0,
+      "center": 12,
+      "center_depth_mm": 80915,
+      "predicted_center_depth_mm": 80915,
+      "center4_predicted": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "axis_code": 12,
+      "axis_bin": "1017789",
+      "inside_bins": []
+    },
+    "mn-1951-07-01-bankcorner": {
+      "common_mm": {
+        "n": 191976,
+        "abs_sum": 291464,
+        "over_2": 24099,
+        "over_10": 834,
+        "over_50": 10,
+        "over_1000": 10,
+        "p50": 1,
+        "p95": 4,
+        "p99": 9,
+        "maximum": 3830
+      },
+      "stable_mm": {
+        "n": 183809,
+        "abs_sum": 232880,
+        "over_2": 20359,
+        "over_10": 57,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 1,
+        "p95": 4,
+        "p99": 7,
+        "maximum": 11
+      },
+      "interior_accuracy": 1.0,
+      "different": 34,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "12": {
+          "bin": "1017789",
+          "expected": 53944,
+          "browser": 53938,
+          "iou": 0.99970342
+        },
+        "52": {
+          "bin": "1017790",
+          "expected": 3109,
+          "browser": 3107,
+          "iou": 0.99871383
+        },
+        "72": {
+          "bin": "1017793",
+          "expected": 531,
+          "browser": 529,
+          "iou": 0.99623352
+        },
+        "89": {
+          "bin": "1017792",
+          "expected": 820,
+          "browser": 822,
+          "iou": 0.99756691
+        },
+        "107": {
+          "bin": "1017813",
+          "expected": 181,
+          "browser": 181,
+          "iou": 1.0
+        },
+        "197": {
+          "bin": "1080796",
+          "expected": 130654,
+          "browser": 130662,
+          "iou": 0.99987755
+        },
+        "271": {
+          "bin": "1017791",
+          "expected": 2679,
+          "browser": 2680,
+          "iou": 0.99813572
+        },
+        "272": {
+          "bin": "1017815",
+          "expected": 82,
+          "browser": 80,
+          "iou": 0.97560976
+        }
+      },
+      "tiny": [
+        107,
+        272
+      ],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        128,
+        249,
+        197,
+        59979,
+        56149
+      ],
+      "center4": [
+        197,
+        197,
+        197,
+        197
+      ],
+      "negative": {
+        "shift": 5702,
+        "bias_p95": 252
+      },
+      "capture": "237ebec68e9aa483df34feb7e81f976da98942d60ca4775544df9a226aa1cb37",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 1.4210854715202004e-14,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 1.1102230246251565e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            261,
+            257
+          ],
+          [
+            458,
+            222
+          ]
+        ]
+      },
+      "focus": 0,
+      "center": 197,
+      "center_depth_mm": 67696,
+      "predicted_center_depth_mm": 67697,
+      "center4_predicted": [
+        197,
+        197,
+        197,
+        197
+      ],
+      "axis_code": 197,
+      "axis_bin": "1080796",
+      "inside_bins": []
+    },
+    "qn-1951-07-01-north31": {
+      "common_mm": {
+        "n": 172772,
+        "abs_sum": 38000,
+        "over_2": 1969,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 3,
+        "maximum": 5
+      },
+      "stable_mm": {
+        "n": 168060,
+        "abs_sum": 35315,
+        "over_2": 1738,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 3,
+        "maximum": 5
+      },
+      "interior_accuracy": 1.0,
+      "different": 41,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "118": {
+          "bin": "4430931",
+          "expected": 22552,
+          "browser": 22555,
+          "iou": 0.99968968
+        },
+        "176": {
+          "bin": "4008898",
+          "expected": 0,
+          "browser": 0,
+          "iou": 1.0,
+          "common_mm": null,
+          "accuracy": null,
+          "project": true
+        },
+        "186": {
+          "bin": "4008580",
+          "expected": 6185,
+          "browser": 6187,
+          "iou": 0.99903054
+        },
+        "253": {
+          "bin": "4008527",
+          "expected": 144,
+          "browser": 143,
+          "iou": 0.99305556
+        },
+        "295": {
+          "bin": "4008581",
+          "expected": 2138,
+          "browser": 2137,
+          "iou": 0.99766355
+        },
+        "315": {
+          "bin": "4009053",
+          "expected": 54154,
+          "browser": 54153,
+          "iou": 0.99979689,
+          "common_mm": {
+            "n": 54148,
+            "abs_sum": 3272,
+            "over_2": 0,
+            "over_10": 0,
+            "over_50": 0,
+            "over_1000": 0,
+            "p50": 0,
+            "p95": 1,
+            "p99": 1,
+            "maximum": 1
+          },
+          "accuracy": 1.0,
+          "project": true
+        },
+        "373": {
+          "bin": "4430932",
+          "expected": 6330,
+          "browser": 6333,
+          "iou": 0.99952629
+        },
+        "460": {
+          "bin": "4008507",
+          "expected": 108,
+          "browser": 107,
+          "iou": 0.99074074
+        },
+        "472": {
+          "bin": "4009006",
+          "expected": 75816,
+          "browser": 75817,
+          "iou": 0.99980217
+        },
+        "581": {
+          "bin": "4008579",
+          "expected": 2409,
+          "browser": 2409,
+          "iou": 0.99917012
+        },
+        "648": {
+          "bin": "4009005",
+          "expected": 2959,
+          "browser": 2966,
+          "iou": 0.99763992
+        }
+      },
+      "tiny": [
+        253,
+        460
+      ],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        255,
+        273,
+        581,
+        67853,
+        67848
+      ],
+      "center4": [
+        315,
+        315,
+        315,
+        315
+      ],
+      "negative": {
+        "shift": 7866,
+        "bias_p95": 251
+      },
+      "capture": "6bab905929ddf4ebf0deeb34c6db2067338e0fb5430965009d61001ddd5b943b",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 5.329070518200751e-15,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 1.1102230246251565e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            342,
+            314
+          ],
+          [
+            377,
+            165
+          ]
+        ]
+      },
+      "focus": 315,
+      "center": 315,
+      "center_depth_mm": 20108,
+      "predicted_center_depth_mm": 20108,
+      "center4_predicted": [
+        315,
+        315,
+        315,
+        315
+      ],
+      "axis_code": 315,
+      "axis_bin": "4009053",
+      "inside_bins": []
+    },
+    "qn-1951-07-01-south31": {
+      "common_mm": {
+        "n": 192515,
+        "abs_sum": 293402,
+        "over_2": 13632,
+        "over_10": 5895,
+        "over_50": 1035,
+        "over_1000": 2,
+        "p50": 0,
+        "p95": 5,
+        "p99": 28,
+        "maximum": 5517
+      },
+      "stable_mm": {
+        "n": 178495,
+        "abs_sum": 41177,
+        "over_2": 4118,
+        "over_10": 4,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 4,
+        "maximum": 11
+      },
+      "interior_accuracy": 1.0,
+      "different": 51,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "9": {
+          "bin": "4008890",
+          "expected": 12,
+          "browser": 11,
+          "iou": 0.91666667
+        },
+        "51": {
+          "bin": "4008889",
+          "expected": 22,
+          "browser": 24,
+          "iou": 0.91666667
+        },
+        "109": {
+          "bin": "4008897",
+          "expected": 470,
+          "browser": 466,
+          "iou": 0.99148936
+        },
+        "119": {
+          "bin": "4008452",
+          "expected": 91,
+          "browser": 93,
+          "iou": 0.97849462
+        },
+        "155": {
+          "bin": "4008332",
+          "expected": 257,
+          "browser": 257,
+          "iou": 1.0
+        },
+        "168": {
+          "bin": "4008928",
+          "expected": 653,
+          "browser": 657,
+          "iou": 0.99391172
+        },
+        "176": {
+          "bin": "4008898",
+          "expected": 94974,
+          "browser": 94962,
+          "iou": 0.99981048,
+          "common_mm": {
+            "n": 94959,
+            "abs_sum": 80227,
+            "over_2": 8451,
+            "over_10": 1919,
+            "over_50": 0,
+            "over_1000": 0,
+            "p50": 0,
+            "p95": 5,
+            "p99": 15,
+            "maximum": 31
+          },
+          "accuracy": 1.0,
+          "project": true
+        },
+        "183": {
+          "bin": "4008899",
+          "expected": 58419,
+          "browser": 58426,
+          "iou": 0.99977751
+        },
+        "208": {
+          "bin": "4008886",
+          "expected": 17,
+          "browser": 16,
+          "iou": 0.94117647
+        },
+        "213": {
+          "bin": "4008896",
+          "expected": 1221,
+          "browser": 1227,
+          "iou": 0.99511002
+        },
+        "232": {
+          "bin": "4008883",
+          "expected": 9,
+          "browser": 6,
+          "iou": 0.66666667
+        },
+        "266": {
+          "bin": "4008450",
+          "expected": 611,
+          "browser": 610,
+          "iou": 0.99836334
+        },
+        "282": {
+          "bin": "4008885",
+          "expected": 21,
+          "browser": 22,
+          "iou": 0.95454545
+        },
+        "283": {
+          "bin": "4008878",
+          "expected": 40,
+          "browser": 39,
+          "iou": 0.975
+        },
+        "292": {
+          "bin": "4008445",
+          "expected": 438,
+          "browser": 438,
+          "iou": 1.0
+        },
+        "299": {
+          "bin": "4008399",
+          "expected": 126,
+          "browser": 126,
+          "iou": 1.0
+        },
+        "304": {
+          "bin": "4008891",
+          "expected": 38,
+          "browser": 38,
+          "iou": 1.0
+        },
+        "315": {
+          "bin": "4009053",
+          "expected": 0,
+          "browser": 0,
+          "iou": 1.0,
+          "common_mm": null,
+          "accuracy": null,
+          "project": true
+        },
+        "335": {
+          "bin": "4008457",
+          "expected": 34,
+          "browser": 34,
+          "iou": 1.0
+        },
+        "349": {
+          "bin": "4008888",
+          "expected": 87,
+          "browser": 88,
+          "iou": 0.98863636
+        },
+        "363": {
+          "bin": "4008895",
+          "expected": 501,
+          "browser": 502,
+          "iou": 0.99007937
+        },
+        "371": {
+          "bin": "4008449",
+          "expected": 4785,
+          "browser": 4786,
+          "iou": 0.99979106
+        },
+        "376": {
+          "bin": "4008876",
+          "expected": 16,
+          "browser": 17,
+          "iou": 0.94117647
+        },
+        "442": {
+          "bin": "4008454",
+          "expected": 62,
+          "browser": 63,
+          "iou": 0.98412698
+        },
+        "443": {
+          "bin": "4008894",
+          "expected": 287,
+          "browser": 286,
+          "iou": 0.98269896
+        },
+        "456": {
+          "bin": "4008893",
+          "expected": 62,
+          "browser": 60,
+          "iou": 0.96774194
+        },
+        "498": {
+          "bin": "4008884",
+          "expected": 44,
+          "browser": 45,
+          "iou": 0.97777778
+        },
+        "500": {
+          "bin": "4008877",
+          "expected": 27,
+          "browser": 27,
+          "iou": 1.0
+        },
+        "501": {
+          "bin": "4008887",
+          "expected": 17,
+          "browser": 16,
+          "iou": 0.94117647
+        },
+        "506": {
+          "bin": "4008453",
+          "expected": 66,
+          "browser": 64,
+          "iou": 0.96969697
+        },
+        "508": {
+          "bin": "4008456",
+          "expected": 68,
+          "browser": 69,
+          "iou": 0.98550725
+        },
+        "540": {
+          "bin": "4008455",
+          "expected": 46,
+          "browser": 45,
+          "iou": 0.97826087
+        },
+        "566": {
+          "bin": "4008879",
+          "expected": 104,
+          "browser": 104,
+          "iou": 0.98095238
+        },
+        "587": {
+          "bin": "4008451",
+          "expected": 229,
+          "browser": 228,
+          "iou": 0.99563319
+        },
+        "668": {
+          "bin": "4008880",
+          "expected": 7,
+          "browser": 9,
+          "iou": 0.77777778
+        },
+        "695": {
+          "bin": "4008929",
+          "expected": 28696,
+          "browser": 28699,
+          "iou": 0.99989547
+        }
+      },
+      "tiny": [
+        9,
+        51,
+        119,
+        208,
+        232,
+        282,
+        283,
+        299,
+        304,
+        335,
+        349,
+        376,
+        442,
+        456,
+        498,
+        500,
+        501,
+        506,
+        508,
+        540,
+        566,
+        587,
+        668
+      ],
+      "big_fail": [
+        109,
+        168,
+        363,
+        443
+      ],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        635,
+        346,
+        266,
+        188658,
+        183141
+      ],
+      "center4": [
+        176,
+        176,
+        176,
+        176
+      ],
+      "negative": {
+        "shift": 10609,
+        "bias_p95": 253
+      },
+      "capture": "e0098e5991124262a6c3172635c2631246d594bf4c79ac319ad1d7a9def6195a",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 1.7763568394002505e-15,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 3.3306690738754696e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            379,
+            169
+          ],
+          [
+            340,
+            310
+          ]
+        ]
+      },
+      "focus": 176,
+      "center": 176,
+      "center_depth_mm": 19326,
+      "predicted_center_depth_mm": 19326,
+      "center4_predicted": [
+        176,
+        176,
+        176,
+        176
+      ],
+      "axis_code": 176,
+      "axis_bin": "4008898",
+      "inside_bins": []
+    },
+    "bx-1996-07-01-eye": {
+      "common_mm": {
+        "n": 291831,
+        "abs_sum": 4,
+        "over_2": 0,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximum": 1
+      },
+      "stable_mm": {
+        "n": 291100,
+        "abs_sum": 0,
+        "over_2": 0,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximum": 0
+      },
+      "interior_accuracy": 1.0,
+      "different": 8,
+      "interior_errors": 0,
+      "project": true,
+      "precision": true,
+      "items": {
+        "10": {
+          "bin": "2009865",
+          "expected": 291831,
+          "browser": 291839,
+          "iou": 0.99997259,
+          "common_mm": {
+            "n": 291831,
+            "abs_sum": 4,
+            "over_2": 0,
+            "over_10": 0,
+            "over_50": 0,
+            "over_1000": 0,
+            "p50": 0,
+            "p95": 0,
+            "p99": 0,
+            "maximum": 1
+          },
+          "accuracy": 1.0,
+          "project": true
+        }
+      },
+      "tiny": [],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        554,
+        402,
+        10,
+        7022,
+        7021
+      ],
+      "center4": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "negative": {
+        "shift": 1696,
+        "bias_p95": 250
+      },
+      "capture": "0b9cea07167e6b6716d04bb56807a3adac7bb8a73be6264d25a566742251e530",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 1.021405182655144e-14,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 2.220446049250313e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            360,
+            339
+          ],
+          [
+            360,
+            140
+          ]
+        ]
+      },
+      "focus": 10,
+      "center": 10,
+      "center_depth_mm": 6902,
+      "predicted_center_depth_mm": 6902,
+      "center4_predicted": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "axis_code": 10,
+      "axis_bin": "2009865",
+      "inside_bins": []
+    },
+    "bk-1996-07-01-eye": {
+      "common_mm": {
+        "n": 294576,
+        "abs_sum": 1228,
+        "over_2": 0,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximum": 1
+      },
+      "stable_mm": {
+        "n": 293855,
+        "abs_sum": 1225,
+        "over_2": 0,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximum": 1
+      },
+      "interior_accuracy": 1.0,
+      "different": 7,
+      "interior_errors": 0,
+      "project": true,
+      "precision": true,
+      "items": {
+        "95": {
+          "bin": "3029665",
+          "expected": 294582,
+          "browser": 294577,
+          "iou": 0.99997624,
+          "common_mm": {
+            "n": 294576,
+            "abs_sum": 1228,
+            "over_2": 0,
+            "over_10": 0,
+            "over_50": 0,
+            "over_1000": 0,
+            "p50": 0,
+            "p95": 0,
+            "p99": 0,
+            "maximum": 1
+          },
+          "accuracy": 1.0,
+          "project": true
+        }
+      },
+      "tiny": [],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        63,
+        0,
+        95,
+        6673,
+        6672
+      ],
+      "center4": [
+        95,
+        95,
+        95,
+        95
+      ],
+      "negative": {
+        "shift": 1677,
+        "bias_p95": 250
+      },
+      "capture": "3e74321dbe3724c03f6578ebf52d3e596b290c1ee561f295e3b4a44db6b0d096",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 2.842170943040401e-14,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 2.220446049250313e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            289,
+            169
+          ],
+          [
+            430,
+            310
+          ]
+        ]
+      },
+      "focus": 95,
+      "center": 95,
+      "center_depth_mm": 6805,
+      "predicted_center_depth_mm": 6805,
+      "center4_predicted": [
+        95,
+        95,
+        95,
+        95
+      ],
+      "axis_code": 95,
+      "axis_bin": "3029665",
+      "inside_bins": []
+    },
+    "mn-1996-07-01-eye": {
+      "common_mm": {
+        "n": 237814,
+        "abs_sum": 454599,
+        "over_2": 46263,
+        "over_10": 8371,
+        "over_50": 137,
+        "over_1000": 0,
+        "p50": 1,
+        "p95": 9,
+        "p99": 13,
+        "maximum": 85
+      },
+      "stable_mm": {
+        "n": 225538,
+        "abs_sum": 307595,
+        "over_2": 35870,
+        "over_10": 265,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 1,
+        "p95": 7,
+        "p99": 9,
+        "maximum": 11
+      },
+      "interior_accuracy": 1.0,
+      "different": 68,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "12": {
+          "bin": "1017789",
+          "expected": 5773,
+          "browser": 5773,
+          "iou": 1.0
+        },
+        "41": {
+          "bin": "1017788",
+          "expected": 223864,
+          "browser": 223865,
+          "iou": 0.99999553,
+          "common_mm": {
+            "n": 223864,
+            "abs_sum": 307148,
+            "over_2": 35949,
+            "over_10": 532,
+            "over_50": 0,
+            "over_1000": 0,
+            "p50": 1,
+            "p95": 7,
+            "p99": 9,
+            "maximum": 11
+          },
+          "accuracy": 1.0,
+          "project": true
+        },
+        "52": {
+          "bin": "1017790",
+          "expected": 1853,
+          "browser": 1853,
+          "iou": 1.0
+        },
+        "72": {
+          "bin": "1017793",
+          "expected": 1547,
+          "browser": 1547,
+          "iou": 1.0
+        },
+        "73": {
+          "bin": "1017799",
+          "expected": 21,
+          "browser": 41,
+          "iou": 0.51219512
+        },
+        "89": {
+          "bin": "1017792",
+          "expected": 357,
+          "browser": 357,
+          "iou": 1.0
+        },
+        "104": {
+          "bin": "1017796",
+          "expected": 66,
+          "browser": 0,
+          "iou": 0.0
+        },
+        "135": {
+          "bin": "1017797",
+          "expected": 0,
+          "browser": 45,
+          "iou": 0.0
+        },
+        "222": {
+          "bin": "1017798",
+          "expected": 44,
+          "browser": 44,
+          "iou": 1.0
+        },
+        "238": {
+          "bin": "1017795",
+          "expected": 3015,
+          "browser": 3016,
+          "iou": 0.99966844
+        },
+        "271": {
+          "bin": "1017791",
+          "expected": 1340,
+          "browser": 1340,
+          "iou": 1.0
+        }
+      },
+      "tiny": [
+        73,
+        104,
+        135,
+        222
+      ],
+      "big_fail": [],
+      "presence_diff": [
+        104,
+        135
+      ],
+      "worst_xy_code_expected_actual": [
+        712,
+        203,
+        222,
+        172355,
+        172270
+      ],
+      "center4": [
+        41,
+        41,
+        41,
+        41
+      ],
+      "negative": {
+        "shift": 7236,
+        "bias_p95": 258
+      },
+      "capture": "98758a49995c399b666f9e778675516ec3c64ffbf258a1a80a5e2571e31e9944",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 5.684341886080802e-14,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 2.220446049250313e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            260,
+            241
+          ],
+          [
+            459,
+            238
+          ]
+        ]
+      },
+      "focus": 41,
+      "center": 41,
+      "center_depth_mm": 11237,
+      "predicted_center_depth_mm": 11237,
+      "center4_predicted": [
+        41,
+        41,
+        41,
+        41
+      ],
+      "axis_code": 41,
+      "axis_bin": "1017788",
+      "inside_bins": []
+    },
+    "qn-1996-07-01-eye45": {
+      "common_mm": {
+        "n": 345600,
+        "abs_sum": 60928,
+        "over_2": 0,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 1,
+        "maximum": 1
+      },
+      "stable_mm": {
+        "n": 345600,
+        "abs_sum": 60928,
+        "over_2": 0,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 1,
+        "maximum": 1
+      },
+      "interior_accuracy": 1.0,
+      "different": 0,
+      "interior_errors": 0,
+      "project": true,
+      "precision": true,
+      "items": {
+        "176": {
+          "bin": "4008898",
+          "expected": 0,
+          "browser": 0,
+          "iou": 1.0,
+          "common_mm": null,
+          "accuracy": null,
+          "project": true
+        },
+        "315": {
+          "bin": "4009053",
+          "expected": 0,
+          "browser": 0,
+          "iou": 1.0,
+          "common_mm": null,
+          "accuracy": null,
+          "project": true
+        },
+        "472": {
+          "bin": "4009006",
+          "expected": 345600,
+          "browser": 345600,
+          "iou": 1.0
+        }
+      },
+      "tiny": [],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        20,
+        0,
+        472,
+        5865,
+        5864
+      ],
+      "center4": [
+        472,
+        472,
+        472,
+        472
+      ],
+      "negative": {
+        "shift": 1920,
+        "bias_p95": 251
+      },
+      "capture": "b4156b7ec21c1ea43f9e5901441c3ce351df2d5be7e574a54a7ad6bdc141d6b1",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 7.105427357601002e-15,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 2.3592239273284576e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            408,
+            190
+          ],
+          [
+            311,
+            289
+          ]
+        ]
+      },
+      "focus": 315,
+      "center": 472,
+      "center_depth_mm": 4555,
+      "predicted_center_depth_mm": 4555,
+      "center4_predicted": [
+        472,
+        472,
+        472,
+        472
+      ],
+      "axis_code": 472,
+      "axis_bin": "4009006",
+      "inside_bins": [
+        "4009006"
+      ]
+    },
+    "qn-1996-07-01-eye225": {
+      "common_mm": {
+        "n": 203121,
+        "abs_sum": 293620,
+        "over_2": 8800,
+        "over_10": 3779,
+        "over_50": 583,
+        "over_1000": 37,
+        "p50": 0,
+        "p95": 2,
+        "p99": 21,
+        "maximum": 1252
+      },
+      "stable_mm": {
+        "n": 193790,
+        "abs_sum": 77625,
+        "over_2": 2123,
+        "over_10": 90,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 3,
+        "maximum": 11
+      },
+      "interior_accuracy": 1.0,
+      "different": 13,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "124": {
+          "bin": "4008573",
+          "expected": 416,
+          "browser": 415,
+          "iou": 0.99759615
+        },
+        "160": {
+          "bin": "4009010",
+          "expected": 9,
+          "browser": 9,
+          "iou": 1.0
+        },
+        "172": {
+          "bin": "4009012",
+          "expected": 79,
+          "browser": 79,
+          "iou": 1.0
+        },
+        "175": {
+          "bin": "4009013",
+          "expected": 69,
+          "browser": 69,
+          "iou": 1.0
+        },
+        "176": {
+          "bin": "4008898",
+          "expected": 160320,
+          "browser": 160320,
+          "iou": 1.0,
+          "common_mm": {
+            "n": 160320,
+            "abs_sum": 59520,
+            "over_2": 0,
+            "over_10": 0,
+            "over_50": 0,
+            "over_1000": 0,
+            "p50": 0,
+            "p95": 1,
+            "p99": 1,
+            "maximum": 1
+          },
+          "accuracy": 1.0,
+          "project": true
+        },
+        "191": {
+          "bin": "4008577",
+          "expected": 1156,
+          "browser": 1155,
+          "iou": 0.99913495
+        },
+        "210": {
+          "bin": "4008574",
+          "expected": 895,
+          "browser": 895,
+          "iou": 1.0
+        },
+        "246": {
+          "bin": "4009025",
+          "expected": 30,
+          "browser": 30,
+          "iou": 1.0
+        },
+        "247": {
+          "bin": "4009014",
+          "expected": 64,
+          "browser": 64,
+          "iou": 1.0
+        },
+        "287": {
+          "bin": "4008565",
+          "expected": 77,
+          "browser": 77,
+          "iou": 1.0
+        },
+        "307": {
+          "bin": "4008558",
+          "expected": 33,
+          "browser": 33,
+          "iou": 1.0
+        },
+        "310": {
+          "bin": "4008572",
+          "expected": 550,
+          "browser": 549,
+          "iou": 0.99818182
+        },
+        "315": {
+          "bin": "4009053",
+          "expected": 29577,
+          "browser": 29579,
+          "iou": 0.99986477,
+          "common_mm": {
+            "n": 29576,
+            "abs_sum": 21663,
+            "over_2": 1702,
+            "over_10": 561,
+            "over_50": 0,
+            "over_1000": 0,
+            "p50": 0,
+            "p95": 4,
+            "p99": 20,
+            "maximum": 37
+          },
+          "accuracy": 1.0,
+          "project": true
+        },
+        "331": {
+          "bin": "4008557",
+          "expected": 60,
+          "browser": 60,
+          "iou": 1.0
+        },
+        "333": {
+          "bin": "4008566",
+          "expected": 204,
+          "browser": 204,
+          "iou": 1.0
+        },
+        "341": {
+          "bin": "4009011",
+          "expected": 88,
+          "browser": 88,
+          "iou": 1.0
+        },
+        "357": {
+          "bin": "4009007",
+          "expected": 116,
+          "browser": 117,
+          "iou": 0.99145299
+        },
+        "365": {
+          "bin": "4008563",
+          "expected": 36,
+          "browser": 36,
+          "iou": 1.0
+        },
+        "415": {
+          "bin": "4008570",
+          "expected": 385,
+          "browser": 385,
+          "iou": 1.0
+        },
+        "436": {
+          "bin": "4008553",
+          "expected": 465,
+          "browser": 465,
+          "iou": 1.0
+        },
+        "446": {
+          "bin": "4009015",
+          "expected": 50,
+          "browser": 50,
+          "iou": 1.0
+        },
+        "472": {
+          "bin": "4009006",
+          "expected": 3023,
+          "browser": 3023,
+          "iou": 0.99933862
+        },
+        "473": {
+          "bin": "4008578",
+          "expected": 1735,
+          "browser": 1734,
+          "iou": 0.99942363
+        },
+        "486": {
+          "bin": "4008567",
+          "expected": 127,
+          "browser": 127,
+          "iou": 1.0
+        },
+        "523": {
+          "bin": "4008560",
+          "expected": 35,
+          "browser": 35,
+          "iou": 1.0
+        },
+        "525": {
+          "bin": "4009008",
+          "expected": 36,
+          "browser": 36,
+          "iou": 1.0
+        },
+        "534": {
+          "bin": "4009019",
+          "expected": 37,
+          "browser": 37,
+          "iou": 1.0
+        },
+        "558": {
+          "bin": "4009029",
+          "expected": 93,
+          "browser": 93,
+          "iou": 1.0
+        },
+        "626": {
+          "bin": "4008575",
+          "expected": 634,
+          "browser": 634,
+          "iou": 1.0
+        },
+        "627": {
+          "bin": "4008576",
+          "expected": 1707,
+          "browser": 1708,
+          "iou": 0.99941452
+        },
+        "643": {
+          "bin": "4008564",
+          "expected": 186,
+          "browser": 185,
+          "iou": 0.99462366
+        },
+        "654": {
+          "bin": "4008569",
+          "expected": 196,
+          "browser": 197,
+          "iou": 0.99492386
+        },
+        "656": {
+          "bin": "4008559",
+          "expected": 101,
+          "browser": 101,
+          "iou": 1.0
+        },
+        "669": {
+          "bin": "4008571",
+          "expected": 256,
+          "browser": 256,
+          "iou": 1.0
+        },
+        "683": {
+          "bin": "4009009",
+          "expected": 26,
+          "browser": 26,
+          "iou": 1.0
+        },
+        "690": {
+          "bin": "4008568",
+          "expected": 256,
+          "browser": 256,
+          "iou": 1.0
+        },
+        "698": {
+          "bin": "4009020",
+          "expected": 1,
+          "browser": 1,
+          "iou": 1.0
+        }
+      },
+      "tiny": [
+        160,
+        172,
+        175,
+        246,
+        247,
+        287,
+        307,
+        331,
+        333,
+        341,
+        357,
+        365,
+        446,
+        486,
+        523,
+        525,
+        534,
+        558,
+        643,
+        654,
+        656,
+        683,
+        698
+      ],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        202,
+        209,
+        534,
+        187727,
+        186475
+      ],
+      "center4": [
+        315,
+        315,
+        315,
+        315
+      ],
+      "negative": {
+        "shift": 8375,
+        "bias_p95": 251
+      },
+      "capture": "2631a03284ce26c8be8feb55c9c4333cb123b56d2544125166015fbd54d321ea",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 5.995204332975845e-15,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 1.6653345369377348e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            311,
+            289
+          ],
+          [
+            408,
+            190
+          ]
+        ]
+      },
+      "focus": 176,
+      "center": 315,
+      "center_depth_mm": 29450,
+      "predicted_center_depth_mm": 29450,
+      "center4_predicted": [
+        315,
+        315,
+        315,
+        315
+      ],
+      "axis_code": 315,
+      "axis_bin": "4009053",
+      "inside_bins": []
+    },
+    "bx-1996-07-01-bxFront": {
+      "common_mm": {
+        "n": 209415,
+        "abs_sum": 62131,
+        "over_2": 2152,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 3,
+        "maximum": 9
+      },
+      "stable_mm": {
+        "n": 207690,
+        "abs_sum": 61526,
+        "over_2": 2122,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 3,
+        "maximum": 9
+      },
+      "interior_accuracy": 1.0,
+      "different": 19,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "10": {
+          "bin": "2009865",
+          "expected": 209419,
+          "browser": 209430,
+          "iou": 0.99990928,
+          "common_mm": {
+            "n": 209415,
+            "abs_sum": 62131,
+            "over_2": 2152,
+            "over_10": 0,
+            "over_50": 0,
+            "over_1000": 0,
+            "p50": 0,
+            "p95": 1,
+            "p99": 3,
+            "maximum": 9
+          },
+          "accuracy": 1.0,
+          "project": true
+        }
+      },
+      "tiny": [],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        82,
+        337,
+        10,
+        53090,
+        53081
+      ],
+      "center4": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "negative": {
+        "shift": 2793,
+        "bias_p95": 250
+      },
+      "capture": "7f9beef892ff03432345adafbd182f81796cc202cc9b74ea48a51d46b8cda0dd",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 6.394884621840902e-14,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 2.220446049250313e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            370,
+            140
+          ],
+          [
+            349,
+            339
+          ]
+        ]
+      },
+      "focus": 10,
+      "center": 10,
+      "center_depth_mm": 58314,
+      "predicted_center_depth_mm": 58314,
+      "center4_predicted": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "axis_code": 10,
+      "axis_bin": "2009865",
+      "inside_bins": []
+    },
+    "bx-1996-07-01-bxCorner": {
+      "common_mm": {
+        "n": 242857,
+        "abs_sum": 260962,
+        "over_2": 20458,
+        "over_10": 150,
+        "over_50": 2,
+        "over_1000": 2,
+        "p50": 1,
+        "p95": 4,
+        "p99": 7,
+        "maximum": 2178
+      },
+      "stable_mm": {
+        "n": 238912,
+        "abs_sum": 244152,
+        "over_2": 18927,
+        "over_10": 9,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 1,
+        "p95": 4,
+        "p99": 6,
+        "maximum": 12
+      },
+      "interior_accuracy": 1.0,
+      "different": 18,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "5": {
+          "bin": "2010289",
+          "expected": 41,
+          "browser": 41,
+          "iou": 1.0
+        },
+        "10": {
+          "bin": "2009865",
+          "expected": 240940,
+          "browser": 240942,
+          "iou": 0.9999253,
+          "common_mm": {
+            "n": 240932,
+            "abs_sum": 252043,
+            "over_2": 18986,
+            "over_10": 100,
+            "over_50": 2,
+            "over_1000": 2,
+            "p50": 1,
+            "p95": 4,
+            "p99": 7,
+            "maximum": 2178
+          },
+          "accuracy": 1.0,
+          "project": true
+        },
+        "11": {
+          "bin": "2127570",
+          "expected": 77,
+          "browser": 77,
+          "iou": 1.0
+        },
+        "17": {
+          "bin": "2109861",
+          "expected": 48,
+          "browser": 48,
+          "iou": 1.0
+        },
+        "24": {
+          "bin": "2109862",
+          "expected": 16,
+          "browser": 16,
+          "iou": 1.0
+        },
+        "36": {
+          "bin": "2010298",
+          "expected": 16,
+          "browser": 16,
+          "iou": 1.0
+        },
+        "121": {
+          "bin": "2010506",
+          "expected": 8,
+          "browser": 8,
+          "iou": 1.0
+        },
+        "162": {
+          "bin": "2010520",
+          "expected": 1719,
+          "browser": 1719,
+          "iou": 1.0
+        }
+      },
+      "tiny": [
+        5,
+        11,
+        17,
+        24,
+        36,
+        121
+      ],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        280,
+        184,
+        10,
+        37343,
+        39521
+      ],
+      "center4": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "negative": {
+        "shift": 3573,
+        "bias_p95": 252
+      },
+      "capture": "698f254b687aacc47cee12f81eb1f232dfa494361797e3fea654c106801f777b",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 2.842170943040401e-14,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 2.636779683484747e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            275,
+            187
+          ],
+          [
+            444,
+            292
+          ]
+        ]
+      },
+      "focus": 10,
+      "center": 10,
+      "center_depth_mm": 30569,
+      "predicted_center_depth_mm": 30568,
+      "center4_predicted": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "axis_code": 10,
+      "axis_bin": "2009865",
+      "inside_bins": []
+    },
+    "bk-1996-07-01-bkFront": {
+      "common_mm": {
+        "n": 280372,
+        "abs_sum": 81881,
+        "over_2": 63,
+        "over_10": 63,
+        "over_50": 23,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 1,
+        "maximum": 159
+      },
+      "stable_mm": {
+        "n": 279205,
+        "abs_sum": 77998,
+        "over_2": 1,
+        "over_10": 1,
+        "over_50": 1,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 1,
+        "maximum": 145
+      },
+      "interior_accuracy": 1.0,
+      "different": 11,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "95": {
+          "bin": "3029665",
+          "expected": 280377,
+          "browser": 280378,
+          "iou": 0.99996077,
+          "common_mm": {
+            "n": 280372,
+            "abs_sum": 81881,
+            "over_2": 63,
+            "over_10": 63,
+            "over_50": 23,
+            "over_1000": 0,
+            "p50": 0,
+            "p95": 1,
+            "p99": 1,
+            "maximum": 159
+          },
+          "accuracy": 1.0,
+          "project": true
+        }
+      },
+      "tiny": [],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        719,
+        34,
+        95,
+        57102,
+        57261
+      ],
+      "center4": [
+        95,
+        95,
+        95,
+        95
+      ],
+      "negative": {
+        "shift": 1745,
+        "bias_p95": 251
+      },
+      "capture": "99aab8ca03ae747751f3e67f46b234ae5e22e3a304345f866614cb9ffdf0802a",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 1.4210854715202004e-14,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 1.942890293094024e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            275,
+            187
+          ],
+          [
+            444,
+            292
+          ]
+        ]
+      },
+      "focus": 95,
+      "center": 95,
+      "center_depth_mm": 50738,
+      "predicted_center_depth_mm": 50737,
+      "center4_predicted": [
+        95,
+        95,
+        95,
+        95
+      ],
+      "axis_code": 95,
+      "axis_bin": "3029665",
+      "inside_bins": []
+    },
+    "bk-1996-07-01-bkWing": {
+      "common_mm": {
+        "n": 252757,
+        "abs_sum": 77770,
+        "over_2": 1,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 1,
+        "maximum": 3
+      },
+      "stable_mm": {
+        "n": 251290,
+        "abs_sum": 77309,
+        "over_2": 0,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 1,
+        "maximum": 1
+      },
+      "interior_accuracy": 1.0,
+      "different": 27,
+      "interior_errors": 0,
+      "project": true,
+      "precision": true,
+      "items": {
+        "95": {
+          "bin": "3029665",
+          "expected": 252764,
+          "browser": 252777,
+          "iou": 0.99989319,
+          "common_mm": {
+            "n": 252757,
+            "abs_sum": 77770,
+            "over_2": 1,
+            "over_10": 0,
+            "over_50": 0,
+            "over_1000": 0,
+            "p50": 0,
+            "p95": 1,
+            "p99": 1,
+            "maximum": 3
+          },
+          "accuracy": 1.0,
+          "project": true
+        }
+      },
+      "tiny": [],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        340,
+        29,
+        95,
+        59129,
+        59132
+      ],
+      "center4": [
+        95,
+        95,
+        95,
+        95
+      ],
+      "negative": {
+        "shift": 1513,
+        "bias_p95": 251
+      },
+      "capture": "c2fd5087c8988d9e5bd9cf611c0fc27820c52da31472c0afc38931aed6360e8e",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 1.4210854715202004e-14,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 3.3306690738754696e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            350,
+            140
+          ],
+          [
+            369,
+            339
+          ]
+        ]
+      },
+      "focus": 95,
+      "center": 95,
+      "center_depth_mm": 55760,
+      "predicted_center_depth_mm": 55759,
+      "center4_predicted": [
+        95,
+        95,
+        95,
+        95
+      ],
+      "axis_code": 95,
+      "axis_bin": "3029665",
+      "inside_bins": []
+    },
+    "mn-1996-07-01-bankfront": {
+      "common_mm": {
+        "n": 314176,
+        "abs_sum": 323986,
+        "over_2": 42219,
+        "over_10": 652,
+        "over_50": 20,
+        "over_1000": 20,
+        "p50": 0,
+        "p95": 4,
+        "p99": 7,
+        "maximum": 3373
+      },
+      "stable_mm": {
+        "n": 303400,
+        "abs_sum": 248345,
+        "over_2": 38994,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 4,
+        "p99": 7,
+        "maximum": 9
+      },
+      "interior_accuracy": 1.0,
+      "different": 21,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "37": {
+          "bin": "1083247",
+          "expected": 80918,
+          "browser": 80911,
+          "iou": 0.99988878
+        },
+        "41": {
+          "bin": "1017788",
+          "expected": 149328,
+          "browser": 149334,
+          "iou": 0.99987947,
+          "common_mm": {
+            "n": 149322,
+            "abs_sum": 35843,
+            "over_2": 5,
+            "over_10": 5,
+            "over_50": 5,
+            "over_1000": 5,
+            "p50": 0,
+            "p95": 1,
+            "p99": 1,
+            "maximum": 3373
+          },
+          "accuracy": 1.0,
+          "project": true
+        },
+        "197": {
+          "bin": "1080796",
+          "expected": 83945,
+          "browser": 83946,
+          "iou": 0.99996426
+        }
+      },
+      "tiny": [],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        527,
+        80,
+        41,
+        32054,
+        35427
+      ],
+      "center4": [
+        41,
+        41,
+        41,
+        41
+      ],
+      "negative": {
+        "shift": 5521,
+        "bias_p95": 250
+      },
+      "capture": "ec3d3353d6821ca72f9e06f0b6c4c1fc168bf800f4b697d5404fc30679aef490",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 1.7763568394002505e-15,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 8.326672684688674e-17
+        },
+        "records": true,
+        "markers": [
+          [
+            273,
+            192
+          ],
+          [
+            446,
+            287
+          ]
+        ]
+      },
+      "focus": 41,
+      "center": 41,
+      "center_depth_mm": 30074,
+      "predicted_center_depth_mm": 30074,
+      "center4_predicted": [
+        41,
+        41,
+        41,
+        41
+      ],
+      "axis_code": 41,
+      "axis_bin": "1017788",
+      "inside_bins": []
+    },
+    "mn-1996-07-01-bankcorner": {
+      "common_mm": {
+        "n": 212312,
+        "abs_sum": 243745,
+        "over_2": 22771,
+        "over_10": 158,
+        "over_50": 3,
+        "over_1000": 3,
+        "p50": 1,
+        "p95": 4,
+        "p99": 7,
+        "maximum": 3830
+      },
+      "stable_mm": {
+        "n": 206180,
+        "abs_sum": 219444,
+        "over_2": 21153,
+        "over_10": 57,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 1,
+        "p95": 4,
+        "p99": 7,
+        "maximum": 11
+      },
+      "interior_accuracy": 1.0,
+      "different": 48,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "12": {
+          "bin": "1017789",
+          "expected": 17952,
+          "browser": 17957,
+          "iou": 0.9991649
+        },
+        "37": {
+          "bin": "1083247",
+          "expected": 16916,
+          "browser": 16926,
+          "iou": 0.99940919
+        },
+        "41": {
+          "bin": "1017788",
+          "expected": 123809,
+          "browser": 123795,
+          "iou": 0.99985462,
+          "common_mm": {
+            "n": 123793,
+            "abs_sum": 115768,
+            "over_2": 11527,
+            "over_10": 0,
+            "over_50": 0,
+            "over_1000": 0,
+            "p50": 1,
+            "p95": 4,
+            "p99": 5,
+            "maximum": 8
+          },
+          "accuracy": 1.0,
+          "project": true
+        },
+        "52": {
+          "bin": "1017790",
+          "expected": 3109,
+          "browser": 3107,
+          "iou": 0.99871383
+        },
+        "107": {
+          "bin": "1017813",
+          "expected": 181,
+          "browser": 181,
+          "iou": 1.0
+        },
+        "197": {
+          "bin": "1080796",
+          "expected": 49435,
+          "browser": 49441,
+          "iou": 0.99971686
+        },
+        "271": {
+          "bin": "1017791",
+          "expected": 925,
+          "browser": 922,
+          "iou": 0.99244876
+        },
+        "272": {
+          "bin": "1017815",
+          "expected": 19,
+          "browser": 18,
+          "iou": 0.94736842
+        }
+      },
+      "tiny": [
+        107,
+        272
+      ],
+      "big_fail": [
+        271
+      ],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        128,
+        249,
+        197,
+        59979,
+        56149
+      ],
+      "center4": [
+        41,
+        41,
+        41,
+        41
+      ],
+      "negative": {
+        "shift": 7819,
+        "bias_p95": 254
+      },
+      "capture": "a26b02c45826ed52b01435b1371e642f67ac7af056874157d8af9b39902a32d4",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 1.4210854715202004e-14,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 1.1102230246251565e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            261,
+            257
+          ],
+          [
+            458,
+            222
+          ]
+        ]
+      },
+      "focus": 41,
+      "center": 41,
+      "center_depth_mm": 40522,
+      "predicted_center_depth_mm": 40522,
+      "center4_predicted": [
+        41,
+        41,
+        41,
+        41
+      ],
+      "axis_code": 41,
+      "axis_bin": "1017788",
+      "inside_bins": []
+    },
+    "qn-1996-07-01-north31": {
+      "common_mm": {
+        "n": 172772,
+        "abs_sum": 38000,
+        "over_2": 1969,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 3,
+        "maximum": 5
+      },
+      "stable_mm": {
+        "n": 168060,
+        "abs_sum": 35315,
+        "over_2": 1738,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 3,
+        "maximum": 5
+      },
+      "interior_accuracy": 1.0,
+      "different": 41,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "118": {
+          "bin": "4430931",
+          "expected": 22552,
+          "browser": 22555,
+          "iou": 0.99968968
+        },
+        "176": {
+          "bin": "4008898",
+          "expected": 0,
+          "browser": 0,
+          "iou": 1.0,
+          "common_mm": null,
+          "accuracy": null,
+          "project": true
+        },
+        "186": {
+          "bin": "4008580",
+          "expected": 6185,
+          "browser": 6187,
+          "iou": 0.99903054
+        },
+        "253": {
+          "bin": "4008527",
+          "expected": 144,
+          "browser": 143,
+          "iou": 0.99305556
+        },
+        "295": {
+          "bin": "4008581",
+          "expected": 2138,
+          "browser": 2137,
+          "iou": 0.99766355
+        },
+        "315": {
+          "bin": "4009053",
+          "expected": 54154,
+          "browser": 54153,
+          "iou": 0.99979689,
+          "common_mm": {
+            "n": 54148,
+            "abs_sum": 3272,
+            "over_2": 0,
+            "over_10": 0,
+            "over_50": 0,
+            "over_1000": 0,
+            "p50": 0,
+            "p95": 1,
+            "p99": 1,
+            "maximum": 1
+          },
+          "accuracy": 1.0,
+          "project": true
+        },
+        "373": {
+          "bin": "4430932",
+          "expected": 6330,
+          "browser": 6333,
+          "iou": 0.99952629
+        },
+        "460": {
+          "bin": "4008507",
+          "expected": 108,
+          "browser": 107,
+          "iou": 0.99074074
+        },
+        "472": {
+          "bin": "4009006",
+          "expected": 75816,
+          "browser": 75817,
+          "iou": 0.99980217
+        },
+        "581": {
+          "bin": "4008579",
+          "expected": 2409,
+          "browser": 2409,
+          "iou": 0.99917012
+        },
+        "648": {
+          "bin": "4009005",
+          "expected": 2959,
+          "browser": 2966,
+          "iou": 0.99763992
+        }
+      },
+      "tiny": [
+        253,
+        460
+      ],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        255,
+        273,
+        581,
+        67853,
+        67848
+      ],
+      "center4": [
+        315,
+        315,
+        315,
+        315
+      ],
+      "negative": {
+        "shift": 7866,
+        "bias_p95": 251
+      },
+      "capture": "684edebc0021e3d0e47b605d9b7a99b279eb48037aaf61bdd8f82211a1841cfe",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 5.329070518200751e-15,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 1.1102230246251565e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            342,
+            314
+          ],
+          [
+            377,
+            165
+          ]
+        ]
+      },
+      "focus": 315,
+      "center": 315,
+      "center_depth_mm": 20108,
+      "predicted_center_depth_mm": 20108,
+      "center4_predicted": [
+        315,
+        315,
+        315,
+        315
+      ],
+      "axis_code": 315,
+      "axis_bin": "4009053",
+      "inside_bins": []
+    },
+    "qn-1996-07-01-south31": {
+      "common_mm": {
+        "n": 192515,
+        "abs_sum": 293402,
+        "over_2": 13632,
+        "over_10": 5895,
+        "over_50": 1035,
+        "over_1000": 2,
+        "p50": 0,
+        "p95": 5,
+        "p99": 28,
+        "maximum": 5517
+      },
+      "stable_mm": {
+        "n": 178495,
+        "abs_sum": 41177,
+        "over_2": 4118,
+        "over_10": 4,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 4,
+        "maximum": 11
+      },
+      "interior_accuracy": 1.0,
+      "different": 51,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "9": {
+          "bin": "4008890",
+          "expected": 12,
+          "browser": 11,
+          "iou": 0.91666667
+        },
+        "51": {
+          "bin": "4008889",
+          "expected": 22,
+          "browser": 24,
+          "iou": 0.91666667
+        },
+        "109": {
+          "bin": "4008897",
+          "expected": 470,
+          "browser": 466,
+          "iou": 0.99148936
+        },
+        "119": {
+          "bin": "4008452",
+          "expected": 91,
+          "browser": 93,
+          "iou": 0.97849462
+        },
+        "155": {
+          "bin": "4008332",
+          "expected": 257,
+          "browser": 257,
+          "iou": 1.0
+        },
+        "168": {
+          "bin": "4008928",
+          "expected": 653,
+          "browser": 657,
+          "iou": 0.99391172
+        },
+        "176": {
+          "bin": "4008898",
+          "expected": 94974,
+          "browser": 94962,
+          "iou": 0.99981048,
+          "common_mm": {
+            "n": 94959,
+            "abs_sum": 80227,
+            "over_2": 8451,
+            "over_10": 1919,
+            "over_50": 0,
+            "over_1000": 0,
+            "p50": 0,
+            "p95": 5,
+            "p99": 15,
+            "maximum": 31
+          },
+          "accuracy": 1.0,
+          "project": true
+        },
+        "183": {
+          "bin": "4008899",
+          "expected": 58419,
+          "browser": 58426,
+          "iou": 0.99977751
+        },
+        "208": {
+          "bin": "4008886",
+          "expected": 17,
+          "browser": 16,
+          "iou": 0.94117647
+        },
+        "213": {
+          "bin": "4008896",
+          "expected": 1221,
+          "browser": 1227,
+          "iou": 0.99511002
+        },
+        "232": {
+          "bin": "4008883",
+          "expected": 9,
+          "browser": 6,
+          "iou": 0.66666667
+        },
+        "266": {
+          "bin": "4008450",
+          "expected": 611,
+          "browser": 610,
+          "iou": 0.99836334
+        },
+        "282": {
+          "bin": "4008885",
+          "expected": 21,
+          "browser": 22,
+          "iou": 0.95454545
+        },
+        "283": {
+          "bin": "4008878",
+          "expected": 40,
+          "browser": 39,
+          "iou": 0.975
+        },
+        "292": {
+          "bin": "4008445",
+          "expected": 438,
+          "browser": 438,
+          "iou": 1.0
+        },
+        "299": {
+          "bin": "4008399",
+          "expected": 126,
+          "browser": 126,
+          "iou": 1.0
+        },
+        "304": {
+          "bin": "4008891",
+          "expected": 38,
+          "browser": 38,
+          "iou": 1.0
+        },
+        "315": {
+          "bin": "4009053",
+          "expected": 0,
+          "browser": 0,
+          "iou": 1.0,
+          "common_mm": null,
+          "accuracy": null,
+          "project": true
+        },
+        "335": {
+          "bin": "4008457",
+          "expected": 34,
+          "browser": 34,
+          "iou": 1.0
+        },
+        "349": {
+          "bin": "4008888",
+          "expected": 87,
+          "browser": 88,
+          "iou": 0.98863636
+        },
+        "363": {
+          "bin": "4008895",
+          "expected": 501,
+          "browser": 502,
+          "iou": 0.99007937
+        },
+        "371": {
+          "bin": "4008449",
+          "expected": 4785,
+          "browser": 4786,
+          "iou": 0.99979106
+        },
+        "376": {
+          "bin": "4008876",
+          "expected": 16,
+          "browser": 17,
+          "iou": 0.94117647
+        },
+        "442": {
+          "bin": "4008454",
+          "expected": 62,
+          "browser": 63,
+          "iou": 0.98412698
+        },
+        "443": {
+          "bin": "4008894",
+          "expected": 287,
+          "browser": 286,
+          "iou": 0.98269896
+        },
+        "456": {
+          "bin": "4008893",
+          "expected": 62,
+          "browser": 60,
+          "iou": 0.96774194
+        },
+        "498": {
+          "bin": "4008884",
+          "expected": 44,
+          "browser": 45,
+          "iou": 0.97777778
+        },
+        "500": {
+          "bin": "4008877",
+          "expected": 27,
+          "browser": 27,
+          "iou": 1.0
+        },
+        "501": {
+          "bin": "4008887",
+          "expected": 17,
+          "browser": 16,
+          "iou": 0.94117647
+        },
+        "506": {
+          "bin": "4008453",
+          "expected": 66,
+          "browser": 64,
+          "iou": 0.96969697
+        },
+        "508": {
+          "bin": "4008456",
+          "expected": 68,
+          "browser": 69,
+          "iou": 0.98550725
+        },
+        "540": {
+          "bin": "4008455",
+          "expected": 46,
+          "browser": 45,
+          "iou": 0.97826087
+        },
+        "566": {
+          "bin": "4008879",
+          "expected": 104,
+          "browser": 104,
+          "iou": 0.98095238
+        },
+        "587": {
+          "bin": "4008451",
+          "expected": 229,
+          "browser": 228,
+          "iou": 0.99563319
+        },
+        "668": {
+          "bin": "4008880",
+          "expected": 7,
+          "browser": 9,
+          "iou": 0.77777778
+        },
+        "695": {
+          "bin": "4008929",
+          "expected": 28696,
+          "browser": 28699,
+          "iou": 0.99989547
+        }
+      },
+      "tiny": [
+        9,
+        51,
+        119,
+        208,
+        232,
+        282,
+        283,
+        299,
+        304,
+        335,
+        349,
+        376,
+        442,
+        456,
+        498,
+        500,
+        501,
+        506,
+        508,
+        540,
+        566,
+        587,
+        668
+      ],
+      "big_fail": [
+        109,
+        168,
+        363,
+        443
+      ],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        635,
+        346,
+        266,
+        188658,
+        183141
+      ],
+      "center4": [
+        176,
+        176,
+        176,
+        176
+      ],
+      "negative": {
+        "shift": 10609,
+        "bias_p95": 253
+      },
+      "capture": "648e7bf0076a6ffb7fb80fb88d44d3b0d145b16d99ade8289474e0fde93659fc",
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 1.7763568394002505e-15,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 3.3306690738754696e-16
+        },
+        "records": true,
+        "markers": [
+          [
+            379,
+            169
+          ],
+          [
+            340,
+            310
+          ]
+        ]
+      },
+      "focus": 176,
+      "center": 176,
+      "center_depth_mm": 19326,
+      "predicted_center_depth_mm": 19326,
+      "center4_predicted": [
+        176,
+        176,
+        176,
+        176
+      ],
+      "axis_code": 176,
+      "axis_bin": "4008898",
+      "inside_bins": []
+    }
+  },
+  "summary": {
+    "count": 52,
+    "project_failures": [],
+    "precision_failures": [
+      "mn-2024-07-01-eye",
+      "qn-2024-07-01-eye225",
+      "bx-2024-07-01-bxFront",
+      "bx-2024-07-01-bxCorner",
+      "bk-2024-07-01-bkFront",
+      "mn-2024-07-01-bankfront",
+      "mn-2024-07-01-bankcorner",
+      "qn-2024-07-01-north31",
+      "qn-2024-07-01-south31",
+      "bk-1924-07-01-eye",
+      "mn-1924-07-01-eye",
+      "qn-1924-07-01-eye225",
+      "bx-1924-07-01-bxFront",
+      "bx-1924-07-01-bxCorner",
+      "bk-1924-07-01-bkFront",
+      "mn-1924-07-01-bankfront",
+      "mn-1924-07-01-bankcorner",
+      "qn-1924-07-01-north31",
+      "qn-1924-07-01-south31",
+      "mn-1951-07-01-eye",
+      "qn-1951-07-01-eye225",
+      "bx-1951-07-01-bxFront",
+      "bx-1951-07-01-bxCorner",
+      "bk-1951-07-01-bkFront",
+      "mn-1951-07-01-bankfront",
+      "mn-1951-07-01-bankcorner",
+      "qn-1951-07-01-north31",
+      "qn-1951-07-01-south31",
+      "mn-1996-07-01-eye",
+      "qn-1996-07-01-eye225",
+      "bx-1996-07-01-bxFront",
+      "bx-1996-07-01-bxCorner",
+      "bk-1996-07-01-bkFront",
+      "mn-1996-07-01-bankfront",
+      "mn-1996-07-01-bankcorner",
+      "qn-1996-07-01-north31",
+      "qn-1996-07-01-south31"
+    ],
+    "big_fail": 21,
+    "presence_diff": 6,
+    "tiny": 224,
+    "different": 1291,
+    "interior_errors": 0,
+    "minimum_interior_accuracy": 1.0,
+    "center4_misses": [],
+    "axis_misses": [],
+    "negative_no_shift": [
+      "bk-1924-07-01-bkWing"
+    ],
+    "negative_bias_under_200": [
+      "bk-1924-07-01-bkWing"
+    ],
+    "common_mm": {
+      "n": 11427392,
+      "abs_sum": 8724409,
+      "over_2": 592648,
+      "over_10": 87670,
+      "over_50": 8154,
+      "over_1000": 227,
+      "maximum": 74857,
+      "p95": 42,
+      "p99": 118
+    },
+    "stable_mm": {
+      "n": 11136573,
+      "abs_sum": 5335691,
+      "over_2": 431152,
+      "over_10": 1803,
+      "over_50": 6,
+      "over_1000": 0,
+      "maximum": 575,
+      "p95": 7,
+      "p99": 9
+    }
+  }
+}

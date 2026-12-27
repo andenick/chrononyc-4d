@@ -1,0 +1,80 @@
+{
+  "rounds_accepted": 0,
+  "historical_approval": false,
+  "box": [
+    482,
+    380,
+    651,
+    565
+  ],
+  "target": "bldg_bx_b2966_2010278",
+  "comparison_to_clean": {
+    "old/503": {
+      "maximum": 197,
+      "mean": 40.3909,
+      "changed_pixels": 19271
+    },
+    "old/truncated": {
+      "maximum": 197,
+      "mean": 40.3909,
+      "changed_pixels": 19271
+    },
+    "old/wrong": {
+      "maximum": 197,
+      "mean": 37.8855,
+      "changed_pixels": 19251
+    },
+    "loss/503": {
+      "maximum": 197,
+      "mean": 40.3909,
+      "changed_pixels": 19271
+    },
+    "loss/truncated": {
+      "maximum": 197,
+      "mean": 40.3909,
+      "changed_pixels": 19271
+    },
+    "loss/wrong": {
+      "maximum": 197,
+      "mean": 40.3909,
+      "changed_pixels": 19271
+    },
+    "loss/checksum": {
+      "maximum": 197,
+      "mean": 40.3909,
+      "changed_pixels": 19271
+    },
+    "loss/restored": {
+      "maximum": 0,
+      "mean": 0.0,
+      "changed_pixels": 0
+    },
+    "root/restored": {
+      "maximum": 0,
+      "mean": 0.0,
+      "changed_pixels": 0
+    },
+    "clean/refetched": {
+      "maximum": 0,
+      "mean": 0.0,
+      "changed_pixels": 0
+    },
+    "clean/back": {
+      "maximum": 0,
+      "mean": 0.0,
+      "changed_pixels": 0
+    },
+    "clean/restored": {
+      "maximum": 0,
+      "mean": 0.0,
+      "changed_pixels": 0
+    }
+  },
+  "console_error_counts": {
+    "clean": 0,
+    "switch": 0,
+    "loss": 9,
+    "root": 1,
+    "away": 3
+  }
+}

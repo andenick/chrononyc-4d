@@ -1,0 +1,14 @@
+{
+  "base":"7bd42fc1cda290de55e949af01f37b233ce1d337",
+  "status":"Exploratory only. Prior city imagery, R1D candidate marks and neighboring R1I targets known. No use of 4920 at these locations until a 9306-based numerical forecast is frozen.",
+  "accepted":false,
+  "public":false,
+  "areas":{
+    "bx":{"window":[593270,4520990,593365,4521125],"targets":["2010282","bldg_bx_charlotte_1565_ranch_1985","bldg_bx_charlotte_1565_tenement_1924"]},
+    "bk":{"window":[587015,4502875,587130,4503005],"targets":["3347227"]}
+  },
+  "columns":[[587031.06,4502893.62],[587061.49,4502889.46],[587085.93,4502893.36],[587113.42,4502907.69]],
+  "origin":"Centers from R1D park 2024 lower streak marks, projected to EPSG 6347. Target polygons from R1E scene JSON via EPSG 3857. Non-withheld class 1 first returns and ground class 2, EPSG 5703, bounded -3 to 120 m.",
+  "hypotheses":"Use 2017 layer 9306 only to test each column candidate for a compact raised group and predict an independent 2013-14 layer 4920 height. Use neighborhood controls offset n and s. Compare four-column span to 36 m. Test Arch full height versus 80 or 105 ft. Compare relative heights with R1D 1924 development vectors without changing any registration. At 1565 compare actual address roof and held proxies, including no-roof alternative. Neither survey is evidence of 1977.",
+  "freeze":"Publish explicit metrics, predictions, exclusion and failure rules before extracting 4920. Do not tune either survey after evaluation. No approximate month or day assigned from returns."
+}

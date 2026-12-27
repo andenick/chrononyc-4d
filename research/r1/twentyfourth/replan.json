@@ -1,0 +1,22 @@
+{
+  "round": 1,
+  "closed_rounds": 0,
+  "accepted": false,
+  "public": false,
+  "inspect": "3a43dfa backcasts undated structures, including garages and a newsstand. It treats the whole final year as a snapshot. Current lot labels can repeat across separate buildings.",
+  "trial": "c15e022 restores the time boundaries. Date mismatches between imagery and model remain easy to miss. The count alone does not distinguish metadata from line work. Three contradictory height or lot fields and reversed ranges need explicit explanation.",
+  "revision": "c611dfd adds cross-year labels and separates reversed dates and no full-year intervals. An omitted MapLibre worker in a private scratch build failed in the browser. Verify the copied dependency against the tracked worker. The 1800 negative conflicts with an old synthetic origin. Keep that negative separately and use the real date spans for both pilot fixtures.",
+  "next": [
+    {
+      "question": "Can any of the 35 excluded former outlines be dated to a whole year or supported portion of a year without copying a lot or successor date?",
+      "inputs": "verification/revised.csv and municipal predecessor identifiers. Reserve an independent image family before proposing each range. Prioritize overlapping and reversed pairs in MN and QN. Test equivalent multi-structure BX and BK lots.",
+      "reject": "No verified identity, endpoint, dated plan, independent image or reuse clearance. No permission to infer vacancy."
+    },
+    {
+      "question": "Which screen selections refer to registered geometry and which are only filter tests?",
+      "inputs": "Fix the 14 camera centers, a control on each side, and camera boundaries before a fresh acquisition. Challenge ground registration and date selection separately. Capture every affected case again on touch hardware. Include map-edge, clipped label and keyboard focus checks.",
+      "reject": "Wrong neighboring structure, missing source pixels, obscured focus, dynamic alignment to the test image or missing hardware."
+    }
+  ],
+  "holds": ["registration","historical completeness","community and owner review","program coverage","full default byte budget","physical devices","cold vault and GPU"]
+}

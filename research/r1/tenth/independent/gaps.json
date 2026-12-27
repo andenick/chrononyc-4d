@@ -1,0 +1,129 @@
+{
+  "app": "bab725ae04faefe2559dcda3690e0c963091e64a21ecf68964d149c7b28cf803",
+  "browser": "156.0.8078.79",
+  "viewport": [
+    1440,
+    900
+  ],
+  "errors": [],
+  "areas": {
+    "charlotte_st": {
+      "scene": "637611007bc12ad871c0cf96d678dacdbc2d4db101a9ffb67fad68a17a103f15",
+      "damaged": {
+        "1924": {
+          "count": 6,
+          "subject_clear": true
+        }
+      },
+      "trials": [
+        {
+          "year": "1924",
+          "area_m2": 423.494,
+          "record_area_m2": 51.324,
+          "separation_m": 0.0,
+          "key": "Mint outlines \u00b7 Orange selection \u00b7 Pink scan gaps. Gaps do not prove vacancy.",
+          "record": "1562 MINFORD PLACE\nBIN 2010513 \u00b7 BBL 2029770146\nIntersects damaged imagery. Do not use for control.\n1931-01-01 \u2013 2026-12-31\n17.79 m \u00b7 dossier height\nPilot dossier \u00b7 bldg_bx_b2977_2010513",
+          "off_frame_vertices": true,
+          "id": "bldg_bx_b2977_2010513",
+          "present": true,
+          "label": "1562 MINFORD PLACE \u00b7 2010513 \u00b7 In model",
+          "evidence": {
+            "file": "charlotte_st-band-1924.jpg",
+            "sha256": "7d4d9c03e783e50e71ecedce55b8b1368ee3117afff3328f427142b94a3251c8"
+          },
+          "warning_matches": true
+        }
+      ],
+      "edition": "1947",
+      "source_date": "1941-07-01"
+    },
+    "eastern_pkwy": {
+      "scene": "fd48490549c0a20bda26365b85a1db78fe6cbf4305ddcb1cef02fc27c4a22bfd",
+      "damaged": {
+        "1924": {
+          "count": 1,
+          "subject_clear": true
+        }
+      },
+      "trials": [
+        {
+          "year": "1924",
+          "area_m2": 0.0,
+          "record_area_m2": 448.266,
+          "separation_m": 7.67,
+          "key": "Mint outlines \u00b7 Orange selection. Gaps do not prove vacancy.",
+          "record": "186 EASTERN PARKWAY\nBIN 3029667 \u00b7 BBL 3011830026\nOutside earlier frame\nIntersects damaged imagery. Do not use for control.\n1915-01-01 \u2013 2026-12-31\n50.03 m \u00b7 dossier height\nPilot dossier \u00b7 bldg_bk_b1183_3029667",
+          "off_frame_vertices": true,
+          "id": "bldg_bk_b1183_3029667",
+          "present": true,
+          "label": "186 EASTERN PARKWAY \u00b7 3029667 \u00b7 In model",
+          "evidence": {
+            "file": "eastern_pkwy-band-1924.jpg",
+            "sha256": "1565330c60eeb31e0fcf4e1a0a01a4c84146c2b121fe35cff00889a62e98362f"
+          },
+          "warning_matches": true
+        }
+      ],
+      "edition": "1947",
+      "source_date": "1940-07-01"
+    },
+    "union_square": {
+      "scene": "f46711d712ba863c8c211b3e7c23aa1b50b316277d453122abc5a7e8a537904d",
+      "damaged": {
+        "1924": {
+          "count": 54,
+          "subject_clear": true
+        },
+        "1951": {
+          "count": 21,
+          "subject_clear": true
+        }
+      },
+      "trials": [
+        {
+          "year": "1924",
+          "area_m2": 758.139,
+          "record_area_m2": 68.032,
+          "separation_m": 0.0,
+          "key": "Mint outlines \u00b7 Orange selection \u00b7 Pink scan gaps. Gaps do not prove vacancy.",
+          "record": "69 EAST 17 STREET\nBIN 1089484 \u00b7 BBL 1008450002\nIntersects damaged imagery. Do not use for control.\nRecorded years 2009 \u2013 open\n3.3 m \u00b7 recorded height\n5zhs-2jue \u00b7 5zhs-2jue-1214744-0",
+          "off_frame_vertices": true,
+          "id": "5zhs-2jue-1214744-0",
+          "present": true,
+          "label": "69 EAST 17 STREET \u00b7 1089484 \u00b7 In model",
+          "evidence": {
+            "file": "union_square-band-1924.jpg",
+            "sha256": "29dc4bb12ba2fa75a97517190d1f94f731f3e13e5b37d7f0390f4573c3e6cf8a"
+          },
+          "warning_matches": true
+        },
+        {
+          "year": "1951",
+          "area_m2": 227.437,
+          "record_area_m2": 36.255,
+          "separation_m": 0.0,
+          "key": "Mint outlines \u00b7 Orange selection \u00b7 Pink scan gaps. Gaps do not prove vacancy.",
+          "record": "9 EAST 17 STREET\nBIN 1016114 \u00b7 BBL 1008460010\nIntersects damaged imagery. Do not use for control.\nRecorded years 1846 \u2013 open\n16.7 m \u00b7 recorded height\n5zhs-2jue \u00b7 5zhs-2jue-316600-0",
+          "off_frame_vertices": true,
+          "id": "5zhs-2jue-316600-0",
+          "present": true,
+          "label": "9 EAST 17 STREET \u00b7 1016114 \u00b7 In model",
+          "evidence": {
+            "file": "union_square-band-1951.jpg",
+            "sha256": "14c6a7ffd0a9d8a6ea419e5155f68ade329179da94f747f74483164c7ac04489"
+          },
+          "warning_matches": true
+        }
+      ],
+      "edition": "1947",
+      "source_date": "1940-07-01"
+    },
+    "astoria_33_31": {
+      "scene": "2c16f265ceecbefac1b3850b22f445d1676a620f559c9ec4f4dc31b5b7e91b71",
+      "damaged": {},
+      "trials": [],
+      "edition": "1947",
+      "source_date": "1941-07-01"
+    }
+  }
+}

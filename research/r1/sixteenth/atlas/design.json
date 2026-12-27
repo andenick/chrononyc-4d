@@ -1,0 +1,8 @@
+{
+  "baseline":"R1O B. 0 accepted. 2024 and 2026 inventory proxies, never historic access.",
+  "poses":"WGS84 forward true from individual envelope centers, shared midpoint and frontage midpoints. EYE at 1.65 m above an assumed flat plane. Horizontal FOV 55. Count 101 evenly spaced interior face probes with all modern building footprints as eye-level occluders. For Queens report both directions. For Manhattan 270 at bank plus 090 reverse negative.",
+  "alternatives":"Per face midpoint, screen bearings 0..359 at recipe radius. Require full face visible, eye on sidewalk polygon at least 0.35 m inside edge and 1 m from building. Choose minimum angle change from prescribed per-building bearing. If none, no recommendation.",
+  "plan":"True-up PLAN 90 centered on shared envelope midpoint for 33-01/02. Clockwise east-positive bearings, measure differences from UTM grid and score both faces.",
+  "bank":"Check nominal height versus two NOAA flights. Exclude withheld, use first returns classes 1,6. Median grade on exterior 8 m ring class 2. Compare inside 1.5 m inset, original and adjoining rear hypotheses along street using 125 ft from westernmost projection and 1.5 m buffer each side. Require >=10 returns per zone and >=1 m difference both flights for a candidate change. No fit.",
+  "accepted":false,"public":false
+}

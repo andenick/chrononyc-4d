@@ -1,0 +1,2095 @@
+{
+  "public": false,
+  "historical_approval": false,
+  "registered": false,
+  "terms": "https://www.nyc.gov/home/terms-of-use.page",
+  "catalog": "https://www.arcgis.com/sharing/rest/search?f=json&q=orgid%3AyG5s3afENB5iO9fj+AND+%28title%3AOrthos+OR+title%3AOrthoimagery+OR+title%3AOrthophoto%29&num=100",
+  "catalog_sha256": "1553d881a8102d552b92c41bbb012f759824f647b8e5bf89372894f48cc1dc62",
+  "sites": {
+    "charlotte_st": {
+      "bin": "2117970",
+      "origin": [
+        19779458,
+        25202199
+      ],
+      "size": 256,
+      "zoom": 18,
+      "shapes": [
+        [
+          [
+            [
+              169.424,
+              79.121
+            ],
+            [
+              126.916,
+              192.486
+            ],
+            [
+              86.236,
+              177.114
+            ],
+            [
+              101.976,
+              135.138
+            ],
+            [
+              105.469,
+              125.822
+            ],
+            [
+              128.484,
+              64.443
+            ],
+            [
+              128.744,
+              63.75
+            ],
+            [
+              130.008,
+              64.228
+            ],
+            [
+              169.424,
+              79.121
+            ]
+          ]
+        ]
+      ],
+      "layers": {
+        "1924": {
+          "title": "NYC Orthos 1924",
+          "catalog_id": "afbb5db6b3fd494384357923e6c72622",
+          "description": "Citywide orthoimagery collected in 1924",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98446/77263",
+              "x": 77263,
+              "y": 98446,
+              "sha256": "ce56132b7444354de8b1482de21d71316d22d7c7f13aecc91ff2e275356d531b"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98446/77264",
+              "x": 77264,
+              "y": 98446,
+              "sha256": "615c085afe230f02ab97dfd16b73190eaab18e315931c67ca2d0b07faad50259"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98447/77263",
+              "x": 77263,
+              "y": 98447,
+              "sha256": "19547ae8a7ba17a00f6ffe7b8236fa1f7d71bf32611a6a0e499d104ab93b6005"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98447/77264",
+              "x": 77264,
+              "y": 98447,
+              "sha256": "941bd69e7911438e6b5319c24e64edb1ab00e4cde49db2cc84e0fe182031250a"
+            }
+          ],
+          "sha256": "58a3af6caceec5236449b9b30bc70897ecf8d292d7f947a8f3afc5dcb5f368a7"
+        },
+        "1951": {
+          "title": "NYC Orthos 1951",
+          "catalog_id": "bca6c3f866f844b490925cc9c26d2e40",
+          "description": "Citywide orthoimagery collected in 1951",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98446/77263",
+              "x": 77263,
+              "y": 98446,
+              "sha256": "bcbb91d606a9ba8c3fcbe11fcbd7701536d501c4e7738ce8d71f2b17e6ddd675"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98446/77264",
+              "x": 77264,
+              "y": 98446,
+              "sha256": "1b28e47c6b9e1bedc41fc1a443f94e02ce0b271dc58d38cded22e2dbf529a662"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98447/77263",
+              "x": 77263,
+              "y": 98447,
+              "sha256": "2671de1d5d6290c2f425e9599cc2fb39c44335a4292b587e0a6d801d42799a9e"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98447/77264",
+              "x": 77264,
+              "y": 98447,
+              "sha256": "03b72ef67af0b6e1b985c432374e28bef08d3f64b648975745e1ce95bd06556f"
+            }
+          ],
+          "sha256": "802cc644cea47794a0f535f2dba2e8432a3932eb5e55448c1201b648d73550c2"
+        },
+        "1996": {
+          "title": "NYC Orthos 1996",
+          "catalog_id": "bf7f000f52ad405bb49a55b578d7a2ee",
+          "description": "NYC Ortho 1996 (Larger tiles)",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98446/77263",
+              "x": 77263,
+              "y": 98446,
+              "sha256": "a2610fd6ec2a67f5b47451f9c22dc5933aebc5544b89c24905c95247c61f13c7"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98446/77264",
+              "x": 77264,
+              "y": 98446,
+              "sha256": "4d30e82ec7bf5719ba4333d13422b72866c4efdd17238ca289b0c544c1c9b175"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98447/77263",
+              "x": 77263,
+              "y": 98447,
+              "sha256": "db1aa23fdeaaca9545e072005ef304ccf928db52dfdda00813c99143e6517b47"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98447/77264",
+              "x": 77264,
+              "y": 98447,
+              "sha256": "396e115c0eda30a955468b46db2b990e1820ac1b1f933e0b94217fa7c71601f3"
+            }
+          ],
+          "sha256": "463b7dee10225f66c865eb7d3d02d8c2af1578ec0826a48a0b6412839b656241"
+        },
+        "2001": {
+          "title": "NYC Orthos 2001-2002",
+          "catalog_id": "e901064d06b747838ee082520dcae2ff",
+          "description": "Citywide orthoimagery collected in 2001 and 2002",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2001_2/MapServer/tile/18/98446/77263",
+              "x": 77263,
+              "y": 98446,
+              "sha256": "c9bd7a7b57adcadefd00fc734f6d6053d08298c7d5ab361d1cee394b520beca6"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2001_2/MapServer/tile/18/98446/77264",
+              "x": 77264,
+              "y": 98446,
+              "sha256": "89aeaf3a224c794ce4c9f64c12434ec9e6c87fddfa91e7b1c77466b5f4659114"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2001_2/MapServer/tile/18/98447/77263",
+              "x": 77263,
+              "y": 98447,
+              "sha256": "fccadf3ca35b6cb7375bd09621673acb6c49819a2b747023da63d80089486d9d"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2001_2/MapServer/tile/18/98447/77264",
+              "x": 77264,
+              "y": 98447,
+              "sha256": "bb388a2cb1d411618dd1bd14d18572954ba25ac77e99ed013e6ddaeed4eae278"
+            }
+          ],
+          "sha256": "c02a37e0bfe767d39eb3088901f63d3bebf2b7ab0d972d263b13b4a15e0afcb6"
+        },
+        "2006": {
+          "title": "NYC Orthos 2006",
+          "catalog_id": "4469a5bba7fb42458f4b9c8064062965",
+          "description": "Citywide orthoimagery collected in 2006",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2006/MapServer/tile/18/98446/77263",
+              "x": 77263,
+              "y": 98446,
+              "sha256": "6a419b6d3d226a1a7f2835832ca3bfcb33b5b1eaa1281b89cdfd19c63a775143"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2006/MapServer/tile/18/98446/77264",
+              "x": 77264,
+              "y": 98446,
+              "sha256": "cd12285983dffbc9210f5d4de105c63d3d2ad30072cae50321a70ee2d563b184"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2006/MapServer/tile/18/98447/77263",
+              "x": 77263,
+              "y": 98447,
+              "sha256": "b4c846049e5679588bbf482a2393e42b2a00f7cd5f3aca50600e7d3394815fd6"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2006/MapServer/tile/18/98447/77264",
+              "x": 77264,
+              "y": 98447,
+              "sha256": "5cfaf54e24406f3b0d1ede48cdd41d8f53c2035cd0b67135cab5a303c72a989f"
+            }
+          ],
+          "sha256": "5c04392bf98bc52979e2e053678f1b00d952bd1b7ab34d30703e19ef849ecd79"
+        },
+        "2008": {
+          "title": "NYC Orthos 2008",
+          "catalog_id": "4a5eb2107c7c479f83ba56e427b75781",
+          "description": "Citywide orthoimagery collected in 2008",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2008/MapServer/tile/18/98446/77263",
+              "x": 77263,
+              "y": 98446,
+              "sha256": "0e05e802f913dc328f484e4e0a9abff008f47835509ab2604c8d09c5696ef5b1"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2008/MapServer/tile/18/98446/77264",
+              "x": 77264,
+              "y": 98446,
+              "sha256": "85dd3915ff1cdc6de469a56b1b563acc59a15f2188f6536aeb4196af41f0d3e2"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2008/MapServer/tile/18/98447/77263",
+              "x": 77263,
+              "y": 98447,
+              "sha256": "d612335e267102ac1e3a9f04dffdcd3f93f652cdac2d5e7529874065aae60f90"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2008/MapServer/tile/18/98447/77264",
+              "x": 77264,
+              "y": 98447,
+              "sha256": "784f280805a7e7d22830f102f2fceea44ec75b5100825fa40298b87abf0aa870"
+            }
+          ],
+          "sha256": "2c648b092c4b6fb6fdcebe7449ddf66a559727fee7994a81fa13419f4a5b57ce"
+        },
+        "2010": {
+          "title": "NYC Orthos 2010",
+          "catalog_id": "cec6905f03b947f8824be81e45d1992b",
+          "description": "Citywide orthoimagery collected in 2010",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2010/MapServer/tile/18/98446/77263",
+              "x": 77263,
+              "y": 98446,
+              "sha256": "98e7542c4e6ed3643c893a31d12773b912a6f0fae5e25f9041c372cb773e6650"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2010/MapServer/tile/18/98446/77264",
+              "x": 77264,
+              "y": 98446,
+              "sha256": "ebe595c1535e2e9bafb70c57666948555ba2add389bf9939593e07e0c470076d"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2010/MapServer/tile/18/98447/77263",
+              "x": 77263,
+              "y": 98447,
+              "sha256": "4097e9b753840cf69abef70e2ac3312c2b7a028cada2805166af504c3c5f44ac"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2010/MapServer/tile/18/98447/77264",
+              "x": 77264,
+              "y": 98447,
+              "sha256": "66eee67c3cfb924362d35ef2bc9f82f99c88a0d087aef0fb07cf46a92a7121fb"
+            }
+          ],
+          "sha256": "c3c17c09a0296747ebc946b9b71c908bb696013825bccf623bf8fb9db34d8854"
+        },
+        "2012": {
+          "title": "NYC Orthos 2012",
+          "catalog_id": "bb9a39d9d9be4b30ac66d283246f1daf",
+          "description": "Citywide orthoimagery collected in 2012",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2012/MapServer/tile/18/98446/77263",
+              "x": 77263,
+              "y": 98446,
+              "sha256": "0ebec69f522d313cee376addf587e7927c34813cc112c1af6fc136124af7d777"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2012/MapServer/tile/18/98446/77264",
+              "x": 77264,
+              "y": 98446,
+              "sha256": "c91a2bdb6ca23819cda25c334121ed14117efb4a2826cf40bb4fb60960e3a5c8"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2012/MapServer/tile/18/98447/77263",
+              "x": 77263,
+              "y": 98447,
+              "sha256": "4497a5203278618f384910765d565f70ff1a8b7cd64de2e585d886e1a43caeb1"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2012/MapServer/tile/18/98447/77264",
+              "x": 77264,
+              "y": 98447,
+              "sha256": "111de1ca911724c6a3d8cae92ce0fcf0deab930a1068ad9f5a775dc15483050e"
+            }
+          ],
+          "sha256": "bb439fdc9d3ba46b0f53b5e7e57b8c0f6cdc16a08fa5dfbafe29012d8b0702ab"
+        },
+        "2014": {
+          "title": "NYC Orthos 2014",
+          "catalog_id": "922db9c671974e7986c5338e0bd6ba4c",
+          "description": "Citywide orthoimagery collected in 2014",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2014/MapServer/tile/18/98446/77263",
+              "x": 77263,
+              "y": 98446,
+              "sha256": "1ca4cfde94916d276cbca952318da44feed44e0cd59fee8956192f5174f965b5"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2014/MapServer/tile/18/98446/77264",
+              "x": 77264,
+              "y": 98446,
+              "sha256": "6e9afe53b2dad06757a118a6af7eb827dd2fb718ea06230e9d283a7e5eccb940"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2014/MapServer/tile/18/98447/77263",
+              "x": 77263,
+              "y": 98447,
+              "sha256": "99b478a2a10406111f5602c4a5ae0dcdfc22c66d0c1701dac7775c091f72385d"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2014/MapServer/tile/18/98447/77264",
+              "x": 77264,
+              "y": 98447,
+              "sha256": "fe1db7c708dad94352c41ac05d8fe328c78507b24ab68ea32ed73bb14f17b079"
+            }
+          ],
+          "sha256": "623a34e5cd3363325a044e95b88ff04aea36d0696d8d51fecd923a0e9aedbe89"
+        },
+        "2016": {
+          "title": "NYC Orthos 2016",
+          "catalog_id": "a6d81617ea674d0fa29510faae2252ad",
+          "description": "Citywide orthoimagery collected in 2016",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2016/MapServer/tile/18/98446/77263",
+              "x": 77263,
+              "y": 98446,
+              "sha256": "07623f3770d75863ac82e19cd3e0ba9903525c2b95f9f225cf493e5b165d13b2"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2016/MapServer/tile/18/98446/77264",
+              "x": 77264,
+              "y": 98446,
+              "sha256": "8e6cf3e114f6a5f38e4bda0e97d9cc9f772c14833a77c9c229e0bd5b29882132"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2016/MapServer/tile/18/98447/77263",
+              "x": 77263,
+              "y": 98447,
+              "sha256": "0fdb4431809d6b9265851830917b326ea90019f03ab3e68ecc4ca370256ed4ac"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2016/MapServer/tile/18/98447/77264",
+              "x": 77264,
+              "y": 98447,
+              "sha256": "12c84e945bc7089f7e3eb774d0a0debbfaf25b66e8c24d7a7dbc73b6f67b882b"
+            }
+          ],
+          "sha256": "0a744abc02c4b1b1cc29145a0344682baa1f5e06ff13373e19b944d4e4639009"
+        },
+        "2018": {
+          "title": "NYC Orthos 2018",
+          "catalog_id": "b79e60a9686042debae52e069764a286",
+          "description": "Citywide orthoimagery collected in 2018",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer/tile/18/98446/77263",
+              "x": 77263,
+              "y": 98446,
+              "sha256": "8c17529a9d0f7353c880739021939615eb825c27ca55a061a32047c18338e25e"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer/tile/18/98446/77264",
+              "x": 77264,
+              "y": 98446,
+              "sha256": "96e4ee68a498e4100919a92808c506b93dc371879d04632dc2a1a2a9a3de29c5"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer/tile/18/98447/77263",
+              "x": 77263,
+              "y": 98447,
+              "sha256": "df7b3f9300c7e66778160f3a100f0b45a18137072f2f454e733a13f2e99c0c9f"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer/tile/18/98447/77264",
+              "x": 77264,
+              "y": 98447,
+              "sha256": "e7e2744f99f94a3855b2610ae2980cfd63ea6502b5c92c0160b9c71d59beef3f"
+            }
+          ],
+          "sha256": "357c478fddacb3e2d9ccdcee250242dc362a7cd7fcf4cf353736882b36fc3307"
+        },
+        "2020": {
+          "title": "NYC Orthos 2020",
+          "catalog_id": "cb5571a887b945aa873cb3b1ef489d57",
+          "description": "Citywide orthoimagery collected in 2020",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_-_2020/MapServer/tile/18/98446/77263",
+              "x": 77263,
+              "y": 98446,
+              "sha256": "7c96c81fa22b29880631c95d1a4223761280b62bb08b0f8495ef17962032d19a"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_-_2020/MapServer/tile/18/98446/77264",
+              "x": 77264,
+              "y": 98446,
+              "sha256": "01fd0b8d35c80afefec0c0d58dd4ef86a07ee45242044eface967bf1301384df"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_-_2020/MapServer/tile/18/98447/77263",
+              "x": 77263,
+              "y": 98447,
+              "sha256": "f5ef01703e459ddf4949fdb819334590365945dc20ff493b72010081cda3a6cd"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_-_2020/MapServer/tile/18/98447/77264",
+              "x": 77264,
+              "y": 98447,
+              "sha256": "07fc5b0b63fa8a1f6580f33dcdc7d2bbda99b88a917d1407e1e4a1797ea6c841"
+            }
+          ],
+          "sha256": "e80d6768f5daab38c488e1e40750131ddf5df201dbfe48bc1ab12014886ba682"
+        },
+        "2022": {
+          "title": "NYC Orthos - 2022",
+          "catalog_id": "75b225ab7c8c402f85de74f7883d62a0",
+          "description": "2022 Orthoimagery for NYC.",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2022/MapServer/tile/18/98446/77263",
+              "x": 77263,
+              "y": 98446,
+              "sha256": "f2ed069e9a8175b43dc5a0b6b181bda9c36c396db11439faa987c635fdfbed9d"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2022/MapServer/tile/18/98446/77264",
+              "x": 77264,
+              "y": 98446,
+              "sha256": "5773fcf4e2d73d6bf40d6fb7cce146fa7168a6a2505cdebe92c7d92a72d1cd6c"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2022/MapServer/tile/18/98447/77263",
+              "x": 77263,
+              "y": 98447,
+              "sha256": "af0216a55a16a5e5891db347d9ea7313de94c3f1e1fd8cf764c0682cc38a33cf"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2022/MapServer/tile/18/98447/77264",
+              "x": 77264,
+              "y": 98447,
+              "sha256": "8b47429e54a50e2da65bad68a7a7cb3d79620b6f1ed23f73b53f19549529cd5b"
+            }
+          ],
+          "sha256": "147a768623a34f8d815ed45c0ac816f1ea5f9f8e895479979ac2ee49b9acf62f"
+        },
+        "2024": {
+          "title": "NYC Orthos 2024",
+          "catalog_id": "423f15185bd04f8dad8d99fba736772f",
+          "description": "Citywide orthoimagery collected in 2024",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/18/98446/77263",
+              "x": 77263,
+              "y": 98446,
+              "sha256": "20f8619ba7c147f9ea2507e529079263fbee0151d92d92427d3ae060d0cdd949"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/18/98446/77264",
+              "x": 77264,
+              "y": 98446,
+              "sha256": "310134cfa4fc50545791f4ea023d8cd319297228cd85dbdeae0ea9ba28ae1edc"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/18/98447/77263",
+              "x": 77263,
+              "y": 98447,
+              "sha256": "45c06271ea316cedf1a10ba244ff654ca26da35b7b595c41251c003354e37380"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/18/98447/77264",
+              "x": 77264,
+              "y": 98447,
+              "sha256": "ffa039b758a2785f3c30e2aa7c3c9dee5a2a4c8444cfc3a6123f2397c05ac460"
+            }
+          ],
+          "sha256": "53d46584e3823135729f7ed9d0a0b9b9755ed2a68270017a63e9562d216beece"
+        }
+      }
+    },
+    "eastern_pkwy": {
+      "bin": "3347227",
+      "origin": [
+        19765314,
+        25241302
+      ],
+      "size": 256,
+      "zoom": 18,
+      "shapes": [
+        [
+          [
+            [
+              152.541,
+              115.912
+            ],
+            [
+              155.206,
+              132.495
+            ],
+            [
+              143.952,
+              134.317
+            ],
+            [
+              143.534,
+              131.714
+            ],
+            [
+              114.81,
+              136.366
+            ],
+            [
+              115.229,
+              138.969
+            ],
+            [
+              104.053,
+              140.779
+            ],
+            [
+              101.388,
+              124.196
+            ],
+            [
+              112.564,
+              122.386
+            ],
+            [
+              112.954,
+              124.817
+            ],
+            [
+              141.678,
+              120.166
+            ],
+            [
+              141.288,
+              117.734
+            ],
+            [
+              152.541,
+              115.912
+            ]
+          ]
+        ]
+      ],
+      "layers": {
+        "1924": {
+          "title": "NYC Orthos 1924",
+          "catalog_id": "afbb5db6b3fd494384357923e6c72622",
+          "description": "Citywide orthoimagery collected in 1924",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98598/77208",
+              "x": 77208,
+              "y": 98598,
+              "sha256": "bfbdde512988f2e12ff6fe36fc188929d9ef8017f954146a90b0a28178ba5bf4"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98598/77209",
+              "x": 77209,
+              "y": 98598,
+              "sha256": "62880f7b194d0736f0d451feeeb46a68caaf3612658d3b07af4405c68d4f1e01"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98599/77208",
+              "x": 77208,
+              "y": 98599,
+              "sha256": "3f1adf791c4bb94abe77fa5425476562964edf55571ddea21731c10931e35c1a"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98599/77209",
+              "x": 77209,
+              "y": 98599,
+              "sha256": "02c5dcbf01ef515c3150d21d53dc581d22b3eb34e90d0905272c109d92693719"
+            }
+          ],
+          "sha256": "9e9cbe726ea2178a922c6cbc9f2519d602d610817864a7595ca8993cc13e642c"
+        },
+        "1951": {
+          "title": "NYC Orthos 1951",
+          "catalog_id": "bca6c3f866f844b490925cc9c26d2e40",
+          "description": "Citywide orthoimagery collected in 1951",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98598/77208",
+              "x": 77208,
+              "y": 98598,
+              "sha256": "252271eb7559330defced5ecd37b4a710941b616d433451742d5467d65b53c90"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98598/77209",
+              "x": 77209,
+              "y": 98598,
+              "sha256": "30769a86519fe02a313be0cbb47bf90e3eb1f60c77f2758f0b08608cf2c515bd"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98599/77208",
+              "x": 77208,
+              "y": 98599,
+              "sha256": "a69d1be49cca1db67babf03d9cd6b56e8a4218a885a2600bb4bf36e3277803d4"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98599/77209",
+              "x": 77209,
+              "y": 98599,
+              "sha256": "342bfd85f0c322acebdef7233ff9d44565ec9c91ebcd2952f371ab1375e8c752"
+            }
+          ],
+          "sha256": "0abbe81ba13a3df2becc7095a7ae876514b42cbbcad900e55483044828bb0892"
+        },
+        "1996": {
+          "title": "NYC Orthos 1996",
+          "catalog_id": "bf7f000f52ad405bb49a55b578d7a2ee",
+          "description": "NYC Ortho 1996 (Larger tiles)",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98598/77208",
+              "x": 77208,
+              "y": 98598,
+              "sha256": "a5723acc748a55ebdc234f5afd5e164fc71be8a15585e85897bdbebd38eaffa2"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98598/77209",
+              "x": 77209,
+              "y": 98598,
+              "sha256": "b6061f1d42fa8dc83b5136be17fbfd15f9b2fdb4a3b3dfcbe0b71d24ebab2c8b"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98599/77208",
+              "x": 77208,
+              "y": 98599,
+              "sha256": "f2aaf3cb3d4a6c3c83d01ce52d1bca316f7e698a2b933f3c78526a82b4705f50"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98599/77209",
+              "x": 77209,
+              "y": 98599,
+              "sha256": "c8253da7d05d603a1b71ed02559ab8322cee53f174d1f088fc904c56c7ba8a84"
+            }
+          ],
+          "sha256": "ac8bbf93d0229cd143fef6f60a286cea948f22c36f0112dc3894dcb65c58cde7"
+        },
+        "2001": {
+          "title": "NYC Orthos 2001-2002",
+          "catalog_id": "e901064d06b747838ee082520dcae2ff",
+          "description": "Citywide orthoimagery collected in 2001 and 2002",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2001_2/MapServer/tile/18/98598/77208",
+              "x": 77208,
+              "y": 98598,
+              "sha256": "8cd2cb7217a54c18b7e4c75cb7f8cf116d6c131cee951c90d992d1bdd712919b"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2001_2/MapServer/tile/18/98598/77209",
+              "x": 77209,
+              "y": 98598,
+              "sha256": "d0f43967400db485179acfc48d598e705401f72ad684cf08592d8f8343524230"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2001_2/MapServer/tile/18/98599/77208",
+              "x": 77208,
+              "y": 98599,
+              "sha256": "dfae11fefa06304e74dcbcd75dd0d3fd9761bc5dd20e46d35f15c2cd6f7947ea"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2001_2/MapServer/tile/18/98599/77209",
+              "x": 77209,
+              "y": 98599,
+              "sha256": "82cabefcdd206e8a952a817e4359b680b6140e72461404b8fcafb88ef691cde7"
+            }
+          ],
+          "sha256": "d57e081b4fb51166a7e06e7b8e065a7cb47721c79d39c77fa5dfe690470a29d7"
+        },
+        "2006": {
+          "title": "NYC Orthos 2006",
+          "catalog_id": "4469a5bba7fb42458f4b9c8064062965",
+          "description": "Citywide orthoimagery collected in 2006",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2006/MapServer/tile/18/98598/77208",
+              "x": 77208,
+              "y": 98598,
+              "sha256": "be78538bb469897c298b75a7e2a33b499ac33af5dec1267a8913b3026510b1bd"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2006/MapServer/tile/18/98598/77209",
+              "x": 77209,
+              "y": 98598,
+              "sha256": "1f7d5b94d11e0465589c18411c26d3943ec496ad162a3bb808010ee28efd5e81"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2006/MapServer/tile/18/98599/77208",
+              "x": 77208,
+              "y": 98599,
+              "sha256": "33b38adf600cc83564261e0e4beaafdbd420139ba299ee29b2a8d2da8544c29a"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2006/MapServer/tile/18/98599/77209",
+              "x": 77209,
+              "y": 98599,
+              "sha256": "6e4e806fceb50d510d3c4e9dcccd662ac5dafaa87128339602ca8dd2e304c18b"
+            }
+          ],
+          "sha256": "5bbc7d5a6a5028b2065119f248ba2da0a10008425f80780bea0ba7899c4eeb6d"
+        },
+        "2008": {
+          "title": "NYC Orthos 2008",
+          "catalog_id": "4a5eb2107c7c479f83ba56e427b75781",
+          "description": "Citywide orthoimagery collected in 2008",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2008/MapServer/tile/18/98598/77208",
+              "x": 77208,
+              "y": 98598,
+              "sha256": "770145ec7abae2886e3869cbab40008d2614c5e78df6a91f97a45647d588b76e"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2008/MapServer/tile/18/98598/77209",
+              "x": 77209,
+              "y": 98598,
+              "sha256": "faf89ace6b6737c6b2c739fb9dc71fd74cec27b90b74f31dd31d74d9100e60bd"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2008/MapServer/tile/18/98599/77208",
+              "x": 77208,
+              "y": 98599,
+              "sha256": "8f13cf506ba4f873d2642f5e3bc5756b04dd143366117390b119ddfa7406aab4"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2008/MapServer/tile/18/98599/77209",
+              "x": 77209,
+              "y": 98599,
+              "sha256": "504dedfa448a51ff451ed42db01d629f76d07225f1acc8a41e0985a5d4a63feb"
+            }
+          ],
+          "sha256": "5f09252d7ce6a024c396b2602f6c7e8d04a01f4fff220e9c31e8215f4063ced6"
+        },
+        "2010": {
+          "title": "NYC Orthos 2010",
+          "catalog_id": "cec6905f03b947f8824be81e45d1992b",
+          "description": "Citywide orthoimagery collected in 2010",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2010/MapServer/tile/18/98598/77208",
+              "x": 77208,
+              "y": 98598,
+              "sha256": "d626afd0ad5c085d6ef74d30582722dd11a10ef37774d90e5bb407442b31dabf"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2010/MapServer/tile/18/98598/77209",
+              "x": 77209,
+              "y": 98598,
+              "sha256": "7f05220c37b21774de864740558b1cda8d4464c2b2c4cfe94bd8bd918b20c6ba"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2010/MapServer/tile/18/98599/77208",
+              "x": 77208,
+              "y": 98599,
+              "sha256": "cca934b56f5406f67fb080b93b20fbf1403cdb4d58a9fb6cb7987fddcb32d584"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2010/MapServer/tile/18/98599/77209",
+              "x": 77209,
+              "y": 98599,
+              "sha256": "29e1901296d73a7281f39c619bbc4bdd9f3be18875155c62884e53b6649ddb89"
+            }
+          ],
+          "sha256": "d7f57ccd384e5ddc74132611a80e604be257a1c4c243401f223ced064a162aa3"
+        },
+        "2012": {
+          "title": "NYC Orthos 2012",
+          "catalog_id": "bb9a39d9d9be4b30ac66d283246f1daf",
+          "description": "Citywide orthoimagery collected in 2012",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2012/MapServer/tile/18/98598/77208",
+              "x": 77208,
+              "y": 98598,
+              "sha256": "a147be81cad18c7837a698d307217092f2f6b40f175410d87342889cf1022d65"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2012/MapServer/tile/18/98598/77209",
+              "x": 77209,
+              "y": 98598,
+              "sha256": "e8ed6b4f848e07c0ef545a55a7a189252d8c40ad3f124ab9d8dafde963fc7e1f"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2012/MapServer/tile/18/98599/77208",
+              "x": 77208,
+              "y": 98599,
+              "sha256": "37ac543588cce797815f5fc6590e7a1f2a4843028c50d1d37fceb19690b24331"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2012/MapServer/tile/18/98599/77209",
+              "x": 77209,
+              "y": 98599,
+              "sha256": "774acd095fb5f42634e01687c207afa304aab82c6a9c92a392db850458865cf9"
+            }
+          ],
+          "sha256": "f97ecd5a9b0edd2a68d225a4fc4f6b343d81635d9bc244cf16b1f9b4d9173b6e"
+        },
+        "2014": {
+          "title": "NYC Orthos 2014",
+          "catalog_id": "922db9c671974e7986c5338e0bd6ba4c",
+          "description": "Citywide orthoimagery collected in 2014",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2014/MapServer/tile/18/98598/77208",
+              "x": 77208,
+              "y": 98598,
+              "sha256": "7dd3b1038f0d1c79dd1b3ae04b466af5f2bf8bd63cc700fbffd21e6f553e971e"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2014/MapServer/tile/18/98598/77209",
+              "x": 77209,
+              "y": 98598,
+              "sha256": "1a46b9b767a9ab886b1f3974db06fcf3a2c3bfb7bcd44bb45d51c5fd4bc7c54d"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2014/MapServer/tile/18/98599/77208",
+              "x": 77208,
+              "y": 98599,
+              "sha256": "124ceb5a3aa08f71d9666cca8b0c2149479eaa1d154234091cd1fbf4ea02785a"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2014/MapServer/tile/18/98599/77209",
+              "x": 77209,
+              "y": 98599,
+              "sha256": "21dbdd4a74a1b440ff23bbd26314b1978498fc2323a730fc8c7a0dc6bf091c7a"
+            }
+          ],
+          "sha256": "337f1871e8474c7e778ebd13f0efd91f12ae444065071bcfaaa40b3bf51a34fe"
+        },
+        "2016": {
+          "title": "NYC Orthos 2016",
+          "catalog_id": "a6d81617ea674d0fa29510faae2252ad",
+          "description": "Citywide orthoimagery collected in 2016",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2016/MapServer/tile/18/98598/77208",
+              "x": 77208,
+              "y": 98598,
+              "sha256": "92d0184ed36f644316d7133107d5bf09cb4af8c20937d0bd8c6d25c08a9faced"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2016/MapServer/tile/18/98598/77209",
+              "x": 77209,
+              "y": 98598,
+              "sha256": "4de918fe96990b1baef356334625cf27befe9634d30ad383840ab287310fee83"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2016/MapServer/tile/18/98599/77208",
+              "x": 77208,
+              "y": 98599,
+              "sha256": "9444dfa1487a6727040709cd6b5aa662946d4d1fe15a3f2af26ff4281e9a768e"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2016/MapServer/tile/18/98599/77209",
+              "x": 77209,
+              "y": 98599,
+              "sha256": "7a701b6dda50f6d45ae84d77c72efe27a7ffcb2d7bf6827f195637dd378cbebc"
+            }
+          ],
+          "sha256": "a986ed631874b2abf5ea0551fd7771766aa838be525b1e4815773fe562742692"
+        },
+        "2018": {
+          "title": "NYC Orthos 2018",
+          "catalog_id": "b79e60a9686042debae52e069764a286",
+          "description": "Citywide orthoimagery collected in 2018",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer/tile/18/98598/77208",
+              "x": 77208,
+              "y": 98598,
+              "sha256": "b56634a189b02c4fe72be3b9e9e0acabc08597346b91b08729442e03a8061445"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer/tile/18/98598/77209",
+              "x": 77209,
+              "y": 98598,
+              "sha256": "b21e0598466195dc31af7a1694e8e6fb09acb7402ec0a1b8704cd7ed43e36bee"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer/tile/18/98599/77208",
+              "x": 77208,
+              "y": 98599,
+              "sha256": "bb5caf6246f2b2f5498718b53fccf58765ffafd668cb683959f378ad2020dbd4"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer/tile/18/98599/77209",
+              "x": 77209,
+              "y": 98599,
+              "sha256": "06c94251bee7b7383bb52f8bdbdb3536d70405b1f5c1bb7fb71b305bd405976a"
+            }
+          ],
+          "sha256": "7e3e331fa5e7e1e6fb93c046f7495ee7ab44511f7f1a00c12d64f932f4642001"
+        },
+        "2020": {
+          "title": "NYC Orthos 2020",
+          "catalog_id": "cb5571a887b945aa873cb3b1ef489d57",
+          "description": "Citywide orthoimagery collected in 2020",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_-_2020/MapServer/tile/18/98598/77208",
+              "x": 77208,
+              "y": 98598,
+              "sha256": "090f6b62469b7947d8b6e6c47651048767e86b73508150873bf06528552eb3c0"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_-_2020/MapServer/tile/18/98598/77209",
+              "x": 77209,
+              "y": 98598,
+              "sha256": "327a5711a7c5f42f6bb884596a16ec4ae693de8689dd3641f1e27c2d49609302"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_-_2020/MapServer/tile/18/98599/77208",
+              "x": 77208,
+              "y": 98599,
+              "sha256": "a8f7f4a06db3ce167c79509c80506e3c5fbf05695b2111775fdf4796b3c91480"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_-_2020/MapServer/tile/18/98599/77209",
+              "x": 77209,
+              "y": 98599,
+              "sha256": "8acfa74b16158cb787da006e153b88f859a1f478d12a399da145fe0d22c44e06"
+            }
+          ],
+          "sha256": "5432f1a5561ac564552c67c8435e91f7b66e192fba0c515582208ccd29d2a6ae"
+        },
+        "2022": {
+          "title": "NYC Orthos - 2022",
+          "catalog_id": "75b225ab7c8c402f85de74f7883d62a0",
+          "description": "2022 Orthoimagery for NYC.",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2022/MapServer/tile/18/98598/77208",
+              "x": 77208,
+              "y": 98598,
+              "sha256": "bd144011720863006f96ffbf5af637cb5a554d763e4ab39cf3afe8e85eba043a"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2022/MapServer/tile/18/98598/77209",
+              "x": 77209,
+              "y": 98598,
+              "sha256": "3fb21725f9583e5423d3e22d99f33d26ba4fe595a2fb8724f168a2918115a4e0"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2022/MapServer/tile/18/98599/77208",
+              "x": 77208,
+              "y": 98599,
+              "sha256": "c7607c8d2d2981aa2dfd401c7c36d969868006098ca72a2fcaa35f54fb6d4463"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2022/MapServer/tile/18/98599/77209",
+              "x": 77209,
+              "y": 98599,
+              "sha256": "e98acdace546a37077373ad8c455643c062e82d2b3087cc9399e549bd18cbb6b"
+            }
+          ],
+          "sha256": "bff5055c4414e51dc9d47fe97798b8c040888bf5ca391f7676423a95a234ff76"
+        },
+        "2024": {
+          "title": "NYC Orthos 2024",
+          "catalog_id": "423f15185bd04f8dad8d99fba736772f",
+          "description": "Citywide orthoimagery collected in 2024",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/18/98598/77208",
+              "x": 77208,
+              "y": 98598,
+              "sha256": "2c6c54c87c7d13d540d9ab8d26fb418c57ab802022d81c6d2021cad13198f4f4"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/18/98598/77209",
+              "x": 77209,
+              "y": 98598,
+              "sha256": "0083f73ec47cd688cb5ddb07d894b18e01c03cb384bc9674520cbfc77ef7bd27"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/18/98599/77208",
+              "x": 77208,
+              "y": 98599,
+              "sha256": "004d323647a9183333f7a33ee8ceb26bb848012b4024acea4ae3d8db65084767"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/18/98599/77209",
+              "x": 77209,
+              "y": 98599,
+              "sha256": "4bd6c2e68cddbd3d578a222fe4bbb43f5cb66549ff5a203834aaf5c2196d3e35"
+            }
+          ],
+          "sha256": "92c812512d4cdc681ccfcbc16c41c0a94ec4908e6a5cb363f6af699496e787db"
+        }
+      }
+    },
+    "union_square": {
+      "bin": "1016108",
+      "origin": [
+        19761583,
+        25225700
+      ],
+      "size": 256,
+      "zoom": 18,
+      "shapes": [
+        [
+          [
+            [
+              111.387,
+              108.932
+            ],
+            [
+              124.381,
+              116.269
+            ],
+            [
+              125.878,
+              113.589
+            ],
+            [
+              141.282,
+              122.263
+            ],
+            [
+              139.792,
+              124.928
+            ],
+            [
+              152.753,
+              132.246
+            ],
+            [
+              153.301,
+              131.265
+            ],
+            [
+              160.803,
+              135.49
+            ],
+            [
+              157.65,
+              141.132
+            ],
+            [
+              157.017,
+              142.26
+            ],
+            [
+              152.144,
+              150.942
+            ],
+            [
+              151.402,
+              152.268
+            ],
+            [
+              144.556,
+              148.413
+            ],
+            [
+              144.457,
+              148.591
+            ],
+            [
+              144.371,
+              148.335
+            ],
+            [
+              145.519,
+              146.286
+            ],
+            [
+              130.801,
+              137.976
+            ],
+            [
+              129.335,
+              140.593
+            ],
+            [
+              115.738,
+              132.916
+            ],
+            [
+              117.047,
+              130.574
+            ],
+            [
+              115.552,
+              129.73
+            ],
+            [
+              115.559,
+              129.665
+            ],
+            [
+              102.907,
+              122.521
+            ],
+            [
+              101.938,
+              124.25
+            ],
+            [
+              95.413,
+              120.576
+            ],
+            [
+              104.724,
+              103.912
+            ],
+            [
+              111.926,
+              107.967
+            ],
+            [
+              111.387,
+              108.932
+            ]
+          ]
+        ]
+      ],
+      "layers": {
+        "1924": {
+          "title": "NYC Orthos 1924",
+          "catalog_id": "afbb5db6b3fd494384357923e6c72622",
+          "description": "Citywide orthoimagery collected in 1924",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98537/77193",
+              "x": 77193,
+              "y": 98537,
+              "sha256": "710ac8223c53de690ca3a03edb5c6c0eae75ecb7ff076d7b0ec894c1c7637ed6"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98537/77194",
+              "x": 77194,
+              "y": 98537,
+              "sha256": "fdd0175b627b4de430d61c89b047b55e8889803d30f287aa6cedddab080c1d26"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98538/77193",
+              "x": 77193,
+              "y": 98538,
+              "sha256": "2e2d5067e4be058bb31a0b972ccda1903bbae88576baf6f1f3110961e6da171d"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98538/77194",
+              "x": 77194,
+              "y": 98538,
+              "sha256": "2b6df3cfa75c6a516ae5c8e869fb90aeb56fa8cea852dfae13a07b3e2aa7e78e"
+            }
+          ],
+          "sha256": "4dc09561337b385e8aa3497eb73698a74781edda47a86a5011b70c88f04b34ba"
+        },
+        "1951": {
+          "title": "NYC Orthos 1951",
+          "catalog_id": "bca6c3f866f844b490925cc9c26d2e40",
+          "description": "Citywide orthoimagery collected in 1951",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98537/77193",
+              "x": 77193,
+              "y": 98537,
+              "sha256": "1d03247aedf59ba90f94a092ab43abbedf6c28a97782c7897e9cf123cde05030"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98537/77194",
+              "x": 77194,
+              "y": 98537,
+              "sha256": "8fbaf14374efb88d75d7612886ebe2d0439d57d6d94069546d506260b88d2f49"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98538/77193",
+              "x": 77193,
+              "y": 98538,
+              "sha256": "d7e1600e450067e2a4ba1dc13178f34eac928e5fbe8cb95f12ef079226996321"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98538/77194",
+              "x": 77194,
+              "y": 98538,
+              "sha256": "b39fb83ae6bc578ee7f62ef4ef528cd126beed5127a7b808ab2f101a9c258a52"
+            }
+          ],
+          "sha256": "16735b126ac76490c06a038c45b2f7120c1ebf59f6ed7c31a98db31a035964ce"
+        },
+        "1996": {
+          "title": "NYC Orthos 1996",
+          "catalog_id": "bf7f000f52ad405bb49a55b578d7a2ee",
+          "description": "NYC Ortho 1996 (Larger tiles)",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98537/77193",
+              "x": 77193,
+              "y": 98537,
+              "sha256": "ef1a671d06fd748d80e06060bf6b2bb99809fa8e8016a7281bff5c59ec47ac06"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98537/77194",
+              "x": 77194,
+              "y": 98537,
+              "sha256": "ca7a52b1b58a34daedada1e0a294794dcd8dacfc2a2c674544f8cf4ea7972426"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98538/77193",
+              "x": 77193,
+              "y": 98538,
+              "sha256": "6a598d148e6aea59dfa81b43a747c217fba359ce10e84173f33260073ef22ed6"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98538/77194",
+              "x": 77194,
+              "y": 98538,
+              "sha256": "7998ac3695bf11baa3c7cf61575a69197e43a8f4bc7cc878a700721c53e3fcb3"
+            }
+          ],
+          "sha256": "936af72becb9e20f8645a22eb85788bc56c8b152fcc432fce9465f2640d610c4"
+        },
+        "2001": {
+          "title": "NYC Orthos 2001-2002",
+          "catalog_id": "e901064d06b747838ee082520dcae2ff",
+          "description": "Citywide orthoimagery collected in 2001 and 2002",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2001_2/MapServer/tile/18/98537/77193",
+              "x": 77193,
+              "y": 98537,
+              "sha256": "24e194333abd477cdef826c1f6d230518c24218c8eac7bdd36bde89b0e76249d"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2001_2/MapServer/tile/18/98537/77194",
+              "x": 77194,
+              "y": 98537,
+              "sha256": "8c959c2659a42e7d63abfc436243ac14ff4e8db8c3ad6aac0273cb276f9311e6"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2001_2/MapServer/tile/18/98538/77193",
+              "x": 77193,
+              "y": 98538,
+              "sha256": "efc7060dbf08e7fd0a76a927ea79e6665790903446c6c5eb30543958bafa26a0"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2001_2/MapServer/tile/18/98538/77194",
+              "x": 77194,
+              "y": 98538,
+              "sha256": "5de10b6108f7b6c11691a57fd80a8fea8266676ab709e9765ae3e3852a0a363c"
+            }
+          ],
+          "sha256": "d0e3738833e61793fdfd5265196912d7d611949448c8ad8e6c86e870405ac712"
+        },
+        "2006": {
+          "title": "NYC Orthos 2006",
+          "catalog_id": "4469a5bba7fb42458f4b9c8064062965",
+          "description": "Citywide orthoimagery collected in 2006",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2006/MapServer/tile/18/98537/77193",
+              "x": 77193,
+              "y": 98537,
+              "sha256": "80a7488d67789134032631371c93f6e53fd6d9091960e89009b1fd62e0d1ffe4"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2006/MapServer/tile/18/98537/77194",
+              "x": 77194,
+              "y": 98537,
+              "sha256": "0dc0ff2b8673de51cbc23fc56b927e32e9ee8fc90defd3f9ca459d7e2ffe7a02"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2006/MapServer/tile/18/98538/77193",
+              "x": 77193,
+              "y": 98538,
+              "sha256": "516b13c44d186f6299f0f7f4c379467f8693f3d304944c0ef27ba885112e3c80"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2006/MapServer/tile/18/98538/77194",
+              "x": 77194,
+              "y": 98538,
+              "sha256": "a4dd52a67e40229db3ac48e4337587c36393bbca93a83233213979ff57e7a533"
+            }
+          ],
+          "sha256": "2a1985abfa755a987532185ecda8bb1198679f1415dc219b670727b8241d290c"
+        },
+        "2008": {
+          "title": "NYC Orthos 2008",
+          "catalog_id": "4a5eb2107c7c479f83ba56e427b75781",
+          "description": "Citywide orthoimagery collected in 2008",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2008/MapServer/tile/18/98537/77193",
+              "x": 77193,
+              "y": 98537,
+              "sha256": "68997589452162cf9de2d5d32048697ffbf5622e72353bbbfe5e8c2786bfe016"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2008/MapServer/tile/18/98537/77194",
+              "x": 77194,
+              "y": 98537,
+              "sha256": "46a7c154d1e491b83c4b5a31d10cd8c0b509f3625bbab96954acb4cf6b945bc6"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2008/MapServer/tile/18/98538/77193",
+              "x": 77193,
+              "y": 98538,
+              "sha256": "7176c1fbfb8639a61cdaa2ff3fc2800f9883eaa61eedd9b46720e8486811a22d"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2008/MapServer/tile/18/98538/77194",
+              "x": 77194,
+              "y": 98538,
+              "sha256": "0c6be901416b763cb9f7c7ca6d8ab1b6e4d8732a43e5d2b35dbc6ee833931fc5"
+            }
+          ],
+          "sha256": "721ea9fb8f3cec108521a7aee645abfff288443332c13663e80f9af83aa4f336"
+        },
+        "2010": {
+          "title": "NYC Orthos 2010",
+          "catalog_id": "cec6905f03b947f8824be81e45d1992b",
+          "description": "Citywide orthoimagery collected in 2010",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2010/MapServer/tile/18/98537/77193",
+              "x": 77193,
+              "y": 98537,
+              "sha256": "a2b8ad4f9502fde106877b55990c90c602e10f5a9d1cd7d5d3bb0ff66fa66cca"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2010/MapServer/tile/18/98537/77194",
+              "x": 77194,
+              "y": 98537,
+              "sha256": "602fc7d7c36f7d206ad84a549e2bae8baca3917d531015eaf27b5792b32b3932"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2010/MapServer/tile/18/98538/77193",
+              "x": 77193,
+              "y": 98538,
+              "sha256": "c222a4a9b09384f7f5ee3d86bd7c76177d594dd8eb0270ad8fa8e40659c2e206"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2010/MapServer/tile/18/98538/77194",
+              "x": 77194,
+              "y": 98538,
+              "sha256": "8176f141c40469cb8c7e08c6389a285b8981183d8625910c26e7fd748b165069"
+            }
+          ],
+          "sha256": "2b4c7f2ff3cf01c39abf8ed61ca1dc65cb0057a50b693d1e91da2488d7ff9507"
+        },
+        "2012": {
+          "title": "NYC Orthos 2012",
+          "catalog_id": "bb9a39d9d9be4b30ac66d283246f1daf",
+          "description": "Citywide orthoimagery collected in 2012",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2012/MapServer/tile/18/98537/77193",
+              "x": 77193,
+              "y": 98537,
+              "sha256": "bb9dfdd988602d0b186b417a24ef5f28f8ce6715665a41d1322fe26ccd409e26"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2012/MapServer/tile/18/98537/77194",
+              "x": 77194,
+              "y": 98537,
+              "sha256": "626bb641239021e27f8a7cfb1bc4d5a8b682c824b074742292325e0b61c1da3e"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2012/MapServer/tile/18/98538/77193",
+              "x": 77193,
+              "y": 98538,
+              "sha256": "2ca50568df45c22b37b8c9b6a37ec44f8b2022592e867a2d10c830636756b784"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2012/MapServer/tile/18/98538/77194",
+              "x": 77194,
+              "y": 98538,
+              "sha256": "a3f82a1417eb949fa0c1a27054d7422cb176c5ab9c26b648a191fa9ae92de972"
+            }
+          ],
+          "sha256": "580690c994e6095787b2c7c7f571f120e77df9b2aecad21ad70abb67f9d72ccf"
+        },
+        "2014": {
+          "title": "NYC Orthos 2014",
+          "catalog_id": "922db9c671974e7986c5338e0bd6ba4c",
+          "description": "Citywide orthoimagery collected in 2014",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2014/MapServer/tile/18/98537/77193",
+              "x": 77193,
+              "y": 98537,
+              "sha256": "de48f97110786203f9d653c723bf0d458fc0bef52ca4792719d865a154bc64ba"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2014/MapServer/tile/18/98537/77194",
+              "x": 77194,
+              "y": 98537,
+              "sha256": "40337c72c14d78bc4c61b1a7cdffadbb8b8397304277ab22151c154cf6043298"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2014/MapServer/tile/18/98538/77193",
+              "x": 77193,
+              "y": 98538,
+              "sha256": "1a74f1bd14766096378604b6004a94a2aedd10d54e58856ba0782f2413185fdf"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2014/MapServer/tile/18/98538/77194",
+              "x": 77194,
+              "y": 98538,
+              "sha256": "ba73bddc2d895d07c0ec73c7bbb7bc76b2befa726c2b01aa1ca0eb8ef2703e97"
+            }
+          ],
+          "sha256": "54009b914568c726f9bd147e18cef0c8601fdeb271048266b39061817d97a118"
+        },
+        "2016": {
+          "title": "NYC Orthos 2016",
+          "catalog_id": "a6d81617ea674d0fa29510faae2252ad",
+          "description": "Citywide orthoimagery collected in 2016",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2016/MapServer/tile/18/98537/77193",
+              "x": 77193,
+              "y": 98537,
+              "sha256": "7aa8d8c38865c4590e73dee46076b8900c0c8bd9a0079bc3a730488d254b42fd"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2016/MapServer/tile/18/98537/77194",
+              "x": 77194,
+              "y": 98537,
+              "sha256": "ad20f422a303a6bb35ec551be88caa74514e9f1593613ef00d7fec6bfd549624"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2016/MapServer/tile/18/98538/77193",
+              "x": 77193,
+              "y": 98538,
+              "sha256": "ab537bd139f992a90b2bc16645cc6a235dc35abdd6079e1ab00198cc9769c3b7"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2016/MapServer/tile/18/98538/77194",
+              "x": 77194,
+              "y": 98538,
+              "sha256": "41da94c6bb768b195c7bd18102633c546bd6223c953a53b2504d9a69b3c547d6"
+            }
+          ],
+          "sha256": "154c34b2ff6d83b6fb5245bbcdfcf8d4f08e92d3ac489eb4e7313fa090acf820"
+        },
+        "2018": {
+          "title": "NYC Orthos 2018",
+          "catalog_id": "b79e60a9686042debae52e069764a286",
+          "description": "Citywide orthoimagery collected in 2018",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer/tile/18/98537/77193",
+              "x": 77193,
+              "y": 98537,
+              "sha256": "de54941bcea44abaec2f7d5df2c228ecc7a25fd74ebd627c167baa1836cbf9b8"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer/tile/18/98537/77194",
+              "x": 77194,
+              "y": 98537,
+              "sha256": "44def18915bf14e33e9574f598c3a7331fa340fdee9aa19e0c69fd7349903194"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer/tile/18/98538/77193",
+              "x": 77193,
+              "y": 98538,
+              "sha256": "313bf5a9dae47ac6b96c26c0495f8b4f2ca741eadad2a8d37f8bfe25528e0c8f"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer/tile/18/98538/77194",
+              "x": 77194,
+              "y": 98538,
+              "sha256": "cb906cf5b60df7889de5f69aa52a1ae248230dd95eaed266adf6e3806323168d"
+            }
+          ],
+          "sha256": "8c965dda5591c422983fd4645ca5271bafe88aeb50f8c10c9d679c935d3ff414"
+        },
+        "2020": {
+          "title": "NYC Orthos 2020",
+          "catalog_id": "cb5571a887b945aa873cb3b1ef489d57",
+          "description": "Citywide orthoimagery collected in 2020",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_-_2020/MapServer/tile/18/98537/77193",
+              "x": 77193,
+              "y": 98537,
+              "sha256": "c69a53707f3eb68be3da3c6029e2ec029ac3a86ec750976e4c056aa2d112b6fc"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_-_2020/MapServer/tile/18/98537/77194",
+              "x": 77194,
+              "y": 98537,
+              "sha256": "d62cf972c1a5651580f677963d9c09b0149fc5a980f5437b99085cdade7561f9"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_-_2020/MapServer/tile/18/98538/77193",
+              "x": 77193,
+              "y": 98538,
+              "sha256": "81689f4a862917c37897e996a778be38b72e3bbd768d974f8c857d4941c55df3"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_-_2020/MapServer/tile/18/98538/77194",
+              "x": 77194,
+              "y": 98538,
+              "sha256": "bf11814d903757cc5464391e87a00c1cfb3391c6c2555864b762090a4f8e6070"
+            }
+          ],
+          "sha256": "7936f7215878c4f2709053855366fccc6a3356707bac726201ae8db7d82eefc1"
+        },
+        "2022": {
+          "title": "NYC Orthos - 2022",
+          "catalog_id": "75b225ab7c8c402f85de74f7883d62a0",
+          "description": "2022 Orthoimagery for NYC.",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2022/MapServer/tile/18/98537/77193",
+              "x": 77193,
+              "y": 98537,
+              "sha256": "f256a43d6f8172812c7362f67c5fd327a08df956318cd5e7dfe8f7879491cdb0"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2022/MapServer/tile/18/98537/77194",
+              "x": 77194,
+              "y": 98537,
+              "sha256": "5b380cf19e8de11307f4a80f233b050cfca8e5c0ffd31032a7e4170549ec1f44"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2022/MapServer/tile/18/98538/77193",
+              "x": 77193,
+              "y": 98538,
+              "sha256": "b14096bc46b5c5bd330fc4adcfc9c1855e0a12e5f8da0c0bc2a98e603faeaa36"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2022/MapServer/tile/18/98538/77194",
+              "x": 77194,
+              "y": 98538,
+              "sha256": "f67e62e381a3d5d86044ca174d0aaa61b81a90bc420d079c2e9cedec8fa7da17"
+            }
+          ],
+          "sha256": "c7724218e50d8ebd1c3c7cae1c9886fdf7c433869cb8ef0faa3ea08d52ce61da"
+        },
+        "2024": {
+          "title": "NYC Orthos 2024",
+          "catalog_id": "423f15185bd04f8dad8d99fba736772f",
+          "description": "Citywide orthoimagery collected in 2024",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/18/98537/77193",
+              "x": 77193,
+              "y": 98537,
+              "sha256": "ee68080dab1b240056306fff1758dbc4c18de8bf33cf24f94d9db13c490981e2"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/18/98537/77194",
+              "x": 77194,
+              "y": 98537,
+              "sha256": "afc20f46c245985416e4362521ab471121dfe5f584eaaa2c1bbe7c0c0563c16e"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/18/98538/77193",
+              "x": 77193,
+              "y": 98538,
+              "sha256": "68c0661424c63201fd1e26ec9d619c02e1ba2286632bc00289528d8f15317d49"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/18/98538/77194",
+              "x": 77194,
+              "y": 98538,
+              "sha256": "f63437aa38b5291cc57b7ebb7409ef36b0956dcc342d5bd8f779359aaba348fb"
+            }
+          ],
+          "sha256": "97016a98fdefa46425387908ac6a36caa234b3d62ea660ba2fad002af129a7b8"
+        }
+      }
+    },
+    "astoria_33_31": {
+      "bin": "4008898",
+      "origin": [
+        19774263,
+        25219086
+      ],
+      "size": 256,
+      "zoom": 18,
+      "shapes": [
+        [
+          [
+            [
+              148.815,
+              107.741
+            ],
+            [
+              123.988,
+              147.741
+            ],
+            [
+              118.594,
+              156.433
+            ],
+            [
+              107.077,
+              149.229
+            ],
+            [
+              137.298,
+              100.538
+            ],
+            [
+              148.815,
+              107.741
+            ]
+          ]
+        ]
+      ],
+      "layers": {
+        "1924": {
+          "title": "NYC Orthos 1924",
+          "catalog_id": "afbb5db6b3fd494384357923e6c72622",
+          "description": "Citywide orthoimagery collected in 1924",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98512/77243",
+              "x": 77243,
+              "y": 98512,
+              "sha256": "2c19239da77d78d413049a24a600e1a741deaec75f5fd94eff58b491734c4a9f"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98512/77244",
+              "x": 77244,
+              "y": 98512,
+              "sha256": "392c7a10540c34c48e89c17ccfa8297a89339c416b499def6965d74397953829"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98513/77243",
+              "x": 77243,
+              "y": 98513,
+              "sha256": "a4d7a4659708a0fe8a8799dda2db9474a94adf7e9bd5a763d8cde2d6d5c05145"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98513/77244",
+              "x": 77244,
+              "y": 98513,
+              "sha256": "c9828ac646938760d2879e21b4bdb72102acdaa932d07eed9a06c179107889dc"
+            }
+          ],
+          "sha256": "3ed6f2cebbd3c177899a87c752ee08dd423134c99b333695a15f2c8586d06a4e"
+        },
+        "1951": {
+          "title": "NYC Orthos 1951",
+          "catalog_id": "bca6c3f866f844b490925cc9c26d2e40",
+          "description": "Citywide orthoimagery collected in 1951",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98512/77243",
+              "x": 77243,
+              "y": 98512,
+              "sha256": "42866d3439b40b16b48c9ccbced26e78c6bdc4ae55259393c1880ae2f983efd6"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98512/77244",
+              "x": 77244,
+              "y": 98512,
+              "sha256": "9801de3cc46ec0b39b04ce7f29e8e9c6fa928316c4fbf40adbdaac110fa9f755"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98513/77243",
+              "x": 77243,
+              "y": 98513,
+              "sha256": "e83183f623c85b315e8298e0e5d3989549b25f98ed8491ba2ae32947868e4f18"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98513/77244",
+              "x": 77244,
+              "y": 98513,
+              "sha256": "d661508409f2e971536c75863bf9c6fac833984ad52edd4a695525cb9451efeb"
+            }
+          ],
+          "sha256": "d82e3c293210867814e57af5cdf422bf9a6626272ceae6151b523e7f3d2ca310"
+        },
+        "1996": {
+          "title": "NYC Orthos 1996",
+          "catalog_id": "bf7f000f52ad405bb49a55b578d7a2ee",
+          "description": "NYC Ortho 1996 (Larger tiles)",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98512/77243",
+              "x": 77243,
+              "y": 98512,
+              "sha256": "444776231d86575197f0ce885642ed6dbf140fee2e0fb826a82ccdc47f6ac868"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98512/77244",
+              "x": 77244,
+              "y": 98512,
+              "sha256": "86f51b12ff1e187397690e1ceff35b846e0b53d94a81da9f116fb4c64f8f4acb"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98513/77243",
+              "x": 77243,
+              "y": 98513,
+              "sha256": "fb07b79e37dbaf9478820b71abec6b314338b4c748f33edd6a757e63c9993cbe"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98513/77244",
+              "x": 77244,
+              "y": 98513,
+              "sha256": "009582fa35ef50dfc402430be75871f5af521b96dcf3e8a04551283c6a948341"
+            }
+          ],
+          "sha256": "706c7b8fdb9945786d5f57cb512f58da2fda2dfdef390cbdbb6d00750a8f1967"
+        },
+        "2001": {
+          "title": "NYC Orthos 2001-2002",
+          "catalog_id": "e901064d06b747838ee082520dcae2ff",
+          "description": "Citywide orthoimagery collected in 2001 and 2002",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2001_2/MapServer/tile/18/98512/77243",
+              "x": 77243,
+              "y": 98512,
+              "sha256": "c10da6a1b4ced23137689e3fd92d408d911e6869d0a1308effc724f96a643746"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2001_2/MapServer/tile/18/98512/77244",
+              "x": 77244,
+              "y": 98512,
+              "sha256": "c75154e683b410db62680229c929c0cad3bec383975acc4c37b0eac9ece982ed"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2001_2/MapServer/tile/18/98513/77243",
+              "x": 77243,
+              "y": 98513,
+              "sha256": "38f619ffb0c49bc3c0544ad7b9788791d7e6ddafd60df3ee6acd7b2d59353cfe"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2001_2/MapServer/tile/18/98513/77244",
+              "x": 77244,
+              "y": 98513,
+              "sha256": "2db58cbc139728963edde8415053b3080150c52a6d3aecc40d7b2d121555782e"
+            }
+          ],
+          "sha256": "4087329ccea63c836c289397d1137b6798d94b75dcd0702dca960e88478e738e"
+        },
+        "2006": {
+          "title": "NYC Orthos 2006",
+          "catalog_id": "4469a5bba7fb42458f4b9c8064062965",
+          "description": "Citywide orthoimagery collected in 2006",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2006/MapServer/tile/18/98512/77243",
+              "x": 77243,
+              "y": 98512,
+              "sha256": "2431975a740061beef0a868fec0064b0e0f46a62d54ad6bb559288e7f2b158af"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2006/MapServer/tile/18/98512/77244",
+              "x": 77244,
+              "y": 98512,
+              "sha256": "075f1e7eea044e444e6479222614aa5932a81eba3a63734895953a465ee8046d"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2006/MapServer/tile/18/98513/77243",
+              "x": 77243,
+              "y": 98513,
+              "sha256": "16f59fdf75ca5f8afa81d12f419f9a042acfe088fdb2862ef693fe98b4fd2684"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2006/MapServer/tile/18/98513/77244",
+              "x": 77244,
+              "y": 98513,
+              "sha256": "12f885b35bd408eb6cffa3e32d659934f7ef9bf40e5f696ba7f8e5685537877a"
+            }
+          ],
+          "sha256": "5c0af6774d830d2763289027daf570926a344675243e822fb71aac0566f4b7a0"
+        },
+        "2008": {
+          "title": "NYC Orthos 2008",
+          "catalog_id": "4a5eb2107c7c479f83ba56e427b75781",
+          "description": "Citywide orthoimagery collected in 2008",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2008/MapServer/tile/18/98512/77243",
+              "x": 77243,
+              "y": 98512,
+              "sha256": "20d61c58266307436288981b3533f1494d23238e4d23464f69896d1a7fdd64be"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2008/MapServer/tile/18/98512/77244",
+              "x": 77244,
+              "y": 98512,
+              "sha256": "e69ae8a9a5dcb066605c2d492d4f5b412913812e767dddb73a912d721e1f6dfe"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2008/MapServer/tile/18/98513/77243",
+              "x": 77243,
+              "y": 98513,
+              "sha256": "34e1d6cfb41a3e4cff5bf19501e885bfab41ac4c1529642168962436a86dc9f6"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2008/MapServer/tile/18/98513/77244",
+              "x": 77244,
+              "y": 98513,
+              "sha256": "6ea007838a49ac120847baa6624097a855bdb7e9d3c02cd4ccaa89ba0477affc"
+            }
+          ],
+          "sha256": "405a3ddbd4a002f1e2f165681ff59f9f6937b0ae4fbfbb7591ad7fbe6a39d6a0"
+        },
+        "2010": {
+          "title": "NYC Orthos 2010",
+          "catalog_id": "cec6905f03b947f8824be81e45d1992b",
+          "description": "Citywide orthoimagery collected in 2010",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2010/MapServer/tile/18/98512/77243",
+              "x": 77243,
+              "y": 98512,
+              "sha256": "69e15f1d3e236596e2f4529b1654aae07174aa663cde76db2e5444f57ce54e85"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2010/MapServer/tile/18/98512/77244",
+              "x": 77244,
+              "y": 98512,
+              "sha256": "46eecf36cdd18da1364f41f1220dad57c733f3f98b298992ca77f17583c6702b"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2010/MapServer/tile/18/98513/77243",
+              "x": 77243,
+              "y": 98513,
+              "sha256": "ca7d3e165c25ffddb4199750e919b779b61f68fa9214018a1bd8453b2d4bbb95"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2010/MapServer/tile/18/98513/77244",
+              "x": 77244,
+              "y": 98513,
+              "sha256": "9da5bde61af2a4b2b63388c0084a505a077486982fd7aa4e2c39f3bfe4e4ae70"
+            }
+          ],
+          "sha256": "aca067dfb5e0dff58f8ee244aa867df0fb18c1be02a7cfecb16bcca81fada611"
+        },
+        "2012": {
+          "title": "NYC Orthos 2012",
+          "catalog_id": "bb9a39d9d9be4b30ac66d283246f1daf",
+          "description": "Citywide orthoimagery collected in 2012",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2012/MapServer/tile/18/98512/77243",
+              "x": 77243,
+              "y": 98512,
+              "sha256": "4fd9e2911e46b130c7713bc94e7028f9280e6e8c590ae93321f7bb3f8c99cb2a"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2012/MapServer/tile/18/98512/77244",
+              "x": 77244,
+              "y": 98512,
+              "sha256": "c1de3f612557c8dcde046e3f739d6da9fdaaef15d77d8d9f3aa5a2de5fe2f031"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2012/MapServer/tile/18/98513/77243",
+              "x": 77243,
+              "y": 98513,
+              "sha256": "cce92ea8a7eee864f3af0c9bf6984ef41aecce16e640d12d354f9f409e3a70a0"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2012/MapServer/tile/18/98513/77244",
+              "x": 77244,
+              "y": 98513,
+              "sha256": "7cc2cc3536cc77743c44067985bb5800c9802c959bebc74c93c28f456bde9e52"
+            }
+          ],
+          "sha256": "f8dec8ff8dc9855874dc0711591798f77326731a100521d57d36f57c8520e230"
+        },
+        "2014": {
+          "title": "NYC Orthos 2014",
+          "catalog_id": "922db9c671974e7986c5338e0bd6ba4c",
+          "description": "Citywide orthoimagery collected in 2014",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2014/MapServer/tile/18/98512/77243",
+              "x": 77243,
+              "y": 98512,
+              "sha256": "ba1d65ad7b3291fd2edbd0a130456a6bba33b5abc931a94ed6b29764cd2cd850"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2014/MapServer/tile/18/98512/77244",
+              "x": 77244,
+              "y": 98512,
+              "sha256": "0ca5d983e026c8afc6f4feae79bc0c6779ab1bba8fbced01ccf4559a1b6086fc"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2014/MapServer/tile/18/98513/77243",
+              "x": 77243,
+              "y": 98513,
+              "sha256": "6f5c6c7a664f8a91d1ded79b7f07a80569392b80f9423adac6743c0838ea81fe"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2014/MapServer/tile/18/98513/77244",
+              "x": 77244,
+              "y": 98513,
+              "sha256": "d00362e0852eb8d78e8fba8a6dc82631bdc6f595b437a5006f1952009e2a38e4"
+            }
+          ],
+          "sha256": "18a5db84653dcf94da362e10a272d074199fbcf83c8f18a346303c1487c4ac74"
+        },
+        "2016": {
+          "title": "NYC Orthos 2016",
+          "catalog_id": "a6d81617ea674d0fa29510faae2252ad",
+          "description": "Citywide orthoimagery collected in 2016",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2016/MapServer/tile/18/98512/77243",
+              "x": 77243,
+              "y": 98512,
+              "sha256": "b721d92337d82777fceb923813b0ca78bf8fbd6e2bcb8ddc956d941c4cab9db5"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2016/MapServer/tile/18/98512/77244",
+              "x": 77244,
+              "y": 98512,
+              "sha256": "43c8ec5cc5cb6cbb8624dba867851d4701258a6ff6f2259be4ff8d864d5ad60a"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2016/MapServer/tile/18/98513/77243",
+              "x": 77243,
+              "y": 98513,
+              "sha256": "8737c73e26696e30f199b03324bca05d21e9f0c1fc48f8fce414b73e7777d99f"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2016/MapServer/tile/18/98513/77244",
+              "x": 77244,
+              "y": 98513,
+              "sha256": "885e9b4a2f6ca4654cde042a84f3a78a24226a8ffdcf48c5954958e67b450615"
+            }
+          ],
+          "sha256": "89dbf946cc8e5c983fbe6b5be0b6c8f09854663351ca317fb2a803d090f58055"
+        },
+        "2018": {
+          "title": "NYC Orthos 2018",
+          "catalog_id": "b79e60a9686042debae52e069764a286",
+          "description": "Citywide orthoimagery collected in 2018",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer/tile/18/98512/77243",
+              "x": 77243,
+              "y": 98512,
+              "sha256": "4f563047c0043a9856083f90e7b725f9957a952adbf37ad017669d64851ae732"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer/tile/18/98512/77244",
+              "x": 77244,
+              "y": 98512,
+              "sha256": "90bae45afc8e04abffb8b809d2e6cd22570d093a83e86750ea38d4765b21c58c"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer/tile/18/98513/77243",
+              "x": 77243,
+              "y": 98513,
+              "sha256": "fe0204c6acd596f17e739e36a4a3d1d81a2526f8a8e21fc2a1260674dfcefad3"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2018/MapServer/tile/18/98513/77244",
+              "x": 77244,
+              "y": 98513,
+              "sha256": "3783e22a660014ae61461feed2e850849578fba04e9ba25a99724d9b8cbb3f6d"
+            }
+          ],
+          "sha256": "1a24a40dfce1f3cb3230d9f77c80e60838affbfd8ed00c415e33ce25d680ccad"
+        },
+        "2020": {
+          "title": "NYC Orthos 2020",
+          "catalog_id": "cb5571a887b945aa873cb3b1ef489d57",
+          "description": "Citywide orthoimagery collected in 2020",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_-_2020/MapServer/tile/18/98512/77243",
+              "x": 77243,
+              "y": 98512,
+              "sha256": "0fef0fd4e4650dcb4d472449fab9344d398c0682f48182073e3047d9161322ad"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_-_2020/MapServer/tile/18/98512/77244",
+              "x": 77244,
+              "y": 98512,
+              "sha256": "05a0a384b636979f496a7b9b7e99113b72c712789c7ac645f3a13209560aa2a7"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_-_2020/MapServer/tile/18/98513/77243",
+              "x": 77243,
+              "y": 98513,
+              "sha256": "c6b9ace512d2f6474e4c5b89ca1ac370de0c281d032df6b4dd1a30c6c50429be"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_-_2020/MapServer/tile/18/98513/77244",
+              "x": 77244,
+              "y": 98513,
+              "sha256": "6089f75dc08485a8fb151c824c5cb41e6809ab924f1ee7e45a72507674055709"
+            }
+          ],
+          "sha256": "727e6aaa4779607a6dccf95ba3e90729ceb4979d37546871a597abb5580192fd"
+        },
+        "2022": {
+          "title": "NYC Orthos - 2022",
+          "catalog_id": "75b225ab7c8c402f85de74f7883d62a0",
+          "description": "2022 Orthoimagery for NYC.",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2022/MapServer/tile/18/98512/77243",
+              "x": 77243,
+              "y": 98512,
+              "sha256": "5e7c394bab1598e0a11a52d954dd4e5cf04e3450e8af5c9534f4b70fb884685b"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2022/MapServer/tile/18/98512/77244",
+              "x": 77244,
+              "y": 98512,
+              "sha256": "99e5540800134023a74392b337320d73ee2ebab5d19532ff44e271f4f4bef241"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2022/MapServer/tile/18/98513/77243",
+              "x": 77243,
+              "y": 98513,
+              "sha256": "62a394d000d0db2f936ce9f085f9a62a04aa92e4125346b134856cca085bb9c8"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2022/MapServer/tile/18/98513/77244",
+              "x": 77244,
+              "y": 98513,
+              "sha256": "d5e59791b709c58b662980b397a174fbe51e4a194ed127eb24b71691887eb1e3"
+            }
+          ],
+          "sha256": "9b03ed2276e5e977c926e51b59c00e17e063c9fc813cda215d1c4cefce765b22"
+        },
+        "2024": {
+          "title": "NYC Orthos 2024",
+          "catalog_id": "423f15185bd04f8dad8d99fba736772f",
+          "description": "Citywide orthoimagery collected in 2024",
+          "tiles": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/18/98512/77243",
+              "x": 77243,
+              "y": 98512,
+              "sha256": "1a446f21a13f59c889d4d9aee6cbce62e798dfb99ec5e7706e70863851f10495"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/18/98512/77244",
+              "x": 77244,
+              "y": 98512,
+              "sha256": "0319dc926919a7e4f25165687b4b8b202b9b3d636db9bc905483dfae3a0ac7b3"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/18/98513/77243",
+              "x": 77243,
+              "y": 98513,
+              "sha256": "c9b913d08a75d3572c9d1055802cbee37f846227155a373086089ee60264ca21"
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/18/98513/77244",
+              "x": 77244,
+              "y": 98513,
+              "sha256": "3ff304b018ddf3170cf38b76cdc76cbc7358478d258f8c0ec8ff4014b44df8f2"
+            }
+          ],
+          "sha256": "74f47b3f9f4b917f68d217040bb4e5d16f6199e0c987edbbb077ac92e59cda47"
+        }
+      }
+    }
+  },
+  "observed_utc": "2026-12-27T01:19:42.864604+00:00"
+}

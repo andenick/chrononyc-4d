@@ -1,0 +1,6 @@
+{
+ "observation":"At native viewer extent, the Bronx cuts letters across both boundaries, the Queens crossing has little identifiable street structure, the Brooklyn reservoir and plaza symbols could be confused, and the Manhattan park has little northern context. The square PNG also has unequal horizontal and vertical pixel scales.",
+ "B":"Pad all sides by 5/8 of the original span per axis. The central 4/9 by 4/9 becomes the exact scene window. Reject context coordinates outside the nominal sheet bounds. Preserve scene aspect in ground metres on screen. Distinguish older maps and later aerials and withhold inventory geometry. Provide wider geography and optional primary prints. Report unsupported history.",
+ "test":"Verify SHA-256 before generating the viewer. Test every later year against every early window at the left, middle and right split. Compare each decoded source panel against the built frame, test orientation, switching, reference-only material, negative input, mobile fit, panel reset and no remote requests.",
+ "public":false
+}

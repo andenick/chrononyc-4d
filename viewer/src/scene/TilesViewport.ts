@@ -1,4 +1,7 @@
+import { PilotDelivery } from "./PilotDelivery";
+import { pilotHold, withheld } from "./PilotHolds";
 import * as THREE from "three";
+import {available, fitSubject, type Subject} from "./SubjectView";
 import { mergeGeometries } from "three/examples/jsm/utils/BufferGeometryUtils.js";
 import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
 import { KTX2Loader } from "three/examples/jsm/loaders/KTX2Loader.js";
@@ -42,6 +45,7 @@ interface MaterialsManifestDoc {
 export interface ViewportCallbacks {
   onSelectBuilding: (extras: TileExtras) => void;
   onClearInspector: () => void;
+  onDelivery: (counts: string, issue: string, retryable: boolean) => void;
   onStatsUpdate: (loaded: number, visible: number, drawCalls: number, triangles: number) => void;
   onWeatherUpdate: (state: WeatherState) => void;
   onSplatStatus: (msg: string) => void;
@@ -74,6 +78,14 @@ export class TilesViewport {
   private fallbackPbrSpec: PbrMaterialSpec;
   private materialsLoaded = false;
 
+  private delivery?: PilotDelivery;
+  private loadSequence = 0;
+
+  public retryModels(evict = false): void {
+    this.canvas.dataset.idle = "no";
+    this.delivery?.retry(evict);
+  }
+
   private tilesRenderer: TilesRenderer | null = null;
   private tileRecords = new Map<string, LoadedTileRecord>();
   private meshToExtras = new Map<THREE.Mesh, TileExtras>();
@@ -93,14 +105,16 @@ export class TilesViewport {
   private compareOrtho = 2024;
   private orthoOpacity = 0.96;
   private cxShiftFrac = 0.04;
-  private showFrustum = true;
+  private showFrustum = false;
   private depthDirty = true;
 
   private splatObject: THREE.Object3D | null = null;
   private raycaster = new THREE.Raycaster();
   private pointerDownPos = new THREE.Vector2();
   private rafId = 0;
-  private frameCounter = 0;
+  private lastCalls = -1;
+  private lastTriangles = -1;
+  private lastSize = -1;
   private resizeObserver: ResizeObserver;
   private disposed = false;
 
@@ -238,8 +252,15 @@ export class TilesViewport {
     this.trees = new UrbanPhenologyTrees(this.scene);
     this.weatherEngine = new SeasonalWeatherEngine(this.scene);
 
+    // A manual orbit cancels automatic fitting until the next subject request.
+    this.controls.addEventListener("start",this.beginOrbit);
+    this.controls.addEventListener("end",this.endOrbit);
     this.resizeObserver = new ResizeObserver(() => this.handleResize());
     this.resizeObserver.observe(canvas.parentElement ?? canvas);
+    // Dated warnings can change available height without resizing the canvas.
+    for(const panel of document.querySelectorAll(".viewport-wrap .hud-top,.viewport-wrap .hud-legend,#context-banner")){
+      this.resizeObserver.observe(panel);
+    }
     this.handleResize();
 
     canvas.addEventListener("pointerdown", this.onPointerDown);
@@ -460,6 +481,7 @@ export class TilesViewport {
   }
 
   private handleResize(): void {
+    this.clearEstimate?.();
     const parent = this.canvas.parentElement;
     if (!parent) return;
     const w = Math.max(parent.clientWidth, 1);
@@ -467,6 +489,7 @@ export class TilesViewport {
     this.renderer.setSize(w, h, false);
     this.camera.aspect = w / h;
     this.camera.updateProjectionMatrix();
+    this.refitSubject();
     if (this.tilesRenderer) {
       this.tilesRenderer.setResolutionFromRenderer(this.camera, this.renderer);
     }
@@ -479,6 +502,14 @@ export class TilesViewport {
     doy?: number,
     solarHour?: number,
   ): Promise<void> {
+    const sequence = ++this.loadSequence;
+    this.delivery = undefined;
+    this.priorView=undefined;
+    this.beforeSubject=undefined;
+    this.releaseFraming();
+    this.callbacks.onDelivery("Loading building index…", "", false);
+    for (const key of ["inventory","coverage","idle","settled"]) delete this.canvas.dataset[key];
+    this.mapEngine.hideAerial();
     this.activeManifest = manifest;
     this.activeYear = year;
     if (typeof doy === "number") this.activeDoy = doy;
@@ -490,7 +521,7 @@ export class TilesViewport {
     this.callbacks.onClearInspector();
 
     await this.loadPbrMaterials();
-
+    if (sequence !== this.loadSequence || this.disposed) return;
     if (this.tilesRenderer) {
       this.scene.remove(this.tilesRenderer.group);
       this.tilesRenderer.dispose();
@@ -536,7 +567,9 @@ export class TilesViewport {
       this.weatherEngine.loadPilotProps(manifest),
     ]);
 
+    if (sequence !== this.loadSequence || this.disposed) return;
     const tiles = new TilesRenderer(manifest.tileset_url);
+    const delivery = this.delivery = new PilotDelivery(tiles, manifest.tileset_url);
     tiles.errorTarget = 2;
     tiles.setCamera(this.camera);
     tiles.setResolutionFromRenderer(this.camera, this.renderer);
@@ -569,7 +602,7 @@ export class TilesViewport {
     tiles.addEventListener("load-model", (evt: unknown) => {
       const e = evt as { scene: THREE.Object3D; tile: { extras?: TileExtras } };
       const extras = e.tile?.extras;
-      if (!extras || !extras.building_uid) return;
+      if (sequence !== this.loadSequence || !extras || !extras.building_uid) return;
 
       const defaultMatId = extras.primary_material_id ?? extras.material_id ?? "mat_bronx_buff_ironspot_tapestry_brick";
       const isRuin = extras.condition_state === "ruin" || extras.structure_category === "ruin_shell_fire_damaged";
@@ -606,6 +639,9 @@ export class TilesViewport {
           mats.push(mat);
           meshes.push(obj);
           this.meshToExtras.set(obj, extras);
+          obj.onAfterRender = (_renderer, _scene, camera) => {
+            if (camera === this.camera) delivery.drawn.add(extras.building_uid);
+          };
           meshIdx++;
         }
       });
@@ -624,8 +660,13 @@ export class TilesViewport {
     });
 
     tiles.addEventListener("tile-visibility-change", ({ tile, visible }) => {
+      this.clearEstimate?.();
+      // A cached tile can leave or rejoin without a load/dispose event.
+      // Rebuild both passes against the attached geometry at the next draw.
+      this.renderer.shadowMap.needsUpdate = true;
+      this.depthDirty = true;
       const uid = (tile.extras as TileExtras | undefined)?.building_uid;
-      if (uid) this.ornaments.setAttached(uid, visible);
+      if (uid) this.ornaments.setAttached(uid, visible && !withheld.has(uid));
     });
 
     // RT-07 Lifecycle Cleanup: dispose cloned materials/geometries on evicted tiles
@@ -643,6 +684,8 @@ export class TilesViewport {
       }
       const uid = e.tile?.extras?.building_uid;
       if (uid) this.tileRecords.delete(uid);
+      this.renderer.shadowMap.needsUpdate = true;
+      this.depthDirty = true;
     });
 
     this.tilesRenderer = tiles;
@@ -651,14 +694,17 @@ export class TilesViewport {
     this.setDateTime(year, this.activeDoy, this.activeSolarHour);
   }
 
+  public sunReading="";
   public setDateTime(year: number, doy: number, solarHour: number): void {
+    this.clearEstimate?.();
     this.activeYear = year;
+    if(this.framing?.pending)this.refitSubject();
     this.activeDoy = doy;
     this.activeSolarHour = solarHour;
     this.sharedUniforms.uEraYear.value = year;
     // Party-wall scars visible during post-fire demolition window 1973-1985
     this.sharedUniforms.uPartyWallActive.value = year >= 1973 && year <= 1988 ? 1.0 : 0.0;
-    // Census-weighted vacancy dimming for 1974-1983 South Bronx night windows
+    // Illustrative pilot-wide dimming for 1974-1983 South Bronx night windows
     const isBronxCrisis = this.activeManifest?.pilot_slug === "charlotte_st" && year >= 1974 && year <= 1983;
     this.sharedUniforms.uVacancyRate.value = isBronxCrisis ? 0.68 : 0.08;
 
@@ -675,11 +721,11 @@ export class TilesViewport {
       this.activeManifest?.pilot_slug ?? "charlotte_st",
       this.ornaments.getChimneyAnchors(year),
     );
-    const { month } = doyToMonthDay(year, doy);
+    const { month, iso } = doyToMonthDay(year, doy);
     this.ornaments.update(year, month, wState.isBlackout);
-    this.trees.update(year, doy, wState.gdd10Cum, wState.tminC, wState.snowCover);
+    this.trees.update(iso, doy, wState.gdd10Cum ?? 0, wState.tminC ?? 10, wState.snowCover);
 
-    const solar = computeSolarPosition(lat, lon, doy, solarHour);
+    const solar = computeSolarPosition(lat, lon, doy, solarHour, year);
     this.sunLight.position.copy(solar.dir).multiplyScalar(280);
     const elev01 = Math.max(0, Math.min(1, solar.elevationDeg / 45));
     const isNight = wState.nightFactor;
@@ -689,14 +735,14 @@ export class TilesViewport {
       this.scene.background = new THREE.Color("#04060b");
       this.fog.color.set("#04060b");
       this.fog.density = 0.0014;
-      this.sunLight.intensity = 0.06;
+      this.ambLight.color.set("#dbeafe");
       this.ambLight.intensity = 0.14;
       this.sharedUniforms.uNightWindowIntensity.value = 0.0;
     } else if (isNight > 0.65) {
       this.scene.background = new THREE.Color("#070d1a");
       this.fog.color.set("#070d1a");
       this.fog.density = 0.0012 + wState.coalHaze * 0.0012;
-      this.sunLight.intensity = 0.16;
+
       this.ambLight.intensity = 0.34;
       this.ambLight.color.set(wState.lampColorHex);
       this.sharedUniforms.uNightWindowIntensity.value = isNight;
@@ -710,12 +756,17 @@ export class TilesViewport {
       this.fog.color.copy(skyCol);
       this.fog.density = 0.00055 + wState.coalHaze * 0.0011 + wState.rainWetness * 0.0005;
       this.sunLight.color.set(elev01 < 0.3 ? "#ffd6a0" : "#fffaf0");
-      this.sunLight.intensity = 0.9 + elev01 * 1.15;
+
       this.ambLight.color.set("#dbeafe");
       this.ambLight.intensity = 0.55 + elev01 * 0.25;
       this.sharedUniforms.uNightWindowIntensity.value = isNight;
     }
 
+    const direct=solar.elevationDeg>0;
+    this.sunLight.intensity=direct ? 0.9 + elev01 * 1.15 : 0;
+    this.sunLight.castShadow=direct;
+    this.sunReading="Azimuth "+solar.azimuthDeg.toFixed(1)+"° · elevation "+solar.elevationDeg.toFixed(1)+
+      "° · "+(direct ? "above horizon" : "direct light off");
     this.sharedUniforms.uSnowCover.value = wState.snowCover;
     this.sharedUniforms.uRainWetness.value = wState.rainWetness;
     const autumnLeaf = doy >= 270 && doy <= 335 ? Math.sin(((doy - 270) / 65) * Math.PI) : 0.0;
@@ -724,7 +775,7 @@ export class TilesViewport {
       wState.rainWetness,
       autumnLeaf,
       solar.dir,
-      this.sunLight.color,
+      direct ? this.sunLight.color : new THREE.Color(0),
       isNight,
     );
 
@@ -735,29 +786,219 @@ export class TilesViewport {
 
   private applyTemporalFilter(): void {
     const { iso } = doyToMonthDay(this.activeYear, this.activeDoy);
-    let visibleCount = 0;
+    if (this.selectedUid) {
+      const children = this.tilesRenderer?.root?.children as { extras?: TileExtras }[] | undefined;
+      const x = this.tileRecords.get(this.selectedUid)?.extras ??
+        children?.find(c=>c.extras?.building_uid === this.selectedUid)?.extras;
+      if (pilotHold(this.selectedUid, this.activeYear) || (x && (iso < x.valid_from_iso || iso > x.valid_to_iso))) {
+        this.clearSelection();
+      }
+    }
     for (const rec of this.tileRecords.values()) {
       const from = rec.extras.valid_from_iso || "1800-01-01";
       const to = rec.extras.valid_to_iso || "2026-12-31";
-      const show = iso >= from && iso <= to;
+      const show = !pilotHold(rec.extras.building_uid, this.activeYear) && iso >= from && iso <= to;
       rec.rootObject.visible = show;
-      if (show) visibleCount += 1;
     }
     this.renderer.shadowMap.needsUpdate = true;
-    this.callbacks.onStatsUpdate(
-      this.tileRecords.size,
-      visibleCount,
-      this.renderer.info.render.calls,
-      this.renderer.info.render.triangles,
-    );
+    // Publish counts after drawing the newly filtered scene.
+    this.lastCalls = -1;
   }
 
+  private clearEstimate?:()=>void;
+
+  onViewChange(clear:()=>void):void {
+    if(this.clearEstimate)this.controls.removeEventListener("change",this.clearEstimate);
+    this.clearEstimate=clear;
+    this.controls.addEventListener("change",clear);
+  }
+
+  private priorView?: {eye:THREE.Vector3; target:THREE.Vector3};
+
+  private framing?:{subject:Subject;reverse:boolean;pending:boolean};
+  private releaseFraming=()=>{ this.framing=undefined; };
+  // OrbitControls starts on pointer down. A plain selection click is not a pan.
+  private beginOrbit=()=>this.controls.addEventListener("change",this.releaseFraming);
+  private endOrbit=()=>this.controls.removeEventListener("change",this.releaseFraming);
+
+  private refitSubject() {
+    const state=this.framing;
+    if(!state)return;
+    state.pending=true;
+    if(this.priorView || !available(state.subject,this.activeYear))return;
+    const pose=fitSubject(state.subject,state.reverse,this.canvas,this.camera.fov);
+    if(!pose)return;
+    this.moveCamera(pose.eye,pose.target);
+    state.pending=false;
+  }
+
+  private beforeSubject?:{
+    eye: THREE.Vector3; target: THREE.Vector3;
+    previous?: {eye:THREE.Vector3; target:THREE.Vector3};
+  };
+
+  private moveCamera(eye:THREE.Vector3,target:THREE.Vector3) {
+    const damping=this.controls.enableDamping;
+    this.controls.enableDamping=false;
+    try {
+      this.controls.update();
+      this.camera.position.copy(eye);
+      this.controls.target.copy(target);
+      this.controls.update();
+      this.renderer.shadowMap.needsUpdate=true;
+    } finally {
+      this.controls.enableDamping=damping;
+    }
+  }
+
+  frameSubject(subject:Subject,reverse:boolean) {
+    if(subject.area!==this.activeManifest?.pilot_slug || !available(subject,this.activeYear))return false;
+    const pose=fitSubject(subject,reverse,this.canvas,this.camera.fov);
+    if(!pose)return false;
+    this.beforeSubject??={eye:this.camera.position.clone(),target:this.controls.target.clone(),previous:this.priorView};
+    this.priorView=undefined;
+    this.moveCamera(pose.eye,pose.target);
+    this.framing={subject,reverse,pending:false};
+    return true;
+  }
+
+  leaveSubject() {
+    if(!this.beforeSubject)return;
+    const {eye,target,previous}=this.beforeSubject;
+    this.releaseFraming();
+    this.beforeSubject=undefined;
+    this.priorView=previous;
+    this.moveCamera(eye,target);
+  }
+
+  get aboveActive():boolean { return !!this.priorView; }
+
+  /** Lift around the same target. Keep the original view until explicitly restored. */
+  toggleAbove():void {
+    const controls=this.controls;
+    const damping=controls.enableDamping;
+    controls.enableDamping=false;
+    try {
+      controls.update(); // Consume any residual pan/orbit before setting the new position.
+      if(this.priorView){
+        this.camera.position.copy(this.priorView.eye);
+        controls.target.copy(this.priorView.target);
+        this.priorView=undefined;
+      } else {
+        this.priorView={eye:this.camera.position.clone(),target:controls.target.clone()};
+        const orbit=new THREE.Spherical().setFromVector3(this.camera.position.clone().sub(controls.target));
+        orbit.phi=THREE.MathUtils.degToRad(16);
+        this.camera.position.setFromSpherical(orbit).add(controls.target);
+      }
+      controls.update();
+    } finally {
+      controls.enableDamping=damping;
+    }
+    if(this.framing?.pending)this.refitSubject();
+  }
+
+  /** Instantaneous screen-area estimate. Never used to infer imagery dates or approve geometry. */
+  sampleGround():{visible:number; total:number}|null {
+    const r=this.renderer, camera=this.camera;
+    if(!this.aerial.primary || this.inspectingAerial || this.sourceFraction || r.getContext().isContextLost())return null;
+    const width=Math.max(1,Math.round(384*Math.min(1,camera.aspect)));
+    const height=Math.max(1,Math.round(384*Math.min(1,1/camera.aspect)));
+    const rt=new THREE.WebGLRenderTarget(width,height);
+    const pixels=new Uint8Array(width*height*4);
+    const mask=camera.layers.mask, background=this.scene.background, previous=r.getRenderTarget();
+    const shadow=r.shadowMap.needsUpdate;
+    const sample=(layer:number)=>{
+      camera.layers.set(layer);
+      r.render(this.scene,camera);
+      pixels.fill(0);
+      r.readRenderTargetPixels(rt,0,0,width,height,pixels);
+      return pixels;
+    };
+    try {
+      r.setRenderTarget(rt);
+      r.shadowMap.needsUpdate=false;
+      this.scene.background=this.inspectionBackdrop;
+      this.mapEngine.setGroundMask(true);
+      const marked=(i:number)=>pixels[i]===255 && pixels[i+1]===0 && pixels[i+2]===255;
+      sample(2);
+      const reference=new Uint8Array(width*height);
+      let total=0,visible=0;
+      for(let i=0;i<reference.length;i++){
+        if(marked(i*4)){reference[i]=1;total++;}
+      }
+      if(total<100)return null;
+      sample(0);
+      for(let i=0;i<reference.length;i++)if(reference[i] && marked(i*4))visible++;
+      return {visible,total};
+    } finally {
+      this.mapEngine.setGroundMask(false);
+      this.scene.background=background;
+      camera.layers.mask=mask;
+      r.setRenderTarget(previous);
+      r.shadowMap.needsUpdate=shadow;
+      rt.dispose();
+    }
+  }
+
+
+  private inspectingAerial = false;
+  private sourceFraction = 0;
+  private modelsOnAerial = false;
+  private readonly canvasSize = new THREE.Vector2();
+  private readonly oldScissor = new THREE.Vector4();
+
+  public setSourceFraction(fraction:number, models:boolean):void {
+    this.sourceFraction=fraction;
+    this.modelsOnAerial=fraction>0 && models;
+    this.mapEngine.setAerialInspection(this.inspectingAerial || this.modelsOnAerial);
+  }
+
+  /** Repaint only the left strip. Never crop the camera or change which tiles are requested. */
+  private renderSourceStrip():void {
+    const r=this.renderer;
+    const backdrop=this.scene.background;
+    const mask=this.camera.layers.mask;
+    const scissorTest=r.getScissorTest();
+    const autoReset=r.info.autoReset;
+    r.getScissor(this.oldScissor);
+    const size=r.getSize(this.canvasSize);
+    try {
+      r.info.autoReset=false; // Count the second draw as part of the same frame.
+      r.setScissor(0,0,size.x*this.sourceFraction,size.y);
+      r.setScissorTest(true);
+      this.camera.layers.set(2);
+      this.mapEngine.setAerialInspection(true);
+      this.scene.background=this.inspectionBackdrop;
+      r.render(this.scene,this.camera);
+    } finally {
+      this.scene.background=backdrop;
+      this.mapEngine.setAerialInspection(this.modelsOnAerial);
+      this.camera.layers.mask=mask;
+      r.setScissor(this.oldScissor);
+      r.setScissorTest(scissorTest);
+      r.info.autoReset=autoReset;
+    }
+  }
+
+  private readonly inspectionBackdrop = new THREE.Color("#0d1c27");
+  private readonly auditInventory = new URLSearchParams(location.search).get("audit") === "1";
+
+  public setAerialInspection(enabled: boolean): void {
+    this.inspectingAerial = enabled;
+    this.camera.layers.set(enabled ? 2 : 0);
+    this.mapEngine.setAerialInspection(enabled);
+  }
+
+  public get aerial(){return this.mapEngine.aerial}
+
   public async setOrtho(year: number, opacity: number, compareYear?: number): Promise<void> {
+    this.clearEstimate?.();
     this.primaryOrtho = year > 0 ? year : this.primaryOrtho;
     if (typeof compareYear === "number") this.compareOrtho = compareYear;
     this.orthoOpacity = year <= 0 ? 0.0 : opacity;
     this.mapEngine.setOpacity(this.orthoOpacity);
-    if (year > 0 && this.activeManifest) {
+    if(year<=0)this.mapEngine.hideAerial();
+    else if(this.activeManifest){
       await this.mapEngine.setOrthoLayers(this.primaryOrtho, this.compareOrtho, this.activeManifest);
     }
   }
@@ -784,7 +1025,38 @@ export class TilesViewport {
     this.mapEngine.setStreetscapeMix(value01);
   }
 
+  public setCensus(visible:boolean):void {
+    this.trees.showCensus=visible;
+    this.setDateTime(this.activeYear,this.activeDoy,this.activeSolarHour);
+    this.depthDirty=true;
+  }
+
+  public setIllustrations(visible:boolean):void {
+    this.trees.showIllustrations=visible;
+    this.weatherEngine.showIllustrations=visible;
+    this.setDateTime(this.activeYear,this.activeDoy,this.activeSolarHour);
+    this.depthDirty=true;
+  }
+
+  public get streetObjects(){
+    return {census:this.trees.censusCount,examples:this.trees.illustrationCount,lamps:this.weatherEngine.lampCount};
+  }
+
+  public setShadowStudy(enabled: boolean): void {
+    this.mapEngine.setShadowStudy(enabled);
+    // The normal view retains the default shadow filter.
+    this.sunLight.shadow.radius = enabled ? 0.15 : 1;
+    this.renderer.shadowMap.needsUpdate = true;
+    this.depthDirty = true;
+  }
+
+  public setEstimatedRails(visible: boolean): void {
+    this.clearEstimate?.();
+    this.mapEngine.setEstimatedRails(visible);
+  }
+
   public setPolicyOverlay(visible: boolean): void {
+    this.clearEstimate?.();
     this.mapEngine.setPolicyOverlayVisible(visible);
   }
 
@@ -804,7 +1076,21 @@ export class TilesViewport {
     if (this.frustumHelper) this.frustumHelper.visible = visible;
   }
 
+  public clearSelection(): void {
+    this.selectedUid = null;
+    for (const rec of this.tileRecords.values()) for (const mat of rec.materials) {
+      if (mat.userData.uIsSelected) mat.userData.uIsSelected.value = 0;
+    }
+    this.callbacks.onClearInspector();
+  }
+
   public selectByUid(uid: string): void {
+    if (pilotHold(uid, this.activeYear)) return;
+    // Minimap selections may be outside the current 3D frustum.
+    const children = this.tilesRenderer?.root?.children as { extras?: TileExtras }[] | undefined;
+    const extras = this.tileRecords.get(uid)?.extras ?? children?.find(c => c.extras?.building_uid === uid)?.extras;
+    const { iso } = doyToMonthDay(this.activeYear,this.activeDoy);
+    if (!extras || iso < extras.valid_from_iso || iso > extras.valid_to_iso) return;
     this.selectedUid = uid;
     for (const [key, rec] of this.tileRecords.entries()) {
       const sel = key === uid ? 1.0 : 0.0;
@@ -812,10 +1098,7 @@ export class TilesViewport {
         if (m.userData.uIsSelected) m.userData.uIsSelected.value = sel;
       }
     }
-    // Minimap selections may be outside the current 3D frustum.
-    const children = this.tilesRenderer?.root?.children as { extras?: TileExtras }[] | undefined;
-    const extras = this.tileRecords.get(uid)?.extras ?? children?.find(c => c.extras?.building_uid === uid)?.extras;
-    if (extras) this.callbacks.onSelectBuilding(extras);
+    this.callbacks.onSelectBuilding(extras);
   }
 
   private updateHistoricalCamera(): void {
@@ -915,8 +1198,9 @@ export class TilesViewport {
 
   private onPointerUp = (e: PointerEvent): void => {
     const moveDist = Math.hypot(e.clientX - this.pointerDownPos.x, e.clientY - this.pointerDownPos.y);
-    if (moveDist > 5) return;
+    if (this.inspectingAerial || moveDist > 5) return;
     const rect = this.canvas.getBoundingClientRect();
+    if (this.sourceFraction && e.clientX-rect.left<=rect.width*this.sourceFraction) return;
     const group = this.tilesRenderer?.group;
     if (!group || !e.isPrimary || e.button !== 0) return;
     this.camera.updateMatrixWorld();
@@ -1005,6 +1289,7 @@ export class TilesViewport {
         first.parent!.add(mesh);
         mesh.updateMatrixWorld(true);
         this.meshToExtras.set(mesh, extras);
+        mesh.onAfterRender = first.onAfterRender;
         record.overview = mesh;
       }
       if (simplify) passes -= meshes.length - 1;
@@ -1028,17 +1313,48 @@ export class TilesViewport {
     if (this.depthDirty && this.sharedUniforms.uPhotoBlend.value > 0.001) {
       this.renderPass1Depth();
     }
+    const backdrop = this.scene.background;
+    if (this.inspectingAerial) this.scene.background = this.inspectionBackdrop;
+    this.delivery?.drawn.clear();
     this.renderer.render(this.scene, this.camera);
-    this.frameCounter++;
-    if (this.frameCounter % 20 === 0) {
+    this.scene.background = backdrop;
+    if (this.sourceFraction && !this.inspectingAerial) this.renderSourceStrip();
+    if (this.delivery && this.tilesRenderer) {
+      let eligibleCount = 0, attachedCount = 0;
+      for (const rec of this.tileRecords.values()) {
+        if (!rec.rootObject.visible) continue;
+        eligibleCount++;
+        if (rec.rootObject.parent === this.tilesRenderer.group) attachedCount++;
+      }
+      this.delivery.publish(this.tileRecords.size, eligibleCount, attachedCount, this.callbacks.onDelivery);
+    }
+    if (this.auditInventory && this.tilesRenderer && this.delivery) {
+      const tiles = this.tilesRenderer;
+      const loaded = [...this.tileRecords.keys()].sort();
+      const eligible = loaded.filter(uid => this.tileRecords.get(uid)!.rootObject.visible);
+      const attached = eligible.filter(uid => this.tileRecords.get(uid)!.rootObject.parent === tiles.group);
+      // Candidate IDs are independent of the camera layer and do not imply visible pixels.
+      this.canvas.dataset.selectedUid = this.selectedUid ?? "";
+      this.canvas.dataset.inventory = JSON.stringify({ loaded, eligible, attached });
+      const d = this.delivery;
+      this.canvas.dataset.coverage = JSON.stringify({
+        requested: [...d.requested].sort(), failed: [...d.failed.keys()].sort(),
+        rootFailed: d.rootFailed, drawn: [...d.drawn].sort(),
+      });
+      const settled = tiles.loadProgress === 1 && !!tiles.root;
+      this.canvas.dataset.settled = settled ? "yes" : "no";
+      this.canvas.dataset.idle = settled && loaded.length && !d.rootFailed && !d.failed.size ? "yes" : "no";
+    }
+    // The strip, if present, is accumulated in the renderer's main-frame totals.
+    // Update on changes so a brief inspection never shows the prior layer's calls.
+    const {calls,triangles}=this.renderer.info.render;
+    if (calls!==this.lastCalls || triangles!==this.lastTriangles || this.tileRecords.size!==this.lastSize) {
+      this.lastCalls=calls;
+      this.lastTriangles=triangles;
+      this.lastSize=this.tileRecords.size;
       let vis = 0;
       for (const rec of this.tileRecords.values()) if (rec.rootObject.visible) vis++;
-      this.callbacks.onStatsUpdate(
-        this.tileRecords.size,
-        vis,
-        this.renderer.info.render.calls,
-        this.renderer.info.render.triangles,
-      );
+      this.callbacks.onStatsUpdate(this.lastSize,vis,calls,triangles);
     }
   };
 
@@ -1048,8 +1364,15 @@ export class TilesViewport {
 
   public dispose(): void {
     this.disposed = true;
+    this.loadSequence++;
+    this.tilesRenderer?.dispose();
     cancelAnimationFrame(this.rafId);
+    this.endOrbit();
+    this.controls.removeEventListener("start",this.beginOrbit);
+    this.controls.removeEventListener("end",this.endOrbit);
     this.resizeObserver.disconnect();
+    if(this.clearEstimate)this.controls.removeEventListener("change",this.clearEstimate);
+    this.clearEstimate=undefined;
     this.canvas.removeEventListener("pointerdown", this.onPointerDown);
     this.canvas.removeEventListener("pointerup", this.onPointerUp);
     this.disposeSplat();

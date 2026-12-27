@@ -1,0 +1,118 @@
+{
+  "public": false,
+  "observations": [
+    {
+      "id": "5zhs-2jue",
+      "http": 200,
+      "url": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=bin%2Cdoitt_id%2Cmappluto_bbl%2Cconstruction_year%2Cheight_roof%2Cthe_geom&%24where=mappluto_bbl%3D%272029650082%27&%24limit=1000",
+      "utc": "2026-12-27T01:17:24.596173+00:00",
+      "sha256": "e5a4ca691d49290c50f53b4e654339a29f49955efd42149875da51e2101a1d30",
+      "rows": 2,
+      "public_export": false
+    },
+    {
+      "id": "ipkp-snf6",
+      "http": 200,
+      "url": "https://data.cityofnewyork.us/resource/ipkp-snf6.json?%24select=bin%2Cdoitt_id%2Cmappluto_bbl%2Cconstruction_year%2Cdemolition_year%2Cthe_geom&%24where=mappluto_bbl%3D%272029650082%27&%24limit=1000",
+      "utc": "2026-12-27T01:17:25.531483+00:00",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "rows": 0,
+      "public_export": false
+    },
+    {
+      "id": "uf93-f8nk",
+      "http": 200,
+      "url": "https://data.cityofnewyork.us/resource/uf93-f8nk.json?%24select=bin%2Caddresspointid%2Chouse_number%2Cstreet_name%2Cpost_type%2Caddress_status%2Cthe_geom&%24where=bin%3D%272117970%27&%24limit=1000",
+      "utc": "2026-12-27T01:17:26.133686+00:00",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "rows": 0,
+      "public_export": false
+    },
+    {
+      "id": "ic3t-wcy2",
+      "http": 200,
+      "url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24select=bin__%2Cjob__%2Cjob_type%2Cjob_status%2Clatest_action_date%2Cblock%2Clot%2Chouse__%2Cstreet_name&%24where=bin__%3D%272117970%27&%24limit=1000",
+      "utc": "2026-12-27T01:17:27.247703+00:00",
+      "sha256": "06647dd7d808ace31f1453836703a0ffdb7918c7ae0cd4a19c027522c01cbab4",
+      "rows": 7,
+      "public_export": false
+    },
+    {
+      "id": "w9ak-ipjd",
+      "http": 200,
+      "url": "https://data.cityofnewyork.us/resource/w9ak-ipjd.json?%24select=bin%2Cjob_filing_number%2Cjob_type%2Cfiling_status%2Cfiling_date%2Cfull_demolition_work_type_&%24where=bin%3D%272117970%27&%24limit=1000",
+      "utc": "2026-12-27T01:17:27.839505+00:00",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "rows": 0,
+      "public_export": false
+    },
+    {
+      "id": "64uk-42ks",
+      "http": 200,
+      "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=bbl%2Caddress%2Cyearbuilt%2Clanduse%2Cbldgclass%2Cnumfloors%2Cnumbldgs&%24where=bbl%3D2029650082&%24limit=1000",
+      "utc": "2026-12-27T01:17:28.512142+00:00",
+      "sha256": "3fbf739316469be64355ed54067bc838e7209b21807d940f25da15a6c8cb062f",
+      "rows": 1,
+      "public_export": false
+    },
+    {
+      "id": "ipu4-2q9a",
+      "http": 200,
+      "url": "https://data.cityofnewyork.us/resource/ipu4-2q9a.json?%24select=bin__%2Cjob__%2Cjob_type%2Cpermit_type%2Cpermit_status%2Cissuance_date%2Cblock%2Clot&%24where=bin__%3D%272117970%27&%24limit=1000",
+      "utc": "2026-12-27T01:17:29.055524+00:00",
+      "sha256": "5a6405ec4abf976dca1d4106e007f55505fc400b090fc255bdbc82e790565ddb",
+      "rows": 5,
+      "public_export": false
+    },
+    {
+      "id": "ic3t-wcy2",
+      "http": 400,
+      "url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24select=bin__%2Cjob__%2Cjob_type%2Cjob_status_descr%2Clatest_action_date%2Cjob_description%2Chouse__%2Cstreet_name%2Cfiling_date&%24where=job__%3D%27201202867%27&%24limit=1000",
+      "utc": "2026-12-27T01:20:12.459340+00:00",
+      "sha256": "47332581ffdb85ee43cc5d8a38e3ef44b609d1d188570735aee5f5401842f161",
+      "rows": 0,
+      "public_export": false
+    },
+    {
+      "id": "ipu4-2q9a",
+      "http": 200,
+      "url": "https://data.cityofnewyork.us/resource/ipu4-2q9a.json?%24select=bin__%2Cjob__%2Cjob_type%2Cpermit_type%2Cpermit_status%2Cwork_type%2Cfiling_date%2Cissuance_date%2Cexpiration_date&%24where=job__%3D%27201202867%27&%24limit=1000",
+      "utc": "2026-12-27T01:20:13.063309+00:00",
+      "sha256": "ddb209187928d1ebbade952f7caa70a29c8a87e2748a26a420dc1c7d34ea995b",
+      "rows": 1,
+      "public_export": false
+    },
+    {
+      "id": "ic3t-wcy2",
+      "http": 200,
+      "url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24select=bin__%2Cjob__%2Cjob_type%2Cjob_status%2Clatest_action_date%2Cjob_description%2Chouse__%2Cstreet_name&%24where=job__%3D%27201202867%27&%24limit=1000",
+      "utc": "2026-12-27T01:20:30.405247+00:00",
+      "sha256": "6b0b66eb1aa6e1de7ab116e97633408cfa0b500ea776285579788296cc8a27bd",
+      "rows": 1,
+      "public_export": false
+    }
+  ],
+  "dm_permit": [
+    {
+      "bin__": "2117970",
+      "job__": "201202867",
+      "job_type": "DM",
+      "permit_type": "DM",
+      "permit_status": "ISSUED",
+      "filing_date": "02/25/2020",
+      "issuance_date": "03/05/2020",
+      "expiration_date": "12/31/2020"
+    }
+  ],
+  "dm_job": [
+    {
+      "bin__": "2117970",
+      "job__": "201202867",
+      "job_type": "DM",
+      "job_status": "R",
+      "latest_action_date": "03/05/2020",
+      "house__": "840",
+      "street_name": "JENNINGS STREET"
+    }
+  ]
+}

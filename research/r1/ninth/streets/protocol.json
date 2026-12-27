@@ -1,0 +1,25 @@
+{
+  "public": false,
+  "accepted": false,
+  "baseline": "fa10d5e",
+  "scope": "Local street reference checks only. No public data release or historical calibration.",
+  "targets": "R1H observations.json WGS84 centers. Keep specified R1H and R1I eye positions fixed even when outside a mapped pedestrian area.",
+  "window": "Square +/- 140 m in an ellipsoidal WGS84 azimuthal equidistant frame at each target. Query a padded bbox and clip locally.",
+  "inputs": {
+    "curb": "5xvt-8cbk",
+    "sidewalk": "52n9-sdep",
+    "roadbed": "i36f-5ih7",
+    "elevation": "9uxf-ng6q",
+    "ramp": "ufzp-rrqu"
+  },
+  "bounds": "At most 1000 records and 3 MB per query. Reject pagination or source mismatch. Keep only city-published inventory, no contact data. Investigate bounded metadata for additional crosswalk or street coverage separately.",
+  "checks": [
+    "Confirm city source identity, schema, permitted use and raw SHA-256. Reject unsupported geometry, erased records and invalid topology. Preserve holes, source IDs and line breaks. Do not fit or snap.",
+    "Check a separate count against each spatial request. Record raw versus clipped feature counts, dimensionality, area overlap within each area and round-trip error below 1 cm. Preserve disagreements.",
+    "At each R1H target and R1I camera classify the horizontal point as mapped sidewalk, roadbed, both or neither. Report nearest mapped curb, roadbed and sidewalk distances. Mark any location within 0.50 m of an edge as ambiguous. A camera on a roadbed requires a caution, not automatic movement.",
+    "Measure unioned curb length within 0.25 m of mapped roadbed and sidewalk exterior or interior boundary, excluding a 1 m perimeter. Planimetric sources share lineage. Do not read agreement as survey accuracy.",
+    "For DOT survey points count mapped sidewalk hits and distances to independent OTI curbs. Recheck all eight R1C Astoria controls. Never turn a survey point or invalid length into a ramp polygon, crossing, curb cut or accessibility conclusion.",
+    "Use subtype 300000 spot elevations only. Report nearest horizontal offsets and local ranges within 35 m, preserving units. No vertical transformation or slope interpolation without a common datum.",
+    "Revisit historic plan chronology and reference imagery where permitted. Test R1H 2024 plan views visually around targets. Report discrepancies and unobservable edges without applying any registration adjustment."
+  ]
+}

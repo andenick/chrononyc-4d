@@ -1,0 +1,1018 @@
+{
+ "design_sha256": "c13fb64bba153c94ab67125c0c039d386d40bc9edbcd41fc958bfee56654e75a",
+ "sources": [
+  {
+   "id": "allen",
+   "url": "https://archive.org/advancedsearch.php?q=collection%3Aallen_county+AND+title%3A%28%22New+York%22+AND+%22common+council%22%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:03:04.722443+00:00",
+   "status": 200,
+   "bytes": 2529,
+   "sha256": "84157d1d4a09b6975703e063415d9c5316b2379e65ea57a7300f033d1c9612c0"
+  },
+  {
+   "id": "archives",
+   "url": "https://www.nycgovparks.org/about/history/archives",
+   "utc": "2026-12-27T14:01:56.194057+00:00",
+   "status": 403,
+   "bytes": 919,
+   "sha256": "f94536b0114e4237993fc79c21b8c26a269e7fdf4544d85f786a0cad51aa0b8d"
+  },
+  {
+   "id": "bmt",
+   "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22Brooklyn-Manhattan%22+OR+%22brooklyn+manhattan%22+OR+%22Transit+commission%22+OR+%22Interborough+Rapid%22%29+AND+year%3A%5B1924+TO+1939%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:02:40.072583+00:00",
+   "status": 200,
+   "bytes": 1189,
+   "sha256": "4bf19f0b5243d0632152042cb2ab47ab81ac6a0a0f646af5fad4fd61817df226"
+  },
+  {
+   "id": "brid",
+   "url": "https://archive.org/metadata/mapofcityofnewyo00brid",
+   "utc": "2026-12-27T14:02:39.395488+00:00",
+   "status": 200,
+   "bytes": 20902,
+   "sha256": "8b8efb04c4f9b695bf6d2c96ba72d1f9a8e2f6211b989970c0b7d1c6247a403f"
+  },
+  {
+   "id": "brid.n",
+   "url": "https://archive.org/download/mapofcityofnewyo00brid/mapofcityofnewyo00brid_page_numbers.json",
+   "utc": "2026-12-27T14:03:43.863833+00:00",
+   "status": 200,
+   "bytes": 10966,
+   "sha256": "4ba8dd17e9591a7fabda50a6801a1470930831878b4fb331a2cfc29e360657d5"
+  },
+  {
+   "id": "brid.txt",
+   "url": "https://archive.org/download/mapofcityofnewyo00brid/mapofcityofnewyo00brid_djvu.txt",
+   "utc": "2026-12-27T14:03:42.327026+00:00",
+   "status": 200,
+   "bytes": 61709,
+   "sha256": "6320ba7c4daa6e38c3ae9e27b05b3a6dd8aef6f5dc1b35689eb082ee73a3e0a9"
+  },
+  {
+   "id": "brid.xml",
+   "url": "https://archive.org/download/mapofcityofnewyo00brid/mapofcityofnewyo00brid_djvu.xml",
+   "utc": "2026-12-27T14:04:39.333410+00:00",
+   "status": 200,
+   "bytes": 733765,
+   "sha256": "d238054af878ac74156fd35937b8578e0b762d34e89e8ce405d75312376a73a1"
+  },
+  {
+   "id": "c1",
+   "url": "https://archive.org/metadata/minutesofcommonc01newy",
+   "utc": "2026-12-27T14:02:28.328794+00:00",
+   "status": 200,
+   "bytes": 264,
+   "sha256": "8f43126aca0f2f79ef3fb85294c1538c49d0741bf6f1cb9dfc0b6377c8abc536"
+  },
+  {
+   "id": "c2",
+   "url": "https://archive.org/metadata/minutesofcommonc02newy",
+   "utc": "2026-12-27T14:02:30.508183+00:00",
+   "status": 200,
+   "bytes": 139591,
+   "sha256": "6d35e4a8cdc4c2472ec6ef498435d314050fcfca09d9536d79640b55a9c07afd"
+  },
+  {
+   "id": "c3",
+   "url": "https://archive.org/metadata/minutesofcommonc03newy",
+   "utc": "2026-12-27T14:02:34.816719+00:00",
+   "status": 200,
+   "bytes": 140123,
+   "sha256": "4954a9c89cc8792b2cbc9ce409b957ae37dbc3aa9084fc6524a19669a70e84c4"
+  },
+  {
+   "id": "c4",
+   "url": "https://archive.org/metadata/minutesofcommonc04newy",
+   "utc": "2026-12-27T14:02:30.971403+00:00",
+   "status": 200,
+   "bytes": 141327,
+   "sha256": "914c7f72dbed60f7157c05e91770f9427db666aeebbf79d4bfd46d51c8a74857"
+  },
+  {
+   "id": "c5",
+   "url": "https://archive.org/metadata/minutesofcommonc05newy",
+   "utc": "2026-12-27T14:02:32.179152+00:00",
+   "status": 200,
+   "bytes": 148330,
+   "sha256": "1d41d09c327a37c0f0fb96b04ea67822839e9991ead7ad0e4aee42d621d32d13"
+  },
+  {
+   "id": "c6",
+   "url": "https://archive.org/metadata/minutesofcommonc06newy",
+   "utc": "2026-12-27T14:02:32.922493+00:00",
+   "status": 200,
+   "bytes": 149106,
+   "sha256": "b6c49c4d573c63d717e5b2718f35482357482b2d57301d62e5377c421c54ef61"
+  },
+  {
+   "id": "common",
+   "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22city+of+new+york%22+AND+common+council%29+AND+identifier%3A%2Agoog&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:03:10.491384+00:00",
+   "status": 200,
+   "bytes": 17118,
+   "sha256": "f14e0af8a6a5e25376e0118212c032fdd8854f2748c94b555aa38f60eca5651b"
+  },
+  {
+   "id": "early",
+   "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22city+of+new+york%22+AND+%22common+council%22%29+AND+year%3A%5B1890+TO+1934%5D+AND+mediatype%3Atexts+AND+NOT+collection%3Aamericana&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:03:07.924563+00:00",
+   "status": 200,
+   "bytes": 726,
+   "sha256": "97d070bca3740ccffd7ec37c6a56e51fa484e327d8f5bcb1eb8477fcbfc04559"
+  },
+  {
+   "id": "fin",
+   "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22annual+report%22+AND+%28%22new+york%22+OR+%22manhattan%22%29%29+AND+year%3A%5B1931+TO+1936%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:02:39.801803+00:00",
+   "status": 200,
+   "bytes": 2435,
+   "sha256": "3ae359bb87fb0a751ec9678123e6603c0cd93739f95a1c57e7764568b2af3453"
+  },
+  {
+   "id": "harl",
+   "url": "https://archive.org/metadata/plansformajortra00harl",
+   "utc": "2026-12-27T14:02:35.736038+00:00",
+   "status": 200,
+   "bytes": 32023,
+   "sha256": "c5acd4db8a982cc825876933969ef18dbe0c020a9fe28229fda603f9a8ed44a9"
+  },
+  {
+   "id": "harl.n",
+   "url": "https://archive.org/download/plansformajortra00harl/plansformajortra00harl_page_numbers.json",
+   "utc": "2026-12-27T14:03:43.600883+00:00",
+   "status": 200,
+   "bytes": 22377,
+   "sha256": "5cf08a5d482c207e319813b84d6b927ea8bf417db4d962d970125bd01d0e8472"
+  },
+  {
+   "id": "harl.txt",
+   "url": "https://archive.org/download/plansformajortra00harl/plansformajortra00harl_djvu.txt",
+   "utc": "2026-12-27T14:03:42.835895+00:00",
+   "status": 200,
+   "bytes": 317079,
+   "sha256": "95051ddb3bc6692aba8fc09c7358769abbf7af9c37cd0c0b65d986d01d9293a4"
+  },
+  {
+   "id": "harl.xml",
+   "url": "https://archive.org/download/plansformajortra00harl/plansformajortra00harl_djvu.xml",
+   "utc": "2026-12-27T14:04:42.433881+00:00",
+   "status": 200,
+   "bytes": 3596853,
+   "sha256": "54c5a04deed7dd030848a33c5971c07151f6e1b59096b1c2e0ffdbaf3b2b2598"
+  },
+  {
+   "id": "jenk",
+   "url": "https://archive.org/metadata/afk3946.0001.001.umich.edu",
+   "utc": "2026-12-27T14:04:57.422671+00:00",
+   "status": 200,
+   "bytes": 103422,
+   "sha256": "bf014f3b854cf8979f1779b7081dda825352aa3d0e9b1089ccd19f1595cb42f5"
+  },
+  {
+   "id": "jenk.n",
+   "url": "https://archive.org/download/afk3946.0001.001.umich.edu/afk3946.0001.001.umich.edu_page_numbers.json",
+   "utc": "2026-12-27T14:05:00.998380+00:00",
+   "status": 200,
+   "bytes": 95696,
+   "sha256": "0589e042b6bbcf648f5fdba969ae8e4f4b7a11c620c59e6dcd0e5618954bd09f"
+  },
+  {
+   "id": "jenk.txt",
+   "url": "https://archive.org/download/afk3946.0001.001.umich.edu/afk3946.0001.001.umich.edu_djvu.txt",
+   "utc": "2026-12-27T14:04:59.746797+00:00",
+   "status": 200,
+   "bytes": 912526,
+   "sha256": "dd77bf66bc01a492084ee9dfdb53fcab173dfa70623c51e9f6f17d2a7d128f91"
+  },
+  {
+   "id": "jenk2",
+   "url": "https://archive.org/metadata/greateststreeti00jenk",
+   "utc": "2026-12-27T14:04:55.952102+00:00",
+   "status": 200,
+   "bytes": 106412,
+   "sha256": "6d46bedb8ab1862892ca77b1556eedac94752894a990b143526ee33e9008d750"
+  },
+  {
+   "id": "jenk2.n",
+   "url": "https://archive.org/download/greateststreeti00jenk/greateststreeti00jenk_page_numbers.json",
+   "utc": "2026-12-27T14:04:58.126789+00:00",
+   "status": 200,
+   "bytes": 97019,
+   "sha256": "61347c078203ac06b39e6b572a260d1b0717def57905e79536a7fcf506b90491"
+  },
+  {
+   "id": "jenk2.txt",
+   "url": "https://archive.org/download/greateststreeti00jenk/greateststreeti00jenk_djvu.txt",
+   "utc": "2026-12-27T14:04:57.443427+00:00",
+   "status": 200,
+   "bytes": 914209,
+   "sha256": "efe2de929c3f7265f1e7bf5418322055fb6f17ed170a9b7644aa271cb4566030"
+  },
+  {
+   "id": "king",
+   "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22Kingsbridge%22+OR+%22Bloomingdale+road%22+OR+%22map+of+the+city+of+new+york%22+OR+%22Union+Square+Park%22%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:02:40.428498+00:00",
+   "status": 200,
+   "bytes": 21965,
+   "sha256": "e544c910ffe5919553e66993891bf20cdd3767d4f53df77bef0a3e1b95da7c05"
+  },
+  {
+   "id": "m1",
+   "url": "https://archive.org/metadata/dr_bmt-rapid-transit-lines--travel-guide-to-worlds-fair-and-other-points-of-9992001",
+   "utc": "2026-12-27T14:02:36.427879+00:00",
+   "status": 200,
+   "bytes": 4603,
+   "sha256": "a061b75d8144e3c8fcc22917f6891f2f93d467fa81396d845075038ce220d0c7"
+  },
+  {
+   "id": "m2",
+   "url": "https://archive.org/metadata/dr_bf-stevens-facsimile-of-the-unpublished-british-head-quarters-coloured-m-6403003",
+   "utc": "2026-12-27T14:02:37.046160+00:00",
+   "status": 200,
+   "bytes": 7077,
+   "sha256": "287ec56f7f74d96702f54528cab89bae3c88e9e94b181b9e859827efb0d63417"
+  },
+  {
+   "id": "madison",
+   "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22Madison+square%22+AND+%28%22history%22+OR+%22New+York%22+OR+%22Park%22%29%29+AND+year%3A%5B1850+TO+1934%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:04:43.193017+00:00",
+   "status": 200,
+   "bytes": 11296,
+   "sha256": "5c3ad68b45c905204930d54cbba89a7cb8119e4b56c2036c80e55d6177d7d35f"
+  },
+  {
+   "id": "metro",
+   "url": "https://archive.org/metadata/newnewyorkbrookl00walk",
+   "utc": "2026-12-27T14:03:09.166077+00:00",
+   "status": 200,
+   "bytes": 19210,
+   "sha256": "229fb5a8689c6c786939cf15654789396a064d2a74aecefe111a488b953fe88b"
+  },
+  {
+   "id": "metro.n",
+   "url": "https://archive.org/download/newnewyorkbrookl00walk/newnewyorkbrookl00walk_page_numbers.json",
+   "utc": "2026-12-27T14:03:23.074919+00:00",
+   "status": 200,
+   "bytes": 8960,
+   "sha256": "31589942a71788952dd3b52f556373679d326e0859e5acd495721f9f0287e084"
+  },
+  {
+   "id": "metro.txt",
+   "url": "https://archive.org/download/newnewyorkbrookl00walk/newnewyorkbrookl00walk_djvu.txt",
+   "utc": "2026-12-27T14:03:18.720293+00:00",
+   "status": 200,
+   "bytes": 88336,
+   "sha256": "c47e4d1e853a8531ee87dd6d3a0b00fdb03911034ded1ab0ca669f6cf4c5abfb"
+  },
+  {
+   "id": "metro.xml",
+   "url": "https://archive.org/download/newnewyorkbrookl00walk/newnewyorkbrookl00walk_djvu.xml",
+   "utc": "2026-12-27T14:04:38.733821+00:00",
+   "status": 200,
+   "bytes": 1116649,
+   "sha256": "f9d7a3fe17e8a5fafccc35bed128f9314d37af6f84aa08d35999e486c69e2bb8"
+  },
+  {
+   "id": "next1",
+   "url": "https://archive.org/metadata/minutesofcommonc21newy",
+   "utc": "2026-12-27T14:03:40.515137+00:00",
+   "status": 200,
+   "bytes": 139530,
+   "sha256": "915b8df350f55780980dbdeb4d2fee1908f7948ccba4de464fb44ed6fa51fb97"
+  },
+  {
+   "id": "next1.n",
+   "url": "https://archive.org/download/minutesofcommonc21newy/minutesofcommonc21newy_page_numbers.json",
+   "utc": "2026-12-27T14:03:45.636809+00:00",
+   "status": 200,
+   "bytes": 130107,
+   "sha256": "14243d262fc50177c2892925324153ec86340940597a6235b358e2cc3799789d"
+  },
+  {
+   "id": "next1.txt",
+   "url": "https://archive.org/download/minutesofcommonc21newy/minutesofcommonc21newy_djvu.txt",
+   "utc": "2026-12-27T14:03:43.248086+00:00",
+   "status": 200,
+   "bytes": 939290,
+   "sha256": "b3ccfd6d38ee5c8f39d9fd2acfc91b1269ac2b6bb58886fc655ecb3b95201303"
+  },
+  {
+   "id": "next1.xml",
+   "url": "https://archive.org/download/minutesofcommonc21newy/minutesofcommonc21newy_djvu.xml",
+   "utc": "2026-12-27T14:04:41.895488+00:00",
+   "status": 200,
+   "bytes": 11431810,
+   "sha256": "e3265fd54c810ff572ab50cb26345978664030c25a39553358455e338b57700b"
+  },
+  {
+   "id": "next2",
+   "url": "https://archive.org/metadata/minutesofcommonc22newy",
+   "utc": "2026-12-27T14:03:44.893444+00:00",
+   "status": 200,
+   "bytes": 138925,
+   "sha256": "ad8c1f519878c2da06f3123163a754c37ac3ce27026da9437b8595dc70248cdd"
+  },
+  {
+   "id": "next2.n",
+   "url": "https://archive.org/download/minutesofcommonc22newy/minutesofcommonc22newy_page_numbers.json",
+   "utc": "2026-12-27T14:03:50.508409+00:00",
+   "status": 200,
+   "bytes": 129618,
+   "sha256": "7400481999030ad8c946725b40aee2355c9883252ef6e6c28b9e88e457dd0c6e"
+  },
+  {
+   "id": "next2.txt",
+   "url": "https://archive.org/download/minutesofcommonc22newy/minutesofcommonc22newy_djvu.txt",
+   "utc": "2026-12-27T14:03:48.248467+00:00",
+   "status": 200,
+   "bytes": 946326,
+   "sha256": "04457093297ce0da6762f6e714c7af77e4b90e2197683c823e23f7b0ca5cbe2c"
+  },
+  {
+   "id": "o0",
+   "url": "https://archive.org/metadata/minutescommonco00socigoog",
+   "utc": "2026-12-27T14:03:04.095842+00:00",
+   "status": 200,
+   "bytes": 96709,
+   "sha256": "ba32a3a00130f78da07439bfc81b42543d66829c072fe9aa64f6e2513c2a79ef"
+  },
+  {
+   "id": "o2",
+   "url": "https://archive.org/metadata/minutescommonco02socigoog",
+   "utc": "2026-12-27T14:03:04.156100+00:00",
+   "status": 200,
+   "bytes": 5550,
+   "sha256": "b8eb26cb65af3b9ca6d42d9c27b0cad1e035eadfc77bf2603a18080f0973a83a"
+  },
+  {
+   "id": "o5",
+   "url": "https://archive.org/metadata/minutescommonco05socigoog",
+   "utc": "2026-12-27T14:02:58.630203+00:00",
+   "status": 200,
+   "bytes": 5695,
+   "sha256": "29f440082b11210893f2b6ead941f7381023e935c92947e91db8ef458e13d976"
+  },
+  {
+   "id": "o7",
+   "url": "https://archive.org/metadata/minutescommonco07socigoog",
+   "utc": "2026-12-27T14:02:59.495395+00:00",
+   "status": 200,
+   "bytes": 5690,
+   "sha256": "9994e11c60fffd3d4c3d7146c251a70db3c382f95028d74a20c6501ec46734b9"
+  },
+  {
+   "id": "o8",
+   "url": "https://archive.org/metadata/minutescommonco08socigoog",
+   "utc": "2026-12-27T14:02:59.687943+00:00",
+   "status": 200,
+   "bytes": 6517,
+   "sha256": "9ff754a11deeacbfa1c8d12b9e87556014e5a444fad301ae99e935e79020e001"
+  },
+  {
+   "id": "old",
+   "url": "https://archive.org/advancedsearch.php?q=title%3A%28Ratzer+OR+%28map+AND+%28Manhattan+OR+%22New+York%22%29%29%29+AND+year%3A%5B1760+TO+1811%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:01:57.476274+00:00",
+   "status": 200,
+   "bytes": 19374,
+   "sha256": "884b72c26fa70ae8da0e9fc1605b9975a5e906a97e2fee6b1fb79ea75703a53f"
+  },
+  {
+   "id": "old4",
+   "url": "https://archive.org/metadata/minutesofcommonc04innewy",
+   "utc": "2026-12-27T14:03:10.361218+00:00",
+   "status": 200,
+   "bytes": 2,
+   "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+  },
+  {
+   "id": "old5",
+   "url": "https://archive.org/metadata/minutesofcommonc05innewy",
+   "utc": "2026-12-27T14:03:07.948728+00:00",
+   "status": 200,
+   "bytes": 2,
+   "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+  },
+  {
+   "id": "old6",
+   "url": "https://archive.org/metadata/minutesofcommonc06innewy",
+   "utc": "2026-12-27T14:02:38.672111+00:00",
+   "status": 200,
+   "bytes": 167032,
+   "sha256": "3a4784813cbaa7c8ec3e708bcdfcf973177c64c7cee0e108f61ec680ea0aaa3f"
+  },
+  {
+   "id": "old6.n",
+   "url": "https://archive.org/download/minutesofcommonc06innewy/minutesofcommonc06innewy_page_numbers.json",
+   "utc": "2026-12-27T14:03:24.204853+00:00",
+   "status": 200,
+   "bytes": 157019,
+   "sha256": "1ac97aeb4149b0595a411f27fb54bb88d45633cf67637c06271640f4ae50b5e3"
+  },
+  {
+   "id": "old6.txt",
+   "url": "https://archive.org/download/minutesofcommonc06innewy/minutesofcommonc06innewy_djvu.txt",
+   "utc": "2026-12-27T14:03:20.940570+00:00",
+   "status": 200,
+   "bytes": 1080602,
+   "sha256": "b80ed966e62b7c1fdea72674e1eb674671f0d726bb96f562631a6de9effa309f"
+  },
+  {
+   "id": "old7",
+   "url": "https://archive.org/metadata/minutesofcommonc07innewy",
+   "utc": "2026-12-27T14:03:07.796193+00:00",
+   "status": 200,
+   "bytes": 2,
+   "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+  },
+  {
+   "id": "other",
+   "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22city+record%22+OR+%22park+department%22+OR+%22annual+report+of+the+department+of+parks%22+OR+%22park+improvements%22%29+AND+year%3A%5B1931+TO+1938%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:02:40.089820+00:00",
+   "status": 200,
+   "bytes": 15124,
+   "sha256": "bffc8bac75ef2b0a8364a45a4054f953fa60bba446d5a8af37c09cdcfd739b33"
+  },
+  {
+   "id": "park",
+   "url": "https://archive.org/advancedsearch.php?q=%28title%3A%28parks+AND+%28%22New+York%22+OR+Manhattan%29%29+OR+creator%3A%28%22Department+of+parks%22+AND+%22New+York%22%29%29+AND+year%3A%5B1931+TO+1938%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:01:56.791471+00:00",
+   "status": 200,
+   "bytes": 1435,
+   "sha256": "782f965e10c00953835d4334ecb854f67a25b56763d1116da0937f53f0ab2724"
+  },
+  {
+   "id": "park2",
+   "url": "https://archive.org/advancedsearch.php?q=title%3A%28%28%22new+york%22+OR+manhattan%29+AND+%28parks+OR+%22city+record%22%29%29+AND+year%3A%5B1930+TO+1941%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:01:57.500822+00:00",
+   "status": 200,
+   "bytes": 3109,
+   "sha256": "12272f8eb834d6e122f6464870ac567d9bf38dca09bbbdd5ff0a093ea303b40f"
+  },
+  {
+   "id": "parks",
+   "url": "https://www.nycgovparks.org/about/history",
+   "utc": "2026-12-27T14:01:55.934511+00:00",
+   "status": 403,
+   "bytes": 919,
+   "sha256": "88fe3e3a12e7d9248bfe5dca3b59295b85196496744b9776648391b9949cb7cc"
+  },
+  {
+   "id": "post",
+   "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22minutes+of+the+common+council%22+AND+%22new+york%22%29+AND+year%3A%5B1900+TO+1930%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:01:58.165634+00:00",
+   "status": 200,
+   "bytes": 20310,
+   "sha256": "b8afe50a9d22a90c1d52eb650b229bc5afb2966378c4e5b49653a719301f6e72"
+  },
+  {
+   "id": "pow",
+   "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22powers%22+AND+%22New+York%22+AND+park%29+OR+title%3A%28%22Union+Square%22+AND+%28%22new+york%22+OR+Manhattan%29%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:01:58.169914+00:00",
+   "status": 200,
+   "bytes": 27971,
+   "sha256": "98c255e2026e20d63e928836b8805eae651f3fa8e108e3e6e9aa381e960badc5"
+  },
+  {
+   "id": "press",
+   "url": "https://www.nycgovparks.org/news/release/archives",
+   "utc": "2026-12-27T14:01:55.935364+00:00",
+   "status": 403,
+   "bytes": 919,
+   "sha256": "714b7bebf7050fcaea5ffd4e87f9759e298278fc06d56ed077cc176f0294fca7"
+  },
+  {
+   "id": "press2",
+   "url": "https://www.nycgovparks.org/news/release",
+   "utc": "2026-12-27T14:01:55.939922+00:00",
+   "status": 403,
+   "bytes": 919,
+   "sha256": "5529d54a66dee2276a11893afc6b1789befe89c6f64ee6db867f3358e349105e"
+  },
+  {
+   "id": "press3",
+   "url": "https://www.nycgovparks.org/news/release/archives/1935",
+   "utc": "2026-12-27T14:01:56.186063+00:00",
+   "status": 403,
+   "bytes": 919,
+   "sha256": "8bfb183123e6f4a714d95a9aa86e2166da3a470e1cd2515fb86a0f9e41027c5c"
+  },
+  {
+   "id": "road",
+   "url": "https://archive.org/advancedsearch.php?q=title%3A%28broadway+OR+%22Madison+Square%22%29+AND+%28creator%3A%28Jenkins%29+OR+description%3A%28%22New+York+City%22%29%29+AND+year%3A%5B1850+TO+1925%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:04:43.203001+00:00",
+   "status": 200,
+   "bytes": 15259,
+   "sha256": "038efcf79533386a45beba27b26a7d18f08bfecd90cb4df7b709d6ad3bd4eec1"
+  },
+  {
+   "id": "search2",
+   "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22New+York%22+AND+%22Common+Council%22%29+AND+contributor%3A%28Allen%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:03:05.105800+00:00",
+   "status": 200,
+   "bytes": 2519,
+   "sha256": "6312992b37ca4dcd6175179b581fcbac4fcb5644519b349049963737c83334a4"
+  },
+  {
+   "id": "street",
+   "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22greenwich+village%22+OR+%22old+new+york%22+OR+%22Manhattan%22+OR+%22Bowery%22%29+AND+year%3A%5B1880+TO+1915%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:03:05.120974+00:00",
+   "status": 200,
+   "bytes": 20433,
+   "sha256": "73884fb7d6b8f2464390411c2d37a30d4831699deb0714515cc591051f86c0cb"
+  },
+  {
+   "id": "t0",
+   "url": "https://archive.org/metadata/minutescommonco00coungoog",
+   "utc": "2026-12-27T14:02:52.082824+00:00",
+   "status": 200,
+   "bytes": 143230,
+   "sha256": "11955822fc1fd2933259f65d2b04f76462f5cee59f64b80c24b16ff6a4ef4b60"
+  },
+  {
+   "id": "t0.n",
+   "url": "https://archive.org/download/minutescommonco00coungoog/minutescommonco00coungoog_page_numbers.json",
+   "utc": "2026-12-27T14:03:22.930776+00:00",
+   "status": 200,
+   "bytes": 134443,
+   "sha256": "8557c02cdf98d8fe86f22c7c08e4538942f2fd2638f9fe48f21aff25a65b64d0"
+  },
+  {
+   "id": "t0.txt",
+   "url": "https://archive.org/download/minutescommonco00coungoog/minutescommonco00coungoog_djvu.txt",
+   "utc": "2026-12-27T14:03:20.753365+00:00",
+   "status": 200,
+   "bytes": 1954032,
+   "sha256": "3fafcd23acd6c602fbf2842d244605897752529fac0f676e5f79379c167efe67"
+  },
+  {
+   "id": "t1",
+   "url": "https://archive.org/metadata/minutescommonco01coungoog",
+   "utc": "2026-12-27T14:02:51.971060+00:00",
+   "status": 200,
+   "bytes": 153348,
+   "sha256": "03d4830d5e99d2670b6867507db5eb84fdc54721ba7031018c339b55ce243320"
+  },
+  {
+   "id": "t2",
+   "url": "https://archive.org/metadata/minutescommonco02coungoog",
+   "utc": "2026-12-27T14:02:57.583153+00:00",
+   "status": 200,
+   "bytes": 150839,
+   "sha256": "54eab0982385d81bf13094a5cf33abf495ba3a50b0a39ab0f6c228cf299e7e7f"
+  },
+  {
+   "id": "t3",
+   "url": "https://archive.org/metadata/minutescommonco03coungoog",
+   "utc": "2026-12-27T14:02:54.035570+00:00",
+   "status": 200,
+   "bytes": 141835,
+   "sha256": "96f2ccc39b09bd256fef0fd75bac2b3b78dbc3c71b6de90bd69d0686679a6a36"
+  },
+  {
+   "id": "t4",
+   "url": "https://archive.org/metadata/minutescommonco04coungoog",
+   "utc": "2026-12-27T14:02:53.091127+00:00",
+   "status": 200,
+   "bytes": 140299,
+   "sha256": "d473b487ba3b136b3dbe6f70acf151673b126c94873085fcc0dd3868a1d4b457"
+  },
+  {
+   "id": "t5",
+   "url": "https://archive.org/metadata/minutescommonco05coungoog",
+   "utc": "2026-12-27T14:02:54.253124+00:00",
+   "status": 200,
+   "bytes": 148456,
+   "sha256": "f37c4995800157fc8077919554b55111fad4e17ceb769e425e62c1705b2c788d"
+  },
+  {
+   "id": "t6",
+   "url": "https://archive.org/metadata/minutescommonco06coungoog",
+   "utc": "2026-12-27T14:02:56.001960+00:00",
+   "status": 200,
+   "bytes": 144586,
+   "sha256": "53c2fbf44dff787a4d219a63f7d2a464154319f3863ff549c77e4d4f449370d8"
+  },
+  {
+   "id": "t7",
+   "url": "https://archive.org/metadata/minutescommonco07coungoog",
+   "utc": "2026-12-27T14:02:55.384463+00:00",
+   "status": 200,
+   "bytes": 146033,
+   "sha256": "3e8f223ee9cde24cfc3652326b50885cabf11faaa4cb8a3e12aa87f82b0fee53"
+  },
+  {
+   "id": "transit",
+   "url": "https://archive.org/advancedsearch.php?q=%28creator%3A%28%22Board+of+transportation%22+AND+%22New+york%22%29+OR+title%3A%28transit+AND+%22new+york%22%29%29+AND+year%3A%5B1925+TO+1941%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:01:57.571247+00:00",
+   "status": 200,
+   "bytes": 6610,
+   "sha256": "a94de8a328227988acbf5686a0466a59d9474b066a667576163237720020dd17"
+  },
+  {
+   "id": "brid.s39.jpg",
+   "url": "https://archive.org/download/mapofcityofnewyo00brid/page/n39_w1200.jpg",
+   "utc": "2026-12-27T14:05:19.626818+00:00",
+   "status": 200,
+   "bytes": 807110,
+   "sha256": "dbe5c833e7548d43bc238d0a753d0d7992049bfdf4c9809258fc2593d25eabfc",
+   "size": [
+    2073,
+    3625
+   ],
+   "private_preview_sha256": "6a8b5a251d3b80bf54fdffd7f6416e9919f17f39855e025cf8ed866ee3fddc49"
+  },
+  {
+   "id": "harl.s57.jpg",
+   "url": "https://archive.org/download/plansformajortra00harl/page/n57_w1200.jpg",
+   "utc": "2026-12-27T14:05:18.229008+00:00",
+   "status": 200,
+   "bytes": 354302,
+   "sha256": "c26b31d1dc50c7459b7329a6fb215b6f0055a8333a4957a856ab2b588ffadeee",
+   "size": [
+    1309,
+    1881
+   ],
+   "private_preview_sha256": "a965651e900501fe2456763ebd4b9701d6071544ade1a0f70f053f8f12c3001c"
+  },
+  {
+   "id": "harl.s59.jpg",
+   "url": "https://archive.org/download/plansformajortra00harl/page/n59_w1200.jpg",
+   "utc": "2026-12-27T14:05:19.647100+00:00",
+   "status": 200,
+   "bytes": 263461,
+   "sha256": "7d2382420c3df5e946b136d50892370aa9f8d2317f962fccd1816411b7dfc7d2",
+   "size": [
+    1309,
+    1881
+   ],
+   "private_preview_sha256": "cc62513ff32bf2fa9496c22104c3277767694586ea3fa9323e3e6617e74960e4"
+  },
+  {
+   "id": "harl.s82.jpg",
+   "url": "https://archive.org/download/plansformajortra00harl/page/n82_w1200.jpg",
+   "utc": "2026-12-27T14:05:19.832250+00:00",
+   "status": 200,
+   "bytes": 401873,
+   "sha256": "c75ce590f753ecc734fa41dd9945c6633ba855d6c0a0b726a21d0b125857188d",
+   "size": [
+    1309,
+    1881
+   ],
+   "private_preview_sha256": "30b435bf06f3ce2895eba5cdf6e240a8dd20cc1eaf86d91212329cba60da143f"
+  },
+  {
+   "id": "jenk.s259.jpg",
+   "url": "https://archive.org/download/afk3946.0001.001.umich.edu/page/n259_w1200.jpg",
+   "utc": "2026-12-27T14:05:35.000092+00:00",
+   "status": 200,
+   "bytes": 1165872,
+   "sha256": "13adad8a32f5c7a76a29900db5ae1f80f735ebdb762bdce670705fbbe0c46d52",
+   "size": [
+    3049,
+    4949
+   ],
+   "private_preview_sha256": "c77f1fa3ac0fb930951955debdd9db47f2f60294abdf280b3ca0ed3bbab6be31"
+  },
+  {
+   "id": "jenk.s260.jpg",
+   "url": "https://archive.org/download/afk3946.0001.001.umich.edu/page/n260_w1200.jpg",
+   "utc": "2026-12-27T14:05:39.191302+00:00",
+   "status": 200,
+   "bytes": 1379896,
+   "sha256": "113e5695d7d7e7b539d737162a94e65441d745c5d2c6524d91a809e948018d3e",
+   "size": [
+    3049,
+    4949
+   ],
+   "private_preview_sha256": "78c89a05d1c2386c9febcd6cc2ac551f409b06c8a84f983cdd0215d48d27a335"
+  },
+  {
+   "id": "jenk.s261.jpg",
+   "url": "https://archive.org/download/afk3946.0001.001.umich.edu/page/n261_w1200.jpg",
+   "utc": "2026-12-27T14:05:52.990714+00:00",
+   "status": 200,
+   "bytes": 1677108,
+   "sha256": "d1fdd988cafd861d43ec08a7b2a5a3cf07b66e020c6a5145163983f12bbed1b2",
+   "size": [
+    3049,
+    4949
+   ],
+   "private_preview_sha256": "b768b4e0f0351e659c53728112166d0d4a89dc9a8887b69484ca9315ae00e657"
+  },
+  {
+   "id": "jenk.s276.jpg",
+   "url": "https://archive.org/download/afk3946.0001.001.umich.edu/page/n276_w1200.jpg",
+   "utc": "2026-12-27T14:05:42.828648+00:00",
+   "status": 200,
+   "bytes": 1422760,
+   "sha256": "b3fde1d6238ecd928e19e7f5ff509e4efb5f5cbf2ff5170b0c9769043dc803f4",
+   "size": [
+    3049,
+    4949
+   ],
+   "private_preview_sha256": "1f54cb1de633d1a786abc0b7d532edb4d53af5d3b201e77fe0a3af2da1b894d9"
+  },
+  {
+   "id": "jenk.s277.jpg",
+   "url": "https://archive.org/download/afk3946.0001.001.umich.edu/page/n277_w1200.jpg",
+   "utc": "2026-12-27T14:05:48.028045+00:00",
+   "status": 200,
+   "bytes": 1616133,
+   "sha256": "8bcf978605adc63bedf647412297b0b03fc9f7756ab140442d5d211b6c3f43ae",
+   "size": [
+    3049,
+    4949
+   ],
+   "private_preview_sha256": "f3be03ca25c98ea09ebd5be1f30dad0d54f91e42d250fc86084d49bbe88ae302"
+  },
+  {
+   "id": "jenk2.s262.jpg",
+   "url": "https://archive.org/download/greateststreeti00jenk/page/n262_w1200.jpg",
+   "utc": "2026-12-27T14:06:13.209438+00:00",
+   "status": 200,
+   "bytes": 539647,
+   "sha256": "ab329d25fcd238ba91ab9e982e8ab2ee28562d98bf8e1c595275c48124c7c541",
+   "size": [
+    1943,
+    3262
+   ],
+   "private_preview_sha256": "20d050dda5324a730d341a2f80482dfa7f596661f83c801517131476bebf1f09",
+   "private_original": "jenk2.s262.original.jpg"
+  },
+  {
+   "id": "jenk2.s263.jpg",
+   "url": "https://archive.org/download/greateststreeti00jenk/page/n263_w1200.jpg",
+   "utc": "2026-12-27T14:06:05.135578+00:00",
+   "status": 200,
+   "bytes": 510447,
+   "sha256": "5b28cb5e5146536ea8f178ad2e1de5eb475fb610a12219d97c4a7f553237c68c",
+   "size": [
+    1943,
+    3262
+   ],
+   "private_preview_sha256": "69795b16ff27eb78ea5bbebbe2cdf0d5ae3bfee737e5f517b8aba7b06a842afa"
+  },
+  {
+   "id": "jenk2.s264.jpg",
+   "url": "https://archive.org/download/greateststreeti00jenk/page/n264_w1200.jpg",
+   "utc": "2026-12-27T14:06:08.165424+00:00",
+   "status": 200,
+   "bytes": 524461,
+   "sha256": "fecface00b4314b00892a6db380e5046baef218b7d09cb591f9f393b3852e7c5",
+   "size": [
+    1943,
+    3262
+   ],
+   "private_preview_sha256": "1cdc719dcab3d63f05c3d8afd24695785ab5f33945ee65bb16b57a296c1ce42c"
+  },
+  {
+   "id": "jenk2.s265.jpg",
+   "url": "https://archive.org/download/greateststreeti00jenk/page/n265_w1200.jpg",
+   "utc": "2026-12-27T14:06:06.925523+00:00",
+   "status": 200,
+   "bytes": 691800,
+   "sha256": "ed29380c69391b117c1bbb7c2306826c8bc54e9dce68fc983be23c07f14db2c7",
+   "size": [
+    1943,
+    3262
+   ],
+   "private_preview_sha256": "379b4302af1be598106da7837aa8f2c9dbbe03c77dc91298a36b4f76416ddd88",
+   "private_original": "jenk2.s265.original.jpg"
+  },
+  {
+   "id": "jenk2.s266.jpg",
+   "url": "https://archive.org/download/greateststreeti00jenk/page/n266_w1200.jpg",
+   "utc": "2026-12-27T14:06:07.413508+00:00",
+   "status": 200,
+   "bytes": 580298,
+   "sha256": "d05d6e1e410a6ff3cf9599e0b5ccaca97b9edef130c5d4060c85a014c5314c82",
+   "size": [
+    1943,
+    3262
+   ],
+   "private_preview_sha256": "70750b55f5a4ed2368628c35874efae52a4a073402905c8c934b6fd14e165300",
+   "private_original": "jenk2.s266.original.jpg"
+  },
+  {
+   "id": "jenk2.s279.jpg",
+   "url": "https://archive.org/download/greateststreeti00jenk/page/n279_w1200.jpg",
+   "utc": "2026-12-27T14:06:09.667085+00:00",
+   "status": 200,
+   "bytes": 496091,
+   "sha256": "becd66c57f8e4ef1313f4e5ef2873bafbcbd84bf2252f7309dd9525c3e76fef6",
+   "size": [
+    1943,
+    3262
+   ],
+   "private_preview_sha256": "5d2f668311e4ebf1d081289b1c655ac1bd841d32e319ee777e0d804becfaabcc"
+  },
+  {
+   "id": "metro.s18.jpg",
+   "url": "https://archive.org/download/newnewyorkbrookl00walk/page/n18_w1200.jpg",
+   "utc": "2026-12-27T14:05:22.532082+00:00",
+   "status": 200,
+   "bytes": 254500,
+   "sha256": "82a36d62f119b14c14978b5953d47bf567e74cf44641e1013f8dd99b81bf2eb2",
+   "size": [
+    1035,
+    1836
+   ],
+   "private_preview_sha256": "9c44d472bd407639e344f67c4ea790d2aba1145d30dc793cceaf0e6573b3d20a"
+  },
+  {
+   "id": "metro.s22.jpg",
+   "url": "https://archive.org/download/newnewyorkbrookl00walk/page/n22_w1200.jpg",
+   "utc": "2026-12-27T14:05:20.935422+00:00",
+   "status": 200,
+   "bytes": 249151,
+   "sha256": "bd350d4777ef60854a02b7df23f6b1cffe24f0e781e89909e3a0f6d194118f74",
+   "size": [
+    1035,
+    1836
+   ],
+   "private_preview_sha256": "dcfb3bcc7c4fabc265bd42f8177f2efc415add07703792649b5964e04c62cd22"
+  },
+  {
+   "id": "next1.s196.jpg",
+   "url": "https://archive.org/download/minutesofcommonc21newy/page/n196_w1200.jpg",
+   "utc": "2026-12-27T14:06:14.456384+00:00",
+   "status": 200,
+   "bytes": 369430,
+   "sha256": "a849d3cd82602c124221b1782996b89f35f475eb3b1e0536dec303cbff5343ad",
+   "size": [
+    1651,
+    2482
+   ],
+   "private_preview_sha256": "826a8224fbdd4fbec0e7c65c205532bca316fd4c0cbf94a98027fcdde88d940d"
+  },
+  {
+   "id": "next1.s198.jpg",
+   "url": "https://archive.org/download/minutesofcommonc21newy/page/n198_w1200.jpg",
+   "utc": "2026-12-27T14:05:06.051738+00:00",
+   "status": 200,
+   "bytes": 374177,
+   "sha256": "e51cadb7f202e420fa0b1e7f2f9bb68e9e5045ced87612b0b4b2f06413b1241d",
+   "size": [
+    1651,
+    2482
+   ],
+   "private_preview_sha256": "11fbd0b5eb11b55a5d38d6f938745c4873db29b29e2c761075a8a9954e5bac75"
+  },
+  {
+   "id": "next1.s216.jpg",
+   "url": "https://archive.org/download/minutesofcommonc21newy/page/n216_w1200.jpg",
+   "utc": "2026-12-27T14:05:11.207771+00:00",
+   "status": 200,
+   "bytes": 329850,
+   "sha256": "fcb27deb0a2e074647a44a1b29c62fa4f0e907c913b12cd4b7beb2d419d5ea12",
+   "size": [
+    1651,
+    2482
+   ],
+   "private_preview_sha256": "2da52d6caf1b94ac4eeb8d9b6c61230912e105c9dc714b860f757af8f4417ad8"
+  },
+  {
+   "id": "next1.s272.jpg",
+   "url": "https://archive.org/download/minutesofcommonc21newy/page/n272_w1200.jpg",
+   "utc": "2026-12-27T14:05:16.693277+00:00",
+   "status": 200,
+   "bytes": 401727,
+   "sha256": "0de27332460be80899c648dd18d5c3da35b37e8082fd5ce6bda29aa9e11cfdd3",
+   "size": [
+    1651,
+    2482
+   ],
+   "private_preview_sha256": "2ea2102b5b0f3a2dcdd7deeae21affb4a5b0dbc5d57d8e7db60c62b1eec4b265"
+  },
+  {
+   "id": "next1.s742.jpg",
+   "url": "https://archive.org/download/minutesofcommonc21newy/page/n742_w1200.jpg",
+   "utc": "2026-12-27T14:05:16.211447+00:00",
+   "status": 200,
+   "bytes": 385378,
+   "sha256": "7cbde1107ced491a4a05cc6279403689242bcaaa7625caa63f4681df2856f6ac",
+   "size": [
+    1651,
+    2482
+   ],
+   "private_preview_sha256": "53ee75f18f561c7310de67cf85556fdb4c1af401b22e719b85d996bd0e869c72"
+  },
+  {
+   "id": "next1.s746.jpg",
+   "url": "https://archive.org/download/minutesofcommonc21newy/page/n746_w1200.jpg",
+   "utc": "2026-12-27T14:06:14.159318+00:00",
+   "status": 200,
+   "bytes": 357951,
+   "sha256": "b5d28663861138df15ab6586875ac19853e206bebb2c7c22d66286bfdae8dff5",
+   "size": [
+    1651,
+    2482
+   ],
+   "private_preview_sha256": "f3599ccaa82860e37dd108c96462e360cbd7e113129366f884b206df9c5ded8e"
+  },
+  {
+   "id": "t0.s361.jpg",
+   "url": "https://archive.org/download/minutescommonco00coungoog/page/n361_w1200.jpg",
+   "utc": "2026-12-27T14:05:11.843587+00:00",
+   "status": 200,
+   "bytes": 1832185,
+   "sha256": "e38f8db513e5ff233cbb66cf7a0eb1a4dc8fd52c2d8e365d18bc41f9dd004a1e",
+   "size": [
+    3232,
+    5190
+   ],
+   "private_preview_sha256": "9697fb12a1bdfd0aec98236afb255706a14908e784fd3405eec6a102254e5ef0"
+  },
+  {
+   "id": "t0.s613.jpg",
+   "url": "https://archive.org/download/minutescommonco00coungoog/page/n613_w1200.jpg",
+   "utc": "2026-12-27T14:05:14.895955+00:00",
+   "status": 200,
+   "bytes": 1798178,
+   "sha256": "85d9abe12ac4f811edab2876f8c8f4e88fe0db3ac439b1271f6b1f8b8a75d316",
+   "size": [
+    3232,
+    5190
+   ],
+   "private_preview_sha256": "504d292428b036f5cb881d0e798f67aa83d26dea47c102780934738b0c91c810"
+  }
+ ],
+ "captures": [
+  {
+   "file": "areas-c/union_square-1924-1924.jpg",
+   "index": "77dc5b7bd33a6d2ada6383040b44a4da2342958174e92b51b3abb7c48b23236f",
+   "sha256": "7298e9a111733ba307bf78602af8a57ca6b1c7070ece6184ffc73f7e91d8d118"
+  },
+  {
+   "file": "areas-c/union_square-1924-2026.jpg",
+   "index": "77dc5b7bd33a6d2ada6383040b44a4da2342958174e92b51b3abb7c48b23236f",
+   "sha256": "d9ec0f02c1fb9e27b51168505fc21ce05e017795af378f4f4b9bcd0849e2d10e"
+  },
+  {
+   "file": "areas-c/union_square-1951-2026.jpg",
+   "index": "77dc5b7bd33a6d2ada6383040b44a4da2342958174e92b51b3abb7c48b23236f",
+   "sha256": "5b32b5b7c239d6ffab8e413e318c53f2344e6984ac219c8e4955f38b9dced488"
+  },
+  {
+   "file": "areas-c/union_square-1996-2026.jpg",
+   "index": "77dc5b7bd33a6d2ada6383040b44a4da2342958174e92b51b3abb7c48b23236f",
+   "sha256": "f1bb5dca13175863e117792c1be5bd19eb95f688dacf2bc34737e85a9498d1f8"
+  },
+  {
+   "file": "areas-c/union_square-2024-2026.jpg",
+   "index": "77dc5b7bd33a6d2ada6383040b44a4da2342958174e92b51b3abb7c48b23236f",
+   "sha256": "c8794a9e92a70e0d51fd61933a2ad01dbb1d4eb5fb506071e564e78870694710"
+  },
+  {
+   "file": "field-d/1280-MN-1951.jpg",
+   "index": "6a0e53400b05272e13770e72c0623d9811c02c15c0a583a4908212584af114fb",
+   "sha256": "8ec6d7ba65d8818f69090476e343b07aaf91bb23e8bcc0cf16baf2aae668262a"
+  },
+  {
+   "file": "field-d/1280-MN-1996.jpg",
+   "index": "6a0e53400b05272e13770e72c0623d9811c02c15c0a583a4908212584af114fb",
+   "sha256": "94ac5bd4fa65c86372cff929a04377433d986f2f3179238e33097052bb85e869"
+  },
+  {
+   "file": "field-d/1280-MN-2024.jpg",
+   "index": "6a0e53400b05272e13770e72c0623d9811c02c15c0a583a4908212584af114fb",
+   "sha256": "7662238a3a432821511a2cf4f7580d6bfb9326800e7dd353b4467421b4cdd49b"
+  },
+  {
+   "file": "field-d/1280-MN-plate.jpg",
+   "index": "6a0e53400b05272e13770e72c0623d9811c02c15c0a583a4908212584af114fb",
+   "sha256": "67a5fdd62bcd521f087ec12883b1de1aea41952b69ae9874f7c532afe2bd9f49"
+  },
+  {
+   "file": "field-d/1280-MN-records.jpg",
+   "index": "6a0e53400b05272e13770e72c0623d9811c02c15c0a583a4908212584af114fb",
+   "sha256": "bef0b7ee90811b38adfaccc7e1a7d391862aac2ed1c27d4c7c25b752d3543aa2"
+  },
+  {
+   "file": "field-d/1280-MN-zoom.jpg",
+   "index": "6a0e53400b05272e13770e72c0623d9811c02c15c0a583a4908212584af114fb",
+   "sha256": "03fc479302875f78ee151486cfb3de68eae00409d2e9ff069b54bcd49adfac47"
+  },
+  {
+   "file": "field-d/320-MN-plate.jpg",
+   "index": "6a0e53400b05272e13770e72c0623d9811c02c15c0a583a4908212584af114fb",
+   "sha256": "7747b1a1dc480939e28d4697a7d96c4ad540e7afe595ff1bfa0dc2bb6760f303"
+  },
+  {
+   "file": "field-d/320-MN-records.jpg",
+   "index": "6a0e53400b05272e13770e72c0623d9811c02c15c0a583a4908212584af114fb",
+   "sha256": "744b93ced9596590cb706ca871502db86190abb1f75cead3d2ad6a3a886e5707"
+  },
+  {
+   "file": "field-d/320-MN-zoom.jpg",
+   "index": "6a0e53400b05272e13770e72c0623d9811c02c15c0a583a4908212584af114fb",
+   "sha256": "e2f5c1fd0bd3d880148a3778a6691d02b51a7ac1522b9517f44f802f4f262563"
+  },
+  {
+   "file": "field-d/390-MN-records.jpg",
+   "index": "6a0e53400b05272e13770e72c0623d9811c02c15c0a583a4908212584af114fb",
+   "sha256": "610b98ae65db150f8ef01e71fd72a80da703b3b3202d82df82f477024640fade"
+  }
+ ]
+}

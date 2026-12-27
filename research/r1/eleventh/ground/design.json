@@ -1,0 +1,185 @@
+{
+  "base": "9d31e61b73d6a8bd16ca70a0dec9d4c21bdcbd7d",
+  "historical_acceptance": false,
+  "public": false,
+  "purpose": "Preflight interpretation only. No fit. No blind set. All previously seen layers remain development evidence.",
+  "years": [
+    1924,
+    1951,
+    1996
+  ],
+  "reference": 2024,
+  "convention": "Outer NW edge at [0,0], x right, y down. Compare older minus 2024 in local projected grid metres. Withhold missing or masked observations. No inferred feature motion.",
+  "report": [
+    "attempted",
+    "observed",
+    "missing",
+    "masked",
+    "rmse",
+    "median",
+    "nearest-rank p95",
+    "max",
+    "mean east and north",
+    "quadrant totals"
+  ],
+  "criteria": "No historic registration without independent stable evidence, 12 fit and 8 sealed distributed checks. Neither image agreement nor synthetic controls meet this condition.",
+  "capture": "Inspect every point x 3 historical years including unavailable states. Compare bare decoded 640 by 400 buffers against independently resampled input at common 2024-centered coordinates. Exclude 2px outer edges and clipped source boundaries. Require per-pair mean absolute RGB error < 2 and lower than +/- 10 output px shifts of textured content. Fail mismatched sources closed. Test previous/next, direct selection, zoom, mobile, keyboard, retry, app return and isolated scene exclusion.",
+  "areas": {
+    "charlotte_st": {
+      "scene": "637611007bc12ad871c0cf96d678dacdbc2d4db101a9ffb67fad68a17a103f15",
+      "box": [
+        -294.3387292892088,
+        -467.4676473741655,
+        434.36697339611806,
+        355.27431371145457
+      ],
+      "images": {
+        "1924": {
+          "sha256": "ef0ddfc2a01ac6f10e5b6039de0d4e408f1e5b0808ef9af6eb1a191c05b2e4cd",
+          "size": [
+            1355,
+            1536
+          ]
+        },
+        "1951": {
+          "sha256": "88c03c76e969c544455fa318e118f6c5ffbed8ed2d092dd4bbd77673f1377e35",
+          "size": [
+            1355,
+            1536
+          ]
+        },
+        "1996": {
+          "sha256": "fb73a5ce790d046e3f5d213ae96f9e72e3c5251f2883b7056f6b015c5b328bee",
+          "size": [
+            1355,
+            1536
+          ]
+        },
+        "2024": {
+          "sha256": "8fed77324e98cc7ce82d23b9995be3bbf4f680eade73317e57ec5fcdda4d4c54",
+          "size": [
+            1355,
+            1536
+          ]
+        }
+      }
+    },
+    "eastern_pkwy": {
+      "scene": "fd48490549c0a20bda26365b85a1db78fe6cbf4305ddcb1cef02fc27c4a22bfd",
+      "box": [
+        -456.06305481568353,
+        -485.5015986179899,
+        541.2345243455256,
+        346.70759552864513
+      ],
+      "images": {
+        "1924": {
+          "sha256": "d334126dd2274cba916668c2b0b62da636a26b90c77ce1152f7e5bf0f43ed2d8",
+          "size": [
+            1536,
+            1287
+          ]
+        },
+        "1951": {
+          "sha256": "914bf22bc1398159ff72a2fca19bc931a53f28723529c8e02e5b4a0ba942ded5",
+          "size": [
+            1536,
+            1287
+          ]
+        },
+        "1996": {
+          "sha256": "5252bb282ce8247ce34f483d099fb2ee58d977a9ed8d9bb7ee2b4bb65f07da77",
+          "size": [
+            1536,
+            1287
+          ]
+        },
+        "2024": {
+          "sha256": "1adecfaa8f0287745e02c5434a3386ed9368b4a66b39a87956c2bfd225394c52",
+          "size": [
+            1536,
+            1287
+          ]
+        }
+      }
+    },
+    "union_square": {
+      "scene": "f46711d712ba863c8c211b3e7c23aa1b50b316277d453122abc5a7e8a537904d",
+      "box": [
+        -308.55782937293407,
+        -333.9827437158674,
+        345.07645005872473,
+        359.6482828781009
+      ],
+      "images": {
+        "1924": {
+          "sha256": "c014b1a7427c404f5289127979564408788b22dedd63ccfcc46afdf83dbcf2e4",
+          "size": [
+            1460,
+            1520
+          ]
+        },
+        "1951": {
+          "sha256": "2900d4d4ca11bb49f18d642c26f9931d4a1ac7bc3c98a322f0cb75d357c6b6fc",
+          "size": [
+            1460,
+            1520
+          ]
+        },
+        "1996": {
+          "sha256": "ab313281312acf4e408f98fa438dc414fbea55ff2ff305d0c4a6f6500ffb037b",
+          "size": [
+            1460,
+            1520
+          ]
+        },
+        "2024": {
+          "sha256": "9e9f4ebffbd1a53e0748847c56f52512a37852883ebcb517fe3c2e7957269872",
+          "size": [
+            1460,
+            1520
+          ]
+        }
+      }
+    },
+    "astoria_33_31": {
+      "scene": "2c16f265ceecbefac1b3850b22f445d1676a620f559c9ec4f4dc31b5b7e91b71",
+      "box": [
+        -296.16929441294633,
+        -302.96880757715553,
+        295.4885662890738,
+        304.651825604029
+      ],
+      "images": {
+        "1924": {
+          "sha256": "45da724de30c8f1457e29b187f83df797f8544b9351d74453b9f9b560bf64fba",
+          "size": [
+            1323,
+            1331
+          ]
+        },
+        "1951": {
+          "sha256": "2cea759403134eaad4822e8b1e5d8627fc803a1aa2ef509b93a5598e2600131d",
+          "size": [
+            1323,
+            1331
+          ]
+        },
+        "1996": {
+          "sha256": "0ad2dd1da330f4cc6a661bcf03e86dbfe33dd72cd3afe9117dff84e649248207",
+          "size": [
+            1323,
+            1331
+          ]
+        },
+        "2024": {
+          "sha256": "33b46025f4117248f3335bbcdc2f817c98d7ba80177371e68e0de37712bfd2b7",
+          "size": [
+            1323,
+            1331
+          ]
+        }
+      }
+    }
+  }
+}

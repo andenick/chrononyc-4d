@@ -12,6 +12,12 @@ BLOCKED_NC_COMPONENTS = {
     "superpoint",
     "perspectivefields",
     "efficientloftr_prl",
+    "efficientloftr",
+    "inria_3dgs",
+    "inria 3dgs",
+    "inria/3dgs",
+    "graphdeco-inria/gaussian-splatting",
+    "gaussian-splatting",
     "dust3r",
     "mast3r",
     "vggt",
@@ -68,7 +74,8 @@ def evaluate_asset_export(
     narrative_text: str = "",
 ) -> FirewallDecision:
     """Gate whether a reconstructed mesh, splat, or photo texture can enter public R2 tiles."""
-    lowered_comps = {c.strip().lower() for c in ml_components_used}
+    lowered_comps = {c.strip().lower().split("==", 1)[0] for c in ml_components_used}
+    lowered_comps.update(c.rsplit("/", 1)[-1] for c in tuple(lowered_comps))
     tainted = lowered_comps & BLOCKED_NC_COMPONENTS
     if tainted:
         return FirewallDecision(

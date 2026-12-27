@@ -1,0 +1,76 @@
+[
+  {
+    "area": "BX",
+    "lot": "2029390045",
+    "building": "2009865",
+    "views": [
+      {
+        "style": "style10",
+        "url": "https://tiles.arcgis.com/tiles/xJHn8F2NTtwCMFtX/arcgis/rest/services/TreeCanopyChange_2010_2017/VectorTileServer/tile/16/24610/19316.pbf",
+        "sha256": "1f0635f4c86ff2b27df14d6328369c8454ed3721efaeb59ed023167bc34894d9"
+      },
+      {
+        "style": "style17",
+        "url": "https://tiles.arcgis.com/tiles/xJHn8F2NTtwCMFtX/arcgis/rest/services/CanopyChange2017_2021_Mercator_564/VectorTileServer/tile/16/24610/19316.pbf",
+        "sha256": "b9312f3858c80d99d46bc6f73b7bce211e2695fffc497756f886ab43649bcc05"
+      }
+    ],
+    "masks": [
+      {
+        "inset_m": 0,
+        "m2": 2360.06,
+        "2010": 0.0,
+        "2017a": 15.03,
+        "2017b": 14.94,
+        "2021": 14.17,
+        "2017_xor": 3.17
+      },
+      {
+        "inset_m": 3,
+        "m2": 1798.73,
+        "2010": 0.0,
+        "2017a": 6.01,
+        "2017b": 6.31,
+        "2021": 0.0,
+        "2017_xor": 0.65
+      }
+    ]
+  },
+  {
+    "area": "BK",
+    "lot": "3011830002",
+    "building": "3029665",
+    "views": [
+      {
+        "style": "style10",
+        "url": "https://tiles.arcgis.com/tiles/xJHn8F2NTtwCMFtX/arcgis/rest/services/TreeCanopyChange_2010_2017/VectorTileServer/tile/16/24649/19302.pbf",
+        "sha256": "6b2a1e1ce63037fdfc6b6f90ef82548417460eda7a44d6e7ea4a51cdca052684"
+      },
+      {
+        "style": "style17",
+        "url": "https://tiles.arcgis.com/tiles/xJHn8F2NTtwCMFtX/arcgis/rest/services/CanopyChange2017_2021_Mercator_564/VectorTileServer/tile/16/24649/19302.pbf",
+        "sha256": "a4ea8fa0ded96560077b6c37873e9f4492f818cfa7d754e972b50bb2c9f8f798"
+      }
+    ],
+    "masks": [
+      {
+        "inset_m": 0,
+        "m2": 1195.02,
+        "2010": 14.01,
+        "2017a": 130.55,
+        "2017b": 134.66,
+        "2021": 80.06,
+        "2017_xor": 10.41
+      },
+      {
+        "inset_m": 3,
+        "m2": 827.32,
+        "2010": 11.12,
+        "2017a": 77.52,
+        "2017b": 79.46,
+        "2021": 57.35,
+        "2017_xor": 6.19
+      }
+    ]
+  }
+]

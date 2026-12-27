@@ -1,0 +1,108 @@
+{
+  "base": "03f0a13",
+  "app": "66b1f721a14442626457eabafee323f8caecaa39ac5767bf9f4b2187c67d78f7",
+  "historical": false,
+  "public": false,
+  "controls": {
+    "bx-2026-12-26-eye": {
+      "scene": "b58bc53d1ff5f33e3828b396b47b085d756f335bb608b1b075fefefcf5ec0945",
+      "frame": "97b7c62fbabc6c94a51f5693eae8bfeb36678ff6f0750b55f46faed7504654a3",
+      "eye": [
+        60.151,
+        46.04443,
+        1.65
+      ],
+      "target": [
+        60.151,
+        72.04485,
+        1.65
+      ],
+      "pixels": {
+        "2009865": 221605
+      },
+      "overlap_undated": []
+    },
+    "bk-1951-07-01-eye": {
+      "scene": "4bb86232a3da3dd6cc40150ca3c1230db96a51ea98ef00c3f9f391080bc9e686",
+      "frame": "d142527a9fb19c92b9f2bccf78ee208daf2d7bf2aa079247acce69e92c39a742",
+      "eye": [
+        -4.22414,
+        -112.00499,
+        1.65
+      ],
+      "target": [
+        34.6668,
+        -150.89475,
+        1.65
+      ],
+      "pixels": {
+        "3029665": 345600
+      },
+      "overlap_undated": []
+    },
+    "mn-2024-07-01-eye": {
+      "scene": "d610fe12ee8f3b918a40e7e819e56b1fc65b4b141caea4fd71cb2d33c6754086",
+      "frame": "79cc990df5cc816d50a1ba301e9c6ca5e3286dcec9e88417ba9ae9564031be68",
+      "eye": [
+        56.6443,
+        -57.57859,
+        1.65
+      ],
+      "target": [
+        88.63225,
+        -57.21035,
+        1.65
+      ],
+      "pixels": {
+        "1017788": 223865
+      },
+      "overlap_undated": []
+    },
+    "qn-2024-07-01-eye45": {
+      "scene": "023f32154577624e40954d51e8458c3dc6a9ec6d061e51de895a3481c62e76a8",
+      "frame": "23c75ab071b7e70be049562a7c3c12276d976567329055fb9ebf98e760db3896",
+      "eye": [
+        24.71240971006196,
+        6.432044172386624,
+        1.65
+      ],
+      "target": [
+        12.14183267,
+        -6.45130139,
+        1.65
+      ],
+      "pixels": {
+        "4009053": 194538,
+        "4008898": 24570
+      },
+      "overlap_undated": [
+        "4009006"
+      ]
+    },
+    "qn-2024-07-01-eye225": {
+      "scene": "023f32154577624e40954d51e8458c3dc6a9ec6d061e51de895a3481c62e76a8",
+      "frame": "fae607bb62b7bd42a7582d84c4d3b03266f93b7fa0b3c499c5e13f5118e1a3b2",
+      "eye": [
+        -0.428744370061958,
+        -19.334646952386628,
+        1.65
+      ],
+      "target": [
+        12.14183267,
+        -6.45130139,
+        1.65
+      ],
+      "pixels": {
+        "4009053": 29579,
+        "4008898": 160320
+      },
+      "overlap_undated": []
+    }
+  },
+  "experiment": [
+    "Retain five prescribed control eyes. Test 8 independently chosen positions at 55\u00b0 HFOV against every eligible footprint with height on 1924, 1951, 1996 and 2024 July 1. Volume proxy only.",
+    "2024 controls require blocking by 4009006 from within. Eight new eyes outside eligible buildings and looking directly at the intended BIN at center. Empty or obstructed results on earlier dates are retained.",
+    "Check each 720x480 pass stable three frames, nonzero ID iff nonzero depth, 0 console errors, no network beyond loopback, dated aerial and overlay per position. Independent verification thresholds in verification/design.json.",
+    "No automatic historical or grade claims. Escalate failed shots into further comparison, no release."
+  ]
+}

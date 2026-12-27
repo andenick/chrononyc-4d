@@ -1,0 +1,48 @@
+{
+  "base": "d2b519e8b61354a2007ba921e9734cbcfc48cad7",
+  "previous": {
+    "verification.json": "005d9a852c38db390cb717f96a46ce628ce47f0f9cc0bacc98f860004dcbfa37",
+    "replan.json": "3832f3b3214eaa67e2882f67eda3eadd29a87e542c4d3e8461bf22d01b665e92",
+    "bk.csv": "87ed27e8f715ebcd09d3e801d8523e0597fd2ec8c69d4fc807f29a84a2682c50",
+    "bx.csv": "cafc1c42c03c2797d53f2a218f18163d0ca8b2610a31897428b679e28ee76d60",
+    "ground.json": "ff5daa826f8d31a002672170547efc6d3df820fa4d5367ef818682a1ba8531de",
+    "queue.csv": "862bf6d0295656fad408cf1033dfae60df223d9cc37f01b78647f6cf60f3bc92"
+  },
+  "views": [
+    {
+      "area": "eastern_pkwy",
+      "uid": "bldg_bk_gap_arch_1892",
+      "label": "Memorial Arch",
+      "bearings": [
+        0,
+        130
+      ],
+      "elevation": 22
+    },
+    {
+      "area": "charlotte_st",
+      "uid": "bldg_bx_b2939_2009865",
+      "label": "P.S. 61",
+      "bearings": [
+        35,
+        215
+      ],
+      "elevation": 31
+    },
+    {
+      "area": "charlotte_st",
+      "uid": "bldg_bx_b2966_2010282",
+      "label": "BIN 2010282",
+      "bearings": [
+        -43,
+        137
+      ],
+      "elevation": 34
+    }
+  ],
+  "controls": "Recheck all original 74-degree subjects against R1AL April 26, 13h, 2026, imagery 1996 at 1034 by 672, all clipped. Preserve earlier failures. Bearing is camera azimuth from local +Z toward +X. Hold the second view for challenge. No archive match assumed. Deliberately wrong years 1891, 1920 and 1984 must not produce an active model claim.",
+  "test": "Same clock, three subjects at desktop 1034x672 and emulated 390x844. Check vertex projection at least 8 CSS pixels inside the canvas and outside the actual top and bottom panels. Measure visible fragments, terrain, other model and remaining losses against isolated mask. Require over 100 interior pixels and 90 percent retention for provisional scene framing, all per-frame foreground draws below 250, ordinary repeat, keyboard return. Keep partial and failed results. A silhouette test cannot establish historical geometry.",
+  "archive": "R1AL plus verified printed page readings and new independently located evidence. Preserve earlier OCR citations. Four areas, no change to the private geographic layer from text alone. Check each new scan against the observation and the built map. Record unresolved and inaccessible leads, investigate substitutions.",
+  "public": false,
+  "accepted_rounds": 0
+}

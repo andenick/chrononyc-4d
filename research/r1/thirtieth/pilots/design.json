@@ -1,0 +1,20 @@
+{
+  "base": "4603437",
+  "historical_approval": false,
+  "public": false,
+  "prior": "R1AC used both 4920 and 9306, airphotos 1924 1951 1996 2024. No blind test of previously seen surveys or adjustment to registered frame.",
+  "pins": {
+    "study/d/report.json": "94a386225162ae226b2c90fc5c5861fce479e4244218fc135fe735cf3ddb8e9e",
+    "study/roof-b.json": "91dc42ecc2b998170228cbc30b5562cdeb636f8d0202e580ed883e6e68dda167",
+    "study/cells.json": "9635c63a598627d6984fd08208cf816247b84f09633df156deae2fe427ab99e4",
+    "final-areas/report.json": "93a78737cce4159c14c5d6c8f5cafdb6bf6f86bb61f1f25ac63243173be9f556",
+    "registry/matrix.csv": "8a136871f71e63ce1a09633dd4e83cab217060b9c5eeba88bc060179d6732f56",
+    "research/r1/twentyninth/pilots/results.json": "7d44c2ebd1272512ebcb72352b3c08c012c2e065eb364d1cf485e9518327cb17",
+    "research/r1/twentyninth/pilots/profile.csv": "5312643d38f7b095d2180d3c42934b9483c0792a04ec5bbecc0eeb34f00051cc",
+    "research/r1/twentyninth/pilots/recess.py": "dbebb0e508a6954824f08dd1bdfbe83233348846621cd13517423a54d148a4a2"
+  },
+  "challenge": "Replay R1AC low core (4,-72), gap (1,-65), west (-5,-65), moved +2 and 20m east. Same 23 fixed discovery cells, no refit. Sensitivity to exterior class 2 rings 0–4, 4–8, 8–12 m and compass half rings, root reference 0–8. Compare all first returns in same ring vs ground only. Stress excluding split pulses, min counts 1,2,4,8, fixed thresholds and pooled means with coverage. Report missing packets.",
+  "geometry": "Compare independent plan when possible for 1500 Boston using block 2966 corner lot 17, frontage and side lengths against dated plans and opposite lot 31 or adjacent 2010279 negative. Seek public archive, BBL and cross-street ties. Keep imagery bearing and addresses uncertain. No DORIS, restricted images, outreach or personal metadata.",
+  "cells": "Seek BX/E06/T01 historical street and tract names, plus Brooklyn BK/E06/T11 or BX/E07/T10 if supported by historical evidence. Check printed version date. Show only private inspection candidates with reservations. No ingestion.",
+  "app": "Inspect R1AC D gap, low, +2m and matched 1924 vs mixed, document holds."
+}

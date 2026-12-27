@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ChronoNYC 4D · Compare source and screen</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0c1820;color:#eff4f3;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1260px;margin:auto;padding:24px}
+header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+header{border-bottom:1px solid #37505d;padding-bottom:16px}
+b,small{color:#7de3c8}small{font-weight:600;letter-spacing:.09em;text-transform:uppercase}
+article{display:grid;grid-template-columns:minmax(0,1fr) 318px;gap:28px;margin-top:22px}
+h1{font:500 32px/1.12 Georgia,serif;margin:12px 0}
+p{margin:12px 0;color:#c1ced4}
+select,button{font:inherit;background:#1d3340;color:inherit;border:1px solid #526875;padding:9px 12px;border-radius:6px;min-height:44px;max-width:100%;cursor:pointer}
+:is(button,select):hover{border-color:#7de3c8}
+button[aria-pressed=true]{background:#7de3c8;color:#081820;font-weight:600}
+nav button{flex:1}
+#pair{position:relative;background:#132832;overflow:hidden}
+img{width:100%;display:block}
+#layer{position:absolute;inset:0}
+#cut{position:absolute;inset-block:0;width:2px;background:#fff;box-shadow:0 0 5px #132832}
+input{width:100%;accent-color:#7de3c8;min-height:36px;margin:0}
+label,.row{font-size:14px;color:#ccdde2}
+details{border-top:1px solid #37505d;margin-top:16px;padding-top:14px;font-size:14px;overflow-wrap:anywhere}
+summary{cursor:pointer}
+#desc{border-left:2px solid #efb36e;padding-left:12px}
+#claim{color:#f4ca9b}
+@media(max-width:800px){main{padding:12px}article{display:flex;flex-direction:column;gap:12px;margin-top:10px}h1{font-size:25px}header select{width:100%}header{padding-bottom:10px}small{font-size:11px}}
+</style>
+<main>
+<header><strong>ChronoNYC <b>4D</b>　<small>Private review</small></strong>
+<select aria-label="Study site" id="place"></select>
+<select aria-label="Captured layout" id="size"><option value="1440">Desktop · 1440</option><option value="390">Phone simulation · 390</option></select></header>
+<article>
+<section>
+<div id="pair"><img id="source" alt="Independently projected historical layer"><img id="layer" alt="Captured viewer with record filter"><div id="cut"></div></div>
+<input type="range" id="split" aria-label="Show more of the built app" value="50" min="0" max="100">
+<div class="row"><button id="original">Source only</button><span>Drag to compare</span><button id="app">App only</button></div>
+</section>
+<aside>
+<small id="area"></small><h1 id="title"></h1>
+<nav id="dates" aria-label="Reference dates"></nav>
+<p id="desc"></p>
+<div aria-live="polite"><b id="score"></b><p id="claim">R1 open · Historical position unverified</p></div>
+<p>The slider reveals a captured view over the same image projected independently. A close match checks display and orientation. It cannot establish a building’s location or date.</p>
+<details><summary>Source and method</summary>
+<p id="credit"></p>
+<p>Resampled in local coordinates. Compare grayscale samples from the central band of each original capture. Keep the outlines and use a vertical flip as a negative control. These display copies are compressed.</p>
+<p id="file"></p><code id="digest"></code></details>
+</aside>
+</article>
+</main>
+<script>
+const shots=/*PAIRS*/[];
+const $=id=>document.getElementById(id);
+const names={charlotte_st:"Charlotte Street",eastern_pkwy:"Eastern Parkway",union_square:"Union Square",astoria_33_31:"Astoria"};
+const places=new Map(shots.map(r=>[r.bin,names[r.area]+" · "+r.title]));
+for(const [bin,name] of places)$("place").add(new Option(name,bin));
+function split(){
+  const percent=$("split").value;
+  $("layer").style.clipPath="inset(0 "+(100-percent)+"% 0 0)";
+  $("cut").style.left=percent+"%";
+  $("cut").hidden=percent==="0"||percent==="100";
+}
+function show(year){
+  const set=shots.filter(s=>s.bin===$("place").value&&String(s.width)===$("size").value);
+  const row=set.find(s=>s.year===year)||set[0];
+  $("source").src=row.reference;
+  $("layer").src=row.stage;
+  $("area").textContent=names[row.area]+" · BIN "+row.bin;
+  $("title").textContent=row.title;
+  $("desc").textContent=row.note;
+  $("score").textContent="Correlation "+row.correlation.toFixed(3)+" · Flipped "+row.inverted.toFixed(3);
+  $("credit").textContent=row.year==="1947"?"USGS, Central Park, 1947 edition. Based on earlier photography.":"NYC Office of Technology and Innovation, "+row.year+" mosaic, CC BY 4.0 (creativecommons.org/licenses/by/4.0/).";
+  $("file").textContent=row.frame;
+  $("digest").textContent="Source SHA-256 "+row.source_sha256;
+  if(!year){
+    $("dates").replaceChildren();
+    for(const s of set){
+      const b=document.createElement("button");
+      b.value=s.year;
+      b.textContent=s.year+(s.year==="1947"?" map":"");
+      b.onclick=()=>show(b.value);
+      $("dates").append(b);
+    }
+  }
+  for(const b of $("dates").children)b.setAttribute("aria-pressed",String(b.value===row.year));
+  split();
+}
+$("place").onchange=()=>show();
+$("size").onchange=()=>show(document.querySelector("nav [aria-pressed=true]").value);
+$("split").oninput=split;
+$("original").onclick=()=>{$("split").value=0;split()};
+$("app").onclick=()=>{$("split").value=100;split()};
+if(shots.length)show();
+</script>
+</html>

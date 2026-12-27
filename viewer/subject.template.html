@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';style-src 'unsafe-inline';img-src data:">
+<title>ChronoNYC · Three buildings in the 1924 mosaic</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#ebe9df;color:#132e2b;font:16px/1.45 system-ui,sans-serif}
+header{padding:15px 5vw;background:#153b38;color:white}small{font-size:.78rem;font-weight:680;letter-spacing:.11em;text-transform:uppercase}
+nav,.row{display:flex;gap:8px;flex-wrap:wrap;margin:.7rem 0}nav{margin-bottom:0}
+button{cursor:pointer;color:inherit;background:none;padding:9px 12px;border:1px solid #809894;min-height:44px;font:inherit}
+button:hover,[aria-pressed=true]{background:#f7c36f;color:#122f2b}button:focus-visible,input:focus-visible{outline:3px solid #b44927;outline-offset:3px}
+main{max-width:1250px;padding:24px 5vw;display:grid;grid-template-columns:minmax(0,1.7fr) minmax(284px,1fr);gap:4vw;margin:auto}
+article,section{min-width:0}h1{font:normal clamp(1.7rem,3vw,2.5rem)/1.07 Georgia,serif;margin:8px 0 14px}
+#pair{width:100%;aspect-ratio:664/622;position:relative;background:#152832;overflow:hidden;--cut:50%}
+#pair img{position:absolute;left:0;top:-8.04%;width:155.723%;max-width:none;height:auto}
+#front{clip-path:inset(0 0 0 calc(var(--cut) * 664 / 1034))}#line{position:absolute;inset:0 auto 0 var(--cut);width:2px;background:#ffbd53}
+input{width:100%;accent-color:#16695f;cursor:ew-resize;height:28px;margin:6px 0}
+#labels{display:flex;justify-content:space-between;gap:6px;font-size:.9rem;margin:0 0 6px}#labels strong:last-child{text-align:right}
+#limit{background:#f9f7ef;padding:.8rem 1rem;border-left:3px solid #a9601f}
+#context img,dialog img{max-width:100%;display:block}#context{padding:0;border:0;width:100%;font-size:.85rem}
+dialog{width:min(95vw,1090px);max-height:94vh;border:none;background:#f9f7ef;color:#173532}dialog::backdrop{background:#0c2726db}
+footer{border-top:1px solid #b8b9ac;padding:14px 5vw;font-size:.83rem}
+@media(max-width:780px){main{display:flex;flex-direction:column;padding-top:14px}article{display:contents}#heading{order:-1}#heading h1{margin-bottom:0}
+header button{font-size:.84rem;padding:5px 9px}nav button:first-child{width:100%}nav button:not(:first-child){flex:1}#limit{margin-top:0}section{width:100%}}
+</style>
+<header><small>ChronoNYC &nbsp; / &nbsp; Private comparison</small><nav aria-label="Building"></nav></header>
+<main>
+<section>
+<div id="labels"><strong>1924 aerial</strong><strong id="date"></strong></div>
+<div id="pair"><img id="photo" alt=""><img id="front" alt=""><div id="line"></div></div>
+<label for="share"><input id="share" type="range" min="0" max="100" value="50">Slide to reveal more of the aerial</label>
+<div class="row"><button id="model">Show scene</button><button id="split">Split</button><button id="air">Show aerial</button></div>
+</section>
+<article>
+<div id="heading" aria-live="polite"><small id="area"></small><h1></h1></div>
+<div class="row"><button id="earlier"></button><button id="later"></button></div>
+<p id="state"></p><p id="limit"></p>
+<small>Camera check · 2026 on 1996</small>
+<div class="row"><button id="high">Above</button><button id="near">Framed</button><button id="side">Other side</button></div>
+<button id="context"><img id="preview" alt="">Enlarge this view</button>
+</article></main>
+<footer>Recorded views from the private 3D pilots. The switch changes the record year. Both views use the 1924 NYC OTI mosaic on estimated terrain. The model uses illustrative colors and lighting. The dates govern display. Construction dates remain open. NYC OTI aerials cropped and projected under CC BY 4.0 (creativecommons.org/licenses/by/4.0/).</footer>
+<dialog aria-label="Camera check"><button id="close" autofocus>Return</button><p id="caption"></p><img id="zoom" alt=""></dialog>
+<script>
+const entries=/*DATA*/;
+const $=id=>document.getElementById(id),modal=document.querySelector("dialog"),nav=document.querySelector("nav");
+let item;
+function pressed(button,yes){button.setAttribute("aria-pressed",String(yes))}
+function move(value){
+ $("share").value=value;
+ $("share").setAttribute("aria-valuetext",value+"% aerial");
+ $("pair").style.setProperty("--cut",value+"%");
+ $("line").hidden=+value===0||+value===100;
+}
+function frame(key){
+ for(const k of ["high","near","side"])pressed($(k),key===k);
+ $("preview").src=item.views[key].src;
+ $("preview").alt=item.title+" · "+$(key).textContent;
+}
+function year(active){
+ const current=item.year-(active?0:1);
+ $("front").src=item.views[active?"scene":"older"].src;
+ $("front").alt=item.title+" · "+current+" record layer";
+ $("date").textContent=current+" scene";
+ $("state").textContent=active?"The app draws the model in this year. Check the outline against the aerial.":"The app withholds this model. The photograph still shows the same place.";
+ pressed($("earlier"),!active);pressed($("later"),active);
+}
+function enter(index){
+ item=entries[index];
+ [...nav.children].forEach((b,i)=>pressed(b,index===i));
+ document.querySelector("h1").textContent=item.title;
+ $("area").textContent=item.area;$("limit").textContent=item.text;
+ $("earlier").textContent=item.year-1+" · withheld";$("later").textContent=item.year+" · shown";
+ $("photo").src=item.views.aerial.src;$("photo").alt="1924 mosaic at "+item.title;
+ frame("near");year(true);move(50);
+}
+entries.forEach((e,i)=>{const b=document.createElement("button");b.textContent=e.title;b.onclick=()=>enter(i);nav.append(b)});
+$("share").oninput=e=>move(e.target.value);
+$("model").onclick=()=>move(0);$("split").onclick=()=>move(50);$("air").onclick=()=>move(100);
+$("earlier").onclick=()=>year(false);$("later").onclick=()=>year(true);
+for(const k of ["high","near","side"])$(k).onclick=()=>frame(k);
+$("context").onclick=()=>{$("caption").textContent=$("preview").alt+" · 2026 records, 1996 aerial";$("zoom").src=$("preview").src;modal.showModal()};
+$("close").onclick=()=>modal.close();enter(0);
+</script></html>

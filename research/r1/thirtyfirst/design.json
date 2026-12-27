@@ -1,0 +1,11 @@
+{
+  "base":"6e4246f",
+  "status":"Private, R1 open. Zero accepted.",
+  "prior_index":"eca2ff4f7ff78c8b9385cf7b9b31c1bc81e139fd4d98eb29e1c88110a32dcb2d",
+  "winter_replay":"a26956aebe41867432d9e1e36f9197a7da3e4b30778f79f8ff342fcb6b6bf029",
+  "sources":["Brooklyn 2026 preset with 2024 and 1996 aerials, unchanged 1160x760 frame","Bronx 2026, 2024 aerial as a separate area","Reserve Brooklyn 1996 over 2026 with one wheel step +173 at (357,392), never an optimization target"],
+  "primary":"Preserve the original winter and native aerial controls and the simulated scene. Compare a matched scene divider against both reference renders with the same camera, actual imagery and live geometry. Report both sides without excluding failures. Test source on left and rendered scene on right, divider 25, 50, 75 percent. Check reduced motion, keyboard, 320 and 390 CSS px, DPR, picking, stale imagery and shadow/inspection transitions.",
+  "diagnostic":"In test browser only, branch terrain fragments at draw for gray endpoints black and white, and omit surface once. Uniform-controlled overrides for terrain snow off, unlit with light factor fixed at 1, both, streets off, and an aerial with models still present. Disable fog on materials with fog density available in a separate control. Preserve full frame and identical projection. Repeat normal. Do not select a winner by appearance.",
+  "thresholds":"Use R1Z projection and existing correlation controls, upright must exceed 3 wrong years, flip and each 20px shift, >100 samples. On identical support each time, also report high visibility (white minus black >=200 levels and normal minus repeat <=5) and R1Z paired blank (>12 levels and repeat <=5), at least 25 percent for either mask. Cross-tab mask disagreement. Inspect actual image differences for divider, keep an 8 CSS pixel seam guard, compare center region y in [178,h-131], x in [16,w-16] to source and normal. Median absolute RGB error <=2 levels and at least 98 percent of pixels within 8 levels on each side, require camera agreement. No claim of whole-scene accuracy from a mask.",
+  "limitations":"A shifted or incorrect year winning any normal test keeps historical approval blocked. Device simulation, agent inspection, secondary controls and new observations cannot advance the round on their own."
+}

@@ -1,0 +1,17 @@
+{
+  "stage": "After camera book and R1K target record metadata inspection. Before footprint, image or ray review in this pass.",
+  "private": true,
+  "acceptance": false,
+  "root": "r1k/e/pack",
+  "epoch": "2026-12-26",
+  "axes": "Packaged scene metres. +Z up. Observer at 1.65 relative to a level comparison plane only. Aim 1.65 then tilt toward half the rendered height of the selected main mass. Fixed horizontal 55 degrees, aspect 3:2. No survey, grade, photographer, or accessibility inference.",
+  "controls": "Test unshifted prescribed observers by geodesic bearing from footprint envelope center. For QN test both own and shared midpoint to expose ambiguity. Analogous MN angles are stress tests only, without claiming historical endpoints. Do not use proxy identity or alternate years.",
+  "recipes": {
+    "charlotte_st":{"2009865":["V-BX-07",180,26],"2010278":["V-BX-09",45,18]},
+    "eastern_pkwy":{"3347227":["V-BK-03",0,20],"3029665":["V-BK-06",315,55]},
+    "union_square":{"1017788":["V-MN-02 east analogue",270,32],"1078701":["V-MN-02 west analogue",90,32]},
+    "astoria_33_31":{"4008898":["V-QN-05",225,18],"4009053":["V-QN-05",45,18]}
+  },
+  "design": "Grade every proposed eye against all active footprints and preexisting recent R1I road, plaza and sidewalk data. Use unphased original geometry by default and a separate BK study variant where appropriate. Reject eyes within or under a mass and flag roadbeds. Check central ray to target or clear Arch passage, target image area, foreground and side blockers using nearest-triangle image sampling. Compare inferred facade posture to overhead and current footprint edges. Prefer a documented sidewalk or plaza over roadway and an exterior viewpoint with visible facade. No displacement of the modeled target geometry. Keep rejected initial poses with reason. Archive revised pose choices before their sampled projection. Report failures and any redesign separately.",
+  "limits": "The earlier R1I clipped query can miss sites. A non-match gives unknown surface. Overlays can omit trees, interiors, paths, vehicles, terrain and construction. No synthetic evidence authorizes a physical visit or a historical match."
+}

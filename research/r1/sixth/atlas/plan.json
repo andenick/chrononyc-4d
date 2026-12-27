@@ -1,0 +1,13 @@
+{
+  "scope":"Private diagnostic only. No registration accepted. No fitting, optimization or correction.",
+  "crs":"Local EPSG:32618 projected east and north around R1E origins. Nominal feet 1200/3937 m.",
+  "fit":[],
+  "acceptance_holdouts":[],
+  "survey_screen":"Reject non-ground stations, horizontally scaled geographic positions, stations first evidenced after the relevant exposure without continuity, and any outside imagery. No transfer from roof or benchmark to grade.",
+  "development_checks":"Twenty named midblocks per area, 1924 + 1951. Read once against fixed image orientation, jitter and possible reversal in sections.py. No change of station after inspection. Never repurpose as acceptance.",
+  "reading":"Use local x at row 60 of each 301 x 121 panel. Mark left and right plausible carriageway edges where both persist over the adjacent approaches. Keep rough readings separately. Exclude deep occlusion, shadows hiding either side, likely rooftops, clipping, gaps and undifferentiated tone. Automatically reject a marked section intersecting a scene scan mask.",
+  "model":"Signed distance from city mapped axis to interpreted optical midpoint, positive left from named start to end. A corridor stress test only. Report actual spread without a 2D interpretation. Translate normal by +20 m as a deliberate error.",
+  "sensitivity":"If both edges read within 2 m and a physical carriageway entirely occupies some subset of a centered legal right of way of width W, minimum legal-width overflow=max(0,larger absolute edge distance-W/2-2). Neither symmetry of pavement nor a dated right of way is assumed as fact.",
+  "fail":"Even negligible errors fail G without ground identity, epoch stability, adequate independent distributed controls and both residual limits. Road and map family, repeated years and nearby sections are correlated.",
+  "references":{"union_square/1924":"c014b1a7427c404f5289127979564408788b22dedd63ccfcc46afdf83dbcf2e4","union_square/1951":"2900d4d4ca11bb49f18d642c26f9931d4a1ac7bc3c98a322f0cb75d357c6b6fc","astoria_33_31/1924":"45da724de30c8f1457e29b187f83df797f8544b9351d74453b9f9b560bf64fba","astoria_33_31/1951":"2cea759403134eaad4822e8b1e5d8627fc803a1aa2ef509b93a5598e2600131d"}
+}

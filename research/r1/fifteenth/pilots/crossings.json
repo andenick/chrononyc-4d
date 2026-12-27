@@ -1,0 +1,123 @@
+{
+  "charlotte_st": {
+    "url": "https://data.cityofnewyork.us/resource/g6zj-tzgn.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.8969896+40.8314904%2C-73.8969896+40.83889909999999%2C-73.8883498+40.83889909999999%2C-73.8883498+40.8314904%2C-73.8969896+40.8314904%29%29%27%29&%24limit=1000",
+    "sha256": "7e8ed6b688d69d4ec283072afda21bdc48fc5d2811d8e2cc788f3f53b208a3d8",
+    "probes": [
+      {
+        "pixel": [
+          305.5,
+          291.5
+        ],
+        "six_px_m": 6.43,
+        "first": {
+          "streets": [
+            "Charlotte Street",
+            "Crotona Park East"
+          ],
+          "type": "Point",
+          "east_m": -14.21,
+          "north_m": -50.46,
+          "distance_m": 52.42
+        }
+      },
+      {
+        "pixel": [
+          330,
+          371.5
+        ],
+        "six_px_m": 6.43,
+        "first": {
+          "streets": [
+            "Charlotte Street",
+            "Boston Road"
+          ],
+          "type": "Point",
+          "east_m": -22.68,
+          "north_m": -38.06,
+          "distance_m": 44.31
+        }
+      }
+    ]
+  },
+  "eastern_pkwy": {
+    "url": "https://data.cityofnewyork.us/resource/g6zj-tzgn.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.97389379999998+40.66912779999999%2C-73.97389379999998+40.67662210000001%2C-73.96209849999998+40.67662210000001%2C-73.96209849999998+40.66912779999999%2C-73.97389379999998+40.66912779999999%29%29%27%29&%24limit=1000",
+    "sha256": "40f20d83a73c008d36da6f81153ba4fd659c95149254736782f58eb8bf152ec2",
+    "probes": [
+      {
+        "pixel": [
+          430,
+          394
+        ],
+        "six_px_m": 7.79,
+        "first": {
+          "streets": [
+            "Vanderbilt Avenue",
+            "Eastern Parkway"
+          ],
+          "type": "no crossing in query"
+        },
+        "post_hoc": {
+          "streets": [
+            "Underhill Avenue",
+            "Eastern Parkway"
+          ],
+          "type": "Point",
+          "east_m": 14.39,
+          "north_m": -18.65,
+          "distance_m": 23.56
+        }
+      },
+      {
+        "pixel": [
+          441,
+          315
+        ],
+        "six_px_m": 7.79,
+        "first": {
+          "streets": [
+            "Vanderbilt Avenue",
+            "St. John's Place"
+          ],
+          "type": "no crossing in query"
+        },
+        "post_hoc": {
+          "streets": [
+            "Underhill Avenue",
+            "Lincoln Place"
+          ],
+          "type": "Point",
+          "east_m": 6.41,
+          "north_m": -16.47,
+          "distance_m": 17.67
+        }
+      },
+      {
+        "pixel": [
+          459,
+          248
+        ],
+        "six_px_m": 7.79,
+        "first": {
+          "streets": [
+            "Vanderbilt Avenue",
+            "Sterling Place"
+          ],
+          "type": "Point",
+          "east_m": 226.7,
+          "north_m": -185.6,
+          "distance_m": 292.98
+        },
+        "post_hoc": {
+          "streets": [
+            "Underhill Avenue",
+            "St. John's Place"
+          ],
+          "type": "Point",
+          "east_m": 8.56,
+          "north_m": -23.67,
+          "distance_m": 25.17
+        }
+      }
+    ]
+  }
+}

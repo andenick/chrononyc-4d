@@ -1,0 +1,10 @@
+{
+  "base":"0a3f1740485aaef4207fbace3ec539cd7194ffa5",
+  "index":"9495898e8a36194caf42e3517b184606f8d0232dece567c0e516d74ca3d3e100",
+  "scores":"41507fef801aee30d57c656898beebd096f487342b126ddd701c812e0150f067",
+  "prior":"Six deliveries match. 108 rows reproduced, including 46 failures. No changes to default terrain shading. Observer cannot tune to either reserve.",
+  "pairs":"Both 2026 presets, static default cameras at 1160 x 760, February 1 and October 5 local noon over 1996. Add independent Bronx pair with wheel -139 at (371,411) over 2024 held back from development. Preserve year, pilot, clock, selected source, view matrix, inventory observations and weather. No measured cloud cover in the daily station fields. Use the same projection and interior as R1AE on lossless canvas buffers.",
+  "controls":"Normal, repeat, black and white, omitted terrain, ground snow off, aerial with models, isolated aerial, independent final fragment tags for terrain and building normals. Red for upward normal y >= .70, blue for remaining historical material, green for terrain, retain unknowns including partials. Require pure color within 8 levels. Do not infer a true roof solely from its normal. Count intersections with high visibility and paired mask, retain all whole results. Require same camera, upright strictly beats all three wrong dates, vertical flip and four 20px shifts on identical support with >100 samples and >=25% retention. Describe smaller subsets separately.",
+  "viewer":"Give the reviewer a reversible, explicitly labelled option to keep native imagery underneath simulated models in the divider. Test 50 percent split, close, camera, state, motion and stale images. Compare each side to its own reference with 8 CSS px seam guard and 16 CSS px outer margin. Desktop R1AE vertical limits, phone 320x640 DPR1 and 390x844 DPR2 use y=24 to height-24 CSS px. Require median <=2 levels and >=98% within 8 levels separately. No acceptance on self-agreement alone.",
+  "approval":false
+}

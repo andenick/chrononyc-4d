@@ -1,0 +1,43 @@
+{
+  "base": "9b4238059e30d581807a17a0f463c3b6de3b5eee",
+  "previous": {
+    "verification.json": "874843539692a6e9f7a4becb1ee71a9bcdde73216e3596a16ee1cf218b8ee8f7",
+    "design.json": "7f2a49ad2ce8ccefa0bcb7cb786757db44c7152f196fac8bd759fcb1618acda7",
+    "scores.csv": "964a92a28e8a243432e30f8861b181a3aaf2524c5ad4d19d086e4c397d460ac9",
+    "build.json": "994cc85bee7ff355b90751c0e4c6cc7230dbddcd2c8e923cd3b47575c41725ca",
+    "facade-results.json": "c7df2c7cd517961edd5a957b482bff1a5e1b3eaa14fa1b858836cc809f77d5a0",
+    "replan.json": "628fa1fe72c77a5fb9f3f0d5ecdce1f0c7111dddf16d79177e040aa57df9916b"
+  },
+  "area": "eastern_pkwy",
+  "day": 188,
+  "year": 2026,
+  "clock": "12:00",
+  "years": [
+    1996,
+    1951,
+    2024,
+    1924
+  ],
+  "drag": [
+    327,
+    373
+  ],
+  "poses": [
+    "blocked",
+    "above"
+  ],
+  "above": "same target, distance and azimuth. Elevation 74 degrees. First fresh elevated control from the obstructed R1AJ pose. Select before seeing any new pixels.",
+  "modes": [
+    "all",
+    "tag",
+    "terrain",
+    "photoWithModels",
+    "repeat",
+    "image"
+  ],
+  "measure": "R1AJ central projected window unchanged. Score all four dates at both poses. Ordinary repeat hashes, 3 by 3 erosion on green mask, n>100 and retained >=25%, correct projection beats all eight alternatives. Also reject each of 12 isolated wrong years per pose. Preserve all failures. Verify return with 1996 ordinary frame.",
+  "screen": "Separate on-demand ground estimate. Percent of ground screen samples still visible among those visible when only terrain is drawn. Warn below 50%, report unavailable when no support or error. Compare to higher camera. No date inference or historical acceptance from this metric.",
+  "ui": "Require all exact scope and direct-reference combinations across all areas. Both Arch source plates invoke both phase controls. Compare the plate raster, restore zoom and keyboard focus. Retain all failure, rejection and legacy fixtures.",
+  "accepted": 0,
+  "public": false
+}

@@ -1,0 +1,28 @@
+.review #open-camera {width:100%;margin-top:7px}
+#camera-review {background:#0f202b;color:#eff6f8;padding:18px 24px;max-width:none;width:min(97vw,1430px);border:1px solid #385365;border-radius:16px;max-height:96dvh;margin:auto;font:15px/1.45 system-ui,sans-serif;overscroll-behavior:contain}
+#camera-review::backdrop {background:#030b12ed}
+#camera-review :is(header,.p-row){display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+#camera-review header {margin-bottom:14px}
+#camera-review h2 {font-size:25px;letter-spacing:-.6px;line-height:1.25;margin:0}
+#camera-review small {color:#80eee0;font-weight:600;letter-spacing:.07em}
+#camera-review header div {margin-right:auto}
+#camera-review .p-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+#camera-review section {min-width:0}
+#camera-review :is(button,select){background:#172f3d;border:1px solid #446175;color:inherit;min-width:44px;min-height:44px;border-radius:8px;padding:6px 10px;font:inherit;max-width:100%;cursor:pointer}
+#camera-review :is(button:hover,button[aria-pressed=true]){color:#072427;background:#8ee6d8}
+#camera-review :focus-visible {outline:3px solid #ffcc76}
+#camera-review .p-row select {flex:auto}
+#camera-review .p-frame{position:relative;background:#07141e;margin:9px 0;border:1px solid #284c5b;border-radius:6px;overflow:hidden}
+#camera-review canvas {display:block;width:100%;height:auto;aspect-ratio:1.5}
+#p-hold {position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:100%;text-align:center;color:#ffd197}
+#camera-review p {color:#d0dfe4;margin:12px 0}
+#p-bins {font-size:14px}
+#camera-review summary {padding:11px 0;min-height:44px;cursor:pointer}
+#p-error {position:sticky;bottom:0;background:#4d241c;color:#ffdfbb;padding:8px}
+@media(max-width:850px) {
+  #camera-review .p-grid {grid-template-columns:minmax(0,1fr)}
+  #camera-review {padding:12px;font-size:14px}
+  #camera-review h2 {font-size:20px}
+  #p-area {width:100%;order:2}
+}
+#p-cw,#p-ccw,#p-stop {margin-top:7px}

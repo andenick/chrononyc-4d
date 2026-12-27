@@ -1,0 +1,115 @@
+{
+  "public": false,
+  "accepted": false,
+  "app": "aecdd0cde8304b0be65d9881eb5294efc28f3a600db7fa73dd58758dbc2799fc",
+  "events": [
+    {
+      "case": "reject-1951",
+      "site": "Eastern Parkway",
+      "state": "error",
+      "caption": "",
+      "year": "1951",
+      "content": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "case": "retry-1951",
+      "site": "Eastern Parkway",
+      "state": "ready",
+      "caption": "BK01 \u00b7 Northwest grid",
+      "year": "1951",
+      "content": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": "reject-2024",
+      "site": "Eastern Parkway",
+      "state": "error",
+      "caption": "",
+      "year": "1924",
+      "content": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "case": "retry-2024",
+      "site": "Eastern Parkway",
+      "state": "ready",
+      "caption": "BK01 \u00b7 Northwest grid",
+      "year": "1924",
+      "content": [
+        true,
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "case": "rapid",
+      "site": "Eastern Parkway",
+      "state": "ready",
+      "caption": "BK01 \u00b7 Northwest grid",
+      "year": "1951",
+      "content": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": "navigate",
+      "site": "33rd St & 31st Ave",
+      "state": "ready",
+      "caption": "QN01 \u00b7 29 St at 30 Dr",
+      "year": "1924",
+      "content": [
+        true,
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "case": "reopen",
+      "site": "33rd St & 31st Ave",
+      "state": "ready",
+      "caption": "QN01 \u00b7 29 St at 30 Dr",
+      "year": "1924",
+      "content": [
+        true,
+        true,
+        false,
+        true,
+        true
+      ]
+    }
+  ],
+  "errors": [],
+  "files": {
+    "navigate.jpg": "835893c22ad66586728923695043258306294fabb992face0fbc03a2cf3fe142",
+    "rapid.jpg": "28a6a94b530b869ee8554eb2c552d3395b17857e3f926f9de8532997ada73fbc",
+    "reject-1951.jpg": "a80f2d1f95642081700a517a417d57cb9149c53729f3c3862bfaffd2fa48dcc9",
+    "reject-2024.jpg": "a2fbbef1a88b44b8d454adf3341184899e7ee8a4119d40555afe3f76880c1d0f",
+    "reopen.jpg": "835893c22ad66586728923695043258306294fabb992face0fbc03a2cf3fe142",
+    "retry-1951.jpg": "b4adc317d8d2d5714cc724d4a0e7f73a7bad3a78fc59385368c3fe8dab4bf5f3",
+    "retry-2024.jpg": "4982a766ec44a161c16b159e81f387c758a6fcd6403fad1cf64cea77a69ae84e"
+  }
+}

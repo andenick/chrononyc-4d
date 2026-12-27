@@ -1,0 +1,71 @@
+#unresolved {
+  color-scheme:dark;color:#ebf5fa;background:#10232f;border:1px solid #506975;
+  border-radius:14px;width:min(1140px,97vw);max-width:none;max-height:96dvh;
+  padding:16px;margin:auto;box-sizing:border-box;overflow:auto;overscroll-behavior:contain;
+  font:14px/1.43 system-ui,sans-serif;
+}
+#unresolved::backdrop{background:rgba(1,10,17,.86)}
+#unresolved *{box-sizing:border-box}
+#unresolved .u-head,#unresolved .u-move,#u-modes{display:flex;align-items:center;justify-content:space-between;gap:6px}
+#unresolved .u-head{margin-bottom:14px}
+#unresolved :is(p,h2){margin:0}
+#unresolved h2{font-size:22px;font-weight:550}
+#u-area,#u-width{font:600 12px/1.5 system-ui;color:#78ddcc}
+#unresolved .u-layout{display:grid;grid-template-columns:296px minmax(0,1fr);gap:20px}
+#unresolved :is(button,select){font:inherit;min-height:44px;min-width:0;cursor:pointer;background:#213c4c;color:inherit;
+  border:1px solid #506976;border-radius:7px;padding:8px 11px}
+#unresolved :is(select,button):focus-visible{outline:2px solid #ffcc57;outline-offset:2px}
+#unresolved select{width:100%;margin:5px 0 10px}
+#unresolved button[disabled]{opacity:.45;cursor:default}
+#u-modes{margin-top:16px}
+#u-modes button{flex:1;padding:6px 2px}
+#u-modes [aria-pressed=true]{background:#f0f6f9;color:#142532;font-weight:650}
+#u-modes [data-trace=held][aria-pressed=true]{background:#ffcb45}
+#u-modes [data-trace=current][aria-pressed=true]{background:#40f4dd}
+#u-status{margin:10px 0 12px;font-weight:600}
+#unresolved .u-detail{background:#172f3e;padding:14px;overflow-wrap:anywhere;border-radius:10px}
+#unresolved .u-detail p,#unresolved .u-foot p{margin-top:9px}
+#u-label{font-size:17px}
+#u-why{color:#ffdc90}
+#u-id,#unresolved .u-foot{font-size:12px;color:#bfd3db;white-space:pre-line}
+#u-grid{display:grid;align-self:start;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-width:min(790px,calc(96dvh - 100px));width:100%;justify-self:center}
+#u-grid figure{display:block;position:relative;margin:0;aspect-ratio:1}
+#u-grid canvas{display:block;width:100%;height:auto;aspect-ratio:1;border-radius:8px;background:#071820}
+#u-grid figcaption{position:absolute;top:6px;left:6px;padding:4px 10px;background:#071820ed;color:#fff;border-radius:6px;font-weight:650}
+@media(max-width:800px){
+  #unresolved{padding:12px;font-size:14px}
+  #unresolved .u-layout{display:flex;flex-direction:column;gap:7px}
+  #u-sidebar{display:contents}
+  #u-grid{order:1;max-width:none;gap:4px}
+  #unresolved .u-detail,#unresolved .u-foot{order:2}
+  #unresolved .u-head{margin-bottom:6px}
+  #unresolved select,#u-modes,#u-status{margin:0}
+  #u-grid figcaption{font-size:12px;padding:2px 5px}
+  #unresolved h2{font-size:18px}
+}
+
+#unresolved #u-second{margin-top:6px;width:100%;color:#75f9df}
+#unresolved #u-second[aria-pressed=true]{color:#142532;background:#40f4dd;font-weight:650}
+#unresolved #u-second[hidden]{display:none}
+
+#unresolved #u-frontage {background:#194e50;width:100%;margin-bottom:8px;color:#bdfff6}
+#frontage {box-sizing:border-box;width:min(1100px,97vw);max-width:none;max-height:96dvh;
+  margin:auto;overflow:auto;padding:19px;background:#0f222e;color:#e4f0f4;
+  font:14px/1.48 system-ui,sans-serif;border:1px solid #546773;border-radius:12px}
+#frontage::backdrop {background:#040e17ed}
+#frontage header {display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+#frontage h2 {margin:2px 0;font-size:clamp(19px,3.2vw,28px);line-height:1.2}
+#frontage small,#frontage figcaption {color:#91ebdc;font-weight:600}
+#frontage small {letter-spacing:.08em}
+#frontage button {padding:10px 13px;min-height:44px;border-radius:8px;background:#224356;
+  color:inherit;font:inherit;border:1px solid #6591a8;cursor:pointer}
+#frontage button:focus-visible {outline:2px solid #ffe7a9}
+#frontage section:not([hidden]) {display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:20px;margin-top:16px}
+#frontage figure {margin:0}
+#frontage canvas {display:block;max-width:100%;height:auto;margin-top:6px;border-radius:5px}
+#frontage footer {font-size:12px;color:#b2c6d7;border-top:1px solid #334a59;padding-top:10px}
+#frontage .frontage-limit {color:#ffda8a}
+@media(max-width:650px){
+  #frontage {padding:13px}
+  #frontage section:not([hidden]) {grid-template-columns:minmax(0,1fr);gap:8px}
+}

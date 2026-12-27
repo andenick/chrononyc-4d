@@ -1,0 +1,4169 @@
+{
+  "public": false,
+  "historical_approval": false,
+  "baseline": true,
+  "flows": [
+    {
+      "case": "study",
+      "mobile": false,
+      "area": "eastern_pkwy",
+      "steps": {
+        "before": {
+          "events": [],
+          "lost": false,
+          "state": "ready",
+          "year": "1924",
+          "draws": 2,
+          "meshes": 1,
+          "selection": "visible",
+          "area": "eastern_pkwy",
+          "pose": null,
+          "wipe": "0,466,932",
+          "label": "Aerial mosaic \u00b7 1898-12-31 schematic study",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924",
+          "layer": "mass",
+          "phase": true,
+          "date": "1898-12-31",
+          "selected": "bldg_bk_gap_arch_1892",
+          "split": "50",
+          "pressed": "1924",
+          "viewport": [
+            1280,
+            720
+          ],
+          "orientation": "landscape-primary",
+          "box": [
+            0,
+            67,
+            932,
+            653
+          ],
+          "client": [
+            932,
+            653
+          ],
+          "pixels": [
+            932,
+            653
+          ],
+          "buffer": [
+            932,
+            653
+          ],
+          "dpr": 1,
+          "overflow": false,
+          "frame": "1280-study-before.png",
+          "sha256": "b605275263c7b665ccb4ec3dae6d4c9aa37cf4b57889b33fb8a91740a12834e8",
+          "sample_bounds": [
+            186,
+            302,
+            746,
+            498
+          ],
+          "colors": 571,
+          "sample": "3a81ca1605a9a12b39615226bb259d565e927c5c14a68f80174c2e74bef7a5da"
+        },
+        "lost": {
+          "events": [
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 2034
+            }
+          ],
+          "lost": true,
+          "state": "ready",
+          "year": "1924",
+          "draws": 2,
+          "meshes": 1,
+          "selection": "visible",
+          "area": "eastern_pkwy",
+          "pose": null,
+          "wipe": "0,466,932",
+          "label": "Aerial mosaic \u00b7 1898-12-31 schematic study",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924",
+          "layer": "mass",
+          "phase": true,
+          "date": "1898-12-31",
+          "selected": "bldg_bk_gap_arch_1892",
+          "split": "50",
+          "pressed": "1924",
+          "viewport": [
+            1280,
+            720
+          ],
+          "orientation": "landscape-primary",
+          "box": [
+            0,
+            67,
+            932,
+            653
+          ],
+          "client": [
+            932,
+            653
+          ],
+          "pixels": [
+            932,
+            653
+          ],
+          "buffer": [
+            0,
+            0
+          ],
+          "dpr": 1,
+          "overflow": false,
+          "frame": "1280-study-lost.png",
+          "sha256": "1fc718d39f000852c862add908a3d92edcc0607bdc5c3ea899f77327aa80f2e3",
+          "sample_bounds": [
+            186,
+            302,
+            746,
+            498
+          ],
+          "colors": 1,
+          "sample": "1a279a956dc0952b87c13a923f78c4a6e66c753137814ec7fe29527ccac28e15"
+        },
+        "restored": {
+          "events": [
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 2034
+            },
+            {
+              "type": "webglcontextrestored",
+              "trusted": true,
+              "prevented": false,
+              "lost": false,
+              "ms": 2582
+            }
+          ],
+          "lost": false,
+          "state": "ready",
+          "year": "1924",
+          "draws": 2,
+          "meshes": 1,
+          "selection": "visible",
+          "area": "eastern_pkwy",
+          "pose": null,
+          "wipe": "0,466,932",
+          "label": "Aerial mosaic \u00b7 1898-12-31 schematic study",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924",
+          "layer": "mass",
+          "phase": true,
+          "date": "1898-12-31",
+          "selected": "bldg_bk_gap_arch_1892",
+          "split": "50",
+          "pressed": "1924",
+          "viewport": [
+            1280,
+            720
+          ],
+          "orientation": "landscape-primary",
+          "box": [
+            0,
+            67,
+            932,
+            653
+          ],
+          "client": [
+            932,
+            653
+          ],
+          "pixels": [
+            932,
+            653
+          ],
+          "buffer": [
+            932,
+            653
+          ],
+          "dpr": 1,
+          "overflow": false,
+          "frame": "1280-study-restored.png",
+          "sha256": "1fc718d39f000852c862add908a3d92edcc0607bdc5c3ea899f77327aa80f2e3",
+          "sample_bounds": [
+            186,
+            302,
+            746,
+            498
+          ],
+          "colors": 1,
+          "sample": "1a279a956dc0952b87c13a923f78c4a6e66c753137814ec7fe29527ccac28e15"
+        },
+        "zoom": {
+          "events": [
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 2034
+            },
+            {
+              "type": "webglcontextrestored",
+              "trusted": true,
+              "prevented": false,
+              "lost": false,
+              "ms": 2582
+            }
+          ],
+          "lost": false,
+          "state": "ready",
+          "year": "1924",
+          "draws": 2,
+          "meshes": 1,
+          "selection": "visible",
+          "area": "eastern_pkwy",
+          "pose": null,
+          "wipe": "0,466,932",
+          "label": "Aerial mosaic \u00b7 1898-12-31 schematic study",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924",
+          "layer": "mass",
+          "phase": true,
+          "date": "1898-12-31",
+          "selected": "bldg_bk_gap_arch_1892",
+          "split": "50",
+          "pressed": "1924",
+          "viewport": [
+            1280,
+            720
+          ],
+          "orientation": "landscape-primary",
+          "box": [
+            0,
+            67,
+            932,
+            653
+          ],
+          "client": [
+            932,
+            653
+          ],
+          "pixels": [
+            932,
+            653
+          ],
+          "buffer": [
+            932,
+            653
+          ],
+          "dpr": 1,
+          "overflow": false,
+          "frame": "1280-study-zoom.png",
+          "sha256": "a8834ca358b26e025f106876f94d7e1a77ca508128927f29c99579b9146c2d6c",
+          "sample_bounds": [
+            186,
+            302,
+            746,
+            498
+          ],
+          "colors": 486,
+          "sample": "89afcce418f3129de18d47847e299385cb42a42f4ea01aed1d4f53c7815e44e9"
+        },
+        "inverse": {
+          "events": [
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 2034
+            },
+            {
+              "type": "webglcontextrestored",
+              "trusted": true,
+              "prevented": false,
+              "lost": false,
+              "ms": 2582
+            }
+          ],
+          "lost": false,
+          "state": "ready",
+          "year": "1924",
+          "draws": 2,
+          "meshes": 1,
+          "selection": "visible",
+          "area": "eastern_pkwy",
+          "pose": null,
+          "wipe": "0,466,932",
+          "label": "Aerial mosaic \u00b7 1898-12-31 schematic study",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924",
+          "layer": "mass",
+          "phase": true,
+          "date": "1898-12-31",
+          "selected": "bldg_bk_gap_arch_1892",
+          "split": "50",
+          "pressed": "1924",
+          "viewport": [
+            1280,
+            720
+          ],
+          "orientation": "landscape-primary",
+          "box": [
+            0,
+            67,
+            932,
+            653
+          ],
+          "client": [
+            932,
+            653
+          ],
+          "pixels": [
+            932,
+            653
+          ],
+          "buffer": [
+            932,
+            653
+          ],
+          "dpr": 1,
+          "overflow": false,
+          "frame": "1280-study-inverse.png",
+          "sha256": "58c0211b4b22d11725e36e29e8bb5b0092b5fca0b0e78a58a662877d0b4aefcf",
+          "sample_bounds": [
+            186,
+            302,
+            746,
+            498
+          ],
+          "colors": 571,
+          "sample": "3a81ca1605a9a12b39615226bb259d565e927c5c14a68f80174c2e74bef7a5da"
+        },
+        "lost-again": {
+          "events": [
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 2034
+            },
+            {
+              "type": "webglcontextrestored",
+              "trusted": true,
+              "prevented": false,
+              "lost": false,
+              "ms": 2582
+            },
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 4315
+            }
+          ],
+          "lost": true,
+          "state": "ready",
+          "year": "1924",
+          "draws": 2,
+          "meshes": 1,
+          "selection": "visible",
+          "area": "eastern_pkwy",
+          "pose": null,
+          "wipe": "0,466,932",
+          "label": "Aerial mosaic \u00b7 1898-12-31 schematic study",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924",
+          "layer": "mass",
+          "phase": true,
+          "date": "1898-12-31",
+          "selected": "bldg_bk_gap_arch_1892",
+          "split": "50",
+          "pressed": "1924",
+          "viewport": [
+            1280,
+            720
+          ],
+          "orientation": "landscape-primary",
+          "box": [
+            0,
+            67,
+            932,
+            653
+          ],
+          "client": [
+            932,
+            653
+          ],
+          "pixels": [
+            932,
+            653
+          ],
+          "buffer": [
+            0,
+            0
+          ],
+          "dpr": 1,
+          "overflow": false,
+          "frame": "1280-study-lost-again.png",
+          "sha256": "06c6171738bd472df540bd7b1d15f31694cffea222199388222a14ba54743db1",
+          "sample_bounds": [
+            186,
+            302,
+            746,
+            498
+          ],
+          "colors": 1,
+          "sample": "1a279a956dc0952b87c13a923f78c4a6e66c753137814ec7fe29527ccac28e15"
+        },
+        "restored-again": {
+          "events": [
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 2034
+            },
+            {
+              "type": "webglcontextrestored",
+              "trusted": true,
+              "prevented": false,
+              "lost": false,
+              "ms": 2582
+            },
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 4315
+            },
+            {
+              "type": "webglcontextrestored",
+              "trusted": true,
+              "prevented": false,
+              "lost": false,
+              "ms": 4593
+            }
+          ],
+          "lost": false,
+          "state": "ready",
+          "year": "1924",
+          "draws": 2,
+          "meshes": 1,
+          "selection": "visible",
+          "area": "eastern_pkwy",
+          "pose": null,
+          "wipe": "0,466,932",
+          "label": "Aerial mosaic \u00b7 1898-12-31 schematic study",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924",
+          "layer": "mass",
+          "phase": true,
+          "date": "1898-12-31",
+          "selected": "bldg_bk_gap_arch_1892",
+          "split": "50",
+          "pressed": "1924",
+          "viewport": [
+            1280,
+            720
+          ],
+          "orientation": "landscape-primary",
+          "box": [
+            0,
+            67,
+            932,
+            653
+          ],
+          "client": [
+            932,
+            653
+          ],
+          "pixels": [
+            932,
+            653
+          ],
+          "buffer": [
+            932,
+            653
+          ],
+          "dpr": 1,
+          "overflow": false,
+          "frame": "1280-study-restored-again.png",
+          "sha256": "06c6171738bd472df540bd7b1d15f31694cffea222199388222a14ba54743db1",
+          "sample_bounds": [
+            186,
+            302,
+            746,
+            498
+          ],
+          "colors": 1,
+          "sample": "1a279a956dc0952b87c13a923f78c4a6e66c753137814ec7fe29527ccac28e15"
+        }
+      },
+      "checks_failed": [
+        "lost wrong loss state",
+        "lost stale visible content claim",
+        "lost stale projection claim",
+        "lost missing visible pause warning",
+        "restored blank or invalid draw count",
+        "restored different rendered pixels",
+        "lost-again wrong loss state",
+        "lost-again stale visible content claim",
+        "lost-again stale projection claim",
+        "lost-again missing visible pause warning",
+        "restored-again blank or invalid draw count",
+        "restored-again different rendered pixels"
+      ],
+      "requests": [
+        {
+          "path": "index.html"
+        },
+        {
+          "path": "review/eastern_pkwy/scene.json"
+        },
+        {
+          "path": "review/eastern_pkwy/1924.webp"
+        },
+        {
+          "path": "tilesets/pilot_zone_b_eastern_pkwy/meshes/bldg_bk_gap_arch_1892.glb"
+        },
+        {
+          "path": "tilesets/pilot_zone_b_eastern_pkwy/meshes/bldg_bk_central_library_1941.glb"
+        },
+        {
+          "path": "review/studies/bldg_bk_gap_arch_1892-1898.glb"
+        }
+      ],
+      "failed_transfers": [],
+      "console": [],
+      "page_errors": []
+    },
+    {
+      "case": "during",
+      "mobile": false,
+      "area": "union_square",
+      "steps": {
+        "before": {
+          "events": [],
+          "lost": false,
+          "state": "ready",
+          "year": "1924",
+          "draws": 1,
+          "meshes": 0,
+          "selection": "",
+          "area": "union_square",
+          "pose": null,
+          "wipe": "176,466,756",
+          "label": "Aerial mosaic",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924",
+          "layer": "photo",
+          "phase": false,
+          "date": "2026-12-26",
+          "selected": "",
+          "split": "50",
+          "pressed": "1924",
+          "viewport": [
+            1280,
+            720
+          ],
+          "orientation": "landscape-primary",
+          "box": [
+            0,
+            67,
+            932,
+            653
+          ],
+          "client": [
+            932,
+            653
+          ],
+          "pixels": [
+            932,
+            653
+          ],
+          "buffer": [
+            932,
+            653
+          ],
+          "dpr": 1,
+          "overflow": false,
+          "frame": "1280-during-before.png",
+          "sha256": "48515daafc226f118721e48eceb8c71e68b0f2eb71cce1a7c28df1f0a28defbd",
+          "sample_bounds": [
+            186,
+            302,
+            746,
+            498
+          ],
+          "colors": 226,
+          "sample": "214d1c6d8b92492d622b68ef1408027b746050a8e4844e1fbd0d28fa788d0be3"
+        },
+        "loading": {
+          "events": [],
+          "lost": false,
+          "state": "loading",
+          "year": "",
+          "draws": 0,
+          "meshes": 0,
+          "selection": "",
+          "area": "union_square",
+          "pose": null,
+          "wipe": "176,466,756",
+          "label": "Waiting for reference",
+          "alert": "",
+          "busy": "true",
+          "vintage": "1951",
+          "layer": "photo",
+          "phase": false,
+          "date": "2026-12-26",
+          "selected": "",
+          "split": "50",
+          "pressed": "1951",
+          "viewport": [
+            1280,
+            720
+          ],
+          "orientation": "landscape-primary",
+          "box": [
+            0,
+            67,
+            932,
+            653
+          ],
+          "client": [
+            932,
+            653
+          ],
+          "pixels": [
+            932,
+            653
+          ],
+          "buffer": [
+            932,
+            653
+          ],
+          "dpr": 1,
+          "overflow": false,
+          "frame": "1280-during-loading.png",
+          "sha256": "7a28744011a0c4677a4a9b16a26767ca0ea575479b68c628b08334449d7082fe",
+          "sample_bounds": [
+            186,
+            302,
+            746,
+            498
+          ],
+          "colors": 296,
+          "sample": "e64ce02a9393fa2c4718fdcf0a02fbbe73553fdeac99cd6353935740a0a503aa"
+        },
+        "lost": {
+          "events": [
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 1249
+            }
+          ],
+          "lost": true,
+          "state": "loading",
+          "year": "",
+          "draws": 0,
+          "meshes": 0,
+          "selection": "",
+          "area": "union_square",
+          "pose": null,
+          "wipe": "176,466,756",
+          "label": "Waiting for reference",
+          "alert": "",
+          "busy": "true",
+          "vintage": "1951",
+          "layer": "photo",
+          "phase": false,
+          "date": "2026-12-26",
+          "selected": "",
+          "split": "50",
+          "pressed": "1951",
+          "viewport": [
+            1280,
+            720
+          ],
+          "orientation": "landscape-primary",
+          "box": [
+            0,
+            67,
+            932,
+            653
+          ],
+          "client": [
+            932,
+            653
+          ],
+          "pixels": [
+            932,
+            653
+          ],
+          "buffer": [
+            0,
+            0
+          ],
+          "dpr": 1,
+          "overflow": false,
+          "frame": "1280-during-lost.png",
+          "sha256": "cd49d931e744d23638ef62cab60b5976dad4508374df328fcadde4fce1698ba0",
+          "sample_bounds": [
+            186,
+            302,
+            746,
+            498
+          ],
+          "colors": 295,
+          "sample": "8c9d261788ae9431fa477d4c952ba1f0063109793b99271dfc243b2ba81fd006"
+        },
+        "delivered-while-lost": {
+          "events": [
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 1249
+            }
+          ],
+          "lost": true,
+          "state": "ready",
+          "year": "1951",
+          "draws": 0,
+          "meshes": 0,
+          "selection": "",
+          "area": "union_square",
+          "pose": null,
+          "wipe": "176,466,756",
+          "label": "Aerial mosaic",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1951",
+          "layer": "photo",
+          "phase": false,
+          "date": "2026-12-26",
+          "selected": "",
+          "split": "50",
+          "pressed": "1951",
+          "viewport": [
+            1280,
+            720
+          ],
+          "orientation": "landscape-primary",
+          "box": [
+            0,
+            67,
+            932,
+            653
+          ],
+          "client": [
+            932,
+            653
+          ],
+          "pixels": [
+            932,
+            653
+          ],
+          "buffer": [
+            0,
+            0
+          ],
+          "dpr": 1,
+          "overflow": false,
+          "frame": "1280-during-delivered-while-lost.png",
+          "sha256": "af4a35bd212c3efa991f23effa0a6f14a9ccfb67daf95478d8d6a0d6972ebf05",
+          "sample_bounds": [
+            186,
+            302,
+            746,
+            498
+          ],
+          "colors": 1,
+          "sample": "1a279a956dc0952b87c13a923f78c4a6e66c753137814ec7fe29527ccac28e15"
+        }
+      },
+      "checks_failed": [
+        "lost wrong loss state",
+        "lost stale projection claim",
+        "lost missing visible pause warning",
+        "delivered-while-lost wrong loss state",
+        "delivered-while-lost stale visible content claim",
+        "delivered-while-lost stale projection claim",
+        "delivered-while-lost missing visible pause warning",
+        "Page.wait_for_function: Timeout 13000ms exceeded."
+      ],
+      "requests": [
+        {
+          "path": "index.html"
+        },
+        {
+          "path": "review/union_square/scene.json"
+        },
+        {
+          "path": "review/union_square/1924.webp"
+        },
+        {
+          "path": "review/union_square/1951.webp",
+          "held": true
+        }
+      ],
+      "failed_transfers": [],
+      "console": [],
+      "page_errors": []
+    },
+    {
+      "case": "superseded",
+      "mobile": false,
+      "area": "union_square",
+      "steps": {
+        "before": {
+          "events": [],
+          "lost": false,
+          "state": "ready",
+          "year": "1924",
+          "draws": 1,
+          "meshes": 0,
+          "selection": "",
+          "area": "union_square",
+          "pose": null,
+          "wipe": "176,466,756",
+          "label": "Aerial mosaic",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924",
+          "layer": "photo",
+          "phase": false,
+          "date": "2026-12-26",
+          "selected": "",
+          "split": "50",
+          "pressed": "1924",
+          "viewport": [
+            1280,
+            720
+          ],
+          "orientation": "landscape-primary",
+          "box": [
+            0,
+            67,
+            932,
+            653
+          ],
+          "client": [
+            932,
+            653
+          ],
+          "pixels": [
+            932,
+            653
+          ],
+          "buffer": [
+            932,
+            653
+          ],
+          "dpr": 1,
+          "overflow": false,
+          "frame": "1280-superseded-before.png",
+          "sha256": "c7cddc3f7b8c2c84d2f82b2cb4d82e99fa17799f9da7f634f3b1b51b12f1eafe",
+          "sample_bounds": [
+            186,
+            302,
+            746,
+            498
+          ],
+          "colors": 226,
+          "sample": "214d1c6d8b92492d622b68ef1408027b746050a8e4844e1fbd0d28fa788d0be3"
+        },
+        "loading": {
+          "events": [],
+          "lost": false,
+          "state": "loading",
+          "year": "",
+          "draws": 0,
+          "meshes": 0,
+          "selection": "",
+          "area": "union_square",
+          "pose": null,
+          "wipe": "176,466,756",
+          "label": "Waiting for reference",
+          "alert": "",
+          "busy": "true",
+          "vintage": "1951",
+          "layer": "photo",
+          "phase": false,
+          "date": "2026-12-26",
+          "selected": "",
+          "split": "50",
+          "pressed": "1951",
+          "viewport": [
+            1280,
+            720
+          ],
+          "orientation": "landscape-primary",
+          "box": [
+            0,
+            67,
+            932,
+            653
+          ],
+          "client": [
+            932,
+            653
+          ],
+          "pixels": [
+            932,
+            653
+          ],
+          "buffer": [
+            932,
+            653
+          ],
+          "dpr": 1,
+          "overflow": false,
+          "frame": "1280-superseded-loading.png",
+          "sha256": "7a28744011a0c4677a4a9b16a26767ca0ea575479b68c628b08334449d7082fe",
+          "sample_bounds": [
+            186,
+            302,
+            746,
+            498
+          ],
+          "colors": 296,
+          "sample": "e64ce02a9393fa2c4718fdcf0a02fbbe73553fdeac99cd6353935740a0a503aa"
+        },
+        "lost": {
+          "events": [
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 1558
+            }
+          ],
+          "lost": true,
+          "state": "loading",
+          "year": "",
+          "draws": 0,
+          "meshes": 0,
+          "selection": "",
+          "area": "union_square",
+          "pose": null,
+          "wipe": "176,466,756",
+          "label": "Waiting for reference",
+          "alert": "",
+          "busy": "true",
+          "vintage": "1951",
+          "layer": "photo",
+          "phase": false,
+          "date": "2026-12-26",
+          "selected": "",
+          "split": "50",
+          "pressed": "1951",
+          "viewport": [
+            1280,
+            720
+          ],
+          "orientation": "landscape-primary",
+          "box": [
+            0,
+            67,
+            932,
+            653
+          ],
+          "client": [
+            932,
+            653
+          ],
+          "pixels": [
+            932,
+            653
+          ],
+          "buffer": [
+            0,
+            0
+          ],
+          "dpr": 1,
+          "overflow": false,
+          "frame": "1280-superseded-lost.png",
+          "sha256": "cd49d931e744d23638ef62cab60b5976dad4508374df328fcadde4fce1698ba0",
+          "sample_bounds": [
+            186,
+            302,
+            746,
+            498
+          ],
+          "colors": 295,
+          "sample": "8c9d261788ae9431fa477d4c952ba1f0063109793b99271dfc243b2ba81fd006"
+        },
+        "new-intent": {
+          "events": [
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 1558
+            }
+          ],
+          "lost": true,
+          "state": "loading",
+          "year": "",
+          "draws": 0,
+          "meshes": 0,
+          "selection": "",
+          "area": "union_square",
+          "pose": null,
+          "wipe": "176,466,756",
+          "label": "Waiting for reference",
+          "alert": "",
+          "busy": "true",
+          "vintage": "1996",
+          "layer": "photo",
+          "phase": false,
+          "date": "2026-12-26",
+          "selected": "",
+          "split": "50",
+          "pressed": "1996",
+          "viewport": [
+            1280,
+            720
+          ],
+          "orientation": "landscape-primary",
+          "box": [
+            0,
+            67,
+            932,
+            653
+          ],
+          "client": [
+            932,
+            653
+          ],
+          "pixels": [
+            932,
+            653
+          ],
+          "buffer": [
+            0,
+            0
+          ],
+          "dpr": 1,
+          "overflow": false,
+          "frame": "1280-superseded-new-intent.png",
+          "sha256": "3b132963c51203c91542d08c142cf9a31a7c8e83d184958d671f115edef5979c",
+          "sample_bounds": [
+            186,
+            302,
+            746,
+            498
+          ],
+          "colors": 295,
+          "sample": "8c9d261788ae9431fa477d4c952ba1f0063109793b99271dfc243b2ba81fd006"
+        }
+      },
+      "checks_failed": [
+        "lost wrong loss state",
+        "lost stale projection claim",
+        "lost missing visible pause warning",
+        "new-intent wrong loss state",
+        "new-intent stale projection claim",
+        "new-intent missing visible pause warning",
+        "Page.wait_for_function: Timeout 13000ms exceeded."
+      ],
+      "requests": [
+        {
+          "path": "index.html"
+        },
+        {
+          "path": "review/union_square/scene.json"
+        },
+        {
+          "path": "review/union_square/1924.webp"
+        },
+        {
+          "path": "review/union_square/1951.webp",
+          "held": true
+        },
+        {
+          "path": "review/union_square/1996.webp"
+        }
+      ],
+      "failed_transfers": [
+        {
+          "path": "/review/union_square/1951.webp",
+          "error": "net::ERR_ABORTED"
+        }
+      ],
+      "console": [],
+      "page_errors": []
+    },
+    {
+      "case": "fixed",
+      "mobile": false,
+      "area": "astoria_33_31",
+      "steps": {
+        "before": {
+          "events": [],
+          "lost": false,
+          "state": "ready",
+          "year": "1924",
+          "draws": 1,
+          "meshes": 0,
+          "selection": "",
+          "area": "astoria_33_31",
+          "pose": {
+            "family": "V-QN-01",
+            "title": "33rd & 31st",
+            "basis": "Centerlines 9130, 9131, 24511 and 190748",
+            "width": 120,
+            "span": 119.9642297659255,
+            "north": -0.012287029549488798,
+            "center": [
+              0,
+              0
+            ],
+            "wgs84": [
+              -73.921881438,
+              40.763582639
+            ],
+            "height_datum": null,
+            "accepted": false,
+            "xyz": [
+              1.7201408539800527e-05,
+              -0.001399894321366446,
+              1399.9999999996567
+            ],
+            "quaternion": [
+              4.999905642659856e-07,
+              3.071738064167674e-09,
+              0.006143476129197695,
+              0.9999811286723365
+            ],
+            "near": 1,
+            "far": 4000,
+            "projection": [
+              0.016671636236088083,
+              0,
+              0,
+              0,
+              0,
+              0.023794739620266604,
+              0,
+              0,
+              0,
+              0,
+              -0.0005001250312578145,
+              0,
+              0,
+              0,
+              -1.0005001250312577,
+              1
+            ],
+            "css": [
+              932,
+              653
+            ],
+            "pixels": [
+              932,
+              653
+            ],
+            "dpr": 1,
+            "origin": "local scene metres",
+            "distortion": "none",
+            "crop": "full canvas"
+          },
+          "wipe": "0,466,932",
+          "label": "Aerial mosaic",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924",
+          "layer": "photo",
+          "phase": false,
+          "date": "2026-12-26",
+          "selected": "",
+          "split": "50",
+          "pressed": "1924",
+          "viewport": [
+            1280,
+            720
+          ],
+          "orientation": "landscape-primary",
+          "box": [
+            0,
+            67,
+            932,
+            653
+          ],
+          "client": [
+            932,
+            653
+          ],
+          "pixels": [
+            932,
+            653
+          ],
+          "buffer": [
+            932,
+            653
+          ],
+          "dpr": 1,
+          "overflow": false,
+          "frame": "1280-fixed-before.png",
+          "sha256": "79751b406e3ab739ec0f1c1e785d70bfc60f91f8a911d2eaf9373cb66adc17e3",
+          "sample_bounds": [
+            186,
+            302,
+            746,
+            498
+          ],
+          "colors": 181,
+          "sample": "89698e5cf7131ac1b807d4c375bc9ec2fec98989de4aae938599d28cbcfe99eb",
+          "projected_span": 119.9642297659255
+        },
+        "lost": {
+          "events": [
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 1113
+            }
+          ],
+          "lost": true,
+          "state": "ready",
+          "year": "1924",
+          "draws": 1,
+          "meshes": 0,
+          "selection": "",
+          "area": "astoria_33_31",
+          "pose": {
+            "family": "V-QN-01",
+            "title": "33rd & 31st",
+            "basis": "Centerlines 9130, 9131, 24511 and 190748",
+            "width": 120,
+            "span": 119.9642297659255,
+            "north": -0.012287029549488798,
+            "center": [
+              0,
+              0
+            ],
+            "wgs84": [
+              -73.921881438,
+              40.763582639
+            ],
+            "height_datum": null,
+            "accepted": false,
+            "xyz": [
+              1.7201408539800527e-05,
+              -0.001399894321366446,
+              1399.9999999996567
+            ],
+            "quaternion": [
+              4.999905642659856e-07,
+              3.071738064167674e-09,
+              0.006143476129197695,
+              0.9999811286723365
+            ],
+            "near": 1,
+            "far": 4000,
+            "projection": [
+              0.016671636236088083,
+              0,
+              0,
+              0,
+              0,
+              0.023794739620266604,
+              0,
+              0,
+              0,
+              0,
+              -0.0005001250312578145,
+              0,
+              0,
+              0,
+              -1.0005001250312577,
+              1
+            ],
+            "css": [
+              932,
+              653
+            ],
+            "pixels": [
+              932,
+              653
+            ],
+            "dpr": 1,
+            "origin": "local scene metres",
+            "distortion": "none",
+            "crop": "full canvas"
+          },
+          "wipe": "0,466,932",
+          "label": "Aerial mosaic",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924",
+          "layer": "photo",
+          "phase": false,
+          "date": "2026-12-26",
+          "selected": "",
+          "split": "50",
+          "pressed": "1924",
+          "viewport": [
+            1280,
+            720
+          ],
+          "orientation": "landscape-primary",
+          "box": [
+            0,
+            67,
+            932,
+            653
+          ],
+          "client": [
+            932,
+            653
+          ],
+          "pixels": [
+            932,
+            653
+          ],
+          "buffer": [
+            0,
+            0
+          ],
+          "dpr": 1,
+          "overflow": false,
+          "frame": "1280-fixed-lost.png",
+          "sha256": "888660ee4e6dbe42441e453e3717bfa5d17f7a47500f503f25854865de25002f",
+          "sample_bounds": [
+            186,
+            302,
+            746,
+            498
+          ],
+          "colors": 1,
+          "sample": "1a279a956dc0952b87c13a923f78c4a6e66c753137814ec7fe29527ccac28e15"
+        },
+        "restored": {
+          "events": [
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 1113
+            },
+            {
+              "type": "webglcontextrestored",
+              "trusted": true,
+              "prevented": false,
+              "lost": false,
+              "ms": 1378
+            }
+          ],
+          "lost": false,
+          "state": "ready",
+          "year": "1924",
+          "draws": 1,
+          "meshes": 0,
+          "selection": "",
+          "area": "astoria_33_31",
+          "pose": {
+            "family": "V-QN-01",
+            "title": "33rd & 31st",
+            "basis": "Centerlines 9130, 9131, 24511 and 190748",
+            "width": 120,
+            "span": 119.9642297659255,
+            "north": -0.012287029549488798,
+            "center": [
+              0,
+              0
+            ],
+            "wgs84": [
+              -73.921881438,
+              40.763582639
+            ],
+            "height_datum": null,
+            "accepted": false,
+            "xyz": [
+              1.7201408539800527e-05,
+              -0.001399894321366446,
+              1399.9999999996567
+            ],
+            "quaternion": [
+              4.999905642659856e-07,
+              3.071738064167674e-09,
+              0.006143476129197695,
+              0.9999811286723365
+            ],
+            "near": 1,
+            "far": 4000,
+            "projection": [
+              0.016671636236088083,
+              0,
+              0,
+              0,
+              0,
+              0.023794739620266604,
+              0,
+              0,
+              0,
+              0,
+              -0.0005001250312578145,
+              0,
+              0,
+              0,
+              -1.0005001250312577,
+              1
+            ],
+            "css": [
+              932,
+              653
+            ],
+            "pixels": [
+              932,
+              653
+            ],
+            "dpr": 1,
+            "origin": "local scene metres",
+            "distortion": "none",
+            "crop": "full canvas"
+          },
+          "wipe": "0,466,932",
+          "label": "Aerial mosaic",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924",
+          "layer": "photo",
+          "phase": false,
+          "date": "2026-12-26",
+          "selected": "",
+          "split": "50",
+          "pressed": "1924",
+          "viewport": [
+            1280,
+            720
+          ],
+          "orientation": "landscape-primary",
+          "box": [
+            0,
+            67,
+            932,
+            653
+          ],
+          "client": [
+            932,
+            653
+          ],
+          "pixels": [
+            932,
+            653
+          ],
+          "buffer": [
+            932,
+            653
+          ],
+          "dpr": 1,
+          "overflow": false,
+          "frame": "1280-fixed-restored.png",
+          "sha256": "888660ee4e6dbe42441e453e3717bfa5d17f7a47500f503f25854865de25002f",
+          "sample_bounds": [
+            186,
+            302,
+            746,
+            498
+          ],
+          "colors": 1,
+          "sample": "1a279a956dc0952b87c13a923f78c4a6e66c753137814ec7fe29527ccac28e15",
+          "projected_span": 119.9642297659255
+        },
+        "zoom": {
+          "events": [
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 1113
+            },
+            {
+              "type": "webglcontextrestored",
+              "trusted": true,
+              "prevented": false,
+              "lost": false,
+              "ms": 1378
+            }
+          ],
+          "lost": false,
+          "state": "ready",
+          "year": "1924",
+          "draws": 1,
+          "meshes": 0,
+          "selection": "",
+          "area": "astoria_33_31",
+          "pose": null,
+          "wipe": "0,466,932",
+          "label": "Aerial mosaic",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924",
+          "layer": "photo",
+          "phase": false,
+          "date": "2026-12-26",
+          "selected": "",
+          "split": "50",
+          "pressed": "1924",
+          "viewport": [
+            1280,
+            720
+          ],
+          "orientation": "landscape-primary",
+          "box": [
+            0,
+            67,
+            932,
+            653
+          ],
+          "client": [
+            932,
+            653
+          ],
+          "pixels": [
+            932,
+            653
+          ],
+          "buffer": [
+            932,
+            653
+          ],
+          "dpr": 1,
+          "overflow": false,
+          "frame": "1280-fixed-zoom.png",
+          "sha256": "01dff8ff741ba507245819c2a041fac65a48d8e0df07a78f01ac0eb87f9bcf72",
+          "sample_bounds": [
+            186,
+            302,
+            746,
+            498
+          ],
+          "colors": 175,
+          "sample": "e2a2b5edff0dcd9ad894d9123f5884ec06b14ff4f62a6276a6d05fab668ec81f"
+        },
+        "inverse": {
+          "events": [
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 1113
+            },
+            {
+              "type": "webglcontextrestored",
+              "trusted": true,
+              "prevented": false,
+              "lost": false,
+              "ms": 1378
+            }
+          ],
+          "lost": false,
+          "state": "ready",
+          "year": "1924",
+          "draws": 1,
+          "meshes": 0,
+          "selection": "",
+          "area": "astoria_33_31",
+          "pose": null,
+          "wipe": "0,466,932",
+          "label": "Aerial mosaic",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924",
+          "layer": "photo",
+          "phase": false,
+          "date": "2026-12-26",
+          "selected": "",
+          "split": "50",
+          "pressed": "1924",
+          "viewport": [
+            1280,
+            720
+          ],
+          "orientation": "landscape-primary",
+          "box": [
+            0,
+            67,
+            932,
+            653
+          ],
+          "client": [
+            932,
+            653
+          ],
+          "pixels": [
+            932,
+            653
+          ],
+          "buffer": [
+            932,
+            653
+          ],
+          "dpr": 1,
+          "overflow": false,
+          "frame": "1280-fixed-inverse.png",
+          "sha256": "df67c2e39342c4868a9a3bf6693f4260a6d479f01a8444572edd646270279d26",
+          "sample_bounds": [
+            186,
+            302,
+            746,
+            498
+          ],
+          "colors": 181,
+          "sample": "89698e5cf7131ac1b807d4c375bc9ec2fec98989de4aae938599d28cbcfe99eb"
+        }
+      },
+      "checks_failed": [
+        "lost wrong loss state",
+        "lost stale visible content claim",
+        "lost stale projection claim",
+        "lost missing visible pause warning",
+        "restored blank or invalid draw count",
+        "restored different rendered pixels"
+      ],
+      "requests": [
+        {
+          "path": "index.html"
+        },
+        {
+          "path": "review/astoria_33_31/scene.json"
+        },
+        {
+          "path": "review/astoria_33_31/1924.webp"
+        }
+      ],
+      "failed_transfers": [],
+      "console": [],
+      "page_errors": []
+    },
+    {
+      "case": "swipe",
+      "mobile": false,
+      "area": "charlotte_st",
+      "steps": {
+        "before": {
+          "events": [],
+          "lost": false,
+          "state": "ready",
+          "year": "1924",
+          "draws": 2,
+          "meshes": 0,
+          "selection": "",
+          "area": "charlotte_st",
+          "pose": null,
+          "wipe": "193,395,739",
+          "label": "Aerial mosaic",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924 / 2024",
+          "layer": "swipe",
+          "phase": false,
+          "date": "2026-12-26",
+          "selected": "",
+          "split": "37",
+          "pressed": "1924",
+          "viewport": [
+            1280,
+            720
+          ],
+          "orientation": "landscape-primary",
+          "box": [
+            0,
+            67,
+            932,
+            653
+          ],
+          "client": [
+            932,
+            653
+          ],
+          "pixels": [
+            932,
+            653
+          ],
+          "buffer": [
+            932,
+            653
+          ],
+          "dpr": 1,
+          "overflow": false,
+          "frame": "1280-swipe-before.png",
+          "sha256": "14043c06093d12f03602e54037820b3fd5bc7124c855765931f51f18cc026beb",
+          "sample_bounds": [
+            186,
+            302,
+            746,
+            498
+          ],
+          "colors": 36918,
+          "sample": "bb38402435afa257c95ba0c8df6eccf8e9d1ad1e855394db6471dd4afd13a249"
+        },
+        "lost": {
+          "events": [
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 1686
+            }
+          ],
+          "lost": true,
+          "state": "ready",
+          "year": "1924",
+          "draws": 2,
+          "meshes": 0,
+          "selection": "",
+          "area": "charlotte_st",
+          "pose": null,
+          "wipe": "193,395,739",
+          "label": "Aerial mosaic",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924 / 2024",
+          "layer": "swipe",
+          "phase": false,
+          "date": "2026-12-26",
+          "selected": "",
+          "split": "37",
+          "pressed": "1924",
+          "viewport": [
+            1280,
+            720
+          ],
+          "orientation": "landscape-primary",
+          "box": [
+            0,
+            67,
+            932,
+            653
+          ],
+          "client": [
+            932,
+            653
+          ],
+          "pixels": [
+            932,
+            653
+          ],
+          "buffer": [
+            0,
+            0
+          ],
+          "dpr": 1,
+          "overflow": false,
+          "frame": "1280-swipe-lost.png",
+          "sha256": "8db49f290bdc216b710054588a49083472fb13f216050e191db1be73384e1927",
+          "sample_bounds": [
+            186,
+            302,
+            746,
+            498
+          ],
+          "colors": 1,
+          "sample": "1a279a956dc0952b87c13a923f78c4a6e66c753137814ec7fe29527ccac28e15"
+        },
+        "restored": {
+          "events": [
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 1686
+            },
+            {
+              "type": "webglcontextrestored",
+              "trusted": true,
+              "prevented": false,
+              "lost": false,
+              "ms": 2037
+            }
+          ],
+          "lost": false,
+          "state": "ready",
+          "year": "1924",
+          "draws": 2,
+          "meshes": 0,
+          "selection": "",
+          "area": "charlotte_st",
+          "pose": null,
+          "wipe": "193,395,739",
+          "label": "Aerial mosaic",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924 / 2024",
+          "layer": "swipe",
+          "phase": false,
+          "date": "2026-12-26",
+          "selected": "",
+          "split": "37",
+          "pressed": "1924",
+          "viewport": [
+            1280,
+            720
+          ],
+          "orientation": "landscape-primary",
+          "box": [
+            0,
+            67,
+            932,
+            653
+          ],
+          "client": [
+            932,
+            653
+          ],
+          "pixels": [
+            932,
+            653
+          ],
+          "buffer": [
+            932,
+            653
+          ],
+          "dpr": 1,
+          "overflow": false,
+          "frame": "1280-swipe-restored.png",
+          "sha256": "8db49f290bdc216b710054588a49083472fb13f216050e191db1be73384e1927",
+          "sample_bounds": [
+            186,
+            302,
+            746,
+            498
+          ],
+          "colors": 1,
+          "sample": "1a279a956dc0952b87c13a923f78c4a6e66c753137814ec7fe29527ccac28e15"
+        },
+        "zoom": {
+          "events": [
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 1686
+            },
+            {
+              "type": "webglcontextrestored",
+              "trusted": true,
+              "prevented": false,
+              "lost": false,
+              "ms": 2037
+            }
+          ],
+          "lost": false,
+          "state": "ready",
+          "year": "1924",
+          "draws": 2,
+          "meshes": 0,
+          "selection": "",
+          "area": "charlotte_st",
+          "pose": null,
+          "wipe": "57,360,875",
+          "label": "Aerial mosaic",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924 / 2024",
+          "layer": "swipe",
+          "phase": false,
+          "date": "2026-12-26",
+          "selected": "",
+          "split": "37",
+          "pressed": "1924",
+          "viewport": [
+            1280,
+            720
+          ],
+          "orientation": "landscape-primary",
+          "box": [
+            0,
+            67,
+            932,
+            653
+          ],
+          "client": [
+            932,
+            653
+          ],
+          "pixels": [
+            932,
+            653
+          ],
+          "buffer": [
+            932,
+            653
+          ],
+          "dpr": 1,
+          "overflow": false,
+          "frame": "1280-swipe-zoom.png",
+          "sha256": "454d65c903ccb6e79e1243efda8cfe50bdbc1e89df487f7ca9c66899694b19f0",
+          "sample_bounds": [
+            186,
+            302,
+            746,
+            498
+          ],
+          "colors": 40529,
+          "sample": "d21822ba5c59318ecf56719e9d66f30ca5946b606cab254739510d3c8108bb05"
+        },
+        "inverse": {
+          "events": [
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 1686
+            },
+            {
+              "type": "webglcontextrestored",
+              "trusted": true,
+              "prevented": false,
+              "lost": false,
+              "ms": 2037
+            }
+          ],
+          "lost": false,
+          "state": "ready",
+          "year": "1924",
+          "draws": 2,
+          "meshes": 0,
+          "selection": "",
+          "area": "charlotte_st",
+          "pose": null,
+          "wipe": "193,395,739",
+          "label": "Aerial mosaic",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924 / 2024",
+          "layer": "swipe",
+          "phase": false,
+          "date": "2026-12-26",
+          "selected": "",
+          "split": "37",
+          "pressed": "1924",
+          "viewport": [
+            1280,
+            720
+          ],
+          "orientation": "landscape-primary",
+          "box": [
+            0,
+            67,
+            932,
+            653
+          ],
+          "client": [
+            932,
+            653
+          ],
+          "pixels": [
+            932,
+            653
+          ],
+          "buffer": [
+            932,
+            653
+          ],
+          "dpr": 1,
+          "overflow": false,
+          "frame": "1280-swipe-inverse.png",
+          "sha256": "7d404f95bfeb74696d0e23fc2e1094694047aae836acdb26076fed8ece4c60ce",
+          "sample_bounds": [
+            186,
+            302,
+            746,
+            498
+          ],
+          "colors": 36918,
+          "sample": "bb38402435afa257c95ba0c8df6eccf8e9d1ad1e855394db6471dd4afd13a249"
+        }
+      },
+      "checks_failed": [
+        "lost wrong loss state",
+        "lost stale visible content claim",
+        "lost stale projection claim",
+        "lost missing visible pause warning",
+        "restored blank or invalid draw count",
+        "restored different rendered pixels"
+      ],
+      "requests": [
+        {
+          "path": "index.html"
+        },
+        {
+          "path": "review/charlotte_st/scene.json"
+        },
+        {
+          "path": "review/charlotte_st/1924.webp"
+        },
+        {
+          "path": "review/charlotte_st/2024.webp"
+        }
+      ],
+      "failed_transfers": [],
+      "console": [],
+      "page_errors": []
+    },
+    {
+      "case": "study",
+      "mobile": true,
+      "area": "eastern_pkwy",
+      "steps": {
+        "before": {
+          "events": [],
+          "lost": false,
+          "state": "ready",
+          "year": "1924",
+          "draws": 2,
+          "meshes": 1,
+          "selection": "visible",
+          "area": "eastern_pkwy",
+          "pose": null,
+          "wipe": "0,195,390",
+          "label": "Aerial mosaic \u00b7 1898-12-31 schematic study",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924",
+          "layer": "mass",
+          "phase": true,
+          "date": "1898-12-31",
+          "selected": "bldg_bk_gap_arch_1892",
+          "split": "50",
+          "pressed": "1924",
+          "viewport": [
+            390,
+            844
+          ],
+          "orientation": "portrait-primary",
+          "box": [
+            0,
+            142.546875,
+            390,
+            405.109375
+          ],
+          "client": [
+            390,
+            405
+          ],
+          "pixels": [
+            780,
+            810
+          ],
+          "buffer": [
+            780,
+            810
+          ],
+          "dpr": 2,
+          "overflow": false,
+          "frame": "390-study-before.png",
+          "sha256": "b23e96247def5a256dc389b9cb9ad747b3380fd39434f64041cd870bf31700b7",
+          "sample_bounds": [
+            156,
+            577,
+            624,
+            820
+          ],
+          "colors": 633,
+          "sample": "1b26b4e6b13e16df99001bc0360aa53f452498c30848b78c72501934660cdab4"
+        },
+        "lost": {
+          "events": [
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 1603
+            }
+          ],
+          "lost": true,
+          "state": "ready",
+          "year": "1924",
+          "draws": 2,
+          "meshes": 1,
+          "selection": "visible",
+          "area": "eastern_pkwy",
+          "pose": null,
+          "wipe": "0,195,390",
+          "label": "Aerial mosaic \u00b7 1898-12-31 schematic study",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924",
+          "layer": "mass",
+          "phase": true,
+          "date": "1898-12-31",
+          "selected": "bldg_bk_gap_arch_1892",
+          "split": "50",
+          "pressed": "1924",
+          "viewport": [
+            390,
+            844
+          ],
+          "orientation": "portrait-primary",
+          "box": [
+            0,
+            142.546875,
+            390,
+            405.109375
+          ],
+          "client": [
+            390,
+            405
+          ],
+          "pixels": [
+            780,
+            810
+          ],
+          "buffer": [
+            0,
+            0
+          ],
+          "dpr": 2,
+          "overflow": false,
+          "frame": "390-study-lost.png",
+          "sha256": "e9c8b58a3eb9b7de69b62a141b18735ffb471f0a52c49ed6206cb84273706098",
+          "sample_bounds": [
+            156,
+            577,
+            624,
+            820
+          ],
+          "colors": 1,
+          "sample": "bbbe938745df56bc2d33999310da562e05ef3d1935959b64613a692fe3a6ed63"
+        },
+        "restored": {
+          "events": [
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 1603
+            },
+            {
+              "type": "webglcontextrestored",
+              "trusted": true,
+              "prevented": false,
+              "lost": false,
+              "ms": 1951
+            }
+          ],
+          "lost": false,
+          "state": "ready",
+          "year": "1924",
+          "draws": 2,
+          "meshes": 1,
+          "selection": "visible",
+          "area": "eastern_pkwy",
+          "pose": null,
+          "wipe": "0,195,390",
+          "label": "Aerial mosaic \u00b7 1898-12-31 schematic study",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924",
+          "layer": "mass",
+          "phase": true,
+          "date": "1898-12-31",
+          "selected": "bldg_bk_gap_arch_1892",
+          "split": "50",
+          "pressed": "1924",
+          "viewport": [
+            390,
+            844
+          ],
+          "orientation": "portrait-primary",
+          "box": [
+            0,
+            142.546875,
+            390,
+            405.109375
+          ],
+          "client": [
+            390,
+            405
+          ],
+          "pixels": [
+            780,
+            810
+          ],
+          "buffer": [
+            780,
+            810
+          ],
+          "dpr": 2,
+          "overflow": false,
+          "frame": "390-study-restored.png",
+          "sha256": "e9c8b58a3eb9b7de69b62a141b18735ffb471f0a52c49ed6206cb84273706098",
+          "sample_bounds": [
+            156,
+            577,
+            624,
+            820
+          ],
+          "colors": 1,
+          "sample": "bbbe938745df56bc2d33999310da562e05ef3d1935959b64613a692fe3a6ed63"
+        },
+        "zoom": {
+          "events": [
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 1603
+            },
+            {
+              "type": "webglcontextrestored",
+              "trusted": true,
+              "prevented": false,
+              "lost": false,
+              "ms": 1951
+            }
+          ],
+          "lost": false,
+          "state": "ready",
+          "year": "1924",
+          "draws": 2,
+          "meshes": 1,
+          "selection": "visible",
+          "area": "eastern_pkwy",
+          "pose": null,
+          "wipe": "0,195,390",
+          "label": "Aerial mosaic \u00b7 1898-12-31 schematic study",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924",
+          "layer": "mass",
+          "phase": true,
+          "date": "1898-12-31",
+          "selected": "bldg_bk_gap_arch_1892",
+          "split": "50",
+          "pressed": "1924",
+          "viewport": [
+            390,
+            844
+          ],
+          "orientation": "portrait-primary",
+          "box": [
+            0,
+            142.546875,
+            390,
+            405.109375
+          ],
+          "client": [
+            390,
+            405
+          ],
+          "pixels": [
+            780,
+            810
+          ],
+          "buffer": [
+            780,
+            810
+          ],
+          "dpr": 2,
+          "overflow": false,
+          "frame": "390-study-zoom.png",
+          "sha256": "80bf817cb2de0eb003f896af42015d1cee0d904288152fe1ea52c12c45268b88",
+          "sample_bounds": [
+            156,
+            577,
+            624,
+            820
+          ],
+          "colors": 528,
+          "sample": "cfd9d00d668c7f7778273968299442c9993d9cb660e4be49691e74507d32d25d"
+        },
+        "inverse": {
+          "events": [
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 1603
+            },
+            {
+              "type": "webglcontextrestored",
+              "trusted": true,
+              "prevented": false,
+              "lost": false,
+              "ms": 1951
+            }
+          ],
+          "lost": false,
+          "state": "ready",
+          "year": "1924",
+          "draws": 2,
+          "meshes": 1,
+          "selection": "visible",
+          "area": "eastern_pkwy",
+          "pose": null,
+          "wipe": "0,195,390",
+          "label": "Aerial mosaic \u00b7 1898-12-31 schematic study",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924",
+          "layer": "mass",
+          "phase": true,
+          "date": "1898-12-31",
+          "selected": "bldg_bk_gap_arch_1892",
+          "split": "50",
+          "pressed": "1924",
+          "viewport": [
+            390,
+            844
+          ],
+          "orientation": "portrait-primary",
+          "box": [
+            0,
+            142.546875,
+            390,
+            405.109375
+          ],
+          "client": [
+            390,
+            405
+          ],
+          "pixels": [
+            780,
+            810
+          ],
+          "buffer": [
+            780,
+            810
+          ],
+          "dpr": 2,
+          "overflow": false,
+          "frame": "390-study-inverse.png",
+          "sha256": "aee35f1274cb01964a7d8bc09d317153870f3f38b77b9fd28acf2bdf5e79ef4c",
+          "sample_bounds": [
+            156,
+            577,
+            624,
+            820
+          ],
+          "colors": 633,
+          "sample": "1b26b4e6b13e16df99001bc0360aa53f452498c30848b78c72501934660cdab4"
+        },
+        "lost-again": {
+          "events": [
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 1603
+            },
+            {
+              "type": "webglcontextrestored",
+              "trusted": true,
+              "prevented": false,
+              "lost": false,
+              "ms": 1951
+            },
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 3449
+            }
+          ],
+          "lost": true,
+          "state": "ready",
+          "year": "1924",
+          "draws": 2,
+          "meshes": 1,
+          "selection": "visible",
+          "area": "eastern_pkwy",
+          "pose": null,
+          "wipe": "0,195,390",
+          "label": "Aerial mosaic \u00b7 1898-12-31 schematic study",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924",
+          "layer": "mass",
+          "phase": true,
+          "date": "1898-12-31",
+          "selected": "bldg_bk_gap_arch_1892",
+          "split": "50",
+          "pressed": "1924",
+          "viewport": [
+            390,
+            844
+          ],
+          "orientation": "portrait-primary",
+          "box": [
+            0,
+            142.546875,
+            390,
+            405.109375
+          ],
+          "client": [
+            390,
+            405
+          ],
+          "pixels": [
+            780,
+            810
+          ],
+          "buffer": [
+            0,
+            0
+          ],
+          "dpr": 2,
+          "overflow": false,
+          "frame": "390-study-lost-again.png",
+          "sha256": "a29fb9c2fd29228a36b46d3c3993bc104e9a4cc4dfdfc49e188df91faca1e0e1",
+          "sample_bounds": [
+            156,
+            577,
+            624,
+            820
+          ],
+          "colors": 1,
+          "sample": "bbbe938745df56bc2d33999310da562e05ef3d1935959b64613a692fe3a6ed63"
+        },
+        "restored-again": {
+          "events": [
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 1603
+            },
+            {
+              "type": "webglcontextrestored",
+              "trusted": true,
+              "prevented": false,
+              "lost": false,
+              "ms": 1951
+            },
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 3449
+            },
+            {
+              "type": "webglcontextrestored",
+              "trusted": true,
+              "prevented": false,
+              "lost": false,
+              "ms": 3745
+            }
+          ],
+          "lost": false,
+          "state": "ready",
+          "year": "1924",
+          "draws": 2,
+          "meshes": 1,
+          "selection": "visible",
+          "area": "eastern_pkwy",
+          "pose": null,
+          "wipe": "0,195,390",
+          "label": "Aerial mosaic \u00b7 1898-12-31 schematic study",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924",
+          "layer": "mass",
+          "phase": true,
+          "date": "1898-12-31",
+          "selected": "bldg_bk_gap_arch_1892",
+          "split": "50",
+          "pressed": "1924",
+          "viewport": [
+            390,
+            844
+          ],
+          "orientation": "portrait-primary",
+          "box": [
+            0,
+            142.546875,
+            390,
+            405.109375
+          ],
+          "client": [
+            390,
+            405
+          ],
+          "pixels": [
+            780,
+            810
+          ],
+          "buffer": [
+            780,
+            810
+          ],
+          "dpr": 2,
+          "overflow": false,
+          "frame": "390-study-restored-again.png",
+          "sha256": "a29fb9c2fd29228a36b46d3c3993bc104e9a4cc4dfdfc49e188df91faca1e0e1",
+          "sample_bounds": [
+            156,
+            577,
+            624,
+            820
+          ],
+          "colors": 1,
+          "sample": "bbbe938745df56bc2d33999310da562e05ef3d1935959b64613a692fe3a6ed63"
+        }
+      },
+      "checks_failed": [
+        "lost wrong loss state",
+        "lost stale visible content claim",
+        "lost stale projection claim",
+        "lost missing visible pause warning",
+        "restored blank or invalid draw count",
+        "restored different rendered pixels",
+        "lost-again wrong loss state",
+        "lost-again stale visible content claim",
+        "lost-again stale projection claim",
+        "lost-again missing visible pause warning",
+        "restored-again blank or invalid draw count",
+        "restored-again different rendered pixels"
+      ],
+      "requests": [
+        {
+          "path": "index.html"
+        },
+        {
+          "path": "review/eastern_pkwy/scene.json"
+        },
+        {
+          "path": "review/eastern_pkwy/1924.webp"
+        },
+        {
+          "path": "tilesets/pilot_zone_b_eastern_pkwy/meshes/bldg_bk_gap_arch_1892.glb"
+        },
+        {
+          "path": "tilesets/pilot_zone_b_eastern_pkwy/meshes/bldg_bk_central_library_1941.glb"
+        },
+        {
+          "path": "review/studies/bldg_bk_gap_arch_1892-1898.glb"
+        }
+      ],
+      "failed_transfers": [],
+      "console": [],
+      "page_errors": []
+    },
+    {
+      "case": "during",
+      "mobile": true,
+      "area": "union_square",
+      "steps": {
+        "before": {
+          "events": [],
+          "lost": false,
+          "state": "ready",
+          "year": "1924",
+          "draws": 1,
+          "meshes": 0,
+          "selection": "",
+          "area": "union_square",
+          "pose": null,
+          "wipe": "15,195,375",
+          "label": "Aerial mosaic",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924",
+          "layer": "photo",
+          "phase": false,
+          "date": "2026-12-26",
+          "selected": "",
+          "split": "50",
+          "pressed": "1924",
+          "viewport": [
+            390,
+            844
+          ],
+          "orientation": "portrait-primary",
+          "box": [
+            0,
+            142.546875,
+            390,
+            405.109375
+          ],
+          "client": [
+            390,
+            405
+          ],
+          "pixels": [
+            780,
+            810
+          ],
+          "buffer": [
+            780,
+            810
+          ],
+          "dpr": 2,
+          "overflow": false,
+          "frame": "390-during-before.png",
+          "sha256": "965c4ab15d5f0276ff8bad32461ad7af313ef9c0b959d777a221b21c2d8f009f",
+          "sample_bounds": [
+            156,
+            577,
+            624,
+            820
+          ],
+          "colors": 227,
+          "sample": "56661dc3a23bb8c60998affde4293aef484163aed76ee38b21815b017110ae68"
+        },
+        "loading": {
+          "events": [],
+          "lost": false,
+          "state": "loading",
+          "year": "",
+          "draws": 0,
+          "meshes": 0,
+          "selection": "",
+          "area": "union_square",
+          "pose": null,
+          "wipe": "15,195,375",
+          "label": "Waiting for reference",
+          "alert": "",
+          "busy": "true",
+          "vintage": "1951",
+          "layer": "photo",
+          "phase": false,
+          "date": "2026-12-26",
+          "selected": "",
+          "split": "50",
+          "pressed": "1951",
+          "viewport": [
+            390,
+            844
+          ],
+          "orientation": "portrait-primary",
+          "box": [
+            0,
+            142.546875,
+            390,
+            405.109375
+          ],
+          "client": [
+            390,
+            405
+          ],
+          "pixels": [
+            780,
+            810
+          ],
+          "buffer": [
+            780,
+            810
+          ],
+          "dpr": 2,
+          "overflow": false,
+          "frame": "390-during-loading.png",
+          "sha256": "ba65ea2d43472332b6e71f8d63c744343f75ecbe01e6ffe0318806c55b6839c7",
+          "sample_bounds": [
+            156,
+            577,
+            624,
+            820
+          ],
+          "colors": 420,
+          "sample": "d321bdbd8d6a18a0aa2af28651395d6d5f1e110b681f8d71a930adc5b5d71297"
+        },
+        "lost": {
+          "events": [
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 1281
+            }
+          ],
+          "lost": true,
+          "state": "loading",
+          "year": "",
+          "draws": 0,
+          "meshes": 0,
+          "selection": "",
+          "area": "union_square",
+          "pose": null,
+          "wipe": "15,195,375",
+          "label": "Waiting for reference",
+          "alert": "",
+          "busy": "true",
+          "vintage": "1951",
+          "layer": "photo",
+          "phase": false,
+          "date": "2026-12-26",
+          "selected": "",
+          "split": "50",
+          "pressed": "1951",
+          "viewport": [
+            390,
+            844
+          ],
+          "orientation": "portrait-primary",
+          "box": [
+            0,
+            142.546875,
+            390,
+            405.109375
+          ],
+          "client": [
+            390,
+            405
+          ],
+          "pixels": [
+            780,
+            810
+          ],
+          "buffer": [
+            0,
+            0
+          ],
+          "dpr": 2,
+          "overflow": false,
+          "frame": "390-during-lost.png",
+          "sha256": "ba65ea2d43472332b6e71f8d63c744343f75ecbe01e6ffe0318806c55b6839c7",
+          "sample_bounds": [
+            156,
+            577,
+            624,
+            820
+          ],
+          "colors": 420,
+          "sample": "d321bdbd8d6a18a0aa2af28651395d6d5f1e110b681f8d71a930adc5b5d71297"
+        },
+        "delivered-while-lost": {
+          "events": [
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 1281
+            }
+          ],
+          "lost": true,
+          "state": "ready",
+          "year": "1951",
+          "draws": 0,
+          "meshes": 0,
+          "selection": "",
+          "area": "union_square",
+          "pose": null,
+          "wipe": "15,195,375",
+          "label": "Aerial mosaic",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1951",
+          "layer": "photo",
+          "phase": false,
+          "date": "2026-12-26",
+          "selected": "",
+          "split": "50",
+          "pressed": "1951",
+          "viewport": [
+            390,
+            844
+          ],
+          "orientation": "portrait-primary",
+          "box": [
+            0,
+            142.546875,
+            390,
+            405.109375
+          ],
+          "client": [
+            390,
+            405
+          ],
+          "pixels": [
+            780,
+            810
+          ],
+          "buffer": [
+            0,
+            0
+          ],
+          "dpr": 2,
+          "overflow": false,
+          "frame": "390-during-delivered-while-lost.png",
+          "sha256": "2544d886f39fa94ba5ad58f0c98d772f33da32358a54a1a4019cb76e02c7d874",
+          "sample_bounds": [
+            156,
+            577,
+            624,
+            820
+          ],
+          "colors": 1,
+          "sample": "bbbe938745df56bc2d33999310da562e05ef3d1935959b64613a692fe3a6ed63"
+        }
+      },
+      "checks_failed": [
+        "lost wrong loss state",
+        "lost stale projection claim",
+        "lost missing visible pause warning",
+        "delivered-while-lost wrong loss state",
+        "delivered-while-lost stale visible content claim",
+        "delivered-while-lost stale projection claim",
+        "delivered-while-lost missing visible pause warning",
+        "Page.wait_for_function: Timeout 13000ms exceeded."
+      ],
+      "requests": [
+        {
+          "path": "index.html"
+        },
+        {
+          "path": "review/union_square/scene.json"
+        },
+        {
+          "path": "review/union_square/1924.webp"
+        },
+        {
+          "path": "review/union_square/1951.webp",
+          "held": true
+        }
+      ],
+      "failed_transfers": [],
+      "console": [],
+      "page_errors": []
+    },
+    {
+      "case": "superseded",
+      "mobile": true,
+      "area": "union_square",
+      "steps": {
+        "before": {
+          "events": [],
+          "lost": false,
+          "state": "ready",
+          "year": "1924",
+          "draws": 1,
+          "meshes": 0,
+          "selection": "",
+          "area": "union_square",
+          "pose": null,
+          "wipe": "15,195,375",
+          "label": "Aerial mosaic",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924",
+          "layer": "photo",
+          "phase": false,
+          "date": "2026-12-26",
+          "selected": "",
+          "split": "50",
+          "pressed": "1924",
+          "viewport": [
+            390,
+            844
+          ],
+          "orientation": "portrait-primary",
+          "box": [
+            0,
+            142.546875,
+            390,
+            405.109375
+          ],
+          "client": [
+            390,
+            405
+          ],
+          "pixels": [
+            780,
+            810
+          ],
+          "buffer": [
+            780,
+            810
+          ],
+          "dpr": 2,
+          "overflow": false,
+          "frame": "390-superseded-before.png",
+          "sha256": "965c4ab15d5f0276ff8bad32461ad7af313ef9c0b959d777a221b21c2d8f009f",
+          "sample_bounds": [
+            156,
+            577,
+            624,
+            820
+          ],
+          "colors": 227,
+          "sample": "56661dc3a23bb8c60998affde4293aef484163aed76ee38b21815b017110ae68"
+        },
+        "loading": {
+          "events": [],
+          "lost": false,
+          "state": "loading",
+          "year": "",
+          "draws": 0,
+          "meshes": 0,
+          "selection": "",
+          "area": "union_square",
+          "pose": null,
+          "wipe": "15,195,375",
+          "label": "Waiting for reference",
+          "alert": "",
+          "busy": "true",
+          "vintage": "1951",
+          "layer": "photo",
+          "phase": false,
+          "date": "2026-12-26",
+          "selected": "",
+          "split": "50",
+          "pressed": "1951",
+          "viewport": [
+            390,
+            844
+          ],
+          "orientation": "portrait-primary",
+          "box": [
+            0,
+            142.546875,
+            390,
+            405.109375
+          ],
+          "client": [
+            390,
+            405
+          ],
+          "pixels": [
+            780,
+            810
+          ],
+          "buffer": [
+            780,
+            810
+          ],
+          "dpr": 2,
+          "overflow": false,
+          "frame": "390-superseded-loading.png",
+          "sha256": "ba65ea2d43472332b6e71f8d63c744343f75ecbe01e6ffe0318806c55b6839c7",
+          "sample_bounds": [
+            156,
+            577,
+            624,
+            820
+          ],
+          "colors": 420,
+          "sample": "d321bdbd8d6a18a0aa2af28651395d6d5f1e110b681f8d71a930adc5b5d71297"
+        },
+        "lost": {
+          "events": [
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 1316
+            }
+          ],
+          "lost": true,
+          "state": "loading",
+          "year": "",
+          "draws": 0,
+          "meshes": 0,
+          "selection": "",
+          "area": "union_square",
+          "pose": null,
+          "wipe": "15,195,375",
+          "label": "Waiting for reference",
+          "alert": "",
+          "busy": "true",
+          "vintage": "1951",
+          "layer": "photo",
+          "phase": false,
+          "date": "2026-12-26",
+          "selected": "",
+          "split": "50",
+          "pressed": "1951",
+          "viewport": [
+            390,
+            844
+          ],
+          "orientation": "portrait-primary",
+          "box": [
+            0,
+            142.546875,
+            390,
+            405.109375
+          ],
+          "client": [
+            390,
+            405
+          ],
+          "pixels": [
+            780,
+            810
+          ],
+          "buffer": [
+            0,
+            0
+          ],
+          "dpr": 2,
+          "overflow": false,
+          "frame": "390-superseded-lost.png",
+          "sha256": "ba65ea2d43472332b6e71f8d63c744343f75ecbe01e6ffe0318806c55b6839c7",
+          "sample_bounds": [
+            156,
+            577,
+            624,
+            820
+          ],
+          "colors": 420,
+          "sample": "d321bdbd8d6a18a0aa2af28651395d6d5f1e110b681f8d71a930adc5b5d71297"
+        },
+        "new-intent": {
+          "events": [
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 1316
+            }
+          ],
+          "lost": true,
+          "state": "loading",
+          "year": "",
+          "draws": 0,
+          "meshes": 0,
+          "selection": "",
+          "area": "union_square",
+          "pose": null,
+          "wipe": "15,195,375",
+          "label": "Waiting for reference",
+          "alert": "",
+          "busy": "true",
+          "vintage": "1996",
+          "layer": "photo",
+          "phase": false,
+          "date": "2026-12-26",
+          "selected": "",
+          "split": "50",
+          "pressed": "1996",
+          "viewport": [
+            390,
+            844
+          ],
+          "orientation": "portrait-primary",
+          "box": [
+            0,
+            142.546875,
+            390,
+            405.109375
+          ],
+          "client": [
+            390,
+            405
+          ],
+          "pixels": [
+            780,
+            810
+          ],
+          "buffer": [
+            0,
+            0
+          ],
+          "dpr": 2,
+          "overflow": false,
+          "frame": "390-superseded-new-intent.png",
+          "sha256": "5ebb8959d3dce038d584c479221df20b4ea2d3def936990de7382c58adcf7427",
+          "sample_bounds": [
+            156,
+            577,
+            624,
+            820
+          ],
+          "colors": 420,
+          "sample": "d321bdbd8d6a18a0aa2af28651395d6d5f1e110b681f8d71a930adc5b5d71297"
+        }
+      },
+      "checks_failed": [
+        "lost wrong loss state",
+        "lost stale projection claim",
+        "lost missing visible pause warning",
+        "new-intent wrong loss state",
+        "new-intent stale projection claim",
+        "new-intent missing visible pause warning",
+        "Page.wait_for_function: Timeout 13000ms exceeded."
+      ],
+      "requests": [
+        {
+          "path": "index.html"
+        },
+        {
+          "path": "review/union_square/scene.json"
+        },
+        {
+          "path": "review/union_square/1924.webp"
+        },
+        {
+          "path": "review/union_square/1951.webp",
+          "held": true
+        },
+        {
+          "path": "review/union_square/1996.webp"
+        }
+      ],
+      "failed_transfers": [
+        {
+          "path": "/review/union_square/1951.webp",
+          "error": "net::ERR_ABORTED"
+        }
+      ],
+      "console": [],
+      "page_errors": []
+    },
+    {
+      "case": "fixed",
+      "mobile": true,
+      "area": "astoria_33_31",
+      "steps": {
+        "before": {
+          "events": [],
+          "lost": false,
+          "state": "ready",
+          "year": "1924",
+          "draws": 1,
+          "meshes": 0,
+          "selection": "",
+          "area": "astoria_33_31",
+          "pose": {
+            "family": "V-QN-01",
+            "title": "33rd & 31st",
+            "basis": "Centerlines 9130, 9131, 24511 and 190748",
+            "width": 120,
+            "span": 119.9642297659255,
+            "north": -0.012287029549488798,
+            "center": [
+              0,
+              0
+            ],
+            "wgs84": [
+              -73.921881438,
+              40.763582639
+            ],
+            "height_datum": null,
+            "accepted": false,
+            "xyz": [
+              1.7201408539800527e-05,
+              -0.001399894321366446,
+              1399.9999999996567
+            ],
+            "quaternion": [
+              4.999905642659856e-07,
+              3.071738064167674e-09,
+              0.006143476129197695,
+              0.9999811286723365
+            ],
+            "near": 1,
+            "far": 4000,
+            "projection": [
+              0.016671636236088083,
+              0,
+              0,
+              0,
+              0,
+              0.016054168227344078,
+              0,
+              0,
+              0,
+              0,
+              -0.0005001250312578145,
+              0,
+              0,
+              0,
+              -1.0005001250312577,
+              1
+            ],
+            "css": [
+              390,
+              405
+            ],
+            "pixels": [
+              780,
+              810
+            ],
+            "dpr": 2,
+            "origin": "local scene metres",
+            "distortion": "none",
+            "crop": "full canvas"
+          },
+          "wipe": "0,195,390",
+          "label": "Aerial mosaic",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924",
+          "layer": "photo",
+          "phase": false,
+          "date": "2026-12-26",
+          "selected": "",
+          "split": "50",
+          "pressed": "1924",
+          "viewport": [
+            390,
+            844
+          ],
+          "orientation": "portrait-primary",
+          "box": [
+            0,
+            142.546875,
+            390,
+            405.109375
+          ],
+          "client": [
+            390,
+            405
+          ],
+          "pixels": [
+            780,
+            810
+          ],
+          "buffer": [
+            780,
+            810
+          ],
+          "dpr": 2,
+          "overflow": false,
+          "frame": "390-fixed-before.png",
+          "sha256": "69ce8def458d7795cf5b95bc02ef1c2d81bc10bf2672f478092e7224fed5baad",
+          "sample_bounds": [
+            156,
+            577,
+            624,
+            820
+          ],
+          "colors": 184,
+          "sample": "0757a0612f8e5c7f6538610beb0340efcf0fae66cb65091eec2fadb02131e945"
+        },
+        "landscape": {
+          "events": [],
+          "lost": false,
+          "state": "ready",
+          "year": "1924",
+          "draws": 1,
+          "meshes": 0,
+          "selection": "",
+          "area": "astoria_33_31",
+          "pose": {
+            "family": "V-QN-01",
+            "title": "33rd & 31st",
+            "basis": "Centerlines 9130, 9131, 24511 and 190748",
+            "width": 120,
+            "span": 119.9642297659255,
+            "north": -0.012287029549488798,
+            "center": [
+              0,
+              0
+            ],
+            "wgs84": [
+              -73.921881438,
+              40.763582639
+            ],
+            "height_datum": null,
+            "accepted": false,
+            "xyz": [
+              1.7201408539800527e-05,
+              -0.001399894321366446,
+              1399.9999999996567
+            ],
+            "quaternion": [
+              4.999905642659856e-07,
+              3.071738064167674e-09,
+              0.006143476129197695,
+              0.9999811286723365
+            ],
+            "near": 1,
+            "far": 4000,
+            "projection": [
+              0.016671636236088083,
+              0,
+              0,
+              0,
+              0,
+              0.025601026542104294,
+              0,
+              0,
+              0,
+              0,
+              -0.0005001250312578145,
+              0,
+              0,
+              0,
+              -1.0005001250312577,
+              1
+            ],
+            "css": [
+              496,
+              323
+            ],
+            "pixels": [
+              992,
+              646
+            ],
+            "dpr": 2,
+            "origin": "local scene metres",
+            "distortion": "none",
+            "crop": "full canvas"
+          },
+          "wipe": "0,248,496",
+          "label": "Aerial mosaic",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924",
+          "layer": "photo",
+          "phase": false,
+          "date": "2026-12-26",
+          "selected": "",
+          "split": "50",
+          "pressed": "1924",
+          "viewport": [
+            844,
+            390
+          ],
+          "orientation": "landscape-primary",
+          "box": [
+            0,
+            67,
+            496,
+            323
+          ],
+          "client": [
+            496,
+            323
+          ],
+          "pixels": [
+            992,
+            646
+          ],
+          "buffer": [
+            992,
+            646
+          ],
+          "dpr": 2,
+          "overflow": false,
+          "frame": "390-fixed-landscape.png",
+          "sha256": "779b2affc4fdb47fb740232b70c69712e4ec1dfe348317bb22ae3b12e271d7a5",
+          "sample_bounds": [
+            198,
+            367,
+            794,
+            560
+          ],
+          "colors": 181,
+          "sample": "4f2ad60ca026890f578c3cb0cc01289a64041724e51efbe6375802f835f09749"
+        },
+        "portrait": {
+          "events": [],
+          "lost": false,
+          "state": "ready",
+          "year": "1924",
+          "draws": 1,
+          "meshes": 0,
+          "selection": "",
+          "area": "astoria_33_31",
+          "pose": {
+            "family": "V-QN-01",
+            "title": "33rd & 31st",
+            "basis": "Centerlines 9130, 9131, 24511 and 190748",
+            "width": 120,
+            "span": 119.9642297659255,
+            "north": -0.012287029549488798,
+            "center": [
+              0,
+              0
+            ],
+            "wgs84": [
+              -73.921881438,
+              40.763582639
+            ],
+            "height_datum": null,
+            "accepted": false,
+            "xyz": [
+              1.7201408539800527e-05,
+              -0.001399894321366446,
+              1399.9999999996567
+            ],
+            "quaternion": [
+              4.999905642659856e-07,
+              3.071738064167674e-09,
+              0.006143476129197695,
+              0.9999811286723365
+            ],
+            "near": 1,
+            "far": 4000,
+            "projection": [
+              0.016671636236088083,
+              0,
+              0,
+              0,
+              0,
+              0.016054168227344078,
+              0,
+              0,
+              0,
+              0,
+              -0.0005001250312578145,
+              0,
+              0,
+              0,
+              -1.0005001250312577,
+              1
+            ],
+            "css": [
+              390,
+              405
+            ],
+            "pixels": [
+              780,
+              810
+            ],
+            "dpr": 2,
+            "origin": "local scene metres",
+            "distortion": "none",
+            "crop": "full canvas"
+          },
+          "wipe": "0,195,390",
+          "label": "Aerial mosaic",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924",
+          "layer": "photo",
+          "phase": false,
+          "date": "2026-12-26",
+          "selected": "",
+          "split": "50",
+          "pressed": "1924",
+          "viewport": [
+            390,
+            844
+          ],
+          "orientation": "portrait-primary",
+          "box": [
+            0,
+            142.546875,
+            390,
+            405.109375
+          ],
+          "client": [
+            390,
+            405
+          ],
+          "pixels": [
+            780,
+            810
+          ],
+          "buffer": [
+            780,
+            810
+          ],
+          "dpr": 2,
+          "overflow": false,
+          "frame": "390-fixed-portrait.png",
+          "sha256": "0177af774ca404d1b9095d8a692574ddbed6002e7f88860aedf5e2cf44129b3c",
+          "sample_bounds": [
+            156,
+            577,
+            624,
+            820
+          ],
+          "colors": 184,
+          "sample": "0757a0612f8e5c7f6538610beb0340efcf0fae66cb65091eec2fadb02131e945"
+        },
+        "lost": {
+          "events": [
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 2170
+            }
+          ],
+          "lost": true,
+          "state": "ready",
+          "year": "1924",
+          "draws": 1,
+          "meshes": 0,
+          "selection": "",
+          "area": "astoria_33_31",
+          "pose": {
+            "family": "V-QN-01",
+            "title": "33rd & 31st",
+            "basis": "Centerlines 9130, 9131, 24511 and 190748",
+            "width": 120,
+            "span": 119.9642297659255,
+            "north": -0.012287029549488798,
+            "center": [
+              0,
+              0
+            ],
+            "wgs84": [
+              -73.921881438,
+              40.763582639
+            ],
+            "height_datum": null,
+            "accepted": false,
+            "xyz": [
+              1.7201408539800527e-05,
+              -0.001399894321366446,
+              1399.9999999996567
+            ],
+            "quaternion": [
+              4.999905642659856e-07,
+              3.071738064167674e-09,
+              0.006143476129197695,
+              0.9999811286723365
+            ],
+            "near": 1,
+            "far": 4000,
+            "projection": [
+              0.016671636236088083,
+              0,
+              0,
+              0,
+              0,
+              0.016054168227344078,
+              0,
+              0,
+              0,
+              0,
+              -0.0005001250312578145,
+              0,
+              0,
+              0,
+              -1.0005001250312577,
+              1
+            ],
+            "css": [
+              390,
+              405
+            ],
+            "pixels": [
+              780,
+              810
+            ],
+            "dpr": 2,
+            "origin": "local scene metres",
+            "distortion": "none",
+            "crop": "full canvas"
+          },
+          "wipe": "0,195,390",
+          "label": "Aerial mosaic",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924",
+          "layer": "photo",
+          "phase": false,
+          "date": "2026-12-26",
+          "selected": "",
+          "split": "50",
+          "pressed": "1924",
+          "viewport": [
+            390,
+            844
+          ],
+          "orientation": "portrait-primary",
+          "box": [
+            0,
+            142.546875,
+            390,
+            405.109375
+          ],
+          "client": [
+            390,
+            405
+          ],
+          "pixels": [
+            780,
+            810
+          ],
+          "buffer": [
+            0,
+            0
+          ],
+          "dpr": 2,
+          "overflow": false,
+          "frame": "390-fixed-lost.png",
+          "sha256": "27bf6cd0e290f93f162cfb6a13b42c93918e811b2d5bd85a353fc28aa8ab576b",
+          "sample_bounds": [
+            156,
+            577,
+            624,
+            820
+          ],
+          "colors": 1,
+          "sample": "bbbe938745df56bc2d33999310da562e05ef3d1935959b64613a692fe3a6ed63"
+        },
+        "lost-landscape": {
+          "events": [
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 2170
+            }
+          ],
+          "lost": true,
+          "state": "ready",
+          "year": "1924",
+          "draws": 0,
+          "meshes": 0,
+          "selection": "",
+          "area": "astoria_33_31",
+          "pose": {
+            "family": "V-QN-01",
+            "title": "33rd & 31st",
+            "basis": "Centerlines 9130, 9131, 24511 and 190748",
+            "width": 120,
+            "span": 119.9642297659255,
+            "north": -0.012287029549488798,
+            "center": [
+              0,
+              0
+            ],
+            "wgs84": [
+              -73.921881438,
+              40.763582639
+            ],
+            "height_datum": null,
+            "accepted": false,
+            "xyz": [
+              1.7201408539800527e-05,
+              -0.001399894321366446,
+              1399.9999999996567
+            ],
+            "quaternion": [
+              4.999905642659856e-07,
+              3.071738064167674e-09,
+              0.006143476129197695,
+              0.9999811286723365
+            ],
+            "near": 1,
+            "far": 4000,
+            "projection": [
+              0.016671636236088083,
+              0,
+              0,
+              0,
+              0,
+              0.025601026542104294,
+              0,
+              0,
+              0,
+              0,
+              -0.0005001250312578145,
+              0,
+              0,
+              0,
+              -1.0005001250312577,
+              1
+            ],
+            "css": [
+              496,
+              323
+            ],
+            "pixels": [
+              992,
+              646
+            ],
+            "dpr": 2,
+            "origin": "local scene metres",
+            "distortion": "none",
+            "crop": "full canvas"
+          },
+          "wipe": "0,248,496",
+          "label": "Aerial mosaic",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924",
+          "layer": "photo",
+          "phase": false,
+          "date": "2026-12-26",
+          "selected": "",
+          "split": "50",
+          "pressed": "1924",
+          "viewport": [
+            844,
+            390
+          ],
+          "orientation": "landscape-primary",
+          "box": [
+            0,
+            67,
+            496,
+            323
+          ],
+          "client": [
+            496,
+            323
+          ],
+          "pixels": [
+            992,
+            646
+          ],
+          "buffer": [
+            0,
+            0
+          ],
+          "dpr": 2,
+          "overflow": false,
+          "frame": "390-fixed-lost-landscape.png",
+          "sha256": "50f83b283589bde6832ab3e3dfc2bee08504c4e5a98b1236943a535e88a1cbe8",
+          "sample_bounds": [
+            198,
+            367,
+            794,
+            560
+          ],
+          "colors": 1,
+          "sample": "601c2aeb831cf53a91a4cf4f364d789ffa7f8803afd5bd05deac59ec08d9b72a"
+        }
+      },
+      "checks_failed": [
+        "lost wrong loss state",
+        "lost stale visible content claim",
+        "lost stale projection claim",
+        "lost missing visible pause warning",
+        "lost-landscape wrong loss state",
+        "lost-landscape stale visible content claim",
+        "lost-landscape stale projection claim",
+        "lost-landscape missing visible pause warning",
+        "Page.wait_for_function: Timeout 13000ms exceeded."
+      ],
+      "requests": [
+        {
+          "path": "index.html"
+        },
+        {
+          "path": "review/astoria_33_31/scene.json"
+        },
+        {
+          "path": "review/astoria_33_31/1924.webp"
+        }
+      ],
+      "failed_transfers": [],
+      "console": [],
+      "page_errors": []
+    },
+    {
+      "case": "swipe",
+      "mobile": true,
+      "area": "charlotte_st",
+      "steps": {
+        "before": {
+          "events": [],
+          "lost": false,
+          "state": "ready",
+          "year": "1924",
+          "draws": 2,
+          "meshes": 0,
+          "selection": "",
+          "area": "charlotte_st",
+          "pose": null,
+          "wipe": "26,151,364",
+          "label": "Aerial mosaic",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924 / 2024",
+          "layer": "swipe",
+          "phase": false,
+          "date": "2026-12-26",
+          "selected": "",
+          "split": "37",
+          "pressed": "1924",
+          "viewport": [
+            390,
+            844
+          ],
+          "orientation": "portrait-primary",
+          "box": [
+            0,
+            142.546875,
+            390,
+            405.109375
+          ],
+          "client": [
+            390,
+            405
+          ],
+          "pixels": [
+            780,
+            810
+          ],
+          "buffer": [
+            780,
+            810
+          ],
+          "dpr": 2,
+          "overflow": false,
+          "frame": "390-swipe-before.png",
+          "sha256": "64d2ba9384aab18f7fa70d41264fbca87bd679104fd964b7d9983ccf2ff91098",
+          "sample_bounds": [
+            156,
+            577,
+            624,
+            820
+          ],
+          "colors": 41512,
+          "sample": "649c6c18e4effceefce6049c116f450370a5ff7327f64b8a286702945b390841"
+        },
+        "lost": {
+          "events": [
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 1893
+            }
+          ],
+          "lost": true,
+          "state": "ready",
+          "year": "1924",
+          "draws": 2,
+          "meshes": 0,
+          "selection": "",
+          "area": "charlotte_st",
+          "pose": null,
+          "wipe": "26,151,364",
+          "label": "Aerial mosaic",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924 / 2024",
+          "layer": "swipe",
+          "phase": false,
+          "date": "2026-12-26",
+          "selected": "",
+          "split": "37",
+          "pressed": "1924",
+          "viewport": [
+            390,
+            844
+          ],
+          "orientation": "portrait-primary",
+          "box": [
+            0,
+            142.546875,
+            390,
+            405.109375
+          ],
+          "client": [
+            390,
+            405
+          ],
+          "pixels": [
+            780,
+            810
+          ],
+          "buffer": [
+            0,
+            0
+          ],
+          "dpr": 2,
+          "overflow": false,
+          "frame": "390-swipe-lost.png",
+          "sha256": "7e473a3ee469a2927506240562afb5722c13e2fb4ee46a67875ac55160502c1a",
+          "sample_bounds": [
+            156,
+            577,
+            624,
+            820
+          ],
+          "colors": 1,
+          "sample": "bbbe938745df56bc2d33999310da562e05ef3d1935959b64613a692fe3a6ed63"
+        },
+        "restored": {
+          "events": [
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 1893
+            },
+            {
+              "type": "webglcontextrestored",
+              "trusted": true,
+              "prevented": false,
+              "lost": false,
+              "ms": 2228
+            }
+          ],
+          "lost": false,
+          "state": "ready",
+          "year": "1924",
+          "draws": 2,
+          "meshes": 0,
+          "selection": "",
+          "area": "charlotte_st",
+          "pose": null,
+          "wipe": "26,151,364",
+          "label": "Aerial mosaic",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924 / 2024",
+          "layer": "swipe",
+          "phase": false,
+          "date": "2026-12-26",
+          "selected": "",
+          "split": "37",
+          "pressed": "1924",
+          "viewport": [
+            390,
+            844
+          ],
+          "orientation": "portrait-primary",
+          "box": [
+            0,
+            142.546875,
+            390,
+            405.109375
+          ],
+          "client": [
+            390,
+            405
+          ],
+          "pixels": [
+            780,
+            810
+          ],
+          "buffer": [
+            780,
+            810
+          ],
+          "dpr": 2,
+          "overflow": false,
+          "frame": "390-swipe-restored.png",
+          "sha256": "7e473a3ee469a2927506240562afb5722c13e2fb4ee46a67875ac55160502c1a",
+          "sample_bounds": [
+            156,
+            577,
+            624,
+            820
+          ],
+          "colors": 1,
+          "sample": "bbbe938745df56bc2d33999310da562e05ef3d1935959b64613a692fe3a6ed63"
+        },
+        "zoom": {
+          "events": [
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 1893
+            },
+            {
+              "type": "webglcontextrestored",
+              "trusted": true,
+              "prevented": false,
+              "lost": false,
+              "ms": 2228
+            }
+          ],
+          "lost": false,
+          "state": "ready",
+          "year": "1924",
+          "draws": 2,
+          "meshes": 0,
+          "selection": "",
+          "area": "charlotte_st",
+          "pose": null,
+          "wipe": "0,144,390",
+          "label": "Aerial mosaic",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924 / 2024",
+          "layer": "swipe",
+          "phase": false,
+          "date": "2026-12-26",
+          "selected": "",
+          "split": "37",
+          "pressed": "1924",
+          "viewport": [
+            390,
+            844
+          ],
+          "orientation": "portrait-primary",
+          "box": [
+            0,
+            142.546875,
+            390,
+            405.109375
+          ],
+          "client": [
+            390,
+            405
+          ],
+          "pixels": [
+            780,
+            810
+          ],
+          "buffer": [
+            780,
+            810
+          ],
+          "dpr": 2,
+          "overflow": false,
+          "frame": "390-swipe-zoom.png",
+          "sha256": "9e79df21350843335f507e70909a1451d3738e8a36f9d9d1630f761d0d9af629",
+          "sample_bounds": [
+            156,
+            577,
+            624,
+            820
+          ],
+          "colors": 42199,
+          "sample": "1e88ba8fed437806046273dc47ee550fa64c509452c395815da305d4d9f3c2c8"
+        },
+        "inverse": {
+          "events": [
+            {
+              "type": "webglcontextlost",
+              "trusted": true,
+              "prevented": true,
+              "lost": true,
+              "ms": 1893
+            },
+            {
+              "type": "webglcontextrestored",
+              "trusted": true,
+              "prevented": false,
+              "lost": false,
+              "ms": 2228
+            }
+          ],
+          "lost": false,
+          "state": "ready",
+          "year": "1924",
+          "draws": 2,
+          "meshes": 0,
+          "selection": "",
+          "area": "charlotte_st",
+          "pose": null,
+          "wipe": "26,151,364",
+          "label": "Aerial mosaic",
+          "alert": "",
+          "busy": "false",
+          "vintage": "1924 / 2024",
+          "layer": "swipe",
+          "phase": false,
+          "date": "2026-12-26",
+          "selected": "",
+          "split": "37",
+          "pressed": "1924",
+          "viewport": [
+            390,
+            844
+          ],
+          "orientation": "portrait-primary",
+          "box": [
+            0,
+            142.546875,
+            390,
+            405.109375
+          ],
+          "client": [
+            390,
+            405
+          ],
+          "pixels": [
+            780,
+            810
+          ],
+          "buffer": [
+            780,
+            810
+          ],
+          "dpr": 2,
+          "overflow": false,
+          "frame": "390-swipe-inverse.png",
+          "sha256": "306a37d026167f0b9f6cb98306556c3c807e3c49bdb1b26c91e62c70abdf50b1",
+          "sample_bounds": [
+            156,
+            577,
+            624,
+            820
+          ],
+          "colors": 41512,
+          "sample": "649c6c18e4effceefce6049c116f450370a5ff7327f64b8a286702945b390841"
+        }
+      },
+      "checks_failed": [
+        "lost wrong loss state",
+        "lost stale visible content claim",
+        "lost stale projection claim",
+        "lost missing visible pause warning",
+        "restored blank or invalid draw count",
+        "restored different rendered pixels"
+      ],
+      "requests": [
+        {
+          "path": "index.html"
+        },
+        {
+          "path": "review/charlotte_st/scene.json"
+        },
+        {
+          "path": "review/charlotte_st/1924.webp"
+        },
+        {
+          "path": "review/charlotte_st/2024.webp"
+        }
+      ],
+      "failed_transfers": [],
+      "console": [],
+      "page_errors": []
+    }
+  ],
+  "index_sha256": "747739f2f0243c2fb9087a359e6df5a09c03f439668f4f83ddbe72d8e373fe80",
+  "scenes": {
+    "eastern_pkwy": "fd48490549c0a20bda26365b85a1db78fe6cbf4305ddcb1cef02fc27c4a22bfd",
+    "astoria_33_31": "2c16f265ceecbefac1b3850b22f445d1676a620f559c9ec4f4dc31b5b7e91b71",
+    "union_square": "05113ca45b821efd738e675b82bf923be958b45475fe2dc52a6a2c146aac7141",
+    "charlotte_st": "637611007bc12ad871c0cf96d678dacdbc2d4db101a9ffb67fad68a17a103f15"
+  },
+  "available": {
+    "chromium": false,
+    "firefox": false,
+    "webkit": false
+  },
+  "system_chromium": true,
+  "system_firefox": false,
+  "browser": "chromium",
+  "version": "156.0.8078.79"
+}

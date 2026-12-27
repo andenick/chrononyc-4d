@@ -1,0 +1,6 @@
+{
+  "source": "research/r1/second/tiles/receipts.json",
+  "question": "Can an independent projection directly into original OTI tile samples distinguish the displayed year and crop before and after adding the outlines?",
+  "reject": "Test all 44 clean, 44 held and 33 comparison images for all four years. Exclude captions, a 26 px perimeter and labels or overlay pixels differing by more than 12 gray levels from the clean capture. Require at least 65% retention. Without fitting, centered grayscale correlation must exceed 0.75 and beat the three other years and the four cardinal 20 display pixel displacements. Reject altered source bytes or labels even if perceptually similar.",
+  "limit": "A successful transfer does not prove orthorectification, footprint identity, or calendar dates."
+}

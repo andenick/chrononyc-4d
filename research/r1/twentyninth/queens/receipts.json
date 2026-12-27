@@ -1,0 +1,68 @@
+{
+  "6ax4-q5k4": {
+    "sha256": "a230802bd9c4bad2351be34dcb58eabce887dbb2683c80ae17c23cc22c1fe052",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/api/views/6ax4-q5k4.json",
+    "utc": "2026-12-27T12:41:30.466570+00:00"
+  },
+  "bssx-36gg": {
+    "sha256": "62ba0a36ec6d3cfc4599316daeccbdf8bafaba306d82b81c68642f8230011280",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/api/views/bssx-36gg.json",
+    "utc": "2026-12-27T12:41:29.796388+00:00"
+  },
+  "cat": {
+    "sha256": "adb83ebd982310c2079bb9bfddfa042c757d0c96f3eea7804683086c78a32893",
+    "status": 200,
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=crosswalk+markings&limit=9",
+    "utc": "2026-12-27T12:41:13.012275+00:00"
+  },
+  "enhanced": {
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "source": "6ax4-q5k4",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/6ax4-q5k4.json?%24select=the_geom%2Cdate_imple%2Clong%2Clat&%24where=within_circle%28the_geom%2C40.76358%2C-73.9219%2C50%29&%24limit=500",
+    "utc": "2026-12-27T12:41:45.234993+00:00"
+  },
+  "legacy": {
+    "sha256": "4352734191a07723317cd1a2c69fe8acb7830c7359a7da37447db1899c9c8a51",
+    "source": "bnx9-e6tj",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/bnx9-e6tj.json?%24select=document_id%2Cdoc_type%2Cdocument_date%2Crecorded_datetime&%24where=document_id+in+%28%27BK_6640014200456%27%2C%27BK_7440077800721%27%2C%27BK_7440077800723%27%2C%27BK_8040125700600%27%2C%27BK_8040125700602%27%2C%27BK_8040125700606%27%2C%27FT_4020008019102%27%2C%27FT_4030007478003%27%2C%27FT_4180002626218%27%2C%27FT_4520001947352%27%2C%27FT_4580002071258%27%2C%27FT_4620002134162%27%2C%27FT_4850008019085%27%2C%27FT_4910007477991%27%2C%27FT_4910008019091%27%2C%27FT_4970002009697%27%2C%27FT_4990008019099%27%29&%24limit=500",
+    "utc": "2026-12-27T12:39:43.468131+00:00"
+  },
+  "legal": {
+    "sha256": "9aa78ec014a301b8eb1bc106c5d6a9e1d06466277d90b2797f2bea9625d76c2e",
+    "source": "8h5j-fqxa",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/8h5j-fqxa.json?%24select=document_id%2Cblock%2Clot%2Cpartial_lot%2Cproperty_type%2Cstreet_number%2Cstreet_name%2Cgood_through_date&%24where=borough%3D4+and+%28%28block%3D623+and+lot+in+%2838%2C39%29%29+or+%28block%3D625+and+lot%3D108%29%29&%24limit=500",
+    "utc": "2026-12-27T12:39:21.283253+00:00"
+  },
+  "lines": {
+    "sha256": "3f011f35ba5cd701af0a0c7ede976fd2925a8049c3d0842cf6407e971702c4d3",
+    "status": 200,
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=pavement+markings&limit=9",
+    "utc": "2026-12-27T12:41:30.808574+00:00"
+  },
+  "master0": {
+    "sha256": "a4cc676dedfcfe478fbc125c8293efe337f0ce541c866ecb430d2bd203140987",
+    "source": "bnx9-e6tj",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/bnx9-e6tj.json?%24select=document_id%2Cdoc_type%2Cdocument_date%2Crecorded_datetime&%24where=document_id+in+%28%272003120102364001%27%2C%272003120102364002%27%2C%272003120102364003%27%2C%272009081700460001%27%2C%272014071500443001%27%2C%272014071500443002%27%2C%272014071500443003%27%2C%272014071500443005%27%2C%272014071500443006%27%2C%272024050300879001%27%2C%272024050300879002%27%2C%272024050300879003%27%2C%272024050300879004%27%2C%272024050300879006%27%2C%272025101601038001%27%29&%24limit=500",
+    "utc": "2026-12-27T12:39:21.923665+00:00"
+  },
+  "older": {
+    "sha256": "c3b9b68f17552a2098fa924f0696bce68293594057332af800e2d7e64fd5084d",
+    "source": "8h5j-fqxa",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/8h5j-fqxa.json?%24select=document_id%2Cblock%2Clot%2Cstreet_number%2Cstreet_name%2Cpartial_lot&%24where=borough%3D4+and+block%3D623+and+lot+between+35+and+47+and+starts_with%28document_id%2C%27BK_%27%29&%24limit=500",
+    "utc": "2026-12-27T12:39:43.900141+00:00"
+  },
+  "scope": {
+    "sha256": "330e8bf68aa9f4b59ee5ed3715165b4459c312791bd119c76636bf251a9aa8ca",
+    "source": "8h5j-fqxa",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/8h5j-fqxa.json?%24select=document_id%2Cborough%2Cblock%2Clot%2Cstreet_number%2Cstreet_name%2Cpartial_lot%2Cproperty_type%2Ceasement&%24where=document_id+in+%28%27FT_4970002009697%27%2C%27FT_4580002071258%27%2C%27BK_6640014200456%27%2C%27BK_7440077800721%27%2C%27BK_8040125700600%27%2C%27FT_4620002134162%27%2C%27FT_4520001947352%27%2C%272003120102364001%27%29&%24limit=500",
+    "utc": "2026-12-27T12:40:03.394851+00:00"
+  }
+}

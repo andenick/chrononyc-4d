@@ -1,0 +1,12 @@
+{
+ "base":"606d6ec",
+ "public":false, "accepted":false,
+ "population":"All nine primary Bronx/Brooklyn UIDs whose default review schedule is empty in R1X revised.csv. No substitution of the separate Brooklyn case or unknown atlas intervals.",
+ "checks":[
+  "Require scene and four image hashes matching R1X. Read 1924, 1951, 1996, 2024 in unchanged north-up windows. Use the original scene box and pixel centers, no alignment fit. See marked and clean views. Flag gaps, shadows, roofs and date conflicts. Do not fit a location from an apparent roof.",
+  "Intersect each polygon with other scene shapes, distinguishing archival candidates and default 2026 snapshot rows. Keep same-address, same-lot and proximate pairs separate. Report positive areas above 0.10 square metre and distances to nearby comparison examples. Test opposite direction, wrong site or neighbor against controls.",
+  "Use local independent NOAA EPT packets where available, classed points from 2017 and 2013-14. Compute first-return and building/ground class distributions, local ground context and coverage on fixed interiors and adjacent geometries. Erode 0.50 m where nonempty. Need >=10 independent occupied 1 m grid cells per interior and local ground >=10 cells for descriptive relative heights. Expose sparse/absent support. Compare off-site control +20 m east. No contiguous coverage or dated ground truth inferred.",
+  "Check other available municipal/planning sources and alternate dates against R1B, R1M and R1X records. Preserve missing and conflicting outcomes. No calls to people, no historical or public promotion."
+ ],
+ "alternates":"An apparent absence may be scan loss, shadow, adverse season or missing flight packets. Shared address, label or 3D height does not establish historical identity."
+}

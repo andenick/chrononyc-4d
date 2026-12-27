@@ -1,0 +1,443 @@
+[
+  {
+    "id": "311",
+    "url": "https://data.cityofnewyork.us/resource/erm2-nwe9.json?%24select=created_date%2Cclosed_date%2Cagency%2Ccomplaint_type%2Cdescriptor%2Cstatus%2Cstreet_name%2Ccross_street_1%2Ccross_street_2%2Cresolution_description&%24where=borough%3D%27BRONX%27+AND+agency%3D%27DEP%27+AND+street_name%3D%27CHARLOTTE+STREET%27&%24order=created_date+ASC&%24limit=300",
+    "utc": "2026-12-27T15:58:56.533443+00:00",
+    "status": 200,
+    "bytes": 13611,
+    "sha256": "6750ae5b1dbd95c4f7d75e0b4580891249903ed9af671ff0453a9c8db3de8589",
+    "public": false
+  },
+  {
+    "id": "arch",
+    "url": "https://archive.org/advancedsearch.php?q=%28title%3A%28brooklyn%29+AND+%28title%3A%28soldiers+OR+sailors%29+OR+title%3A%28arch%29+OR+title%3A%28plaza%29%29%29+AND+year%3A%5B1888+TO+1930%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+    "utc": "2026-12-27T15:55:16.307776+00:00",
+    "status": 200,
+    "bytes": 405,
+    "sha256": "3a375422e06c3e880963220deeadedf37dc9151699406a328790061959a918ce",
+    "public": false
+  },
+  {
+    "id": "archdata",
+    "url": "https://data.cityofnewyork.us/resource/6rrm-vxj9.json?%24where=parkname%3D%27Grand+Army+Plaza%27+AND+upper%28name%29+like+%27%25ARCH%25%27&%24limit=8",
+    "utc": "2026-12-27T15:58:56.188790+00:00",
+    "status": 200,
+    "bytes": 1125,
+    "sha256": "dc4e8acc257d5e4b7c2a3206058b7310b580c0800e5626940d5521e20e0c4d4f",
+    "public": false
+  },
+  {
+    "id": "basins",
+    "url": "https://data.cityofnewyork.us/resource/2w2g-fk3i.json?%24select=point_x%2Cpoint_y%2Cunitid%2Clatitude%2Clongitude&%24where=point_x+between+1013600+and+1014100+and+point_y+between+243300+and+244200&%24order=unitid&%24limit=250",
+    "utc": "2026-12-27T15:59:27.864464+00:00",
+    "status": 200,
+    "bytes": 748,
+    "sha256": "b34a1f1789a31f173e192182997101336ac4f441574f525a70dde23ac230e8af",
+    "public": false
+  },
+  {
+    "id": "books",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28brooklyn%29+AND+%28title%3A%28views+OR+beautiful+OR+illustration%2A+OR+pictorial+OR+photograph%2A+OR+pictures+OR+illustrated+OR+handbook+OR+historic+OR+progress+OR+memorial%29%29+AND+year%3A%5B1891+TO+1930%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+    "utc": "2026-12-27T15:55:16.007315+00:00",
+    "status": 200,
+    "bytes": 9639,
+    "sha256": "4b07a07ded51c7b8cfe604084ee587cb46ef28f66693189e7507417c4e7b1dec",
+    "public": false
+  },
+  {
+    "id": "books2",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28brooklyn%29+AND+%28title%3A%28guide+OR+almanac+OR+history+OR+souvenir+OR+buildings+OR+commemorative+OR+railway+OR+borough%29%29+AND+year%3A%5B1893+TO+1929%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+    "utc": "2026-12-27T15:58:13.865629+00:00",
+    "status": 200,
+    "bytes": 16209,
+    "sha256": "2d424fc7d392d9bc096f7de662a9c881182129aeb12fbcd5e305228eaeaa1223",
+    "public": false
+  },
+  {
+    "id": "bridges",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22american+architect%22%29+AND+year%3A%5B1892+TO+1893%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+    "utc": "2026-12-27T15:58:13.311060+00:00",
+    "status": 200,
+    "bytes": 16596,
+    "sha256": "eb207f20475ffd4914c0a4d786da0f1f59413c79198438833f8396031b428303",
+    "public": false
+  },
+  {
+    "id": "catch",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=catch+basins&limit=10",
+    "utc": "2026-12-27T15:58:56.083341+00:00",
+    "status": 200,
+    "bytes": 9300,
+    "sha256": "e278a1460bab96eb4c7a7d7cbd3c442f92c222e24a9cdf019d30b4e4e8c195b1",
+    "public": false
+  },
+  {
+    "id": "cp",
+    "url": "https://data.cityofnewyork.us/resource/qt6m-xctn.json?%24select=order_number%2Crecord_type%2Cborough%2Con_street%2Cfrom_street%2Cto_street%2Cside_of_street%2Corder_completed_on_date%2Csign_code%2Csign_description%2Cdistance_from_intersection%2Cfacing_direction%2Csign_x_coord%2Csign_y_coord&%24where=borough%3D%27Bronx%27+AND+on_street+IN+%28%27CROTONA+PARK+EAST%27%2C%27CROTONA+PARK+E%27%2C%27BOSTON+ROAD%27%29+AND+%28to_street%3D%27CHARLOTTE+STREET%27+OR+from_street%3D%27CHARLOTTE+STREET%27%29&%24order=order_completed_on_date%2Corder_number%2Cdistance_from_intersection&%24limit=2200",
+    "utc": "2026-12-27T15:55:52.233956+00:00",
+    "status": 200,
+    "bytes": 287444,
+    "sha256": "d968de717c4722fb1ebe33c3c38716db469c39453d620d64be207595451f0f68",
+    "public": false
+  },
+  {
+    "id": "cs",
+    "url": "https://data.cityofnewyork.us/resource/qt6m-xctn.json?%24select=order_number%2Crecord_type%2Cborough%2Con_street%2Cfrom_street%2Cto_street%2Cside_of_street%2Corder_completed_on_date%2Csign_code%2Csign_description%2Cdistance_from_intersection%2Cfacing_direction%2Csign_x_coord%2Csign_y_coord&%24where=borough%3D%27Bronx%27+AND+on_street%3D%27CHARLOTTE+STREET%27&%24order=order_completed_on_date%2Corder_number%2Cdistance_from_intersection&%24limit=2200",
+    "utc": "2026-12-27T15:55:53.030883+00:00",
+    "status": 200,
+    "bytes": 540938,
+    "sha256": "18bf9e4fc84d1f5566c7a4e7112faac57ff79d1053b848e4762aa743def687bf",
+    "public": false
+  },
+  {
+    "id": "e1",
+    "url": "https://archive.org/metadata/eaglebrooklynrec01howa",
+    "utc": "2026-12-27T15:55:54.504713+00:00",
+    "status": 200,
+    "bytes": 144217,
+    "sha256": "67bc688737776fdeaa034c06d2096af8818dec294bd89eb1f59598b9f20d6124",
+    "public": false
+  },
+  {
+    "id": "e1.n",
+    "url": "https://archive.org/download/eaglebrooklynrec01howa/eaglebrooklynrec01howa_page_numbers.json",
+    "utc": "2026-12-27T15:56:00.621628+00:00",
+    "status": 200,
+    "bytes": 133331,
+    "sha256": "c41cacd69f818b973759d30520e8cac8728adb409b260c3e3c5335436c2e97ef",
+    "public": false
+  },
+  {
+    "id": "e1.txt",
+    "url": "https://archive.org/download/eaglebrooklynrec01howa/eaglebrooklynrec01howa_djvu.txt",
+    "utc": "2026-12-27T15:55:57.905456+00:00",
+    "status": 200,
+    "bytes": 1576388,
+    "sha256": "ace4116390c70d3a70869ca3f2947c73c30ba8e3f768a5edcfe037a9af6e1f70",
+    "public": false
+  },
+  {
+    "id": "e1p10",
+    "url": "https://archive.org/download/eaglebrooklynrec01howa/page/n10_w400.jpg",
+    "utc": "2026-12-27T15:57:24.208188+00:00",
+    "status": 200,
+    "bytes": 44434,
+    "sha256": "99dd1169bf2d8196fbb1033c5cae708b426d16e51b902a0df3f834aed54ae144",
+    "public": false
+  },
+  {
+    "id": "e1p240",
+    "url": "https://archive.org/download/eaglebrooklynrec01howa/page/n240_w560.jpg",
+    "utc": "2026-12-27T15:56:43.444936+00:00",
+    "status": 200,
+    "bytes": 109339,
+    "sha256": "447d5b62cab11eab2298cd9342b725b39365f8a65dca3ff6ee715a0da448556e",
+    "public": false
+  },
+  {
+    "id": "e1p304",
+    "url": "https://archive.org/download/eaglebrooklynrec01howa/page/n304_w650.jpg",
+    "utc": "2026-12-27T15:57:03.670954+00:00",
+    "status": 200,
+    "bytes": 425321,
+    "sha256": "c6327e07a3e598e4a38a1db697f0a80b9e40e9e2690391ab425892da2fa46bf7",
+    "public": false
+  },
+  {
+    "id": "e1p359",
+    "url": "https://archive.org/download/eaglebrooklynrec01howa/page/n359_w500.jpg",
+    "utc": "2026-12-27T15:57:29.416186+00:00",
+    "status": 200,
+    "bytes": 8689,
+    "sha256": "7b471c4396cb4cb62ae9a69aca0ed2a5cf1db02a42aff0ddcf57c54f2cb64b54",
+    "public": false
+  },
+  {
+    "id": "e1p368",
+    "url": "https://archive.org/download/eaglebrooklynrec01howa/page/n368_w1100.jpg",
+    "utc": "2026-12-27T15:57:26.003741+00:00",
+    "status": 200,
+    "bytes": 324475,
+    "sha256": "0fd51519301a3e15caf41609c1820cf42c4e785402dd1ad7cd91b2ae144c9ec9",
+    "public": false
+  },
+  {
+    "id": "e1p7",
+    "url": "https://archive.org/download/eaglebrooklynrec01howa/page/n7_w420.jpg",
+    "utc": "2026-12-27T15:57:04.848157+00:00",
+    "status": 200,
+    "bytes": 8326,
+    "sha256": "f05539c195fba6be20ea4f69331d8973929eae500dc5402c0c8e2842363d8be3",
+    "public": false
+  },
+  {
+    "id": "e1p8",
+    "url": "https://archive.org/download/eaglebrooklynrec01howa/page/n8_w390.jpg",
+    "utc": "2026-12-27T15:57:23.538771+00:00",
+    "status": 200,
+    "bytes": 38100,
+    "sha256": "65550b756f66a000cf6b57446dcbcef5280bc06b3f96fa78059f3bbdc1e45dce",
+    "public": false
+  },
+  {
+    "id": "e1scan",
+    "url": "https://archive.org/download/eaglebrooklynrec01howa/eaglebrooklynrec01howa_scandata.xml",
+    "utc": "2026-12-27T15:56:41.963684+00:00",
+    "status": 200,
+    "bytes": 385430,
+    "sha256": "1215a4c744614c14a5286b6481b1d034108ed9be858badc2a1fbab93b288ce75",
+    "public": false
+  },
+  {
+    "id": "e2",
+    "url": "https://archive.org/metadata/eaglebrooklynrec02howa",
+    "utc": "2026-12-27T15:55:55.010927+00:00",
+    "status": 200,
+    "bytes": 154662,
+    "sha256": "2e549913617d55e890bad5fb4c019c4d6ad4246c1c201bf60b606ff9464fb98e",
+    "public": false
+  },
+  {
+    "id": "e2.n",
+    "url": "https://archive.org/download/eaglebrooklynrec02howa/eaglebrooklynrec02howa_page_numbers.json",
+    "utc": "2026-12-27T15:55:59.656621+00:00",
+    "status": 200,
+    "bytes": 144893,
+    "sha256": "6f8bc0aee60bb9991a3c36fb9b9bf2b5debdc87b5799007b16bb1e2a8473cdd2",
+    "public": false
+  },
+  {
+    "id": "e2.txt",
+    "url": "https://archive.org/download/eaglebrooklynrec02howa/eaglebrooklynrec02howa_djvu.txt",
+    "utc": "2026-12-27T15:55:56.573873+00:00",
+    "status": 200,
+    "bytes": 2968255,
+    "sha256": "8227604cb30358080931dc87f2b71694d7343c6ec65e3566ac580b1821d07e1f",
+    "public": false
+  },
+  {
+    "id": "e3",
+    "url": "https://archive.org/metadata/eaglebrooklynrec03howa",
+    "utc": "2026-12-27T15:55:56.873961+00:00",
+    "status": 200,
+    "bytes": 140643,
+    "sha256": "b419f6053b6abf3634dd98747d667f921b0264e4ade86919794f2f4d002598cb",
+    "public": false
+  },
+  {
+    "id": "e3.n",
+    "url": "https://archive.org/download/eaglebrooklynrec03howa/eaglebrooklynrec03howa_page_numbers.json",
+    "utc": "2026-12-27T15:56:02.931275+00:00",
+    "status": 200,
+    "bytes": 130953,
+    "sha256": "5dafa09a6a41d342b64dcb967d4e3a5da66f5d6a2c58f4d9d59233d0f372e167",
+    "public": false
+  },
+  {
+    "id": "e3.txt",
+    "url": "https://archive.org/download/eaglebrooklynrec03howa/eaglebrooklynrec03howa_djvu.txt",
+    "utc": "2026-12-27T15:56:00.681045+00:00",
+    "status": 200,
+    "bytes": 2430541,
+    "sha256": "497c0e0d358a1002c3aefa3b8409ea74351e74ccd9df07e686ba63cb566f6943",
+    "public": false
+  },
+  {
+    "id": "hydr",
+    "url": "https://data.cityofnewyork.us/resource/5bgh-vtsn.json?%24select=point_x%2Cpoint_y%2Cunitid%2Clatitude%2Clongitude&%24where=point_x+between+1013600+and+1014100+and+point_y+between+243300+and+244200&%24order=unitid&%24limit=250",
+    "utc": "2026-12-27T15:59:27.700009+00:00",
+    "status": 200,
+    "bytes": 963,
+    "sha256": "93d4c96497768ae65fd1e67207856b6c633b28d3e614a304f0e2424fdfa1d640",
+    "public": false
+  },
+  {
+    "id": "hydrants",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=hydrants&limit=10",
+    "utc": "2026-12-27T15:58:56.159700+00:00",
+    "status": 200,
+    "bytes": 103790,
+    "sha256": "9c81b4207001e94c1009a0cc396b388f0890e35bf169154acf515436089b40ff",
+    "public": false
+  },
+  {
+    "id": "legal",
+    "url": "https://data.cityofnewyork.us/resource/8h5j-fqxa.json?%24select=document_id%2Cborough%2Cblock%2Clot%2Cpartial_lot%2Cstreet_name%2Cstreet_number&%24where=borough%3D%272%27+AND+block%3D%272966%27+AND+%28lot+in+%28%2717%27%2C%2732%27%29+OR+street_number+in+%28%271500%27%2C%271506%27%2C%271510%27%2C%271565%27%29%29&%24limit=2000&%24order=document_id%2Clot",
+    "utc": "2026-12-27T16:04:24.902922+00:00",
+    "status": 200,
+    "bytes": 10054,
+    "sha256": "0ae7ba024770ab467f7eed12bca9bbb75bab8b2725339b9b80b500cd7001dffa",
+    "public": false
+  },
+  {
+    "id": "master",
+    "url": "https://data.cityofnewyork.us/resource/bnx9-e6tj.json?%24select=document_id%2Cdoc_type%2Cdocument_date%2Crecorded_datetime%2Cdocument_borough&%24where=document_id+in+%28%272003020501622001%27%2C%272004072900746001%27%2C%272004101400273001%27%2C%272005050200376001%27%2C%272006103101404001%27%2C%272008022600570001%27%2C%272009111000256001%27%2C%272011050400961001%27%2C%272012091700256001%27%2C%272012091700256002%27%2C%272012091700256003%27%2C%272012121200365001%27%2C%272014010600938001%27%2C%272014120100562001%27%2C%272014120800404001%27%2C%272015072700698001%27%2C%272015072700698002%27%2C%272017031600221001%27%2C%272018012500482001%27%2C%272018050800013001%27%2C%272019072900084001%27%2C%272019091700881001%27%2C%272020041000145001%27%2C%272023101300667001%27%2C%272023101300667002%27%2C%272024012200652001%27%2C%272024053000819001%27%2C%272024072600655001%27%2C%272024072600655002%27%2C%272024072600655003%27%2C%272024072600655004%27%2C%272024082100163001%27%2C%272024082100163002%27%2C%272024092500499001%27%2C%272025022400330007%27%2C%272025022400330008%27%2C%272025110400394001%27%2C%272025110400394002%27%2C%272026061500264001%27%2C%272026061500264002%27%2C%272026070100022001%27%2C%272026071100051001%27%2C%27BK_6620013100283%27%2C%27BK_7520028200732%27%2C%27BK_7820036000596%27%2C%27BK_7820036800635%27%2C%27FT_2040000631704%27%2C%27FT_2050000631705%27%2C%27FT_2060000631706%27%2C%27FT_2070000631707%27%2C%27FT_2130000631013%27%2C%27FT_2140000631014%27%2C%27FT_2140000684514%27%2C%27FT_2150000631015%27%2C%27FT_2170000624717%27%2C%27FT_2180000624718%27%2C%27FT_2190000624719%27%2C%27FT_2200000624720%27%2C%27FT_2210000624721%27%2C%27FT_2220000624722%27%2C%27FT_2230005780423%27%2C%27FT_2310000828431%27%2C%27FT_2380008786038%27%2C%27FT_2440000570644%27%2C%27FT_2460000627146%27%2C%27FT_2470000634147%27%2C%27FT_2470008812547%27%2C%27FT_2500008786050%27%2C%27FT_2590000626359%27%2C%27FT_2670008811667%27%2C%27FT_2900000687090%27%29+AND+doc_type%3D%27DEED%27&%24order=recorded_datetime%2Cdocument_id&%24limit=200",
+    "utc": "2026-12-27T16:04:25.291637+00:00",
+    "status": 400,
+    "bytes": 135,
+    "sha256": null,
+    "public": false
+  },
+  {
+    "id": "master2",
+    "url": "https://data.cityofnewyork.us/resource/bnx9-e6tj.json?%24select=document_id%2Cdoc_type%2Cdocument_date%2Crecorded_datetime&%24where=document_id+in+%28%272003020501622001%27%2C%272004072900746001%27%2C%272004101400273001%27%2C%272005050200376001%27%2C%272006103101404001%27%2C%272008022600570001%27%2C%272009111000256001%27%2C%272011050400961001%27%2C%272012091700256001%27%2C%272012091700256002%27%2C%272012091700256003%27%2C%272012121200365001%27%2C%272014010600938001%27%2C%272014120100562001%27%2C%272014120800404001%27%2C%272015072700698001%27%2C%272015072700698002%27%2C%272017031600221001%27%2C%272018012500482001%27%2C%272018050800013001%27%2C%272019072900084001%27%2C%272019091700881001%27%2C%272020041000145001%27%2C%272023101300667001%27%2C%272023101300667002%27%2C%272024012200652001%27%2C%272024053000819001%27%2C%272024072600655001%27%2C%272024072600655002%27%2C%272024072600655003%27%2C%272024072600655004%27%2C%272024082100163001%27%2C%272024082100163002%27%2C%272024092500499001%27%2C%272025022400330007%27%2C%272025022400330008%27%2C%272025110400394001%27%2C%272025110400394002%27%2C%272026061500264001%27%2C%272026061500264002%27%2C%272026070100022001%27%2C%272026071100051001%27%2C%27BK_6620013100283%27%2C%27BK_7520028200732%27%2C%27BK_7820036000596%27%2C%27BK_7820036800635%27%2C%27FT_2040000631704%27%2C%27FT_2050000631705%27%2C%27FT_2060000631706%27%2C%27FT_2070000631707%27%2C%27FT_2130000631013%27%2C%27FT_2140000631014%27%2C%27FT_2140000684514%27%2C%27FT_2150000631015%27%2C%27FT_2170000624717%27%2C%27FT_2180000624718%27%2C%27FT_2190000624719%27%2C%27FT_2200000624720%27%2C%27FT_2210000624721%27%2C%27FT_2220000624722%27%2C%27FT_2230005780423%27%2C%27FT_2310000828431%27%2C%27FT_2380008786038%27%2C%27FT_2440000570644%27%2C%27FT_2460000627146%27%2C%27FT_2470000634147%27%2C%27FT_2470008812547%27%2C%27FT_2500008786050%27%2C%27FT_2590000626359%27%2C%27FT_2670008811667%27%2C%27FT_2900000687090%27%29&%24order=recorded_datetime%2Cdocument_id&%24limit=200",
+    "utc": "2026-12-27T16:04:44.255360+00:00",
+    "status": 200,
+    "bytes": 9275,
+    "sha256": "88e855797838a5c1c137fff901cebe4efd26fde55af91839271faa1398ab1dd7",
+    "public": false
+  },
+  {
+    "id": "monuments",
+    "url": "https://archive.org/advancedsearch.php?q=%28title%3A%28monuments+OR+arches+OR+sculpture%29+AND+%28title%3A%28%22new+york%22%29+OR+title%3A%28brooklyn%29+OR+title%3A%28american%29%29%29+AND+year%3A%5B1891+TO+1930%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+    "utc": "2026-12-27T15:58:13.653090+00:00",
+    "status": 200,
+    "bytes": 25639,
+    "sha256": "913b7ce786db594a43b9bbb61a3538b730150614036a3ab40f559c00fe525554",
+    "public": false
+  },
+  {
+    "id": "other",
+    "url": "https://archive.org/metadata/eaglebrooklynrec01howa_0",
+    "utc": "2026-12-27T15:59:34.264141+00:00",
+    "status": 200,
+    "bytes": 143275,
+    "sha256": "41522ebcb01458d1ef64020e40f615bdbaf21522681f30ae9fbbf28b3897ec67",
+    "public": false
+  },
+  {
+    "id": "other.n",
+    "url": "https://archive.org/download/eaglebrooklynrec01howa_0/eaglebrooklynrec01howa_0_page_numbers.json",
+    "utc": "2026-12-27T15:59:41.205052+00:00",
+    "status": 200,
+    "bytes": 133333,
+    "sha256": "f1ed38b457cdffd1aad027e00a9ebd5cc68158e48baa66be706a4a8cba202d7b",
+    "public": false
+  },
+  {
+    "id": "other.txt",
+    "url": "https://archive.org/download/eaglebrooklynrec01howa_0/eaglebrooklynrec01howa_0_djvu.txt",
+    "utc": "2026-12-27T15:59:40.397594+00:00",
+    "status": 200,
+    "bytes": 2351223,
+    "sha256": "6f9f3380e4975d37222a52890b525bf31e8d4e49051fc441a7843988e2d0695b",
+    "public": false
+  },
+  {
+    "id": "park",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22prospect+park%22%29+AND+year%3A%5B1891+TO+1930%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+    "utc": "2026-12-27T15:55:16.051137+00:00",
+    "status": 200,
+    "bytes": 2269,
+    "sha256": "1cdf4dc57e0d1dac29aef311fe13b3654aa0ebc2ec03ae249318eeefd9f9d1e6",
+    "public": false
+  },
+  {
+    "id": "pn",
+    "url": "https://archive.org/metadata/pictorialnewyork01hild",
+    "utc": "2026-12-27T15:56:09.265008+00:00",
+    "status": 200,
+    "bytes": 44636,
+    "sha256": "fcf3b2b2230a96efcb0e7b6cf7676760d33f27dc0f99e01ea5487f03257c1d77",
+    "public": false
+  },
+  {
+    "id": "pn.n",
+    "url": "https://archive.org/download/pictorialnewyork01hild/pictorialnewyork01hild_page_numbers.json",
+    "utc": "2026-12-27T15:56:12.459162+00:00",
+    "status": 200,
+    "bytes": 35065,
+    "sha256": "46d020764e59d8b87085a13bf850b08832cdb7fc44c2d663e22c85572252f7a1",
+    "public": false
+  },
+  {
+    "id": "pn.txt",
+    "url": "https://archive.org/download/pictorialnewyork01hild/pictorialnewyork01hild_djvu.txt",
+    "utc": "2026-12-27T15:56:11.728587+00:00",
+    "status": 200,
+    "bytes": 450844,
+    "sha256": "672c0c0be61636144f008f642aceb2828a30e1adc16469df7c65e93b5e074f20",
+    "public": false
+  },
+  {
+    "id": "proposal",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22annual+report+of+the+department+of+parks%22%29+AND+year%3A%5B1890+TO+1893%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+    "utc": "2026-12-27T15:58:13.198096+00:00",
+    "status": 200,
+    "bytes": 682,
+    "sha256": "e912daa14ad42b27e54f7f60b3c152b12d7988cf8a3597a281da9a763e2f6ed8",
+    "public": false
+  },
+  {
+    "id": "rb",
+    "url": "https://archive.org/metadata/ramblesabouthist00broo_0",
+    "utc": "2026-12-27T15:56:02.347351+00:00",
+    "status": 200,
+    "bytes": 33764,
+    "sha256": "b6e8557aca1975307faa5f15581abf9d99cc984d9c25eded242fc4cdece204e9",
+    "public": false
+  },
+  {
+    "id": "rb.n",
+    "url": "https://archive.org/download/ramblesabouthist00broo_0/ramblesabouthist00broo_0_page_numbers.json",
+    "utc": "2026-12-27T15:56:08.161420+00:00",
+    "status": 200,
+    "bytes": 23853,
+    "sha256": "80b58343c7c4a29e18d53c4dda283ecba7a637c0db93c5f9282fd67e717a0cfa",
+    "public": false
+  },
+  {
+    "id": "rb.txt",
+    "url": "https://archive.org/download/ramblesabouthist00broo_0/ramblesabouthist00broo_0_djvu.txt",
+    "utc": "2026-12-27T15:56:05.081934+00:00",
+    "status": 200,
+    "bytes": 142742,
+    "sha256": "2851d1496e638275fd8bd07e1636b92f8ef6b0287d4985d188cb0c3dcd1ac5a4",
+    "public": false
+  },
+  {
+    "id": "school",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22city+record%22+OR+%22school+buildings%22+OR+%22Board+of+Education%22%29+AND+title%3A%28%22new+york%22%29+AND+year%3A%5B1914+TO+1926%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+    "utc": "2026-12-27T15:55:16.633501+00:00",
+    "status": 200,
+    "bytes": 3364,
+    "sha256": "7ae9fab45c5181f7a320d35d41be49f9134cc4f0b4971e70b9ee3b1e55086194",
+    "public": false
+  },
+  {
+    "id": "taft",
+    "url": "https://archive.org/metadata/historyofamerica00taft",
+    "utc": "2026-12-27T15:59:28.302710+00:00",
+    "status": 200,
+    "bytes": 113749,
+    "sha256": "12f4ce024130ca2c41c6e4a37bbad88612bb95aada875ff5b0ba8c93045f47ea",
+    "public": false
+  },
+  {
+    "id": "taft.n",
+    "url": "https://archive.org/download/historyofamerica00taft/historyofamerica00taft_page_numbers.json",
+    "utc": "2026-12-27T15:59:38.221220+00:00",
+    "status": 500,
+    "bytes": 170,
+    "sha256": null,
+    "public": false
+  },
+  {
+    "id": "taft.txt",
+    "url": "https://archive.org/download/historyofamerica00taft/historyofamerica00taft_djvu.txt",
+    "utc": "2026-12-27T15:59:37.063318+00:00",
+    "status": 200,
+    "bytes": 1202603,
+    "sha256": "8d6aed00573984cc9fdadeea599725147c7b0ce6c3a67ed0758fadbe3170989f",
+    "public": false
+  },
+  {
+    "id": "works",
+    "url": "https://data.cityofnewyork.us/resource/tqtj-sjs8.json?%24select=boroughname%2Constreetname%2Cfromstreetname%2Ctostreetname%2Cpermittypedesc%2Cissuedworkstartdate%2Cissuedworkenddate%2Cpermitnumber&%24where=boroughname%3D%27BRONX%27+AND+onstreetname%3D%27CHARLOTTE+STREET%27&%24order=issuedworkstartdate%2Cpermitnumber&%24limit=1200",
+    "utc": "2026-12-27T15:55:52.023247+00:00",
+    "status": 200,
+    "bytes": 14751,
+    "sha256": "b2bba44e21cb49f90126f9c446c9e5d1889668a57119900b9d9cb2c253d7eac1",
+    "public": false
+  }
+]

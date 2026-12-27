@@ -1,3 +1,4 @@
+import { pilotHold } from "./PilotHolds";
 import * as THREE from "three";
 
 import { mergeGeometries } from "three/examples/jsm/utils/BufferGeometryUtils.js";
@@ -158,7 +159,7 @@ export class InstancedOrnaments {
       for (let i = 0; i < items.length; i++) {
         const it = items[i];
         const active = year >= it.edtf_start && year <= it.edtf_end && (key !== "striped_awnings" || isWarmAwningSeason);
-        if (!active || !this.attached.has(it.building_uid)) continue;
+        if (!active || pilotHold(it.building_uid, year) || !this.attached.has(it.building_uid)) continue;
         this.dummy.position.set(it.x, it.y, it.z);
         this.dummy.rotation.set(0, it.yaw, 0);
         this.dummy.scale.set(it.scale_x ?? 1, key === "fire_escapes" ? it.scale_y : 1, 1);
@@ -175,7 +176,7 @@ export class InstancedOrnaments {
   getChimneyAnchors(year: number): Array<{ x: number; y: number; z: number }> {
     if (!this.data) return [];
     return this.data.chimneys
-      .filter((c) => year >= c.edtf_start && year <= c.edtf_end)
+      .filter((c) => !pilotHold(c.building_uid, year) && year >= c.edtf_start && year <= c.edtf_end)
       .slice(0, 32)
       .map((c) => ({ x: c.x, y: c.y + 2.3, z: c.z }));
   }

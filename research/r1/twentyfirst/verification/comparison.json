@@ -1,0 +1,3265 @@
+{
+  "approved": false,
+  "public": false,
+  "design": "b18e8c04ddb60b19a720921cf74594184c5cb87486c260280bed96dd4ea890f6",
+  "areas": {
+    "charlotte_st": {
+      "file": "472515.pdf",
+      "sha256": "971df71041801428f6e5f1630d6a54db1b0e051098b3f961c0adbcc8251d7d5d",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/NJ/62500/NJ_Harlem_472515_1891_62500_geo.pdf",
+      "scene": "b58bc53d1ff5f33e3828b396b47b085d756f335bb608b1b075fefefcf5ec0945",
+      "extent": [
+        -8226175.253427832,
+        4987518.219025175,
+        -8225213.475291277,
+        4988608.279499317
+      ],
+      "crs": 3857,
+      "images": {
+        "early": {
+          "sha256": "f8c5ebb15eeb55e02544e90d735fb473e043c52a585842279046fcbfd72ba86b",
+          "dimensions": [
+            768,
+            768
+          ]
+        },
+        "1947": {
+          "sha256": "f305aa5aff80c042b677bc8d6efd3284ecd4886ed4d6015488d98acf0d74c4f2",
+          "dimensions": [
+            768,
+            768
+          ]
+        },
+        "2024": {
+          "sha256": "8fed77324e98cc7ce82d23b9995be3bbf4f680eade73317e57ec5fcdda4d4c54",
+          "dimensions": [
+            1355,
+            1536
+          ]
+        }
+      },
+      "later_url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Central%20Park_122894_1947_24000_geo.tif",
+      "later_source_sha256": "6d0f5fe2f26fdc92784673b670a85e1528a2f06958f5b2f76cdd6730a3c47365",
+      "aerial": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "transfer": {
+        "native_pitch_m": 3.96875,
+        "native_bounds_px": [
+          2800.094,
+          5054.612,
+          2983.749,
+          5261.953
+        ],
+        "model": "metadata neatline",
+        "clearance_m": 8651.41,
+        "samples": 33124,
+        "alpha_incomplete": 0,
+        "challenges": {
+          "(0, 0)": {
+            "mae": 0.0,
+            "p95": 0.0,
+            "max": 0,
+            "pixels_over_one": 0
+          },
+          "(-20, 0)": {
+            "mae": 25.376223,
+            "p95": 96.0,
+            "max": 168,
+            "pixels_over_one": 29090
+          },
+          "(20, 0)": {
+            "mae": 25.547438,
+            "p95": 96.0,
+            "max": 168,
+            "pixels_over_one": 29172
+          },
+          "(0, 20)": {
+            "mae": 22.513787,
+            "p95": 88.0,
+            "max": 155,
+            "pixels_over_one": 28221
+          },
+          "(0, -20)": {
+            "mae": 23.076038,
+            "p95": 89.0,
+            "max": 155,
+            "pixels_over_one": 28379
+          },
+          "flip_ns": {
+            "mae": 30.189158,
+            "p95": 105.0,
+            "max": 172,
+            "pixels_over_one": 31625
+          }
+        }
+      },
+      "approx_spacing_m": [
+        2.2772053208916465,
+        2.5710686283925623
+      ],
+      "other": "eastern_pkwy",
+      "diagnostics": {
+        "early-1947": {
+          "direct": {
+            "offset": [
+              13,
+              11
+            ],
+            "zero": 0.020627,
+            "score": 0.098755,
+            "alternative": 0.096025,
+            "margin": 0.00273,
+            "boundary": false,
+            "reject": [
+              "low_peak",
+              "repetition",
+              "quadrant_disagreement"
+            ],
+            "east_north_m": [
+              29.6,
+              28.28
+            ],
+            "quadrants": {
+              "NW": {
+                "offset": [
+                  0,
+                  -11
+                ],
+                "zero": 0.187386,
+                "score": 0.267063,
+                "alternative": 0.248487,
+                "margin": 0.018576,
+                "boundary": false
+              },
+              "NE": {
+                "offset": [
+                  -22,
+                  26
+                ],
+                "zero": 0.035317,
+                "score": 0.170498,
+                "alternative": 0.165123,
+                "margin": 0.005374,
+                "boundary": false
+              },
+              "SW": {
+                "offset": [
+                  -28,
+                  -15
+                ],
+                "zero": 0.004443,
+                "score": 0.097087,
+                "alternative": 0.081724,
+                "margin": 0.015363,
+                "boundary": false
+              },
+              "SE": {
+                "offset": [
+                  20,
+                  23
+                ],
+                "zero": -0.055499,
+                "score": 0.152899,
+                "alternative": 0.148594,
+                "margin": 0.004305,
+                "boundary": false
+              }
+            },
+            "spread_samples": 61.2209
+          },
+          "mirror": {
+            "offset": [
+              12,
+              20
+            ],
+            "zero": 0.02476,
+            "score": 0.087243,
+            "alternative": 0.086276,
+            "margin": 0.000967,
+            "boundary": false,
+            "reject": [
+              "low_peak",
+              "repetition",
+              "quadrant_disagreement"
+            ],
+            "east_north_m": [
+              27.33,
+              51.42
+            ],
+            "quadrants": {
+              "NW": {
+                "offset": [
+                  -21,
+                  1
+                ],
+                "zero": 0.085456,
+                "score": 0.168506,
+                "alternative": 0.151061,
+                "margin": 0.017445,
+                "boundary": false
+              },
+              "NE": {
+                "offset": [
+                  32,
+                  32
+                ],
+                "zero": -0.007982,
+                "score": 0.202848,
+                "alternative": 0.1413,
+                "margin": 0.061548,
+                "boundary": true
+              },
+              "SW": {
+                "offset": [
+                  -22,
+                  -7
+                ],
+                "zero": 0.000894,
+                "score": 0.084685,
+                "alternative": 0.083528,
+                "margin": 0.001157,
+                "boundary": false
+              },
+              "SE": {
+                "offset": [
+                  16,
+                  29
+                ],
+                "zero": -0.042388,
+                "score": 0.154469,
+                "alternative": 0.106002,
+                "margin": 0.048466,
+                "boundary": false
+              }
+            },
+            "spread_samples": 66.6108
+          },
+          "other": {
+            "offset": [
+              -8,
+              -19
+            ],
+            "zero": -0.020968,
+            "score": 0.045084,
+            "alternative": 0.038744,
+            "margin": 0.006339,
+            "boundary": false,
+            "reject": [
+              "low_peak",
+              "repetition",
+              "quadrant_disagreement"
+            ],
+            "east_north_m": [
+              -18.22,
+              -48.85
+            ],
+            "quadrants": {
+              "NW": {
+                "offset": [
+                  26,
+                  -21
+                ],
+                "zero": -0.08155,
+                "score": 0.063377,
+                "alternative": 0.056695,
+                "margin": 0.006683,
+                "boundary": false
+              },
+              "NE": {
+                "offset": [
+                  25,
+                  5
+                ],
+                "zero": 0.002595,
+                "score": 0.058768,
+                "alternative": 0.053196,
+                "margin": 0.005572,
+                "boundary": false
+              },
+              "SW": {
+                "offset": [
+                  17,
+                  -16
+                ],
+                "zero": 0.013457,
+                "score": 0.165522,
+                "alternative": 0.14512,
+                "margin": 0.020401,
+                "boundary": false
+              },
+              "SE": {
+                "offset": [
+                  1,
+                  -25
+                ],
+                "zero": -0.003664,
+                "score": 0.096305,
+                "alternative": 0.088956,
+                "margin": 0.007349,
+                "boundary": false
+              }
+            },
+            "spread_samples": 38.4187
+          }
+        },
+        "early-2024": {
+          "direct": {
+            "offset": [
+              32,
+              22
+            ],
+            "zero": 0.053515,
+            "score": 0.096495,
+            "alternative": 0.084529,
+            "margin": 0.011966,
+            "boundary": true,
+            "reject": [
+              "low_peak",
+              "boundary",
+              "repetition",
+              "quadrant_disagreement"
+            ],
+            "east_north_m": [
+              72.87,
+              56.56
+            ],
+            "quadrants": {
+              "NW": {
+                "offset": [
+                  32,
+                  32
+                ],
+                "zero": 0.175176,
+                "score": 0.232088,
+                "alternative": 0.2041,
+                "margin": 0.027988,
+                "boundary": true
+              },
+              "NE": {
+                "offset": [
+                  -10,
+                  -12
+                ],
+                "zero": 0.030684,
+                "score": 0.149367,
+                "alternative": 0.138071,
+                "margin": 0.011296,
+                "boundary": false
+              },
+              "SW": {
+                "offset": [
+                  -23,
+                  0
+                ],
+                "zero": -0.034776,
+                "score": 0.043295,
+                "alternative": 0.043064,
+                "margin": 0.000231,
+                "boundary": false
+              },
+              "SE": {
+                "offset": [
+                  -16,
+                  9
+                ],
+                "zero": 0.056415,
+                "score": 0.205299,
+                "alternative": 0.1874,
+                "margin": 0.017899,
+                "boundary": false
+              }
+            },
+            "spread_samples": 63.6318
+          },
+          "mirror": {
+            "offset": [
+              25,
+              -32
+            ],
+            "zero": 0.030036,
+            "score": 0.082962,
+            "alternative": 0.081032,
+            "margin": 0.00193,
+            "boundary": true,
+            "reject": [
+              "low_peak",
+              "boundary",
+              "repetition",
+              "quadrant_disagreement"
+            ],
+            "east_north_m": [
+              56.93,
+              -82.27
+            ],
+            "quadrants": {
+              "NW": {
+                "offset": [
+                  6,
+                  -30
+                ],
+                "zero": 0.102802,
+                "score": 0.196202,
+                "alternative": 0.177665,
+                "margin": 0.018536,
+                "boundary": false
+              },
+              "NE": {
+                "offset": [
+                  26,
+                  -32
+                ],
+                "zero": 0.075793,
+                "score": 0.157739,
+                "alternative": 0.141857,
+                "margin": 0.015882,
+                "boundary": true
+              },
+              "SW": {
+                "offset": [
+                  -29,
+                  -5
+                ],
+                "zero": -0.07374,
+                "score": 0.068638,
+                "alternative": 0.046941,
+                "margin": 0.021697,
+                "boundary": false
+              },
+              "SE": {
+                "offset": [
+                  -5,
+                  20
+                ],
+                "zero": -0.031589,
+                "score": 0.075795,
+                "alternative": 0.072823,
+                "margin": 0.002972,
+                "boundary": false
+              }
+            },
+            "spread_samples": 61.2699
+          },
+          "other": {
+            "offset": [
+              15,
+              -8
+            ],
+            "zero": 0.101165,
+            "score": 0.140519,
+            "alternative": 0.132452,
+            "margin": 0.008067,
+            "boundary": false,
+            "reject": [
+              "low_peak",
+              "repetition",
+              "quadrant_disagreement"
+            ],
+            "east_north_m": [
+              34.16,
+              -20.57
+            ],
+            "quadrants": {
+              "NW": {
+                "offset": [
+                  8,
+                  -32
+                ],
+                "zero": -0.094788,
+                "score": 0.081102,
+                "alternative": 0.070109,
+                "margin": 0.010993,
+                "boundary": true
+              },
+              "NE": {
+                "offset": [
+                  -20,
+                  9
+                ],
+                "zero": 0.032833,
+                "score": 0.106783,
+                "alternative": 0.093073,
+                "margin": 0.01371,
+                "boundary": false
+              },
+              "SW": {
+                "offset": [
+                  1,
+                  -25
+                ],
+                "zero": 0.122365,
+                "score": 0.205226,
+                "alternative": 0.190645,
+                "margin": 0.014581,
+                "boundary": false
+              },
+              "SE": {
+                "offset": [
+                  8,
+                  4
+                ],
+                "zero": 0.157327,
+                "score": 0.210239,
+                "alternative": 0.206266,
+                "margin": 0.003973,
+                "boundary": false
+              }
+            },
+            "spread_samples": 49.6488
+          }
+        },
+        "1947-2024": {
+          "direct": {
+            "offset": [
+              25,
+              28
+            ],
+            "zero": 0.129648,
+            "score": 0.181486,
+            "alternative": 0.180092,
+            "margin": 0.001394,
+            "boundary": false,
+            "reject": [
+              "low_peak",
+              "repetition",
+              "quadrant_disagreement"
+            ],
+            "east_north_m": [
+              56.93,
+              71.99
+            ],
+            "quadrants": {
+              "NW": {
+                "offset": [
+                  17,
+                  32
+                ],
+                "zero": 0.118891,
+                "score": 0.242215,
+                "alternative": 0.22112,
+                "margin": 0.021095,
+                "boundary": true
+              },
+              "NE": {
+                "offset": [
+                  27,
+                  31
+                ],
+                "zero": 0.182457,
+                "score": 0.332943,
+                "alternative": 0.33278,
+                "margin": 0.000164,
+                "boundary": false
+              },
+              "SW": {
+                "offset": [
+                  17,
+                  -21
+                ],
+                "zero": 0.001267,
+                "score": 0.080495,
+                "alternative": 0.07904,
+                "margin": 0.001455,
+                "boundary": false
+              },
+              "SE": {
+                "offset": [
+                  -26,
+                  15
+                ],
+                "zero": 0.060618,
+                "score": 0.145668,
+                "alternative": 0.118235,
+                "margin": 0.027434,
+                "boundary": false
+              }
+            },
+            "spread_samples": 56.0803
+          },
+          "mirror": {
+            "offset": [
+              32,
+              27
+            ],
+            "zero": -0.072996,
+            "score": -0.01479,
+            "alternative": -0.019106,
+            "margin": 0.004316,
+            "boundary": true,
+            "reject": [
+              "low_peak",
+              "boundary",
+              "repetition",
+              "quadrant_disagreement"
+            ],
+            "east_north_m": [
+              72.87,
+              69.42
+            ],
+            "quadrants": {
+              "NW": {
+                "offset": [
+                  13,
+                  8
+                ],
+                "zero": 0.002135,
+                "score": 0.118732,
+                "alternative": 0.088661,
+                "margin": 0.030072,
+                "boundary": false
+              },
+              "NE": {
+                "offset": [
+                  31,
+                  22
+                ],
+                "zero": 0.031023,
+                "score": 0.078018,
+                "alternative": 0.075956,
+                "margin": 0.002062,
+                "boundary": false
+              },
+              "SW": {
+                "offset": [
+                  -25,
+                  -9
+                ],
+                "zero": -0.138432,
+                "score": 0.009381,
+                "alternative": -0.004539,
+                "margin": 0.01392,
+                "boundary": false
+              },
+              "SE": {
+                "offset": [
+                  -23,
+                  31
+                ],
+                "zero": -0.047869,
+                "score": 0.073915,
+                "alternative": 0.062812,
+                "margin": 0.011103,
+                "boundary": false
+              }
+            },
+            "spread_samples": 64.0078
+          },
+          "other": {
+            "offset": [
+              25,
+              30
+            ],
+            "zero": -0.039959,
+            "score": -0.009931,
+            "alternative": -0.011281,
+            "margin": 0.00135,
+            "boundary": false,
+            "reject": [
+              "low_peak",
+              "repetition",
+              "quadrant_disagreement"
+            ],
+            "east_north_m": [
+              56.93,
+              77.13
+            ],
+            "quadrants": {
+              "NW": {
+                "offset": [
+                  30,
+                  6
+                ],
+                "zero": -0.007813,
+                "score": 0.170512,
+                "alternative": 0.161024,
+                "margin": 0.009488,
+                "boundary": false
+              },
+              "NE": {
+                "offset": [
+                  28,
+                  16
+                ],
+                "zero": 0.030653,
+                "score": 0.082345,
+                "alternative": 0.075167,
+                "margin": 0.007177,
+                "boundary": false
+              },
+              "SW": {
+                "offset": [
+                  26,
+                  27
+                ],
+                "zero": 0.039624,
+                "score": 0.090566,
+                "alternative": 0.063112,
+                "margin": 0.027453,
+                "boundary": false
+              },
+              "SE": {
+                "offset": [
+                  -3,
+                  -21
+                ],
+                "zero": 0.001576,
+                "score": 0.072882,
+                "alternative": 0.067307,
+                "margin": 0.005574,
+                "boundary": false
+              }
+            },
+            "spread_samples": 56.0803
+          }
+        }
+      },
+      "controls": {
+        "early": [
+          {
+            "offset": [
+              0,
+              0
+            ],
+            "zero": 1.0,
+            "score": 1.0,
+            "alternative": 0.404997,
+            "margin": 0.595003,
+            "boundary": false
+          },
+          {
+            "offset": [
+              12,
+              7
+            ],
+            "zero": 0.183502,
+            "score": 1.0,
+            "alternative": 0.404997,
+            "margin": 0.595003,
+            "boundary": false
+          },
+          {
+            "offset": [
+              -9,
+              -11
+            ],
+            "zero": 0.185441,
+            "score": 1.0,
+            "alternative": 0.404997,
+            "margin": 0.595003,
+            "boundary": false
+          }
+        ],
+        "1947": [
+          {
+            "offset": [
+              0,
+              0
+            ],
+            "zero": 1.0,
+            "score": 1.0,
+            "alternative": 0.335427,
+            "margin": 0.664573,
+            "boundary": false
+          },
+          {
+            "offset": [
+              12,
+              7
+            ],
+            "zero": 0.190059,
+            "score": 1.0,
+            "alternative": 0.335427,
+            "margin": 0.664573,
+            "boundary": false
+          },
+          {
+            "offset": [
+              -9,
+              -11
+            ],
+            "zero": 0.157319,
+            "score": 1.0,
+            "alternative": 0.335427,
+            "margin": 0.664573,
+            "boundary": false
+          }
+        ],
+        "2024": [
+          {
+            "offset": [
+              0,
+              0
+            ],
+            "zero": 1.0,
+            "score": 1.0,
+            "alternative": 0.348147,
+            "margin": 0.651853,
+            "boundary": false
+          },
+          {
+            "offset": [
+              12,
+              7
+            ],
+            "zero": 0.2745,
+            "score": 1.0,
+            "alternative": 0.348147,
+            "margin": 0.651853,
+            "boundary": false
+          },
+          {
+            "offset": [
+              -9,
+              -11
+            ],
+            "zero": 0.271051,
+            "score": 1.0,
+            "alternative": 0.348147,
+            "margin": 0.651853,
+            "boundary": false
+          }
+        ]
+      }
+    },
+    "eastern_pkwy": {
+      "file": "8033200.tif",
+      "sha256": "5d26065f80148708a474f7776ef8fa09d3a71386ec5f88ceab3d605e83414b87",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Brooklyn_8033200_1889_62500_geo.tif",
+      "scene": "4bb86232a3da3dd6cc40150ca3c1230db96a51ea98ef00c3f9f391080bc9e686",
+      "extent": [
+        -8234736.189811696,
+        4963659.908023899,
+        -8233423.143021942,
+        4964759.874265106
+      ],
+      "crs": 3857,
+      "images": {
+        "early": {
+          "sha256": "88e8e895a2092dd4808656d0de0300fbaddd1b7ffde5ddaf49b50ce887912227",
+          "dimensions": [
+            768,
+            768
+          ]
+        },
+        "1947": {
+          "sha256": "617c25846bed87d35ae7e26d117c08ae065eda80dcd61bf78dad837adf4c049b",
+          "dimensions": [
+            768,
+            768
+          ]
+        },
+        "2024": {
+          "sha256": "1adecfaa8f0287745e02c5434a3386ed9368b4a66b39a87956c2bfd225394c52",
+          "dimensions": [
+            1536,
+            1287
+          ]
+        }
+      },
+      "later_url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Brooklyn_123124_1947_24000_geo.tif",
+      "later_source_sha256": "9a6b41d409a17934510d59d7f13d1517c4d35836633b22c6220986b0908a7952",
+      "aerial": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "transfer": {
+        "native_pitch_m": 5.291667,
+        "native_bounds_px": [
+          843.585,
+          1833.984,
+          1032.214,
+          1991.453
+        ],
+        "model": "nominal NAD27 quad, paper NW (~435,293) inspected visually",
+        "clearance_m": 2170.73,
+        "samples": 33124,
+        "alpha_incomplete": 0,
+        "challenges": {
+          "(0, 0)": {
+            "mae": 0.0,
+            "p95": 0.0,
+            "max": 0,
+            "pixels_over_one": 0
+          },
+          "(-20, 0)": {
+            "mae": 46.630932,
+            "p95": 139.0,
+            "max": 250,
+            "pixels_over_one": 32675
+          },
+          "(20, 0)": {
+            "mae": 46.342098,
+            "p95": 139.0,
+            "max": 250,
+            "pixels_over_one": 32673
+          },
+          "(0, 20)": {
+            "mae": 46.935153,
+            "p95": 138.0,
+            "max": 251,
+            "pixels_over_one": 32506
+          },
+          "(0, -20)": {
+            "mae": 47.668448,
+            "p95": 140.0,
+            "max": 251,
+            "pixels_over_one": 32618
+          },
+          "flip_ns": {
+            "mae": 61.756773,
+            "p95": 168.0,
+            "max": 254,
+            "pixels_over_one": 32968
+          }
+        }
+      },
+      "approx_spacing_m": [
+        3.1165549348787787,
+        2.6006537317082343
+      ],
+      "other": "union_square",
+      "diagnostics": {
+        "early-1947": {
+          "direct": {
+            "offset": [
+              12,
+              -14
+            ],
+            "zero": 0.033048,
+            "score": 0.125141,
+            "alternative": 0.11352,
+            "margin": 0.011621,
+            "boundary": false,
+            "reject": [
+              "low_peak",
+              "repetition",
+              "quadrant_disagreement"
+            ],
+            "east_north_m": [
+              37.4,
+              -36.41
+            ],
+            "quadrants": {
+              "NW": {
+                "offset": [
+                  2,
+                  -10
+                ],
+                "zero": -0.003661,
+                "score": 0.069668,
+                "alternative": 0.067828,
+                "margin": 0.001841,
+                "boundary": false
+              },
+              "NE": {
+                "offset": [
+                  9,
+                  30
+                ],
+                "zero": 0.067797,
+                "score": 0.242862,
+                "alternative": 0.235574,
+                "margin": 0.007288,
+                "boundary": false
+              },
+              "SW": {
+                "offset": [
+                  11,
+                  -16
+                ],
+                "zero": 0.028494,
+                "score": 0.278497,
+                "alternative": 0.217327,
+                "margin": 0.06117,
+                "boundary": false
+              },
+              "SE": {
+                "offset": [
+                  26,
+                  20
+                ],
+                "zero": 0.042457,
+                "score": 0.200476,
+                "alternative": 0.19697,
+                "margin": 0.003506,
+                "boundary": false
+              }
+            },
+            "spread_samples": 46.0435
+          },
+          "mirror": {
+            "offset": [
+              -15,
+              -17
+            ],
+            "zero": 0.018488,
+            "score": 0.079938,
+            "alternative": 0.057891,
+            "margin": 0.022047,
+            "boundary": false,
+            "reject": [
+              "low_peak",
+              "repetition",
+              "quadrant_disagreement"
+            ],
+            "east_north_m": [
+              -46.75,
+              -44.21
+            ],
+            "quadrants": {
+              "NW": {
+                "offset": [
+                  -32,
+                  22
+                ],
+                "zero": 0.016323,
+                "score": 0.069271,
+                "alternative": 0.067741,
+                "margin": 0.00153,
+                "boundary": true
+              },
+              "NE": {
+                "offset": [
+                  -13,
+                  -16
+                ],
+                "zero": -0.031352,
+                "score": 0.121918,
+                "alternative": 0.096699,
+                "margin": 0.025219,
+                "boundary": false
+              },
+              "SW": {
+                "offset": [
+                  -19,
+                  -19
+                ],
+                "zero": 0.05835,
+                "score": 0.154553,
+                "alternative": 0.119849,
+                "margin": 0.034704,
+                "boundary": false
+              },
+              "SE": {
+                "offset": [
+                  -8,
+                  -9
+                ],
+                "zero": 0.023642,
+                "score": 0.07916,
+                "alternative": 0.075831,
+                "margin": 0.003328,
+                "boundary": false
+              }
+            },
+            "spread_samples": 43.0116
+          },
+          "other": {
+            "offset": [
+              -27,
+              0
+            ],
+            "zero": -0.01337,
+            "score": 0.049806,
+            "alternative": 0.040291,
+            "margin": 0.009515,
+            "boundary": false,
+            "reject": [
+              "low_peak",
+              "repetition",
+              "quadrant_disagreement"
+            ],
+            "east_north_m": [
+              -84.15,
+              0.0
+            ],
+            "quadrants": {
+              "NW": {
+                "offset": [
+                  25,
+                  -14
+                ],
+                "zero": -0.027212,
+                "score": 0.046992,
+                "alternative": 0.040189,
+                "margin": 0.006803,
+                "boundary": false
+              },
+              "NE": {
+                "offset": [
+                  -25,
+                  10
+                ],
+                "zero": 0.021798,
+                "score": 0.125893,
+                "alternative": 0.122429,
+                "margin": 0.003464,
+                "boundary": false
+              },
+              "SW": {
+                "offset": [
+                  0,
+                  -16
+                ],
+                "zero": 0.005956,
+                "score": 0.1187,
+                "alternative": 0.110079,
+                "margin": 0.008621,
+                "boundary": false
+              },
+              "SE": {
+                "offset": [
+                  6,
+                  -17
+                ],
+                "zero": -0.043252,
+                "score": 0.126152,
+                "alternative": 0.097253,
+                "margin": 0.028899,
+                "boundary": false
+              }
+            },
+            "spread_samples": 55.4617
+          }
+        },
+        "early-2024": {
+          "direct": {
+            "offset": [
+              -5,
+              20
+            ],
+            "zero": 0.01829,
+            "score": 0.081623,
+            "alternative": 0.079869,
+            "margin": 0.001755,
+            "boundary": false,
+            "reject": [
+              "low_peak",
+              "repetition",
+              "quadrant_disagreement"
+            ],
+            "east_north_m": [
+              -15.58,
+              52.01
+            ],
+            "quadrants": {
+              "NW": {
+                "offset": [
+                  -6,
+                  20
+                ],
+                "zero": 0.078065,
+                "score": 0.152366,
+                "alternative": 0.150985,
+                "margin": 0.00138,
+                "boundary": false
+              },
+              "NE": {
+                "offset": [
+                  -1,
+                  30
+                ],
+                "zero": -0.039597,
+                "score": 0.13674,
+                "alternative": 0.122344,
+                "margin": 0.014396,
+                "boundary": false
+              },
+              "SW": {
+                "offset": [
+                  7,
+                  -8
+                ],
+                "zero": 0.134517,
+                "score": 0.208866,
+                "alternative": 0.204263,
+                "margin": 0.004603,
+                "boundary": false
+              },
+              "SE": {
+                "offset": [
+                  -9,
+                  21
+                ],
+                "zero": -0.037122,
+                "score": 0.074743,
+                "alternative": 0.06476,
+                "margin": 0.009983,
+                "boundary": false
+              }
+            },
+            "spread_samples": 38.833
+          },
+          "mirror": {
+            "offset": [
+              -1,
+              -23
+            ],
+            "zero": 0.078784,
+            "score": 0.114799,
+            "alternative": 0.109015,
+            "margin": 0.005784,
+            "boundary": false,
+            "reject": [
+              "low_peak",
+              "repetition",
+              "quadrant_disagreement"
+            ],
+            "east_north_m": [
+              -3.12,
+              -59.82
+            ],
+            "quadrants": {
+              "NW": {
+                "offset": [
+                  4,
+                  -25
+                ],
+                "zero": 0.122571,
+                "score": 0.195592,
+                "alternative": 0.161906,
+                "margin": 0.033685,
+                "boundary": false
+              },
+              "NE": {
+                "offset": [
+                  -16,
+                  25
+                ],
+                "zero": 0.058408,
+                "score": 0.104918,
+                "alternative": 0.09975,
+                "margin": 0.005169,
+                "boundary": false
+              },
+              "SW": {
+                "offset": [
+                  26,
+                  32
+                ],
+                "zero": 0.072425,
+                "score": 0.160103,
+                "alternative": 0.150502,
+                "margin": 0.009601,
+                "boundary": true
+              },
+              "SE": {
+                "offset": [
+                  -16,
+                  -17
+                ],
+                "zero": 0.042299,
+                "score": 0.17001,
+                "alternative": 0.165837,
+                "margin": 0.004174,
+                "boundary": false
+              }
+            },
+            "spread_samples": 64.5368
+          },
+          "other": {
+            "offset": [
+              25,
+              -29
+            ],
+            "zero": -0.006564,
+            "score": 0.079137,
+            "alternative": 0.073671,
+            "margin": 0.005466,
+            "boundary": false,
+            "reject": [
+              "low_peak",
+              "repetition",
+              "quadrant_disagreement"
+            ],
+            "east_north_m": [
+              77.91,
+              -75.42
+            ],
+            "quadrants": {
+              "NW": {
+                "offset": [
+                  -5,
+                  11
+                ],
+                "zero": 0.044513,
+                "score": 0.086406,
+                "alternative": 0.085607,
+                "margin": 0.000799,
+                "boundary": false
+              },
+              "NE": {
+                "offset": [
+                  5,
+                  -21
+                ],
+                "zero": 0.010193,
+                "score": 0.123231,
+                "alternative": 0.122012,
+                "margin": 0.001219,
+                "boundary": false
+              },
+              "SW": {
+                "offset": [
+                  12,
+                  -28
+                ],
+                "zero": -0.002242,
+                "score": 0.097945,
+                "alternative": 0.09498,
+                "margin": 0.002964,
+                "boundary": false
+              },
+              "SE": {
+                "offset": [
+                  24,
+                  -29
+                ],
+                "zero": -0.076046,
+                "score": 0.134067,
+                "alternative": 0.097245,
+                "margin": 0.036822,
+                "boundary": false
+              }
+            },
+            "spread_samples": 49.4065
+          }
+        },
+        "1947-2024": {
+          "direct": {
+            "offset": [
+              1,
+              -5
+            ],
+            "zero": 0.00324,
+            "score": 0.117927,
+            "alternative": 0.106535,
+            "margin": 0.011392,
+            "boundary": false,
+            "reject": [
+              "low_peak",
+              "repetition",
+              "quadrant_disagreement"
+            ],
+            "east_north_m": [
+              3.12,
+              -13.0
+            ],
+            "quadrants": {
+              "NW": {
+                "offset": [
+                  -3,
+                  6
+                ],
+                "zero": -0.020693,
+                "score": 0.129633,
+                "alternative": 0.103036,
+                "margin": 0.026597,
+                "boundary": false
+              },
+              "NE": {
+                "offset": [
+                  2,
+                  -5
+                ],
+                "zero": -0.019398,
+                "score": 0.115494,
+                "alternative": 0.113326,
+                "margin": 0.002168,
+                "boundary": false
+              },
+              "SW": {
+                "offset": [
+                  -15,
+                  -12
+                ],
+                "zero": 0.06293,
+                "score": 0.306148,
+                "alternative": 0.299441,
+                "margin": 0.006707,
+                "boundary": false
+              },
+              "SE": {
+                "offset": [
+                  -6,
+                  -13
+                ],
+                "zero": -0.066701,
+                "score": 0.132823,
+                "alternative": 0.113403,
+                "margin": 0.01942,
+                "boundary": false
+              }
+            },
+            "spread_samples": 21.6333
+          },
+          "mirror": {
+            "offset": [
+              -19,
+              -22
+            ],
+            "zero": -0.016958,
+            "score": 0.025362,
+            "alternative": 0.022103,
+            "margin": 0.003259,
+            "boundary": false,
+            "reject": [
+              "low_peak",
+              "repetition",
+              "quadrant_disagreement"
+            ],
+            "east_north_m": [
+              -59.21,
+              -57.21
+            ],
+            "quadrants": {
+              "NW": {
+                "offset": [
+                  -14,
+                  -26
+                ],
+                "zero": 0.04769,
+                "score": 0.153916,
+                "alternative": 0.138603,
+                "margin": 0.015313,
+                "boundary": false
+              },
+              "NE": {
+                "offset": [
+                  26,
+                  -2
+                ],
+                "zero": -0.01124,
+                "score": 0.058334,
+                "alternative": 0.051344,
+                "margin": 0.006991,
+                "boundary": false
+              },
+              "SW": {
+                "offset": [
+                  -1,
+                  25
+                ],
+                "zero": 0.002182,
+                "score": 0.042959,
+                "alternative": 0.042924,
+                "margin": 3.5e-05,
+                "boundary": false
+              },
+              "SE": {
+                "offset": [
+                  -15,
+                  6
+                ],
+                "zero": -0.023761,
+                "score": 0.070383,
+                "alternative": 0.06866,
+                "margin": 0.001723,
+                "boundary": false
+              }
+            },
+            "spread_samples": 52.6308
+          },
+          "other": {
+            "offset": [
+              -2,
+              13
+            ],
+            "zero": -0.017952,
+            "score": 0.046385,
+            "alternative": 0.044122,
+            "margin": 0.002264,
+            "boundary": false,
+            "reject": [
+              "low_peak",
+              "repetition",
+              "quadrant_disagreement"
+            ],
+            "east_north_m": [
+              -6.23,
+              33.81
+            ],
+            "quadrants": {
+              "NW": {
+                "offset": [
+                  13,
+                  -18
+                ],
+                "zero": -0.012565,
+                "score": 0.093521,
+                "alternative": 0.089585,
+                "margin": 0.003936,
+                "boundary": false
+              },
+              "NE": {
+                "offset": [
+                  -18,
+                  -10
+                ],
+                "zero": -0.059984,
+                "score": 0.101852,
+                "alternative": 0.094562,
+                "margin": 0.00729,
+                "boundary": false
+              },
+              "SW": {
+                "offset": [
+                  -3,
+                  14
+                ],
+                "zero": -0.001555,
+                "score": 0.101621,
+                "alternative": 0.091835,
+                "margin": 0.009786,
+                "boundary": false
+              },
+              "SE": {
+                "offset": [
+                  30,
+                  26
+                ],
+                "zero": -0.009409,
+                "score": 0.077974,
+                "alternative": 0.07315,
+                "margin": 0.004823,
+                "boundary": false
+              }
+            },
+            "spread_samples": 60.0
+          }
+        }
+      },
+      "controls": {
+        "early": [
+          {
+            "offset": [
+              0,
+              0
+            ],
+            "zero": 1.0,
+            "score": 1.0,
+            "alternative": 0.345967,
+            "margin": 0.654033,
+            "boundary": false
+          },
+          {
+            "offset": [
+              12,
+              7
+            ],
+            "zero": 0.144986,
+            "score": 1.0,
+            "alternative": 0.345967,
+            "margin": 0.654033,
+            "boundary": false
+          },
+          {
+            "offset": [
+              -9,
+              -11
+            ],
+            "zero": 0.07951,
+            "score": 1.0,
+            "alternative": 0.345967,
+            "margin": 0.654033,
+            "boundary": false
+          }
+        ],
+        "1947": [
+          {
+            "offset": [
+              0,
+              0
+            ],
+            "zero": 1.0,
+            "score": 1.0,
+            "alternative": 0.350459,
+            "margin": 0.649541,
+            "boundary": false
+          },
+          {
+            "offset": [
+              12,
+              7
+            ],
+            "zero": 0.043114,
+            "score": 1.0,
+            "alternative": 0.350459,
+            "margin": 0.649541,
+            "boundary": false
+          },
+          {
+            "offset": [
+              -9,
+              -11
+            ],
+            "zero": -0.000603,
+            "score": 1.0,
+            "alternative": 0.350459,
+            "margin": 0.649541,
+            "boundary": false
+          }
+        ],
+        "2024": [
+          {
+            "offset": [
+              0,
+              0
+            ],
+            "zero": 1.0,
+            "score": 1.0,
+            "alternative": 0.438894,
+            "margin": 0.561106,
+            "boundary": false
+          },
+          {
+            "offset": [
+              12,
+              7
+            ],
+            "zero": 0.270742,
+            "score": 1.0,
+            "alternative": 0.438894,
+            "margin": 0.561106,
+            "boundary": false
+          },
+          {
+            "offset": [
+              -9,
+              -11
+            ],
+            "zero": 0.263006,
+            "score": 1.0,
+            "alternative": 0.438894,
+            "margin": 0.561106,
+            "boundary": false
+          }
+        ]
+      }
+    },
+    "union_square": {
+      "file": "8033200.tif",
+      "sha256": "5d26065f80148708a474f7776ef8fa09d3a71386ec5f88ceab3d605e83414b87",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Brooklyn_8033200_1889_62500_geo.tif",
+      "scene": "d610fe12ee8f3b918a40e7e819e56b1fc65b4b141caea4fd71cb2d33c6754086",
+      "extent": [
+        584938.1293692936,
+        4509588.999211187,
+        585591.7636487252,
+        4510282.6302377805
+      ],
+      "crs": 32618,
+      "images": {
+        "early": {
+          "sha256": "d8e9975bea347d27d1bcebecf834d9e19f0f0049c352efecbedc9a0d03eacf26",
+          "dimensions": [
+            768,
+            768
+          ]
+        },
+        "1947": {
+          "sha256": "3ecfb15cbec9540315cc6b1fd05994ccec2746758652e3d182574eda317b33e5",
+          "dimensions": [
+            768,
+            768
+          ]
+        },
+        "2024": {
+          "sha256": "9e9f4ebffbd1a53e0748847c56f52512a37852883ebcb517fe3c2e7957269872",
+          "dimensions": [
+            1460,
+            1520
+          ]
+        }
+      },
+      "later_url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Brooklyn_123124_1947_24000_geo.tif",
+      "later_source_sha256": "9a6b41d409a17934510d59d7f13d1517c4d35836633b22c6220986b0908a7952",
+      "aerial": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "transfer": {
+        "native_pitch_m": 5.291667,
+        "native_bounds_px": [
+          522.358,
+          522.344,
+          647.588,
+          655.036
+        ],
+        "model": "nominal NAD27 quad, paper NW (~435,293) inspected visually",
+        "clearance_m": 461.08,
+        "samples": 33124,
+        "alpha_incomplete": 0,
+        "challenges": {
+          "(0, 0)": {
+            "mae": 0.0,
+            "p95": 0.0,
+            "max": 0,
+            "pixels_over_one": 0
+          },
+          "(-20, 0)": {
+            "mae": 73.777875,
+            "p95": 172.0,
+            "max": 244,
+            "pixels_over_one": 32921
+          },
+          "(20, 0)": {
+            "mae": 73.235861,
+            "p95": 171.0,
+            "max": 244,
+            "pixels_over_one": 32921
+          },
+          "(0, 20)": {
+            "mae": 83.118836,
+            "p95": 193.0,
+            "max": 246,
+            "pixels_over_one": 32988
+          },
+          "(0, -20)": {
+            "mae": 83.174274,
+            "p95": 193.0,
+            "max": 246,
+            "pixels_over_one": 32988
+          },
+          "flip_ns": {
+            "mae": 79.18626,
+            "p95": 199.0,
+            "max": 253,
+            "pixels_over_one": 32967
+          }
+        }
+      },
+      "approx_spacing_m": [
+        2.0426071232239336,
+        2.167596958106151
+      ],
+      "other": "astoria_33_31",
+      "diagnostics": {
+        "early-1947": {
+          "direct": {
+            "offset": [
+              27,
+              23
+            ],
+            "zero": -0.009257,
+            "score": 0.131305,
+            "alternative": 0.126001,
+            "margin": 0.005305,
+            "boundary": false,
+            "reject": [
+              "low_peak",
+              "repetition",
+              "quadrant_disagreement"
+            ],
+            "east_north_m": [
+              55.15,
+              49.85
+            ],
+            "quadrants": {
+              "NW": {
+                "offset": [
+                  27,
+                  23
+                ],
+                "zero": -0.003203,
+                "score": 0.203757,
+                "alternative": 0.170653,
+                "margin": 0.033104,
+                "boundary": false
+              },
+              "NE": {
+                "offset": [
+                  25,
+                  22
+                ],
+                "zero": -0.037951,
+                "score": 0.250309,
+                "alternative": 0.249284,
+                "margin": 0.001024,
+                "boundary": false
+              },
+              "SW": {
+                "offset": [
+                  8,
+                  -12
+                ],
+                "zero": -0.050744,
+                "score": 0.197198,
+                "alternative": 0.153085,
+                "margin": 0.044113,
+                "boundary": false
+              },
+              "SE": {
+                "offset": [
+                  14,
+                  -10
+                ],
+                "zero": 0.062135,
+                "score": 0.262699,
+                "alternative": 0.231918,
+                "margin": 0.030781,
+                "boundary": false
+              }
+            },
+            "spread_samples": 39.8246
+          },
+          "mirror": {
+            "offset": [
+              -13,
+              28
+            ],
+            "zero": -0.015172,
+            "score": 0.022372,
+            "alternative": 0.019575,
+            "margin": 0.002797,
+            "boundary": false,
+            "reject": [
+              "low_peak",
+              "repetition",
+              "quadrant_disagreement"
+            ],
+            "east_north_m": [
+              -26.55,
+              60.69
+            ],
+            "quadrants": {
+              "NW": {
+                "offset": [
+                  32,
+                  19
+                ],
+                "zero": -0.026233,
+                "score": 0.062063,
+                "alternative": 0.058802,
+                "margin": 0.00326,
+                "boundary": true
+              },
+              "NE": {
+                "offset": [
+                  -11,
+                  4
+                ],
+                "zero": 0.00582,
+                "score": 0.063796,
+                "alternative": 0.063016,
+                "margin": 0.00078,
+                "boundary": false
+              },
+              "SW": {
+                "offset": [
+                  -11,
+                  -1
+                ],
+                "zero": -0.017393,
+                "score": 0.047851,
+                "alternative": 0.039233,
+                "margin": 0.008617,
+                "boundary": false
+              },
+              "SE": {
+                "offset": [
+                  -5,
+                  22
+                ],
+                "zero": -0.027408,
+                "score": 0.070287,
+                "alternative": 0.057458,
+                "margin": 0.012829,
+                "boundary": false
+              }
+            },
+            "spread_samples": 47.4236
+          },
+          "other": {
+            "offset": [
+              1,
+              -26
+            ],
+            "zero": -0.037409,
+            "score": 0.062993,
+            "alternative": 0.053666,
+            "margin": 0.009327,
+            "boundary": false,
+            "reject": [
+              "low_peak",
+              "repetition",
+              "quadrant_disagreement"
+            ],
+            "east_north_m": [
+              2.04,
+              -56.36
+            ],
+            "quadrants": {
+              "NW": {
+                "offset": [
+                  -4,
+                  31
+                ],
+                "zero": -0.001391,
+                "score": 0.156317,
+                "alternative": 0.140899,
+                "margin": 0.015417,
+                "boundary": false
+              },
+              "NE": {
+                "offset": [
+                  13,
+                  10
+                ],
+                "zero": -0.08153,
+                "score": 0.160774,
+                "alternative": 0.147949,
+                "margin": 0.012825,
+                "boundary": false
+              },
+              "SW": {
+                "offset": [
+                  2,
+                  -26
+                ],
+                "zero": -0.027185,
+                "score": 0.133737,
+                "alternative": 0.123229,
+                "margin": 0.010507,
+                "boundary": false
+              },
+              "SE": {
+                "offset": [
+                  32,
+                  27
+                ],
+                "zero": -0.027377,
+                "score": 0.128588,
+                "alternative": 0.108309,
+                "margin": 0.020279,
+                "boundary": true
+              }
+            },
+            "spread_samples": 60.9016
+          }
+        },
+        "early-2024": {
+          "direct": {
+            "offset": [
+              -4,
+              -19
+            ],
+            "zero": 0.041443,
+            "score": 0.116784,
+            "alternative": 0.112736,
+            "margin": 0.004049,
+            "boundary": false,
+            "reject": [
+              "low_peak",
+              "repetition",
+              "quadrant_disagreement"
+            ],
+            "east_north_m": [
+              -8.17,
+              -41.18
+            ],
+            "quadrants": {
+              "NW": {
+                "offset": [
+                  9,
+                  14
+                ],
+                "zero": 0.079553,
+                "score": 0.248336,
+                "alternative": 0.236491,
+                "margin": 0.011845,
+                "boundary": false
+              },
+              "NE": {
+                "offset": [
+                  10,
+                  11
+                ],
+                "zero": -0.020111,
+                "score": 0.154936,
+                "alternative": 0.146372,
+                "margin": 0.008563,
+                "boundary": false
+              },
+              "SW": {
+                "offset": [
+                  14,
+                  -8
+                ],
+                "zero": 0.103299,
+                "score": 0.161381,
+                "alternative": 0.141435,
+                "margin": 0.019946,
+                "boundary": false
+              },
+              "SE": {
+                "offset": [
+                  17,
+                  13
+                ],
+                "zero": 0.010713,
+                "score": 0.128676,
+                "alternative": 0.120945,
+                "margin": 0.007731,
+                "boundary": false
+              }
+            },
+            "spread_samples": 22.561
+          },
+          "mirror": {
+            "offset": [
+              -5,
+              -1
+            ],
+            "zero": 0.052267,
+            "score": 0.081613,
+            "alternative": 0.077336,
+            "margin": 0.004276,
+            "boundary": false,
+            "reject": [
+              "low_peak",
+              "repetition",
+              "quadrant_disagreement"
+            ],
+            "east_north_m": [
+              -10.21,
+              -2.17
+            ],
+            "quadrants": {
+              "NW": {
+                "offset": [
+                  21,
+                  8
+                ],
+                "zero": 0.036195,
+                "score": 0.131315,
+                "alternative": 0.119144,
+                "margin": 0.012172,
+                "boundary": false
+              },
+              "NE": {
+                "offset": [
+                  28,
+                  32
+                ],
+                "zero": -0.022533,
+                "score": 0.070538,
+                "alternative": 0.057679,
+                "margin": 0.012858,
+                "boundary": true
+              },
+              "SW": {
+                "offset": [
+                  14,
+                  16
+                ],
+                "zero": 0.123521,
+                "score": 0.157209,
+                "alternative": 0.150985,
+                "margin": 0.006223,
+                "boundary": false
+              },
+              "SE": {
+                "offset": [
+                  -28,
+                  -2
+                ],
+                "zero": 0.065985,
+                "score": 0.148696,
+                "alternative": 0.117934,
+                "margin": 0.030762,
+                "boundary": false
+              }
+            },
+            "spread_samples": 65.5134
+          },
+          "other": {
+            "offset": [
+              32,
+              26
+            ],
+            "zero": -0.021893,
+            "score": 0.038342,
+            "alternative": 0.037569,
+            "margin": 0.000773,
+            "boundary": true,
+            "reject": [
+              "low_peak",
+              "boundary",
+              "repetition",
+              "quadrant_disagreement"
+            ],
+            "east_north_m": [
+              65.36,
+              56.36
+            ],
+            "quadrants": {
+              "NW": {
+                "offset": [
+                  12,
+                  -22
+                ],
+                "zero": -0.021828,
+                "score": 0.080461,
+                "alternative": 0.064879,
+                "margin": 0.015582,
+                "boundary": false
+              },
+              "NE": {
+                "offset": [
+                  -30,
+                  -13
+                ],
+                "zero": -0.038965,
+                "score": 0.107835,
+                "alternative": 0.107685,
+                "margin": 0.00015,
+                "boundary": false
+              },
+              "SW": {
+                "offset": [
+                  32,
+                  -4
+                ],
+                "zero": -0.001501,
+                "score": 0.100297,
+                "alternative": 0.098102,
+                "margin": 0.002195,
+                "boundary": true
+              },
+              "SE": {
+                "offset": [
+                  19,
+                  6
+                ],
+                "zero": -0.031729,
+                "score": 0.084421,
+                "alternative": 0.076808,
+                "margin": 0.007613,
+                "boundary": false
+              }
+            },
+            "spread_samples": 62.6498
+          }
+        },
+        "1947-2024": {
+          "direct": {
+            "offset": [
+              -4,
+              12
+            ],
+            "zero": -0.025451,
+            "score": 0.085294,
+            "alternative": 0.062165,
+            "margin": 0.023129,
+            "boundary": false,
+            "reject": [
+              "low_peak",
+              "repetition",
+              "quadrant_disagreement"
+            ],
+            "east_north_m": [
+              -8.17,
+              26.01
+            ],
+            "quadrants": {
+              "NW": {
+                "offset": [
+                  -5,
+                  13
+                ],
+                "zero": -0.032062,
+                "score": 0.174439,
+                "alternative": 0.13013,
+                "margin": 0.044309,
+                "boundary": false
+              },
+              "NE": {
+                "offset": [
+                  13,
+                  13
+                ],
+                "zero": 0.003735,
+                "score": 0.10478,
+                "alternative": 0.104532,
+                "margin": 0.000249,
+                "boundary": false
+              },
+              "SW": {
+                "offset": [
+                  -20,
+                  -14
+                ],
+                "zero": -0.070661,
+                "score": 0.113306,
+                "alternative": 0.091326,
+                "margin": 0.02198,
+                "boundary": false
+              },
+              "SE": {
+                "offset": [
+                  -2,
+                  12
+                ],
+                "zero": -0.007526,
+                "score": 0.151193,
+                "alternative": 0.122394,
+                "margin": 0.028799,
+                "boundary": false
+              }
+            },
+            "spread_samples": 42.638
+          },
+          "mirror": {
+            "offset": [
+              -19,
+              -15
+            ],
+            "zero": -0.008173,
+            "score": 0.037801,
+            "alternative": 0.025298,
+            "margin": 0.012503,
+            "boundary": false,
+            "reject": [
+              "low_peak",
+              "repetition",
+              "quadrant_disagreement"
+            ],
+            "east_north_m": [
+              -38.81,
+              -32.51
+            ],
+            "quadrants": {
+              "NW": {
+                "offset": [
+                  -19,
+                  -14
+                ],
+                "zero": -0.017086,
+                "score": 0.06754,
+                "alternative": 0.062802,
+                "margin": 0.004738,
+                "boundary": false
+              },
+              "NE": {
+                "offset": [
+                  26,
+                  -16
+                ],
+                "zero": 0.06174,
+                "score": 0.081835,
+                "alternative": 0.07789,
+                "margin": 0.003946,
+                "boundary": false
+              },
+              "SW": {
+                "offset": [
+                  -3,
+                  16
+                ],
+                "zero": -0.028161,
+                "score": 0.047419,
+                "alternative": 0.045792,
+                "margin": 0.001626,
+                "boundary": false
+              },
+              "SE": {
+                "offset": [
+                  7,
+                  14
+                ],
+                "zero": -0.034906,
+                "score": 0.137822,
+                "alternative": 0.114128,
+                "margin": 0.023694,
+                "boundary": false
+              }
+            },
+            "spread_samples": 45.0444
+          },
+          "other": {
+            "offset": [
+              -24,
+              -12
+            ],
+            "zero": 0.006915,
+            "score": 0.0525,
+            "alternative": 0.046463,
+            "margin": 0.006036,
+            "boundary": false,
+            "reject": [
+              "low_peak",
+              "repetition",
+              "quadrant_disagreement"
+            ],
+            "east_north_m": [
+              -49.02,
+              -26.01
+            ],
+            "quadrants": {
+              "NW": {
+                "offset": [
+                  19,
+                  -27
+                ],
+                "zero": 0.011948,
+                "score": 0.133235,
+                "alternative": 0.113065,
+                "margin": 0.02017,
+                "boundary": false
+              },
+              "NE": {
+                "offset": [
+                  15,
+                  10
+                ],
+                "zero": -0.029826,
+                "score": 0.081419,
+                "alternative": 0.079633,
+                "margin": 0.001786,
+                "boundary": false
+              },
+              "SW": {
+                "offset": [
+                  -5,
+                  -7
+                ],
+                "zero": 0.04558,
+                "score": 0.110051,
+                "alternative": 0.072622,
+                "margin": 0.037429,
+                "boundary": false
+              },
+              "SE": {
+                "offset": [
+                  20,
+                  2
+                ],
+                "zero": -0.005347,
+                "score": 0.089169,
+                "alternative": 0.081457,
+                "margin": 0.007712,
+                "boundary": false
+              }
+            },
+            "spread_samples": 37.2156
+          }
+        }
+      },
+      "controls": {
+        "early": [
+          {
+            "offset": [
+              0,
+              0
+            ],
+            "zero": 1.0,
+            "score": 1.0,
+            "alternative": 0.533962,
+            "margin": 0.466038,
+            "boundary": false
+          },
+          {
+            "offset": [
+              12,
+              7
+            ],
+            "zero": 0.146546,
+            "score": 1.0,
+            "alternative": 0.533962,
+            "margin": 0.466038,
+            "boundary": false
+          },
+          {
+            "offset": [
+              -9,
+              -11
+            ],
+            "zero": 0.185731,
+            "score": 1.0,
+            "alternative": 0.533962,
+            "margin": 0.466038,
+            "boundary": false
+          }
+        ],
+        "1947": [
+          {
+            "offset": [
+              0,
+              0
+            ],
+            "zero": 1.0,
+            "score": 1.0,
+            "alternative": 0.376918,
+            "margin": 0.623082,
+            "boundary": false
+          },
+          {
+            "offset": [
+              12,
+              7
+            ],
+            "zero": 0.039436,
+            "score": 1.0,
+            "alternative": 0.376918,
+            "margin": 0.623082,
+            "boundary": false
+          },
+          {
+            "offset": [
+              -9,
+              -11
+            ],
+            "zero": -0.003163,
+            "score": 1.0,
+            "alternative": 0.376918,
+            "margin": 0.623082,
+            "boundary": false
+          }
+        ],
+        "2024": [
+          {
+            "offset": [
+              0,
+              0
+            ],
+            "zero": 1.0,
+            "score": 1.0,
+            "alternative": 0.276618,
+            "margin": 0.723382,
+            "boundary": false
+          },
+          {
+            "offset": [
+              12,
+              7
+            ],
+            "zero": 0.068802,
+            "score": 1.0,
+            "alternative": 0.276618,
+            "margin": 0.723382,
+            "boundary": false
+          },
+          {
+            "offset": [
+              -9,
+              -11
+            ],
+            "zero": 0.089931,
+            "score": 1.0,
+            "alternative": 0.276618,
+            "margin": 0.723382,
+            "boundary": false
+          }
+        ]
+      }
+    },
+    "astoria_33_31": {
+      "file": "472515.pdf",
+      "sha256": "971df71041801428f6e5f1630d6a54db1b0e051098b3f961c0adbcc8251d7d5d",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/NJ/62500/NJ_Harlem_472515_1891_62500_geo.pdf",
+      "scene": "023f32154577624e40954d51e8458c3dc6a9ec6d061e51de895a3481c62e76a8",
+      "extent": [
+        590699.264772748,
+        4512769.091671798,
+        591290.92263345,
+        4513376.71230498
+      ],
+      "crs": 32618,
+      "images": {
+        "early": {
+          "sha256": "d4233ce7aa63dc25a98609ff638aa8380480e0608268d0c474c321e9af97c3b6",
+          "dimensions": [
+            768,
+            768
+          ]
+        },
+        "1947": {
+          "sha256": "f61ff52d9306a1463c03d5b6d54f2d5af1c6b72b06067893620cfff06a3b799a",
+          "dimensions": [
+            768,
+            768
+          ]
+        },
+        "2024": {
+          "sha256": "33b46025f4117248f3335bbcdc2f817c98d7ba80177371e68e0de37712bfd2b7",
+          "dimensions": [
+            1323,
+            1331
+          ]
+        }
+      },
+      "later_url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Central%20Park_122894_1947_24000_geo.tif",
+      "later_source_sha256": "6d0f5fe2f26fdc92784673b670a85e1528a2f06958f5b2f76cdd6730a3c47365",
+      "aerial": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer",
+      "transfer": {
+        "native_pitch_m": 3.96875,
+        "native_bounds_px": [
+          2194.427,
+          7084.096,
+          2345.501,
+          7239.141
+        ],
+        "model": "metadata neatline",
+        "clearance_m": 1201.63,
+        "samples": 33124,
+        "alpha_incomplete": 0,
+        "challenges": {
+          "(0, 0)": {
+            "mae": 0.0,
+            "p95": 0.0,
+            "max": 0,
+            "pixels_over_one": 0
+          },
+          "(-20, 0)": {
+            "mae": 23.610735,
+            "p95": 99.0,
+            "max": 155,
+            "pixels_over_one": 23686
+          },
+          "(20, 0)": {
+            "mae": 23.251057,
+            "p95": 98.0,
+            "max": 155,
+            "pixels_over_one": 23610
+          },
+          "(0, 20)": {
+            "mae": 21.916325,
+            "p95": 90.0,
+            "max": 147,
+            "pixels_over_one": 23378
+          },
+          "(0, -20)": {
+            "mae": 22.228414,
+            "p95": 90.0,
+            "max": 147,
+            "pixels_over_one": 23523
+          },
+          "flip_ns": {
+            "mae": 26.245955,
+            "p95": 106.0,
+            "max": 154,
+            "pixels_over_one": 26838
+          }
+        }
+      },
+      "approx_spacing_m": [
+        1.8489308146938128,
+        1.8988144786912016
+      ],
+      "other": "charlotte_st",
+      "diagnostics": {
+        "early-1947": {
+          "direct": {
+            "offset": [
+              -29,
+              -11
+            ],
+            "zero": -0.040784,
+            "score": 0.135116,
+            "alternative": 0.12508,
+            "margin": 0.010036,
+            "boundary": false,
+            "reject": [
+              "low_peak",
+              "repetition",
+              "quadrant_disagreement"
+            ],
+            "east_north_m": [
+              -53.62,
+              -20.89
+            ],
+            "quadrants": {
+              "NW": {
+                "offset": [
+                  -30,
+                  -11
+                ],
+                "zero": -0.141647,
+                "score": 0.279316,
+                "alternative": 0.241775,
+                "margin": 0.037541,
+                "boundary": false
+              },
+              "NE": {
+                "offset": [
+                  22,
+                  2
+                ],
+                "zero": 0.0642,
+                "score": 0.118729,
+                "alternative": 0.111516,
+                "margin": 0.007213,
+                "boundary": false
+              },
+              "SW": {
+                "offset": [
+                  -24,
+                  -4
+                ],
+                "zero": -0.083787,
+                "score": 0.288765,
+                "alternative": 0.260975,
+                "margin": 0.02779,
+                "boundary": false
+              },
+              "SE": {
+                "offset": [
+                  32,
+                  -6
+                ],
+                "zero": -0.004795,
+                "score": 0.090196,
+                "alternative": 0.088917,
+                "margin": 0.001279,
+                "boundary": true
+              }
+            },
+            "spread_samples": 62.2013
+          },
+          "mirror": {
+            "offset": [
+              21,
+              -32
+            ],
+            "zero": -0.029423,
+            "score": 0.007084,
+            "alternative": 0.007025,
+            "margin": 6e-05,
+            "boundary": true,
+            "reject": [
+              "low_peak",
+              "boundary",
+              "repetition",
+              "quadrant_disagreement"
+            ],
+            "east_north_m": [
+              38.83,
+              -60.76
+            ],
+            "quadrants": {
+              "NW": {
+                "offset": [
+                  27,
+                  -26
+                ],
+                "zero": -0.032682,
+                "score": 0.064741,
+                "alternative": 0.052026,
+                "margin": 0.012715,
+                "boundary": false
+              },
+              "NE": {
+                "offset": [
+                  16,
+                  -28
+                ],
+                "zero": -0.015584,
+                "score": 0.060007,
+                "alternative": 0.055514,
+                "margin": 0.004493,
+                "boundary": false
+              },
+              "SW": {
+                "offset": [
+                  -3,
+                  -18
+                ],
+                "zero": -0.026525,
+                "score": 0.065007,
+                "alternative": 0.059479,
+                "margin": 0.005528,
+                "boundary": false
+              },
+              "SE": {
+                "offset": [
+                  23,
+                  -31
+                ],
+                "zero": 0.007446,
+                "score": 0.076995,
+                "alternative": 0.072077,
+                "margin": 0.004918,
+                "boundary": false
+              }
+            },
+            "spread_samples": 31.0483
+          },
+          "other": {
+            "offset": [
+              25,
+              30
+            ],
+            "zero": -0.049165,
+            "score": -0.025573,
+            "alternative": -0.03468,
+            "margin": 0.009107,
+            "boundary": false,
+            "reject": [
+              "low_peak",
+              "repetition",
+              "quadrant_disagreement"
+            ],
+            "east_north_m": [
+              46.22,
+              56.96
+            ],
+            "quadrants": {
+              "NW": {
+                "offset": [
+                  -32,
+                  27
+                ],
+                "zero": -0.05788,
+                "score": 0.082466,
+                "alternative": 0.031802,
+                "margin": 0.050664,
+                "boundary": true
+              },
+              "NE": {
+                "offset": [
+                  7,
+                  27
+                ],
+                "zero": -0.041114,
+                "score": 0.094999,
+                "alternative": 0.086631,
+                "margin": 0.008368,
+                "boundary": false
+              },
+              "SW": {
+                "offset": [
+                  -6,
+                  -21
+                ],
+                "zero": 0.022152,
+                "score": 0.08754,
+                "alternative": 0.08071,
+                "margin": 0.00683,
+                "boundary": false
+              },
+              "SE": {
+                "offset": [
+                  -7,
+                  -29
+                ],
+                "zero": 0.017021,
+                "score": 0.10682,
+                "alternative": 0.105603,
+                "margin": 0.001217,
+                "boundary": false
+              }
+            },
+            "spread_samples": 61.327
+          }
+        },
+        "early-2024": {
+          "direct": {
+            "offset": [
+              23,
+              -27
+            ],
+            "zero": -0.058903,
+            "score": 0.04201,
+            "alternative": 0.024989,
+            "margin": 0.017022,
+            "boundary": false,
+            "reject": [
+              "low_peak",
+              "repetition",
+              "quadrant_disagreement"
+            ],
+            "east_north_m": [
+              42.53,
+              -51.27
+            ],
+            "quadrants": {
+              "NW": {
+                "offset": [
+                  -4,
+                  6
+                ],
+                "zero": 0.013771,
+                "score": 0.101383,
+                "alternative": 0.09891,
+                "margin": 0.002472,
+                "boundary": false
+              },
+              "NE": {
+                "offset": [
+                  -27,
+                  -31
+                ],
+                "zero": -0.058331,
+                "score": 0.064443,
+                "alternative": 0.058498,
+                "margin": 0.005944,
+                "boundary": false
+              },
+              "SW": {
+                "offset": [
+                  18,
+                  24
+                ],
+                "zero": -0.067168,
+                "score": 0.141138,
+                "alternative": 0.127953,
+                "margin": 0.013185,
+                "boundary": false
+              },
+              "SE": {
+                "offset": [
+                  -32,
+                  16
+                ],
+                "zero": -0.040022,
+                "score": 0.044041,
+                "alternative": 0.022253,
+                "margin": 0.021788,
+                "boundary": true
+              }
+            },
+            "spread_samples": 71.0634
+          },
+          "mirror": {
+            "offset": [
+              29,
+              -17
+            ],
+            "zero": -0.007434,
+            "score": 0.058707,
+            "alternative": 0.04369,
+            "margin": 0.015018,
+            "boundary": false,
+            "reject": [
+              "low_peak",
+              "repetition",
+              "quadrant_disagreement"
+            ],
+            "east_north_m": [
+              53.62,
+              -32.28
+            ],
+            "quadrants": {
+              "NW": {
+                "offset": [
+                  9,
+                  -21
+                ],
+                "zero": -0.014709,
+                "score": 0.090245,
+                "alternative": 0.078319,
+                "margin": 0.011926,
+                "boundary": false
+              },
+              "NE": {
+                "offset": [
+                  -25,
+                  -15
+                ],
+                "zero": -0.027386,
+                "score": 0.088584,
+                "alternative": 0.077347,
+                "margin": 0.011237,
+                "boundary": false
+              },
+              "SW": {
+                "offset": [
+                  26,
+                  -14
+                ],
+                "zero": -0.022044,
+                "score": 0.073582,
+                "alternative": 0.050105,
+                "margin": 0.023477,
+                "boundary": false
+              },
+              "SE": {
+                "offset": [
+                  32,
+                  -14
+                ],
+                "zero": -0.002137,
+                "score": 0.078625,
+                "alternative": 0.070895,
+                "margin": 0.007731,
+                "boundary": true
+              }
+            },
+            "spread_samples": 57.0088
+          },
+          "other": {
+            "offset": [
+              4,
+              -32
+            ],
+            "zero": -0.078103,
+            "score": 0.039959,
+            "alternative": 0.024283,
+            "margin": 0.015675,
+            "boundary": true,
+            "reject": [
+              "low_peak",
+              "boundary",
+              "repetition",
+              "quadrant_disagreement"
+            ],
+            "east_north_m": [
+              7.4,
+              -60.76
+            ],
+            "quadrants": {
+              "NW": {
+                "offset": [
+                  15,
+                  -25
+                ],
+                "zero": -0.111112,
+                "score": 0.107355,
+                "alternative": 0.099857,
+                "margin": 0.007498,
+                "boundary": false
+              },
+              "NE": {
+                "offset": [
+                  -6,
+                  -32
+                ],
+                "zero": -0.128025,
+                "score": 0.109291,
+                "alternative": 0.083206,
+                "margin": 0.026085,
+                "boundary": true
+              },
+              "SW": {
+                "offset": [
+                  24,
+                  2
+                ],
+                "zero": 0.07791,
+                "score": 0.247199,
+                "alternative": 0.235765,
+                "margin": 0.011434,
+                "boundary": false
+              },
+              "SE": {
+                "offset": [
+                  -2,
+                  -24
+                ],
+                "zero": 0.105667,
+                "score": 0.183994,
+                "alternative": 0.179306,
+                "margin": 0.004688,
+                "boundary": false
+              }
+            },
+            "spread_samples": 45.3431
+          }
+        },
+        "1947-2024": {
+          "direct": {
+            "offset": [
+              3,
+              8
+            ],
+            "zero": 0.047867,
+            "score": 0.100643,
+            "alternative": 0.100248,
+            "margin": 0.000395,
+            "boundary": false,
+            "reject": [
+              "low_peak",
+              "repetition",
+              "quadrant_disagreement"
+            ],
+            "east_north_m": [
+              5.55,
+              15.19
+            ],
+            "quadrants": {
+              "NW": {
+                "offset": [
+                  18,
+                  -15
+                ],
+                "zero": 0.026652,
+                "score": 0.133574,
+                "alternative": 0.10935,
+                "margin": 0.024225,
+                "boundary": false
+              },
+              "NE": {
+                "offset": [
+                  3,
+                  8
+                ],
+                "zero": 0.140334,
+                "score": 0.239332,
+                "alternative": 0.227461,
+                "margin": 0.011871,
+                "boundary": false
+              },
+              "SW": {
+                "offset": [
+                  -28,
+                  3
+                ],
+                "zero": -0.009352,
+                "score": 0.152733,
+                "alternative": 0.129935,
+                "margin": 0.022798,
+                "boundary": false
+              },
+              "SE": {
+                "offset": [
+                  3,
+                  8
+                ],
+                "zero": 0.055144,
+                "score": 0.169807,
+                "alternative": 0.157489,
+                "margin": 0.012318,
+                "boundary": false
+              }
+            },
+            "spread_samples": 49.3964
+          },
+          "mirror": {
+            "offset": [
+              -7,
+              -10
+            ],
+            "zero": 0.032076,
+            "score": 0.047136,
+            "alternative": 0.046673,
+            "margin": 0.000462,
+            "boundary": false,
+            "reject": [
+              "low_peak",
+              "repetition",
+              "quadrant_disagreement"
+            ],
+            "east_north_m": [
+              -12.94,
+              -18.99
+            ],
+            "quadrants": {
+              "NW": {
+                "offset": [
+                  -13,
+                  10
+                ],
+                "zero": 0.036769,
+                "score": 0.080619,
+                "alternative": 0.078355,
+                "margin": 0.002263,
+                "boundary": false
+              },
+              "NE": {
+                "offset": [
+                  21,
+                  11
+                ],
+                "zero": 0.028803,
+                "score": 0.069737,
+                "alternative": 0.067936,
+                "margin": 0.001801,
+                "boundary": false
+              },
+              "SW": {
+                "offset": [
+                  -8,
+                  -12
+                ],
+                "zero": 0.01447,
+                "score": 0.090898,
+                "alternative": 0.074875,
+                "margin": 0.016024,
+                "boundary": false
+              },
+              "SE": {
+                "offset": [
+                  17,
+                  23
+                ],
+                "zero": 0.031667,
+                "score": 0.063161,
+                "alternative": 0.053888,
+                "margin": 0.009273,
+                "boundary": false
+              }
+            },
+            "spread_samples": 43.0116
+          },
+          "other": {
+            "offset": [
+              15,
+              -28
+            ],
+            "zero": -0.026083,
+            "score": 0.010108,
+            "alternative": 0.008883,
+            "margin": 0.001226,
+            "boundary": false,
+            "reject": [
+              "low_peak",
+              "repetition",
+              "quadrant_disagreement"
+            ],
+            "east_north_m": [
+              27.73,
+              -53.17
+            ],
+            "quadrants": {
+              "NW": {
+                "offset": [
+                  -5,
+                  21
+                ],
+                "zero": 0.032166,
+                "score": 0.122656,
+                "alternative": 0.114424,
+                "margin": 0.008233,
+                "boundary": false
+              },
+              "NE": {
+                "offset": [
+                  -30,
+                  -7
+                ],
+                "zero": 0.013377,
+                "score": 0.063443,
+                "alternative": 0.059675,
+                "margin": 0.003768,
+                "boundary": false
+              },
+              "SW": {
+                "offset": [
+                  16,
+                  -29
+                ],
+                "zero": -0.050884,
+                "score": 0.078859,
+                "alternative": 0.064803,
+                "margin": 0.014056,
+                "boundary": false
+              },
+              "SE": {
+                "offset": [
+                  20,
+                  -18
+                ],
+                "zero": -0.008341,
+                "score": 0.07315,
+                "alternative": 0.073014,
+                "margin": 0.000136,
+                "boundary": false
+              }
+            },
+            "spread_samples": 54.231
+          }
+        }
+      },
+      "controls": {
+        "early": [
+          {
+            "offset": [
+              0,
+              0
+            ],
+            "zero": 1.0,
+            "score": 1.0,
+            "alternative": 0.73929,
+            "margin": 0.26071,
+            "boundary": false
+          },
+          {
+            "offset": [
+              12,
+              7
+            ],
+            "zero": 0.436975,
+            "score": 1.0,
+            "alternative": 0.73929,
+            "margin": 0.26071,
+            "boundary": false
+          },
+          {
+            "offset": [
+              -9,
+              -11
+            ],
+            "zero": 0.544282,
+            "score": 1.0,
+            "alternative": 0.73929,
+            "margin": 0.26071,
+            "boundary": false
+          }
+        ],
+        "1947": [
+          {
+            "offset": [
+              0,
+              0
+            ],
+            "zero": 1.0,
+            "score": 1.0,
+            "alternative": 0.699135,
+            "margin": 0.300865,
+            "boundary": false
+          },
+          {
+            "offset": [
+              12,
+              7
+            ],
+            "zero": -0.082324,
+            "score": 1.0,
+            "alternative": 0.699135,
+            "margin": 0.300865,
+            "boundary": false
+          },
+          {
+            "offset": [
+              -9,
+              -11
+            ],
+            "zero": 0.348329,
+            "score": 1.0,
+            "alternative": 0.699135,
+            "margin": 0.300865,
+            "boundary": false
+          }
+        ],
+        "2024": [
+          {
+            "offset": [
+              0,
+              0
+            ],
+            "zero": 1.0,
+            "score": 1.0,
+            "alternative": 0.354209,
+            "margin": 0.645791,
+            "boundary": false
+          },
+          {
+            "offset": [
+              12,
+              7
+            ],
+            "zero": 0.008869,
+            "score": 1.0,
+            "alternative": 0.354209,
+            "margin": 0.645791,
+            "boundary": false
+          },
+          {
+            "offset": [
+              -9,
+              -11
+            ],
+            "zero": 0.104913,
+            "score": 1.0,
+            "alternative": 0.354209,
+            "margin": 0.645791,
+            "boundary": false
+          }
+        ]
+      }
+    }
+  }
+}

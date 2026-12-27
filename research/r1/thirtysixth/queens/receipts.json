@@ -1,0 +1,341 @@
+{
+ "active": {
+  "url": "https://data.cityofnewyork.us/resource/nfid-uabd.json?%24select=order_number%2Crecord_type%2Corder_type%2Cborough%2Con_street%2Cfrom_street%2Cto_street%2Cside_of_street%2Corder_completed_on_date%2Csign_code%2Csign_description%2Csign_design_voided_on_date%2Csign_location%2Cdistance_from_intersection%2Carrow_direction%2Cfacing_direction%2Csign_x_coord%2Csign_y_coord&%24where=borough%3D%27Queens%27+and+on_street%3D%2731+AVENUE%27+and+%28%28from_street%3D%2733+STREET%27+and+to_street%3D%2734+STREET%27%29+or+%28from_street%3D%2734+STREET%27+and+to_street%3D%2733+STREET%27%29%29&%24limit=1000&%24order=order_completed_on_date",
+  "sha256": "4592117b5ba2030a6bcd00820fff11146bb04e0fda200ead73697429dbcf511e",
+  "utc": "2026-12-27T15:56:19.560688+00:00",
+  "cap": 320000,
+  "status": 200,
+  "size": 4719
+ },
+ "activeOpp": {
+  "url": "https://data.cityofnewyork.us/resource/nfid-uabd.json?%24select=order_number%2Crecord_type%2Corder_type%2Cborough%2Con_street%2Cfrom_street%2Cto_street%2Cside_of_street%2Corder_completed_on_date%2Csign_code%2Csign_description%2Csign_design_voided_on_date%2Csign_location%2Cdistance_from_intersection%2Carrow_direction%2Cfacing_direction%2Csign_x_coord%2Csign_y_coord&%24where=borough%3D%27Queens%27+and+%28%28on_street%3D%2731+AVENUE%27+and+%28%28from_street%3D%2732+STREET%27+and+to_street%3D%2733+STREET%27%29+or+%28from_street%3D%2733+STREET%27+and+to_street%3D%2732+STREET%27%29%29%29+or+%28on_street%3D%2733+STREET%27+and+%28from_street%3D%2731+AVENUE%27+or+to_street%3D%2731+AVENUE%27%29%29%29+and+sign_description+like+%27%25SANITATION%25%27&%24limit=1000&%24order=order_completed_on_date",
+  "sha256": "e15339b9a68ecc0720f05034c62c35d53850ca392cf9c496aa6a82f254732b4f",
+  "utc": "2026-12-27T15:56:20.599348+00:00",
+  "cap": 320000,
+  "status": 200,
+  "size": 13791
+ },
+ "board": {
+  "url": "https://www.nyc.gov/site/queenscb1/meetings/meeting-materials.page",
+  "sha256": "95332f14c1616632081b61c1dd3457301aff448ce1e496478f1deb697fe0e7d0",
+  "utc": "2026-12-27T15:57:27.872607+00:00",
+  "cap": 165000,
+  "status": 404,
+  "size": 16463
+ },
+ "catalog0": {
+  "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=parking+violations+issued+fiscal+year&limit=6",
+  "sha256": "05f110954031d951f7230fabb63c34664102da0e8a24975c78ba7c5253b87bd6",
+  "utc": "2026-12-27T15:56:20.671017+00:00",
+  "cap": 225000,
+  "status": 200,
+  "size": 77813
+ },
+ "catalog1": {
+  "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=parking+signs+photos&limit=6",
+  "sha256": "9f70731b7e72a60933aa360ec811e90829c661797b3c95a31f3decb5a3294e28",
+  "utc": "2026-12-27T15:56:20.815214+00:00",
+  "cap": 225000,
+  "status": 200,
+  "size": 10369
+ },
+ "catalog2": {
+  "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=street+name+signs&limit=6",
+  "sha256": "7c2cb66db4dab1cf21a5c62333470ee7326d780b1ea612ccf26ab1e6c310377a",
+  "utc": "2026-12-27T15:56:20.875016+00:00",
+  "cap": 225000,
+  "status": 200,
+  "size": 75833
+ },
+ "catalog3": {
+  "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=streetscape+imagery&limit=6",
+  "sha256": "8b532744b3b7672f97882fe5ef5048cc7b1d35a1b6bfdf5f2059734ab8fdcd7a",
+  "utc": "2026-12-27T15:56:21.180612+00:00",
+  "cap": 225000,
+  "status": 200,
+  "size": 129
+ },
+ "catalog4": {
+  "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=Queens+assessment+map+696&limit=6",
+  "sha256": "0e3a972e805d6cc85a35c25315d7412ad3f6d62124d88ef811d1158210e0849e",
+  "utc": "2026-12-27T15:56:21.374275+00:00",
+  "cap": 225000,
+  "status": 200,
+  "size": 38763
+ },
+ "catalog5": {
+  "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=Queens+1940+photographs&limit=6",
+  "sha256": "7d1a1050ba718f5edc520682b496340214f37c5ca17d5610f8e84109fc21584d",
+  "utc": "2026-12-27T15:56:21.437712+00:00",
+  "cap": 225000,
+  "status": 200,
+  "size": 129
+ },
+ "catalog6": {
+  "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=NYC+street+images&limit=6",
+  "sha256": null,
+  "utc": "2026-12-27T15:56:21.606322+00:00",
+  "cap": 225000,
+  "status": 200
+ },
+ "catalog7": {
+  "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=Queens+frontage+photographs&limit=6",
+  "sha256": "929d3c4a1abfcfad7b5d8fee97f851a2f879bdaa0004eff09f738b54dec725a9",
+  "utc": "2026-12-27T15:56:21.822499+00:00",
+  "cap": 225000,
+  "status": 200,
+  "size": 129
+ },
+ "catalog8": {
+  "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=street+cleaning+schedules&limit=6",
+  "sha256": null,
+  "utc": "2026-12-27T15:56:21.893021+00:00",
+  "cap": 225000,
+  "status": 200
+ },
+ "catalog9": {
+  "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=parking+regulations+historical&limit=6",
+  "sha256": "334e3cd55ac9d5f7da9a49b4db0c3f9bac74bfd804858130b00905024b58a33b",
+  "utc": "2026-12-27T15:56:21.940008+00:00",
+  "cap": 225000,
+  "status": 200,
+  "size": 91347
+ },
+ "check": {
+  "url": "https://www.nyc.gov/html/dot/downloads/pdf/31-ave-31-st-steinway-ph3-street-design-checklist.pdf",
+  "sha256": "83a1d0994b267963e7392047d45d733becfbec6ec6b547e4ff343745e0f3b0c1",
+  "utc": "2026-12-27T15:57:50.720631+00:00",
+  "cap": 7800000,
+  "status": 200,
+  "size": 34975
+ },
+ "code": {
+  "url": "https://www.nyc.gov/site/finance/vehicles/services-violation-codes.page",
+  "sha256": "2d5593b4cf28829d141d97b7a3a650bd47a7354170a3a5b3c6d4b77969e530a7",
+  "utc": "2026-12-27T15:56:56.948944+00:00",
+  "cap": 210000,
+  "status": 200,
+  "size": 49635
+ },
+ "fronts": {
+  "utc": "2026-12-27T16:00:45.469782+00:00",
+  "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?%24select=dba%2Cbuilding%2Cstreet%2Czipcode%2Cbin%2Cmin%28inspection_date%29+as+first%2Cmax%28inspection_date%29+as+last&%24where=bin+in+%28%274008898%27%2C%274008899%27%2C%274009053%27%2C%274009054%27%2C%274008438%27%2C%274430931%27%2C%274430932%27%2C%274008581%27%29+and+inspection_date+%3E+%271980-01-01T00%3A00%3A00%27&%24group=dba%2Cbuilding%2Cstreet%2Czipcode%2Cbin&%24limit=100",
+  "size": 512,
+  "status": 200,
+  "sha256": "3082915f2964e6e0af56ec71d0f30284b2de4f938aaf0ab89c6048289d82f0be"
+ },
+ "ia0": {
+  "url": "https://archive.org/advancedsearch.php?q=%22map+no.+696%22+AND+%22Queens%22&output=json&rows=25&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date",
+  "sha256": "7ad28561b2249aed9374fc2ad4a9ddd11f660a68a4f9591e6ee097b618a53e77",
+  "utc": "2026-12-27T15:56:22.081879+00:00",
+  "cap": 115000,
+  "status": 200,
+  "size": 391
+ },
+ "ia1": {
+  "url": "https://archive.org/advancedsearch.php?q=%22First+Ward%22+AND+%221257%22+AND+%22Queens%22&output=json&rows=25&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date",
+  "sha256": "7b28d911570b488cf4abdf3abc9f190d3dd14ccf2f3804ae4fb6db1bcbd16668",
+  "utc": "2026-12-27T15:56:22.162249+00:00",
+  "cap": 115000,
+  "status": 200,
+  "size": 458
+ },
+ "ia2": {
+  "url": "https://archive.org/advancedsearch.php?q=%22Briell+street%22+AND+%22150%22+AND+%22Jamaica%22&output=json&rows=25&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date",
+  "sha256": "c927a9ed5a7c7ae6eaba818ac35fc48cce59f3efc8bebdf4144a12e6cb5396a9",
+  "utc": "2026-12-27T15:56:22.263787+00:00",
+  "cap": 115000,
+  "status": 200,
+  "size": 470
+ },
+ "ia3": {
+  "url": "https://archive.org/advancedsearch.php?q=%2231+avenue%22+AND+%2233+street%22+AND+%22Astoria%22+AND+mediatype%3Aimage&output=json&rows=25&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date",
+  "sha256": "24d5177a4bd06326b4e483386285f10bfd1424e9fe9f5efac32418c94ed301ac",
+  "utc": "2026-12-27T15:56:23.699920+00:00",
+  "cap": 115000,
+  "status": 200,
+  "size": 554
+ },
+ "ia4": {
+  "url": "https://archive.org/advancedsearch.php?q=%22Broadway%22+AND+%22Fourth+Avenue%22+AND+%22Astoria%22+AND+mediatype%3Aimage&output=json&rows=25&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date",
+  "sha256": "bebe8e6f2a51e79b381a359fa8a5e8c8a57239a824238e12a4bb93d91b3fd9b6",
+  "utc": "2026-12-27T15:56:23.922443+00:00",
+  "cap": 115000,
+  "status": 200,
+  "size": 530
+ },
+ "june": {
+  "url": "https://www.nyc.gov/html/dot/downloads/pdf/31-ave-vernon-blvd-51-st-jun2024.pdf",
+  "sha256": "a86a948e5f8664fc81fdfd6b939520e43626a1f3e748541f60fae06118e6616c",
+  "utc": "2026-12-27T15:57:51.369128+00:00",
+  "cap": 7800000,
+  "status": 200,
+  "size": 4699992
+ },
+ "library": {
+  "url": "https://digitalarchives.queenslibrary.org/search?search_api_fulltext=31st+Avenue+33rd+Street+Astoria",
+  "sha256": "8e42d2a807ae9738a0806bf971454a3691115e6cca349274a8f4640251d76dba",
+  "utc": "2026-12-27T15:57:27.488456+00:00",
+  "cap": 125000,
+  "status": 403,
+  "size": 919
+ },
+ "may": {
+  "url": "https://www.nyc.gov/html/dot/downloads/pdf/31-ave-vernon-blvd-51-st-may2024.pdf",
+  "sha256": null,
+  "utc": "2026-12-27T15:57:51.889709+00:00",
+  "cap": 3243197,
+  "status": 200
+ },
+ "open": {
+  "url": "https://www.nyc.gov/html/dot/html/pedestrians/openstreets.shtml",
+  "sha256": "0da325cd492de5dc166c2a3a99df2f7eb41f54c8a6305967f449cfca4fc7fe17",
+  "utc": "2026-12-27T15:56:57.096337+00:00",
+  "cap": 450000,
+  "status": 200,
+  "size": 114510
+ },
+ "orders": {
+  "url": "https://data.cityofnewyork.us/resource/qt6m-xctn.json?%24select=order_number%2Crecord_type%2Corder_type%2Cborough%2Con_street%2Cfrom_street%2Cto_street%2Cside_of_street%2Corder_completed_on_date%2Csign_code%2Csign_description%2Csign_design_voided_on_date%2Csign_location%2Cdistance_from_intersection%2Carrow_direction%2Cfacing_direction%2Csign_x_coord%2Csign_y_coord&%24where=borough%3D%27Queens%27+and+on_street%3D%2731+AVENUE%27+and+%28%28from_street%3D%2733+STREET%27+and+to_street%3D%2734+STREET%27%29+or+%28from_street%3D%2734+STREET%27+and+to_street%3D%2733+STREET%27%29%29&%24limit=1000&%24order=order_completed_on_date",
+  "sha256": "95447953c8386278f5ff0aa1e743f1c8de55367cf455a8932d85ba0cc0c8d1f0",
+  "utc": "2026-12-27T15:56:19.550471+00:00",
+  "cap": 320000,
+  "status": 200,
+  "size": 115908
+ },
+ "ordersOpp": {
+  "url": "https://data.cityofnewyork.us/resource/qt6m-xctn.json?%24select=order_number%2Crecord_type%2Corder_type%2Cborough%2Con_street%2Cfrom_street%2Cto_street%2Cside_of_street%2Corder_completed_on_date%2Csign_code%2Csign_description%2Csign_design_voided_on_date%2Csign_location%2Cdistance_from_intersection%2Carrow_direction%2Cfacing_direction%2Csign_x_coord%2Csign_y_coord&%24where=borough%3D%27Queens%27+and+%28%28on_street%3D%2731+AVENUE%27+and+%28%28from_street%3D%2732+STREET%27+and+to_street%3D%2733+STREET%27%29+or+%28from_street%3D%2733+STREET%27+and+to_street%3D%2732+STREET%27%29%29%29+or+%28on_street%3D%2733+STREET%27+and+%28from_street%3D%2731+AVENUE%27+or+to_street%3D%2731+AVENUE%27%29%29%29+and+sign_description+like+%27%25SANITATION%25%27&%24limit=1000&%24order=order_completed_on_date",
+  "sha256": "ecd717a8bcacb541607ec083ea655b4bd2e56eafe6f5ffc75ec885d093855fe6",
+  "utc": "2026-12-27T15:56:19.559063+00:00",
+  "cap": 320000,
+  "status": 200,
+  "size": 302697
+ },
+ "plans": {
+  "url": "https://www.nyc.gov/html/dot/html/pedestrians/31-ave.shtml",
+  "sha256": "95332f14c1616632081b61c1dd3457301aff448ce1e496478f1deb697fe0e7d0",
+  "utc": "2026-12-27T15:57:27.459623+00:00",
+  "cap": 115000,
+  "status": 404,
+  "size": 16463
+ },
+ "projects": {
+  "url": "https://www.nyc.gov/html/dot/html/about/current-projects.shtml",
+  "sha256": "e622d9b9859fbde0a4a35c758462ea4ca3e300485e97306ca7002a3fdfb49051",
+  "utc": "2026-12-27T15:57:27.453389+00:00",
+  "cap": 475000,
+  "status": 200,
+  "size": 389061
+ },
+ "protected": {
+  "url": "https://data.cityofnewyork.us/resource/bryy-vqd9.json?%24select=dateprotec%2Cdateprot_1%2Coftcode%2Constreetna%2Cfromstreet%2Cgeoborough&%24where=onstreetna+in+%28%2731+AVENUE%27%2C%2733+STREET%27%29+and+fromstreet+in+%28%2731+AVENUE%27%2C%2733+STREET%27%29&%24limit=80",
+  "sha256": "ea6e1e91a90fa4b20eb02d698a9283de577cf37647583c7e5962527d77771b60",
+  "utc": "2026-12-27T15:57:27.140300+00:00",
+  "cap": 33000,
+  "status": 200,
+  "size": 180
+ },
+ "san16": {
+  "url": "https://data.cityofnewyork.us/resource/kiv2-tbus.json?%24select=house_number%2Cstreet_name%2Cviolation_in_front_of_or_opposite%2Cissue_date%2Ccount%28%2A%29+as+n&%24where=violation_county%3D%27Q%27+and+violation_code%3D21+and+street_name+in+%28%2731+AVE%27%2C%2731+AV%27%2C%2731+AVENUE%27%2C%2731st+Ave%27%2C%2731+Ave%27%2C%2731+Avenue%27%2C%2731ST+AVE%27%2C%2731ST+AVENUE%27%29+and+house_number+between+%2733-01%27+and+%2733-17%27&%24limit=2000&%24group=house_number%2Cstreet_name%2Cviolation_in_front_of_or_opposite%2Cissue_date",
+  "sha256": "bfb62bdcfbe098ebc7fac9d224ee7424b27e0967968b2c976aa6925f39c256ce",
+  "utc": "2026-12-27T15:56:55.771575+00:00",
+  "cap": 220000,
+  "status": 200,
+  "size": 7452
+ },
+ "san17": {
+  "url": "https://data.cityofnewyork.us/resource/2bnn-yakx.json?%24select=house_number%2Cstreet_name%2Cviolation_in_front_of_or_opposite%2Cissue_date%2Ccount%28%2A%29+as+n&%24where=violation_county%3D%27Q%27+and+violation_code%3D21+and+street_name+in+%28%2731+AVE%27%2C%2731+AV%27%2C%2731+AVENUE%27%2C%2731st+Ave%27%2C%2731+Ave%27%2C%2731+Avenue%27%2C%2731ST+AVE%27%2C%2731ST+AVENUE%27%29+and+house_number+between+%2733-01%27+and+%2733-17%27&%24limit=2000&%24group=house_number%2Cstreet_name%2Cviolation_in_front_of_or_opposite%2Cissue_date",
+  "sha256": "92777f8ce41dc5416cffe6871a2423d1f1d953e3d7a6cd04c5ba6b924d9f35cd",
+  "utc": "2026-12-27T15:56:55.772293+00:00",
+  "cap": 220000,
+  "status": 200,
+  "size": 5936
+ },
+ "san18": {
+  "url": "https://data.cityofnewyork.us/resource/a5td-mswe.json?%24select=house_number%2Cstreet_name%2Cviolation_in_front_of_or_opposite%2Cissue_date%2Ccount%28%2A%29+as+n&%24where=violation_county%3D%27Q%27+and+violation_code%3D21+and+street_name+in+%28%2731+AVE%27%2C%2731+AV%27%2C%2731+AVENUE%27%2C%2731st+Ave%27%2C%2731+Ave%27%2C%2731+Avenue%27%2C%2731ST+AVE%27%2C%2731ST+AVENUE%27%29+and+house_number+between+%2733-01%27+and+%2733-17%27&%24limit=2000&%24group=house_number%2Cstreet_name%2Cviolation_in_front_of_or_opposite%2Cissue_date",
+  "sha256": "18ed6fe739eeff142a3f7febcd72ceaabdaad7db8fcb0c2b49b62be8c464b612",
+  "utc": "2026-12-27T15:56:55.772613+00:00",
+  "cap": 220000,
+  "status": 200,
+  "size": 5380
+ },
+ "sept": {
+  "url": "https://www.nyc.gov/html/dot/downloads/pdf/31-ave-vernon-blvd-51-st-sep2023.pdf",
+  "sha256": null,
+  "utc": "2026-12-27T15:57:52.700536+00:00",
+  "cap": 3243017,
+  "status": 200
+ },
+ "time16": {
+  "url": "https://data.cityofnewyork.us/resource/kiv2-tbus.json?%24select=house_number%2Cstreet_name%2Cviolation_in_front_of_or_opposite%2Cissue_date%2Cviolation_time%2Cviolation_precinct%2Cstreet_code1%2Ccount%28%2A%29+as+n&%24where=violation_county%3D%27Q%27+and+violation_code%3D21+and+street_name+in+%28%2731+AVE%27%2C%2731+AV%27%2C%2731+AVENUE%27%2C%2731st+Ave%27%2C%2731+Ave%27%2C%2731+Avenue%27%2C%2731ST+AVE%27%2C%2731ST+AVENUE%27%29+and+house_number+between+%2733-01%27+and+%2733-17%27&%24limit=2000&%24group=house_number%2Cstreet_name%2Cviolation_in_front_of_or_opposite%2Cissue_date%2Cviolation_time%2Cviolation_precinct%2Cstreet_code1",
+  "sha256": "252ea0bcb42d3c81eb513a46c78bd9122d255fc8eece38059cffac92e83121b1",
+  "utc": "2026-12-27T15:57:26.569604+00:00",
+  "cap": 90000,
+  "status": 200,
+  "size": 11872
+ },
+ "time17": {
+  "url": "https://data.cityofnewyork.us/resource/2bnn-yakx.json?%24select=house_number%2Cstreet_name%2Cviolation_in_front_of_or_opposite%2Cissue_date%2Cviolation_time%2Cviolation_precinct%2Cstreet_code1%2Ccount%28%2A%29+as+n&%24where=violation_county%3D%27Q%27+and+violation_code%3D21+and+street_name+in+%28%2731+AVE%27%2C%2731+AV%27%2C%2731+AVENUE%27%2C%2731st+Ave%27%2C%2731+Ave%27%2C%2731+Avenue%27%2C%2731ST+AVE%27%2C%2731ST+AVENUE%27%29+and+house_number+between+%2733-01%27+and+%2733-17%27&%24limit=2000&%24group=house_number%2Cstreet_name%2Cviolation_in_front_of_or_opposite%2Cissue_date%2Cviolation_time%2Cviolation_precinct%2Cstreet_code1",
+  "sha256": "27a2c1c887beb593b547409361a808ffb07943f5bfc638d4172618e8d18b5e2c",
+  "utc": "2026-12-27T15:57:26.570021+00:00",
+  "cap": 90000,
+  "status": 200,
+  "size": 9745
+ },
+ "time18": {
+  "url": "https://data.cityofnewyork.us/resource/a5td-mswe.json?%24select=house_number%2Cstreet_name%2Cviolation_in_front_of_or_opposite%2Cissue_date%2Cviolation_time%2Cviolation_precinct%2Cstreet_code1%2Ccount%28%2A%29+as+n&%24where=violation_county%3D%27Q%27+and+violation_code%3D21+and+street_name+in+%28%2731+AVE%27%2C%2731+AV%27%2C%2731+AVENUE%27%2C%2731st+Ave%27%2C%2731+Ave%27%2C%2731+Avenue%27%2C%2731ST+AVE%27%2C%2731ST+AVENUE%27%29+and+house_number+between+%2733-01%27+and+%2733-17%27&%24limit=2000&%24group=house_number%2Cstreet_name%2Cviolation_in_front_of_or_opposite%2Cissue_date%2Cviolation_time%2Cviolation_precinct%2Cstreet_code1",
+  "sha256": "ea28d3f90e70f604521f3c1e2bd996654eb93b49e2f1f97cb00927d628f1c559",
+  "utc": "2026-12-27T15:57:26.570328+00:00",
+  "cap": 90000,
+  "status": 200,
+  "size": 8690
+ },
+ "time24": {
+  "url": "https://data.cityofnewyork.us/resource/8zf9-spf8.json?%24select=house_number%2Cstreet_name%2Cviolation_in_front_of_or%2Cissue_date%2Cviolation_time%2Cviolation_precinct%2Cstreet_code1%2Ccount%28%2A%29+as+n&%24where=violation_county%3D%27Q%27+and+violation_code%3D21+and+street_name+in+%28%2731+AVE%27%2C%2731+AV%27%2C%2731+AVENUE%27%2C%2731st+Ave%27%2C%2731+Ave%27%2C%2731+Avenue%27%2C%2731ST+AVE%27%2C%2731ST+AVENUE%27%29+and+house_number+between+%2733-01%27+and+%2733-17%27&%24limit=2000&%24group=house_number%2Cstreet_name%2Cviolation_in_front_of_or%2Cissue_date%2Cviolation_time%2Cviolation_precinct%2Cstreet_code1",
+  "sha256": "6517fd752f19657d1604a4eac5452782799e6d4e3b3e91cea7d0ffce6d767a8c",
+  "utc": "2026-12-27T15:57:27.093563+00:00",
+  "cap": 90000,
+  "status": 200,
+  "size": 16646
+ },
+ "time25": {
+  "url": "https://data.cityofnewyork.us/resource/m5vz-tzqv.json?%24select=house_number%2Cstreet_name%2Cviolation_in_front_of_or%2Cissue_date%2Cviolation_time%2Cviolation_precinct%2Cstreet_code1%2Ccount%28%2A%29+as+n&%24where=violation_county%3D%27Q%27+and+violation_code%3D21+and+street_name+in+%28%2731+AVE%27%2C%2731+AV%27%2C%2731+AVENUE%27%2C%2731st+Ave%27%2C%2731+Ave%27%2C%2731+Avenue%27%2C%2731ST+AVE%27%2C%2731ST+AVENUE%27%29+and+house_number+between+%2733-01%27+and+%2733-17%27&%24limit=2000&%24group=house_number%2Cstreet_name%2Cviolation_in_front_of_or%2Cissue_date%2Cviolation_time%2Cviolation_precinct%2Cstreet_code1",
+  "sha256": "ac13169f03b25ed1e4d0304aa3b5ac2fb5ae56472e82cf34243521d78acb3938",
+  "utc": "2026-12-27T15:57:27.119837+00:00",
+  "cap": 90000,
+  "status": 200,
+  "size": 9542
+ },
+ "topic0": {
+  "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=Open+Streets+NYC&limit=3",
+  "sha256": "040b8c3c568ae94680c0c0d5a7e4bc4c251b123d8b12581a3d3bf4bf4e2120d8",
+  "utc": "2026-12-27T15:56:56.505438+00:00",
+  "cap": 160000,
+  "status": 200,
+  "size": 18562
+ },
+ "topic1": {
+  "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=parking+violations+issued+fiscal+year+2024&limit=3",
+  "sha256": "cceb29c3723a5cf5759a7f809538d0b62fc086bf9e49b682248a35698f057545",
+  "utc": "2026-12-27T15:56:56.664534+00:00",
+  "cap": 160000,
+  "status": 200,
+  "size": 37407
+ },
+ "topic2": {
+  "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=parking+violations+issued+fiscal+year+2025&limit=3",
+  "sha256": "9f6144095d9986da0ff01a01e5618c0492b3f18adfe8f3b11f8eaf374fd463c9",
+  "utc": "2026-12-27T15:56:56.712593+00:00",
+  "cap": 160000,
+  "status": 200,
+  "size": 37423
+ },
+ "topic3": {
+  "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=street+construction+protected+intersections&limit=3",
+  "sha256": "e4c4015f379d250153150fdbae11f0489fd143efd44788ad7c09c45de75b1f54",
+  "utc": "2026-12-27T15:56:56.783223+00:00",
+  "cap": 160000,
+  "status": 200,
+  "size": 12370
+ }
+}

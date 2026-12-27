@@ -1,0 +1,6 @@
+{
+  "scope":"Pre-measurement hypothesis after reading DOB and 14-year mosaic samples. Not blind. No elevation adjustment or visual acceptance.",
+  "geometry":"5zhs-2jue BIN-specific footprints from NYC, EPSG:4326 to 6347. Retain non-withheld first returns inside 1.5m inset and compare median to class 2 ground median from exterior six-metre band. Also report 10th and 90th percentiles and ground IQR.",
+  "coverage":"NOAA 4920 and 9306. Permit failure if packets missing. Use complete intersecting nodes, z -3 through 120m. No fit. No assignment to construction year.",
+  "test":{"2124572":"2013–14 survey can separate 23 ft (~7m) proposed in 2002 from 38 ft (~11.6m) in 2006. If both historical and modern samples closer to 38 ft, test proxy from 2014. Otherwise hold.","2124436":"Test separately, same two alternatives as 1554 but no cited alteration. Do not assign neighbor's permit.","2126638":"Open center and low predecessor in both surveys, inconsistent with current 75 ft (~23m) height.","3349056":"Expect tower by both surveys. 145 ft vs 161 ft could reflect different levels. Check distribution before comparing modern roof.","3395389":"Expect tower by both surveys. 151 ft or 154 ft too close for conclusion from a roof median."}
+}

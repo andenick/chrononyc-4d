@@ -1,0 +1,609 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>ChronoNYC 4D · Field review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f2e9;color:#152c34;font:16px/1.45 system-ui,sans-serif}
+header{background:#102e37;color:white}header div,main{max-width:1360px;margin:auto;padding:16px 3vw}header div{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header b{font-size:20px;letter-spacing:-1px}header small{color:#a7e4cf;font-weight:600}
+button,select{font:inherit;cursor:pointer;padding:9px 12px;min-height:44px;border:1px solid #8a9b99;border-radius:5px;background:transparent;color:inherit}
+button:hover,select:hover{background:#e3eae2}button[aria-pressed=true]{background:#0c615d;color:white;border-color:#0c615d}
+:focus-visible{outline:3px solid #cc5e24;outline-offset:3px}
+h1,h2{font:normal clamp(2rem,3vw,3.4rem)/1.05 Georgia,serif;margin:.35em 0;letter-spacing:-.03em}
+h2{font-size:1.67rem}p{margin:.6em 0}nav{display:flex;gap:6px;flex-wrap:wrap;padding-bottom:14px;border-bottom:1px solid #acb7b2}
+article{display:grid;grid-template-columns:minmax(0,1.96fr) minmax(290px,1fr);gap:3vw;align-items:start}
+section,aside{min-width:0}.eyebrow{color:#006660;font-size:12px;font-weight:750;letter-spacing:.1em;text-transform:uppercase;margin:18px 0 5px}
+.choices{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.choices>*{flex:1;min-width:0}
+label{display:block;font-size:.86rem;font-weight:650}
+select{margin-top:4px;width:100%;font-size:16px;background:#fffcf4}
+#station{padding:6px 10px;background:#e1eae2;color:#164544;font-size:13px;font-weight:600;border-radius:4px}
+#ref-label{margin:.7rem 0 1rem}#stage{position:relative;overflow:hidden;background:#112833;border-radius:6px;isolation:isolate}
+.layer{position:absolute;inset:0;overflow:hidden}
+.layer img,#plate img{position:absolute;display:block;user-select:none;pointer-events:none}
+#left{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+#bar{position:absolute;left:var(--pos);width:2px;top:0;bottom:0;background:white;box-shadow:0 0 0 1px #152c34;transform:translateX(-50%);pointer-events:none}
+#bar span{position:absolute;left:50%;top:78%;transform:translate(-50%,-50%);background:#113c42;border:2px solid white;color:white;font:700 22px/36px system-ui;text-align:center;width:40px;border-radius:50%}
+#drag{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:ew-resize;touch-action:pan-y}
+#stage:focus-within{outline:3px solid #14766d;outline-offset:2px}
+#legend,.ends{display:flex;justify-content:space-between;gap:6px;align-items:center;font-size:13px;font-weight:650}
+#legend{padding:8px 0}#legend span:last-child{text-align:right}
+.ends{margin:9px 0}.ends button{font-size:.84rem;padding:5px 9px}
+#status{color:#8e401d;font-weight:600;font-size:14px}#note{background:#e1eae2;padding:12px 16px;margin:.8rem 0}
+#crop{display:block;position:relative;overflow:hidden;width:100%}
+#plate{width:100%;position:relative;overflow:hidden;display:block;margin:14px 0 6px;padding:0;border:none;cursor:zoom-in;background:#e6e0d2}
+small,footer,summary{font-size:.85rem}summary{cursor:pointer;font-weight:bold;padding:8px 0}
+footer{margin-top:1.3rem;border-top:1px solid #b5bdb4;padding:13px 0;color:#425655}
+dialog{border:0;padding:0;width:98vw;height:94dvh;max-width:1440px;background:#0a2630;color:white}
+dialog::backdrop{background:#001923d9}dialog section{display:flex;gap:6px;padding:6px}
+dialog #pan{align-self:center}dialog button:hover{background:#12645e}#scroll{height:calc(100% - 60px);overflow:auto}#large{display:block;max-width:100%;max-height:100%;margin:auto}
+#large.full{max-width:none;max-height:none}
+[hidden]{display:none!important}
+@media(max-width:810px){article{display:block}nav{display:grid;grid-template-columns:1fr 1fr}nav button{font-size:14px;padding:6px 3px}aside{border-top:1px solid #acb7b2}h1{font-size:1.9rem}.eyebrow{margin-top:12px}.choices{margin:8px 0}header div,main{padding:11px 4vw}}
+@media(max-width:540px){header small{font-size:11px}.choices{display:block}.choices label{margin-top:6px}.ends button{font-size:13px;padding:4px 7px}#legend{font-size:12px}#bar span{width:34px;line-height:30px}}
+#ledger{margin-top:1.3rem;padding:0 16px 5px;background:#fffcf4;border:1px solid #b0bfba;border-radius:6px}
+#ledger summary{min-height:44px;padding:12px 0;color:#115954}
+#ledger-title{font:normal 1.35rem Georgia,serif;color:#152c34}
+#ledger-summary{display:block;margin:4px 0 0 16px;color:#46645e;font-weight:500}
+#ledger .choices{display:grid;grid-template-columns:1fr 2fr 1fr 1fr}
+#questions{overflow-wrap:anywhere}#questions details{border-top:1px solid #b8c5be}
+#questions summary span{display:inline-block;vertical-align:top}
+#questions .years{min-width:170px;color:#546963;font-weight:500}
+#questions .number{display:block;color:#6a4c2a}
+#questions .entry{padding:.6rem 1rem;margin-bottom:.8rem;border-left:3px solid #0c615d;background:#f1f2e9}
+#questions .observation{font-weight:650}#questions small{color:#52625e}
+@media(max-width:800px){#ledger .choices{display:block}#ledger label{margin:.5rem 0}#questions .years{min-width:0;display:block}}
+#jump{display:flex;justify-content:space-between;align-items:center;gap:8px;padding-top:10px}
+#jump button,#witness{font-size:14px;color:#075953;background:#fffdf8;border-color:#91aea2}
+#jump button:hover,#witness:hover{background:#d6e7df}
+#search{min-width:0;width:100%;font:inherit;font-weight:400;padding:10px;border:1px solid #8a9b99;border-radius:5px;background:white}
+#find{display:flex;align-items:end;gap:8px;flex-wrap:wrap}#find label{flex:1;min-width:min(240px,100%)}
+#questions .locator{border-top:1px solid #ccd3cd;padding-top:8px;color:#145951}
+.locator code{display:block;margin:4px 0;font-size:13px;user-select:all}
+.locator button{font-size:14px;margin-top:5px}
+#questions a{color:#115954}#questions summary{display:flow-root}
+#ledger{scroll-margin:12px}#ledger summary{overflow-wrap:anywhere}
+#questions .entry{margin-top:8px}
+#snow-info{margin-top:.7rem}#snow-info table{border-collapse:collapse;width:100%;font-size:14px;text-align:right}
+#snow-info th:first-child{text-align:left}#snow-info tr{border-bottom:1px solid #bbc8c0}
+#snow-info td,#snow-info th{padding:5px}
+#coverage{margin:16px 0;background:#fffcf4;border:1px solid #adbbb6;border-radius:7px;padding:0 12px}
+#coverage summary{padding:12px 0;font:1.3rem Georgia,serif}
+#coverage caption{font-size:15px;text-align:left;margin-bottom:8px;color:#805425}
+#coverage-grid{width:100%;border-spacing:3px;margin-bottom:12px}
+#coverage-grid th{font-size:14px;font-weight:600}
+#coverage-grid th:first-child{text-align:left;width:43%;overflow-wrap:anywhere}
+#coverage-grid button{font-size:16px;font-variant-numeric:tabular-nums;width:100%;padding:4px;border-color:#aabfb9;background:linear-gradient(90deg,#c1e7df var(--portion),#eff3ea var(--portion))}
+#coverage-grid button:disabled{background:transparent;border-color:transparent;cursor:default;color:#727978}
+#coverage-grid button:hover:enabled{background:#165950;color:white}
+#show-grid{margin-left:auto}#jump{flex-wrap:wrap}
+@media(max-width:520px){#coverage{padding:0 6px}#coverage-grid{table-layout:fixed;border-spacing:2px}#coverage-grid th{font-size:13px}#coverage-grid th:first-child{width:36%}#jump small{display:none}#show-grid{margin:0}}
+@media(max-width:480px){dialog section button{padding:5px 7px;font-size:14px;min-height:44px}}
+.entry .correction{background:#fff2cb;padding:10px;color:#532707}.entry:has(.correction) .observation{text-decoration:line-through}
+.early-history{border-left:3px solid #19746b;padding:1px 12px 8px;margin:14px 0;background:#ecf3eb;overflow-wrap:anywhere}
+.early-history summary{font-weight:700;cursor:pointer}
+.early-history section{border-top:1px solid #b5cec4;padding:12px 0}
+.early-history code{font-size:13px;word-break:break-word}
+.early-count{margin:10px 0 0;font-size:14px}
+</style></head><body>
+<header><div><b>ChronoNYC 4D</b><small>Private field review · R1</small></div></header>
+<main>
+<nav aria-label="Study area"><button>Eastern Parkway</button><button>Charlotte Street</button><button>Union Square</button><button>Astoria</button></nav>
+<div id="jump" hidden><small>480 questions</small><button id="show-grid" hidden>Coverage</button><button id="findAll">Search all areas</button></div>
+<article><section>
+<p class="eyebrow" id="borough"></p><h1 id="title"></h1>
+<div class="choices">
+<label>Compare<select id="view"></select></label>
+<label id="variant">Right side<select id="effect"></select></label>
+</div>
+<div id="station" hidden></div><div id="legend"><span id="l"></span><span id="r"></span></div>
+<div id="stage" style="--pos:50%">
+<div class="layer"><img id="after" alt=""></div><div id="left" class="layer"><img id="before" alt=""></div>
+<input type="range" id="drag" min="0" max="100" value="50" aria-label="Left image share">
+<div id="bar"><span>‹ ›</span></div>
+</div>
+<div class="ends"><button id="first">Left only</button><span id="percent"></span><button id="half">Split</button><button id="last">Right only</button></div>
+<div id="status" role="status"></div>
+<div id="note"></div>
+<details id="snow-info" hidden><summary>Compare all nine scores</summary><div></div></details>
+<details><summary>How to read this comparison</summary>
+<p>Move the line with a finger or the arrow keys. Each pair uses captures from the same camera in the built app. The default 3D view compares a single aerial with a simulation on estimated terrain. Compare seasons puts a simulated scene on each side. The aerial stays fixed. The plan views can pair modern records with older images. The dates are independent.</p>
+<p>The score is a correlation with the projected source image. Higher values show more similar brightness patterns. A wrong year, a flip or a 20-unit shift on the 1024-wide test grid can beat the correct image. The surface map uses depth-tested colors. The figures use the same central test area across views. Dates, light and snow can change together. Test one surface at a time within the same scene. Daily station data cannot establish conditions on a particular block.</p></details></section>
+<aside><p class="eyebrow">Archive check</p>
+<label id="ref-label">Reference<select id="reference"></select></label><h2 id="headline"></h2>
+<p id="fact"></p><button id="plate" aria-label="Enlarge historical evidence"><span id="crop"><img id="figure" alt=""></span></button>
+<small id="credit"></small><p><button id="open">Inspect reference</button></p>
+<p id="gap"></p><button id="witness" hidden>Read the source notes ↓</button></aside></article>
+<details id="coverage" hidden>
+<summary>Historical coverage · All four areas</summary>
+<p>Each number counts questions, including district context and competing locations. Choose one to open its records. A question can have observations with and without locators. A zero says nothing about what existed on the ground.</p>
+<div class="choices"><label>Show<select id="availability">
+<option value="empty">No observations</option><option value="report">Has report-only notes</option><option value="locator">Has page or record locators</option>
+</select></label><label>Group by<select id="axis"><option value="period">Period</option><option value="question">Topic</option></select></label></div>
+<small>BK · Eastern Parkway &nbsp; BX · Charlotte Street &nbsp; MN · Union Square &nbsp; QN · Astoria</small>
+<table id="coverage-grid"></table></details>
+<details id="ledger" hidden>
+<summary><span id="ledger-title"></span><span id="ledger-summary"></span></summary>
+<p>The images and record filters are independent. Choose Through 1810 for regional reading and early records. New observations include a page or record locator. Earlier ones link to reports by name. Open a question to see the observations, their limits and the next check. Source reports are in the Evidence archive.</p>
+<div class="choices">
+<label>Period<select id="period"></select></label>
+<label>Topic<select id="topic"></select></label>
+<label>Evidence<select id="filter"><option value="all">All questions</option><option value="sources">Has observations</option><option value="empty">No observations</option><option value="locator">Page or record locator</option></select></label>
+<label id="scope-label" hidden>Scope<select id="observation-scope"><option value="">All scopes</option></select></label>
+</div>
+<div id="find"><label>Search all periods in this area<input id="search" type="search" placeholder="Try 1510, asphalt or a question ID"></label><button id="reset">Clear</button><button id="scope" aria-pressed="false">All four areas</button></div>
+<div class="early-history" id="early-history" hidden></div>
+<button id="back-grid" hidden>↑ Back to coverage</button><p id="counts" role="status"></p>
+<div id="questions"></div>
+</details>
+<footer>Private study · No historical geometry approved. NYC OTI aerial mosaics, planimetrics and building footprints, NYC Parks and NYC Open Data. Cropped app views on estimated terrain. Flight times unknown. NYC aerial imagery under CC BY 4.0 · creativecommons.org/licenses/by/4.0/. Historical prints via Internet Archive, US public domain. Central Park daily data via NOAA USW00094728. Research reports in the Evidence archive.</footer>
+</main>
+<dialog id="dialog" aria-label="Historical reference"><section><button id="close">← Return</button><button id="zoom">Enlarge</button><button id="stop" hidden></button><button id="lines" hidden>Larger</button><small id="pan" hidden>Pan to read</small></section><div id="scroll" tabindex="0" aria-label="Pan reference"><img id="large" alt=""></div></dialog>
+<script>
+const {images,table,study,views,register,snow,plates,aliases,atlas,coverage,scopes,regional}=/*DATA*/;
+for(const [key,original] of Object.entries(aliases||{}))images[key]=images[original];
+const $=id=>document.getElementById(id);
+const places=[
+ ["eastern_pkwy","Brooklyn","Grand Army Plaza","Four columns, two shelters",
+ "The photograph shows four crowned columns, open shelters, a curved street edge and a raised reservoir behind them.",
+ "Municipal Club, Brooklyn, the Home Borough, p. 10. Published circa 1912. Internet Archive, brooklynhomeboro00muni, n13.",
+ "A straight arrangement of the model columns fails the spacing test in two photographs. The columns and pavilions stay withheld. Exposure and construction dates are uncertain.",
+ [1939,411,343,1277,1027],{BK24:"2024 aerial · 2026 scene",BK96:"1996 aerial · 2026 scene",BKnew:"1996 aerial · second camera"}],
+ ["charlotte_st","South Bronx","Charlotte St at Boston Rd","An address before the model",
+ "A 1921 entry extends a $75,000 mortgage on block 2966. The street address also appears in print in 1920.",
+ "Record and Guide, March 19, 1921, p. 213. Internet Archive, realestaterecord108newy, n218. Second entry. On narrow screens, pan across the enlarged line to read the amount.",
+ "A tract at the corner was described as vacant in 1915. An address or mortgage cannot establish a predecessor’s footprint. The model still begins in 1933.",
+ [2425,58,123,750,163],{BX:"2024 aerial · 2026 scene"}],
+ ["union_square","Manhattan","Union Square","Two corners before the redesign",
+ "Hotel signs place Washington at the southeast corner and Lincoln at the southwest. A publication date cannot establish when the monuments moved.",
+ "Shepp’s New York City Illustrated, 1894, pp. 72 and 352. Street controls from Hobbs, 1889. Internet Archive.",
+ "The move dates remain open. Washington’s inventory point is withheld on both July 1 settings. White bands in the 1924 image are missing data.",
+ [1440,0,0,1440,1040],{}],
+ ["astoria_33_31","Queens","33rd St at 31st Ave","Where the image and road diverge",
+ "South of 31st Avenue the pale strip lies about ten metres east of the modern road center. A separate test of 15 profiles north of the avenue found a median difference of 9.74 m.",
+ "Diagram from NYC OTI 1924 imagery, 2022 planimetrics and building footprints. Contemporary street geometry in blue.",
+ "Moving the strip two metres west excludes both building centers. The 1938 alteration drawing helps identify streets, but the 1924 curb remains uncertain. Keep 33-02 withheld for that year.",
+ [1440,0,0,1440,820],{}]
+];
+const effects=study?{normal:"Built scene",photoWithModels:"Aerial with models",season:"Compare seasons",tag:"Surface map",snowOff:"Ground snow off"}:{normal:"Built scene",snowOff:"Ground snow off",unlit:"Ground light factor at 1",both:"No snow · light factor 1",fogOff:"Fog off",streetsOff:"Street detail off",photoWithModels:"Aerial with models"};
+const tabs=[...document.querySelectorAll("nav button")];
+let site;
+function image(id,key,box){
+ const [native,x,y,w,h]=box, node=$(id);
+ node.src=images[key];
+ node.style.cssText="width:"+100*native/w+"%;left:"+(-100*x/w)+"%;top:"+(-100*y/h)+"%";
+}
+function move(n){
+ $("drag").value=n;
+ $("stage").style.setProperty("--pos",n+"%");
+ $("percent").textContent=n+"% left";
+ $("drag").setAttribute("aria-valuetext",n+"% left");
+ $("bar").hidden=n==0||n==100;
+}
+function choices(id,list){
+ $(id).replaceChildren(...list.map(([k,t])=>new Option(t,k)));
+}
+const additions={
+ eastern_pkwy:["parks169","A trolley landing at the north end",
+   "Two railroads moved tracks at the north end of the plaza. A fifteen-foot concrete sidewalk between Vanderbilt and Flatbush avenues also served as a landing for trolley passengers.",
+   "Brooklyn Parks, annual report for 1896, p. 164. Internet Archive, annualreportofde1896broo, n169.",
+   "This account describes the north end. It cannot locate tracks along Eastern Parkway, date their removal or place the two entrance shelters.",[2083,232,1995,1738,805],.51,.30],
+ charlotte_st:["lease895","Which Boston Road address?",
+   "A 1916 index points from the southwest corner of Charlotte Street and Boston Road to 1510 Boston Road on block 2966.",
+   "Record and Guide, January 1, 1916, p. 6. Internet Archive, realestaterecord97newy, n895.",
+   "The March 19, 1921 entry refers to 1500 on the same block. Separate numbers in the record need separate checks. Neither dates the current building footprint.",[1205,430,1596,355,42],.38,.5],
+ union_square:["west","A streetcar beside the island",
+   "Look for the figure behind the patterned fence on the left. A streetcar follows the curving rails, with the park across the street. The west island likely held Lincoln.",
+   "Stephen Jenkins, The Greatest Street in the World, 1911, p. 225. Rutgers University Libraries via Internet Archive, greateststreeti00jenk, n266.",
+   "The caption dates the view to 1897. The exposure date and service route are uncertain. This cannot date Lincoln’s move.",[1943,78,805,1597,1395],.13,.69],
+ astoria_33_31:["cross.png","Can one offset fix the crossing?",
+   "At 31st Avenue a local estimate reduces the apparent 1924 error from 13.4 m to 4.3 m. It increases the 1996 error from 1.4 m to 3.3 m.",
+   "ChronoNYC measurements of NYC OTI aerials. Two intersections were left out of the calculation and used for testing.",
+   "Allow about six metres of uncertainty here. The smaller changes are inconclusive. The underlying images have not been shifted.",[1350,0,0,1350,900],.22,.41]
+};
+const latest={
+ eastern_pkwy:["w294","An earlier reservoir gate",
+   "Find the diagonal Flatbush line beside Underhill Avenue. The path turns into a gate house at Mount Prospect Reservoir.",
+   "Brooklyn Water Commissioners, The Brooklyn Water Works and Sewers, 1867, plate 51. Internet Archive, brooklynwaterwor00broo, n294.",
+   "The plan shows a different entrance from the shelters at Grand Army Plaza. Its exact survey date and position on the aerial remain open.",[1831,196,328,950,800],.42,.66],
+ charlotte_st:["v107","The corner reaches 1510",
+   "The conveyance links 1533–5 Charlotte Street to 1510 Boston Road. It describes a five-story brick tenement with stores on block 2966.",
+   "Record and Guide, August 9, 1919, p. 102. Internet Archive, realestaterecord104newy, n107.",
+   "The entry gives lot dimensions. It cannot prove the building shape, assign the description to 1500 or establish survival in 1924.",[1221,59,664,360,45],.50,.5],
+ union_square:["witt.s30.original.jpg","Washington’s fenced island",
+   "Follow the curved lines on both approaches. The mounted statue and the hotel frontage help distinguish this view from the west island.",
+   "A. Wittemann, New York Illustrated, 1895, Washington Statue. Columbia University Libraries via Internet Archive, newyorkillustrat00witt, n30.",
+   "1895 dates the publication. The exposure date, exact camera position and transfer date are unresolved.",[1454,100,400,1160,650],.49,.60],
+ astoria_33_31:["pic1920_19","A 1920 paving record",
+   "Find 4th Ave. in row three. Follow the ditto marks in Pave up to Sheet Asph. The First Ward entry lists the work from Broadway to Jamaica Avenue at $22,149.95. Part of this route follows today’s 33rd Street.",
+   "Queens Borough President, annual report for 1920, p. 19. University of Illinois Urbana-Champaign via Internet Archive, annualreportofpr1920quee.",
+   "The paving record supports a surface material along the segment. It cannot place a curb, identify the pale band in the 1924 aerial or locate a particular doorway.",[2458,218,220,1982,565],.49,.56]
+};
+let current;
+/*EARLY*/
+/*PAVING*/
+function archive(){
+ const k=site[0],old=[k,...site.slice(3,8),k==="astoria_33_31" ? .366 : k==="union_square" ? .28 : .5,.5];
+ current=$("reference").value==="latest"?latest[k]:$("reference").value==="new"?additions[k]:old;
+ $("witness").hidden=!plates||!plates[current[0]];
+ if(atlas){
+   const c=atlas[k].find(x=>x.key===$("reference").value);
+   current=[c.key,c.title,c.text,c.credit,c.limit,c.box,...c.focus];
+   $("witness").hidden=false;
+ }
+ const [name,headline,fact,credit,gap,box]=current;
+ for(const [id,v] of Object.entries({headline,fact,credit,gap}))$(id).textContent=v;
+ $("crop").style.aspectRatio=box[3]+"/"+box[4];
+ image("figure",name,box);
+ if(coverage&&["arch1894.jpg","rand1895.jpg"].includes(name))orientArch($("figure"),"card",name);
+ $("figure").alt=$("large").alt=fact;
+ if(coverage){
+   document.querySelector("aside .paving-row")?.remove();
+   if(name==="pic1920_19")pavingRow(document.querySelector("aside"),images[name]);
+ }
+}
+$("reference").onchange=archive;
+function seasonal(v,e) {
+ const t=study[v],tag=e==="tag",season=e==="season";
+ const fmt=n=>Number(n).toFixed(3);
+ const month=v.endsWith("feb")?"Feb 1":"Oct 5";
+ const other=v.replace(/-(oct|feb)$/,month==="Feb 1"?"-oct":"-feb");
+ const key=v+"-"+(season||tag?"normal":e);
+ const {whole,common}=table[key];
+ const box=[790,0,123,790,493];
+ $("stage").style.aspectRatio=box[3]+"/"+box[4];
+ image("before",season?v+"-normal":v+"-image",box);
+ image("after",season?other+"-normal":v+"-"+e,box);
+ $("before").alt=$("l").textContent=season?month+" scene":whole.image+" aerial";
+ $("after").alt=$("r").textContent=season?(month==="Feb 1"?"Oct 5":"Feb 1")+" scene":effects[e];
+ $("station").textContent=t.weather+" · noon simulation";
+ const total=Number(whole.n);
+ const share=k=>(100*t.counts[k].n/total).toFixed(1)+"%";
+ if(tag){
+   $("status").textContent="Surface test · Colors show which model surfaces reach the camera.";
+   $("note").textContent="Green ground "+share("ground")+" · Red upward faces "+share("up")+" · Blue other building faces "+share("other")+" · Unclassified "+share("unknown")+". Percentages refer to the test area. Upward faces can include ledges as well as roofs.";
+ }else if(season){
+   const second=table[other+"-normal"].whole;
+   $("station").textContent="Simulation · 2026 · Central Park · Feb 1, 152 mm snow depth · Oct 5, no simulated snow";
+   $("status").textContent=whole.image+" aerial · Same position at noon on two days in 2026.";
+   $("note").textContent="Image correlation changes from "+fmt(whole.fixed)+" on the left to "+fmt(second.fixed)+" on the right. Lighting and seasonal effects change together. Neither view establishes the weather when the aerial was taken.";
+ }else{
+   const rival=t.decomposition[e].rival;
+   const name=/^\d+$/.test(rival)?rival+" aerial":rival==="flip"?"flipped image":"20-unit grid shift";
+   $("status").textContent=(whole.passed==="True"?"Selected aerial scores highest.":"Another image or alignment scores higher.")+" · "+month+", 2026";
+   $("note").textContent="Image correlation "+fmt(whole.fixed)+" · strongest alternative "+fmt(Math.max(whole.flip,whole.shift,whole.wrong))+" ("+name+"). On ground visible in both seasons the score is "+fmt(common.fixed)+". A match cannot establish historical accuracy.";
+ }
+}
+let across=false;
+const normalize=q=>q.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g," ").trim();
+function scope(all){
+ across=all;
+ $("scope").setAttribute("aria-pressed",String(all));
+ const rows=all?Object.values(register).flat():register[site[0]];
+ $("ledger-title").textContent=(all?"All four areas":site[2])+" · Research register";
+ $("ledger-summary").textContent=rows.filter(q=>q.notes.length).length+" of "+rows.length+" questions have observations. All remain open.";
+ $("find").querySelector("label").firstChild.textContent=all?"Search all areas":"Search this area";
+}
+function resetSearch(all=false,term=""){
+ scope(all);
+ $("period").value=$("topic").value="";
+ $("filter").value="all";
+ $("observation-scope").value="";
+ $("search").value=term;
+ renderQuestions();
+}
+function find(all,term=""){
+ $("ledger").open=true;
+ resetSearch(all,term);
+ $("search").focus({preventScroll:true});
+ $("ledger").scrollIntoView({block:"start"});
+}
+$("scope").onclick=()=>{scope(!across);renderQuestions()};
+$("reset").onclick=()=>{resetSearch();$("search").focus()};
+$("findAll").onclick=()=>find(true);
+$("search").oninput=()=>{if(!regional)$("period").value="";renderQuestions()};
+$("witness").onclick=()=>{
+ find(false,plates[current[0]]);
+ for(const row of document.querySelectorAll("#questions details"))row.open=true;
+ document.querySelector("#questions summary")?.focus({preventScroll:true});
+ document.querySelector("#questions .locator button")?.closest(".entry").scrollIntoView({block:"center"});
+};
+function jump(id){
+ const i=places.findIndex(s=>register[s[0]].some(q=>q.id===id));
+ if(i===-1)return;
+ if(site!==places[i])choose(i);
+ find(false,id);
+ const row=$("questions").firstElementChild;
+ row.open=true;
+ row.querySelector("summary").focus();
+}
+function renderQuestions(){
+ const rows=across?Object.values(register).flat():register[site[0]],period=$("period").value,topic=$("topic").value;
+ const dated=rows.filter(q=>period==="early"?through1810(q):!period||q.period===period);
+ if(regional){
+   const box=$("early-history"),key=(across?"all":site[0])+"-"+period;
+   if(box.dataset.period!==key){
+     box.dataset.period=key;
+     readingGuide(box,period&&dated.some(through1810)?regional:undefined,dated);
+   }
+ }
+ const matched=dated.filter(q=>!topic||q.question===topic);
+ const filter=$("filter").value;
+ const origin=$("observation-scope");
+ if(filter==="empty")origin.value="";
+ origin.disabled=filter==="empty";
+ const phrase=normalize($("search").value);
+ const receipt=Object.values(plates||{}).find(h=>h===$("search").value.trim().toLowerCase());
+ const card=atlas&&Object.values(atlas).flat().find(c=>c.sha256===receipt);
+ const witnesses=card?.witnesses||[receipt];
+ const shown=[];
+ for(const q of matched){
+   const place=places.find(s=>s[0]===q.area);
+   const head=normalize([place[1],place[2],tabs[places.indexOf(place)].textContent,q.id,q.question,q.period].join(" "));
+   if(filter==="empty"&&q.notes.length)continue;
+   if(!origin.value&&!q.notes.length&&!receipt&&head.includes(phrase)&&["empty","all"].includes(filter)){
+     shown.push(q);continue;
+   }
+   const notes=q.notes.filter(n=>{
+     if(origin.value&&n.scope!==origin.value)return false;
+     if(filter==="locator"&&!n.trace?.length)return false;
+     if(filter==="report"&&n.trace?.length)return false;
+     if(receipt)return n.trace?.some(t=>witnesses.includes(t.sha256));
+     const extra=normalize([n.observation,n.limit,n.next_check,n.report,n.reason,n.correction,...(n.trace||[]).flatMap(t=>Object.values(t))].join(" "));
+     return (head+" "+extra).includes(phrase);
+   });
+   if(notes.length)shown.push({...q,notes});
+ }
+ const sources=shown.reduce((n,q)=>n+q.notes.length,0);
+ const empty=shown.filter(q=>!q.notes.length).length;
+ $("counts").textContent="Showing "+shown.length+" of "+matched.length+" open questions · "+sources+(sources===1?" observation":" observations")+" shown · "+empty+" questions without observations";
+ if(receipt)$("counts").textContent=(atlas?"This reference · ":"Only this page · ")+sources+" observation"+(sources===1?"":"s")+" in "+shown.length+" open question"+(shown.length===1?"":"s")+". Clear to see other sources.";
+ const list=$("questions");
+ list.replaceChildren();
+ function node(parent,tag,text,cls){
+   const item=document.createElement(tag);
+   item.textContent=text;
+   if(cls)item.className=cls;
+   parent.append(item);
+   return item;
+ }
+ if(!shown.length)node(list,"p","No questions match. Clear the search and filters to try again.");
+ for(const q of shown){
+   const row=node(list,"details","");
+   const caption=node(row,"summary","");
+   row.dataset.id=q.id;
+   node(caption,"span",(across?q.id.slice(0,2)+" · ":"")+q.period,"years");
+   node(caption,"span",q.question);
+   const total=q.notes.length,cites=q.notes.reduce((n,t)=>n+(t.trace?.length||0),0);
+   node(caption,"span",total?total+(total===1?" observation":" observations")+" · "+cites+(cites===1?" citation":" citations"):"No observations","number");
+   const link=node(row,"a","Open "+q.id+" in "+places.find(s=>s[0]===q.area)[2]);
+   link.href="#"+q.id;
+   link.onclick=e=>{if(location.hash===link.hash){e.preventDefault();jump(q.id)}};
+   if(!q.notes.length)node(row,"p","No observations in the register. This tells us nothing about what was present here.");
+   for(const n of q.notes){
+     const part=node(row,"div","","entry");
+     if(n.scope&&scopes)node(part,"small",scopes[n.scope]+" · "+n.reason,"scope-reason");
+     else if(n.context)node(part,"small","Context only · No site geometry");
+     if(n.correction){
+       node(part,"p","Correction · "+n.correction+". See "+n.correction_report,"correction");
+       node(part,"small","Superseded observation");
+     }
+     node(part,"p",n.observation,"observation");
+     node(part,"p","Limit · "+n.limit);
+     node(part,"p","Next check · "+n.next_check);
+     for(const t of n.trace||[]){
+       const detail=node(part,"p","","locator");
+       node(detail,"strong",t.locator);
+       node(detail,"code",t.url);
+       node(detail,"code",t.sha256?"SHA-256 "+t.sha256:"Lead only · No receipt");
+       const plate=atlas?atlas[q.area].find(c=>c.witnesses.includes(t.sha256))?.key:Object.keys(plates).find(k=>plates[k]===t.sha256);
+       if(plate){
+         const button=node(detail,"button","Inspect this page ↑");
+         button.onclick=()=>{
+           const i=places.findIndex(s=>s[0]===q.area);
+           if(site!==places[i])choose(i);
+           $("reference").value=atlas?plate:"latest";archive();
+           $("open").focus();$("open").click();
+         };
+       }
+     }
+     node(part,"small",q.id+" · docs/program/"+n.report);
+   }
+ }
+}
+function openRegister(){
+ if(!register)return;
+ const rows=register[site[0]];
+ $("ledger").hidden=false;
+ $("jump").hidden=false;
+ scope(false);
+ $("search").value="";
+ const items=field=>[...new Set(rows.map(q=>q[field]))].map(t=>[t,t]);
+ choices("period",[["","All periods"],...items("period")]);
+ choices("topic",[["","All topics"],...items("question")]);
+ $("period").selectedIndex=site[0]==="charlotte_st"?6:site[0]==="astoria_33_31"?7:5;
+ if(regional)$("period").add(new Option("Through 1810","early"),1);
+ $("filter").value="all";
+ $("observation-scope").value="";
+ renderQuestions();
+}
+for(const name of ["period","topic","filter","observation-scope"])$(name).onchange=renderQuestions;
+function choose(i){
+ site=places[i];
+ openRegister();
+ const [key,borough,title]=site;
+ tabs.forEach((b,j)=>b.setAttribute("aria-pressed",String(i===j)));
+ $("borough").textContent=borough;
+ $("title").textContent=title;
+ const [first,second]=[
+   ["1896 · Parks report","Circa 1912 · Entrance photograph"],
+   ["1916 · Charlotte Street lease","1921 · Mortgage extension"],
+   ["1897 caption · West side","1894 · Two monument views"],
+   ["1924–2024 · Two crossings","1924 · Corner diagram"]
+ ][i];
+ const options=[["prior",second]];
+ if(study)options.unshift(["new",first]);
+ if(plates)options.unshift(["latest",["1867 · Reservoir plan","1919 · Corner conveyance","1895 · Washington statue","1920 · Paving record"][i]]);
+ $("ref-label").hidden=!study;
+ choices("reference",atlas?atlas[key].map(c=>[c.key,c.label]):options);
+ archive();
+ const modes=views?.[key]??site[8];
+ choices("view",[...Object.entries(modes),["records","1924 aerial · two record dates"],...["1951","1996","2024"].map(k=>[k,"1924 to "+k+" · plan"])]);
+ $("effect").value="normal";
+ move(50);show();
+}
+const snowEffects={all:"All snow",none:"No snow",ground:"Ground only",up:"Upward faces only",other:"Other faces only",models:"All model faces",groundUp:"Ground + upward",groundOther:"Ground + other",tag:"Surface map"};
+function snowTest(v,e){
+ const group=snow[v.slice(3)],tag=e==="tag";
+ const box=[790,0,123,790,493];
+ $("stage").style.aspectRatio=box[3]+"/"+box[4];
+ image("before",v+"-image",box);image("after",v+"-"+e,box);
+ $("before").alt=$("l").textContent=v==="BK-reserve"?"2024 aerial":"1996 aerial";
+ $("after").alt=$("r").textContent=snowEffects[e];
+ $("station").textContent=group.weather+" · noon simulation";
+ if(tag){
+   $("status").textContent="Green terrain · Red upward faces · Blue other model faces";
+   $("note").textContent="Red includes ledges. The surface test uses the lighting normal, which can differ from the geometric slope. Other faces can include sloping surfaces.";
+   return;
+ }
+ const {whole,ground}=group.scores[e];
+ const fmt=x=>x.toFixed(4);
+ const labels={upright:"Selected",flip:"Vertical flip",east20:"East 20",west20:"West 20",south20:"South 20",north20:"North 20"};
+ const label=k=>labels[k]||k+" aerial";
+ $("status").textContent=whole.pass?"Selected aerial ranks first in the full region.":"Full region fails · "+label(whole.rival)+" scores higher.";
+ $("note").textContent="Selected "+fmt(whole.correlations.upright)+" · Best alternative "+fmt(whole.correlations[whole.rival])+" ("+label(whole.rival)+"). On tagged ground the selected image "+(ground.pass?"leads":"fails")+" at "+fmt(ground.correlations.upright)+". Switching snow by surface tests the renderer. The station measured snow in Central Park.";
+ const info=$("snow-info");
+ info.hidden=false;
+ const table=document.createElement("table");
+ for(const k of ["",...Object.keys(labels),...Object.keys(whole.correlations).filter(k=>!labels[k])]){
+   const row=table.insertRow();
+   for(const [i,s] of (k?[label(k),fmt(whole.correlations[k]),fmt(ground.correlations[k])]:["Image","Full region","Ground"]).entries()){
+     const cell=document.createElement(!i||!k?"th":"td");
+     cell.textContent=s;
+     row.append(cell);
+   }
+ }
+ const extra=document.createElement("p");
+ const interior=group.sensitivity.interior[e];
+ extra.textContent="Shifts use 20 units on a 1024-wide grid. Ground samples can cross a building edge. Requiring a 3 × 3 patch of terrain leaves "+interior.n.toLocaleString("en-US")+" samples. The selected aerial scores "+fmt(interior.fixed)+" and "+(interior.passed?"leads.":"still trails.")+" This extra test does not replace the full result.";
+ info.querySelector("div").replaceChildren(table,extra);
+}
+function show(){
+ const k=site[0],v=$("view").value,experiment=!!snow?.[v.slice(3)]&&k==="eastern_pkwy";
+ $("snow-info").hidden=true;
+ const options=experiment?snowEffects:effects;
+ if(!Object.hasOwn(options,$("effect").value)||$("effect").options.length!==Object.keys(options).length)
+   choices("effect",Object.entries(options));
+ const e=$("effect").value,plan=!Object.hasOwn(views?.[k]??site[8],v);
+ $("variant").hidden=plan;
+ $("station").hidden=plan||!study;
+ if(experiment)return snowTest(v,e);
+ if(study&&!plan)return seasonal(v,e);
+ const box=plan?[1280,0,156,928,568]:[1160,0,228,788,400];
+ $("stage").style.aspectRatio=box[3]+"/"+box[4];
+ const dates=v==="records";
+ const a=plan?k+"-1924-"+(dates?"1924":"2026"):v+"-image";
+ const b=plan?k+"-"+(dates?"1924":v)+"-2026":v+"-"+e;
+ image("before",a,box);image("after",b,box);
+ const lab=plan?(dates?"1924 records":"1924 aerial"):table[b].whole.image+" aerial";
+ const right=plan?(dates?"2026 records":v+" aerial"):effects[e];
+ $("before").alt=$("l").textContent=lab;
+ $("after").alt=$("r").textContent=right;
+ if(plan){
+   $("status").textContent=dates?"One 1924 aerial. The record filters differ by 102 years.":"July 2026 records on both images. Outlines can be much newer than the aerial.";
+   $("note").textContent={
+     eastern_pkwy:"Trace the curved roads beside the Arch. Compare the reservoir gate, trolley landing and shelters, then check the Arch skyline on the 1894 plate.",
+     charlotte_st:"Find the Boston Road corner. The corner records describe lots and addresses. The modern outline needs a separate historical check.",
+     union_square:"Look for the two corners across the south end of the park. The aerial alone cannot date the statues’ moves.",
+     astoria_33_31:"Compare the pale band south of the crossing with the eastern roof row. Only the two-record comparison filters the left view to 1924, hiding 33-02."
+   }[k];
+ }else{
+   const {whole,visible}=table[b];
+   const fmt=n=>Number(n).toFixed(3);
+   $("status").textContent=(e==="normal"?"2026 simulation":"Diagnostic change to 2026 simulation")+" · "+(whole.passed==="True"?"Source leads the full-view test.":"Another image or alignment scores higher.");
+   $("note").textContent="Source correlation in the full test region "+fmt(whole.fixed)+" · strongest alternative "+fmt(Math.max(whole.flip,whole.shift,whole.wrong))+". On clearly visible ground ("+Math.round(visible.kept*100)+"% of samples) the source scores "+fmt(visible.fixed)+". The test cannot establish the scene’s historical accuracy.";
+ }
+}
+function zoom(full,largeType=false){
+ const img=$("large"),box=$("scroll");
+ img.classList.toggle("full",full);
+ $("zoom").textContent=full?"Fit":"Enlarge";
+ $("pan").hidden=!full;
+ const [native,x,y,w,h]=current[5];
+ box.setAttribute("aria-label","Pan reference");
+ if(coverage&&["arch1894.jpg","rand1895.jpg"].includes(current[0])){
+   $("lines").hidden=$("pan").hidden=true;
+   $("zoom").textContent=full?"Fit":"Arch detail";
+   orientArch(img,full?"detail":"fit",current[0]);
+   return;
+ }
+ const passage=atlas&&current[0]==="parks169";
+ $("lines").hidden=!(full&&passage);
+ $("lines").textContent=largeType?"Fit lines":"Larger";
+ $("pan").hidden=!full||passage||!$("stop").hidden;
+ const limit=({ "cross.png":552,parks169:770,pic1920_19:1100,w294:850 })[current[0]];
+ img.style.width=full&&limit?Math.min(native,Math.max(limit,box.clientWidth*(current[0]==="pic1920_19"?1.18:1.4)))+"px":"";
+ if(full){
+   if(passage)img.style.width=(largeType?native:Math.min(native,(box.clientWidth-14)*native/w))+"px";
+   box.scrollLeft=current[0]==="cross.png"?0:(x+w*current[6])*img.width/native-box.clientWidth/2;
+   if(passage)box.scrollLeft=(x+(largeType?0:w/2))*img.width/native-(largeType?8:box.clientWidth/2);
+   if(current[0]==="pic1920_19"&&box.clientWidth<640)box.scrollLeft=180*img.width/native;
+   box.scrollTop=(y+h*current[7])*img.width/native-box.clientHeight/2;
+   box.focus();
+ }
+}
+$("open").onclick=$("plate").onclick=async()=>{
+ $("large").style.cssText="";
+ $("scroll").style.cssText="";
+ $("large").src=images[current[0]];
+ await $("large").decode();
+ const stops=coverage?scanStops(current[0]):[];
+ const stop=$("stop");
+ let next=0;
+ stop.hidden=!stops.length;
+ if(stops.length){
+   stop.textContent=stops[0][0];
+   stop.onclick=()=>{
+     $("large").classList.add("full");
+     $("zoom").textContent="Fit";
+     showStop($("large"),$("scroll"),current[5][0],current[5][3],stops[next]);
+     next=(next+1)%stops.length;
+     stop.textContent=stops[next][0];
+   };
+ }
+ $("dialog").showModal();
+ zoom(false);
+};
+$("lines").onclick=()=>zoom(true,$("lines").textContent==="Larger");
+$("zoom").onclick=()=>zoom(!$("large").classList.contains("full"));
+$("close").onclick=()=>$("dialog").close();
+$("drag").oninput=()=>move(Number($("drag").value));
+$("first").onclick=()=>move(100);
+$("half").onclick=()=>move(50);
+$("last").onclick=()=>move(0);
+$("effect").onchange=$("view").onchange=show;
+tabs.forEach((b,i)=>b.onclick=()=>choose(i));
+choices("effect",Object.entries(effects));
+if(atlas){
+ document.querySelector("header small").textContent="Private atlas · R1";
+ const help=$("snow-info").nextElementSibling;
+ help.querySelector("p").textContent="Adjust the divider with a finger or the arrow keys. Both sides use the same camera in the built viewer. Record dates and aerial dates are separate. The plan shows only eligible outlines. An outline cannot establish a building’s earlier shape.";
+ help.querySelector("p:last-child").textContent="Choose an archive page, then open its source notes. Search checks phrases across each observation and its citations. The two-corner comparison uses two original photographs. Other sources supporting the interpretation are indexed separately in the register.";
+}
+if(coverage){
+ $("filter").add(new Option("Report only","report"));
+ if(scopes){
+   for(const [key,label] of Object.entries(scopes)){
+     $("scope-label").hidden=false;
+     $("observation-scope").add(new Option(label,key));
+     $("availability").add(new Option(label,key));
+   }
+   $("coverage").querySelector("p").append(" Site evidence concerns this location. All reconstructions remain under review.");
+ }
+ $("show-grid").hidden=$("coverage").hidden=false;
+}
+/*COVERAGE*/
+choose(0);
+function follow(){if(register&&location.hash)jump(location.hash.slice(1))}
+window.addEventListener("hashchange",follow);
+follow();
+</script></body></html>

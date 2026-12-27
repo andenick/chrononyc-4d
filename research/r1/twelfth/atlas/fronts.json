@@ -1,0 +1,14 @@
+{
+  "scope":"DE313 unrectified source observations before app comparison. No fitting. Current address-to-frontage hypothesis only.",
+  "rule":"Pixel origin upper left. Read base x divisions left to right using projected wall ends just above pavement. Ground row at pedestrian feet, using neighbours through occlusion. Top row at middle of principal front roof edge, excluding flags, turrets, separate ornaments and setback walls. No invented depth or rectified camera. Sensitivity ±12 px on divisions and ±20 px on vertical observations (not confidence intervals).",
+  "negative":"Use only as a skyline sequence test. Compare apparent height per base width to modern proxy height per measured street width. Look for 39 predecessor vs modern gap, 41 roof vs rear height, 33 turret. Do not use photo years as building dates. Verify heights with independent public NOAA returns where present, no grading model or projection fit.",
+  "lidar":"Select first returns inside frontage half-width centered longitudinally and 1.5 to 7.5 m inward. Ground from class 2, 2 to 12 m outward and 2 m end allowance. Compare 90th percentile of class 1 or 6 first returns to median ground, report spread. Exclude withheld. Use 2017 9306 descriptively only. No inference of period detail.",
+  "frames":[
+    {"no":31,"bin":"1078701","vertices":[8,7],"x":[445,616],"ground":1603,"top":201,"note":"High projecting cornice with decorative crest. Three vertical bays and columned base."},
+    {"no":33,"bin":"1016085","vertices":[2,1],"x":[616,783],"ground":1602,"top":589,"note":"Narrow upper tower with dome reaches above the main cornice. Main roof excludes tower."},
+    {"no":35,"bin":"1016086","vertices":[3,2],"x":[783,978],"ground":1605,"top":1090,"note":"Lower three-bay awning front. Small centered pediment excluded."},
+    {"no":37,"bin":"1016087","vertices":[2,1],"x":[978,1202],"ground":1602,"top":929,"note":"Crest on light parapet. Glazing and entry visible despite vacancy caption."},
+    {"no":39,"bin":"1016088","vertices":[1,0],"x":[1202,1428],"ground":1606,"top":937,"note":"Dark cornice over multiple signed floors. Awnings obscure doors."},
+    {"no":41,"bin":"1016089","vertices":[0,15],"x":[1428,1716],"ground":1605,"top":408,"note":"Broad flag-bearing end with receding right wall. Upper rail and pole excluded."}
+  ]
+}

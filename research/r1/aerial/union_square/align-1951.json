@@ -1,0 +1,91 @@
+{
+  "slug": "union_square",
+  "year": 1951,
+  "split_sha256": "56177326e41799cb43ca46fafc1bb6c68316d2da82e0a4913f6585047c0e405b",
+  "observations_sha256": "f4fc9a91b327e863d9fec21e4fc1944b08cbde70c567d746559fa43388904f45",
+  "source_png_sha256": "570b44f8cbf117f9d6c88ec4178beaae0811b163526c0dd24b2b0c533dd5db4d",
+  "curbs_url": "https://data.cityofnewyork.us/resource/5xvt-8cbk.json?%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.99335+40.73325%2C-73.98745+40.73325%2C-73.98745+40.7384%2C-73.99335+40.7384%2C-73.99335+40.73325%29%29%27%29&%24limit=5000",
+  "samples": 11129,
+  "sampling_offset_uv": [
+    20,
+    -3
+  ],
+  "status": "insufficient",
+  "accepted": false,
+  "before": null,
+  "after": null,
+  "points": [
+    {
+      "location": "Fifth Ave at E 16",
+      "source_id": "12225001833.0",
+      "uv": [
+        109.9787,
+        202.6018
+      ],
+      "observation": null
+    },
+    {
+      "location": "Fifth Ave at E 16",
+      "source_id": "12225003922.0",
+      "uv": [
+        130.6847,
+        237.0094
+      ],
+      "observation": null
+    },
+    {
+      "location": "Park Ave South at E 18",
+      "source_id": "12225004666.0",
+      "uv": [
+        805.1666,
+        229.1994
+      ],
+      "observation": null
+    },
+    {
+      "location": "Park Ave South at E 18",
+      "source_id": "12225002893.0",
+      "uv": [
+        839.0828,
+        266.4541
+      ],
+      "observation": null
+    },
+    {
+      "location": "University Pl at E 13",
+      "source_id": "12225007929.0",
+      "uv": [
+        189.7508,
+        755.4134
+      ],
+      "observation": null
+    },
+    {
+      "location": "University Pl at E 13",
+      "source_id": "12225005173.0",
+      "uv": [
+        200.0336,
+        783.4253
+      ],
+      "observation": null
+    },
+    {
+      "location": "Irving Pl at E 15",
+      "source_id": "12225007817.0",
+      "uv": [
+        869.9685,
+        723.1737
+      ],
+      "observation": null
+    },
+    {
+      "location": "Irving Pl at E 15",
+      "source_id": "12225008620.0",
+      "uv": [
+        884.915,
+        753.2701
+      ],
+      "observation": null
+    }
+  ]
+}

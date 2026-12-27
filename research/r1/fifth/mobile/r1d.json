@@ -1,0 +1,6055 @@
+{
+  "public": false,
+  "historical_approval": false,
+  "baseline": true,
+  "flows": [
+    {
+      "area": "astoria_33_31",
+      "width": 390,
+      "height": 844,
+      "scale": 100,
+      "bin": "4008898",
+      "year": "1924",
+      "checks_failed": [
+        "study record lacks focus",
+        "study first two lines obscured",
+        "choice record lacks focus",
+        "map record lacks focus",
+        "map first two lines obscured"
+      ],
+      "captures": {
+        "entry": {
+          "width": 390,
+          "height": 844,
+          "scroll": 0,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            142.546875,
+            390,
+            547.65625
+          ],
+          "dates": [
+            17,
+            623.25,
+            374,
+            675.25
+          ],
+          "record": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "active": "ChronoNYC 4D\nCharlotte Street\nEas",
+          "focused": [
+            0,
+            0,
+            390,
+            1567.421875
+          ],
+          "focus_visible": false,
+          "bits": "",
+          "crossing": 0,
+          "available": 168.75,
+          "first": null,
+          "last": null,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "14px",
+          "frame": "astoria_33_31-390-844-100-entry.png",
+          "sha256": "25dcf8ef5cc7e8db4d209e3a1e1afe6b4000efe8d956f9efb4f4f3dc17ec2977"
+        },
+        "study": {
+          "width": 390,
+          "height": 844,
+          "scroll": 323,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            457.109375
+          ],
+          "record": [
+            17,
+            862.15625,
+            374,
+            1034.90625
+          ],
+          "active": "33-02 31st Avenue, 1924",
+          "focused": [
+            17,
+            1127.5,
+            192.5,
+            1171.5
+          ],
+          "focus_visible": false,
+          "bits": "00000000",
+          "crossing": 0,
+          "available": 386.890625,
+          "first": 873.15625,
+          "last": 1023.0625,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px",
+          "frame": "astoria_33_31-390-844-100-study.png",
+          "sha256": "79d0769479461a5233695b308029b833db02d8e9c03983e06e016a9db41c8fb1"
+        },
+        "previous": {
+          "width": 390,
+          "height": 844,
+          "scroll": 923,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            457.109375
+          ],
+          "record": [
+            17,
+            262.15625,
+            374,
+            434.90625
+          ],
+          "active": "Study a change",
+          "focused": [
+            17,
+            464.90625,
+            374,
+            485.203125
+          ],
+          "focus_visible": true,
+          "bits": "00000000",
+          "crossing": 0,
+          "available": 386.890625,
+          "first": 273.15625,
+          "last": 423.0625,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px"
+        },
+        "next": {
+          "width": 390,
+          "height": 844,
+          "scroll": 923,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            457.109375
+          ],
+          "record": [
+            17,
+            262.15625,
+            374,
+            434.90625
+          ],
+          "active": "33-02 31st Avenue, 1924",
+          "focused": [
+            17,
+            527.5,
+            192.5,
+            571.5
+          ],
+          "focus_visible": true,
+          "bits": "00000000",
+          "crossing": 0,
+          "available": 386.890625,
+          "first": 273.15625,
+          "last": 423.0625,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px"
+        },
+        "boundary-0": {
+          "width": 390,
+          "height": 844,
+          "scroll": 731,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            457.109375
+          ],
+          "record": [
+            17,
+            454.15625,
+            374,
+            626.90625
+          ],
+          "active": "33-02 31st Avenue, 1924",
+          "focused": [
+            17,
+            719.5,
+            192.5,
+            763.5
+          ],
+          "focus_visible": true,
+          "bits": "11111111",
+          "crossing": 0,
+          "available": 386.890625,
+          "first": 465.15625,
+          "last": 615.0625,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px",
+          "requested_offset": 8.5
+        },
+        "boundary-1": {
+          "width": 390,
+          "height": 844,
+          "scroll": 739,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            457.109375
+          ],
+          "record": [
+            17,
+            446.15625,
+            374,
+            618.90625
+          ],
+          "active": "33-02 31st Avenue, 1924",
+          "focused": [
+            17,
+            711.5,
+            192.5,
+            755.5
+          ],
+          "focus_visible": true,
+          "bits": "11111111",
+          "crossing": 0,
+          "available": 386.890625,
+          "first": 457.15625,
+          "last": 607.0625,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px",
+          "requested_offset": 0.5
+        },
+        "boundary-2": {
+          "width": 390,
+          "height": 844,
+          "scroll": 747,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            457.109375
+          ],
+          "record": [
+            17,
+            438.15625,
+            374,
+            610.90625
+          ],
+          "active": "33-02 31st Avenue, 1924",
+          "focused": [
+            17,
+            703.5,
+            192.5,
+            747.5
+          ],
+          "focus_visible": true,
+          "bits": "01111111",
+          "crossing": 1,
+          "available": 386.890625,
+          "first": 449.15625,
+          "last": 599.0625,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px",
+          "frame": "astoria_33_31-390-844-100-boundary-2.png",
+          "sha256": "7ddc0438bd43471848a9f3e02750e1b91ef273851366f6e7437dd58dbd2a1020",
+          "requested_offset": -7.5
+        },
+        "end": {
+          "width": 390,
+          "height": 844,
+          "scroll": 522,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            457.109375
+          ],
+          "record": [
+            17,
+            663.15625,
+            374,
+            835.90625
+          ],
+          "active": "33-02 31st Avenue, 1924",
+          "focused": [
+            17,
+            928.5,
+            192.5,
+            972.5
+          ],
+          "focus_visible": false,
+          "bits": "11111111",
+          "crossing": 0,
+          "available": 386.890625,
+          "first": 674.15625,
+          "last": 824.0625,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px",
+          "frame": "astoria_33_31-390-844-100-end.png",
+          "sha256": "b3235de55e7e56899dcf1463b64595ef7f6963d752baf11b06c21e9c59109932"
+        },
+        "results": {
+          "width": 390,
+          "height": 844,
+          "scroll": 522,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            457.109375
+          ],
+          "record": [
+            17,
+            653.15625,
+            374,
+            653.15625
+          ],
+          "active": "choices",
+          "focused": [
+            17,
+            607.15625,
+            374,
+            653.15625
+          ],
+          "focus_visible": true,
+          "bits": "",
+          "crossing": 0,
+          "available": 386.890625,
+          "first": null,
+          "last": null,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "14px"
+        },
+        "choice": {
+          "width": 390,
+          "height": 844,
+          "scroll": 522,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            457.109375
+          ],
+          "record": [
+            17,
+            663.15625,
+            374,
+            835.90625
+          ],
+          "active": "choices",
+          "focused": [
+            17,
+            607.15625,
+            374,
+            653.15625
+          ],
+          "focus_visible": true,
+          "bits": "11111111",
+          "crossing": 0,
+          "available": 386.890625,
+          "first": 674.15625,
+          "last": 824.0625,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px",
+          "frame": "astoria_33_31-390-844-100-choice.png",
+          "sha256": "22b77fbcd616d603c2df890fb4a0cb4d8e66e3fb8f6c8526c213f33b291456e6"
+        },
+        "next-choice": {
+          "width": 390,
+          "height": 844,
+          "scroll": 923,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            457.109375
+          ],
+          "record": [
+            17,
+            262.15625,
+            374,
+            434.90625
+          ],
+          "active": "Study a change",
+          "focused": [
+            17,
+            464.90625,
+            374,
+            485.203125
+          ],
+          "focus_visible": true,
+          "bits": "00000000",
+          "crossing": 0,
+          "available": 386.890625,
+          "first": 273.15625,
+          "last": 423.0625,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px"
+        },
+        "map": {
+          "width": 390,
+          "height": 844,
+          "scroll": 915,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            457.109375
+          ],
+          "record": [
+            17,
+            289,
+            374,
+            442.90625
+          ],
+          "active": "Across 31st Avenue, 1947",
+          "focused": [
+            17,
+            667.484375,
+            192.5,
+            711.484375
+          ],
+          "focus_visible": true,
+          "bits": "0000000",
+          "crossing": 0,
+          "available": 386.890625,
+          "first": 300,
+          "last": 431.0625,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px",
+          "frame": "astoria_33_31-390-844-100-map.png",
+          "sha256": "fa901ed9349be00353c2d1e4a50598dfef34ed4a736af2de43e249e12cb32ab0"
+        },
+        "reverse-0": {
+          "width": 390,
+          "height": 844,
+          "scroll": 915,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            457.109375
+          ],
+          "record": [
+            17,
+            289,
+            374,
+            442.90625
+          ],
+          "active": "33-02 31st Avenue, 1951",
+          "focused": [
+            198.5,
+            535.5,
+            374,
+            579.5
+          ],
+          "focus_visible": true,
+          "bits": "0000000",
+          "crossing": 0,
+          "available": 386.890625,
+          "first": 300,
+          "last": 431.0625,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px"
+        },
+        "reverse-1": {
+          "width": 390,
+          "height": 844,
+          "scroll": 915,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            457.109375
+          ],
+          "record": [
+            17,
+            289,
+            374,
+            442.90625
+          ],
+          "active": "33-02 31st Avenue, 1924",
+          "focused": [
+            17,
+            535.5,
+            192.5,
+            579.5
+          ],
+          "focus_visible": true,
+          "bits": "0000000",
+          "crossing": 0,
+          "available": 386.890625,
+          "first": 300,
+          "last": 431.0625,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px"
+        },
+        "reverse-2": {
+          "width": 390,
+          "height": 844,
+          "scroll": 915,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            457.109375
+          ],
+          "record": [
+            17,
+            289,
+            374,
+            442.90625
+          ],
+          "active": "Study a change",
+          "focused": [
+            17,
+            472.90625,
+            374,
+            493.203125
+          ],
+          "focus_visible": true,
+          "bits": "0000000",
+          "crossing": 0,
+          "available": 386.890625,
+          "first": 300,
+          "last": 431.0625,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px"
+        },
+        "reverse-3": {
+          "width": 390,
+          "height": 844,
+          "scroll": 683,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            457.109375
+          ],
+          "record": [
+            17,
+            521,
+            374,
+            674.90625
+          ],
+          "active": "choices",
+          "focused": [
+            17,
+            465,
+            374,
+            511
+          ],
+          "focus_visible": true,
+          "bits": "1111111",
+          "crossing": 0,
+          "available": 386.890625,
+          "first": 532,
+          "last": 663.0625,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px"
+        },
+        "reverse-4": {
+          "width": 390,
+          "height": 844,
+          "scroll": 633,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            457.109375
+          ],
+          "record": [
+            17,
+            571,
+            374,
+            724.90625
+          ],
+          "active": "find",
+          "focused": [
+            17,
+            465,
+            374,
+            509
+          ],
+          "focus_visible": true,
+          "bits": "1111111",
+          "crossing": 0,
+          "available": 386.890625,
+          "first": 582,
+          "last": 713.0625,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px"
+        },
+        "reverse-5": {
+          "width": 390,
+          "height": 844,
+          "scroll": 458,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            457.109375
+          ],
+          "record": [
+            17,
+            746,
+            374,
+            899.90625
+          ],
+          "active": "latest",
+          "focused": [
+            198.5,
+            465.171875,
+            374,
+            509.171875
+          ],
+          "focus_visible": true,
+          "bits": "1111000",
+          "crossing": 0,
+          "available": 386.890625,
+          "first": 757,
+          "last": 888.0625,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px"
+        },
+        "reverse-6": {
+          "width": 390,
+          "height": 844,
+          "scroll": 458,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            457.109375
+          ],
+          "record": [
+            17,
+            746,
+            374,
+            899.90625
+          ],
+          "active": "match-year",
+          "focused": [
+            17,
+            465.171875,
+            192.5,
+            509.171875
+          ],
+          "focus_visible": true,
+          "bits": "1111000",
+          "crossing": 0,
+          "available": 386.890625,
+          "first": 757,
+          "last": 888.0625,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px"
+        },
+        "reverse-7": {
+          "width": 390,
+          "height": 844,
+          "scroll": 407,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            457.109375
+          ],
+          "record": [
+            17,
+            797,
+            374,
+            950.90625
+          ],
+          "active": "study-date",
+          "focused": [
+            17,
+            465.375,
+            374,
+            510.171875
+          ],
+          "focus_visible": true,
+          "bits": "1000000",
+          "crossing": 0,
+          "available": 386.890625,
+          "first": 808,
+          "last": 939.0625,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px"
+        },
+        "reverse-8": {
+          "width": 390,
+          "height": 844,
+          "scroll": 407,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            457.109375
+          ],
+          "record": [
+            17,
+            797,
+            374,
+            950.90625
+          ],
+          "active": "study-date",
+          "focused": [
+            17,
+            465.375,
+            374,
+            510.171875
+          ],
+          "focus_visible": true,
+          "bits": "1000000",
+          "crossing": 0,
+          "available": 386.890625,
+          "first": 808,
+          "last": 939.0625,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px"
+        },
+        "reverse-9": {
+          "width": 390,
+          "height": 844,
+          "scroll": 407,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            457.109375
+          ],
+          "record": [
+            17,
+            797,
+            374,
+            950.90625
+          ],
+          "active": "study-date",
+          "focused": [
+            17,
+            465.375,
+            374,
+            510.171875
+          ],
+          "focus_visible": true,
+          "bits": "1000000",
+          "crossing": 0,
+          "available": 386.890625,
+          "first": 808,
+          "last": 939.0625,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px"
+        },
+        "reverse-10": {
+          "width": 390,
+          "height": 844,
+          "scroll": 407,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            457.109375
+          ],
+          "record": [
+            17,
+            797,
+            374,
+            950.90625
+          ],
+          "active": "study-date",
+          "focused": [
+            17,
+            465.375,
+            374,
+            510.171875
+          ],
+          "focus_visible": true,
+          "bits": "1000000",
+          "crossing": 0,
+          "available": 386.890625,
+          "first": 808,
+          "last": 939.0625,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px"
+        },
+        "reverse-11": {
+          "width": 390,
+          "height": 844,
+          "scroll": 319,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            457.109375
+          ],
+          "record": [
+            17,
+            885,
+            374,
+            1038.90625
+          ],
+          "active": "layer",
+          "focused": [
+            17,
+            465.078125,
+            374,
+            511.078125
+          ],
+          "focus_visible": true,
+          "bits": "0000000",
+          "crossing": 0,
+          "available": 386.890625,
+          "first": 896,
+          "last": 1027.0625,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px"
+        }
+      },
+      "console": [],
+      "page_errors": []
+    },
+    {
+      "area": "astoria_33_31",
+      "width": 320,
+      "height": 568,
+      "scale": 100,
+      "bin": "4008898",
+      "year": "1924",
+      "checks_failed": [
+        "study record lacks focus",
+        "study first two lines obscured",
+        "choice record lacks focus",
+        "map record lacks focus",
+        "map first two lines obscured"
+      ],
+      "captures": {
+        "entry": {
+          "width": 320,
+          "height": 568,
+          "scroll": 0,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            142.546875,
+            320,
+            415.171875
+          ],
+          "dates": [
+            17,
+            490.765625,
+            304,
+            542.765625
+          ],
+          "record": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "active": "ChronoNYC 4D\nCharlotte Street\nEas",
+          "focused": [
+            0,
+            0,
+            320,
+            1514.671875
+          ],
+          "focus_visible": false,
+          "bits": "",
+          "crossing": 0,
+          "available": 25.234375,
+          "first": null,
+          "last": null,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "14px",
+          "frame": "astoria_33_31-320-568-100-entry.png",
+          "sha256": "f08afcdca4b9e7416c4ebfd8465aa143b20f4be366ba6725001647f3aa82308a"
+        },
+        "study": {
+          "width": 320,
+          "height": 568,
+          "scroll": 395,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            324.625
+          ],
+          "record": [
+            17,
+            676.515625,
+            304,
+            849.265625
+          ],
+          "active": "33-02 31st Avenue, 1924",
+          "focused": [
+            17,
+            941.859375,
+            157.5,
+            985.859375
+          ],
+          "focus_visible": false,
+          "bits": "00000000",
+          "crossing": 0,
+          "available": 243.375,
+          "first": 687.515625,
+          "last": 837.421875,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px",
+          "frame": "astoria_33_31-320-568-100-study.png",
+          "sha256": "65394f6a7bc1916c29708bb0584d288c85c67b1c9f11d0e1db018deb741f3433"
+        },
+        "previous": {
+          "width": 320,
+          "height": 568,
+          "scroll": 942,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            324.625
+          ],
+          "record": [
+            17,
+            129.515625,
+            304,
+            302.265625
+          ],
+          "active": "Study a change",
+          "focused": [
+            17,
+            332.265625,
+            304,
+            352.5625
+          ],
+          "focus_visible": true,
+          "bits": "00000000",
+          "crossing": 0,
+          "available": 243.375,
+          "first": 140.515625,
+          "last": 290.421875,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px"
+        },
+        "next": {
+          "width": 320,
+          "height": 568,
+          "scroll": 942,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            324.625
+          ],
+          "record": [
+            17,
+            129.515625,
+            304,
+            302.265625
+          ],
+          "active": "33-02 31st Avenue, 1924",
+          "focused": [
+            17,
+            394.859375,
+            157.5,
+            438.859375
+          ],
+          "focus_visible": true,
+          "bits": "00000000",
+          "crossing": 0,
+          "available": 243.375,
+          "first": 140.515625,
+          "last": 290.421875,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px"
+        },
+        "boundary-0": {
+          "width": 320,
+          "height": 568,
+          "scroll": 749,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            324.625
+          ],
+          "record": [
+            17,
+            322.515625,
+            304,
+            495.265625
+          ],
+          "active": "33-02 31st Avenue, 1924",
+          "focused": [
+            17,
+            587.859375,
+            157.5,
+            631.859375
+          ],
+          "focus_visible": false,
+          "bits": "11111111",
+          "crossing": 0,
+          "available": 243.375,
+          "first": 333.515625,
+          "last": 483.421875,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px",
+          "requested_offset": 8.5
+        },
+        "boundary-1": {
+          "width": 320,
+          "height": 568,
+          "scroll": 757,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            324.625
+          ],
+          "record": [
+            17,
+            314.515625,
+            304,
+            487.265625
+          ],
+          "active": "33-02 31st Avenue, 1924",
+          "focused": [
+            17,
+            579.859375,
+            157.5,
+            623.859375
+          ],
+          "focus_visible": false,
+          "bits": "11111111",
+          "crossing": 0,
+          "available": 243.375,
+          "first": 325.515625,
+          "last": 475.421875,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px",
+          "requested_offset": 0.5
+        },
+        "boundary-2": {
+          "width": 320,
+          "height": 568,
+          "scroll": 765,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            324.625
+          ],
+          "record": [
+            17,
+            306.515625,
+            304,
+            479.265625
+          ],
+          "active": "33-02 31st Avenue, 1924",
+          "focused": [
+            17,
+            571.859375,
+            157.5,
+            615.859375
+          ],
+          "focus_visible": false,
+          "bits": "01111111",
+          "crossing": 1,
+          "available": 243.375,
+          "first": 317.515625,
+          "last": 467.421875,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px",
+          "frame": "astoria_33_31-320-568-100-boundary-2.png",
+          "sha256": "0c2711a9823c9535dda67f05311c89f590c36e114067c32354e0acb9c9cae476",
+          "requested_offset": -7.5
+        },
+        "end": {
+          "width": 320,
+          "height": 568,
+          "scroll": 684,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            324.625
+          ],
+          "record": [
+            17,
+            387.515625,
+            304,
+            560.265625
+          ],
+          "active": "33-02 31st Avenue, 1924",
+          "focused": [
+            17,
+            652.859375,
+            157.5,
+            696.859375
+          ],
+          "focus_visible": false,
+          "bits": "11111111",
+          "crossing": 0,
+          "available": 243.375,
+          "first": 398.515625,
+          "last": 548.421875,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px",
+          "frame": "astoria_33_31-320-568-100-end.png",
+          "sha256": "17d31e3cb592eed9d03d3356a87cb95e1a195c0faf62baa8f7f5fa1c2c448709"
+        },
+        "results": {
+          "width": 320,
+          "height": 568,
+          "scroll": 633,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            324.625
+          ],
+          "record": [
+            17,
+            428.515625,
+            304,
+            428.515625
+          ],
+          "active": "choices",
+          "focused": [
+            17,
+            382.515625,
+            304,
+            428.515625
+          ],
+          "focus_visible": true,
+          "bits": "",
+          "crossing": 0,
+          "available": 243.375,
+          "first": null,
+          "last": null,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "14px"
+        },
+        "choice": {
+          "width": 320,
+          "height": 568,
+          "scroll": 633,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            324.625
+          ],
+          "record": [
+            17,
+            438.515625,
+            304,
+            611.265625
+          ],
+          "active": "choices",
+          "focused": [
+            17,
+            382.515625,
+            304,
+            428.515625
+          ],
+          "focus_visible": true,
+          "bits": "11111100",
+          "crossing": 0,
+          "available": 243.375,
+          "first": 449.515625,
+          "last": 599.421875,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px",
+          "frame": "astoria_33_31-320-568-100-choice.png",
+          "sha256": "23b25f760ed4973bffcf60a90539629c648784214f9894fb6b079c252aa89388"
+        },
+        "next-choice": {
+          "width": 320,
+          "height": 568,
+          "scroll": 942,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            324.625
+          ],
+          "record": [
+            17,
+            129.515625,
+            304,
+            302.265625
+          ],
+          "active": "Study a change",
+          "focused": [
+            17,
+            332.265625,
+            304,
+            352.5625
+          ],
+          "focus_visible": true,
+          "bits": "00000000",
+          "crossing": 0,
+          "available": 243.375,
+          "first": 140.515625,
+          "last": 290.421875,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px"
+        },
+        "map": {
+          "width": 320,
+          "height": 568,
+          "scroll": 982,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            324.625
+          ],
+          "record": [
+            17,
+            108.359375,
+            304,
+            262.265625
+          ],
+          "active": "Across 31st Avenue, 1947",
+          "focused": [
+            17,
+            505.6875,
+            157.5,
+            549.6875
+          ],
+          "focus_visible": true,
+          "bits": "0000000",
+          "crossing": 0,
+          "available": 243.375,
+          "first": 119.359375,
+          "last": 250.421875,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px",
+          "frame": "astoria_33_31-320-568-100-map.png",
+          "sha256": "700c273554b854b9b0eef80dc6a9285c5955b41376a5c5734cb935d8ba0f21f3"
+        },
+        "reverse-0": {
+          "width": 320,
+          "height": 568,
+          "scroll": 982,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            324.625
+          ],
+          "record": [
+            17,
+            108.359375,
+            304,
+            262.265625
+          ],
+          "active": "33-02 31st Avenue, 1951",
+          "focused": [
+            163.5,
+            354.859375,
+            304,
+            398.859375
+          ],
+          "focus_visible": true,
+          "bits": "0000000",
+          "crossing": 0,
+          "available": 243.375,
+          "first": 119.359375,
+          "last": 250.421875,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px"
+        },
+        "reverse-1": {
+          "width": 320,
+          "height": 568,
+          "scroll": 982,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            324.625
+          ],
+          "record": [
+            17,
+            108.359375,
+            304,
+            262.265625
+          ],
+          "active": "33-02 31st Avenue, 1924",
+          "focused": [
+            17,
+            354.859375,
+            157.5,
+            398.859375
+          ],
+          "focus_visible": true,
+          "bits": "0000000",
+          "crossing": 0,
+          "available": 243.375,
+          "first": 119.359375,
+          "last": 250.421875,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px"
+        },
+        "reverse-2": {
+          "width": 320,
+          "height": 568,
+          "scroll": 942,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            324.625
+          ],
+          "record": [
+            17,
+            148.359375,
+            304,
+            302.265625
+          ],
+          "active": "Study a change",
+          "focused": [
+            17,
+            332.265625,
+            304,
+            352.5625
+          ],
+          "focus_visible": true,
+          "bits": "0000000",
+          "crossing": 0,
+          "available": 243.375,
+          "first": 159.359375,
+          "last": 290.421875,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px"
+        },
+        "reverse-3": {
+          "width": 320,
+          "height": 568,
+          "scroll": 702,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            324.625
+          ],
+          "record": [
+            17,
+            388.359375,
+            304,
+            542.265625
+          ],
+          "active": "choices",
+          "focused": [
+            17,
+            332.359375,
+            304,
+            378.359375
+          ],
+          "focus_visible": true,
+          "bits": "1111111",
+          "crossing": 0,
+          "available": 243.375,
+          "first": 399.359375,
+          "last": 530.421875,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px"
+        },
+        "reverse-4": {
+          "width": 320,
+          "height": 568,
+          "scroll": 652,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            324.625
+          ],
+          "record": [
+            17,
+            438.359375,
+            304,
+            592.265625
+          ],
+          "active": "find",
+          "focused": [
+            17,
+            332.359375,
+            304,
+            376.359375
+          ],
+          "focus_visible": true,
+          "bits": "1111110",
+          "crossing": 0,
+          "available": 243.375,
+          "first": 449.359375,
+          "last": 580.421875,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px"
+        },
+        "reverse-5": {
+          "width": 320,
+          "height": 568,
+          "scroll": 458,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            324.625
+          ],
+          "record": [
+            17,
+            632.359375,
+            304,
+            786.265625
+          ],
+          "active": "latest",
+          "focused": [
+            163.5,
+            332.6875,
+            304,
+            376.6875
+          ],
+          "focus_visible": true,
+          "bits": "0000000",
+          "crossing": 0,
+          "available": 243.375,
+          "first": 643.359375,
+          "last": 774.421875,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px"
+        },
+        "reverse-6": {
+          "width": 320,
+          "height": 568,
+          "scroll": 458,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            324.625
+          ],
+          "record": [
+            17,
+            632.359375,
+            304,
+            786.265625
+          ],
+          "active": "match-year",
+          "focused": [
+            17,
+            332.6875,
+            157.5,
+            376.6875
+          ],
+          "focus_visible": true,
+          "bits": "0000000",
+          "crossing": 0,
+          "available": 243.375,
+          "first": 643.359375,
+          "last": 774.421875,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px"
+        },
+        "reverse-7": {
+          "width": 320,
+          "height": 568,
+          "scroll": 407,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            324.625
+          ],
+          "record": [
+            17,
+            683.359375,
+            304,
+            837.265625
+          ],
+          "active": "study-date",
+          "focused": [
+            17,
+            332.890625,
+            304,
+            377.6875
+          ],
+          "focus_visible": true,
+          "bits": "0000000",
+          "crossing": 0,
+          "available": 243.375,
+          "first": 694.359375,
+          "last": 825.421875,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px"
+        },
+        "reverse-8": {
+          "width": 320,
+          "height": 568,
+          "scroll": 407,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            324.625
+          ],
+          "record": [
+            17,
+            683.359375,
+            304,
+            837.265625
+          ],
+          "active": "study-date",
+          "focused": [
+            17,
+            332.890625,
+            304,
+            377.6875
+          ],
+          "focus_visible": true,
+          "bits": "0000000",
+          "crossing": 0,
+          "available": 243.375,
+          "first": 694.359375,
+          "last": 825.421875,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px"
+        },
+        "reverse-9": {
+          "width": 320,
+          "height": 568,
+          "scroll": 407,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            324.625
+          ],
+          "record": [
+            17,
+            683.359375,
+            304,
+            837.265625
+          ],
+          "active": "study-date",
+          "focused": [
+            17,
+            332.890625,
+            304,
+            377.6875
+          ],
+          "focus_visible": true,
+          "bits": "0000000",
+          "crossing": 0,
+          "available": 243.375,
+          "first": 694.359375,
+          "last": 825.421875,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px"
+        },
+        "reverse-10": {
+          "width": 320,
+          "height": 568,
+          "scroll": 407,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            324.625
+          ],
+          "record": [
+            17,
+            683.359375,
+            304,
+            837.265625
+          ],
+          "active": "study-date",
+          "focused": [
+            17,
+            332.890625,
+            304,
+            377.6875
+          ],
+          "focus_visible": true,
+          "bits": "0000000",
+          "crossing": 0,
+          "available": 243.375,
+          "first": 694.359375,
+          "last": 825.421875,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px"
+        },
+        "reverse-11": {
+          "width": 320,
+          "height": 568,
+          "scroll": 319,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            324.625
+          ],
+          "record": [
+            17,
+            771.359375,
+            304,
+            925.265625
+          ],
+          "active": "layer",
+          "focused": [
+            17,
+            332.59375,
+            304,
+            378.59375
+          ],
+          "focus_visible": true,
+          "bits": "0000000",
+          "crossing": 0,
+          "available": 243.375,
+          "first": 782.359375,
+          "last": 913.421875,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "13px"
+        }
+      },
+      "console": [],
+      "page_errors": []
+    },
+    {
+      "area": "astoria_33_31",
+      "width": 390,
+      "height": 844,
+      "scale": 150,
+      "bin": "4008898",
+      "year": "1924",
+      "checks_failed": [
+        "study record lacks focus",
+        "study first two lines obscured",
+        "choice record lacks focus",
+        "map record lacks focus",
+        "map first two lines obscured"
+      ],
+      "captures": {
+        "entry": {
+          "width": 390,
+          "height": 844,
+          "scroll": 0,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            163,
+            390,
+            568.109375
+          ],
+          "dates": [
+            17,
+            666.484375,
+            374,
+            721.828125
+          ],
+          "record": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "active": "ChronoNYC 4D\nCharlotte Street\nEas",
+          "focused": [
+            0,
+            0,
+            390,
+            2110.25
+          ],
+          "focus_visible": false,
+          "bits": "",
+          "crossing": 0,
+          "available": 122.171875,
+          "first": null,
+          "last": null,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "21px",
+          "frame": "astoria_33_31-390-844-150-entry.png",
+          "sha256": "979cf26d1c18c1419e9d8207fed178b37cc33dfb56e5539a4f25126c1f417579"
+        },
+        "study": {
+          "width": 390,
+          "height": 844,
+          "scroll": 470,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            460.453125
+          ],
+          "record": [
+            17,
+            970.9375,
+            374,
+            1247.328125
+          ],
+          "active": "33-02 31st Avenue, 1924",
+          "focused": [
+            17,
+            1360.203125,
+            192.5,
+            1409.5
+          ],
+          "focus_visible": false,
+          "bits": "000000000",
+          "crossing": 0,
+          "available": 383.546875,
+          "first": 981.9375,
+          "last": 1235.0625,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "19.5px",
+          "frame": "astoria_33_31-390-844-150-study.png",
+          "sha256": "c91d8187d135b7bea1ad78ca1d73f9a754234397f96ad071a767e245f3312b31"
+        },
+        "previous": {
+          "width": 390,
+          "height": 844,
+          "scroll": 1279,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            460.453125
+          ],
+          "record": [
+            17,
+            161.9375,
+            374,
+            438.328125
+          ],
+          "active": "Study a change",
+          "focused": [
+            17,
+            468.328125,
+            374,
+            498.765625
+          ],
+          "focus_visible": true,
+          "bits": "000000000",
+          "crossing": 0,
+          "available": 383.546875,
+          "first": 172.9375,
+          "last": 426.0625,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "19.5px"
+        },
+        "next": {
+          "width": 390,
+          "height": 844,
+          "scroll": 1279,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            460.453125
+          ],
+          "record": [
+            17,
+            161.9375,
+            374,
+            438.328125
+          ],
+          "active": "33-02 31st Avenue, 1924",
+          "focused": [
+            17,
+            551.203125,
+            192.5,
+            600.5
+          ],
+          "focus_visible": true,
+          "bits": "000000000",
+          "crossing": 0,
+          "available": 383.546875,
+          "first": 172.9375,
+          "last": 426.0625,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "19.5px"
+        },
+        "boundary-0": {
+          "width": 390,
+          "height": 844,
+          "scroll": 983,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            460.453125
+          ],
+          "record": [
+            17,
+            457.9375,
+            374,
+            734.328125
+          ],
+          "active": "33-02 31st Avenue, 1924",
+          "focused": [
+            17,
+            847.203125,
+            192.5,
+            896.5
+          ],
+          "focus_visible": false,
+          "bits": "111111111",
+          "crossing": 0,
+          "available": 383.546875,
+          "first": 468.9375,
+          "last": 722.0625,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "19.5px",
+          "requested_offset": 8.5
+        },
+        "boundary-1": {
+          "width": 390,
+          "height": 844,
+          "scroll": 991,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            460.453125
+          ],
+          "record": [
+            17,
+            449.9375,
+            374,
+            726.328125
+          ],
+          "active": "33-02 31st Avenue, 1924",
+          "focused": [
+            17,
+            839.203125,
+            192.5,
+            888.5
+          ],
+          "focus_visible": false,
+          "bits": "111111111",
+          "crossing": 0,
+          "available": 383.546875,
+          "first": 460.9375,
+          "last": 714.0625,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "19.5px",
+          "requested_offset": 0.5
+        },
+        "boundary-2": {
+          "width": 390,
+          "height": 844,
+          "scroll": 999,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            460.453125
+          ],
+          "record": [
+            17,
+            441.9375,
+            374,
+            718.328125
+          ],
+          "active": "33-02 31st Avenue, 1924",
+          "focused": [
+            17,
+            831.203125,
+            192.5,
+            880.5
+          ],
+          "focus_visible": false,
+          "bits": "011111111",
+          "crossing": 1,
+          "available": 383.546875,
+          "first": 452.9375,
+          "last": 706.0625,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "19.5px",
+          "frame": "astoria_33_31-390-844-150-boundary-2.png",
+          "sha256": "512a54d341b5cbc4251601c06e85a640091d679394a57c4deff5b613d54e601c",
+          "requested_offset": -7.5
+        },
+        "end": {
+          "width": 390,
+          "height": 844,
+          "scroll": 881,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            460.453125
+          ],
+          "record": [
+            17,
+            559.9375,
+            374,
+            836.328125
+          ],
+          "active": "33-02 31st Avenue, 1924",
+          "focused": [
+            17,
+            949.203125,
+            192.5,
+            998.5
+          ],
+          "focus_visible": false,
+          "bits": "111111111",
+          "crossing": 0,
+          "available": 383.546875,
+          "first": 570.9375,
+          "last": 824.0625,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "19.5px",
+          "frame": "astoria_33_31-390-844-150-end.png",
+          "sha256": "61403c17ff85228ed84267fa422bdc57e0f9c19726d4fa05a967986877a8a84b"
+        },
+        "results": {
+          "width": 390,
+          "height": 844,
+          "scroll": 846,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            460.453125
+          ],
+          "record": [
+            17,
+            584.9375,
+            374,
+            584.9375
+          ],
+          "active": "choices",
+          "focused": [
+            17,
+            527.9375,
+            374,
+            584.9375
+          ],
+          "focus_visible": true,
+          "bits": "",
+          "crossing": 0,
+          "available": 383.546875,
+          "first": null,
+          "last": null,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "21px"
+        },
+        "choice": {
+          "width": 390,
+          "height": 844,
+          "scroll": 846,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            460.453125
+          ],
+          "record": [
+            17,
+            594.9375,
+            374,
+            871.328125
+          ],
+          "active": "choices",
+          "focused": [
+            17,
+            527.9375,
+            374,
+            584.9375
+          ],
+          "focus_visible": true,
+          "bits": "111111110",
+          "crossing": 0,
+          "available": 383.546875,
+          "first": 605.9375,
+          "last": 859.0625,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "19.5px",
+          "frame": "astoria_33_31-390-844-150-choice.png",
+          "sha256": "52238ea2754f0ed27e0304914eebb7533c506858bbc10a89b2c7d670234c8858"
+        },
+        "next-choice": {
+          "width": 390,
+          "height": 844,
+          "scroll": 1279,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            460.453125
+          ],
+          "record": [
+            17,
+            161.9375,
+            374,
+            438.328125
+          ],
+          "active": "Study a change",
+          "focused": [
+            17,
+            468.328125,
+            374,
+            498.765625
+          ],
+          "focus_visible": true,
+          "bits": "000000000",
+          "crossing": 0,
+          "available": 383.546875,
+          "first": 172.9375,
+          "last": 426.0625,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "19.5px"
+        },
+        "map": {
+          "width": 390,
+          "height": 844,
+          "scroll": 1299,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            460.453125
+          ],
+          "record": [
+            17,
+            170.203125,
+            374,
+            390.0625
+          ],
+          "active": "Across 31st Avenue, 1947",
+          "focused": [
+            17,
+            697.46875,
+            192.5,
+            746.765625
+          ],
+          "focus_visible": true,
+          "bits": "0000000",
+          "crossing": 0,
+          "available": 383.546875,
+          "first": 181.203125,
+          "last": 377.796875,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "19.5px",
+          "frame": "astoria_33_31-390-844-150-map.png",
+          "sha256": "af485882a07126af6fe76a6cf19b49342ce386f2751892e23b334eff69366b66"
+        },
+        "reverse-0": {
+          "width": 390,
+          "height": 844,
+          "scroll": 1299,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            460.453125
+          ],
+          "record": [
+            17,
+            170.203125,
+            374,
+            390.0625
+          ],
+          "active": "33-02 31st Avenue, 1951",
+          "focused": [
+            198.5,
+            502.9375,
+            374,
+            552.234375
+          ],
+          "focus_visible": true,
+          "bits": "0000000",
+          "crossing": 0,
+          "available": 383.546875,
+          "first": 181.203125,
+          "last": 377.796875,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "19.5px"
+        },
+        "reverse-1": {
+          "width": 390,
+          "height": 844,
+          "scroll": 1299,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            460.453125
+          ],
+          "record": [
+            17,
+            170.203125,
+            374,
+            390.0625
+          ],
+          "active": "33-02 31st Avenue, 1924",
+          "focused": [
+            17,
+            502.9375,
+            192.5,
+            552.234375
+          ],
+          "focus_visible": true,
+          "bits": "0000000",
+          "crossing": 0,
+          "available": 383.546875,
+          "first": 181.203125,
+          "last": 377.796875,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "19.5px"
+        },
+        "reverse-2": {
+          "width": 390,
+          "height": 844,
+          "scroll": 1251,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            460.453125
+          ],
+          "record": [
+            17,
+            218.203125,
+            374,
+            438.0625
+          ],
+          "active": "Study a change",
+          "focused": [
+            17,
+            468.0625,
+            374,
+            498.5
+          ],
+          "focus_visible": true,
+          "bits": "0000000",
+          "crossing": 0,
+          "available": 383.546875,
+          "first": 229.203125,
+          "last": 425.796875,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "19.5px"
+        },
+        "reverse-3": {
+          "width": 390,
+          "height": 844,
+          "scroll": 934,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            460.453125
+          ],
+          "record": [
+            17,
+            535.203125,
+            374,
+            755.0625
+          ],
+          "active": "choices",
+          "focused": [
+            17,
+            468.203125,
+            374,
+            525.203125
+          ],
+          "focus_visible": true,
+          "bits": "1111111",
+          "crossing": 0,
+          "available": 383.546875,
+          "first": 546.203125,
+          "last": 742.796875,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "19.5px"
+        },
+        "reverse-4": {
+          "width": 390,
+          "height": 844,
+          "scroll": 875,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            460.453125
+          ],
+          "record": [
+            17,
+            594.203125,
+            374,
+            814.0625
+          ],
+          "active": "find",
+          "focused": [
+            17,
+            468.015625,
+            374,
+            521.203125
+          ],
+          "focus_visible": true,
+          "bits": "1111111",
+          "crossing": 0,
+          "available": 383.546875,
+          "first": 605.203125,
+          "last": 801.796875,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "19.5px"
+        },
+        "reverse-5": {
+          "width": 390,
+          "height": 844,
+          "scroll": 600,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            460.453125
+          ],
+          "record": [
+            17,
+            869.203125,
+            374,
+            1089.0625
+          ],
+          "active": "latest",
+          "focused": [
+            198.5,
+            467.953125,
+            374,
+            517.25
+          ],
+          "focus_visible": true,
+          "bits": "0000000",
+          "crossing": 0,
+          "available": 383.546875,
+          "first": 880.203125,
+          "last": 1076.796875,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "19.5px"
+        },
+        "reverse-6": {
+          "width": 390,
+          "height": 844,
+          "scroll": 600,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            460.453125
+          ],
+          "record": [
+            17,
+            869.203125,
+            374,
+            1089.0625
+          ],
+          "active": "match-year",
+          "focused": [
+            17,
+            467.953125,
+            192.5,
+            517.25
+          ],
+          "focus_visible": true,
+          "bits": "0000000",
+          "crossing": 0,
+          "available": 383.546875,
+          "first": 880.203125,
+          "last": 1076.796875,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "19.5px"
+        },
+        "reverse-7": {
+          "width": 390,
+          "height": 844,
+          "scroll": 538,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            460.453125
+          ],
+          "record": [
+            17,
+            931.203125,
+            374,
+            1151.0625
+          ],
+          "active": "study-date",
+          "focused": [
+            17,
+            468.765625,
+            374,
+            523.953125
+          ],
+          "focus_visible": true,
+          "bits": "0000000",
+          "crossing": 0,
+          "available": 383.546875,
+          "first": 942.203125,
+          "last": 1138.796875,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "19.5px"
+        },
+        "reverse-8": {
+          "width": 390,
+          "height": 844,
+          "scroll": 538,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            460.453125
+          ],
+          "record": [
+            17,
+            931.203125,
+            374,
+            1151.0625
+          ],
+          "active": "study-date",
+          "focused": [
+            17,
+            468.765625,
+            374,
+            523.953125
+          ],
+          "focus_visible": true,
+          "bits": "0000000",
+          "crossing": 0,
+          "available": 383.546875,
+          "first": 942.203125,
+          "last": 1138.796875,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "19.5px"
+        },
+        "reverse-9": {
+          "width": 390,
+          "height": 844,
+          "scroll": 538,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            460.453125
+          ],
+          "record": [
+            17,
+            931.203125,
+            374,
+            1151.0625
+          ],
+          "active": "study-date",
+          "focused": [
+            17,
+            468.765625,
+            374,
+            523.953125
+          ],
+          "focus_visible": true,
+          "bits": "0000000",
+          "crossing": 0,
+          "available": 383.546875,
+          "first": 942.203125,
+          "last": 1138.796875,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "19.5px"
+        },
+        "reverse-10": {
+          "width": 390,
+          "height": 844,
+          "scroll": 538,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            460.453125
+          ],
+          "record": [
+            17,
+            931.203125,
+            374,
+            1151.0625
+          ],
+          "active": "study-date",
+          "focused": [
+            17,
+            468.765625,
+            374,
+            523.953125
+          ],
+          "focus_visible": true,
+          "bits": "0000000",
+          "crossing": 0,
+          "available": 383.546875,
+          "first": 942.203125,
+          "last": 1138.796875,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "19.5px"
+        },
+        "reverse-11": {
+          "width": 390,
+          "height": 844,
+          "scroll": 429,
+          "sticky": true,
+          "extent": 390,
+          "overlay": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "dates": [
+            17,
+            405.109375,
+            374,
+            460.453125
+          ],
+          "record": [
+            17,
+            1040.203125,
+            374,
+            1260.0625
+          ],
+          "active": "layer",
+          "focused": [
+            17,
+            468.328125,
+            374,
+            525.328125
+          ],
+          "focus_visible": true,
+          "bits": "0000000",
+          "crossing": 0,
+          "available": 383.546875,
+          "first": 1051.203125,
+          "last": 1247.796875,
+          "caption_clear": true,
+          "overflow": [],
+          "split": [],
+          "record_font": "19.5px"
+        }
+      },
+      "console": [],
+      "page_errors": []
+    },
+    {
+      "area": "astoria_33_31",
+      "width": 320,
+      "height": 568,
+      "scale": 150,
+      "bin": "4008898",
+      "year": "1924",
+      "checks_failed": [
+        "internal text overflow [['NAV', 341, 296]]",
+        "study record lacks focus",
+        "study first two lines obscured",
+        "choice record lacks focus",
+        "map record lacks focus",
+        "map first two lines obscured"
+      ],
+      "captures": {
+        "entry": {
+          "width": 320,
+          "height": 568,
+          "scroll": 0,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            163,
+            320,
+            435.625
+          ],
+          "dates": [
+            17,
+            534,
+            304,
+            589.34375
+          ],
+          "record": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "active": "ChronoNYC 4D\nCharlotte Street\nEas",
+          "focused": [
+            0,
+            0,
+            320,
+            2206.0625
+          ],
+          "focus_visible": false,
+          "bits": "",
+          "crossing": 0,
+          "available": -21.34375,
+          "first": null,
+          "last": null,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              341,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "21px",
+          "frame": "astoria_33_31-320-568-150-entry.png",
+          "sha256": "5c618afdca90f7954b109dda618d09b64fd06db3661a92e09e741f5cd023694c"
+        },
+        "study": {
+          "width": 320,
+          "height": 568,
+          "scroll": 570,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            854.890625,
+            304,
+            1244.34375
+          ],
+          "active": "33-02 31st Avenue, 1924",
+          "focused": [
+            17,
+            1357.21875,
+            157.5,
+            1406.515625
+          ],
+          "focus_visible": false,
+          "bits": "0000000000000",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": 865.890625,
+          "last": 1232.078125,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              341,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px",
+          "frame": "astoria_33_31-320-568-150-study.png",
+          "sha256": "787a53f2f76bd5ed0d62935186d98770a926ea2ad63081417f4867d8be6f20f0"
+        },
+        "previous": {
+          "width": 320,
+          "height": 568,
+          "scroll": 1508,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            -83.109375,
+            304,
+            306.34375
+          ],
+          "active": "Study a change",
+          "focused": [
+            17,
+            336.34375,
+            304,
+            366.78125
+          ],
+          "focus_visible": true,
+          "bits": "0000000000000",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": -72.109375,
+          "last": 294.078125,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              341,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px"
+        },
+        "next": {
+          "width": 320,
+          "height": 568,
+          "scroll": 1508,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            -83.109375,
+            304,
+            306.34375
+          ],
+          "active": "33-02 31st Avenue, 1924",
+          "focused": [
+            17,
+            419.21875,
+            157.5,
+            468.515625
+          ],
+          "focus_visible": true,
+          "bits": "0000000000000",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": -72.109375,
+          "last": 294.078125,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              341,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px"
+        },
+        "boundary-0": {
+          "width": 320,
+          "height": 568,
+          "scroll": 1099,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            325.890625,
+            304,
+            715.34375
+          ],
+          "active": "33-02 31st Avenue, 1924",
+          "focused": [
+            17,
+            828.21875,
+            157.5,
+            877.515625
+          ],
+          "focus_visible": false,
+          "bits": "1111111100000",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": 336.890625,
+          "last": 703.078125,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              341,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px",
+          "requested_offset": 8.5
+        },
+        "boundary-1": {
+          "width": 320,
+          "height": 568,
+          "scroll": 1107,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            317.890625,
+            304,
+            707.34375
+          ],
+          "active": "33-02 31st Avenue, 1924",
+          "focused": [
+            17,
+            820.21875,
+            157.5,
+            869.515625
+          ],
+          "focus_visible": false,
+          "bits": "1111111100000",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": 328.890625,
+          "last": 695.078125,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              341,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px",
+          "requested_offset": 0.5
+        },
+        "boundary-2": {
+          "width": 320,
+          "height": 568,
+          "scroll": 1115,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            309.890625,
+            304,
+            699.34375
+          ],
+          "active": "33-02 31st Avenue, 1924",
+          "focused": [
+            17,
+            812.21875,
+            157.5,
+            861.515625
+          ],
+          "focus_visible": false,
+          "bits": "0111111100000",
+          "crossing": 1,
+          "available": 240.03125,
+          "first": 320.890625,
+          "last": 687.078125,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              341,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px",
+          "frame": "astoria_33_31-320-568-150-boundary-2.png",
+          "sha256": "0e20756169e374bee1fb4937eb2096dcf9b33a00c8c6cfb791f0045acf9a16ab",
+          "requested_offset": -7.5
+        },
+        "end": {
+          "width": 320,
+          "height": 568,
+          "scroll": 1254,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            170.890625,
+            304,
+            560.34375
+          ],
+          "active": "33-02 31st Avenue, 1924",
+          "focused": [
+            17,
+            673.21875,
+            157.5,
+            722.515625
+          ],
+          "focus_visible": false,
+          "bits": "0000001111111",
+          "crossing": 1,
+          "available": 240.03125,
+          "first": 181.890625,
+          "last": 548.078125,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              341,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px",
+          "frame": "astoria_33_31-320-568-150-end.png",
+          "sha256": "53ca7ab128fd278af0917c3902fd363020621fa6ddebe9fac4e6b41cb9361811"
+        },
+        "results": {
+          "width": 320,
+          "height": 568,
+          "scroll": 963,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            451.890625,
+            304,
+            451.890625
+          ],
+          "active": "choices",
+          "focused": [
+            17,
+            394.890625,
+            304,
+            451.890625
+          ],
+          "focus_visible": true,
+          "bits": "",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": null,
+          "last": null,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              341,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "21px"
+        },
+        "choice": {
+          "width": 320,
+          "height": 568,
+          "scroll": 963,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            461.890625,
+            304,
+            851.34375
+          ],
+          "active": "choices",
+          "focused": [
+            17,
+            394.890625,
+            304,
+            451.890625
+          ],
+          "focus_visible": true,
+          "bits": "1110000000000",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": 472.890625,
+          "last": 839.078125,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              341,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px",
+          "frame": "astoria_33_31-320-568-150-choice.png",
+          "sha256": "84b7105c4b9b83c27335842e71aa341edff1bd46fc2036bdf8da80a56c5fe5c7"
+        },
+        "next-choice": {
+          "width": 320,
+          "height": 568,
+          "scroll": 1508,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            -83.109375,
+            304,
+            306.34375
+          ],
+          "active": "Study a change",
+          "focused": [
+            17,
+            336.34375,
+            304,
+            366.78125
+          ],
+          "focus_visible": true,
+          "bits": "0000000000000",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": -72.109375,
+          "last": 294.078125,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              341,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px"
+        },
+        "map": {
+          "width": 320,
+          "height": 568,
+          "scroll": 1443,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            10.15625,
+            304,
+            343.078125
+          ],
+          "active": "Across 31st Avenue, 1947",
+          "focused": [
+            17,
+            678.75,
+            157.5,
+            728.046875
+          ],
+          "focus_visible": false,
+          "bits": "00000000000",
+          "crossing": 1,
+          "available": 240.03125,
+          "first": 21.15625,
+          "last": 330.8125,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              341,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px",
+          "frame": "astoria_33_31-320-568-150-map.png",
+          "sha256": "28371082314613fd8cab8994396450278ebd50b1aa1a2f05c2c538ccf8307fd3"
+        },
+        "reverse-0": {
+          "width": 320,
+          "height": 568,
+          "scroll": 1443,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            10.15625,
+            304,
+            343.078125
+          ],
+          "active": "33-02 31st Avenue, 1951",
+          "focused": [
+            163.5,
+            455.953125,
+            304,
+            505.25
+          ],
+          "focus_visible": true,
+          "bits": "00000000000",
+          "crossing": 1,
+          "available": 240.03125,
+          "first": 21.15625,
+          "last": 330.8125,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              341,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px"
+        },
+        "reverse-1": {
+          "width": 320,
+          "height": 568,
+          "scroll": 1443,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            10.15625,
+            304,
+            343.078125
+          ],
+          "active": "33-02 31st Avenue, 1924",
+          "focused": [
+            17,
+            455.953125,
+            157.5,
+            505.25
+          ],
+          "focus_visible": true,
+          "bits": "00000000000",
+          "crossing": 1,
+          "available": 240.03125,
+          "first": 21.15625,
+          "last": 330.8125,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              341,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px"
+        },
+        "reverse-2": {
+          "width": 320,
+          "height": 568,
+          "scroll": 1443,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            10.15625,
+            304,
+            343.078125
+          ],
+          "active": "Study a change",
+          "focused": [
+            17,
+            373.078125,
+            304,
+            403.515625
+          ],
+          "focus_visible": true,
+          "bits": "00000000000",
+          "crossing": 1,
+          "available": 240.03125,
+          "first": 21.15625,
+          "last": 330.8125,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              341,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px"
+        },
+        "reverse-3": {
+          "width": 320,
+          "height": 568,
+          "scroll": 1050,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            403.15625,
+            304,
+            736.078125
+          ],
+          "active": "choices",
+          "focused": [
+            17,
+            336.15625,
+            304,
+            393.15625
+          ],
+          "focus_visible": true,
+          "bits": "11111000000",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": 414.15625,
+          "last": 723.8125,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              341,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px"
+        },
+        "reverse-4": {
+          "width": 320,
+          "height": 568,
+          "scroll": 991,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            462.15625,
+            304,
+            795.078125
+          ],
+          "active": "find",
+          "focused": [
+            17,
+            335.96875,
+            304,
+            389.15625
+          ],
+          "focus_visible": true,
+          "bits": "11100000000",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": 473.15625,
+          "last": 782.8125,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              341,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px"
+        },
+        "reverse-5": {
+          "width": 320,
+          "height": 568,
+          "scroll": 658,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            795.15625,
+            304,
+            1128.078125
+          ],
+          "active": "latest",
+          "focused": [
+            163.5,
+            336.171875,
+            304,
+            412.765625
+          ],
+          "focus_visible": true,
+          "bits": "00000000000",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": 806.15625,
+          "last": 1115.8125,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              341,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px"
+        },
+        "reverse-6": {
+          "width": 320,
+          "height": 568,
+          "scroll": 658,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            795.15625,
+            304,
+            1128.078125
+          ],
+          "active": "match-year",
+          "focused": [
+            17,
+            349.8125,
+            157.5,
+            399.109375
+          ],
+          "focus_visible": true,
+          "bits": "00000000000",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": 806.15625,
+          "last": 1115.8125,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              341,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px"
+        },
+        "reverse-7": {
+          "width": 320,
+          "height": 568,
+          "scroll": 597,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            856.15625,
+            304,
+            1189.078125
+          ],
+          "active": "study-date",
+          "focused": [
+            17,
+            335.984375,
+            304,
+            391.171875
+          ],
+          "focus_visible": true,
+          "bits": "00000000000",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": 867.15625,
+          "last": 1176.8125,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              341,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px"
+        },
+        "reverse-8": {
+          "width": 320,
+          "height": 568,
+          "scroll": 597,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            856.15625,
+            304,
+            1189.078125
+          ],
+          "active": "study-date",
+          "focused": [
+            17,
+            335.984375,
+            304,
+            391.171875
+          ],
+          "focus_visible": true,
+          "bits": "00000000000",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": 867.15625,
+          "last": 1176.8125,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              341,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px"
+        },
+        "reverse-9": {
+          "width": 320,
+          "height": 568,
+          "scroll": 597,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            856.15625,
+            304,
+            1189.078125
+          ],
+          "active": "study-date",
+          "focused": [
+            17,
+            335.984375,
+            304,
+            391.171875
+          ],
+          "focus_visible": true,
+          "bits": "00000000000",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": 867.15625,
+          "last": 1176.8125,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              341,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px"
+        },
+        "reverse-10": {
+          "width": 320,
+          "height": 568,
+          "scroll": 597,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            856.15625,
+            304,
+            1189.078125
+          ],
+          "active": "study-date",
+          "focused": [
+            17,
+            335.984375,
+            304,
+            391.171875
+          ],
+          "focus_visible": true,
+          "bits": "00000000000",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": 867.15625,
+          "last": 1176.8125,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              341,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px"
+        },
+        "reverse-11": {
+          "width": 320,
+          "height": 568,
+          "scroll": 457,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            996.15625,
+            304,
+            1329.078125
+          ],
+          "active": "layer",
+          "focused": [
+            17,
+            336.109375,
+            304,
+            393.109375
+          ],
+          "focus_visible": true,
+          "bits": "00000000000",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": 1007.15625,
+          "last": 1316.8125,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              341,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px"
+        }
+      },
+      "console": [],
+      "page_errors": []
+    },
+    {
+      "area": "charlotte_st",
+      "width": 320,
+      "height": 568,
+      "scale": 150,
+      "bin": "2009865",
+      "year": "1924",
+      "checks_failed": [
+        "internal text overflow [['NAV', 345, 296]]",
+        "study record lacks focus",
+        "study first two lines obscured",
+        "choice record lacks focus"
+      ],
+      "captures": {
+        "entry": {
+          "width": 320,
+          "height": 568,
+          "scroll": 0,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            163,
+            320,
+            435.625
+          ],
+          "dates": [
+            17,
+            534,
+            304,
+            589.34375
+          ],
+          "record": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "active": "ChronoNYC 4D\nCharlotte Street\nEas",
+          "focused": [
+            0,
+            0,
+            320,
+            2175.625
+          ],
+          "focus_visible": false,
+          "bits": "",
+          "crossing": 0,
+          "available": -21.34375,
+          "first": null,
+          "last": null,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              345,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "21px",
+          "frame": "charlotte_st-320-568-150-entry.png",
+          "sha256": "e056bbdafae22647bc61110efe030b14d2c642645daaef836cacee83df227580"
+        },
+        "study": {
+          "width": 320,
+          "height": 568,
+          "scroll": 570,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            778.09375,
+            304,
+            997.953125
+          ],
+          "active": "P.S. 61, 1924",
+          "focused": [
+            17,
+            1110.828125,
+            157.5,
+            1160.125
+          ],
+          "focus_visible": false,
+          "bits": "0000000",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": 789.09375,
+          "last": 985.6875,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              345,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px",
+          "frame": "charlotte_st-320-568-150-study.png",
+          "sha256": "426f362e74e34bfeceede60c096b0ddc2a3ef6bc0179067640e159cbafcbdc36"
+        },
+        "previous": {
+          "width": 320,
+          "height": 568,
+          "scroll": 1262,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            86.09375,
+            304,
+            305.953125
+          ],
+          "active": "Study a change",
+          "focused": [
+            17,
+            335.953125,
+            304,
+            366.390625
+          ],
+          "focus_visible": true,
+          "bits": "0000000",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": 97.09375,
+          "last": 293.6875,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              345,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px"
+        },
+        "next": {
+          "width": 320,
+          "height": 568,
+          "scroll": 1262,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            86.09375,
+            304,
+            305.953125
+          ],
+          "active": "P.S. 61, 1924",
+          "focused": [
+            17,
+            418.828125,
+            157.5,
+            468.125
+          ],
+          "focus_visible": true,
+          "bits": "0000000",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": 97.09375,
+          "last": 293.6875,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              345,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px"
+        },
+        "boundary-0": {
+          "width": 320,
+          "height": 568,
+          "scroll": 1023,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            325.09375,
+            304,
+            544.953125
+          ],
+          "active": "P.S. 61, 1924",
+          "focused": [
+            17,
+            657.828125,
+            157.5,
+            707.125
+          ],
+          "focus_visible": false,
+          "bits": "1111111",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": 336.09375,
+          "last": 532.6875,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              345,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px",
+          "requested_offset": 8.5
+        },
+        "boundary-1": {
+          "width": 320,
+          "height": 568,
+          "scroll": 1031,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            317.09375,
+            304,
+            536.953125
+          ],
+          "active": "P.S. 61, 1924",
+          "focused": [
+            17,
+            649.828125,
+            157.5,
+            699.125
+          ],
+          "focus_visible": false,
+          "bits": "1111111",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": 328.09375,
+          "last": 524.6875,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              345,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px",
+          "requested_offset": 0.5
+        },
+        "boundary-2": {
+          "width": 320,
+          "height": 568,
+          "scroll": 1039,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            309.09375,
+            304,
+            528.953125
+          ],
+          "active": "P.S. 61, 1924",
+          "focused": [
+            17,
+            641.828125,
+            157.5,
+            691.125
+          ],
+          "focus_visible": false,
+          "bits": "0111111",
+          "crossing": 1,
+          "available": 240.03125,
+          "first": 320.09375,
+          "last": 516.6875,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              345,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px",
+          "frame": "charlotte_st-320-568-150-boundary-2.png",
+          "sha256": "e79bfc2c9ec19012b005f493ed27994d5460c7fb2a7568568c18a11e08846422",
+          "requested_offset": -7.5
+        },
+        "end": {
+          "width": 320,
+          "height": 568,
+          "scroll": 1008,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            340.09375,
+            304,
+            559.953125
+          ],
+          "active": "P.S. 61, 1924",
+          "focused": [
+            17,
+            672.828125,
+            157.5,
+            722.125
+          ],
+          "focus_visible": false,
+          "bits": "1111111",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": 351.09375,
+          "last": 547.6875,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              345,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px",
+          "frame": "charlotte_st-320-568-150-end.png",
+          "sha256": "eb7ed61d078b00f3a261f4bc3ac37bfa84c1377a7e9fe2d05bfedd6612902776"
+        },
+        "results": {
+          "width": 320,
+          "height": 568,
+          "scroll": 886,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            452.09375,
+            304,
+            452.09375
+          ],
+          "active": "choices",
+          "focused": [
+            17,
+            395.09375,
+            304,
+            452.09375
+          ],
+          "focus_visible": true,
+          "bits": "",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": null,
+          "last": null,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              345,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "21px"
+        },
+        "choice": {
+          "width": 320,
+          "height": 568,
+          "scroll": 886,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            462.09375,
+            304,
+            681.953125
+          ],
+          "active": "choices",
+          "focused": [
+            17,
+            395.09375,
+            304,
+            452.09375
+          ],
+          "focus_visible": true,
+          "bits": "1110000",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": 473.09375,
+          "last": 669.6875,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              345,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px",
+          "frame": "charlotte_st-320-568-150-choice.png",
+          "sha256": "d9874c1aa15be486884408daef0dc9b0041a060aa6216e2b6e84bf92fb985967"
+        },
+        "next-choice": {
+          "width": 320,
+          "height": 568,
+          "scroll": 1262,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            86.09375,
+            304,
+            305.953125
+          ],
+          "active": "Study a change",
+          "focused": [
+            17,
+            335.953125,
+            304,
+            366.390625
+          ],
+          "focus_visible": true,
+          "bits": "0000000",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": 97.09375,
+          "last": 293.6875,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              345,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px"
+        }
+      },
+      "console": [],
+      "page_errors": []
+    },
+    {
+      "area": "eastern_pkwy",
+      "width": 320,
+      "height": 568,
+      "scale": 150,
+      "bin": "3347227",
+      "year": "1924",
+      "checks_failed": [
+        "internal text overflow [['NAV', 333, 296]]",
+        "study record lacks focus",
+        "study first two lines obscured",
+        "choice record lacks focus"
+      ],
+      "captures": {
+        "entry": {
+          "width": 320,
+          "height": 568,
+          "scroll": 0,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            163,
+            320,
+            435.625
+          ],
+          "dates": [
+            17,
+            534,
+            304,
+            589.34375
+          ],
+          "record": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "active": "ChronoNYC 4D\nCharlotte Street\nEas",
+          "focused": [
+            0,
+            0,
+            320,
+            2311.109375
+          ],
+          "focus_visible": false,
+          "bits": "",
+          "crossing": 0,
+          "available": -21.34375,
+          "first": null,
+          "last": null,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              333,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "21px",
+          "frame": "eastern_pkwy-320-568-150-entry.png",
+          "sha256": "fe5c59c8798e4cac29adf4f28c4026401e341185e0d0326ac8c0347acc5e5e65"
+        },
+        "study": {
+          "width": 320,
+          "height": 568,
+          "scroll": 673,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            675.09375,
+            304,
+            1036.28125
+          ],
+          "active": "Memorial Arch, 1924",
+          "focused": [
+            17,
+            1252.03125,
+            157.5,
+            1301.328125
+          ],
+          "focus_visible": false,
+          "bits": "000000000000",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": 686.09375,
+          "last": 1024.015625,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              333,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px",
+          "frame": "eastern_pkwy-320-568-150-study.png",
+          "sha256": "624d4528022f5296078f341b50d150307b28445e3e7ef50ea21091fe3eec35f3"
+        },
+        "previous": {
+          "width": 320,
+          "height": 568,
+          "scroll": 1506,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            -157.90625,
+            304,
+            203.28125
+          ],
+          "active": "Study a change",
+          "focused": [
+            17,
+            336.15625,
+            304,
+            366.59375
+          ],
+          "focus_visible": true,
+          "bits": "000000000000",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": -146.90625,
+          "last": 191.015625,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              333,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px"
+        },
+        "next": {
+          "width": 320,
+          "height": 568,
+          "scroll": 1506,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            -157.90625,
+            304,
+            203.28125
+          ],
+          "active": "Memorial Arch, 1924",
+          "focused": [
+            17,
+            419.03125,
+            157.5,
+            468.328125
+          ],
+          "focus_visible": true,
+          "bits": "000000000000",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": -146.90625,
+          "last": 191.015625,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              333,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px"
+        },
+        "boundary-0": {
+          "width": 320,
+          "height": 568,
+          "scroll": 1023,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            325.09375,
+            304,
+            686.28125
+          ],
+          "active": "Memorial Arch, 1924",
+          "focused": [
+            17,
+            902.03125,
+            157.5,
+            951.328125
+          ],
+          "focus_visible": false,
+          "bits": "111111110000",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": 336.09375,
+          "last": 674.015625,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              333,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px",
+          "requested_offset": 8.5
+        },
+        "boundary-1": {
+          "width": 320,
+          "height": 568,
+          "scroll": 1031,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            317.09375,
+            304,
+            678.28125
+          ],
+          "active": "Memorial Arch, 1924",
+          "focused": [
+            17,
+            894.03125,
+            157.5,
+            943.328125
+          ],
+          "focus_visible": false,
+          "bits": "111111110000",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": 328.09375,
+          "last": 666.015625,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              333,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px",
+          "requested_offset": 0.5
+        },
+        "boundary-2": {
+          "width": 320,
+          "height": 568,
+          "scroll": 1039,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            309.09375,
+            304,
+            670.28125
+          ],
+          "active": "Memorial Arch, 1924",
+          "focused": [
+            17,
+            886.03125,
+            157.5,
+            935.328125
+          ],
+          "focus_visible": false,
+          "bits": "011111110000",
+          "crossing": 1,
+          "available": 240.03125,
+          "first": 320.09375,
+          "last": 658.015625,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              333,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px",
+          "frame": "eastern_pkwy-320-568-150-boundary-2.png",
+          "sha256": "7ff0950a3ef89758e49557759cbc508aad7503ea4bfb0ccaba5e381db3fb6f21",
+          "requested_offset": -7.5
+        },
+        "end": {
+          "width": 320,
+          "height": 568,
+          "scroll": 1149,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            199.09375,
+            304,
+            560.28125
+          ],
+          "active": "Memorial Arch, 1924",
+          "focused": [
+            17,
+            776.03125,
+            157.5,
+            825.328125
+          ],
+          "focus_visible": false,
+          "bits": "000001111111",
+          "crossing": 1,
+          "available": 240.03125,
+          "first": 210.09375,
+          "last": 548.015625,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              333,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px",
+          "frame": "eastern_pkwy-320-568-150-end.png",
+          "sha256": "c478ac737cbdf2fa4cdc614a06c2b9bbace1552a6b29e6da432440ded617440c"
+        },
+        "results": {
+          "width": 320,
+          "height": 568,
+          "scroll": 886,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            452.09375,
+            304,
+            452.09375
+          ],
+          "active": "choices",
+          "focused": [
+            17,
+            395.09375,
+            304,
+            452.09375
+          ],
+          "focus_visible": true,
+          "bits": "",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": null,
+          "last": null,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              333,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "21px"
+        },
+        "choice": {
+          "width": 320,
+          "height": 568,
+          "scroll": 886,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            462.09375,
+            304,
+            823.28125
+          ],
+          "active": "choices",
+          "focused": [
+            17,
+            395.09375,
+            304,
+            452.09375
+          ],
+          "focus_visible": true,
+          "bits": "111000000000",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": 473.09375,
+          "last": 811.015625,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              333,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px",
+          "frame": "eastern_pkwy-320-568-150-choice.png",
+          "sha256": "00463986d01a77728a12e35155ef9eb615d208bc6b169f05e3a8e52f577afd58"
+        },
+        "next-choice": {
+          "width": 320,
+          "height": 568,
+          "scroll": 1391,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            -42.90625,
+            304,
+            318.28125
+          ],
+          "active": "Separate case \u00b7 BIN 3029669 \u2192",
+          "focused": [
+            17,
+            336.28125,
+            304,
+            421.15625
+          ],
+          "focus_visible": true,
+          "bits": "000000000000",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": -31.90625,
+          "last": 306.015625,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              333,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px"
+        },
+        "milestone": {
+          "width": 320,
+          "height": 568,
+          "scroll": 429,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            1158.765625,
+            304,
+            1604.75
+          ],
+          "active": "1898",
+          "focused": [
+            82.1875,
+            427.1875,
+            132.390625,
+            471.1875
+          ],
+          "focus_visible": true,
+          "bits": "000000000000000",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": 1169.765625,
+          "last": 1592.484375,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              333,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px",
+          "frame": "eastern_pkwy-320-568-150-milestone.png",
+          "sha256": "658de671ca8d1eba5e138ce83448ab4a2af2e31d9be6e2d5822386844f063b5e"
+        }
+      },
+      "console": [],
+      "page_errors": []
+    },
+    {
+      "area": "union_square",
+      "width": 320,
+      "height": 568,
+      "scale": 150,
+      "bin": "1017788",
+      "year": "1951",
+      "checks_failed": [
+        "internal text overflow [['NAV', 333, 296]]",
+        "study record lacks focus",
+        "study first two lines obscured",
+        "choice record lacks focus"
+      ],
+      "captures": {
+        "entry": {
+          "width": 320,
+          "height": 568,
+          "scroll": 0,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            163,
+            320,
+            435.625
+          ],
+          "dates": [
+            17,
+            534,
+            304,
+            589.34375
+          ],
+          "record": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "active": "ChronoNYC 4D\nCharlotte Street\nEas",
+          "focused": [
+            0,
+            0,
+            320,
+            2011.53125
+          ],
+          "focus_visible": false,
+          "bits": "",
+          "crossing": 0,
+          "available": -21.34375,
+          "first": null,
+          "last": null,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              333,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "21px",
+          "frame": "union_square-320-568-150-entry.png",
+          "sha256": "3b0dd7d5f03fb6a45ca4be57e8b58ade9ba30bd2b4185dbfdbfb20bd5a645645"
+        },
+        "study": {
+          "width": 320,
+          "height": 568,
+          "scroll": 627,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            882.6875,
+            304,
+            1356.9375
+          ],
+          "active": "20 Union Square, 1951",
+          "focused": [
+            17,
+            1469.8125,
+            157.5,
+            1519.109375
+          ],
+          "focus_visible": false,
+          "bits": "0000000000000000",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": 893.6875,
+          "last": 1344.671875,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              333,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px",
+          "frame": "union_square-320-568-150-study.png",
+          "sha256": "ca46abd492efc3f59eeb229bacc04c41efd5620ec4b80814a152d323f3981fa7"
+        },
+        "previous": {
+          "width": 320,
+          "height": 568,
+          "scroll": 1678,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            -168.3125,
+            304,
+            305.9375
+          ],
+          "active": "Study a change",
+          "focused": [
+            17,
+            335.9375,
+            304,
+            366.375
+          ],
+          "focus_visible": true,
+          "bits": "0000000000000000",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": -157.3125,
+          "last": 293.671875,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              333,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px"
+        },
+        "next": {
+          "width": 320,
+          "height": 568,
+          "scroll": 1678,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            -168.3125,
+            304,
+            305.9375
+          ],
+          "active": "20 Union Square, 1951",
+          "focused": [
+            17,
+            418.8125,
+            157.5,
+            468.109375
+          ],
+          "focus_visible": true,
+          "bits": "0000000000000000",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": -157.3125,
+          "last": 293.671875,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              333,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px"
+        },
+        "boundary-0": {
+          "width": 320,
+          "height": 568,
+          "scroll": 1184,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            325.6875,
+            304,
+            799.9375
+          ],
+          "active": "20 Union Square, 1951",
+          "focused": [
+            17,
+            912.8125,
+            157.5,
+            962.109375
+          ],
+          "focus_visible": false,
+          "bits": "1111111100000000",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": 336.6875,
+          "last": 787.671875,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              333,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px",
+          "requested_offset": 8.5
+        },
+        "boundary-1": {
+          "width": 320,
+          "height": 568,
+          "scroll": 1192,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            317.6875,
+            304,
+            791.9375
+          ],
+          "active": "20 Union Square, 1951",
+          "focused": [
+            17,
+            904.8125,
+            157.5,
+            954.109375
+          ],
+          "focus_visible": false,
+          "bits": "1111111100000000",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": 328.6875,
+          "last": 779.671875,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              333,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px",
+          "requested_offset": 0.5
+        },
+        "boundary-2": {
+          "width": 320,
+          "height": 568,
+          "scroll": 1200,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            309.6875,
+            304,
+            783.9375
+          ],
+          "active": "20 Union Square, 1951",
+          "focused": [
+            17,
+            896.8125,
+            157.5,
+            946.109375
+          ],
+          "focus_visible": false,
+          "bits": "0111111100000000",
+          "crossing": 1,
+          "available": 240.03125,
+          "first": 320.6875,
+          "last": 771.671875,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              333,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px",
+          "frame": "union_square-320-568-150-boundary-2.png",
+          "sha256": "1b2087f3bcb44330d5308acc313f149d0d5a3969ce4e0692adce9547651fb79a",
+          "requested_offset": -7.5
+        },
+        "end": {
+          "width": 320,
+          "height": 568,
+          "scroll": 1424,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            85.6875,
+            304,
+            559.9375
+          ],
+          "active": "20 Union Square, 1951",
+          "focused": [
+            17,
+            672.8125,
+            157.5,
+            722.109375
+          ],
+          "focus_visible": false,
+          "bits": "0000000001111111",
+          "crossing": 1,
+          "available": 240.03125,
+          "first": 96.6875,
+          "last": 547.671875,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              333,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px",
+          "frame": "union_square-320-568-150-end.png",
+          "sha256": "b7e75b7fd42da3fc91ab09ef1ed6580dcda6790c1bf2e7763b75a0a5d3e6d0a6"
+        },
+        "results": {
+          "width": 320,
+          "height": 568,
+          "scroll": 1048,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            451.6875,
+            304,
+            451.6875
+          ],
+          "active": "choices",
+          "focused": [
+            17,
+            394.6875,
+            304,
+            451.6875
+          ],
+          "focus_visible": true,
+          "bits": "",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": null,
+          "last": null,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              333,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "21px"
+        },
+        "choice": {
+          "width": 320,
+          "height": 568,
+          "scroll": 1048,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            461.6875,
+            304,
+            935.9375
+          ],
+          "active": "choices",
+          "focused": [
+            17,
+            394.6875,
+            304,
+            451.6875
+          ],
+          "focus_visible": true,
+          "bits": "1110000000000000",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": 472.6875,
+          "last": 923.671875,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              333,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px",
+          "frame": "union_square-320-568-150-choice.png",
+          "sha256": "d443e29169582a706e3cee3b1d3f6a4972749346639985b0160bcf1d9aae3bcf"
+        },
+        "next-choice": {
+          "width": 320,
+          "height": 568,
+          "scroll": 1678,
+          "sticky": true,
+          "extent": 320,
+          "overlay": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "dates": [
+            17,
+            272.625,
+            304,
+            327.96875
+          ],
+          "record": [
+            17,
+            -168.3125,
+            304,
+            305.9375
+          ],
+          "active": "Study a change",
+          "focused": [
+            17,
+            335.9375,
+            304,
+            366.375
+          ],
+          "focus_visible": true,
+          "bits": "0000000000000000",
+          "crossing": 0,
+          "available": 240.03125,
+          "first": -157.3125,
+          "last": 293.671875,
+          "caption_clear": true,
+          "overflow": [
+            [
+              "NAV",
+              333,
+              296
+            ]
+          ],
+          "split": [],
+          "record_font": "19.5px"
+        }
+      },
+      "console": [],
+      "page_errors": []
+    }
+  ],
+  "index_sha256": "4fdfdfdaa3defabed6418703ead3a16ed4722477d4845e7c0e9ce68e5d30b483",
+  "scenes": {
+    "astoria_33_31": "de3cc7e8886de1bd9bd6cab49605d6afff3f884af387e64e79222a744bb8a7da",
+    "charlotte_st": "b8e3cecccec67777f2e78952e249a1c08132209de389ea9a233c70a84dd7cb92",
+    "eastern_pkwy": "7197b7cde103c2dc07b9410db948562912bb07aa389fa9681d9c8a027c6c1f7a",
+    "union_square": "94f62055cbc4dd46f2644b6eacdd602c02423236e14570f826b6a97ca2154c1f"
+  },
+  "chromium": "156.0.8078.79"
+}

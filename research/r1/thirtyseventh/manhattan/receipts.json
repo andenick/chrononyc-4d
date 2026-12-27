@@ -1,0 +1,451 @@
+{
+  "design": "93f4583ab544918270365110f72fab2afb4a56cbddb7fc34e84b04239d8b8453",
+  "frames": {
+    "final/areas/union_square-1924-1924.jpg": "a785c040d653a8e71e2a87c27e3a29f74ab5d6eb5608db5682bca0e94d75757a",
+    "final/areas/union_square-1924-2026.jpg": "86af510ea1505e6cecfefe8edce920d6c7e202069bd8d90bb7af05208ab06caf",
+    "final/areas/union_square-1951-2026.jpg": "57fc35b6ca61c303ace975276957a53b9110c109029ca5713bf700b0803d1453",
+    "final/areas/union_square-1996-2026.jpg": "2e368578dd8c54244d8549674e21ed0bc078ee9afd6452542c1328c73412780d",
+    "final/areas/union_square-2024-2026.jpg": "7225e6550d715ad08b35220abab01055047906466d72978b8daf4f233e7a1a06",
+    "final/shelf/union_square-1280-plate0.jpg": "495fc2e8353431ee0b75f9087cf8b0cc76ad8da7c3f11f21861acbbfea81885c",
+    "final/shelf/union_square-1280-plate1.jpg": "f5094272955fb9a649e161f54b7ab4ccdfd9290dab02ccdb2736bb8d20353094",
+    "final/shelf/union_square-1280-plate2.jpg": "ad6d2b12d099f34dd87c955f8944cf33f6545761840d19f8cda15d8c8a171192",
+    "final/shelf/union_square-1280-statue.jpg": "ff99b054f0bec051c64dd3910bee50d8fb36c37bdc4300297a84dd03faf5af8d"
+  },
+  "sources": {
+    "ART": {
+      "access": "public data",
+      "bytes": 4644,
+      "http": 200,
+      "key": "ART",
+      "mime": "application/json;charset=utf-8",
+      "public_export": false,
+      "sha256": "fd8f5b2600b8c06254a00327af1154c42d7f1a61b6a931744d3778c2c770f578",
+      "url": "https://data.cityofnewyork.us/resource/6rrm-vxj9.json?%24where=parknumber%3D%27M089%27&%24select=name%2Cnumber%2Cname2%2Cname3%2Cdedicated%2Cdescrip%2Cinscribed%2Cdimen%2Csponsor%2Cinstallation%2Crededication%2Ccast%2Ccontractor%2Csystem&%24limit=1000",
+      "utc": "2026-12-27T01:39:19.055668+00:00"
+    },
+    "U1932_TEXT": {
+      "access": "open_ocr_facts_only",
+      "bytes": 25927,
+      "http": 200,
+      "key": "U1932_TEXT",
+      "mime": "text/plain; charset=utf-8",
+      "public_export": false,
+      "sha256": "597123495855605098e29c09e11096b5bc1bcd34bdee9d81b9243abb7d8c2a50",
+      "url": "https://archive.org/download/unionsquarecente00unse/unionsquarecente00unse_djvu.txt",
+      "utc": "2026-12-27T01:06:54.955277+00:00"
+    },
+    "U1936_TEXT": {
+      "access": "open_ocr_facts_only",
+      "bytes": 279143,
+      "http": 200,
+      "key": "U1936_TEXT",
+      "mime": "text/plain; charset=utf-8",
+      "public_export": false,
+      "sha256": "5bb8ac522d6203b94033a195d818bb677e17113133ee4f5d6bdd3f4c755afc88",
+      "url": "https://archive.org/download/150thanniversary00tamm/150thanniversary00tamm_djvu.txt",
+      "utc": "2026-12-27T01:06:54.955826+00:00"
+    },
+    "U1976_TEXT": {
+      "access": "open_ocr_facts_only",
+      "bytes": 72034,
+      "http": 200,
+      "key": "U1976_TEXT",
+      "mime": "text/plain; charset=utf-8",
+      "public_export": false,
+      "sha256": "e6be19ae94c81ed5515b173ef10361e462b632e5ea2ce82992aa9bf562f75359",
+      "url": "https://archive.org/download/unionsquarestree00newy/unionsquarestree00newy_djvu.txt",
+      "utc": "2026-12-27T01:06:54.958250+00:00"
+    },
+    "a0": {
+      "sha256": "3e51ca1fc31925c74ff7ec5051d248733311e65a6e1011c821d830f3cb6c3313",
+      "size": 3221,
+      "status": 200,
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22Minutes+of+the+Common+Council%22%29+AND+creator%3A%28%22New+York%22%29+AND+date%3A1905&output=json&rows=70&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=contributor",
+      "utc": "2026-12-27T16:25:51.170714+00:00"
+    },
+    "a1": {
+      "sha256": "e4c397c573943649a5607984b3b7c745e4636670f90da3f3ca618f4528293995",
+      "size": 384,
+      "status": 200,
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22Maps+of+farms%22%29+AND+%22New+York%22&output=json&rows=70&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=contributor",
+      "utc": "2026-12-27T16:25:51.378795+00:00"
+    },
+    "a2": {
+      "sha256": "0177176e8029894962e6320fae90a299f5e964c0b6bbcc084b82b700baf90a28",
+      "size": 426,
+      "status": 200,
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22tribes%22%29+AND+%22Manhattan%22+AND+date%3A%5B1860+TO+1920%5D&output=json&rows=70&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=contributor",
+      "utc": "2026-12-27T16:25:51.743428+00:00"
+    },
+    "a3": {
+      "sha256": "0830a73c4331f61e53aec3deecb1981feaac3bbdf776d5a6e34a11f20913920d",
+      "size": 400,
+      "status": 200,
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22Indian%22%29+AND+title%3A%28%22Manhattan%22%29+AND+date%3A%5B1860+TO+1929%5D&output=json&rows=70&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=contributor",
+      "utc": "2026-12-27T16:25:51.825457+00:00"
+    },
+    "ap": {
+      "bytes": 425830,
+      "id": "ap.txt",
+      "sha256": "7f959f198cc69a50bf0d324407d95aec4cffe33605b4d340266486c37919578d",
+      "status": 200,
+      "url": "https://archive.org/download/newyorkillustrat01appl/newyorkillustrat01appl_djvu.txt",
+      "utc": "2026-12-27T13:04:00.339260+00:00"
+    },
+    "book0": {
+      "sha256": "f40cec353d555cc2f425fd59f99b63fa4558f23a4bac2399b1d78f0bd2d2e942",
+      "size": 1941872,
+      "status": 200,
+      "url": "https://archive.org/download/minutescommonco04coungoog/minutescommonco04coungoog_djvu.txt",
+      "utc": "2026-12-27T16:25:47.957028+00:00"
+    },
+    "book1": {
+      "sha256": "f63922119cb6f970c61225454c193a205adee4680c84c81599e7722e372fbd0d",
+      "size": 2060716,
+      "status": 200,
+      "url": "https://archive.org/download/minutescommonco05coungoog/minutescommonco05coungoog_djvu.txt",
+      "utc": "2026-12-27T16:25:47.957635+00:00"
+    },
+    "book2": {
+      "sha256": "ac7f2cd8c45adebc5843fd4169f6591238b0acbde1233eece22a6d4cb857f9fb",
+      "size": 1911221,
+      "status": 200,
+      "url": "https://archive.org/download/minutescommonco30coungoog/minutescommonco30coungoog_djvu.txt",
+      "utc": "2026-12-27T16:25:47.958271+00:00"
+    },
+    "book3": {
+      "sha256": "c9e97878a74df6a75e1ea6cf8ef9990bb8148437ba35d48d1cc97a15e26179b2",
+      "size": 656843,
+      "status": 200,
+      "url": "https://archive.org/download/statelawsrelati00stagoog/statelawsrelati00stagoog_djvu.txt",
+      "utc": "2026-12-27T16:25:47.960018+00:00"
+    },
+    "co02": {
+      "sha256": "597597d87fbe2d164320ac23710a5d8b3be53e1a54df92cd270f920034de7aea",
+      "size": 1438,
+      "status": 200,
+      "url": "https://archive.org/metadata/minutescommonco02coungoog/metadata",
+      "utc": "2026-12-27T16:25:11.019564+00:00"
+    },
+    "co04": {
+      "sha256": "e41ec38f16ba6a7372892137c44cff2e004a31b1e6d36cd16e9fdc5040225958",
+      "size": 1367,
+      "status": 200,
+      "url": "https://archive.org/metadata/minutescommonco04coungoog/metadata",
+      "utc": "2026-12-27T16:25:13.798922+00:00"
+    },
+    "co11": {
+      "sha256": "91cdc1279574762426cf3ffa630bb001dc6b62e5207094442ebdc5450bdb4421",
+      "size": 1368,
+      "status": 200,
+      "url": "https://archive.org/metadata/minutescommonco11coungoog/metadata",
+      "utc": "2026-12-27T16:25:14.709604+00:00"
+    },
+    "co21": {
+      "sha256": "793cc4e3bf2374ce3d39d4e47a1623829fef9dedf12c1570db01ecd774e55b31",
+      "size": 1352,
+      "status": 200,
+      "url": "https://archive.org/metadata/minutescommonco21coungoog/metadata",
+      "utc": "2026-12-27T16:25:16.261508+00:00"
+    },
+    "co31": {
+      "sha256": "33989c81b90b6995f95302d5df269b13476572d4a5560b095a83ccb5b66d9da5",
+      "size": 60,
+      "status": 200,
+      "url": "https://archive.org/metadata/minutescommonco31coungoog/metadata",
+      "utc": "2026-12-27T16:25:16.304313+00:00"
+    },
+    "f619": {
+      "sha256": "5a8328e83f828d8d06b69b30fe7e8a60619f4910287fd74a926825bec95e295a",
+      "size": 1834121,
+      "status": 200,
+      "url": "https://archive.org/download/minutescommonco29coungoog/page/619_w900.jpg",
+      "utc": "2026-12-27T15:58:53.035527+00:00"
+    },
+    "f620": {
+      "sha256": "0c3e5945beccb3523bcf6bc613e484574b197efb651541ec01f5cd480e01f48a",
+      "size": 1860658,
+      "status": 200,
+      "url": "https://archive.org/download/minutescommonco29coungoog/page/620_w900.jpg",
+      "utc": "2026-12-27T15:59:17.396254+00:00"
+    },
+    "hobb": {
+      "bytes": 288453,
+      "id": "hobb.txt",
+      "sha256": "9fa121944061c1a425a266b7127b7db1437f0f1bb27983105423371dcc6a2c03",
+      "status": 200,
+      "url": "https://archive.org/download/illustratednewyo01hobb/illustratednewyo01hobb_djvu.txt",
+      "utc": "2026-12-27T13:04:20.023572+00:00"
+    },
+    "iii549": {
+      "sha256": "67ee61129107222dafd938e8ccabba732e2703c13f5544ee8e73bdca55e73cdf",
+      "size": 571969,
+      "status": 200,
+      "url": "https://archive.org/download/minutescommonco04coungoog/page/549_w530.jpg",
+      "utc": "2026-12-27T16:28:09.121726+00:00"
+    },
+    "iii734": {
+      "sha256": "8824e4df6c77a48ca6f41ee0c18c7380b2f181f58bcad4685536081c5fc7b945",
+      "size": 579476,
+      "status": 200,
+      "url": "https://archive.org/download/minutescommonco04coungoog/page/734_w530.jpg",
+      "utc": "2026-12-27T16:28:09.113777+00:00"
+    },
+    "img157": {
+      "sha256": "7191c3efe246b2476d8b7756209da5d56219d8f6862f6c4fd2ec43c1e6497a3d",
+      "size": 593749,
+      "status": 200,
+      "url": "https://archive.org/download/minutescommonco05coungoog/page/157_w700.jpg",
+      "utc": "2026-12-27T16:26:40.926465+00:00"
+    },
+    "img727": {
+      "sha256": "46278f27b95655bde4a1b918a4b581b259063482dad7fd933611f2e3a3835b55",
+      "size": 497609,
+      "status": 200,
+      "url": "https://archive.org/download/minutescommonco05coungoog/page/727_w700.jpg",
+      "utc": "2026-12-27T16:26:40.927309+00:00"
+    },
+    "img784": {
+      "sha256": null,
+      "status": 404,
+      "url": "https://archive.org/download/minutescommonco04coungoog/page/784_w700.jpg",
+      "utc": "2026-12-27T16:26:40.925794+00:00"
+    },
+    "jul0": {
+      "bytes": 1016409,
+      "id": "jul0.txt",
+      "sha256": "148d4e699307e836b1595fff064ceddfa916da805418ce9e2ac4a6c4f2762c3b",
+      "status": 200,
+      "url": "https://archive.org/download/sim_new-york-times_1929-07-05_78_26095_0/sim_new-york-times_1929-07-05_78_26095_0_djvu.txt",
+      "utc": "2026-12-27T13:06:09.721454+00:00"
+    },
+    "leaf168": {
+      "sha256": "22732fcd258497d62c7b40599743137b6b583b0141f8740d2dcfc5c38e8fd72e",
+      "size": 591181,
+      "status": 200,
+      "url": "https://archive.org/download/ldpd_5800727_006/page/n168_w1200.jpg",
+      "utc": "2026-12-27T15:30:47.573890+00:00"
+    },
+    "lincoln": {
+      "bytes": 1693566,
+      "id": "ap.36.jpg",
+      "sha256": "6596e0f5322272ad37a581cca8d89bfdf76a775ebf14047f419c762fa17f75a2",
+      "status": 200,
+      "url": "https://archive.org/download/newyorkillustrat01appl/page/n36.jpg",
+      "utc": "2026-12-27T13:05:32.279397+00:00"
+    },
+    "nyt01-02": {
+      "bytes": 1501564,
+      "id": "nyt01-02.txt",
+      "sha256": "7433e21feaf7da40e4a5bfcaa9336e02bbad0efe51fd32f5f7004e9496ff3cbd",
+      "status": 200,
+      "url": "https://archive.org/download/per_new-york-times-magazine_the-new-york-times_1929-01-02_78_25911/per_new-york-times-magazine_the-new-york-times_1929-01-02_78_25911_djvu.txt",
+      "utc": "2026-12-27T13:04:54.021558+00:00"
+    },
+    "nyt01-03": {
+      "bytes": 1604776,
+      "id": "nyt01-03.txt",
+      "sha256": "ff9c4a756c1dadc6a166af336e56f7b819c4b47db53769b95c23c95731e07fd8",
+      "status": 200,
+      "url": "https://archive.org/download/per_new-york-times-magazine_the-new-york-times_1929-01-03_78_25912/per_new-york-times-magazine_the-new-york-times_1929-01-03_78_25912_djvu.txt",
+      "utc": "2026-12-27T13:04:57.593989+00:00"
+    },
+    "q0": {
+      "sha256": "08c87fd4c14c0c4d1f79ac0eb38028436897d5d14ae9592afc2fbe2072cf7515",
+      "size": 388,
+      "status": 200,
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22street+openings%22%29+AND+%22New+York%22&output=json&rows=70&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=contributor",
+      "utc": "2026-12-27T16:25:17.151569+00:00"
+    },
+    "q1": {
+      "sha256": "81729d9bd6e6cf7a65d21caa208ea9f91aa72ef957f422029ae69edf7bd9ac08",
+      "size": 6512,
+      "status": 200,
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22New+York%22%29+AND+title%3A%28%22assessments%22%29+AND+date%3A%5B1784+TO+1886%5D&output=json&rows=70&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=contributor",
+      "utc": "2026-12-27T16:25:17.801356+00:00"
+    },
+    "q2": {
+      "sha256": "78fe7c376bc4438d4dea482f16e13742ba29dd9f7e50d8d860660cda5d8d4bf5",
+      "size": 1118,
+      "status": 200,
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22Minutes+of+the+Common+Council%22%29+AND+creator%3A%28%22New+York%22%29+AND+volume%3A3&output=json&rows=70&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=contributor",
+      "utc": "2026-12-27T16:25:17.907274+00:00"
+    },
+    "q3": {
+      "sha256": "43f64af952efaf5b560b31dc9310f2bc45cc00a48e1e155bdd893cda94508db5",
+      "size": 6285,
+      "status": 200,
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22New+York%22%29+AND+title%3A%28%22tax%22%29+AND+date%3A%5B1750+TO+1831%5D&output=json&rows=70&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=contributor",
+      "utc": "2026-12-27T16:25:18.230096+00:00"
+    },
+    "q4": {
+      "sha256": "b6463f4fb0fb11b7a66c8f84beb040c0d1d0193dc5b7956be5cc198810558492",
+      "size": 13488,
+      "status": 200,
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22New+York%22%29+AND+title%3A%28%22minutes%22%29+AND+date%3A1917&output=json&rows=70&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=contributor",
+      "utc": "2026-12-27T16:25:18.308153+00:00"
+    },
+    "q5": {
+      "sha256": "91b1f4fcbc8a3bba7404d5129c159738f71b4b45b7d92ba21698622c55bea3bf",
+      "size": 35371,
+      "status": 200,
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22New+York%22%29+AND+title%3A%28%22Broadway%22%29+AND+date%3A%5B1784+TO+1850%5D&output=json&rows=70&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=contributor",
+      "utc": "2026-12-27T16:25:18.581501+00:00"
+    },
+    "scan3": {
+      "sha256": "094665ddd947bb6dd0810816887de2643dd9b02263662584b08002bf4ef85a1f",
+      "size": 131581,
+      "status": 200,
+      "url": "https://archive.org/download/minutescommonco04coungoog/minutescommonco04coungoog_page_numbers.json",
+      "utc": "2026-12-27T16:27:26.605983+00:00"
+    },
+    "ta1954": {
+      "bytes": 225482,
+      "id": "ta1954.txt",
+      "sha256": "89e0da1555f22546aa145df87ea83decf61ddca920996d80eab7374253f0371c",
+      "status": 200,
+      "url": "https://archive.org/download/nyctaannualreport1954/NYCTA-annual-report-1935-1954_djvu.txt",
+      "utc": "2026-12-27T13:32:09.144951+00:00"
+    },
+    "ta1957": {
+      "bytes": 81319,
+      "id": "ta1957.txt",
+      "sha256": "f950c9007bd1888291eb0ce69a29d1527897bc49d10ef74de10adf2dd1526c03",
+      "status": 200,
+      "url": "https://archive.org/download/nyctaannualreport1957/NYCTA-annual-report-1956-1957_djvu.txt",
+      "utc": "2026-12-27T13:32:11.140752+00:00"
+    },
+    "ta1958": {
+      "bytes": 74161,
+      "id": "ta1958.txt",
+      "sha256": "bccca70f9887c57ca6af7df7d3952f2702de8c64230e76957d3f9ad0f2a8573c",
+      "status": 200,
+      "url": "https://archive.org/download/nyctaannualreport1958/NYCTA-annual-report-1957-1958_djvu.txt",
+      "utc": "2026-12-27T13:32:10.806831+00:00"
+    },
+    "ta1959": {
+      "bytes": 89790,
+      "id": "ta1959.txt",
+      "sha256": "fe0e49f2b2d0330d2b6dbef51c36234b576f27318c5c05cf2fd8d5b7e422091a",
+      "status": 200,
+      "url": "https://archive.org/download/nyctaannualreport1959/NYCTA-annual-report-1958-1959_djvu.txt",
+      "utc": "2026-12-27T13:32:19.369886+00:00"
+    },
+    "ta1961": {
+      "bytes": 82903,
+      "id": "ta1961.txt",
+      "sha256": "ab5298e1bdc60adfea1eadbda36dfdc99a052cc9b2b6d99c2aea345cb159e42f",
+      "status": 200,
+      "url": "https://archive.org/download/nyctaannualreport1961/NYCTA-annual-report-1960-1961_djvu.txt",
+      "utc": "2026-12-27T13:32:12.920043+00:00"
+    },
+    "ta1966": {
+      "bytes": 52523,
+      "id": "ta1966.txt",
+      "sha256": "08bdf78bb9077cdf8a140dc3a806918557f80a6f45c24a9b5d772ea54a53f02f",
+      "status": 200,
+      "url": "https://archive.org/download/nyctaannualreport1966/NYCTA-annual-report-1965-1966_djvu.txt",
+      "utc": "2026-12-27T13:32:25.060367+00:00"
+    },
+    "v132": {
+      "sha256": "b27d563471901eff326cab108e8abbe90bbcda7e0195ed1ef17321fa0da27fc3",
+      "size": 539629,
+      "status": 200,
+      "url": "https://archive.org/download/minutescommonco29coungoog/page/132_w850.jpg",
+      "utc": "2026-12-27T16:25:11.020676+00:00"
+    },
+    "v139": {
+      "sha256": null,
+      "status": "ProxyError",
+      "url": "https://archive.org/download/minutescommonco29coungoog/page/139_w850.jpg",
+      "utc": "2026-12-27T16:24:52.422333+00:00"
+    },
+    "v490": {
+      "sha256": null,
+      "status": "ProxyError",
+      "url": "https://archive.org/download/minutescommonco29coungoog/page/490_w850.jpg",
+      "utc": "2026-12-27T16:24:52.424091+00:00"
+    },
+    "v637": {
+      "sha256": null,
+      "status": "ProxyError",
+      "url": "https://archive.org/download/minutescommonco29coungoog/page/637_w850.jpg",
+      "utc": "2026-12-27T16:24:52.428853+00:00"
+    },
+    "v638": {
+      "sha256": null,
+      "status": "ProxyError",
+      "url": "https://archive.org/download/minutescommonco29coungoog/page/638_w850.jpg",
+      "utc": "2026-12-27T16:24:52.426364+00:00"
+    },
+    "v643": {
+      "sha256": "23ab9caf51ccd34c8a5e7af7ece001c8f77bdb88cb841e80be9073555b13bd78",
+      "size": 1152063,
+      "status": 200,
+      "url": "https://archive.org/download/minutescommonco29coungoog/page/643_w850.jpg",
+      "utc": "2026-12-27T16:25:11.019200+00:00"
+    },
+    "v645": {
+      "sha256": null,
+      "status": "ProxyError",
+      "url": "https://archive.org/download/minutescommonco29coungoog/page/645_w850.jpg",
+      "utc": "2026-12-27T16:24:52.430420+00:00"
+    },
+    "v6p80": {
+      "sha256": "2df7a6cd7484d653f56e5ba1471cadc6dde388f0daf2d3116ebaca74df936fd7",
+      "size": 597834,
+      "status": 200,
+      "url": "https://archive.org/download/ldpd_5800727_006/page/80_w1200.jpg",
+      "utc": "2026-12-27T15:30:12.929440+00:00"
+    },
+    "v70": {
+      "sha256": "9e5196740528f39bfa822c234bc101a096774be5d51db29d8b46a3d681556974",
+      "size": 479842,
+      "status": 200,
+      "url": "https://archive.org/download/minutescommonco29coungoog/page/70_w850.jpg",
+      "utc": "2026-12-27T16:25:11.017211+00:00"
+    },
+    "v71": {
+      "sha256": null,
+      "status": "ProxyError",
+      "url": "https://archive.org/download/minutescommonco29coungoog/page/71_w850.jpg",
+      "utc": "2026-12-27T16:24:52.418252+00:00"
+    },
+    "vi311": {
+      "sha256": "76e770fbcd1cb2b34c550057c1acfbe254adadd43e084ab96e56720dc54c9e4d",
+      "size": 659916,
+      "status": 200,
+      "url": "https://archive.org/download/minutescommonco05coungoog/page/311_w750.jpg",
+      "utc": "2026-12-27T16:27:26.607416+00:00"
+    },
+    "vii278": {
+      "sha256": "9ab36fcf9b0c72fd681c183baff8474fb6f90fbdca3eb632ed63d0af39362d58",
+      "size": 622964,
+      "status": 200,
+      "url": "https://archive.org/download/minutescommonco12coungoog/page/278_w750.jpg",
+      "utc": "2026-12-27T16:27:26.606795+00:00"
+    },
+    "vol4": {
+      "sha256": "f391aabf890eb04115e86bbc30fc8aa9accea1d9fff668b7674fcb48d7be4901",
+      "size": 1914795,
+      "status": 200,
+      "url": "https://archive.org/download/minutescommonco29coungoog/minutescommonco29coungoog_djvu.txt",
+      "utc": "2026-12-27T15:57:47.096174+00:00"
+    },
+    "vol7": {
+      "sha256": "a65cb1a1276a3e5b47bfd45b68a2daa9e197fa8edd1ea18d3da8ff651a34dfc8",
+      "size": 1953308,
+      "status": 200,
+      "url": "https://archive.org/download/minutescommonco12coungoog/minutescommonco12coungoog_djvu.txt",
+      "utc": "2026-12-27T16:26:40.925226+00:00"
+    },
+    "wed": {
+      "bytes": 1605996,
+      "id": "wed.txt",
+      "sha256": "c5a5b69c8dcbdf003ddc5c90a3c36c5bdabefd1aee9b625643509a425f792908",
+      "status": 200,
+      "url": "https://archive.org/download/per_new-york-times-magazine_the-new-york-times_1929-01-09_78_25918/per_new-york-times-magazine_the-new-york-times_1929-01-09_78_25918_djvu.txt",
+      "utc": "2026-12-27T13:04:26.124553+00:00"
+    }
+  }
+}

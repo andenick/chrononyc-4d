@@ -1,0 +1,21 @@
+{
+  "public": false,
+  "accepted": false,
+  "purpose": "Test the isolated diagnostic renderer against the fixed R1O B source geometry in a prescribed camera. No match to a real photograph or surveyed city position follows.",
+  "subjects": {
+    "charlotte_st": {"2009865":"1921-01-01"},
+    "eastern_pkwy": {"3029665":"1941-02-01"},
+    "union_square": {"1017788":"1956-01-01"},
+    "astoria_33_31": {"4009053":"1901-01-01","4008898":"1925-01-01"}
+  },
+  "scenes": {
+    "charlotte_st":"019380be1425a64d4eb260974371163cfc3c21350b45445406e1ca8d79cfcc34",
+    "eastern_pkwy":"0653a42940eccab96724981495720b940c5012f9f40609f1a62539489dad1aa6",
+    "union_square":"d610fe12ee8f3b918a40e7e819e56b1fc65b4b141caea4fd71cb2d33c6754086",
+    "astoria_33_31":"023f32154577624e40954d51e8458c3dc6a9ec6d061e51de895a3481c62e76a8"
+  },
+  "protocol": "Before receiving A frames, require paired 720x480 diagnostic buffers. Decode RGB big-endian IDs or camera-axis distance in integer millimetres, with zero as background. The scene supplies UID, dimensions, ENU polygon and height or a GLB path and SHA-256. Reconstruct school GLB and 1941 Library study, or extrusions from zero for the other three. Two-sided first positive ray hit at pixel center. Horizontal FoV 55 degrees, or orthographic width in metres. Confirm output camera parameters as declared inputs without fitting.",
+  "positive": "Reject unexpected IDs, inconsistent depth background, mismatched source path, missing diagnostic pair, duplicate record, out-of-period admission or wrong size. Compare each visible ID independently. Require empty agreement, IoU >=0.995 where either support reaches 256 pixels, and no misclassified pixel farther than one pixel (8-connected) from a predicted ID edge. Report tiny silhouettes separately. Compare depth errors over every common foreground pixel without trimming, then require p99 <=2 mm and maximum <=10 mm for stable interiors, defined by a full 3x3 same-ID neighborhood and at most 1 m predicted depth spread within it. Keep all unscored and edge cases visible in the report.",
+  "negative": "Translate observed buffers four pixels with zero padding. Add 250 mm to every positive depth. Reverse byte order, and force an early date or wrong path in eligible rows. Report sensitivity, including any uniform or otherwise insensitive cases. Synthetic scenes exercise perspective and orthographic metric scale, overlapping triangles, holes, clipping, winding and absence before any browser comparisons.",
+  "limits": "Camera specification, scene records and packaged mesh bytes are shared inputs. Only rasterization and numerical inspection are independent. Test framing may purposely exclude a subject, so date validation checks admissions and reports missing candidates separately. The EO scene filter through 1955 excludes the current Savings Bank rear addition. No acceptance criterion replaces source validation, access controls or human review."
+}

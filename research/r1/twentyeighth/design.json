@@ -1,0 +1,24 @@
+{
+  "base": "d81b91377e44bd642a24f2702f417e0893848385",
+  "frozen": {
+    "d/full/index.html": "ba2dd81cda536e74a2ff114b102556fd91d1cfb2a1917bc0bac3b79b31afaf69",
+    "d/pack/index.html": "a12660c45dab554e900508ca09d6fabbf2afefbf15e50728cafe8fcd6c902286",
+    "a/matrix/report.json": "92c1995fb240b12ad5a3a466c927c58d34e2102638b079afa6075888b5a9d5ec",
+    "a/winter/report.json": "1987dfe32f5e2852030571ef1c13d88bfc373458e5c82c7db4b336d54d0874e1",
+    "d/full/tilesets/pilot_zone_a_charlotte_st/tileset.json": "5831c6cdba1dd3c2f7459a984158c56ae8d9b5fc5c25b572442dae7df294816d",
+    "d/full/tilesets/pilot_zone_b_eastern_pkwy/tileset.json": "db1295560f40e56f47951e5d8b65abf0ed9c8a1e0164e4579c1c0521ec6733ad"
+  },
+  "counts_as_round": false,
+  "control": "1160x760 initial Charlotte 1977, image 1951, UID bldg_bx_b2966_2010278, hold bldg_bx_charlotte_1565_ruin_1977. Compare successful set and ground camera, drawn excludes hold. Repeat winter negatives and protected picks.",
+  "challenge": [
+    "503",
+    "truncation",
+    "valid different bytes",
+    "switch with pending request",
+    "repeated failure, manual retry",
+    "eviction and refetch",
+    "short phone keyboard",
+    "root failure"
+  ],
+  "accept": "Detect unavailable pilot mesh before historical interpretation, maintain separate counts, no false idle, clear only on corrected load or teardown. No console or page errors on healthy paths. Preserve raw negative logs. Compact must compare byte-identically. Keep all historical questions open."
+}

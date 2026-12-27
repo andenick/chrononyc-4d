@@ -1,0 +1,203 @@
+{
+  "slug": "astoria_33_31",
+  "year": 1996,
+  "split_sha256": "56177326e41799cb43ca46fafc1bb6c68316d2da82e0a4913f6585047c0e405b",
+  "observations_sha256": "f4fc9a91b327e863d9fec21e4fc1944b08cbde70c567d746559fa43388904f45",
+  "source_png_sha256": "d7776acc9de72a81151a6d5276a1f9142f69252ed5c66d7219d2237587fb81ea",
+  "curbs_url": "https://data.cityofnewyork.us/resource/5xvt-8cbk.json?%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.92475+40.76118%2C-73.919+40.76118%2C-73.919+40.766%2C-73.92475+40.766%2C-73.92475+40.76118%29%29%27%29&%24limit=5000",
+  "samples": 8676,
+  "sampling_offset_uv": [
+    0,
+    -3
+  ],
+  "status": "candidate_only",
+  "accepted": false,
+  "before": {
+    "count": 8,
+    "mean_east_north_m": [
+      -0.212,
+      1.255
+    ],
+    "rmse_m": 2.499,
+    "median_m": 1.896,
+    "p95_m": 4.819,
+    "max_m": 4.819
+  },
+  "after": {
+    "count": 8,
+    "mean_east_north_m": [
+      -0.212,
+      -0.33
+    ],
+    "rmse_m": 2.187,
+    "median_m": 1.775,
+    "p95_m": 4.096,
+    "max_m": 4.096
+  },
+  "points": [
+    {
+      "location": "30 Dr at 30 St",
+      "source_id": "10225006974.0",
+      "uv": [
+        210.1261,
+        77.3498
+      ],
+      "observation": [
+        202,
+        72
+      ],
+      "before_m": [
+        -3.90357,
+        2.82652
+      ],
+      "after_m": [
+        -3.90357,
+        1.2415
+      ]
+    },
+    {
+      "location": "30 Dr at 30 St",
+      "source_id": "10225000511.0",
+      "uv": [
+        219.7757,
+        105.6512
+      ],
+      "observation": [
+        222,
+        105
+      ],
+      "before_m": [
+        1.06848,
+        0.34403
+      ],
+      "after_m": [
+        1.06848,
+        -1.24099
+      ]
+    },
+    {
+      "location": "31 Ave at 33 St",
+      "source_id": "10225004192.0",
+      "uv": [
+        508.7977,
+        496.6345
+      ],
+      "observation": [
+        507,
+        494
+      ],
+      "before_m": [
+        -0.86355,
+        1.39189
+      ],
+      "after_m": [
+        -0.86355,
+        -0.19313
+      ]
+    },
+    {
+      "location": "31 Ave at 33 St",
+      "source_id": "10225007060.0",
+      "uv": [
+        513.8903,
+        532.4841
+      ],
+      "observation": [
+        518,
+        531
+      ],
+      "before_m": [
+        1.9742,
+        0.78409
+      ],
+      "after_m": [
+        1.9742,
+        -0.80093
+      ]
+    },
+    {
+      "location": "31 Ave at 35 St",
+      "source_id": "10225008891.0",
+      "uv": [
+        791.8639,
+        652.7238
+      ],
+      "observation": [
+        788,
+        650
+      ],
+      "before_m": [
+        -1.85611,
+        1.43908
+      ],
+      "after_m": [
+        -1.85611,
+        -0.14594
+      ]
+    },
+    {
+      "location": "31 Ave at 35 St",
+      "source_id": "10225000687.0",
+      "uv": [
+        794.8555,
+        686.5023
+      ],
+      "observation": [
+        800,
+        684
+      ],
+      "before_m": [
+        2.47126,
+        1.32206
+      ],
+      "after_m": [
+        2.47126,
+        -0.26296
+      ]
+    },
+    {
+      "location": "Broadway at 32 St",
+      "source_id": "10225004068.0",
+      "uv": [
+        39.0775,
+        917.458
+      ],
+      "observation": [
+        36,
+        916
+      ],
+      "before_m": [
+        -1.47836,
+        0.77031
+      ],
+      "after_m": [
+        -1.47836,
+        -0.8147
+      ]
+    },
+    {
+      "location": "Broadway at 32 St",
+      "source_id": "10225004891.0",
+      "uv": [
+        43.1449,
+        952.1999
+      ],
+      "observation": [
+        45,
+        950
+      ],
+      "before_m": [
+        0.89111,
+        1.16227
+      ],
+      "after_m": [
+        0.89111,
+        -0.42275
+      ]
+    }
+  ],
+  "candidate": {
+    "coverage": "complete",
+    "jpg_sha256": "476c12e35e6b7c67b39558d7959b2416810cc2a64fdb6c8d70a51dd24ef268ad"
+  }
+}

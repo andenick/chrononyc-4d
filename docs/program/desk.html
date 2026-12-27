@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ChronoNYC 4D · Inspection desk</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f2eb;color:#183433;font:15px/1.48 system-ui,sans-serif}
+header{background:#123533;color:white}
+header div,main{max-width:1380px;margin:auto;padding:18px 28px}
+header div,.row,nav{display:flex;align-items:center;gap:10px;justify-content:space-between;flex-wrap:wrap}
+header strong{font-size:20px;letter-spacing:-.7px}
+header span,small{text-transform:uppercase;letter-spacing:1.4px;font-size:12px;font-weight:bold}
+header b{color:#91dec3}
+main{padding-top:24px}
+h1,h2,p{margin:0}h1{font:normal clamp(26px,3vw,41px)/1.1 Georgia,serif}
+h2{font-size:19px;margin:12px 0}
+button,select{color:inherit;background:transparent;border:1px solid #a1b2a8;border-radius:5px;font:inherit;min-height:44px;padding:9px 13px;cursor:pointer;max-width:100%}
+button[aria-pressed=true],button:hover{background:#164b46;color:white}
+:focus-visible{outline:3px solid #cc6834;outline-offset:2px}
+nav{justify-content:flex-start;gap:6px}
+main>.row{margin-bottom:16px}
+article{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:24px;margin-top:22px}
+#stage{background:#0e2026;display:grid;position:relative;height:clamp(325px,63vh,790px)}
+img{object-fit:contain;width:100%;height:100%;position:absolute}
+#b{clip-path:inset(0 50% 0 0)}
+#edge{background:white;width:2px;pointer-events:none;position:absolute;inset-block:0;left:50%;box-shadow:0 0 4px #16312e}
+#slide{width:100%;accent-color:#164b46;min-height:35px;margin:3px 0}
+aside{min-width:0;overflow-wrap:anywhere}
+aside p{margin:10px 0}
+#note{padding-left:14px;border-left:3px solid #b55528}
+#counter,#score{font-variant-numeric:tabular-nums;color:#405957}
+#families{margin-top:28px;padding:18px 0;border-top:1px solid #a1b2a8}
+#families select{width:100%;margin:12px 0}
+#family-info{white-space:pre-line;overflow-wrap:anywhere;max-width:88ch}
+#open{color:#9d431c}
+summary{cursor:pointer;font-weight:600;padding:10px 0}code{font-size:12px}
+footer{margin-top:20px;font-size:13px;color:#4a605c;max-width:105ch}
+@media(max-width:810px){
+ header div,main{padding:12px 14px}
+ header div{gap:2px}header span{font-size:10px}
+ article{display:flex;flex-direction:column;gap:12px;margin-top:12px}
+ #stage{height:44dvh;min-height:240px}
+ nav button{flex:1 1 auto}button,select{font-size:14px;padding:7px}
+ main>.row{margin-bottom:10px}
+ #left,#right{flex:1}
+ #area{width:100%}
+ h2{margin:8px 0}
+}
+</style>
+<header><div><strong>ChronoNYC <b>4D</b></strong><span>Private inspection · R1 open</span></div></header>
+<main>
+<div class="row"><h1>Compare the evidence</h1><select id="area" aria-label="Neighborhood"></select></div>
+<div class="row"><nav aria-label="Comparison type"><button value="plan">Fixed scale</button><button value="inventory">Modern records</button><button value="date">Date corrections</button></nav>
+<select id="size" aria-label="Capture layout"><option value="1440">Desktop · 1440</option><option value="390">Touch simulation · 390</option></select></div>
+<article>
+<section>
+<div id="stage"><img id="a" alt="Reference"><img id="b" alt="Current capture"><div id="edge"></div></div>
+<input id="slide" aria-label="Amount of the current app shown" type="range" value="50" min="0" max="100">
+<div class="row"><button id="left">Source only</button><button id="right">App only</button></div>
+</section>
+<aside>
+<div class="row"><button id="prev" aria-label="Previous view">←</button><b id="counter"></b><button id="next" aria-label="Next view">→</button></div>
+<div aria-live="polite"><h2 id="name"></h2><small id="year"></small></div>
+<p id="note"></p>
+<p id="score"></p><p id="method"></p>
+<details><summary>Capture details</summary><p id="capture"></p><code id="sha"></code></details>
+<p id="open">No historical approval. Images, records and construction dates can disagree.</p>
+</aside>
+</article>
+<section id="families">
+<small>Camera register · 0 of 48 accepted</small>
+<h2>What remains to be verified here</h2>
+<select id="family" aria-label="Camera assignment"></select>
+<p id="family-info"></p>
+</section>
+<footer>Captured in the built private viewer. NYC Office of Technology and Innovation aerial mosaics used under CC BY 4.0 (creativecommons.org/licenses/by/4.0/), cropped and projected. Display copies compressed. The offset control shifts the projected image 24 pixels. A high match tests display, not ground registration. Exact PNG digests refer to the original captures.</footer>
+</main>
+<script>
+const data=/*DATA*/null;
+const get=id=>document.getElementById(id);
+const write=(id,t)=>get(id).textContent=t;
+let index=0,mode="plan",rows=[];
+function split(){
+ const n=get("slide").value;
+ get("b").style.clipPath="inset(0 "+(100-n)+"% 0 0)";
+ get("edge").style.left=n+"%";
+ get("edge").hidden=n==="0"||n==="100";
+}
+function explain(){
+ const family=data.families.find(f=>f.id===get("family").value);
+ const exists=data.items.some(r=>r.family===family.id);
+ write("family-info",[
+  exists?"Partial plan captures in this set. Verification remains open.":"No fixed plan for this assignment in this set.",
+  "Period · "+family.epoch,"View · "+family.view,"Sources · "+family.reference,"Test · "+family.comparison,
+  "Risk · "+family.defect_test,"Required evidence · "+family.acceptance
+ ].join("\n"));
+}
+function show(){
+ const row=rows[index],date=mode==="date";
+ write("name",row.name);
+ write("year",date?row.date+" records · "+row.source+" aerial":row.date+" aerial"+(row.family?" · "+row.family:""));
+ write("counter",(index+1)+" of "+rows.length);
+ write("note",row.note);
+ write("left",date?"Previous filter":"Source only");
+ write("right",date?"Corrected filter":"App only");
+ write("score",date?"Selected outline · "+(row.prior?"shown":"withheld")+" → "+(row.shown?"shown":"withheld"):
+   "Projection match "+row.score.toFixed(3)+" · Offset control "+row.negative.toFixed(3));
+ write("method",date?"Switch between the previous and corrected record filters. The photo year stays fixed. The layout can shift as the explanation changes.":
+   "Drag right to reveal the app over the same aerial projected separately. Orange marks a selected modern record where geometry is available.");
+ write("capture",row.capture);
+ write("sha","SHA-256 "+row.sha);
+ get("a").src=row.a; get("b").src=row.b;
+ get("a").alt=date?"Previous record filter":"Aerial projected to the capture";
+ get("b").alt=date?"Corrected record filter":"Actual captured stage";
+ get("slide").hidden=date;
+ get("slide").value=date?100:50;
+ if(row.family)get("family").value=row.family;
+ explain();split();
+}
+function refresh(){
+ rows=data.items.filter(r=>r.area===get("area").value&&r.mode===mode&&String(r.width)===get("size").value);
+ index=0;
+ for(const b of document.querySelectorAll("nav button"))b.setAttribute("aria-pressed",String(mode===b.value));
+ get("family").replaceChildren();
+ for(const f of data.families.filter(f=>f.area===get("area").value))get("family").add(new Option(f.id+" · "+f.subject,f.id));
+ show();
+}
+if(data){
+ for(const [key,name] of Object.entries(data.names))get("area").add(new Option(name,key));
+ for(const b of document.querySelectorAll("nav button"))b.onclick=()=>{mode=b.value;refresh()};
+ get("area").onchange=get("size").onchange=refresh;
+ get("prev").onclick=()=>{index=(index+rows.length-1)%rows.length;show()};
+ get("next").onclick=()=>{index=(index+1)%rows.length;show()};
+ get("family").onchange=explain;get("slide").oninput=split;
+ get("left").onclick=()=>{get("slide").value=0;split()};
+ get("right").onclick=()=>{get("slide").value=100;split()};
+ refresh();
+}
+</script>
+</html>

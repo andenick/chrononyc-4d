@@ -1,0 +1,202 @@
+[
+  {
+    "id": "F-QN01-01",
+    "finding": "GAHS is a finding aid. The Astoria and Queens Rumsey index returned three 1873 Beers entries and a 2012 map. No Hyde/Bromley hit in the bounded search. Harlem sheets give district context only.",
+    "limitation": "The target 1890–1930 span and street succession remain unsupported. LOC catalog requests returned 403.",
+    "next": "Verify a First Ward index and sheet against a borough change order and two parcel ties on both sides of renumbering.",
+    "evidence": [
+      "QNC-hist-gahs",
+      "QNC-GUIDES",
+      "QNC-GUIDES2",
+      "QNC-GUIDES3",
+      "QNC-MAPIA",
+      "QNC-LIBNY",
+      "QNC-QNMAP",
+      "QNC-QNST"
+    ]
+  },
+  {
+    "id": "F-QN03-01",
+    "finding": "Brooklyn Public Library directory metadata and three OCR files cover 1924 and 1927. Presbyterian text has ambiguous district context. The 1931 search returned four Brooklyn titles.",
+    "limitation": "OCR is degraded. A Brooklyn title alone cannot confirm Queens coverage. No verified corner or institutional attribution.",
+    "next": "Locate an institutional heading in a dated Queens edition and match certified cross streets with a separate institutional register.",
+    "evidence": [
+      "QNC-DIRIA",
+      "QNC-D24",
+      "QNC-D27",
+      "QNC-D27B",
+      "QNC-T24",
+      "QNC-T27",
+      "QNC-T27B",
+      "QNC-TD31",
+      "QNC-DIR",
+      "QNC-CHURCHIA"
+    ]
+  },
+  {
+    "id": "F-QN06-02",
+    "finding": "South of 31 Ave between 33 and 34 the 1924 crop shows open ground and thin paths. By 1951 the frontage has repeated roof forms. North already shows mixed light forms and gaps in 1924. Later roof texture remains nonuniform. Three A1 certificate rows concern two jobs at 33-17 and 33-20.",
+    "limitation": "The current 1924 construction attributes on the south side conflict with open areas in the source layer. No exact exposure dates, historical registration, party walls or original occupancy established.",
+    "next": "Check early building folders by 0623 and 0625 lot. Separate 33-17 BIN 4436882 from 4436883/4 on the same lot. Recheck passage widths with oblique controls.",
+    "evidence": [
+      "QNC-CERT",
+      "QNC-ADDR",
+      "QNC-OLD",
+      "QNC-JOB",
+      "QNC-QNST",
+      "QNC-O1924",
+      "QNC-O1951",
+      "QNC-O1996",
+      "QNC-O2024"
+    ]
+  },
+  {
+    "id": "F-QN07-02",
+    "finding": "Seven address points identify three distinct returns. Legacy approvals on 4009053 include 33-01 31 Ave and 30-95 33 St. DOB NOW records 31-05 33 St and 33-02 31 Ave on 4008898. Legacy work on 4008438 identifies 31-04 33 St.",
+    "limitation": "An address association provides no doorway or sign position. No opening schedule, party-wall plan or reliable 1927 crosswalk was recovered.",
+    "next": "Keep each BIN and base BBL separate. Seek approved elevation sheets for the named jobs and a dated, permitted street view.",
+    "evidence": [
+      "QNC-ADDR",
+      "QNC-FP",
+      "QNC-JOB",
+      "QNC-BNEW",
+      "QNC-CERT",
+      "QNC-QNST"
+    ]
+  },
+  {
+    "id": "F-QN08-01",
+    "finding": "Current line sample nearest the anchor is 153.77 m away. The nearest sampled structure polygon is 269.90 m away. Central Park maps support a western corridor along 31 St between the Broadway and 30 Ave labels.",
+    "limitation": "The layers describe distinct objects. The structure sample is bounded. Neither distance fixes a pier, historic track elevation or construction year.",
+    "next": "Require a stationing plan for Broadway to 30 Ave with pier IDs, survey datum and alteration history. Exclude any elevated structure at 33 St.",
+    "evidence": [
+      "QNC-QNLINES",
+      "QNC-QNRAILBIG",
+      "QNC-RAILMETA",
+      "QNC-LINEMETA",
+      "QNC-TRANSIT",
+      "QNC-ANNUAL",
+      "QNC-M137165",
+      "QNC-CENTRAL",
+      "QNC-QNST",
+      "QNC-MUSE"
+    ]
+  },
+  {
+    "id": "F-QN09-01",
+    "finding": "The previous Oregon result remains out of jurisdiction. Bounded IA newspaper and local institutional searches yielded no matching title. New York newspaper portals did not yield usable holdings.",
+    "limitation": "No verified local milestone supports a narrow issue search. A failed catalog lookup cannot establish newspaper silence.",
+    "next": "Use a Queens-specific issue catalog after certifying the institution and address, then check dated articles and a second municipal record.",
+    "evidence": [
+      "QNC-IAQNEWS",
+      "QNC-CHURCHIA",
+      "QNC-NEWSIA",
+      "QNC-PRESSIA",
+      "QNC-PRESSBOOK",
+      "QNC-NEWS",
+      "QNC-NEWST",
+      "QNC-HOLDINGS",
+      "QNC-QUEENSLOC"
+    ]
+  },
+  {
+    "id": "F-QN10-01",
+    "finding": "All four Harlem 1897 files and both Central Park editions contain the site. Harlem margins identify shoreline revision in 1924. Central Park 137165 uses 1966 topography, 1977 imagery and other sources, 1995 photoinspection and 1999 boundary revisions.",
+    "limitation": "Nominal map year and exposure year differ. Georeferenced raster CRS does not prove original survey datum. Rail and building symbols are generalized.",
+    "next": "Keep editions and print variants separate and reserve 31 Street controls for engineering drawings.",
+    "evidence": [
+      "QNC-QNTOPO",
+      "QNC-M129718",
+      "QNC-M129719",
+      "QNC-M129720",
+      "QNC-M129722",
+      "QNC-CENTRAL",
+      "QNC-M137165"
+    ]
+  },
+  {
+    "id": "F-QN11-01",
+    "finding": "DOT workshop dated 14 Sep 2023 page 9 shows an installed extension at 34 St. DOT art inventory dates Kaleidoscope 8 Jun 2023 to 8 May 2024 there. Two nearby 2022 curb-work permit rows show delinquent confirmation.",
+    "limitation": "Art dates and permit windows do not date the underlying extension. No 2022 acceptance recovered. 33 St workshop comments do not relocate the work.",
+    "next": "Keep seasonal use since 2020 separate. Obtain 34 St acceptance record and before/after surveyed edges.",
+    "evidence": [
+      "QNC-SEP",
+      "QNC-KAL",
+      "QNC-SIP34",
+      "QNC-hist-neighbors",
+      "QNC-DOTPDF"
+    ]
+  },
+  {
+    "id": "F-QN12-01",
+    "finding": "June 2024 gateway and shared street proposals meet at 33 St. The posted Phase 3 checklist includes daylighting and pedestrian safety islands. It excludes sidewalk widening. May 2026 materials discuss planned curb-loading changes.",
+    "limitation": "The checklist is for preimplementation review. Concept panels and plans for another phase lack verified striping stations.",
+    "next": "Hold precise paint, chicanes and permanent geometry for final signed striping and as-built dimensions on each segment.",
+    "evidence": [
+      "QNC-DOTCUR",
+      "QNC-DOTPDF",
+      "QNC-CHECK",
+      "QNC-PH2",
+      "QNC-EX"
+    ]
+  },
+  {
+    "id": "F-QN13-01",
+    "finding": "Three pairs of bike records have identical old and new geometry. Each retired III and began II on 23 Sep 2025. All three coincide with the 2025 DOT Phase 3 corridor whose recorded end date is also 23 Sep.",
+    "limitation": "Shared agency and geometry limit independence. The July announcement and fall inventory date do not identify paint application or acceptance.",
+    "next": "Use a single class transition per segment as inventory metadata. Seek completion tickets and inspection records before animating installation.",
+    "evidence": [
+      "QNC-BIKE3",
+      "QNC-SIPC",
+      "QNC-CORMETA",
+      "QNC-SIPN",
+      "QNC-DOT25",
+      "QNC-CHECK"
+    ]
+  },
+  {
+    "id": "F-QN15-01",
+    "finding": "Approval 214 covers 0067781 and 215 covers 0067896. Both permit Saturdays and Sundays 12:00–20:00 local 6 Apr through 29 Dec 2024. Tested both ends and outside dates.",
+    "limitation": "The approvals provide no evidence of actual operation. The organizer calendar and catalog search did not provide a dated cancellation ledger.",
+    "next": "Keep eligibility separate from observed barriers or activity. Require dated notices and separate later-year approvals.",
+    "evidence": [
+      "QNC-QNEV",
+      "QNC-EVT",
+      "QNC-BIKE3",
+      "QNC-CAL",
+      "QNC-CANCEL",
+      "QNC-SEP"
+    ]
+  },
+  {
+    "id": "F-QN16-01",
+    "finding": "The eight ramps at four distinct sidewalk polygons were surveyed 16–17 Mar 2018. All eight raw lengths are negative. The 2013 fixed seat is separate from six corral groups with 11 site IDs dated 25 Jun 2025.",
+    "limitation": "Site points are inventory observations. Sidewalk polygon boundaries may be outdated. No ramp lengths, ADA compliance, movable furniture or verified clearance follow.",
+    "next": "Preserve individual IDs grouped by source group_id. Verify each curb return, ramp and seat against a dated survey.",
+    "evidence": [
+      "QNC-RAMPT",
+      "QNC-RMETA",
+      "QNC-RACKG",
+      "QNC-RACKBC",
+      "QNC-RCK",
+      "QNC-QNSEAT",
+      "QNC-WALKT",
+      "QNC-WALKMETA",
+      "QNC-QNST"
+    ]
+  },
+  {
+    "id": "F-QN16-02",
+    "finding": "Tree census has 50 live records and one stump. One approved CITY pole reservation 27457 appears between 32 and 33 on 31 Ave without an installation date.",
+    "limitation": "A telecommunications reservation is no lighting schedule. No fixture height, lamp type or paired seasonal observation was recovered.",
+    "next": "Keep any illumination and canopy hypothetical. Require pole schedule, measured tree crowns and independent time-stamped seasonal light checks.",
+    "evidence": [
+      "QNC-QTREE",
+      "QNC-POST",
+      "QNC-PHONE",
+      "QNC-LFORM",
+      "QNC-LAMP",
+      "QNC-QNST"
+    ]
+  }
+]

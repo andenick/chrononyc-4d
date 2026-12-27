@@ -1,0 +1,679 @@
+{
+  "accepted": false,
+  "public": false,
+  "packets": {
+    "4920": {
+      "L4920_0-0-0-0": "920d38bb059878690eb2d76b048c4999a5d072e0846e31b20d2f08cf73ebdeda",
+      "L4920_1-1-1-0": "b5c7d47928ef767396ad5e8fec04a2a52ff11f6db552d1b4eee535b50848b14e",
+      "L4920_2-2-3-1": "febac2c61cd9ba2f1750bea7dabe8dcced259893dad4a1e474bd82be214487d0",
+      "L4920_3-5-6-3": "b9efe0505c9d77dea4878b7ceedbd5c5df3879c64a115927078bf6d102c678f9",
+      "L4920_4-10-12-7": "d3d059fbff510b65347eaede5b91554c1bf14e6c937b64f3abe69f419c52a6dd",
+      "L4920_5-20-25-15": "f813987bd77f20e99453a1bc0ad8901fe631828090a171ffb8f608dad4c65006",
+      "L4920_6-41-51-31": "67c0af6379ce9bcc53799bf9cea8b1596ca05d7f93fc6b9be45fa2db866f7d37",
+      "L4920_7-83-102-63": "bade069fd8cb95921d19196d709d2a08bffcf021e5dd834727f007d9d60aa04e",
+      "L4920_8-166-205-126": "1ab60f88381754eeef3b2e8d3622bfdcabc1aaf93d4793b93fc207ac7cf6ff69",
+      "L4920_8-167-205-126": "08c07dba3d64949abd7fc6dfeccd9320ee05277be8fc7b97eb1c4d94fa57b0d4",
+      "L4920_9-333-410-252": "b6614704849270e5d0aa17b9baf1f7c0a134beeb837f9ff3bbfb64fda433c403"
+    },
+    "9306": {
+      "L9306_0-0-0-0": "19a49ddf87e38767957877e4dfd22d6a073a75845e1558ac3765789f32b9b228",
+      "L9306_1-1-1-0": "92907e508a1987fa5d48fed9cd5944daf1fdf9036c8ae153e8b636491d6eb300",
+      "L9306_2-2-3-1": "07dd030d84929467d557d24cb292b5b81651e9480bae1f9d5e6e9b4ab04ee5f6",
+      "L9306_3-5-6-3": "dc0527fa1ddc0df17f49169d90d59d059c7d53cb2ebc6ad224a60d5053286df7",
+      "L9306_4-10-12-7": "bd1d32b61886c8d78e0c10a3679cf426d70b7cf94e7ff96f227a968986f4eaab",
+      "L9306_5-20-25-15": "1a8ed30c8ea85db20b655f6dcead9d074539ec1a126ec25e898671f8fd91883b",
+      "L9306_10-662-829-507": "dbdcfcb61a4642632496868b10142b3e02a86db1db9396ff893e6e3ebcdf94a2",
+      "L9306_10-662-830-507": "f1edd295de49d0512ca3519d696670e6109f525260a67958dfe826674186a36a",
+      "L9306_10-663-830-507": "6d3a469ec2217cadaefec69cca0736f3cde428dc9a2aae5ba81b6cb6b8d28e9c",
+      "L9306_10-664-829-507": "4d8a62644ecf40a4064db9a77ba84754ab55b5cdf4e47880e0519b91a7b8544d",
+      "L9306_6-41-51-31": "10d5bb6aeead73253a3391779c31de1db84757dedeff615a448135f8214c3c34",
+      "L9306_7-82-103-63": "ec791183e971b3d0060807a13d926d47cdd765c8d98521f041b55c4620b3c3cd",
+      "L9306_7-83-103-63": "c8847276a813fe01809c6b5d3424af66ea7d3dc0dd7b160f757dfb8f75b361d7",
+      "L9306_8-165-207-126": "0faaa5ab242dfd49961629ebb84c11cc77747625a908f326f144bcb496b56fb4",
+      "L9306_8-165-207-127": "d99969c77653a22278ab1b765e825eaf59eb7588758b9f3bc2282f1c2f7e0623",
+      "L9306_8-166-207-126": "4e7184d62c4ddbc18cc071ba2c94b5ade735c898846042cfee67ba5fbee95aeb",
+      "L9306_8-166-207-127": "e48206dc4adb5c218840b672e923d37eae59cce9509f036944f8b61ab07b5f5b",
+      "L9306_9-331-414-253": "27f38e941080a58765e23f3315d72fafd6152b44eed6e21db89a523eabd5b5da",
+      "L9306_9-331-415-253": "ba53f45c1062826e99a93abc4ca957c1d32844604af29969b1b85c8a7aadcacd",
+      "L9306_9-332-414-253": "2edb3106236da078d05506682fcbe2561be3feb57d6cc5fcf6eae77e4dc263c7"
+    }
+  },
+  "sites": {
+    "4920": {
+      "missing": [],
+      "rings": {
+        "root": {
+          "ground": 1018,
+          "median": 23.45,
+          "first": 4095,
+          "first_median": 24.75,
+          "split": 0.143,
+          "low": 23,
+          "interior": 54,
+          "interior_bad_ref": 56
+        },
+        "near": {
+          "ground": 436,
+          "median": 23.415,
+          "first": 1808,
+          "first_median": 24.975,
+          "split": 0.091,
+          "low": 22,
+          "interior": 53,
+          "interior_bad_ref": 58
+        },
+        "middle": {
+          "ground": 582,
+          "median": 23.52,
+          "first": 2287,
+          "first_median": 24.66,
+          "split": 0.184,
+          "low": 23,
+          "interior": 54,
+          "interior_bad_ref": 56
+        },
+        "outer": {
+          "ground": 720,
+          "median": 23.75,
+          "first": 2822,
+          "first_median": 24.39,
+          "split": 0.147,
+          "low": 23,
+          "interior": 54,
+          "interior_bad_ref": 55
+        },
+        "east": {
+          "ground": 425,
+          "median": 24.61,
+          "first": 2162,
+          "first_median": 25.59,
+          "split": 0.18,
+          "low": 23,
+          "interior": 56,
+          "interior_bad_ref": 61
+        },
+        "west": {
+          "ground": 593,
+          "median": 23.12,
+          "first": 1933,
+          "first_median": 23.65,
+          "split": 0.101,
+          "low": 22,
+          "interior": 52,
+          "interior_bad_ref": 54
+        },
+        "north": {
+          "ground": 468,
+          "median": 24.28,
+          "first": 1855,
+          "first_median": 25.18,
+          "split": 0.134,
+          "low": 23,
+          "interior": 55,
+          "interior_bad_ref": 61
+        },
+        "south": {
+          "ground": 550,
+          "median": 22.71,
+          "first": 2240,
+          "first_median": 23.345,
+          "split": 0.15,
+          "low": 21,
+          "interior": 50,
+          "interior_bad_ref": 53
+        }
+      },
+      "tests": [
+        {
+          "sample": "all",
+          "dx": 0,
+          "threshold": 1,
+          "eligible": 23,
+          "low": 23,
+          "n": 127,
+          "mean": 8.644
+        },
+        {
+          "sample": "all",
+          "dx": 0,
+          "threshold": 2,
+          "eligible": 23,
+          "low": 23,
+          "n": 127,
+          "mean": 8.644
+        },
+        {
+          "sample": "all",
+          "dx": 0,
+          "threshold": 4,
+          "eligible": 12,
+          "low": 12,
+          "n": 102,
+          "mean": 9.726
+        },
+        {
+          "sample": "all",
+          "dx": 0,
+          "threshold": 8,
+          "eligible": 6,
+          "low": 6,
+          "n": 68,
+          "mean": 11.054
+        },
+        {
+          "sample": "all",
+          "dx": 2,
+          "threshold": 1,
+          "eligible": 17,
+          "low": 14,
+          "n": 58,
+          "mean": 8.927
+        },
+        {
+          "sample": "all",
+          "dx": 2,
+          "threshold": 2,
+          "eligible": 14,
+          "low": 11,
+          "n": 55,
+          "mean": 9.287
+        },
+        {
+          "sample": "all",
+          "dx": 2,
+          "threshold": 4,
+          "eligible": 6,
+          "low": 4,
+          "n": 37,
+          "mean": 11.166
+        },
+        {
+          "sample": "all",
+          "dx": 2,
+          "threshold": 8,
+          "eligible": 1,
+          "low": 1,
+          "n": 10,
+          "mean": 11.375
+        },
+        {
+          "sample": "all",
+          "dx": 20,
+          "threshold": 1,
+          "eligible": 22,
+          "low": 22,
+          "n": 111,
+          "mean": 9.063
+        },
+        {
+          "sample": "all",
+          "dx": 20,
+          "threshold": 2,
+          "eligible": 22,
+          "low": 22,
+          "n": 111,
+          "mean": 9.063
+        },
+        {
+          "sample": "all",
+          "dx": 20,
+          "threshold": 4,
+          "eligible": 17,
+          "low": 17,
+          "n": 99,
+          "mean": 9.171
+        },
+        {
+          "sample": "all",
+          "dx": 20,
+          "threshold": 8,
+          "eligible": 3,
+          "low": 3,
+          "n": 27,
+          "mean": 10.543
+        },
+        {
+          "sample": "single",
+          "dx": 0,
+          "threshold": 1,
+          "eligible": 23,
+          "low": 23,
+          "n": 124,
+          "mean": 8.427
+        },
+        {
+          "sample": "single",
+          "dx": 0,
+          "threshold": 2,
+          "eligible": 23,
+          "low": 23,
+          "n": 124,
+          "mean": 8.427
+        },
+        {
+          "sample": "single",
+          "dx": 0,
+          "threshold": 4,
+          "eligible": 12,
+          "low": 12,
+          "n": 99,
+          "mean": 9.487
+        },
+        {
+          "sample": "single",
+          "dx": 0,
+          "threshold": 8,
+          "eligible": 6,
+          "low": 6,
+          "n": 66,
+          "mean": 10.92
+        },
+        {
+          "sample": "single",
+          "dx": 2,
+          "threshold": 1,
+          "eligible": 17,
+          "low": 14,
+          "n": 55,
+          "mean": 8.477
+        },
+        {
+          "sample": "single",
+          "dx": 2,
+          "threshold": 2,
+          "eligible": 14,
+          "low": 11,
+          "n": 52,
+          "mean": 8.831
+        },
+        {
+          "sample": "single",
+          "dx": 2,
+          "threshold": 4,
+          "eligible": 6,
+          "low": 4,
+          "n": 34,
+          "mean": 10.635
+        },
+        {
+          "sample": "single",
+          "dx": 2,
+          "threshold": 8,
+          "eligible": 1,
+          "low": 1,
+          "n": 9,
+          "mean": 11.648
+        },
+        {
+          "sample": "single",
+          "dx": 20,
+          "threshold": 1,
+          "eligible": 12,
+          "low": 12,
+          "n": 16,
+          "mean": 3.537
+        },
+        {
+          "sample": "single",
+          "dx": 20,
+          "threshold": 2,
+          "eligible": 4,
+          "low": 4,
+          "n": 8,
+          "mean": 3.461
+        },
+        {
+          "sample": "single",
+          "dx": 20,
+          "threshold": 4,
+          "eligible": 0,
+          "low": 0,
+          "n": 0,
+          "mean": null
+        },
+        {
+          "sample": "single",
+          "dx": 20,
+          "threshold": 8,
+          "eligible": 0,
+          "low": 0,
+          "n": 0,
+          "mean": null
+        }
+      ],
+      "spot": {
+        "(4, -72)": [
+          2,
+          2.18
+        ],
+        "(1, -65)": [
+          0,
+          null
+        ],
+        "(-5, -65)": [
+          3,
+          20.87
+        ]
+      },
+      "base": 23.45
+    },
+    "9306": {
+      "missing": [],
+      "rings": {
+        "root": {
+          "ground": 5541,
+          "median": 23.5,
+          "first": 11589,
+          "first_median": 25.41,
+          "split": 0.312,
+          "low": 18,
+          "interior": 82,
+          "interior_bad_ref": 91
+        },
+        "near": {
+          "ground": 2530,
+          "median": 23.57,
+          "first": 5246,
+          "first_median": 25.77,
+          "split": 0.379,
+          "low": 18,
+          "interior": 82,
+          "interior_bad_ref": 91
+        },
+        "middle": {
+          "ground": 3011,
+          "median": 23.43,
+          "first": 6343,
+          "first_median": 25.22,
+          "split": 0.256,
+          "low": 18,
+          "interior": 82,
+          "interior_bad_ref": 91
+        },
+        "outer": {
+          "ground": 4118,
+          "median": 23.9,
+          "first": 7420,
+          "first_median": 24.745,
+          "split": 0.216,
+          "low": 18,
+          "interior": 82,
+          "interior_bad_ref": 88
+        },
+        "east": {
+          "ground": 2499,
+          "median": 24.48,
+          "first": 5667,
+          "first_median": 26.62,
+          "split": 0.371,
+          "low": 19,
+          "interior": 85,
+          "interior_bad_ref": 92
+        },
+        "west": {
+          "ground": 3042,
+          "median": 23.2,
+          "first": 5922,
+          "first_median": 23.95,
+          "split": 0.254,
+          "low": 18,
+          "interior": 81,
+          "interior_bad_ref": 83
+        },
+        "north": {
+          "ground": 2784,
+          "median": 24.29,
+          "first": 5505,
+          "first_median": 25.47,
+          "split": 0.353,
+          "low": 19,
+          "interior": 85,
+          "interior_bad_ref": 91
+        },
+        "south": {
+          "ground": 2757,
+          "median": 22.78,
+          "first": 6084,
+          "first_median": 24.13,
+          "split": 0.274,
+          "low": 17,
+          "interior": 80,
+          "interior_bad_ref": 84
+        }
+      },
+      "tests": [
+        {
+          "sample": "all",
+          "dx": 0,
+          "threshold": 1,
+          "eligible": 23,
+          "low": 18,
+          "n": 237,
+          "mean": 9.426
+        },
+        {
+          "sample": "all",
+          "dx": 0,
+          "threshold": 2,
+          "eligible": 23,
+          "low": 18,
+          "n": 237,
+          "mean": 9.426
+        },
+        {
+          "sample": "all",
+          "dx": 0,
+          "threshold": 4,
+          "eligible": 22,
+          "low": 17,
+          "n": 234,
+          "mean": 9.518
+        },
+        {
+          "sample": "all",
+          "dx": 0,
+          "threshold": 8,
+          "eligible": 15,
+          "low": 10,
+          "n": 191,
+          "mean": 10.975
+        },
+        {
+          "sample": "all",
+          "dx": 2,
+          "threshold": 1,
+          "eligible": 23,
+          "low": 19,
+          "n": 216,
+          "mean": 6.716
+        },
+        {
+          "sample": "all",
+          "dx": 2,
+          "threshold": 2,
+          "eligible": 23,
+          "low": 19,
+          "n": 216,
+          "mean": 6.716
+        },
+        {
+          "sample": "all",
+          "dx": 2,
+          "threshold": 4,
+          "eligible": 22,
+          "low": 18,
+          "n": 213,
+          "mean": 6.818
+        },
+        {
+          "sample": "all",
+          "dx": 2,
+          "threshold": 8,
+          "eligible": 16,
+          "low": 12,
+          "n": 177,
+          "mean": 7.728
+        },
+        {
+          "sample": "all",
+          "dx": 20,
+          "threshold": 1,
+          "eligible": 23,
+          "low": 23,
+          "n": 253,
+          "mean": 12.897
+        },
+        {
+          "sample": "all",
+          "dx": 20,
+          "threshold": 2,
+          "eligible": 23,
+          "low": 23,
+          "n": 253,
+          "mean": 12.897
+        },
+        {
+          "sample": "all",
+          "dx": 20,
+          "threshold": 4,
+          "eligible": 23,
+          "low": 23,
+          "n": 253,
+          "mean": 12.897
+        },
+        {
+          "sample": "all",
+          "dx": 20,
+          "threshold": 8,
+          "eligible": 22,
+          "low": 22,
+          "n": 246,
+          "mean": 13.021
+        },
+        {
+          "sample": "single",
+          "dx": 0,
+          "threshold": 1,
+          "eligible": 23,
+          "low": 18,
+          "n": 171,
+          "mean": 6.871
+        },
+        {
+          "sample": "single",
+          "dx": 0,
+          "threshold": 2,
+          "eligible": 23,
+          "low": 18,
+          "n": 171,
+          "mean": 6.871
+        },
+        {
+          "sample": "single",
+          "dx": 0,
+          "threshold": 4,
+          "eligible": 17,
+          "low": 14,
+          "n": 156,
+          "mean": 6.75
+        },
+        {
+          "sample": "single",
+          "dx": 0,
+          "threshold": 8,
+          "eligible": 9,
+          "low": 6,
+          "n": 110,
+          "mean": 8.542
+        },
+        {
+          "sample": "single",
+          "dx": 2,
+          "threshold": 1,
+          "eligible": 23,
+          "low": 21,
+          "n": 181,
+          "mean": 5.463
+        },
+        {
+          "sample": "single",
+          "dx": 2,
+          "threshold": 2,
+          "eligible": 23,
+          "low": 21,
+          "n": 181,
+          "mean": 5.463
+        },
+        {
+          "sample": "single",
+          "dx": 2,
+          "threshold": 4,
+          "eligible": 20,
+          "low": 18,
+          "n": 172,
+          "mean": 5.512
+        },
+        {
+          "sample": "single",
+          "dx": 2,
+          "threshold": 8,
+          "eligible": 11,
+          "low": 9,
+          "n": 118,
+          "mean": 7.108
+        },
+        {
+          "sample": "single",
+          "dx": 20,
+          "threshold": 1,
+          "eligible": 21,
+          "low": 21,
+          "n": 73,
+          "mean": 12.566
+        },
+        {
+          "sample": "single",
+          "dx": 20,
+          "threshold": 2,
+          "eligible": 18,
+          "low": 18,
+          "n": 70,
+          "mean": 12.66
+        },
+        {
+          "sample": "single",
+          "dx": 20,
+          "threshold": 4,
+          "eligible": 8,
+          "low": 8,
+          "n": 46,
+          "mean": 13.61
+        },
+        {
+          "sample": "single",
+          "dx": 20,
+          "threshold": 8,
+          "eligible": 2,
+          "low": 2,
+          "n": 16,
+          "mean": 13.581
+        }
+      ],
+      "spot": {
+        "(4, -72)": [
+          7,
+          2.17
+        ],
+        "(1, -65)": [
+          3,
+          -0.46
+        ],
+        "(-5, -65)": [
+          15,
+          20.83
+        ]
+      },
+      "base": 23.5
+    }
+  }
+}

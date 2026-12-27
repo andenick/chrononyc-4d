@@ -1,0 +1,7 @@
+{
+ "purpose":"Additional camera and interval checks after reading camera/design.json and CameraReview.ts and before inspecting saved ID or depth frames. Matrix and pose tests supplement the predeclared visibility challenge.",
+ "conditions":"Near .1 m, far 2000 m. Reconstruct 38 station poses and 103 date/pose combinations. Accept <=.001 m eye or target rounding difference, <=1e-8 rotation, projection or inverse-view matrix element error. Verify both Queens records in each overlaid scene including when only one projects. Use center of model bounds except midpoint of individual plan centroids for Queens. Independently calculate local grid convergence. Compare repeated pose displacements at the stated date. Judge the supplied frame set explicitly when the full agenda is not rendered.",
+ "minimum_control":"Require 99% stable interior ID accuracy and a 50 mm p95 camera-axis error on agreed foreground. Apply stricter design.json checks separately. Challenge the declared color key and a withheld date.",
+ "agreement":"Two independent implementations share the single set of input rows, source bytes, named stations, reader-supplied camera poses and intended colors. This check concerns software behavior only.",
+ "accepted":false,"public":false
+}

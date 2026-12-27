@@ -1,0 +1,12 @@
+{
+ "base":"09c7badf29b8f4b5d0b14763441928694baa1932",
+ "rounds_accepted":0,
+ "historical_approval":false,
+ "public":false,
+ "prior":{"full":"4851519a5623bcc9ade8dbcbe21d6b885c6c1837430a7b8faaa373f6ef39c677","compact":"a12660c45dab554e900508ca09d6fabbf2afefbf15e50728cafe8fcd6c902286","scene":"b58bc53d1ff5f33e3828b396b47b085d756f335bb608b1b075fefefcf5ec0945","glb":"2211017c4391d43790ccf065b35705a6163cfc55037a25ade0534c6b1ac4a69a"},
+ "known":"1500 Boston Road, BIN 2010278. Existing application and R1AB crops show a possible recess. Pilot team design known before this analysis. Later imagery cannot establish a 1977 roof.",
+ "test":"Project every triangle of the delivered GLB along local up at one metre grid centers over x [-21,27) and north [-88,-32). Height relative to minimum mesh elevation. Report all coincident, missing and surplus cells vs the city outline. Assess only roof cells with centers at least 1 m inside that outline, both surveys with >=2 returns. Inspect the vertical datum and reject absolute comparison if mesh origin is not a defensible sill.",
+ "competing":"Compare shape after removing median biases separately in each field. Use matched cell counts, MAE and signed residual. Prespecify a probe that uses earlier measured medians instead of mesh heights, and a negative using those medians shifted 4 m east. Evaluate only common support in 2017. Require >=40 matched bins and MAE improvement >=0.50 m vs each alternative to label the diagnostic more predictive. Never update historical assets from this experiment.",
+ "viewer":"Expose existing geometry, independent measurements, translated control and no-data bins. Require replay at desktop and phone widths, keyboard movement, evidence years and independent inspection. Verify correct roof and source identities, keep 1977 separate, restore original path, zero healthy console errors. Preserve protected paths, gates and compact content. Keep all open findings visible.",
+ "limits":"First returns include structures and canopy. A shift of one observation to compare survey shapes has no cadastral meaning. Diagnostic results do not authorize approval."
+}

@@ -1,0 +1,247 @@
+[
+  {
+    "key": "AWS",
+    "access": "metadata",
+    "public_export": false,
+    "url": "https://registry.opendata.aws/nara-1950-census/",
+    "utc": "2026-12-27T08:55:58.721808+00:00",
+    "http": 200,
+    "mime": "text/html",
+    "bytes": 7788,
+    "sha256": "d82a2e1ff7fffee1e6cf542dbe4def7ee1319afbead6cd56f6775c7a4434121c"
+  },
+  {
+    "key": "NARAGUIDE",
+    "access": "metadata",
+    "public_export": false,
+    "url": "https://www.archives.gov/developer/1950-census",
+    "utc": "2026-12-27T08:55:58.723291+00:00",
+    "http": 200,
+    "mime": "text/html; charset=utf-8",
+    "bytes": 114264,
+    "sha256": "9fc2fa959605aa6db2377055f03d1014367f45dc54c88ff70032d1d69a422f07"
+  },
+  {
+    "key": "NARA",
+    "access": "metadata",
+    "public_export": false,
+    "url": "https://www.archives.gov/research/census/1950/ed-maps",
+    "utc": "2026-12-27T08:55:19.715327+00:00",
+    "http": 200,
+    "mime": "text/html; charset=utf-8",
+    "bytes": 34579,
+    "sha256": "795a4c4f3093014ee7237a24e19a2e35c134afaa6b0a8acd5133ab5fed4a3416"
+  },
+  {
+    "key": "MAPQN",
+    "access": "metadata",
+    "public_export": false,
+    "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/?list-type=2&prefix=1950census-maps%2FNew_York%2FQueens&max-keys=80",
+    "utc": "2026-12-27T08:56:46.801319+00:00",
+    "http": 200,
+    "mime": "application/xml",
+    "bytes": 3833,
+    "sha256": "2ac1cd57bb8b989523fbe9df223d2786f4e271435d81f950beadda52c887a657"
+  },
+  {
+    "key": "QN-D",
+    "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census-maps/New_York/Queens/16-a2-025-04453d.jpg",
+    "access": "NARA 1950 US government publication, assess base map separately, internal reference only",
+    "public_export": false,
+    "utc": "2026-12-27T08:58:21.434107+00:00",
+    "cache_full": true,
+    "http": 200,
+    "bytes": 13967995,
+    "sha256": "91ce3056c6740144530d145455bec9cd6873309b9fce94c3f223fb56c910f845",
+    "dims": [
+      6504,
+      7492
+    ]
+  },
+  {
+    "key": "QNINDEX",
+    "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/metadata/html/ny.html",
+    "access": "US government map index, internal only",
+    "public_export": false,
+    "http": 206,
+    "range": [
+      15640000,
+      15844999
+    ],
+    "bytes": 205000,
+    "utc": "2026-12-27T08:59:34.416229+00:00",
+    "sha256": "567164a6d8c834129270c532c1fb7039e4cea5c28e0d103662132887ab24d360"
+  },
+  {
+    "key": "MNINDEX",
+    "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/metadata/html/ny.html",
+    "access": "US government map index, internal only",
+    "public_export": false,
+    "http": 206,
+    "range": [
+      11910000,
+      12489999
+    ],
+    "bytes": 580000,
+    "utc": "2026-12-27T08:59:34.847512+00:00",
+    "sha256": "099c79a4c63844f6ac6ed42ccf1df238f47b222d8799e3eb75526362a18c80bd"
+  },
+  {
+    "key": "QN-A",
+    "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census-maps/New_York/Queens/16-a2-025-04453a.jpg",
+    "access": "NARA 1950 US government publication, assess base map separately, internal reference only",
+    "public_export": false,
+    "utc": "2026-12-27T08:57:36.516969+00:00",
+    "cache_full": false,
+    "http": 200,
+    "bytes": 14781616,
+    "sha256": "292ee5473a81cad41e8981a16a5b5cc1a6bf4eea61db954ddbf777b4a959902a",
+    "dims": [
+      8348,
+      7492
+    ]
+  },
+  {
+    "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census-maps/New_York/Queens/16-a2-025-04453b.jpg",
+    "key": "viewB",
+    "access": "US Government map locator, internal reference only",
+    "public_export": false,
+    "range": [
+      0,
+      799999
+    ],
+    "utc": "2026-12-27T08:58:03.695673+00:00",
+    "http": 206,
+    "sha256": "c4f7ff2a2a6fa849500b77c151e491123ff0f3b6ee6f3113e0c808d39b44679a",
+    "bytes": 800000
+  },
+  {
+    "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census-maps/New_York/Queens/16-a2-025-04453c.jpg",
+    "key": "viewC",
+    "access": "US Government map locator, internal reference only",
+    "public_export": false,
+    "range": [
+      0,
+      799999
+    ],
+    "utc": "2026-12-27T08:58:03.697663+00:00",
+    "http": 206,
+    "sha256": "f3fda14c333c7b7bf7ec5e03f8402eb2a9424bc875d9dfaa5c5dd12163688597",
+    "bytes": 800000
+  },
+  {
+    "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census-maps/New_York/Queens/16-a2-025-04453d.jpg",
+    "key": "viewD",
+    "access": "US Government map locator, internal reference only",
+    "public_export": false,
+    "range": [
+      0,
+      799999
+    ],
+    "utc": "2026-12-27T08:58:04.255150+00:00",
+    "http": 206,
+    "sha256": "8a85d9505d8cb5e3ae021a2566a8eba2e0178d39a4e89d0e61ae4342daaae3c5",
+    "bytes": 800000
+  },
+  {
+    "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census-maps/New_York/Queens/16-a2-025-04453e.jpg",
+    "key": "viewE",
+    "access": "US Government map locator, internal reference only",
+    "public_export": false,
+    "range": [
+      0,
+      799999
+    ],
+    "utc": "2026-12-27T08:58:04.502076+00:00",
+    "http": 206,
+    "sha256": "2a65d5659de74c918f2eb87d37cf4075e8e4089d14722f1eadf645e8aba00799",
+    "bytes": 800000
+  },
+  {
+    "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census-maps/New_York/Queens/16-a2-025-04453j.jpg",
+    "key": "viewJ",
+    "access": "US Government map locator, internal reference only",
+    "public_export": false,
+    "range": [
+      0,
+      799999
+    ],
+    "utc": "2026-12-27T09:00:07.641450+00:00",
+    "http": 206,
+    "sha256": "13522942bcac555a6ebc3555be6dbc47bc39948aaeef59a16601a80f0e9d6aa1",
+    "bytes": 800000,
+    "cache_full": false
+  },
+  {
+    "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census-maps/New_York/Queens/16-a2-025-04453k.jpg",
+    "key": "viewK",
+    "access": "US Government map locator, internal reference only",
+    "public_export": false,
+    "range": [
+      0,
+      799999
+    ],
+    "utc": "2026-12-27T09:00:07.643572+00:00",
+    "http": 206,
+    "sha256": "06ac00413ef5e55e40ed3aee925d1d55d0e9a190ab1b8acc65501083d57144d3",
+    "bytes": 800000,
+    "cache_full": false
+  },
+  {
+    "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census-maps/New_York/Queens/16-a2-025-04453l.jpg",
+    "key": "viewL",
+    "access": "US Government map locator, internal reference only",
+    "public_export": false,
+    "range": [
+      0,
+      799999
+    ],
+    "utc": "2026-12-27T09:00:08.345326+00:00",
+    "http": 206,
+    "sha256": "6f199724dd3d5f9b5e423aa6ec467322b7828661dc8eba74b2e3726883f9906d",
+    "bytes": 800000,
+    "cache_full": false
+  },
+  {
+    "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census-maps/New_York/Queens/16-a2-025-04453m.jpg",
+    "key": "viewM",
+    "access": "US Government map locator, internal reference only",
+    "public_export": false,
+    "range": [
+      0,
+      799999
+    ],
+    "utc": "2026-12-27T09:00:08.342854+00:00",
+    "http": 206,
+    "sha256": "f41d89c35e0ba4beae5b0b5ce8cfeb7ea1db39c1c7be287dbcdb68bc1c55532c",
+    "bytes": 800000,
+    "cache_full": false
+  },
+  {
+    "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census-maps/New_York/Queens/16-a2-025-04453n.jpg",
+    "key": "viewN",
+    "access": "US Government map locator, internal reference only",
+    "public_export": false,
+    "range": [
+      0,
+      799999
+    ],
+    "utc": "2026-12-27T09:00:08.899880+00:00",
+    "http": 206,
+    "sha256": "2374eb5bcfb1f6aeec980f46070bf81d6f0672302ba8e36a6b368a3d7bee4e8a",
+    "bytes": 800000,
+    "cache_full": false
+  },
+  {
+    "key": "DCM",
+    "access": "public data",
+    "public_export": false,
+    "url": "https://data.cityofnewyork.us/resource/g6zj-tzgn.json?%24where=intersects%28the_geom%2C+%27POLYGON%28%28-73.9239+40.7624%2C-73.9205+40.7624%2C-73.9205+40.7652%2C-73.9239+40.7652%2C-73.9239+40.7624%29%29%27%29&%24select=street_nm%2Cold_st_nm%2Cstreetwidt%2Cthe_geom&%24limit=1000",
+    "utc": "2026-12-27T08:37:18.085261+00:00",
+    "http": 200,
+    "mime": "application/json;charset=utf-8",
+    "bytes": 5530,
+    "sha256": "03adc71faa6a50dcd5744ed1464b6e0c5364ab25e7001b1a692495e57b639ac2",
+    "cache": "r1s-atlas"
+  }
+]

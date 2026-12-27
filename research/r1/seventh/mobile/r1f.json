@@ -1,0 +1,2660 @@
+{
+  "public": false,
+  "historical_approval": false,
+  "index_sha256": "9792a95c20b7deeb0caa18ffd5c5323348223720d964e71843389adf71b6e6cd",
+  "scenes": {
+    "astoria_33_31": "2c16f265ceecbefac1b3850b22f445d1676a620f559c9ec4f4dc31b5b7e91b71",
+    "eastern_pkwy": "fd48490549c0a20bda26365b85a1db78fe6cbf4305ddcb1cef02fc27c4a22bfd"
+  },
+  "flows": [
+    {
+      "area": "astoria_33_31",
+      "width": 390,
+      "height": 844,
+      "scale": 150,
+      "bin": "4009053",
+      "year": "1947",
+      "checks_failed": [
+        "portrait obscured pixels 58",
+        "landscape page auto-scaled",
+        "landscape obscured pixels 267",
+        "paused-landscape page auto-scaled",
+        "paused-landscape overlapping pause alert",
+        "paused-landscape stale sidebar",
+        "paused-landscape white canvas",
+        "restored page auto-scaled",
+        "fault page auto-scaled",
+        "fault stale error message",
+        "retry page auto-scaled"
+      ],
+      "captures": {
+        "map": {
+          "box": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "stage": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "caption": [
+            8,
+            8,
+            302,
+            158.5625
+          ],
+          "tools": [
+            66.3359375,
+            333.8125,
+            323.6640625,
+            397.109375
+          ],
+          "label": "USGS edition \u00b7 1941-07-01 records \u00b7 Street offsets of tens of metres",
+          "notice": "635 candidates \u00b7 Year-based hypothesis only. Present shapes and heights can differ from past ones. Gaps do not establish vacancy.",
+          "source": "Central Park sheet \u00b7 1941 photography, 1943 roads. Street offsets reach tens of metres. Unsuitable for parcels, curbs or rail.",
+          "paused": false,
+          "state": "ready",
+          "year": "1947",
+          "pause": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "failed": false,
+          "navOverflow": 0,
+          "dateOverflow": 0,
+          "viewport": [
+            390,
+            844
+          ],
+          "dpr": 2,
+          "page_scale": 1,
+          "overflow": 0,
+          "css": [
+            390,
+            405
+          ],
+          "buffer": [
+            780,
+            810
+          ],
+          "pose": null,
+          "frame": "astoria_33_31-390-844-150-map.png",
+          "sha256": "bb0c7cb309f50359dddd2eaeb31ff891361c8082cfde9a429d6a14c102075f97",
+          "reference": "astoria_33_31-390-844-150-map-reference.png",
+          "reference_sha256": "f696b34896b5dbb007c33832c51012c65aa5e12eeddf41f26997b4d130acaebc",
+          "target": "orange",
+          "pixels": 690,
+          "obscured": 0,
+          "bounds": [
+            364,
+            370,
+            415,
+            439
+          ]
+        },
+        "portrait": {
+          "box": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "stage": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "caption": [
+            8,
+            8,
+            287.640625,
+            97.6875
+          ],
+          "tools": [
+            66.3359375,
+            333.8125,
+            323.6640625,
+            397.109375
+          ],
+          "label": "Aerial mosaic \u00b7 Modern record",
+          "notice": "Orange shows one modern record where available. No historic placement is implied. Lines stop at the source image boundary.",
+          "source": "Original area road mismatch 0.928 m RMSE. ",
+          "paused": false,
+          "state": "ready",
+          "year": "2024",
+          "pause": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "failed": false,
+          "navOverflow": 0,
+          "dateOverflow": 0,
+          "viewport": [
+            390,
+            844
+          ],
+          "dpr": 2,
+          "page_scale": 1,
+          "overflow": 0,
+          "css": [
+            390,
+            405
+          ],
+          "buffer": [
+            780,
+            810
+          ],
+          "pose": null,
+          "frame": "astoria_33_31-390-844-150-portrait.png",
+          "sha256": "cee0c69dfdc869a219503725237cfee83f276f72023d1ec94456ffb4f39d9cbf",
+          "reference": "astoria_33_31-390-844-150-portrait-reference.png",
+          "reference_sha256": "daec00836de58b6ab5fcc1e5ac1c60292b62e64e439491ea90c9a6f17464f104",
+          "target": "orange",
+          "pixels": 3138,
+          "obscured": 58,
+          "bounds": [
+            149,
+            184,
+            630,
+            625
+          ]
+        },
+        "landscape": {
+          "box": [
+            0,
+            74.296875,
+            673.328125,
+            390
+          ],
+          "stage": [
+            0,
+            74.296875,
+            673.328125,
+            390
+          ],
+          "caption": [
+            16,
+            90.296875,
+            301.640625,
+            187.984375
+          ],
+          "tools": [
+            187.9921875,
+            310.703125,
+            485.3203125,
+            374
+          ],
+          "label": "Aerial mosaic \u00b7 Modern record",
+          "notice": "Orange shows one modern record where available. No historic placement is implied. Lines stop at the source image boundary.",
+          "source": "Original area road mismatch 0.928 m RMSE. ",
+          "paused": false,
+          "state": "ready",
+          "year": "2024",
+          "pause": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "failed": false,
+          "navOverflow": 0,
+          "dateOverflow": 0,
+          "viewport": [
+            1021,
+            472
+          ],
+          "dpr": 2,
+          "page_scale": 0.8266405463218689,
+          "overflow": 0,
+          "css": [
+            673,
+            316
+          ],
+          "buffer": [
+            1346,
+            632
+          ],
+          "pose": null,
+          "frame": "astoria_33_31-390-844-150-landscape.png",
+          "sha256": "442d6a0a12e292d010898c55eb78041bc20ecb0a60d56a577773cee4195950a5",
+          "reference": "astoria_33_31-390-844-150-landscape-reference.png",
+          "reference_sha256": "6737e06444a3d1ccd83bdbda751667ab836c90f83a8305473f4092f3cf9dd9be",
+          "target": "orange",
+          "pixels": 1179,
+          "obscured": 267,
+          "bounds": [
+            399,
+            116,
+            712,
+            404
+          ]
+        },
+        "fixed": {
+          "box": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "stage": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "caption": [
+            8,
+            8,
+            146.890625,
+            97.6875
+          ],
+          "tools": [
+            66.3359375,
+            333.8125,
+            323.6640625,
+            397.109375
+          ],
+          "label": "Aerial mosaic",
+          "notice": "Registration unverified. Flight dates may vary across the mosaic.",
+          "source": "Original area road mismatch 0.928 m RMSE. ",
+          "paused": false,
+          "state": "ready",
+          "year": "2024",
+          "pause": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "failed": false,
+          "navOverflow": 0,
+          "dateOverflow": 0,
+          "viewport": [
+            390,
+            844
+          ],
+          "dpr": 2,
+          "page_scale": 1,
+          "overflow": 0,
+          "css": [
+            390,
+            405
+          ],
+          "buffer": [
+            780,
+            810
+          ],
+          "pose": {
+            "family": "V-QN-01",
+            "title": "33rd & 31st",
+            "basis": "Centerlines 9130, 9131, 24511 and 190748",
+            "width": 120,
+            "span": 119.9642297659255,
+            "north": -0.012287029549488798,
+            "center": [
+              0,
+              0
+            ],
+            "wgs84": [
+              -73.921881438,
+              40.763582639
+            ],
+            "height_datum": null,
+            "accepted": false,
+            "xyz": [
+              1.7201408539800527e-05,
+              -0.001399894321366446,
+              1399.9999999996567
+            ],
+            "quaternion": [
+              4.999905642659856e-07,
+              3.071738064167674e-09,
+              0.006143476129197695,
+              0.9999811286723365
+            ],
+            "near": 1,
+            "far": 4000,
+            "projection": [
+              0.016671636236088083,
+              0,
+              0,
+              0,
+              0,
+              0.016054168227344078,
+              0,
+              0,
+              0,
+              0,
+              -0.0005001250312578145,
+              0,
+              0,
+              0,
+              -1.0005001250312577,
+              1
+            ],
+            "css": [
+              390,
+              405
+            ],
+            "pixels": [
+              780,
+              810
+            ],
+            "dpr": 2,
+            "origin": "local scene metres",
+            "distortion": "none",
+            "crop": "full canvas"
+          },
+          "frame": "astoria_33_31-390-844-150-fixed.png",
+          "sha256": "82d8cff42e3f8e055dda53cae203518a62cac7b3ac19e3a91a0d1f570218706a"
+        },
+        "paused-landscape": {
+          "box": [
+            0,
+            74.296875,
+            673.328125,
+            390
+          ],
+          "stage": [
+            0,
+            74.296875,
+            673.328125,
+            390
+          ],
+          "caption": [
+            16,
+            90.296875,
+            189.203125,
+            187.984375
+          ],
+          "tools": [
+            187.9921875,
+            310.703125,
+            485.3203125,
+            374
+          ],
+          "label": "Graphics paused",
+          "notice": "Registration unverified. Flight dates may vary across the mosaic.",
+          "source": "",
+          "paused": true,
+          "state": "lost",
+          "year": "",
+          "pause": [
+            126.65625,
+            152.546875,
+            546.65625,
+            273.859375
+          ],
+          "failed": false,
+          "navOverflow": 0,
+          "dateOverflow": 0,
+          "viewport": [
+            1021,
+            472
+          ],
+          "dpr": 2,
+          "page_scale": 0.8266405463218689,
+          "overflow": 0,
+          "css": [
+            673,
+            316
+          ],
+          "buffer": [
+            780,
+            810
+          ],
+          "pose": null,
+          "frame": "astoria_33_31-390-844-150-paused-landscape.png",
+          "sha256": "362aec43f4849f864d4dd5e3d574ff455b4def6541c5739492ded7d0e4ee7957",
+          "white_pixels": 308581
+        },
+        "restored": {
+          "box": [
+            0,
+            74.296875,
+            673.328125,
+            390
+          ],
+          "stage": [
+            0,
+            74.296875,
+            673.328125,
+            390
+          ],
+          "caption": [
+            16,
+            90.296875,
+            160.890625,
+            187.984375
+          ],
+          "tools": [
+            187.9921875,
+            310.703125,
+            485.3203125,
+            374
+          ],
+          "label": "Aerial mosaic",
+          "notice": "Registration unverified. Flight dates may vary across the mosaic.",
+          "source": "Original area road mismatch 1.414 m RMSE. ",
+          "paused": false,
+          "state": "ready",
+          "year": "1996",
+          "pause": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "failed": false,
+          "navOverflow": 0,
+          "dateOverflow": 0,
+          "viewport": [
+            1021,
+            472
+          ],
+          "dpr": 2,
+          "page_scale": 0.8266405463218689,
+          "overflow": 0,
+          "css": [
+            673,
+            316
+          ],
+          "buffer": [
+            1346,
+            632
+          ],
+          "pose": {
+            "family": "V-QN-01",
+            "title": "33rd & 31st",
+            "basis": "Centerlines 9130, 9131, 24511 and 190748",
+            "width": 120,
+            "span": 119.9642297659255,
+            "north": -0.012287029549488798,
+            "center": [
+              0,
+              0
+            ],
+            "wgs84": [
+              -73.921881438,
+              40.763582639
+            ],
+            "height_datum": null,
+            "accepted": false,
+            "xyz": [
+              1.7201408539800527e-05,
+              -0.001399894321366446,
+              1399.9999999996567
+            ],
+            "quaternion": [
+              4.999905642659856e-07,
+              3.071738064167674e-09,
+              0.006143476129197695,
+              0.9999811286723365
+            ],
+            "near": 1,
+            "far": 4000,
+            "projection": [
+              0.016671636236088083,
+              0,
+              0,
+              0,
+              0,
+              0.03550636451546607,
+              0,
+              0,
+              0,
+              0,
+              -0.0005001250312578145,
+              0,
+              0,
+              0,
+              -1.0005001250312577,
+              1
+            ],
+            "css": [
+              673,
+              316
+            ],
+            "pixels": [
+              1346,
+              632
+            ],
+            "dpr": 2,
+            "origin": "local scene metres",
+            "distortion": "none",
+            "crop": "full canvas"
+          },
+          "frame": "astoria_33_31-390-844-150-restored.png",
+          "sha256": "1003a96b7b92d260b841836c49cbf889398838625e1af4f05b59d7af306ee536"
+        },
+        "fault": {
+          "box": [
+            0,
+            74.296875,
+            673.328125,
+            390
+          ],
+          "stage": [
+            0,
+            74.296875,
+            673.328125,
+            390
+          ],
+          "caption": [
+            16,
+            90.296875,
+            234.359375,
+            187.984375
+          ],
+          "tools": [
+            187.9921875,
+            310.703125,
+            485.3203125,
+            374
+          ],
+          "label": "Reference unavailable",
+          "notice": "Registration unverified. Flight dates may vary across the mosaic.",
+          "source": "Original area road mismatch 12.748 m RMSE. ",
+          "paused": false,
+          "state": "error",
+          "year": "",
+          "pause": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "failed": true,
+          "navOverflow": 0,
+          "dateOverflow": 0,
+          "viewport": [
+            1021,
+            472
+          ],
+          "dpr": 2,
+          "page_scale": 0.8266405463218689,
+          "overflow": 0,
+          "css": [
+            673,
+            316
+          ],
+          "buffer": [
+            1346,
+            632
+          ],
+          "pose": {
+            "family": "V-QN-01",
+            "title": "33rd & 31st",
+            "basis": "Centerlines 9130, 9131, 24511 and 190748",
+            "width": 120,
+            "span": 119.9642297659255,
+            "north": -0.012287029549488798,
+            "center": [
+              0,
+              0
+            ],
+            "wgs84": [
+              -73.921881438,
+              40.763582639
+            ],
+            "height_datum": null,
+            "accepted": false,
+            "xyz": [
+              1.7201408539800527e-05,
+              -0.001399894321366446,
+              1399.9999999996567
+            ],
+            "quaternion": [
+              4.999905642659856e-07,
+              3.071738064167674e-09,
+              0.006143476129197695,
+              0.9999811286723365
+            ],
+            "near": 1,
+            "far": 4000,
+            "projection": [
+              0.016671636236088083,
+              0,
+              0,
+              0,
+              0,
+              0.03550636451546607,
+              0,
+              0,
+              0,
+              0,
+              -0.0005001250312578145,
+              0,
+              0,
+              0,
+              -1.0005001250312577,
+              1
+            ],
+            "css": [
+              673,
+              316
+            ],
+            "pixels": [
+              1346,
+              632
+            ],
+            "dpr": 2,
+            "origin": "local scene metres",
+            "distortion": "none",
+            "crop": "full canvas"
+          },
+          "frame": "astoria_33_31-390-844-150-fault.png",
+          "sha256": "db090e2929dae07aec76b9319bda94d461be9e12d22db75d65ff72b53a701b07"
+        },
+        "retry": {
+          "box": [
+            0,
+            74.296875,
+            673.328125,
+            390
+          ],
+          "stage": [
+            0,
+            74.296875,
+            673.328125,
+            390
+          ],
+          "caption": [
+            16,
+            90.296875,
+            160.890625,
+            187.984375
+          ],
+          "tools": [
+            187.9921875,
+            310.703125,
+            485.3203125,
+            374
+          ],
+          "label": "Aerial mosaic",
+          "notice": "Registration unverified. Flight dates may vary across the mosaic.",
+          "source": "Original area road mismatch 12.748 m RMSE. ",
+          "paused": false,
+          "state": "ready",
+          "year": "1924",
+          "pause": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "failed": false,
+          "navOverflow": 0,
+          "dateOverflow": 0,
+          "viewport": [
+            1021,
+            472
+          ],
+          "dpr": 2,
+          "page_scale": 0.8266405463218689,
+          "overflow": 0,
+          "css": [
+            673,
+            316
+          ],
+          "buffer": [
+            1346,
+            632
+          ],
+          "pose": {
+            "family": "V-QN-01",
+            "title": "33rd & 31st",
+            "basis": "Centerlines 9130, 9131, 24511 and 190748",
+            "width": 120,
+            "span": 119.9642297659255,
+            "north": -0.012287029549488798,
+            "center": [
+              0,
+              0
+            ],
+            "wgs84": [
+              -73.921881438,
+              40.763582639
+            ],
+            "height_datum": null,
+            "accepted": false,
+            "xyz": [
+              1.7201408539800527e-05,
+              -0.001399894321366446,
+              1399.9999999996567
+            ],
+            "quaternion": [
+              4.999905642659856e-07,
+              3.071738064167674e-09,
+              0.006143476129197695,
+              0.9999811286723365
+            ],
+            "near": 1,
+            "far": 4000,
+            "projection": [
+              0.016671636236088083,
+              0,
+              0,
+              0,
+              0,
+              0.03550636451546607,
+              0,
+              0,
+              0,
+              0,
+              -0.0005001250312578145,
+              0,
+              0,
+              0,
+              -1.0005001250312577,
+              1
+            ],
+            "css": [
+              673,
+              316
+            ],
+            "pixels": [
+              1346,
+              632
+            ],
+            "dpr": 2,
+            "origin": "local scene metres",
+            "distortion": "none",
+            "crop": "full canvas"
+          },
+          "frame": "astoria_33_31-390-844-150-retry.png",
+          "sha256": "13bbbb552264a937d8e3a535547fc4c3d9bf2c4accfe942b42944d15f1b645c0"
+        }
+      },
+      "console": [],
+      "page_errors": [],
+      "inventory": "inkn-q76z-106988-0",
+      "events": [
+        {
+          "type": "webglcontextlost",
+          "trusted": true,
+          "prevented": true,
+          "lost": true,
+          "ms": 13664
+        },
+        {
+          "type": "webglcontextrestored",
+          "trusted": true,
+          "prevented": false,
+          "lost": false,
+          "ms": 14474
+        }
+      ]
+    },
+    {
+      "area": "eastern_pkwy",
+      "width": 390,
+      "height": 844,
+      "scale": 150,
+      "bin": "3347227",
+      "year": "1924",
+      "checks_failed": [
+        "portrait obscured pixels 39434",
+        "landscape page auto-scaled",
+        "landscape obscured pixels 39455"
+      ],
+      "captures": {
+        "portrait": {
+          "box": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "stage": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "caption": [
+            8,
+            8,
+            302,
+            128.125
+          ],
+          "tools": [
+            67.8203125,
+            333.8125,
+            322.1796875,
+            397.109375
+          ],
+          "label": "Aerial mosaic \u00b7 1898-12-31 schematic study",
+          "notice": "1 candidate \u00b7 Disputed shapes hidden. Gaps do not establish vacancy.",
+          "source": "Visible scan gaps. Choose Coverage to inspect.",
+          "paused": false,
+          "state": "ready",
+          "year": "1924",
+          "pause": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "failed": false,
+          "navOverflow": 0,
+          "dateOverflow": 0,
+          "viewport": [
+            390,
+            844
+          ],
+          "dpr": 2,
+          "page_scale": 1,
+          "overflow": 0,
+          "css": [
+            390,
+            405
+          ],
+          "buffer": [
+            780,
+            810
+          ],
+          "pose": null,
+          "frame": "eastern_pkwy-390-844-150-portrait.png",
+          "sha256": "0219162554653f4c813463f7ebb1700b0e036024c35d171d6b8367cedf675c76",
+          "reference": "eastern_pkwy-390-844-150-portrait-reference.png",
+          "reference_sha256": "e3f89edb177fbd45f6aae69b581854193857be22757df67e672d47554360832d",
+          "target": "arch",
+          "pixels": 150537,
+          "obscured": 39434,
+          "bounds": [
+            163,
+            111,
+            616,
+            605
+          ]
+        },
+        "landscape": {
+          "box": [
+            0,
+            74.296875,
+            678.109375,
+            390
+          ],
+          "stage": [
+            0,
+            74.296875,
+            678.109375,
+            390
+          ],
+          "caption": [
+            16,
+            90.296875,
+            410.125,
+            187.984375
+          ],
+          "tools": [
+            191.8671875,
+            310.703125,
+            486.2265625,
+            374
+          ],
+          "label": "Aerial mosaic \u00b7 1898-12-31 schematic study",
+          "notice": "1 candidate \u00b7 Disputed shapes hidden. Gaps do not establish vacancy.",
+          "source": "Visible scan gaps. Choose Coverage to inspect.",
+          "paused": false,
+          "state": "ready",
+          "year": "1924",
+          "pause": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "failed": false,
+          "navOverflow": 0,
+          "dateOverflow": 0,
+          "viewport": [
+            1026,
+            475
+          ],
+          "dpr": 2,
+          "page_scale": 0.8226121068000793,
+          "overflow": 0,
+          "css": [
+            678,
+            316
+          ],
+          "buffer": [
+            1356,
+            632
+          ],
+          "pose": null,
+          "frame": "eastern_pkwy-390-844-150-landscape.png",
+          "sha256": "bfe4942126fbedc070ed074750af78e9bb16442daccfc63b24d2f7a7a85b4353",
+          "reference": "eastern_pkwy-390-844-150-landscape-reference.png",
+          "reference_sha256": "ded936f524eaaaea31a9f9c02eab707a84b7a3720379d2812562abb55bed69d6",
+          "target": "arch",
+          "pixels": 95979,
+          "obscured": 39455,
+          "bounds": [
+            377,
+            25,
+            738,
+            419
+          ]
+        }
+      },
+      "console": [],
+      "page_errors": [],
+      "study": "1898"
+    },
+    {
+      "area": "astoria_33_31",
+      "width": 390,
+      "height": 844,
+      "scale": 100,
+      "bin": "4009053",
+      "year": "1947",
+      "checks_failed": [
+        "landscape obscured pixels 176",
+        "paused-landscape stale sidebar",
+        "paused-landscape white canvas",
+        "fault stale error message"
+      ],
+      "captures": {
+        "map": {
+          "box": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "stage": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "caption": [
+            8,
+            8,
+            302,
+            94.09375
+          ],
+          "tools": [
+            79.640625,
+            339.109375,
+            310.359375,
+            397.109375
+          ],
+          "label": "USGS edition \u00b7 1941-07-01 records \u00b7 Street offsets of tens of metres",
+          "notice": "635 candidates \u00b7 Year-based hypothesis only. Present shapes and heights can differ from past ones. Gaps do not establish vacancy.",
+          "source": "Central Park sheet \u00b7 1941 photography, 1943 roads. Street offsets reach tens of metres. Unsuitable for parcels, curbs or rail.",
+          "paused": false,
+          "state": "ready",
+          "year": "1947",
+          "pause": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "failed": false,
+          "navOverflow": 0,
+          "dateOverflow": 0,
+          "viewport": [
+            390,
+            844
+          ],
+          "dpr": 2,
+          "page_scale": 1,
+          "overflow": 0,
+          "css": [
+            390,
+            405
+          ],
+          "buffer": [
+            780,
+            810
+          ],
+          "pose": null,
+          "frame": "astoria_33_31-390-844-100-map.png",
+          "sha256": "340896e13c648a014076367ce164b926ee7712ad605ed70c1997cc997ef91bd3",
+          "reference": "astoria_33_31-390-844-100-map-reference.png",
+          "reference_sha256": "c75a6f0541c790d3c82ecb2d7cd19b3e1e591c51395b1252cd674a78858253a1",
+          "target": "orange",
+          "pixels": 690,
+          "obscured": 0,
+          "bounds": [
+            364,
+            370,
+            415,
+            439
+          ]
+        },
+        "portrait": {
+          "box": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "stage": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "caption": [
+            8,
+            8,
+            203.09375,
+            73.796875
+          ],
+          "tools": [
+            79.640625,
+            339.109375,
+            310.359375,
+            397.109375
+          ],
+          "label": "Aerial mosaic \u00b7 Modern record",
+          "notice": "Orange shows one modern record where available. No historic placement is implied. Lines stop at the source image boundary.",
+          "source": "Original area road mismatch 0.928 m RMSE. ",
+          "paused": false,
+          "state": "ready",
+          "year": "2024",
+          "pause": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "failed": false,
+          "navOverflow": 0,
+          "dateOverflow": 0,
+          "viewport": [
+            390,
+            844
+          ],
+          "dpr": 2,
+          "page_scale": 1,
+          "overflow": 0,
+          "css": [
+            390,
+            405
+          ],
+          "buffer": [
+            780,
+            810
+          ],
+          "pose": null,
+          "frame": "astoria_33_31-390-844-100-portrait.png",
+          "sha256": "141fe97fef7f147413fbf5ba5d2a053295085f6a561fbfa4e994af67535b289c",
+          "reference": "astoria_33_31-390-844-100-portrait-reference.png",
+          "reference_sha256": "549abd10e2f2961cdc6a4ee6c8933598bdf738a6d36ed23cac339b4e9ee436ad",
+          "target": "orange",
+          "pixels": 3138,
+          "obscured": 0,
+          "bounds": [
+            149,
+            184,
+            630,
+            625
+          ]
+        },
+        "landscape": {
+          "box": [
+            0,
+            67,
+            496,
+            390
+          ],
+          "stage": [
+            0,
+            67,
+            496,
+            390
+          ],
+          "caption": [
+            16,
+            83,
+            217.09375,
+            156.796875
+          ],
+          "tools": [
+            115.5234375,
+            318,
+            380.4765625,
+            374
+          ],
+          "label": "Aerial mosaic \u00b7 Modern record",
+          "notice": "Orange shows one modern record where available. No historic placement is implied. Lines stop at the source image boundary.",
+          "source": "Original area road mismatch 0.928 m RMSE. ",
+          "paused": false,
+          "state": "ready",
+          "year": "2024",
+          "pause": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "failed": false,
+          "navOverflow": 0,
+          "dateOverflow": 0,
+          "viewport": [
+            844,
+            390
+          ],
+          "dpr": 2,
+          "page_scale": 1,
+          "overflow": 0,
+          "css": [
+            496,
+            323
+          ],
+          "buffer": [
+            992,
+            646
+          ],
+          "pose": null,
+          "frame": "astoria_33_31-390-844-100-landscape.png",
+          "sha256": "860525b7c50a436e2ef1be1019d75d72ce5770d07c2f4a254d4d79de819bf4ce",
+          "reference": "astoria_33_31-390-844-100-landscape-reference.png",
+          "reference_sha256": "3cdd48cd82a59ba720451923b42470a0fcc167fafcb3a4310390f90f41223604",
+          "target": "orange",
+          "pixels": 2533,
+          "obscured": 176,
+          "bounds": [
+            301,
+            144,
+            690,
+            501
+          ]
+        },
+        "fixed": {
+          "box": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "stage": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "caption": [
+            8,
+            8,
+            109.265625,
+            73.796875
+          ],
+          "tools": [
+            79.640625,
+            339.109375,
+            310.359375,
+            397.109375
+          ],
+          "label": "Aerial mosaic",
+          "notice": "Registration unverified. Flight dates may vary across the mosaic.",
+          "source": "Original area road mismatch 0.928 m RMSE. ",
+          "paused": false,
+          "state": "ready",
+          "year": "2024",
+          "pause": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "failed": false,
+          "navOverflow": 0,
+          "dateOverflow": 0,
+          "viewport": [
+            390,
+            844
+          ],
+          "dpr": 2,
+          "page_scale": 1,
+          "overflow": 0,
+          "css": [
+            390,
+            405
+          ],
+          "buffer": [
+            780,
+            810
+          ],
+          "pose": {
+            "family": "V-QN-01",
+            "title": "33rd & 31st",
+            "basis": "Centerlines 9130, 9131, 24511 and 190748",
+            "width": 120,
+            "span": 119.9642297659255,
+            "north": -0.012287029549488798,
+            "center": [
+              0,
+              0
+            ],
+            "wgs84": [
+              -73.921881438,
+              40.763582639
+            ],
+            "height_datum": null,
+            "accepted": false,
+            "xyz": [
+              1.7201408539800527e-05,
+              -0.001399894321366446,
+              1399.9999999996567
+            ],
+            "quaternion": [
+              4.999905642659856e-07,
+              3.071738064167674e-09,
+              0.006143476129197695,
+              0.9999811286723365
+            ],
+            "near": 1,
+            "far": 4000,
+            "projection": [
+              0.016671636236088083,
+              0,
+              0,
+              0,
+              0,
+              0.016054168227344078,
+              0,
+              0,
+              0,
+              0,
+              -0.0005001250312578145,
+              0,
+              0,
+              0,
+              -1.0005001250312577,
+              1
+            ],
+            "css": [
+              390,
+              405
+            ],
+            "pixels": [
+              780,
+              810
+            ],
+            "dpr": 2,
+            "origin": "local scene metres",
+            "distortion": "none",
+            "crop": "full canvas"
+          },
+          "frame": "astoria_33_31-390-844-100-fixed.png",
+          "sha256": "18c282c0a5e307c122cd66258cbfe30256f2b508e7e5dde41bb014df3727fa49"
+        },
+        "paused-landscape": {
+          "box": [
+            0,
+            67,
+            496,
+            390
+          ],
+          "stage": [
+            0,
+            67,
+            496,
+            390
+          ],
+          "caption": [
+            16,
+            83,
+            142.140625,
+            156.796875
+          ],
+          "tools": [
+            115.5234375,
+            318,
+            380.4765625,
+            374
+          ],
+          "label": "Graphics paused",
+          "notice": "Registration unverified. Flight dates may vary across the mosaic.",
+          "source": "",
+          "paused": true,
+          "state": "lost",
+          "year": "",
+          "pause": [
+            38,
+            173.8125,
+            458,
+            244.40625
+          ],
+          "failed": false,
+          "navOverflow": 0,
+          "dateOverflow": 0,
+          "viewport": [
+            844,
+            390
+          ],
+          "dpr": 2,
+          "page_scale": 1,
+          "overflow": 0,
+          "css": [
+            496,
+            323
+          ],
+          "buffer": [
+            780,
+            810
+          ],
+          "pose": null,
+          "frame": "astoria_33_31-390-844-100-paused-landscape.png",
+          "sha256": "7df88f69e33d122ad92d3b09e85e4eb15f9edeb68bdd1c52ce9becacac564d54",
+          "white_pixels": 375225
+        },
+        "restored": {
+          "box": [
+            0,
+            67,
+            496,
+            390
+          ],
+          "stage": [
+            0,
+            67,
+            496,
+            390
+          ],
+          "caption": [
+            16,
+            83,
+            123.265625,
+            156.796875
+          ],
+          "tools": [
+            115.5234375,
+            318,
+            380.4765625,
+            374
+          ],
+          "label": "Aerial mosaic",
+          "notice": "Registration unverified. Flight dates may vary across the mosaic.",
+          "source": "Original area road mismatch 1.414 m RMSE. ",
+          "paused": false,
+          "state": "ready",
+          "year": "1996",
+          "pause": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "failed": false,
+          "navOverflow": 0,
+          "dateOverflow": 0,
+          "viewport": [
+            844,
+            390
+          ],
+          "dpr": 2,
+          "page_scale": 1,
+          "overflow": 0,
+          "css": [
+            496,
+            323
+          ],
+          "buffer": [
+            992,
+            646
+          ],
+          "pose": {
+            "family": "V-QN-01",
+            "title": "33rd & 31st",
+            "basis": "Centerlines 9130, 9131, 24511 and 190748",
+            "width": 120,
+            "span": 119.9642297659255,
+            "north": -0.012287029549488798,
+            "center": [
+              0,
+              0
+            ],
+            "wgs84": [
+              -73.921881438,
+              40.763582639
+            ],
+            "height_datum": null,
+            "accepted": false,
+            "xyz": [
+              1.7201408539800527e-05,
+              -0.001399894321366446,
+              1399.9999999996567
+            ],
+            "quaternion": [
+              4.999905642659856e-07,
+              3.071738064167674e-09,
+              0.006143476129197695,
+              0.9999811286723365
+            ],
+            "near": 1,
+            "far": 4000,
+            "projection": [
+              0.016671636236088083,
+              0,
+              0,
+              0,
+              0,
+              0.025601026542104294,
+              0,
+              0,
+              0,
+              0,
+              -0.0005001250312578145,
+              0,
+              0,
+              0,
+              -1.0005001250312577,
+              1
+            ],
+            "css": [
+              496,
+              323
+            ],
+            "pixels": [
+              992,
+              646
+            ],
+            "dpr": 2,
+            "origin": "local scene metres",
+            "distortion": "none",
+            "crop": "full canvas"
+          },
+          "frame": "astoria_33_31-390-844-100-restored.png",
+          "sha256": "1fdb2f10e3c4825346a951bca0830787af618921e96098bb242d27a90bbf39d1"
+        },
+        "fault": {
+          "box": [
+            0,
+            67,
+            496,
+            390
+          ],
+          "stage": [
+            0,
+            67,
+            496,
+            390
+          ],
+          "caption": [
+            16,
+            83,
+            172.25,
+            156.796875
+          ],
+          "tools": [
+            115.5234375,
+            318,
+            380.4765625,
+            374
+          ],
+          "label": "Reference unavailable",
+          "notice": "Registration unverified. Flight dates may vary across the mosaic.",
+          "source": "Original area road mismatch 12.748 m RMSE. ",
+          "paused": false,
+          "state": "error",
+          "year": "",
+          "pause": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "failed": true,
+          "navOverflow": 0,
+          "dateOverflow": 0,
+          "viewport": [
+            844,
+            390
+          ],
+          "dpr": 2,
+          "page_scale": 1,
+          "overflow": 0,
+          "css": [
+            496,
+            323
+          ],
+          "buffer": [
+            992,
+            646
+          ],
+          "pose": {
+            "family": "V-QN-01",
+            "title": "33rd & 31st",
+            "basis": "Centerlines 9130, 9131, 24511 and 190748",
+            "width": 120,
+            "span": 119.9642297659255,
+            "north": -0.012287029549488798,
+            "center": [
+              0,
+              0
+            ],
+            "wgs84": [
+              -73.921881438,
+              40.763582639
+            ],
+            "height_datum": null,
+            "accepted": false,
+            "xyz": [
+              1.7201408539800527e-05,
+              -0.001399894321366446,
+              1399.9999999996567
+            ],
+            "quaternion": [
+              4.999905642659856e-07,
+              3.071738064167674e-09,
+              0.006143476129197695,
+              0.9999811286723365
+            ],
+            "near": 1,
+            "far": 4000,
+            "projection": [
+              0.016671636236088083,
+              0,
+              0,
+              0,
+              0,
+              0.025601026542104294,
+              0,
+              0,
+              0,
+              0,
+              -0.0005001250312578145,
+              0,
+              0,
+              0,
+              -1.0005001250312577,
+              1
+            ],
+            "css": [
+              496,
+              323
+            ],
+            "pixels": [
+              992,
+              646
+            ],
+            "dpr": 2,
+            "origin": "local scene metres",
+            "distortion": "none",
+            "crop": "full canvas"
+          },
+          "frame": "astoria_33_31-390-844-100-fault.png",
+          "sha256": "d3ed062f1ff93dcdbeca8a9f9cae73ab476db7d7bb73b377fdf22fa2305f145e"
+        },
+        "retry": {
+          "box": [
+            0,
+            67,
+            496,
+            390
+          ],
+          "stage": [
+            0,
+            67,
+            496,
+            390
+          ],
+          "caption": [
+            16,
+            83,
+            123.265625,
+            156.796875
+          ],
+          "tools": [
+            115.5234375,
+            318,
+            380.4765625,
+            374
+          ],
+          "label": "Aerial mosaic",
+          "notice": "Registration unverified. Flight dates may vary across the mosaic.",
+          "source": "Original area road mismatch 12.748 m RMSE. ",
+          "paused": false,
+          "state": "ready",
+          "year": "1924",
+          "pause": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "failed": false,
+          "navOverflow": 0,
+          "dateOverflow": 0,
+          "viewport": [
+            844,
+            390
+          ],
+          "dpr": 2,
+          "page_scale": 1,
+          "overflow": 0,
+          "css": [
+            496,
+            323
+          ],
+          "buffer": [
+            992,
+            646
+          ],
+          "pose": {
+            "family": "V-QN-01",
+            "title": "33rd & 31st",
+            "basis": "Centerlines 9130, 9131, 24511 and 190748",
+            "width": 120,
+            "span": 119.9642297659255,
+            "north": -0.012287029549488798,
+            "center": [
+              0,
+              0
+            ],
+            "wgs84": [
+              -73.921881438,
+              40.763582639
+            ],
+            "height_datum": null,
+            "accepted": false,
+            "xyz": [
+              1.7201408539800527e-05,
+              -0.001399894321366446,
+              1399.9999999996567
+            ],
+            "quaternion": [
+              4.999905642659856e-07,
+              3.071738064167674e-09,
+              0.006143476129197695,
+              0.9999811286723365
+            ],
+            "near": 1,
+            "far": 4000,
+            "projection": [
+              0.016671636236088083,
+              0,
+              0,
+              0,
+              0,
+              0.025601026542104294,
+              0,
+              0,
+              0,
+              0,
+              -0.0005001250312578145,
+              0,
+              0,
+              0,
+              -1.0005001250312577,
+              1
+            ],
+            "css": [
+              496,
+              323
+            ],
+            "pixels": [
+              992,
+              646
+            ],
+            "dpr": 2,
+            "origin": "local scene metres",
+            "distortion": "none",
+            "crop": "full canvas"
+          },
+          "frame": "astoria_33_31-390-844-100-retry.png",
+          "sha256": "779b2affc4fdb47fb740232b70c69712e4ec1dfe348317bb22ae3b12e271d7a5"
+        }
+      },
+      "console": [],
+      "page_errors": [],
+      "inventory": "inkn-q76z-106988-0",
+      "events": [
+        {
+          "type": "webglcontextlost",
+          "trusted": true,
+          "prevented": true,
+          "lost": true,
+          "ms": 11934
+        },
+        {
+          "type": "webglcontextrestored",
+          "trusted": true,
+          "prevented": false,
+          "lost": false,
+          "ms": 12534
+        }
+      ]
+    },
+    {
+      "area": "eastern_pkwy",
+      "width": 390,
+      "height": 844,
+      "scale": 100,
+      "bin": "3347227",
+      "year": "1924",
+      "checks_failed": [
+        "portrait obscured pixels 2401",
+        "landscape obscured pixels 31354"
+      ],
+      "captures": {
+        "portrait": {
+          "box": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "stage": [
+            0,
+            0,
+            390,
+            405.109375
+          ],
+          "caption": [
+            8,
+            8,
+            275.421875,
+            73.796875
+          ],
+          "tools": [
+            80.703125,
+            339.109375,
+            309.296875,
+            397.109375
+          ],
+          "label": "Aerial mosaic \u00b7 1898-12-31 schematic study",
+          "notice": "1 candidate \u00b7 Disputed shapes hidden. Gaps do not establish vacancy.",
+          "source": "Visible scan gaps. Choose Coverage to inspect.",
+          "paused": false,
+          "state": "ready",
+          "year": "1924",
+          "pause": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "failed": false,
+          "navOverflow": 0,
+          "dateOverflow": 0,
+          "viewport": [
+            390,
+            844
+          ],
+          "dpr": 2,
+          "page_scale": 1,
+          "overflow": 0,
+          "css": [
+            390,
+            405
+          ],
+          "buffer": [
+            780,
+            810
+          ],
+          "pose": null,
+          "frame": "eastern_pkwy-390-844-100-portrait.png",
+          "sha256": "a1f62e7e151482a773b8605227aa96762d4e5e5acb5c2b8f043bbf6316ce65ec",
+          "reference": "eastern_pkwy-390-844-100-portrait-reference.png",
+          "reference_sha256": "60a80e604ccb2c434a13221b9444b9dbe382a0cd1dc0e88088a89144408c4c58",
+          "target": "arch",
+          "pixels": 150537,
+          "obscured": 2401,
+          "bounds": [
+            163,
+            111,
+            616,
+            605
+          ]
+        },
+        "landscape": {
+          "box": [
+            0,
+            67,
+            496,
+            390
+          ],
+          "stage": [
+            0,
+            67,
+            496,
+            390
+          ],
+          "caption": [
+            16,
+            83,
+            289.421875,
+            156.796875
+          ],
+          "tools": [
+            116.515625,
+            318,
+            379.484375,
+            374
+          ],
+          "label": "Aerial mosaic \u00b7 1898-12-31 schematic study",
+          "notice": "1 candidate \u00b7 Disputed shapes hidden. Gaps do not establish vacancy.",
+          "source": "Visible scan gaps. Choose Coverage to inspect.",
+          "paused": false,
+          "state": "ready",
+          "year": "1924",
+          "pause": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "failed": false,
+          "navOverflow": 0,
+          "dateOverflow": 0,
+          "viewport": [
+            844,
+            390
+          ],
+          "dpr": 2,
+          "page_scale": 1,
+          "overflow": 0,
+          "css": [
+            496,
+            323
+          ],
+          "buffer": [
+            992,
+            646
+          ],
+          "pose": null,
+          "frame": "eastern_pkwy-390-844-100-landscape.png",
+          "sha256": "84cbd536864c8fca38a761f647c53bc001b765c779fbfc118095c166a95c09ac",
+          "reference": "eastern_pkwy-390-844-100-landscape-reference.png",
+          "reference_sha256": "ce612c5ae9edd9c9988292d2934a81a9011ed7ad073f30b6b9cc9a9300d61a61",
+          "target": "arch",
+          "pixels": 148226,
+          "obscured": 31354,
+          "bounds": [
+            271,
+            32,
+            721,
+            522
+          ]
+        }
+      },
+      "console": [],
+      "page_errors": [],
+      "study": "1898"
+    },
+    {
+      "area": "astoria_33_31",
+      "width": 320,
+      "height": 568,
+      "scale": 150,
+      "bin": "4009053",
+      "year": "1947",
+      "checks_failed": [
+        "landscape obscured pixels 519"
+      ],
+      "captures": {
+        "map": {
+          "box": [
+            0,
+            88.421875,
+            320,
+            213.328125
+          ],
+          "stage": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "caption": [
+            4,
+            3,
+            255,
+            85.421875
+          ],
+          "tools": [
+            35.328125,
+            215.328125,
+            284.65625,
+            270.625
+          ],
+          "label": "USGS edition \u00b7 1941-07-01 records \u00b7 Street offsets of tens of metres",
+          "notice": "635 candidates \u00b7 Year-based hypothesis only. Present shapes and heights can differ from past ones. Gaps do not establish vacancy.",
+          "source": "Central Park sheet \u00b7 1941 photography, 1943 roads. Street offsets reach tens of metres. Unsuitable for parcels, curbs or rail.",
+          "paused": false,
+          "state": "ready",
+          "year": "1947",
+          "pause": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "failed": false,
+          "navOverflow": 0,
+          "dateOverflow": 0,
+          "viewport": [
+            320,
+            568
+          ],
+          "dpr": 2,
+          "page_scale": 1,
+          "overflow": 0,
+          "css": [
+            320,
+            125
+          ],
+          "buffer": [
+            640,
+            250
+          ],
+          "pose": null,
+          "frame": "astoria_33_31-320-568-150-map.png",
+          "sha256": "cf7f4e9f33918252e2895668f14fd64b57fa8a31ebe99a6f38b56554fecc8f13",
+          "reference": "astoria_33_31-320-568-150-map-reference.png",
+          "reference_sha256": "3eb4fb249fc193e64554c222a2abaf79a1cdeffc95aa4fb2a40f3ad4daeedf02",
+          "target": "orange",
+          "pixels": 215,
+          "obscured": 0,
+          "bounds": [
+            310,
+            111,
+            329,
+            136
+          ]
+        },
+        "portrait": {
+          "box": [
+            0,
+            64.28125,
+            320,
+            213.328125
+          ],
+          "stage": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "caption": [
+            4,
+            3,
+            255,
+            61.28125
+          ],
+          "tools": [
+            35.328125,
+            215.328125,
+            284.65625,
+            270.625
+          ],
+          "label": "Aerial mosaic \u00b7 Modern record",
+          "notice": "Orange shows one modern record where available. No historic placement is implied. Lines stop at the source image boundary.",
+          "source": "Original area road mismatch 0.928 m RMSE. ",
+          "paused": false,
+          "state": "ready",
+          "year": "2024",
+          "pause": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "failed": false,
+          "navOverflow": 0,
+          "dateOverflow": 0,
+          "viewport": [
+            320,
+            568
+          ],
+          "dpr": 2,
+          "page_scale": 1,
+          "overflow": 0,
+          "css": [
+            320,
+            149
+          ],
+          "buffer": [
+            640,
+            298
+          ],
+          "pose": null,
+          "frame": "astoria_33_31-320-568-150-portrait.png",
+          "sha256": "27564beb7d033fa0b98df2968ea2f30d456f7903cda0fdfedaa806c908ad8c13",
+          "reference": "astoria_33_31-320-568-150-portrait-reference.png",
+          "reference_sha256": "212c440f37ad097502f4417db984cebe9d1f8e0f36e4a5f8d3e79668668ecad9",
+          "target": "orange",
+          "pixels": 1157,
+          "obscured": 0,
+          "bounds": [
+            230,
+            65,
+            409,
+            230
+          ]
+        },
+        "landscape": {
+          "box": [
+            0,
+            0,
+            568,
+            270
+          ],
+          "stage": [
+            0,
+            0,
+            568,
+            270
+          ],
+          "caption": [
+            8,
+            8,
+            287.640625,
+            97.6875
+          ],
+          "tools": [
+            155.3359375,
+            198.703125,
+            412.6640625,
+            262
+          ],
+          "label": "Aerial mosaic \u00b7 Modern record",
+          "notice": "Orange shows one modern record where available. No historic placement is implied. Lines stop at the source image boundary.",
+          "source": "Original area road mismatch 0.928 m RMSE. ",
+          "paused": false,
+          "state": "ready",
+          "year": "2024",
+          "pause": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "failed": false,
+          "navOverflow": 0,
+          "dateOverflow": 0,
+          "viewport": [
+            568,
+            320
+          ],
+          "dpr": 2,
+          "page_scale": 1,
+          "overflow": 0,
+          "css": [
+            568,
+            270
+          ],
+          "buffer": [
+            1136,
+            540
+          ],
+          "pose": null,
+          "frame": "astoria_33_31-320-568-150-landscape.png",
+          "sha256": "7e753959409dccea88405c0286303e3744062e920e487f6a26c05e7b0992d8b1",
+          "reference": "astoria_33_31-320-568-150-landscape-reference.png",
+          "reference_sha256": "d4e0708022add47021c23d8d4791e22a009be470f1fb59f274f6de5afdcaf831",
+          "target": "orange",
+          "pixels": 2097,
+          "obscured": 519,
+          "bounds": [
+            406,
+            122,
+            729,
+            417
+          ]
+        }
+      },
+      "console": [],
+      "page_errors": [],
+      "inventory": "inkn-q76z-106988-0"
+    },
+    {
+      "area": "eastern_pkwy",
+      "width": 320,
+      "height": 568,
+      "scale": 150,
+      "bin": "3347227",
+      "year": "1924",
+      "checks_failed": [
+        "landscape obscured pixels 50587"
+      ],
+      "captures": {
+        "portrait": {
+          "box": [
+            0,
+            64.28125,
+            320,
+            213.328125
+          ],
+          "stage": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "caption": [
+            4,
+            3,
+            255,
+            61.28125
+          ],
+          "tools": [
+            36.8125,
+            215.328125,
+            283.171875,
+            270.625
+          ],
+          "label": "Aerial mosaic \u00b7 1898-12-31 schematic study",
+          "notice": "1 candidate \u00b7 Disputed shapes hidden. Gaps do not establish vacancy.",
+          "source": "Visible scan gaps. Choose Coverage to inspect.",
+          "paused": false,
+          "state": "ready",
+          "year": "1924",
+          "pause": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "failed": false,
+          "navOverflow": 0,
+          "dateOverflow": 0,
+          "viewport": [
+            320,
+            568
+          ],
+          "dpr": 2,
+          "page_scale": 1,
+          "overflow": 0,
+          "css": [
+            320,
+            149
+          ],
+          "buffer": [
+            640,
+            298
+          ],
+          "pose": null,
+          "frame": "eastern_pkwy-320-568-150-portrait.png",
+          "sha256": "f00c76535c04127035ebc170dce1d26cb9091e94d3f69ce191ab86b7f9c50b3a",
+          "reference": "eastern_pkwy-320-568-150-portrait-reference.png",
+          "reference_sha256": "fc6a21c8b8513f295290217f4e0e7da911d8f60b6111c2866a4adb6b65406fb1",
+          "target": "arch",
+          "pixels": 31593,
+          "obscured": 0,
+          "bounds": [
+            216,
+            14,
+            423,
+            239
+          ]
+        },
+        "landscape": {
+          "box": [
+            0,
+            0,
+            568,
+            270
+          ],
+          "stage": [
+            0,
+            0,
+            568,
+            270
+          ],
+          "caption": [
+            8,
+            8,
+            396.125,
+            97.6875
+          ],
+          "tools": [
+            156.8203125,
+            198.703125,
+            411.1796875,
+            262
+          ],
+          "label": "Aerial mosaic \u00b7 1898-12-31 schematic study",
+          "notice": "1 candidate \u00b7 Disputed shapes hidden. Gaps do not establish vacancy.",
+          "source": "Visible scan gaps. Choose Coverage to inspect.",
+          "paused": false,
+          "state": "ready",
+          "year": "1924",
+          "pause": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "failed": false,
+          "navOverflow": 0,
+          "dateOverflow": 0,
+          "viewport": [
+            568,
+            320
+          ],
+          "dpr": 2,
+          "page_scale": 1,
+          "overflow": 0,
+          "css": [
+            568,
+            270
+          ],
+          "buffer": [
+            1136,
+            540
+          ],
+          "pose": null,
+          "frame": "eastern_pkwy-320-568-150-landscape.png",
+          "sha256": "f5893b513857b53b5131af83c1d207f0b61c55b36776c671510b206a9909868e",
+          "reference": "eastern_pkwy-320-568-150-landscape-reference.png",
+          "reference_sha256": "cad834337d1fdb5af89e54d67e9dc9b4f4591539195a4abe686c9af7068ee7f2",
+          "target": "arch",
+          "pixels": 103708,
+          "obscured": 50587,
+          "bounds": [
+            380,
+            26,
+            756,
+            436
+          ]
+        }
+      },
+      "console": [],
+      "page_errors": [],
+      "study": "1898"
+    },
+    {
+      "area": "astoria_33_31",
+      "width": 320,
+      "height": 568,
+      "scale": 100,
+      "bin": "4009053",
+      "year": "1947",
+      "checks_failed": [
+        "landscape obscured pixels 76"
+      ],
+      "captures": {
+        "map": {
+          "box": [
+            0,
+            48.1875,
+            320,
+            218.625
+          ],
+          "stage": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "caption": [
+            4,
+            3,
+            255,
+            45.1875
+          ],
+          "tools": [
+            48.640625,
+            220.625,
+            271.359375,
+            270.625
+          ],
+          "label": "USGS edition \u00b7 1941-07-01 records \u00b7 Street offsets of tens of metres",
+          "notice": "635 candidates \u00b7 Year-based hypothesis only. Present shapes and heights can differ from past ones. Gaps do not establish vacancy.",
+          "source": "Central Park sheet \u00b7 1941 photography, 1943 roads. Street offsets reach tens of metres. Unsuitable for parcels, curbs or rail.",
+          "paused": false,
+          "state": "ready",
+          "year": "1947",
+          "pause": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "failed": false,
+          "navOverflow": 0,
+          "dateOverflow": 0,
+          "viewport": [
+            320,
+            568
+          ],
+          "dpr": 2,
+          "page_scale": 1,
+          "overflow": 0,
+          "css": [
+            320,
+            170
+          ],
+          "buffer": [
+            640,
+            340
+          ],
+          "pose": null,
+          "frame": "astoria_33_31-320-568-100-map.png",
+          "sha256": "05f0c0a75837e033b98e26a5f8c2944f67f2c3793faf8acc8a0b9fdb700285b2",
+          "reference": "astoria_33_31-320-568-100-map-reference.png",
+          "reference_sha256": "fa309540d7c319dac63eace5d8eb6d9606b79f6806204c61aa73d5cd95a3ea15",
+          "target": "orange",
+          "pixels": 280,
+          "obscured": 0,
+          "bounds": [
+            308,
+            155,
+            331,
+            186
+          ]
+        },
+        "portrait": {
+          "box": [
+            0,
+            32.09375,
+            320,
+            218.625
+          ],
+          "stage": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "caption": [
+            4,
+            3,
+            255,
+            29.09375
+          ],
+          "tools": [
+            48.640625,
+            220.625,
+            271.359375,
+            270.625
+          ],
+          "label": "Aerial mosaic \u00b7 Modern record",
+          "notice": "Orange shows one modern record where available. No historic placement is implied. Lines stop at the source image boundary.",
+          "source": "Original area road mismatch 0.928 m RMSE. ",
+          "paused": false,
+          "state": "ready",
+          "year": "2024",
+          "pause": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "failed": false,
+          "navOverflow": 0,
+          "dateOverflow": 0,
+          "viewport": [
+            320,
+            568
+          ],
+          "dpr": 2,
+          "page_scale": 1,
+          "overflow": 0,
+          "css": [
+            320,
+            187
+          ],
+          "buffer": [
+            640,
+            374
+          ],
+          "pose": null,
+          "frame": "astoria_33_31-320-568-100-portrait.png",
+          "sha256": "b878db6dde6b5eabf118ecae97232b7b7c371596d564ce7207706d4f252956dd",
+          "reference": "astoria_33_31-320-568-100-portrait-reference.png",
+          "reference_sha256": "4e63e0913a2e5e94d7dcd6e2d9bf55a4251f7a65123e6454dcfe645fc00a3bf9",
+          "target": "orange",
+          "pixels": 1456,
+          "obscured": 0,
+          "bounds": [
+            207,
+            83,
+            432,
+            290
+          ]
+        },
+        "landscape": {
+          "box": [
+            0,
+            -0.453125,
+            568,
+            269.546875
+          ],
+          "stage": [
+            0,
+            -0.453125,
+            568,
+            269.546875
+          ],
+          "caption": [
+            8,
+            7.546875,
+            203.09375,
+            73.34375
+          ],
+          "tools": [
+            168.640625,
+            203.546875,
+            399.359375,
+            261.546875
+          ],
+          "label": "Aerial mosaic \u00b7 Modern record",
+          "notice": "Orange shows one modern record where available. No historic placement is implied. Lines stop at the source image boundary.",
+          "source": "Original area road mismatch 0.928 m RMSE. ",
+          "paused": false,
+          "state": "ready",
+          "year": "2024",
+          "pause": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "failed": false,
+          "navOverflow": 0,
+          "dateOverflow": 0,
+          "viewport": [
+            568,
+            320
+          ],
+          "dpr": 2,
+          "page_scale": 1,
+          "overflow": 0,
+          "css": [
+            568,
+            270
+          ],
+          "buffer": [
+            1136,
+            540
+          ],
+          "pose": null,
+          "frame": "astoria_33_31-320-568-100-landscape.png",
+          "sha256": "da876fa04939c3d0196c37dc83c32697ad44c0f9d786e8575f823e081de402b2",
+          "reference": "astoria_33_31-320-568-100-landscape-reference.png",
+          "reference_sha256": "fb0f8346bff07ed9cb9631abfd7c3d80c4e9e78c2be47298e99ac382acc4f442",
+          "target": "orange",
+          "pixels": 2097,
+          "obscured": 76,
+          "bounds": [
+            406,
+            122,
+            729,
+            417
+          ]
+        }
+      },
+      "console": [],
+      "page_errors": [],
+      "inventory": "inkn-q76z-106988-0"
+    },
+    {
+      "area": "eastern_pkwy",
+      "width": 320,
+      "height": 568,
+      "scale": 100,
+      "bin": "3347227",
+      "year": "1924",
+      "checks_failed": [
+        "landscape obscured pixels 14075"
+      ],
+      "captures": {
+        "portrait": {
+          "box": [
+            0,
+            48.1875,
+            320,
+            218.625
+          ],
+          "stage": [
+            0,
+            0,
+            320,
+            272.625
+          ],
+          "caption": [
+            4,
+            3,
+            255,
+            45.1875
+          ],
+          "tools": [
+            49.703125,
+            220.625,
+            270.296875,
+            270.625
+          ],
+          "label": "Aerial mosaic \u00b7 1898-12-31 schematic study",
+          "notice": "1 candidate \u00b7 Disputed shapes hidden. Gaps do not establish vacancy.",
+          "source": "Visible scan gaps. Choose Coverage to inspect.",
+          "paused": false,
+          "state": "ready",
+          "year": "1924",
+          "pause": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "failed": false,
+          "navOverflow": 0,
+          "dateOverflow": 0,
+          "viewport": [
+            320,
+            568
+          ],
+          "dpr": 2,
+          "page_scale": 1,
+          "overflow": 0,
+          "css": [
+            320,
+            170
+          ],
+          "buffer": [
+            640,
+            340
+          ],
+          "pose": null,
+          "frame": "eastern_pkwy-320-568-100-portrait.png",
+          "sha256": "0d22fbcb519531697c369c69a5de20a30eab5a0f74a8d74285eff176247c514d",
+          "reference": "eastern_pkwy-320-568-100-portrait-reference.png",
+          "reference_sha256": "c06d9902c8a5b3c930407cf4fac92239f8a6de73d2fb7ff97fc096e8f3fbb8d1",
+          "target": "arch",
+          "pixels": 41376,
+          "obscured": 0,
+          "bounds": [
+            201,
+            17,
+            438,
+            276
+          ]
+        },
+        "landscape": {
+          "box": [
+            0,
+            -0.453125,
+            568,
+            269.546875
+          ],
+          "stage": [
+            0,
+            -0.453125,
+            568,
+            269.546875
+          ],
+          "caption": [
+            8,
+            7.546875,
+            275.421875,
+            73.34375
+          ],
+          "tools": [
+            169.703125,
+            203.546875,
+            398.296875,
+            261.546875
+          ],
+          "label": "Aerial mosaic \u00b7 1898-12-31 schematic study",
+          "notice": "1 candidate \u00b7 Disputed shapes hidden. Gaps do not establish vacancy.",
+          "source": "Visible scan gaps. Choose Coverage to inspect.",
+          "paused": false,
+          "state": "ready",
+          "year": "1924",
+          "pause": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "failed": false,
+          "navOverflow": 0,
+          "dateOverflow": 0,
+          "viewport": [
+            568,
+            320
+          ],
+          "dpr": 2,
+          "page_scale": 1,
+          "overflow": 0,
+          "css": [
+            568,
+            270
+          ],
+          "buffer": [
+            1136,
+            540
+          ],
+          "pose": null,
+          "frame": "eastern_pkwy-320-568-100-landscape.png",
+          "sha256": "d868a55e8f02cee61b2b4a0b396b62885a16a91e629688e353e2ff48f84364cd",
+          "reference": "eastern_pkwy-320-568-100-landscape-reference.png",
+          "reference_sha256": "14e06477dd2d11f32202e6f9bc80cb82981d2b38e123bcd27baf248cbd464dac",
+          "target": "arch",
+          "pixels": 103708,
+          "obscured": 14075,
+          "bounds": [
+            380,
+            26,
+            756,
+            436
+          ]
+        }
+      },
+      "console": [],
+      "page_errors": [],
+      "study": "1898"
+    }
+  ],
+  "chromium": "156.0.8078.79"
+}

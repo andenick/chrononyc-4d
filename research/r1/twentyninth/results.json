@@ -1,0 +1,40 @@
+{
+  "approval": false,
+  "public": false,
+  "triangles": 480,
+  "cell_sha256": "9635c63a598627d6984fd08208cf816247b84f09633df156deae2fe427ab99e4",
+  "plan_and_mesh": 717,
+  "mesh_only": 44,
+  "plan_only": 0,
+  "eroded": 616,
+  "shape": {
+    "n": 487,
+    "model": {
+      "median_m": 21.41,
+      "mae_m": 1.4461,
+      "signed_mean_m": 1.0486
+    },
+    "earlier": {
+      "median_m": 20.98,
+      "mae_m": 0.816,
+      "signed_mean_m": -0.2301
+    },
+    "east4": {
+      "median_m": 20.92,
+      "mae_m": 4.5983,
+      "signed_mean_m": -2.6098
+    },
+    "later_median_m": 20.935,
+    "diagnostic_pass": true
+  },
+  "early": {
+    "sampled": 557,
+    "low": 54,
+    "low_common": 51
+  },
+  "late": {
+    "sampled": 616,
+    "low": 82,
+    "low_common": 38
+  }
+}

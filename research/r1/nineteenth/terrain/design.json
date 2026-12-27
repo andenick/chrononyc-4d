@@ -1,0 +1,10 @@
+{
+ "head":"9718260",
+ "decision":"Private R1 only. No approval. Does measured ground remove any floating-base sightlines? Compare streets with and without terrain in the same 2024 surroundings. No edit to the school, bank, library or dated scenes. Keep older imagery and disputed entrances apart.",
+ "source":"R1R survey cutouts from NOAA 9306 GEOID18 with SHA pins, NAVD88 metres. Freeze original eye, target and model zero in both cases. These R1R values predate withholding. Evaluate terrain elevations in absolute NAVD88 independent of viewer transform.",
+ "split":"Class 2 non-withheld 2017 points. Exclude floor(2*x) mod 5 == 0 in scene eastings from all terrain triangles. No selecting based on earlier data or held strips. Check earlier ground separately. The pilot study and surveys have been seen before.",
+ "grids":"All nine R1R virtual stations. Use R1R full 2 m square positions through last complete aim window. Offsets -2,0,2 m measured left. A square can render only if R1R before=true for the corresponding center, its full extent disjoint from all 2024 active footprints, >=4 training points, p90 minus p10 <=0.30 m. Reject outside available corridor. Use half-open distance and lateral bins to avoid double counting.",
+ "A":"Use a constant median rounded to millimetres per admitted square. Rows [s,left,z00,z10,z11,z01,n] absolute heights. Triangle 012 then 023, forward first. Keep every failure and compare screen seams and grade errors.",
+ "B":"Try common corners only for directly edge-connected neighbors, at most 0.15 m overall range within a sharing group. No diagonal-only connections, no filling, no vertical walls. No sharing at discontinuities. No change of support. Check errors before selecting a default.",
+ "tests":"Keep ground off by default. No terrain when earlier scene or level model. Plane and neighboring ID/depth rendered at original 55 degree field in both study states. Check for holes, false occlusion, clipping, held cross-sections, control hashes and limits. Compare >0.20 m differences and reject as a correction where evidence missing."
+}

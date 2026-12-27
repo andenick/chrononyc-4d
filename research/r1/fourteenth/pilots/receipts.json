@@ -1,0 +1,138 @@
+[
+  {
+    "id": "ap",
+    "url": "https://data.cityofnewyork.us/resource/uf93-f8nk.json?%24select=bin%2Caddresspointid%2Chouse_number%2Cstreet_name%2Cpost_type%2Caddress_status%2Cthe_geom&%24where=bin+in+%28%272126638%27%2C%272124572%27%2C%272124436%27%2C%273395389%27%2C%273349056%27%29&%24limit=1000",
+    "status": 200,
+    "seen": "2026-12-27T06:21:16+00:00",
+    "sha256": "1ad1d7fdcbdb7a4d0c8d726e045623b07d3505c07c8d44396444f0425ad38677",
+    "rows": 6
+  },
+  {
+    "id": "apdetail",
+    "url": "https://data.cityofnewyork.us/resource/uf93-f8nk.json?%24select=bin%2Caddresspointid%2Chouse_number%2Cstreet_name%2Cpost_type%2Caddress_status%2Cvalidation%2Ccreated_date%2Cmodified_date%2Chouse_number_range%2Cfull_street_name&%24where=bin+in+%28%272126638%27%2C%272124572%27%2C%272124436%27%2C%273395389%27%2C%273349056%27%29&%24limit=1000",
+    "status": 200,
+    "seen": "2026-12-27T06:25:05+00:00",
+    "sha256": "5718219253bdddc6dde747d941a26d67d9595710c5f2968c44b52f7f52c1aa0e",
+    "rows": 6
+  },
+  {
+    "id": "bis",
+    "url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24select=bin__%2Cblock%2Clot%2Cjob__%2Cjob_type%2Cjob_status_descrp%2Cpre__filing_date%2Cfully_permitted%2Csignoff_date%2Cwithdrawal_flag%2Chouse__%2Cstreet_name&%24where=bin__+in+%28%272126638%27%2C%272124572%27%2C%272124436%27%2C%273395389%27%2C%273349056%27%29+and+job_type+in+%28%27A1%27%2C%27NB%27%2C%27DM%27%29&%24limit=1000",
+    "status": 200,
+    "seen": "2026-12-27T06:21:16+00:00",
+    "sha256": "b1349ed04d3b0b82ead564ef66a231bce344716f51836b1e6a968c3651ddf71f",
+    "rows": 12
+  },
+  {
+    "id": "bisCO",
+    "url": "https://data.cityofnewyork.us/resource/bs8b-p36w.json?%24select=bin_number%2Cbin%2Cjob_number%2Cjob_type%2Cc_o_issue_date%2Cissue_type%2Cblock%2Clot&%24where=bin_number+in+%28%272126638%27%2C%272124572%27%2C%272124436%27%2C%273395389%27%2C%273349056%27%29&%24limit=1000",
+    "status": 200,
+    "seen": "2026-12-27T06:21:16+00:00",
+    "sha256": "0659af6a9737dc513c39cf7ebf3e5790b4828e79295040bdb6acc7a7d0f475c4",
+    "rows": 12
+  },
+  {
+    "id": "bxneighbors",
+    "url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24select=bin__%2Cdoc__%2Cblock%2Clot%2Cjob__%2Cjob_type%2Chouse__%2Cstreet_name%2Cfully_permitted%2Csignoff_date%2Cexistingno_of_stories%2Cproposed_no_of_stories%2Cexisting_height%2Cproposed_height%2Chorizontal_enlrgmt%2Cvertical_enlrgmt&%24where=borough%3D%27BRONX%27+and+block%3D%2702977%27+and+lot+in+%28%2700141%27%2C%2700142%27%29+and+doc__%3D%2701%27&%24limit=1000",
+    "status": 200,
+    "seen": "2026-12-27T06:25:05+00:00",
+    "sha256": "570101b3df5bf0326b20b40366572da9f0465ce3a89084474bc3f18e3e5713ce",
+    "rows": 19
+  },
+  {
+    "id": "bxoldJ",
+    "url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24select=bin__%2Cdoc__%2Cblock%2Clot%2Cjob__%2Cjob_type%2Cjob_status_descrp%2Cpre__filing_date%2Capproved%2Cfully_permitted%2Csignoff_date%2Cwithdrawal_flag%2Chouse__%2Cstreet_name%2Cexistingno_of_stories%2Cproposed_no_of_stories%2Cexisting_height%2Cproposed_height&%24where=borough%3D%27BRONX%27+and+block%3D%2702965%27+and+lot+in+%28%2700042%27%2C%2700044%27%2C%2700059%27%29+and+job_type+in+%28%27A1%27%2C%27NB%27%2C%27DM%27%29&%24limit=1000",
+    "status": 200,
+    "seen": "2026-12-27T06:21:51+00:00",
+    "sha256": "f8d81b6ce20d8667737d0f8929a604090fdfda7210921aecf68f3d53dd793de0",
+    "rows": 2
+  },
+  {
+    "id": "bxpermits",
+    "url": "https://data.cityofnewyork.us/resource/ipu4-2q9a.json?%24select=bin__%2Cjob__%2Chouse__%2Cstreet_name%2Cjob_type%2Cblock%2Clot%2Cpermit_status%2Cfiling_status%2Cpermit_type%2Cissuance_date%2Cjob_start_date&%24where=borough%3D%27BRONX%27+and+block%3D%2702965%27+and+lot+in+%28%2700042%27%2C%2700044%27%2C%2700059%27%29+and+job_type+in+%28%27A1%27%2C%27NB%27%2C%27DM%27%29&%24limit=1000",
+    "status": 200,
+    "seen": "2026-12-27T06:25:05+00:00",
+    "sha256": "039e3778754429826a950ae72a671d609d06882d7949276a9d73205f717f3d1b",
+    "rows": 8
+  },
+  {
+    "id": "co2",
+    "url": "https://data.cityofnewyork.us/resource/bs8b-p36w.json?%24select=bin_number%2Cbin%2Cjob_number%2Cjob_type%2Cc_o_issue_date%2Cissue_type%2Cblock%2Clot%2Chouse_number%2Cstreet_name&%24where=job_number+in+%28%27200738835%27%2C%27200738844%27%2C%27300951129%27%2C%27302083849%27%2C%27201055366%27%2C%27220691516%27%29&%24limit=1000",
+    "status": 200,
+    "seen": "2026-12-27T06:21:51+00:00",
+    "sha256": "c2cd4e8f162eb66179702b92abec16d02c3d59fa30a7fa9e14b00de854115ce7",
+    "rows": 12
+  },
+  {
+    "id": "dims",
+    "url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24select=bin__%2Cdoc__%2Cblock%2Clot%2Cjob__%2Cjob_type%2Cexistingno_of_stories%2Cproposed_no_of_stories%2Cexisting_height%2Cproposed_height%2Cexisting_zoning_sqft%2Cproposed_zoning_sqft%2Chorizontal_enlrgmt%2Cvertical_enlrgmt%2Cenlargement_sq_footage%2Cexisting_occupancy%2Cproposed_occupancy&%24where=bin__+in+%28%272126638%27%2C%272124572%27%2C%272124436%27%2C%273395389%27%2C%273349056%27%29+and+job_type+in+%28%27A1%27%2C%27NB%27%2C%27DM%27%29&%24limit=1000",
+    "status": 200,
+    "seen": "2026-12-27T06:25:05+00:00",
+    "sha256": "07f99791fc610dcfe4db78447c9f02d6b638ad89ef3211a74080738c7d8fa725",
+    "rows": 12
+  },
+  {
+    "id": "fp",
+    "url": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=bin%2Cdoitt_id%2Cbase_bbl%2Cmappluto_bbl%2Cconstruction_year%2Cheight_roof%2Cgeom_source%2Clast_edited_date%2Cfeature_code%2Cthe_geom&%24where=bin+in+%28%272126638%27%2C%272124572%27%2C%272124436%27%2C%273395389%27%2C%273349056%27%29&%24limit=1000",
+    "status": 200,
+    "seen": "2026-12-27T06:21:51+00:00",
+    "sha256": "e87bc8abd39b92adaf2e8864dc40cd2db31b6dff40dab03b488085c415ec2c4a",
+    "rows": 5
+  },
+  {
+    "id": "hf",
+    "url": "https://data.cityofnewyork.us/resource/ipkp-snf6.json?%24select=bin%2Cbase_bbl%2Cdoitt_id%2Cconstruction_year%2Cdemolition_year%2Cheight_roof%2Cthe_geom&%24where=base_bbl+in+%28%272029650042%27%2C%272029650044%27%2C%272029650059%27%2C%272029770141%27%2C%272029770142%27%2C%273011720012%27%2C%273010640035%27%29+or+bin+in+%28%272126638%27%2C%272124572%27%2C%272124436%27%2C%273395389%27%2C%273349056%27%29&%24limit=1000",
+    "status": 200,
+    "seen": "2026-12-27T06:21:51+00:00",
+    "sha256": "eca73305dc2ab988f7043bf535e9d4fd8b63dd83d17bfd1a8f579f32478d6603",
+    "rows": 6
+  },
+  {
+    "id": "jobsD",
+    "url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24select=bin__%2Cdoc__%2Cblock%2Clot%2Cjob__%2Cjob_type%2Cjob_status_descrp%2Cpre__filing_date%2Capproved%2Cfully_permitted%2Csignoff_date%2Cwithdrawal_flag%2Chouse__%2Cstreet_name%2Cexistingno_of_stories%2Cproposed_no_of_stories%2Cexisting_height%2Cproposed_height&%24where=bin__+in+%28%272126638%27%2C%272124572%27%2C%272124436%27%2C%273395389%27%2C%273349056%27%29+and+job_type+in+%28%27A1%27%2C%27NB%27%2C%27DM%27%29&%24limit=1000",
+    "status": 200,
+    "seen": "2026-12-27T06:21:51+00:00",
+    "sha256": "d2b38e9b58dd3f4c3f7e761b95cb3cd723d73f92524e90e602011115d0e70f64",
+    "rows": 12
+  },
+  {
+    "id": "nowCO",
+    "url": "https://data.cityofnewyork.us/resource/pkdm-hqz6.json?%24select=job_filing_name%2Cjob_type%2Cbin%2Chouse_no%2Cstreet_name%2Cblock%2Clot%2Cc_of_o_status%2Cc_of_o_filing_type%2Cc_of_o_issuance_date%2Cc_of_o_sequence%2Cc_of_o_number&%24where=bin+in+%28%272126638%27%2C%272124572%27%2C%272124436%27%2C%273395389%27%2C%273349056%27%29&%24limit=1000",
+    "status": 200,
+    "seen": "2026-12-27T06:21:16+00:00",
+    "sha256": "2e798220e95a2e5ae5a2ebbbd1fa9d6fd7b6f41cb82bcadae6a79451ab8f8c14",
+    "rows": 6
+  },
+  {
+    "id": "nowJ",
+    "url": "https://data.cityofnewyork.us/resource/w9ak-ipjd.json?%24select=job_filing_number%2Cfiling_status%2Chouse_no%2Cstreet_name%2Cblock%2Clot%2Cbin%2Cbbl%2Cexisting_stories%2Cexisting_height%2Cproposed_no_of_stories%2Cproposed_height%2Cfiling_date%2Ccurrent_status_date%2Cfirst_permit_date%2Cjob_type%2Capproved_date%2Csignoff_date&%24where=bin+in+%28%272126638%27%2C%272124572%27%2C%272124436%27%2C%273395389%27%2C%273349056%27%29&%24limit=1000",
+    "status": 200,
+    "seen": "2026-12-27T06:21:51+00:00",
+    "sha256": "121ec159eb938a61c04625019959a66812b0283b33ec47a39827a8c32944d289",
+    "rows": 78
+  },
+  {
+    "id": "nowP",
+    "url": "https://data.cityofnewyork.us/resource/rbx6-tga4.json?%24select=job_filing_number%2Cwork_permit%2Chouse_no%2Cstreet_name%2Clot%2Cbin%2Cblock%2Cwork_type%2Capproved_date%2Cissued_date%2Cexpired_date%2Cpermit_status&%24where=bin+in+%28%272126638%27%2C%272124572%27%2C%272124436%27%2C%273395389%27%2C%273349056%27%29&%24limit=1000",
+    "status": 200,
+    "seen": "2026-12-27T06:21:51+00:00",
+    "sha256": "ee36e79e2dbc3957cb5fe7e31955f75f02ea9d2fd4155ad29f4ecc5acaf22868",
+    "rows": 79
+  },
+  {
+    "id": "oldest",
+    "url": "https://data.cityofnewyork.us/resource/bs8b-p36w.json?%24select=min%28c_o_issue_date%29%2Cmax%28c_o_issue_date%29%2Ccount%28%2A%29&%24where=1%3D1&%24limit=1000",
+    "status": 200,
+    "seen": "2026-12-27T06:21:51+00:00",
+    "sha256": "d3eff224b2552e71ccc2c27ef2d8262e70f50189a9876eb8004d15634d77b67f",
+    "rows": 1
+  },
+  {
+    "id": "permits",
+    "url": "https://data.cityofnewyork.us/resource/ipu4-2q9a.json?%24select=bin__%2Cjob__%2Chouse__%2Cstreet_name%2Cjob_type%2Cblock%2Clot%2Cpermit_status%2Cfiling_status%2Cpermit_type%2Cissuance_date%2Cjob_start_date&%24where=bin__+in+%28%272126638%27%2C%272124572%27%2C%272124436%27%2C%273395389%27%2C%273349056%27%29+and+job_type+in+%28%27A1%27%2C%27NB%27%2C%27DM%27%29&%24limit=1000",
+    "status": 200,
+    "seen": "2026-12-27T06:21:16+00:00",
+    "sha256": "4316e621daf70b0685898b302af8319f20838ad0a9bb4967f1ce21636c4df389",
+    "rows": 50
+  }
+]

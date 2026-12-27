@@ -1,0 +1,99 @@
+{
+  "shadow": {
+    "image_sha256": "d44f0c69c992861818a39a58fb8708e7a1277ba105ce9b61c97e8cf522b21d2f",
+    "epoch": 1924,
+    "survey_bin": "3347227",
+    "samples": [
+      {
+        "threshold": 90,
+        "median_raw_pixel": [
+          478.75,
+          560.0
+        ],
+        "median_east_north_m": [
+          6.84,
+          10.04
+        ]
+      },
+      {
+        "threshold": 110,
+        "median_raw_pixel": [
+          478.75,
+          560.0
+        ],
+        "median_east_north_m": [
+          6.84,
+          10.04
+        ]
+      },
+      {
+        "threshold": 130,
+        "median_raw_pixel": [
+          479.0,
+          560.0
+        ],
+        "median_east_north_m": [
+          6.97,
+          10.04
+        ]
+      },
+      {
+        "threshold": 150,
+        "median_raw_pixel": [
+          478.875,
+          560.0
+        ],
+        "median_east_north_m": [
+          6.88,
+          10.04
+        ]
+      }
+    ],
+    "interpretation": "shadow versus footprint displacement only",
+    "placement_error_m": null
+  },
+  "crs": "EPSG:32618",
+  "street_source": "https://data.cityofnewyork.us/resource/inkn-q76z.geojson",
+  "corridors": [
+    {
+      "street": "BOSTON RD",
+      "physical_ids": [
+        "165265",
+        "190085",
+        "41773",
+        "41774",
+        "41775",
+        "41776",
+        "41777",
+        "41778",
+        "41779",
+        "41780",
+        "41781"
+      ],
+      "route_length_m": 826.1,
+      "sample_count": 101,
+      "median_m": 1.86,
+      "p90_m": 3.74,
+      "max_m": 5.89,
+      "historical_tracks_verified": false
+    },
+    {
+      "street": "EASTERN PKWY",
+      "physical_ids": [
+        "142027",
+        "146670",
+        "146672",
+        "177245",
+        "179480",
+        "48557",
+        "48560"
+      ],
+      "route_length_m": 286.7,
+      "sample_count": 101,
+      "median_m": 3.39,
+      "p90_m": 9.5,
+      "max_m": 11.07,
+      "historical_tracks_verified": false
+    }
+  ]
+}

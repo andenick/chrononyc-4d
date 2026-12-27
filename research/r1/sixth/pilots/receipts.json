@@ -1,0 +1,474 @@
+[
+  {
+    "id": "52n9-sdep",
+    "url": "https://data.cityofnewyork.us/resource/52n9-sdep.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.9683+40.6716%2C-73.9683+40.6733%2C-73.9661+40.6733%2C-73.9661+40.6716%2C-73.9683+40.6716%29%29%27%29&%24limit=1000",
+    "utc": "2026-12-27T02:47:25+00:00",
+    "sha256": "e8c24a2fae3206f3276a94c8c158e03207e5f4336d9895f604e28b442f7e169f",
+    "http": 200,
+    "bytes": 304795
+  },
+  {
+    "id": "5xvt-8cbk",
+    "url": "https://data.cityofnewyork.us/resource/5xvt-8cbk.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.9683+40.6716%2C-73.9683+40.6733%2C-73.9661+40.6733%2C-73.9661+40.6716%2C-73.9683+40.6716%29%29%27%29&%24limit=1000",
+    "utc": "2026-12-27T02:47:24+00:00",
+    "sha256": "704272301c361ac7e713c16031f2755428e9cebaded265e1b7263503a20e7945",
+    "http": 200,
+    "bytes": 45641
+  },
+  {
+    "id": "9uxf-ng6q",
+    "url": "https://data.cityofnewyork.us/resource/9uxf-ng6q.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.9683+40.6716%2C-73.9683+40.6733%2C-73.9661+40.6733%2C-73.9661+40.6716%2C-73.9683+40.6716%29%29%27%29&%24limit=1000",
+    "utc": "2026-12-27T02:47:25+00:00",
+    "sha256": "89ff7d39accd7ecdd939eebd52288bfca3a596d838980e4d22f948cabc8bfdd7",
+    "http": 200,
+    "bytes": 8812
+  },
+  {
+    "id": "API",
+    "url": "https://geodesy.noaa.gov/web_services/datasheet.shtml",
+    "utc": "2026-12-27T02:44:41+00:00",
+    "sha256": null,
+    "http": 404,
+    "failure": "HTTPError"
+  },
+  {
+    "id": "BKAL",
+    "url": "https://data.cityofnewyork.us/resource/anjb-e5db.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.97389379999998+40.66912779999999%2C-73.97389379999998+40.67662210000001%2C-73.96209849999998+40.67662210000001%2C-73.96209849999998+40.66912779999999%2C-73.97389379999998+40.66912779999999%29%29%27%29&%24limit=1000",
+    "utc": "2026-12-27T02:44:40+00:00",
+    "sha256": "d32e71687077adc86cfcfa235b871909d202c0258b5963058a43d2988c6daa22",
+    "http": 200,
+    "bytes": 688
+  },
+  {
+    "id": "BKCS",
+    "url": "https://data.cityofnewyork.us/resource/inkn-q76z.json?%24select=the_geom%2Cphysicalid%2Cfull_street_name%2Cstatus%2Cstreetwidth%2Ccollectionmethod%2Crw_type%2Csegment_type_value&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.97389379999998+40.66912779999999%2C-73.97389379999998+40.67662210000001%2C-73.96209849999998+40.67662210000001%2C-73.96209849999998+40.66912779999999%2C-73.97389379999998+40.66912779999999%29%29%27%29&%24limit=1000",
+    "utc": "2026-12-27T02:44:40+00:00",
+    "sha256": "e62ec18c3bdbb3112d5de528ac20d5d25326ed94451eed8c6199f0a74c2dc490",
+    "http": 200,
+    "bytes": 63482
+  },
+  {
+    "id": "BKDC",
+    "url": "https://data.cityofnewyork.us/resource/g6zj-tzgn.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.97389379999998+40.66912779999999%2C-73.97389379999998+40.67662210000001%2C-73.96209849999998+40.67662210000001%2C-73.96209849999998+40.66912779999999%2C-73.97389379999998+40.66912779999999%29%29%27%29&%24limit=1000",
+    "utc": "2026-12-27T02:44:40+00:00",
+    "sha256": "40f20d83a73c008d36da6f81153ba4fd659c95149254736782f58eb8bf152ec2",
+    "http": 200,
+    "bytes": 50438
+  },
+  {
+    "id": "BKNG",
+    "url": "https://geodesy.noaa.gov/api/nde/bounds?minlat=40.66913&minlon=-73.97389&maxlat=40.67662&maxlon=-73.9621",
+    "utc": "2026-12-27T02:44:40+00:00",
+    "sha256": "36113e3bd29d375d7be1e60a7cfc653b48963164d91bb409bde599cfccf01dc3",
+    "http": 200,
+    "bytes": 4066
+  },
+  {
+    "id": "BKNG2",
+    "url": "https://geodesy.noaa.gov/api/nde/radial?lat=40.6729&lon=-73.968&radius=1",
+    "utc": "2026-12-27T02:44:40+00:00",
+    "sha256": "ff66f40cab0409f7bdec838ac43b42cd8d846ce1fdd43f8bd92a91c9f52b3ac0",
+    "http": 200,
+    "bytes": 10891
+  },
+  {
+    "id": "BKadj",
+    "url": "https://geodesy.noaa.gov/api/nde/radial?lat=40.673&lon=-73.969&radius=2.5",
+    "utc": "2026-12-27T02:45:45+00:00",
+    "sha256": "4b6f5a7f5d403ba7b52367a58f40e51b638b922391ae57207017765b16c80951",
+    "http": 200,
+    "bytes": 146215
+  },
+  {
+    "id": "BXAL",
+    "url": "https://data.cityofnewyork.us/resource/anjb-e5db.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.8969896+40.8314904%2C-73.8969896+40.83889909999999%2C-73.8883498+40.83889909999999%2C-73.8883498+40.8314904%2C-73.8969896+40.8314904%29%29%27%29&%24limit=1000",
+    "utc": "2026-12-27T02:44:40+00:00",
+    "sha256": "2e9d56cba6c884a970391cab2bca578a61a611f04dcc90608ab9a06ee700991f",
+    "http": 200,
+    "bytes": 4283
+  },
+  {
+    "id": "BXCS",
+    "url": "https://data.cityofnewyork.us/resource/inkn-q76z.json?%24select=the_geom%2Cphysicalid%2Cfull_street_name%2Cstatus%2Cstreetwidth%2Ccollectionmethod%2Crw_type%2Csegment_type_value&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.8969896+40.8314904%2C-73.8969896+40.83889909999999%2C-73.8883498+40.83889909999999%2C-73.8883498+40.8314904%2C-73.8969896+40.8314904%29%29%27%29&%24limit=1000",
+    "utc": "2026-12-27T02:44:40+00:00",
+    "sha256": "030cef768c9f66367370a0e8cff323d8339a8ab1bf28a5cb4cf546f024bba9e2",
+    "http": 200,
+    "bytes": 31411
+  },
+  {
+    "id": "BXDC",
+    "url": "https://data.cityofnewyork.us/resource/g6zj-tzgn.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.8969896+40.8314904%2C-73.8969896+40.83889909999999%2C-73.8883498+40.83889909999999%2C-73.8883498+40.8314904%2C-73.8969896+40.8314904%29%29%27%29&%24limit=1000",
+    "utc": "2026-12-27T02:44:40+00:00",
+    "sha256": "7e8ed6b688d69d4ec283072afda21bdc48fc5d2811d8e2cc788f3f53b208a3d8",
+    "http": 200,
+    "bytes": 25780
+  },
+  {
+    "id": "BXNG",
+    "url": "https://geodesy.noaa.gov/api/nde/bounds?minlat=40.83149&minlon=-73.89699&maxlat=40.8389&maxlon=-73.88835",
+    "utc": "2026-12-27T02:44:40+00:00",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "http": 200,
+    "bytes": 2
+  },
+  {
+    "id": "BXNG2",
+    "url": "https://geodesy.noaa.gov/api/nde/radial?lat=40.8352&lon=-73.8927&radius=1",
+    "utc": "2026-12-27T02:44:41+00:00",
+    "sha256": "ef254c104c4c618e53a8fe9df3bf4a33568039365cdaac97f8229323744aa8f5",
+    "http": 200,
+    "bytes": 6812
+  },
+  {
+    "id": "BXadj",
+    "url": "https://geodesy.noaa.gov/api/nde/radial?lat=40.835&lon=-73.893&radius=2.5",
+    "utc": "2026-12-27T02:45:44+00:00",
+    "sha256": "3ca2e18e39244cb47ac0993146cfe5362791c1fbd2875a26fefb30eb57888317",
+    "http": 200,
+    "bytes": 72812
+  },
+  {
+    "id": "C0",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=benchmarks&limit=20",
+    "utc": "2026-12-27T02:44:20+00:00",
+    "sha256": "2e3cab3de6d77ea6c9d50b1c0befbd63beb6c6cb64e06d168dce22fcb80a3823",
+    "http": 200,
+    "bytes": 827908
+  },
+  {
+    "id": "C1",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=street+monuments&limit=20",
+    "utc": "2026-12-27T02:44:20+00:00",
+    "sha256": "116876fc30f315c42cd081d24a895d951abfda6827f67ee22df62e99655aa73c",
+    "http": 200,
+    "bytes": 129
+  },
+  {
+    "id": "C2",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=survey+control&limit=20",
+    "utc": "2026-12-27T02:44:20+00:00",
+    "sha256": "d02a0617f2c6ed4129e8e2a324fe916d739b783639e4b8bcc6eff3a18f667440",
+    "http": 200,
+    "bytes": 305761
+  },
+  {
+    "id": "C3",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=borough+survey&limit=20",
+    "utc": "2026-12-27T02:44:20+00:00",
+    "sha256": "1a557d71fa1ddc8a3e91dfbae050dc51b8bc31ea696425beff75e0adfc9fe26b",
+    "http": 200,
+    "bytes": 134727
+  },
+  {
+    "id": "C4",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=street+centerline+historic&limit=20",
+    "utc": "2026-12-27T02:44:20+00:00",
+    "sha256": "988f7262ed0b0545b52fc08fcea0897225b12fe7f6d6028b59bbd99bac8fa04d",
+    "http": 200,
+    "bytes": 23947
+  },
+  {
+    "id": "C5",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=DCM&limit=20",
+    "utc": "2026-12-27T02:44:20+00:00",
+    "sha256": "291d3d7a35513a0d10cb3ed07f75e47c7a7b03a69d998040ef8e907c5b04fa08",
+    "http": 200,
+    "bytes": 58889
+  },
+  {
+    "id": "C6",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=datum&limit=20",
+    "utc": "2026-12-27T02:44:20+00:00",
+    "sha256": "ebd00d10a80118ff51e0a93ca67597d4e886b508c98e323c895ab0e810533a08",
+    "http": 200,
+    "bytes": 50222
+  },
+  {
+    "id": "KU1296",
+    "url": "https://geodesy.noaa.gov/cgi-bin/ds_mark.prl?PidBox=KU1296",
+    "utc": "2026-12-27T02:45:00+00:00",
+    "sha256": "648b7849df1e0dea747591240e262cd7f6eda11a2074f41711ef8f506ba8294c",
+    "http": 200,
+    "bytes": 4963
+  },
+  {
+    "id": "KU1296im",
+    "url": "https://geodesy.noaa.gov/cgi-bin/get_image.prl?PROCESSING=list&PID=KU1296",
+    "utc": "2026-12-27T02:47:08+00:00",
+    "sha256": "eb6ec37bce681ad1145ec8216ae58c06fa62734d021521db839ca866b0cbd0a6",
+    "http": 200,
+    "bytes": 1145
+  },
+  {
+    "id": "KU1297",
+    "url": "https://geodesy.noaa.gov/cgi-bin/ds_mark.prl?PidBox=KU1297",
+    "utc": "2026-12-27T02:45:00+00:00",
+    "sha256": "71c55e90f75447728d9b52d51b8c1e82d280d1a6076501e51c987b3ba4cf0abd",
+    "http": 200,
+    "bytes": 11445
+  },
+  {
+    "id": "KU1297im",
+    "url": "https://geodesy.noaa.gov/cgi-bin/get_image.prl?PROCESSING=list&PID=KU1297",
+    "utc": "2026-12-27T02:47:08+00:00",
+    "sha256": "2884883d5b38ce8a82f33a2248123d972fdc64df8dc49569dfca9db5b02932ef",
+    "http": 200,
+    "bytes": 2202
+  },
+  {
+    "id": "KU1298",
+    "url": "https://geodesy.noaa.gov/cgi-bin/ds_mark.prl?PidBox=KU1298",
+    "utc": "2026-12-27T02:45:00+00:00",
+    "sha256": "58ac074b8e784405c22905d09ddc018b65c0ce85e539319c2ebd7817d7856cd1",
+    "http": 200,
+    "bytes": 4746
+  },
+  {
+    "id": "KU3532",
+    "url": "https://geodesy.noaa.gov/cgi-bin/ds_mark.prl?PidBox=KU3532",
+    "utc": "2026-12-27T02:45:38+00:00",
+    "sha256": "56d402eaa90f3eed06e7aaee0481e7a08fa25613b06f60d87569e24d493926db",
+    "http": 200,
+    "bytes": 5881
+  },
+  {
+    "id": "KU3532im",
+    "url": "https://geodesy.noaa.gov/cgi-bin/get_image.prl?PROCESSING=list&PID=KU3532",
+    "utc": "2026-12-27T02:47:08+00:00",
+    "sha256": "3804040cb9f6f563106ca6289adda9a982e46c8c53c2fed37b3523ba8c1bfeaf",
+    "http": 200,
+    "bytes": 371
+  },
+  {
+    "id": "KU4013",
+    "url": "https://geodesy.noaa.gov/cgi-bin/ds_mark.prl?PidBox=KU4013",
+    "utc": "2026-12-27T02:45:38+00:00",
+    "sha256": "897a69dd4feadc665b9783ca999e8e7387b54f2e4703e8d9bc0c620731885d6f",
+    "http": 200,
+    "bytes": 8360
+  },
+  {
+    "id": "KU4032",
+    "url": "https://geodesy.noaa.gov/cgi-bin/ds_mark.prl?PidBox=KU4032",
+    "utc": "2026-12-27T02:45:38+00:00",
+    "sha256": "07601b26a764e2853bb4c290605b81d87a08f953e711269de1ec2a5beca51905",
+    "http": 200,
+    "bytes": 4889
+  },
+  {
+    "id": "KU4035",
+    "url": "https://geodesy.noaa.gov/cgi-bin/ds_mark.prl?PidBox=KU4035",
+    "utc": "2026-12-27T02:45:38+00:00",
+    "sha256": "c226a67a6b6019dd08643786c131bf03c8d5f6a2da75174ffd49fe6036cf7e4d",
+    "http": 200,
+    "bytes": 4970
+  },
+  {
+    "id": "KU4037",
+    "url": "https://geodesy.noaa.gov/cgi-bin/ds_mark.prl?PidBox=KU4037",
+    "utc": "2026-12-27T02:45:38+00:00",
+    "sha256": "c0a4e4b043bae79379fb0e1c72c5bc91e3e81555c0fddfa62bd79d8403f557e9",
+    "http": 200,
+    "bytes": 5630
+  },
+  {
+    "id": "M52n9-sdep",
+    "url": "https://data.cityofnewyork.us/api/views/52n9-sdep.json",
+    "utc": "2026-12-27T02:47:25+00:00",
+    "sha256": "d5b6017a98dace3e2b798acb2df2ce425d72ea1efbcdc2a34d75f9810914643d",
+    "http": 200,
+    "bytes": 12302
+  },
+  {
+    "id": "M5xvt-8cbk",
+    "url": "https://data.cityofnewyork.us/api/views/5xvt-8cbk.json",
+    "utc": "2026-12-27T02:47:24+00:00",
+    "sha256": "fe85072348201ad6b3a71fe541c2deb6ced6be3d7f5f10582d244a6bcc0489b6",
+    "http": 200,
+    "bytes": 10192
+  },
+  {
+    "id": "M9uxf-ng6q",
+    "url": "https://data.cityofnewyork.us/api/views/9uxf-ng6q.json",
+    "utc": "2026-12-27T02:47:25+00:00",
+    "sha256": "b784a8fd049ef22b66d99a9655d1b0ce381110deb4c274e60eed416c11e4dcfd",
+    "http": 200,
+    "bytes": 13749
+  },
+  {
+    "id": "Manjb-e5db",
+    "url": "https://data.cityofnewyork.us/api/views/anjb-e5db.json",
+    "utc": "2026-12-27T02:44:20+00:00",
+    "sha256": "136737396dffb297d865192ca06813e85cbedcfff0a46872c968d175d8fd3fb1",
+    "http": 200,
+    "bytes": 32190
+  },
+  {
+    "id": "Mas9z-kwsh",
+    "url": "https://data.cityofnewyork.us/api/views/as9z-kwsh.json",
+    "utc": "2026-12-27T02:44:20+00:00",
+    "sha256": "ff9e9cbb4102202527c99d41b6b19b1bca553ba90c1bcafcd6852b3733ca1818",
+    "http": 200,
+    "bytes": 14514
+  },
+  {
+    "id": "Mg6zj-tzgn",
+    "url": "https://data.cityofnewyork.us/api/views/g6zj-tzgn.json",
+    "utc": "2026-12-27T02:44:20+00:00",
+    "sha256": "8990f7718fe1f0f5d58a4145937252c44ef9473a9b1594e9d8f56ccdcc7988ab",
+    "http": 200,
+    "bytes": 21709
+  },
+  {
+    "id": "Minkn-q76z",
+    "url": "https://data.cityofnewyork.us/api/views/inkn-q76z.json",
+    "utc": "2026-12-27T02:44:21+00:00",
+    "sha256": "7fbe04c00a854c5b8d7624d6c0b901a0d86b3d9473c026b0f2045874cb0fac98",
+    "http": 200,
+    "bytes": 71407
+  },
+  {
+    "id": "Ms2pi-ccum",
+    "url": "https://data.cityofnewyork.us/api/views/s2pi-ccum.json",
+    "utc": "2026-12-27T02:47:24+00:00",
+    "sha256": "42bc001c4b6084352d46fdd0528ae755a55944d9171b6b3a7409ee568d8689bf",
+    "http": 200,
+    "bytes": 10202
+  },
+  {
+    "id": "Muvgd-xsc8",
+    "url": "https://data.cityofnewyork.us/api/views/uvgd-xsc8.json",
+    "utc": "2026-12-27T02:47:24+00:00",
+    "sha256": "a08f0fa4f1ab5fbeff2fa1699b73a2c922c3cde4c2e9ce9d9405f77e3f51a4a4",
+    "http": 200,
+    "bytes": 5693
+  },
+  {
+    "id": "cp1106.pdf",
+    "url": "https://nycdcp-dcm-alteration-maps.nyc3.digitaloceanspaces.com/cp1106.pdf",
+    "utc": "2026-12-27T02:44:59+00:00",
+    "sha256": "f0935365bca95fb5695fbd0da7e270f7452e6de58c8c1c03902832b0395caa2c",
+    "http": 200,
+    "bytes": 1871466
+  },
+  {
+    "id": "cp12766.pdf",
+    "url": "https://nycdcp-dcm-alteration-maps.nyc3.digitaloceanspaces.com/cp12766.pdf",
+    "utc": "2026-12-27T02:45:00+00:00",
+    "sha256": "10673ef073c15dd8e631227afe1a369019473e4b56fe60f845a646741672d222",
+    "http": 200,
+    "bytes": 490943
+  },
+  {
+    "id": "cp18133.pdf",
+    "url": "https://nycdcp-dcm-alteration-maps.nyc3.digitaloceanspaces.com/cp18133.pdf",
+    "utc": "2026-12-27T02:44:59+00:00",
+    "sha256": "29df7a7fc1a785c4a57fc791d06211790b73ebe81ca9567d530ba2b7cad63823",
+    "http": 200,
+    "bytes": 564004
+  },
+  {
+    "id": "cp18134.pdf",
+    "url": "https://nycdcp-dcm-alteration-maps.nyc3.digitaloceanspaces.com/cp18134.pdf",
+    "utc": "2026-12-27T02:44:59+00:00",
+    "sha256": "61651ef7a27fbce1926e10e44632f4efa18ffe6258086dd8714f2b6b9f6826ce",
+    "http": 200,
+    "bytes": 393377
+  },
+  {
+    "id": "cp22304.pdf",
+    "url": "https://nycdcp-dcm-alteration-maps.nyc3.digitaloceanspaces.com/cp22304.pdf",
+    "utc": "2026-12-27T02:44:59+00:00",
+    "sha256": "275d657d239330af4d2c6b09a00793b73a9b5eca93807135c0edb1bbc3caca4b",
+    "http": 200,
+    "bytes": 686632
+  },
+  {
+    "id": "cp4489.pdf",
+    "url": "https://nycdcp-dcm-alteration-maps.nyc3.digitaloceanspaces.com/cp4489.pdf",
+    "utc": "2026-12-27T02:44:59+00:00",
+    "sha256": "30d96317fce885484da04cfb3816522c0e4fe8cd40652058f9c78c8ed7c23d52",
+    "http": 200,
+    "bytes": 7181401
+  },
+  {
+    "id": "fence",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=fence&limit=20",
+    "utc": "2026-12-27T02:47:07+00:00",
+    "sha256": "2f16fc2dac740561d95f79e0ca4f69e5609cd833661a2b74e390bc9d9cad41e6",
+    "http": 200,
+    "bytes": 54946
+  },
+  {
+    "id": "library",
+    "url": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=the_geom%2Cbin%2Cdoitt_id%2Cgroundelev&%24where=bin%3D%273029665%27&%24limit=1000",
+    "utc": "2026-12-27T02:47:25+00:00",
+    "sha256": null,
+    "http": 400,
+    "failure": "HTTPError"
+  },
+  {
+    "id": "library2",
+    "url": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=the_geom%2Cbin%2Cdoitt_id&%24where=bin%3D%273029665%27&%24limit=1000",
+    "utc": "2026-12-27T02:47:45+00:00",
+    "sha256": "228bed48a0e0c0d243cfbdeece3b8aa21efdd90add091e0e2d001cd82f5913fe",
+    "http": 200,
+    "bytes": 4547
+  },
+  {
+    "id": "ret",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=retaining+wall&limit=20",
+    "utc": "2026-12-27T02:47:07+00:00",
+    "sha256": "eec5351ab1c0a62c6f93d74b307ebaecaaf9909ff872ab10f16a5475b6663eef",
+    "http": 200,
+    "bytes": 254844
+  },
+  {
+    "id": "rules",
+    "url": "https://raw.githubusercontent.com/CityOfNewYork/nyc-planimetrics/master/Capture_Rules.md",
+    "utc": "2026-12-27T02:47:45+00:00",
+    "sha256": "fc222e0be74ccc5364d5b434acb24961a2c36196c8b17a484967f3583346ae3c",
+    "http": 200,
+    "bytes": 86947
+  },
+  {
+    "id": "s2pi-ccum",
+    "url": "https://data.cityofnewyork.us/resource/s2pi-ccum.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.9683+40.6716%2C-73.9683+40.6733%2C-73.9661+40.6733%2C-73.9661+40.6716%2C-73.9683+40.6716%29%29%27%29&%24limit=1000",
+    "utc": "2026-12-27T02:47:24+00:00",
+    "sha256": "0c290a034f63d0fb2ce73cc9c31b3ccfffb9b9b01fd8a2eeeac3ff3fd0b93a6c",
+    "http": 200,
+    "bytes": 414
+  },
+  {
+    "id": "stair",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=NYC+planimetric+stair&limit=20",
+    "utc": "2026-12-27T02:47:07+00:00",
+    "sha256": "b727631069fa163b31ead675ea197084a5e8d6bae6a9f474081239f941094629",
+    "http": 200,
+    "bytes": 129
+  },
+  {
+    "id": "steps",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=steps&limit=20",
+    "utc": "2026-12-27T02:47:07+00:00",
+    "sha256": "efade8c162a8460258387423731e087c86a91869909a8bffbd8b91263ff829a0",
+    "http": 200,
+    "bytes": 132804
+  },
+  {
+    "id": "uvgd-xsc8",
+    "url": "https://data.cityofnewyork.us/resource/uvgd-xsc8.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.9683+40.6716%2C-73.9683+40.6733%2C-73.9661+40.6733%2C-73.9661+40.6716%2C-73.9683+40.6716%29%29%27%29&%24limit=1000",
+    "utc": "2026-12-27T02:47:24+00:00",
+    "sha256": null,
+    "http": 400,
+    "failure": "HTTPError"
+  },
+  {
+    "id": "wall",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=wall&limit=20",
+    "utc": "2026-12-27T02:47:07+00:00",
+    "sha256": "8df57c6141e65209bb563678c0c8e2918214f6632b8f6c6a14fe2b8e6163f46c",
+    "http": 200,
+    "bytes": 312552
+  }
+]

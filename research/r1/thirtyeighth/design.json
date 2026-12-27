@@ -1,0 +1,40 @@
+{
+  "base": "0aae093b37819d0879c4c07c9f777a470359a475",
+  "previous": {
+    "replan.json": "f4d651c52b94a6a77e91cefd4461866a13a04e2b2f734706a489ddda1056293f",
+    "verification.json": "4307c5d1eb55557cb44c3d3b483d086bb806ac3d768b4505fe1ab3810957b25a",
+    "fixed.json": "8ffcaa4d6f132dc270603a79acfc563db29f91d85f0ef87fb44fd08772791f44",
+    "return.json": "8fd1d94b9a2ca5084effc3c51422251a606292f2c33bb972eed3f10230af1bec",
+    "queue.csv": "bec853eae770857f8534c2676caf63eaf13737f92f20799a4dfec54df4842a8c",
+    "above.csv": "5afb6932a944e48237c19296aa70d6c078ba28a90422d656b8dfd15f56162b45",
+    "blocked.csv": "964a92a28e8a243432e30f8861b181a3aaf2524c5ad4d19d086e4c397d460ac9",
+    "visibility.json": "175d94e6c75617af7b96b57b4d41c668c8fdc31dcfaa7c358c5d787fe133825b"
+  },
+  "day": 116,
+  "clock": "13:00",
+  "year": 2026,
+  "areas": [
+    "eastern_pkwy",
+    "charlotte_st"
+  ],
+  "viewport": [
+    1034,
+    672
+  ],
+  "resize": [
+    1172,
+    746
+  ],
+  "years": [
+    1951,
+    1924,
+    2024,
+    1996
+  ],
+  "camera": "Use built default target. Elevate to 74 degrees before each date check. Reserve the new viewport, date and clock. Audit a return, two immediate toggles and a same-clock redraw on 1996. This is a regression, never a blind historical fit.",
+  "challenges": "Read visibility. Change clock, remeasure and resize. Require cleared stale readings. Withhold on incompatible layers. Retry a damaged then good pier model at 390 and 1280.",
+  "score": "Score the full fixed projected window and the eroded ground mask at altitude across both areas. Use R1AK 100 sample and 25% floors, the same flip, four 20px offsets and all three incorrect dates. Test ordinary scene and unmodified aerial alone, plus 12 wrong-date declarations per area on the aerial. Record exact ordinary repeats, return differences, supported inventory and draw counts. Keep all failures.",
+  "archive": "Recheck all source routes, filter combinations and four area holds. Show gaps through 1810 alongside the source questions. Audit manual reading, counts and links. Keep regional evidence separate from site claims.",
+  "accepted": 0,
+  "public": false
+}

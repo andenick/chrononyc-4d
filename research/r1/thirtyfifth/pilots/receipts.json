@@ -1,0 +1,828 @@
+[
+  {
+    "url": "https://s-media.nyc.gov/agencies/lpc/lp/0821.pdf",
+    "utc": "2026-12-27T00:28:31+00:00",
+    "sha256": "eae4ab20a9db14187950b9db8ebeb75303f56d0a0b008f3e15d3847351f78aa3",
+    "bytes": 925488,
+    "status": 200,
+    "public": false,
+    "cache": "0821.pdf",
+    "id": "0821"
+  },
+  {
+    "url": "https://s-media.nyc.gov/agencies/lpc/lp/1963.pdf",
+    "utc": "2026-12-27T00:28:31+00:00",
+    "sha256": "55e1ac78c6552bfa53e448672a3074398ec6a9467c05004661224c0055481e7c",
+    "bytes": 8683413,
+    "status": 200,
+    "public": false,
+    "cache": "1963.pdf",
+    "id": "1963"
+  },
+  {
+    "url": "https://data.cityofnewyork.us/resource/bkfu-528j.json?%24select=event_borough%2Cevent_location%2Cevent_type%2Ccount%28%2A%29+as+rows&%24where=event_borough%3D%27Brooklyn%27+AND+upper%28event_location%29+like+%27%25GRAND+ARMY%25%27+AND+start_date_time+between+%272024-01-01T00%3A00%3A00%27+and+%272024-12-31T23%3A59%3A59%27&%24group=event_borough%2Cevent_location%2Cevent_type&%24order=rows+desc&%24limit=60",
+    "utc": "2026-12-27T15:29:43.592944+00:00",
+    "sha256": "9a079dfcf38e2f43da9a75f3601938389fb6ad419eba04b6ca7c0ab3fcff2b13",
+    "bytes": 23818,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/access.gz",
+    "id": "access"
+  },
+  {
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22public+library%22+OR+%22prospect+park%22+OR+%22eastern+parkway%22+OR+%22grand+army+plaza%22%29+AND+%28creator%3A%28Brooklyn%29+OR+title%3A%28brooklyn%29%29+AND+year%3A%5B1890+TO+1969%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+    "utc": "2026-12-27T15:26:53.345966+00:00",
+    "sha256": "971074109a3fba3e239c2c0bfd0e14b125ff2fc0d90a1a7ec1c05e1b6056d347",
+    "bytes": 8558,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bk.gz",
+    "id": "bk"
+  },
+  {
+    "url": "https://archive.org/metadata/schemelibraryse00librgoog",
+    "utc": "2026-12-27T15:27:28.054587+00:00",
+    "sha256": "f583afd36386b1def3eeeb53e9698d66c112305b5e2a3562023c6e6f54c6659f",
+    "bytes": 5343,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bk04.gz",
+    "id": "bk04"
+  },
+  {
+    "url": "https://archive.org/download/schemelibraryse00librgoog/schemelibraryse00librgoog_djvu.txt",
+    "utc": "2026-12-27T15:27:30.442723+00:00",
+    "sha256": "a3f97d79e4dcd28057b84cd7b94027dc3043eb04b0fc6bc74950787b46e8c560",
+    "bytes": 16561,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bk04.txt.gz",
+    "id": "bk04.txt"
+  },
+  {
+    "url": "https://archive.org/metadata/listbooksforbli00yorkgoog",
+    "utc": "2026-12-27T15:27:34.522809+00:00",
+    "sha256": "5d29b0f9e493a7561a3a9b30d163283847fe81847acf911bc5d504c6022df8c7",
+    "bytes": 5332,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bk11.gz",
+    "id": "bk11"
+  },
+  {
+    "url": "https://archive.org/download/listbooksforbli00yorkgoog/listbooksforbli00yorkgoog_djvu.txt",
+    "utc": "2026-12-27T15:27:35.613267+00:00",
+    "sha256": "f020a9ed94e504655489e7490a580dae27f8d42d5f9f03fa6df438639800df37",
+    "bytes": 76916,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bk11.txt.gz",
+    "id": "bk11.txt"
+  },
+  {
+    "url": "https://archive.org/metadata/loc-film-mp76000157-sarah-bernhardt-addresses-crowd-in-prospect-park-brooklyn-19",
+    "utc": "2026-12-27T15:27:36.064268+00:00",
+    "sha256": "183864764b14bd7ee81a0c44f05c24d53cb66b8de8b425a55e1586ef6bdbcb0e",
+    "bytes": 6167,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bk17.gz",
+    "id": "bk17"
+  },
+  {
+    "url": "https://archive.org/metadata/brooklynrapidtra00broo",
+    "utc": "2026-12-27T15:27:24.792722+00:00",
+    "sha256": "8b0a6c9119cdc69714c643fd6c0244cde0c5696c64f4e4578eb20c213187737f",
+    "bytes": 18414,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bk18.gz",
+    "id": "bk18"
+  },
+  {
+    "url": "https://archive.org/download/brooklynrapidtra00broo/brooklynrapidtra00broo_page_numbers.json",
+    "utc": "2026-12-27T15:27:27.922151+00:00",
+    "sha256": "fa262b0d868fb5cd3b15a31d3fc61363164c305ca4f8ed2f03e4d4dbc79d03c2",
+    "bytes": 9190,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bk18.n.gz",
+    "id": "bk18.n"
+  },
+  {
+    "url": "https://archive.org/download/brooklynrapidtra00broo/brooklynrapidtra00broo_djvu.txt",
+    "utc": "2026-12-27T15:27:26.713418+00:00",
+    "sha256": "c7efe026f85e6aa9d37eb9453f3f60440ed0ef84ff96b08f7b25b83e55d00d4f",
+    "bytes": 109967,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bk18.txt.gz",
+    "id": "bk18.txt"
+  },
+  {
+    "url": "https://archive.org/metadata/statueblinc",
+    "utc": "2026-12-27T15:27:31.222354+00:00",
+    "sha256": "8b101b099f336e1b8a4465d9241ecb7e025db9caae1d1276f78497c204e39969",
+    "bytes": 13582,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bk49.gz",
+    "id": "bk49"
+  },
+  {
+    "url": "https://archive.org/download/statueblinc/statueblinc_page_numbers.json",
+    "utc": "2026-12-27T15:27:35.676063+00:00",
+    "sha256": "a7decb96373b0fffc51f5b0e9f8962790ab07f6ad323d6d32565d004e44e6bbd",
+    "bytes": 4195,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bk49.n.gz",
+    "id": "bk49.n"
+  },
+  {
+    "url": "https://archive.org/download/statueblinc/statueblinc_djvu.txt",
+    "utc": "2026-12-27T15:27:33.515906+00:00",
+    "sha256": "bbef2119f23f7f4b35ba25f8547be11fe7367d58d659f50c70c7419e9aabaa06",
+    "bytes": 3626,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bk49.txt.gz",
+    "id": "bk49.txt"
+  },
+  {
+    "url": "https://archive.org/metadata/annualreportofde1889broo",
+    "utc": "2026-12-27T15:27:25.505784+00:00",
+    "sha256": "8f7b5ee0df5338404136b00dbe9c230a776f766aecc2082ae59601019257412d",
+    "bytes": 25067,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bk89.gz",
+    "id": "bk89"
+  },
+  {
+    "url": "https://archive.org/download/annualreportofde1889broo/annualreportofde1889broo_page_numbers.json",
+    "utc": "2026-12-27T15:27:28.761760+00:00",
+    "sha256": "99914a4c013f360f0a68db764f1063b964e2ac6fdf2fab93c2b7fc518ff53849",
+    "bytes": 14254,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bk89.n.gz",
+    "id": "bk89.n"
+  },
+  {
+    "id": "bk89.txt",
+    "url": "https://archive.org/download/annualreportofde1889broo/annualreportofde1889broo_djvu.txt",
+    "utc": "2026-12-27T15:27:26.735578+00:00",
+    "status": 500,
+    "bytes": 170,
+    "sha256": null,
+    "public": false
+  },
+  {
+    "url": "https://archive.org/metadata/annualreportofde1890broo",
+    "utc": "2026-12-27T15:27:23.265830+00:00",
+    "sha256": "da6e4b75e06ed7298b1f91d0541207c5a951a705bd26b0be0e784f6018c7fd24",
+    "bytes": 21736,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bk90.gz",
+    "id": "bk90"
+  },
+  {
+    "url": "https://archive.org/download/annualreportofde1890broo/annualreportofde1890broo_page_numbers.json",
+    "utc": "2026-12-27T15:27:27.157291+00:00",
+    "sha256": "1dcd2c972064346ca95dd8509cdec521b5a940720b117ed4fcdab14a165256cf",
+    "bytes": 10934,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bk90.n.gz",
+    "id": "bk90.n"
+  },
+  {
+    "url": "https://archive.org/download/annualreportofde1890broo/annualreportofde1890broo_djvu.txt",
+    "utc": "2026-12-27T15:27:25.614981+00:00",
+    "sha256": "f58fba924f27f38e8cdc91e12e9fa5de5eda5cb160b44c02354eb60cf4244c63",
+    "bytes": 75376,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bk90.txt.gz",
+    "id": "bk90.txt"
+  },
+  {
+    "url": "https://archive.org/metadata/annualreportofde1893broo",
+    "utc": "2026-12-27T15:27:22.665460+00:00",
+    "sha256": "e7f3e6eb73013ce3a1b4b593dfaee4473e503f15c2b054de009162995b9957bb",
+    "bytes": 23356,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bk93.gz",
+    "id": "bk93"
+  },
+  {
+    "url": "https://archive.org/download/annualreportofde1893broo/annualreportofde1893broo_page_numbers.json",
+    "utc": "2026-12-27T15:27:24.318497+00:00",
+    "sha256": "766e6dae1d8356e8c5564b7db7def5b66de28a08a1653fc84c70c0c8dc7651ad",
+    "bytes": 12535,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bk93.n.gz",
+    "id": "bk93.n"
+  },
+  {
+    "url": "https://archive.org/download/annualreportofde1893broo/annualreportofde1893broo_djvu.txt",
+    "utc": "2026-12-27T15:27:23.865080+00:00",
+    "sha256": "3b085f7693b524a2aa5c45cc3809c417051095420f3af0182ce05549604f106c",
+    "bytes": 90096,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bk93.txt.gz",
+    "id": "bk93.txt"
+  },
+  {
+    "url": "https://archive.org/download/annualreportofde1893broo/annualreportofde1893broo_djvu.xml",
+    "utc": "2026-12-27T15:28:16.768031+00:00",
+    "sha256": "a012279ff9cb02001500d93e0a24f938127265d1d1d54677636697642defa99f",
+    "bytes": 1240760,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bk93.x.gz",
+    "id": "bk93.x"
+  },
+  {
+    "url": "https://archive.org/metadata/annualreportofde1894broo",
+    "utc": "2026-12-27T15:27:20.966768+00:00",
+    "sha256": "9422c4221f1fe2c5c59fb3ebc6995575f1bc19d185e89cefdd23430c07e455ac",
+    "bytes": 33660,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bk94.gz",
+    "id": "bk94"
+  },
+  {
+    "id": "bk94.n",
+    "url": "https://archive.org/download/annualreportofde1894broo/annualreportofde1894broo_page_numbers.json",
+    "utc": "2026-12-27T15:27:24.587789+00:00",
+    "status": 500,
+    "bytes": 170,
+    "sha256": null,
+    "public": false
+  },
+  {
+    "url": "https://archive.org/download/annualreportofde1894broo/page/n116_w1200.jpg",
+    "utc": "2026-12-27T15:28:58.448108+00:00",
+    "sha256": "5ea65a6484b5db7f31383c1995daf19df658367d6b3d9db0c431c445ba09b6ff",
+    "bytes": 534068,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bk94.n116.gz",
+    "id": "bk94.n116"
+  },
+  {
+    "url": "https://archive.org/download/annualreportofde1894broo/page/n54_w1200.jpg",
+    "utc": "2026-12-27T15:28:59.730202+00:00",
+    "sha256": "b57e82d1ff2d00af428ba31bca8256229db37cef4d835836dbd0fabde0a03cef",
+    "bytes": 1002749,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bk94.n54.gz",
+    "id": "bk94.n54"
+  },
+  {
+    "url": "https://archive.org/download/annualreportofde1894broo/page/n56_w1200.jpg",
+    "utc": "2026-12-27T15:28:59.197467+00:00",
+    "sha256": "bdc80ab96f6fd037182948ec13b19402ff5f552c93f748d696218b3152f12611",
+    "bytes": 818296,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bk94.n56.gz",
+    "id": "bk94.n56"
+  },
+  {
+    "url": "https://archive.org/download/annualreportofde1894broo/page/n57_w1200.jpg",
+    "utc": "2026-12-27T15:28:58.608296+00:00",
+    "sha256": "2ce2c40fa4e1a935d370a7488e95965c48cb8f3d1d8c40920b78c22227e7e738",
+    "bytes": 619639,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bk94.n57.gz",
+    "id": "bk94.n57"
+  },
+  {
+    "url": "https://archive.org/download/annualreportofde1894broo/page/n8_w1200.jpg",
+    "utc": "2026-12-27T15:29:02.633812+00:00",
+    "sha256": "27739398c70c475958e46a2108d37895974a483029427eec2da5d2adef7b3a5b",
+    "bytes": 593758,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bk94.n8.gz",
+    "id": "bk94.n8"
+  },
+  {
+    "url": "https://archive.org/download/annualreportofde1894broo/annualreportofde1894broo_djvu.txt",
+    "utc": "2026-12-27T15:27:23.104294+00:00",
+    "sha256": "d9dd95a543867445f2adeacaacd207a202a5a004753f4993a7594d3c4a300a68",
+    "bytes": 191995,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bk94.txt.gz",
+    "id": "bk94.txt"
+  },
+  {
+    "url": "https://archive.org/download/annualreportofde1894broo/annualreportofde1894broo_djvu.xml",
+    "utc": "2026-12-27T15:28:23.748290+00:00",
+    "sha256": "e338cd9571563923f97ab02fdcc5318bdc16e9f3e33ebeb6c21a5d39e8a32c1a",
+    "bytes": 2470023,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bk94.x.gz",
+    "id": "bk94.x"
+  },
+  {
+    "url": "https://archive.org/download/annualreportofco18611868/page/n94.jpg",
+    "utc": "2026-12-27T09:26:55.239186+00:00",
+    "sha256": "b305f8f0e4394bb2a73599615ad01f0a519df245967cdc2ff9a1c7c5cfc3a619",
+    "bytes": 1858531,
+    "status": 200,
+    "public": false,
+    "cache": "r1u-archives/bka-map94.jpg",
+    "id": "bka-map94.jpg"
+  },
+  {
+    "url": "https://archive.org/download/annualreportofco18611868/page/n10.jpg",
+    "utc": "2026-12-27T09:25:04.154908+00:00",
+    "sha256": "7bee93d0061fb58e5b14fd5e9221d2bc5c40845e52307cd785574214193c8577",
+    "bytes": 899870,
+    "status": 200,
+    "public": false,
+    "cache": "r1u-archives/bka-n10.jpg",
+    "id": "bka-n10.jpg"
+  },
+  {
+    "url": "https://archive.org/download/annualreportofco18611868/page/n186.jpg",
+    "utc": "2026-12-27T09:26:04.221676+00:00",
+    "sha256": "4ac171fbae3693d65110750dcd136d220fa40da8a95de97237f47e1a3f9f289c",
+    "bytes": 614902,
+    "status": 200,
+    "public": false,
+    "cache": "r1u-archives/bka-n186.jpg",
+    "id": "bka-n186.jpg"
+  },
+  {
+    "url": "https://archive.org/download/annualreportofco18611868/page/n188.jpg",
+    "utc": "2026-12-27T09:25:05.017399+00:00",
+    "sha256": "9a3a651f2b5478647b540908ca5239229a5f849e916812fa3cec34b7321dcd2a",
+    "bytes": 847914,
+    "status": 200,
+    "public": false,
+    "cache": "r1u-archives/bka-n188.jpg",
+    "id": "bka-n188.jpg"
+  },
+  {
+    "url": "https://archive.org/download/annualreportofco18611868/page/n92.jpg",
+    "utc": "2026-12-27T09:25:04.260627+00:00",
+    "sha256": "d9ce3e0b78980f359d6c0fc1eee34e8b02f1363d63c3ea5eb1ceeb721b36b50a",
+    "bytes": 836472,
+    "status": 200,
+    "public": false,
+    "cache": "r1u-archives/bka-n92.jpg",
+    "id": "bka-n92.jpg"
+  },
+  {
+    "url": "https://data.ny.gov/resource/2ucp-7wg5.json?%24select=stop_id%2Cstop_name%2Croute_short_name%2Cdirection%2Cin_effect%2Cvalid_from%2Cvalid_to%2Clatitude%2Clongitude&%24where=latitude+between+40.6685+and+40.6785+AND+longitude+between+-73.9750+and+-73.9650&%24order=stop_id%2Croute_short_name%2Cvalid_from+DESC&%24limit=300",
+    "utc": "2026-12-27T15:30:22.934253+00:00",
+    "sha256": "9098cd85411cb6d39a2d5303a432a359e340f7ec22bb47205ea814c1fb01d0e3",
+    "bytes": 73362,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bkmta.gz",
+    "id": "bkmta"
+  },
+  {
+    "url": "https://archive.org/download/prospectparkmeet00kalb/page/n0.jpg",
+    "utc": "2026-12-27T09:26:07.006906+00:00",
+    "sha256": "bf6ebb08cee10a39dd6bac7aa60b741895e5465f9f69cf44ef3810e23f47652a",
+    "bytes": 622083,
+    "status": 200,
+    "public": false,
+    "cache": "r1u-archives/bkp-n0.jpg",
+    "id": "bkp-n0.jpg"
+  },
+  {
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22crotona+park%22+OR+%22bronx+parks%22+OR+%22parks+of+the+bronx%22+OR+%22city+of+new+york+department+of+parks%22+OR+%22department+of+parks%22+OR+%22borough+of+the+bronx%22%29+AND+year%3A%5B1888+TO+1930%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+    "utc": "2026-12-27T15:26:53.070962+00:00",
+    "sha256": "4e3f9ad37830836d9b30f3331e4079f43887e1a8e8ba170d3a4b56464070a1be",
+    "bytes": 6370,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bx.gz",
+    "id": "bx"
+  },
+  {
+    "url": "https://archive.org/metadata/cu31924028822322",
+    "utc": "2026-12-27T15:27:17.363560+00:00",
+    "sha256": "4341403b9e67d0976f07239571f14d1add5aa4d7017abdccada5b03dae2f393a",
+    "bytes": 6547,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bx13.gz",
+    "id": "bx13"
+  },
+  {
+    "url": "https://archive.org/download/cu31924028822322/cu31924028822322_djvu.txt",
+    "utc": "2026-12-27T15:27:19.039919+00:00",
+    "sha256": "89dd4ca68556f626b13afe40d472b2d39dfbdf6b617de13b3746d1e1b461e05e",
+    "bytes": 374248,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bx13.txt.gz",
+    "id": "bx13.txt"
+  },
+  {
+    "url": "https://archive.org/metadata/parksparkwaysinb1914maca",
+    "utc": "2026-12-27T15:27:16.463292+00:00",
+    "sha256": "80d605ba5a7b97cf893ee5ad14800721bfea292e1bcdf67f5b1881ade94aa3b2",
+    "bytes": 25212,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bx14.gz",
+    "id": "bx14"
+  },
+  {
+    "id": "bx14.n",
+    "url": "https://archive.org/download/parksparkwaysinb1914maca/parksparkwaysinb1914maca_page_numbers.json",
+    "utc": "2026-12-27T15:27:21.648655+00:00",
+    "status": 500,
+    "bytes": 170,
+    "sha256": null,
+    "public": false
+  },
+  {
+    "url": "https://archive.org/download/parksparkwaysinb1914maca/page/n49_w1200.jpg",
+    "utc": "2026-12-27T15:30:22.450305+00:00",
+    "sha256": "fa41bd2b4b2203db34dc64bb506927a214145c1c18fbbc64865092041bd2c791",
+    "bytes": 611957,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bx14.n49.gz",
+    "id": "bx14.n49"
+  },
+  {
+    "url": "https://archive.org/download/parksparkwaysinb1914maca/page/n50_w1200.jpg",
+    "utc": "2026-12-27T15:29:22.976458+00:00",
+    "sha256": "8bddd54c6907444046e970bf16698a754ac124af4ceef7c2440a34356ca15433",
+    "bytes": 841801,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bx14.n50.gz",
+    "id": "bx14.n50"
+  },
+  {
+    "url": "https://archive.org/download/parksparkwaysinb1914maca/page/n51_w1200.jpg",
+    "utc": "2026-12-27T15:29:17.322394+00:00",
+    "sha256": "d4c9496a82dae0ea27db6389bf5c91f38ac6ad64d6c10cd5a1024f946efadbba",
+    "bytes": 670062,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bx14.n51.gz",
+    "id": "bx14.n51"
+  },
+  {
+    "url": "https://archive.org/download/parksparkwaysinb1914maca/page/n52_w1200.jpg",
+    "utc": "2026-12-27T15:29:41.436566+00:00",
+    "sha256": "3ae72d9a4f76cbac27b45a977b07661163f70348715628331bc4d2dd154d6d32",
+    "bytes": 624448,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bx14.n52.gz",
+    "id": "bx14.n52"
+  },
+  {
+    "url": "https://archive.org/download/parksparkwaysinb1914maca/parksparkwaysinb1914maca_djvu.txt",
+    "utc": "2026-12-27T15:27:20.584097+00:00",
+    "sha256": "c08ff45fb10e6e479d05fb6aeaa70deebacb6089330d53c9139410adcd31e1cf",
+    "bytes": 128034,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bx14.txt.gz",
+    "id": "bx14.txt"
+  },
+  {
+    "id": "bx14.x",
+    "url": "https://archive.org/download/parksparkwaysinb1914maca/parksparkwaysinb1914maca_djvu.xml",
+    "utc": "2026-12-27T15:28:17.226930+00:00",
+    "status": 500,
+    "bytes": 170,
+    "sha256": null,
+    "public": false
+  },
+  {
+    "url": "https://archive.org/download/ldpd_9130379_000/page/n111.jpg",
+    "utc": "2026-12-27T09:24:26.775424+00:00",
+    "sha256": "84151581274593ba402992d7ff5d4109b67bf8e15fa431fa62f5b180c4b3fdd0",
+    "bytes": 316660,
+    "status": 200,
+    "public": false,
+    "cache": "r1u-archives/bxc-n111.jpg",
+    "id": "bxc-n111.jpg"
+  },
+  {
+    "url": "https://archive.org/download/ldpd_9130379_000/page/n112.jpg",
+    "utc": "2026-12-27T09:24:26.776187+00:00",
+    "sha256": "bee47a2f60c9b7b7f67febddb9df2c070d77aeb2764a66f1c36294f4f80b3faf",
+    "bytes": 367947,
+    "status": 200,
+    "public": false,
+    "cache": "r1u-archives/bxc-n112.jpg",
+    "id": "bxc-n112.jpg"
+  },
+  {
+    "url": "https://archive.org/download/ldpd_9130379_000/page/n141.jpg",
+    "utc": "2026-12-27T09:24:27.967941+00:00",
+    "sha256": "8cfb782792bd0e21ac9c4d32149d768669c2eaf42d966415235cdfcd9ec230b1",
+    "bytes": 462554,
+    "status": 200,
+    "public": false,
+    "cache": "r1u-archives/bxc-n141.jpg",
+    "id": "bxc-n141.jpg"
+  },
+  {
+    "url": "https://archive.org/download/ldpd_9130379_000/page/n147.jpg",
+    "utc": "2026-12-27T09:24:28.080049+00:00",
+    "sha256": "3c2a54bb0619d91d1b1e58586c8884e7ccf66fa48a7c89eb6d5d70873dfc1971",
+    "bytes": 491856,
+    "status": 200,
+    "public": false,
+    "cache": "r1u-archives/bxc-n147.jpg",
+    "id": "bxc-n147.jpg"
+  },
+  {
+    "url": "https://archive.org/download/parksparkwaysinb1914maca/parksparkwaysinb1914maca_hocr.html",
+    "utc": "2026-12-27T15:28:56.201130+00:00",
+    "sha256": "f31c8226b5f19136f5f2c4375b463d9f77594f3ae6e081f0cf8dd3c8246cb13f",
+    "bytes": 3096829,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bxh.gz",
+    "id": "bxh"
+  },
+  {
+    "url": "https://data.ny.gov/resource/2ucp-7wg5.json?%24select=stop_id%2Cstop_name%2Croute_short_name%2Cdirection%2Cin_effect%2Cvalid_from%2Cvalid_to%2Clatitude%2Clongitude&%24where=latitude+between+40.8315+and+40.8415+AND+longitude+between+-73.9000+and+-73.8900&%24order=stop_id%2Croute_short_name%2Cvalid_from+DESC&%24limit=300",
+    "utc": "2026-12-27T15:30:15.903054+00:00",
+    "sha256": "57ce38bb5e96a1c0159e238f9c175ec996495648c5e8614bf944f3900e089c42",
+    "bytes": 74038,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/bxmta.gz",
+    "id": "bxmta"
+  },
+  {
+    "url": "https://archive.org/download/loc-film-mp76000157-sarah-bernhardt-addresses-crowd-in-prospect-park-brooklyn-19/loc-film-mp76000157-sarah-bernhardt-addresses-crowd-in-prospect-park-brooklyn-19.thumbs/00012923_000001.jpg",
+    "utc": "2026-12-27T15:28:57.094470+00:00",
+    "sha256": "39b17e56645e10124b6b8d1d8068a2c30d42edd2c109bb9efd95098613bd17ed",
+    "bytes": 3361,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/film0001.gz",
+    "id": "film0001"
+  },
+  {
+    "url": "https://archive.org/download/loc-film-mp76000157-sarah-bernhardt-addresses-crowd-in-prospect-park-brooklyn-19/loc-film-mp76000157-sarah-bernhardt-addresses-crowd-in-prospect-park-brooklyn-19.thumbs/00012923_000005.jpg",
+    "utc": "2026-12-27T15:28:57.144401+00:00",
+    "sha256": "62cf51a6bfb6144d23159543f986395a1e49d5566e17f8a36c477fc175edd967",
+    "bytes": 34108,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/film0005.gz",
+    "id": "film0005"
+  },
+  {
+    "url": "https://archive.org/download/loc-film-mp76000157-sarah-bernhardt-addresses-crowd-in-prospect-park-brooklyn-19/loc-film-mp76000157-sarah-bernhardt-addresses-crowd-in-prospect-park-brooklyn-19.thumbs/00012923_000010.jpg",
+    "utc": "2026-12-27T15:28:56.771589+00:00",
+    "sha256": "006fbe480f0433a812f4afac803449b60810e016687fa55f86452a223926fcd0",
+    "bytes": 27210,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/film0010.gz",
+    "id": "film0010"
+  },
+  {
+    "url": "https://archive.org/download/loc-film-mp76000157-sarah-bernhardt-addresses-crowd-in-prospect-park-brooklyn-19/loc-film-mp76000157-sarah-bernhardt-addresses-crowd-in-prospect-park-brooklyn-19.thumbs/00012923_000015.jpg",
+    "utc": "2026-12-27T15:28:56.411003+00:00",
+    "sha256": "7b8c2416671af797a8d38046afb7fb239161730caa4cf9b7c82285ee201a6d30",
+    "bytes": 17480,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/film0015.gz",
+    "id": "film0015"
+  },
+  {
+    "url": "https://archive.org/download/loc-film-mp76000157-sarah-bernhardt-addresses-crowd-in-prospect-park-brooklyn-19/loc-film-mp76000157-sarah-bernhardt-addresses-crowd-in-prospect-park-brooklyn-19.thumbs/00012923_000020.jpg",
+    "utc": "2026-12-27T15:28:56.754484+00:00",
+    "sha256": "5dd3abb636382a87c245bf6cf9888ef6686200f2afe0b1868f4ad6562a9587a1",
+    "bytes": 79323,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/film0020.gz",
+    "id": "film0020"
+  },
+  {
+    "url": "https://archive.org/download/loc-film-mp76000157-sarah-bernhardt-addresses-crowd-in-prospect-park-brooklyn-19/loc-film-mp76000157-sarah-bernhardt-addresses-crowd-in-prospect-park-brooklyn-19.thumbs/00012923_000025.jpg",
+    "utc": "2026-12-27T15:28:55.196621+00:00",
+    "sha256": "1df18176f91d1de234f183a2231411d0ccf4212509d71f72bcdd699481419656",
+    "bytes": 78351,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/film0025.gz",
+    "id": "film0025"
+  },
+  {
+    "url": "https://data.cityofnewyork.us/resource/buis-pvji.json?%24q=Crotona&%24limit=6",
+    "utc": "2026-12-27T15:28:24.619531+00:00",
+    "sha256": "415167bcdb1f9de88329197871a784d6f857bf1efb7ceb7c998410366dde0941",
+    "bytes": 2244,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/lpc.gz",
+    "id": "lpc"
+  },
+  {
+    "url": "https://s-media.nyc.gov/agencies/lpc/lp/2232.pdf",
+    "utc": "2026-12-27T15:28:55.570814+00:00",
+    "sha256": "cd138b608dca4bfc77674f515321494801df336e81fa91ce36d8fe16ad46157f",
+    "bytes": 8410319,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/lpc2232.gz",
+    "id": "lpc2232"
+  },
+  {
+    "url": "https://data.cityofnewyork.us/resource/buis-pvji.json?%24q=Grand+Army&%24limit=10",
+    "utc": "2026-12-27T15:28:24.488384+00:00",
+    "sha256": "4eff61bed2001efccf4db36d78678ce2996b70e88b7f2be8bf417bc9a87ce3f7",
+    "bytes": 2283,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/lpcbk.gz",
+    "id": "lpcbk"
+  },
+  {
+    "url": "https://archive.org/advancedsearch.php?q=creator%3A%28%22New+York%22%29+AND+title%3A%28%22municipal%22+OR+%22parks%22+OR+%22highway%22+OR+%22street%22%29+AND+year%3A%5B1899+TO+1928%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+    "utc": "2026-12-27T15:26:53.792984+00:00",
+    "sha256": "5f48507e9eea1f29397580f9a6ac8808b5d85f7c9f9c99dc3236b5c1144cfcc4",
+    "bytes": 28654,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/metro.gz",
+    "id": "metro"
+  },
+  {
+    "url": "https://archive.org/download/gri_33125006526145/page/n48_w1900.jpg",
+    "utc": "2026-12-27T13:31:57.091000+00:00",
+    "sha256": "be161ea490f3778b4defd82231f61f964b2e84addc5930c560aaf4f402619565",
+    "bytes": 607841,
+    "status": 200,
+    "public": false,
+    "cache": "r1ae-pilots/mk48",
+    "id": "mk48"
+  },
+  {
+    "url": "https://archive.org/download/realestaterecord98newy/page/n233_w1200.jpg",
+    "utc": "2026-12-27T14:05:00.528577+00:00",
+    "sha256": "977f282b7d4358684b946978c6087f79426fbbf525fb77f8a656a9a2ce0300c0",
+    "bytes": 613675,
+    "status": 200,
+    "public": false,
+    "cache": "r1af-pilots/mort233",
+    "id": "mort233"
+  },
+  {
+    "url": "https://archive.org/download/annualreportofde1895broo/page/n11.jpg",
+    "utc": "2026-12-27T14:02:53.008807+00:00",
+    "sha256": "7379cf15f740e2ee4e0f48452fc01f0af095f82405739352a3dfef7d3d45fe2a",
+    "bytes": 516187,
+    "status": 200,
+    "public": false,
+    "cache": "r1af-pilots/p95",
+    "id": "p95"
+  },
+  {
+    "url": "https://archive.org/download/annualreportofde1896broo/page/n207.jpg",
+    "utc": "2026-12-27T14:03:28.261977+00:00",
+    "sha256": "53c1de24212fbda34f0e8099b0b3ad5d0788c057d47cdf4e6ba223ac29b1067d",
+    "bytes": 660213,
+    "status": 200,
+    "public": false,
+    "cache": "r1af-pilots/parks207",
+    "id": "parks207"
+  },
+  {
+    "url": "https://archive.org/download/annualreportofde1896broo/page/n34.jpg",
+    "utc": "2026-12-27T13:30:33.091282+00:00",
+    "sha256": "d4430607463c9b01e2efb4053cfdc222795fdaeb9e002ccf68d06ae44d89eb4d",
+    "bytes": 678446,
+    "status": 200,
+    "public": false,
+    "cache": "r1ae-pilots/parks29",
+    "id": "parks29"
+  },
+  {
+    "url": "https://archive.org/download/annualreportofde1896broo/page/n37.jpg",
+    "utc": "2026-12-27T13:30:41.119950+00:00",
+    "sha256": "8230edc3737ca038c1d0618077998d31b854fed51f47ad9799e8a2029eb157aa",
+    "bytes": 690557,
+    "status": 200,
+    "public": false,
+    "cache": "r1ae-pilots/parks32",
+    "id": "parks32"
+  },
+  {
+    "url": "https://data.cityofnewyork.us/resource/tqtj-sjs8.json?%24select=boroughname%2Constreetname%2Cfromstreetname%2Ctostreetname%2Cpermittypedesc%2Ccount%28%2A%29+as+rows&%24where=boroughname%3D%27BROOKLYN%27+AND+onstreetname%3D%27GRAND+ARMY+PLAZA%27+AND+issuedworkstartdate+between+%272024-01-01T00%3A00%3A00%27+and+%272024-12-31T23%3A59%3A59%27&%24group=boroughname%2Constreetname%2Cfromstreetname%2Ctostreetname%2Cpermittypedesc&%24order=rows+desc&%24limit=60",
+    "utc": "2026-12-27T15:29:42.436813+00:00",
+    "sha256": "4d3d28321946b34d1e111e6dcac38190e6217b2e8e58223d728fa685fa09d55f",
+    "bytes": 1065,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/permit.gz",
+    "id": "permit"
+  },
+  {
+    "url": "https://archive.org/advancedsearch.php?q=%28%22Boston+Road%22+AND+%22Crotona%22+OR+%22Boston+Road%22+AND+%22Morrisania%22+OR+%22Morrisania%22+AND+%22Bridge%22%29+AND+year%3A%5B1776+TO+1920%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+    "utc": "2026-12-27T15:26:53.575774+00:00",
+    "sha256": "9f2fb3a00c4b27a2a1de03f1a8a2c8b2a954a5f6e47a27ece73674f8f14da0f6",
+    "bytes": 859,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/rail.gz",
+    "id": "rail"
+  },
+  {
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.ny.gov&search_context=data.ny.gov&q=MTA+Bus+Stops&limit=12",
+    "utc": "2026-12-27T15:29:42.042277+00:00",
+    "sha256": "874d7801648782b5f28e33cc3feda26dcd6e521d07545b55a3152a2719c495a2",
+    "bytes": 122761,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/stops.gz",
+    "id": "stops"
+  },
+  {
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22borough+bronx%22+OR+%22crotona%22+OR+%22new+parks%22+OR+%22Morrisania%22+OR+%22department+of+public+parks%22+OR+%22street+opening%22%29+AND+year%3A%5B1870+TO+1919%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+    "utc": "2026-12-27T15:27:36.403754+00:00",
+    "sha256": "c9ac4ece491990a08887b20dc26b499c13c8edd565005654be5e6a2d010f5bb4",
+    "bytes": 4764,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/street.gz",
+    "id": "street"
+  },
+  {
+    "url": "https://archive.org/download/nyctaannualreport1958/NYCTA-annual-report-1957-1958_djvu.txt",
+    "utc": "2026-12-27T13:32:10.806831+00:00",
+    "sha256": "bccca70f9887c57ca6af7df7d3952f2702de8c64230e76957d3f9ad0f2a8573c",
+    "bytes": 74161,
+    "status": 200,
+    "public": false,
+    "cache": "r1ae-manhattan/ta1958.txt.gz",
+    "id": "ta1958.txt"
+  },
+  {
+    "url": "https://archive.org/download/nyctaannualreport1963/NYCTA-annual-report-1962-1963_djvu.txt",
+    "utc": "2026-12-27T13:32:25.762567+00:00",
+    "sha256": "b4493011af899b5078b93e26e4faf409ddb65bcecdc9f5b159c50551748f23cc",
+    "bytes": 125381,
+    "status": 200,
+    "public": false,
+    "cache": "r1ae-manhattan/ta1963.txt.gz",
+    "id": "ta1963.txt"
+  },
+  {
+    "url": "https://archive.org/download/nyctaannualreport1965/NYCTA-annual-report-1964-1965_djvu.txt",
+    "utc": "2026-12-27T13:32:23.248528+00:00",
+    "sha256": "b6d1ca49f9592033b4ee8dac8d444ef25489bb61cd6d0694d9193cc459622b60",
+    "bytes": 46461,
+    "status": 200,
+    "public": false,
+    "cache": "r1ae-manhattan/ta1965.txt.gz",
+    "id": "ta1965.txt"
+  },
+  {
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22transit%22+OR+%22street+railway%22+OR+%22flatbush+avenue%22%29+AND+creator%3A%28%22Brooklyn%22+OR+%22New+York%22%29+AND+year%3A%5B1894+TO+1925%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+    "utc": "2026-12-27T15:26:53.162862+00:00",
+    "sha256": "c8a7ca5f88a08bee1d893b5503fd6267cc38d16629302d7c45a2c754b483e43e",
+    "bytes": 13590,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/trolley.gz",
+    "id": "trolley"
+  },
+  {
+    "url": "https://archive.org/advancedsearch.php?q=%28title%3A%28%22westchester+county%22+OR+%22morrisania%22+OR+%22pike%22+OR+%22bronx+river%22+OR+%22bathgate%22%29%29+AND+year%3A%5B1750+TO+1868%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+    "utc": "2026-12-27T15:27:36.690200+00:00",
+    "sha256": "073be4104ba8c21082c0fae2d96d8c84e9fff2ab09c5929cef5c9f996ac85471",
+    "bytes": 34436,
+    "status": 200,
+    "public": false,
+    "cache": "ai-pilots/water.gz",
+    "id": "water"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "base": "bae082a",
+  "freeze": "2026-12-27T14:53:57.559908+00:00",
+  "root": "/workspace/ChronoNYC-R1AG/QA",
+  "pins": {
+    "field-c/report.json": "bda20fdd01ef3e51cd1c34d0e10e9c52669625147277a683f4d6c50267b74c66",
+    "areas-c/report.json": "727948269a716fba20e6a7e8fd732a4f5e21a59ce0579760d7aa9de93c3dad95",
+    "references/bk13": "e9a2ad33f78d0ffc255b54dda8c25e3e2a39aae98cfca3fe3b52a5684a6203a1",
+    "references/parks169": "be9a742b12475d6415553f063e6f67285661505e332a2b37ef88943716551a93",
+    "references/lease895": "9eeea47cfef36aa3086321ab75e1f090d58f08e5d8676f0806daf1c0efc8fca6",
+    "references/bronx213": "83bddacb24fe5721082696af64a5b00f2c4308341ed56700c32947375eb01226",
+    "registry/matrix.csv": "cf25b5b63b80aa17feef2591a477fd27a1a9d6ad95a460cb54a0581dbe45d142",
+    "registry/observations.csv": "f6e59b2e2cb1954835bdfd2586257bc3d46702013d5a8346bc80085c765ea7bc"
+  },
+  "BX": "Verify original street and parcel plan calls independent of mortgage amounts. Require numbered address, block, survey dimensions or recorded lot continuity to locate 1500 and 1510. Reject Wilkins without same baseline and 2939 or street-number-only matches. Compare Boston Road transportation documents against the actual Charlotte block, require named endpoints and contemporaneous directional/grade evidence. Do not project subway onto surface.",
+  "BK": "Seek a plan including plaza and Mount Prospect site. Verify street, adjoining roads and entrance labels visually. Require separate scale and orientation controls and an independent point before historical alignment. Require a reliable capture date, heading and caster for solar inference. Check crossing tracks vs branch or proposed routes.",
+  "historical_approval": false,
+  "public": false,
+  "prior": "Pin all four reader plates. Match earlier observation verbatim to its actual printed entry, retaining limitations and excluding compound or merely inferred links. Check digests against original acquisition log and field references. Treat unsupported legacy plate as open.",
+  "review": "Verify R1AG field and area digests. Compare full reader selections and magnified crops, matched 1924 and mixed 1924/1951/1996/2024. Keep both snow reserves outside analysis. Test switched digest and mismatched observation. Open leads only, private review of lawful US historical publications, no uploads, publication or contact."
+}

@@ -1,0 +1,394 @@
+{
+  "2c5m-rke8": {
+    "bytes": 5729,
+    "sha256": "902a4de925e7cf24f5067750774918bdcbcffb3c2235abe88728c41edee0edce",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/api/views/2c5m-rke8.json",
+    "utc": "2026-12-27T12:14:58.274024+00:00"
+  },
+  "2ngi-t7g2": {
+    "bytes": 113,
+    "sha256": "1fde8e12bf64b05d6e0782efba794de03d94e6c19f4d17ea462e4639eaf0e29a",
+    "status": 404,
+    "url": "https://data.cityofnewyork.us/api/views/2ngi-t7g2.json",
+    "utc": "2026-12-27T12:13:51.046671+00:00"
+  },
+  "2w2g-fk3i": {
+    "bytes": 19342,
+    "sha256": "a5f3e3f4a33dabc9588f988590bf27a013a29a0481aace24681811e561ef9b5e",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/api/views/2w2g-fk3i.json",
+    "utc": "2026-12-27T12:14:58.210207+00:00"
+  },
+  "3zy2-a8eg": {
+    "bytes": 6166,
+    "sha256": "94d70eb7a3a94d99ff834167dfd5fd6e050f0b0724551491df87a034f77f4418",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/api/views/3zy2-a8eg.json",
+    "utc": "2026-12-27T12:14:26.196969+00:00"
+  },
+  "43nn-pn8j": {
+    "bytes": 60942,
+    "sha256": "3592d407f327bebf455a10ff800ff293d17b85543c766734723ed10c9cc92baf",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/api/views/43nn-pn8j.json",
+    "utc": "2026-12-27T12:13:51.386240+00:00"
+  },
+  "4dx7-axux": {
+    "bytes": 35004,
+    "sha256": "6fbf3abe1061b3430e20f3ccff539f8cb7db5dc01768140b53762b86e6b915c9",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/api/views/4dx7-axux.json",
+    "utc": "2026-12-27T12:13:50.680499+00:00"
+  },
+  "4twk-9yq2": {
+    "bytes": 44394,
+    "sha256": "af1095592a26433536476a1ae1a43d00d130dc2ac5fc77500f191705e6756bc0",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/api/views/4twk-9yq2.json",
+    "utc": "2026-12-27T12:14:25.265265+00:00"
+  },
+  "4yik-2t9d": {
+    "bytes": 113,
+    "sha256": "63ea2eee411c4d06edb77a9cd41e4f827124a0a0ede1710b9151e8c800569ff2",
+    "status": 404,
+    "url": "https://data.cityofnewyork.us/api/views/4yik-2t9d.json",
+    "utc": "2026-12-27T12:14:26.059453+00:00"
+  },
+  "8y4t-faws": {
+    "bytes": 211134,
+    "sha256": "fb3dedba6bac486b26d43c1b5a8c96108dd8a79c2773d2c4dff5df64f3ea26f0",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/api/views/8y4t-faws.json",
+    "utc": "2026-12-27T12:14:25.886179+00:00"
+  },
+  "9pcs-9p23": {
+    "bytes": 113,
+    "sha256": "b7e1b1e339c7f25538ee62f1e59f2bc326ac507902b6665bcc6970493c652aa9",
+    "status": 404,
+    "url": "https://data.cityofnewyork.us/api/views/9pcs-9p23.json",
+    "utc": "2026-12-27T12:14:25.959967+00:00"
+  },
+  "9w7m-hzhe": {
+    "bytes": 60942,
+    "sha256": "3592d407f327bebf455a10ff800ff293d17b85543c766734723ed10c9cc92baf",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/api/views/9w7m-hzhe.json",
+    "utc": "2026-12-27T12:13:51.098471+00:00"
+  },
+  "ACCESS": {
+    "bytes": 46802,
+    "sha256": "81782fe00f3ba781ed390805a1d846f8dfc6b5b76c89d66108863dd2a365b3b0",
+    "status": 200,
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=curb+ramps&limit=6",
+    "utc": "2026-12-27T12:13:52.240013+00:00"
+  },
+  "BASINS": {
+    "bytes": 625,
+    "sha256": "76cd912b3f2c58ec84600c68de672e9dd37db3ca4c9dd4818f7c7f7335a7c6de",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/2w2g-fk3i.json?%24select=the_geom%2Cunitid%2Clatitude%2Clongitude%2Cpoint_x%2Cpoint_y&%24where=within_circle%28the_geom%2C40.76358%2C-73.9219%2C38%29&%24limit=500",
+    "utc": "2026-12-27T12:15:29.227296+00:00"
+  },
+  "CAFE": {
+    "bytes": 1006,
+    "sha256": "ead13aae6187a43d82505eead5d1756a4648c178c2e6e017679216d1666d80a1",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json?%24select=distinct+camis%2Cbuilding%2Cstreet%2Cinspection_date%2Clatitude%2Clongitude%2Cbin%2Cbbl&%24where=bin+in+%28%274008898%27%2C%274009053%27%2C%274008438%27%2C%274430931%27%2C%274430932%27%2C%274008581%27%2C%274008899%27%2C%274009054%27%29+and+inspection_date+%3E+%271980-01-01T00%3A00%3A00%27&%24limit=500",
+    "utc": "2026-12-27T12:14:26.652750+00:00"
+  },
+  "CAFE2": {
+    "bytes": 343,
+    "sha256": "7fce28b47f739892ba16ae6ad25334299160c90de9fe7c179c706c80a8a68b7d",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/qcdj-rwhu.json?%24select=license_nbr%2Clic_status%2Cbuilding%2Cstreet%2Ccity%2Cswc_type%2Cswc_tables%2Cswc_chairs%2Cdohmh%2Capp_id%2Capp_status_date%2Csubmit_date%2Cexpiration_date&%24where=zip%3D%2711106%27+and+building+in+%28%2733-01%27%2C%2733-02%27%2C%2731-05%27%2C%2730-95%27%2C%273301%27%2C%273302%27%2C%273105%27%2C%273095%27%29&%24limit=500",
+    "utc": "2026-12-27T12:14:59.206119+00:00"
+  },
+  "CEMS": {
+    "bytes": 35088,
+    "sha256": "c5bb2e07082707a8308fa5172a7e779b0c2e34f56ee8f0e30fab29803c5568ed",
+    "status": 200,
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=historical+event+permits&limit=6",
+    "utc": "2026-12-27T12:14:26.565095+00:00"
+  },
+  "CHECK": {
+    "bytes": 4425,
+    "sha256": "0e97d1bcbfc951d168b64b82ebd01fcbd71fa3729c422bbd5850d109444f5bb8",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/4dx7-axux.json?%24select=seatingchoice%2Cbusinessaddress%2Crestaurantinspectionid%2Cinspectedon%2Cagencycode%2Clatitude%2Clongitude%2Cbin%2Cbbl&%24where=bin+in+%28%274008898%27%2C%274009053%27%2C%274008438%27%2C%274430931%27%2C%274430932%27%2C%274008581%27%2C%274008899%27%2C%274009054%27%29&%24limit=500",
+    "utc": "2026-12-27T12:14:26.399911+00:00"
+  },
+  "DINER": {
+    "bytes": 1330,
+    "sha256": "f3815db54fdbd63e384b299ce13f27ead95f2a315229769bad5e17096774a14a",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/pitm-atqc.json?%24select=objectid%2Cseating_interest_sidewalk%2Cbusiness_address%2Csidewalk_dimensions_length%2Csidewalk_dimensions_width%2Csidewalk_dimensions_area%2Croadway_dimensions_length%2Croadway_dimensions_width%2Croadway_dimensions_area%2Capproved_for_sidewalk_seating%2Capproved_for_roadway_seating%2Ctime_of_submission%2Clatitude%2Clongitude%2Cbin%2Cbbl&%24where=bin+in+%28%274008898%27%2C%274009053%27%2C%274008438%27%2C%274430931%27%2C%274430932%27%2C%274008581%27%2C%274008899%27%2C%274009054%27%29&%24limit=500",
+    "utc": "2026-12-27T12:14:26.313913+00:00"
+  },
+  "DINING": {
+    "bytes": 112175,
+    "sha256": "5a5b11b2a75612047e06692cc10ce8a53285a2a28d0db1144fc26c132b5561c2",
+    "status": 200,
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=dining&limit=6",
+    "utc": "2026-12-27T12:13:51.825134+00:00"
+  },
+  "DINING2": {
+    "bytes": 552,
+    "sha256": "9e3323572a037257287a43ec0e92f66c9d84ad770be93c87355f80b141035244",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/fpeh-f7ci.json?%24select=street%2Clicense_type%2Clicense_status%2Clicense_issue_date%2Clicense_expiration_date%2Clatitude%2Clongitude%2Cbin%2Cbbl&%24where=bin+in+%28%274008898%27%2C%274009053%27%2C%274008438%27%2C%274430931%27%2C%274430932%27%2C%274008581%27%2C%274008899%27%2C%274009054%27%29&%24limit=500",
+    "utc": "2026-12-27T12:14:59.135727+00:00"
+  },
+  "EVENT": {
+    "bytes": 2371,
+    "sha256": "275c7f292caf7012a31bfe0efa5b718de484dd7d7743a2777040ba9d96438183",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/bkfu-528j.json?%24select=event_id%2Cevent_agency%2Cevent_type%2Cstart_date_time%2Cend_date_time%2Cevent_location%2Cevent_street_side%2Cstreet_closure_type&%24where=event_borough%3D%27Queens%27+and+upper%28event_location%29+like+%27%2531+AVENUE%25%27+and+upper%28event_location%29+like+%27%2533+STREET%25%27+and+start_date_time%3C%272021-01-01T00%3A00%3A00%27&%24limit=500",
+    "utc": "2026-12-27T12:15:33.907604+00:00"
+  },
+  "HISTORY": {
+    "bytes": 549,
+    "sha256": "8296c217e0863b720dc0c701479939b1ebfc9cfa61a4bbe33a54d2b88356c187",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/tesw-yqqr.json?%24select=buildingid%2Cbin%2Chousenumber%2Cstreetname%2Clastregistrationdate&%24where=bin+in+%28%274008898%27%2C%274009053%27%2C%274008438%27%2C%274430931%27%2C%274430932%27%2C%274008581%27%2C%274008899%27%2C%274009054%27%29&%24limit=500",
+    "utc": "2026-12-27T12:14:26.724377+00:00"
+  },
+  "LAND": {
+    "bytes": 26674,
+    "sha256": "18280a648fa18fe8813e97c20ffac9bbacfd2fa6e52d40a6fc23935d821ff655",
+    "status": 200,
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=sidewalk+cafe&limit=6",
+    "utc": "2026-12-27T12:13:52.155761+00:00"
+  },
+  "MTM": {
+    "bytes": 586,
+    "sha256": "251cba42d3ac85d48c8318e910a8fe8a6a946c1fa51b72073f639c443a0fc1a7",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/4twk-9yq2.json?%24select=requestnumber%2Cstatus%2Ccategory%2Crequesttype%2Cdatereceived%2Cdateclosed%2Cmainstreet%2Ccrossstreet1%2Ccrossstreet2%2Cmainstreetcode&%24where=mainstreet+in+%28%2731+AVENUE%27%2C%2733+STREET%27%29+and+crossstreet1+in+%28%2731+AVENUE%27%2C%2733+STREET%27%29&%24limit=500",
+    "utc": "2026-12-27T12:14:59.647831+00:00"
+  },
+  "NYC": {
+    "bytes": 31662,
+    "sha256": "d9bdb9a7c04596a630392300d95105a247ea0777c640fa7c5e203262364005b5",
+    "status": 200,
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=pedestrian+space&limit=6",
+    "utc": "2026-12-27T12:14:26.792088+00:00"
+  },
+  "PAVED": {
+    "bytes": 1245,
+    "sha256": "751cdb6789871cfb3792a14a84a51950ee07cc52fafeb5dc394d6be039ba08e9",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/ffaf-8mrv.json?%24select=project_id%2Cborough_code%2Clocation_on_street%2Clocation_from_street%2Clocation_to_street%2Clocation_segment_id%2Clocation_actual_milling_start_date%2Clocation_actual_paving_end_date%2Clocation_wkt&%24where=location_segment_id+in+%28%279130%27%2C%279131%27%2C%2724511%27%2C%27190748%27%2C%27009130%27%2C%27009131%27%2C%27024511%27%29&%24limit=500",
+    "utc": "2026-12-27T12:14:59.862576+00:00"
+  },
+  "PAVING": {
+    "bytes": 34062,
+    "sha256": "96a4923b365b017e1b87afb5d9e04f9a8008a9efa69879c916d33722abe215e2",
+    "status": 200,
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=resurfacing+streets&limit=6",
+    "utc": "2026-12-27T12:13:51.696532+00:00"
+  },
+  "PERMIT": {
+    "bytes": 87098,
+    "sha256": "48d74603cfd47f919fe0c3f54009aeb854039272b9234fd51fa6bce12cc3d1b3",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/tqtj-sjs8.json?%24select=permitnumber%2Cpermittypedesc%2Cpermitissuedate%2Cissuedworkstartdate%2Cissuedworkenddate%2Cpermithousenumber%2Constreetname%2Cfromstreetname%2Ctostreetname%2Cpavementshortdesc%2Csidewalkshortdesc%2Coftcode&%24where=boroughname%3D%27QUEENS%27+and+onstreetname+in+%28%2731+AVENUE%27%2C%2733+STREET%27%29+and+%28fromstreetname+in+%28%2731+AVENUE%27%2C%2733+STREET%27%29+or+tostreetname+in+%28%2731+AVENUE%27%2C%2733+STREET%27%29%29&%24limit=500",
+    "utc": "2026-12-27T12:14:59.518580+00:00"
+  },
+  "PERMITS": {
+    "bytes": 55229,
+    "sha256": "bd8a69c8f879814fa46e5f3822a80b3ba9d89c89a94466f0b81772cabd2ab2a9",
+    "status": 200,
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=street+permits&limit=6",
+    "utc": "2026-12-27T12:13:52.518737+00:00"
+  },
+  "POST": {
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/qt6m-xctn.json?%24select=order_number%2Crecord_type%2Cborough%2Con_street%2Cfrom_street%2Cto_street%2Cside_of_street%2Corder_completed_on_date%2Csign_code%2Csign_description%2Cdistance_from_intersection%2Cfacing_direction%2Csign_x_coord%2Csign_y_coord&%24where=borough%3D%27Q%27+and+on_street+in+%28%2731+AVENUE%27%2C%2733+STREET%27%29+and+%28from_street+in+%28%2731+AVENUE%27%2C%2733+STREET%27%29+or+to_street+in+%28%2731+AVENUE%27%2C%2733+STREET%27%29%29&%24limit=500",
+    "utc": "2026-12-27T12:15:29.394727+00:00"
+  },
+  "POSTQ": {
+    "bytes": 185482,
+    "sha256": "b0c591349ad4a1311b9127d006e8f46e4b0279f4e4157176d7e51e3be280ce83",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/qt6m-xctn.json?%24select=order_number%2Crecord_type%2Cborough%2Con_street%2Cfrom_street%2Cto_street%2Cside_of_street%2Corder_completed_on_date%2Csign_code%2Csign_description%2Cdistance_from_intersection%2Cfacing_direction%2Csign_x_coord%2Csign_y_coord&%24where=borough%3D%27Queens%27+and+on_street+in+%28%2731+AVENUE%27%2C%2733+STREET%27%29+and+%28from_street+in+%28%2731+AVENUE%27%2C%2733+STREET%27%29+or+to_street+in+%28%2731+AVENUE%27%2C%2733+STREET%27%29%29&%24limit=500&%24order=order_completed_on_date+asc",
+    "utc": "2026-12-27T12:16:27.333536+00:00"
+  },
+  "PROJECT": {
+    "bytes": 5530,
+    "sha256": "cb8d6a60df38bf95fad6ec03bc40fa369133c385dd47ffa944c617ac3924360f",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/ffaf-8mrv.json?%24select=project_id%2Cborough_code%2Clocation_on_street%2Clocation_from_street%2Clocation_to_street%2Clocation_segment_id%2Clocation_actual_milling_start_date%2Clocation_actual_paving_end_date%2Clocation_wkt&%24where=borough_code%3D%27Q%27+and+location_on_street+in+%28%2731+AVENUE%27%2C%2733+STREET%27%29+and+%28location_from_street+in+%28%2731+AVENUE%27%2C%2733+STREET%27%29+or+location_to_street+in+%28%2731+AVENUE%27%2C%2733+STREET%27%29%29&%24limit=500",
+    "utc": "2026-12-27T12:15:29.278985+00:00"
+  },
+  "RAMP": {
+    "bytes": 3147,
+    "sha256": "b5c23f1cea0151b22c21c7d9078cc6db9e2b7cff297542bc2236f39ffdf49713",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/ufzp-rrqu.json?%24select=the_geom%2Ccornerid%2Crampid%2Cramp_onstr%2Cgeocyclora%2Cborough%2Cstname1%2Cstname2%2Ccurb_reveal%2Cramp_running_slope_total%2Cdws_conditions%2Cramp_width%2Cramp_length%2Cramp_cross_slope&%24where=within_circle%28the_geom%2C40.76358%2C-73.9219%2C65%29&%24limit=500",
+    "utc": "2026-12-27T12:14:59.176784+00:00"
+  },
+  "RULE": {
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/nfid-uabd.json?%24select=order_number%2Crecord_type%2Cborough%2Con_street%2Cfrom_street%2Cto_street%2Cside_of_street%2Corder_completed_on_date%2Csign_code%2Csign_description%2Cdistance_from_intersection%2Cfacing_direction%2Csign_x_coord%2Csign_y_coord&%24where=borough%3D%27Q%27+and+on_street+in+%28%2731+AVENUE%27%2C%2733+STREET%27%29+and+%28from_street+in+%28%2731+AVENUE%27%2C%2733+STREET%27%29+or+to_street+in+%28%2731+AVENUE%27%2C%2733+STREET%27%29%29&%24limit=500",
+    "utc": "2026-12-27T12:15:29.517928+00:00"
+  },
+  "RULEQ": {
+    "bytes": 37745,
+    "sha256": "4a5ae5525a6d048f12db655b561c1e8d4f1fb8aa6f4256c1e5d121cc26f33e5c",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/nfid-uabd.json?%24select=order_number%2Crecord_type%2Cborough%2Con_street%2Cfrom_street%2Cto_street%2Cside_of_street%2Corder_completed_on_date%2Csign_code%2Csign_description%2Cdistance_from_intersection%2Cfacing_direction%2Csign_x_coord%2Csign_y_coord&%24where=borough%3D%27Queens%27+and+on_street+in+%28%2731+AVENUE%27%2C%2733+STREET%27%29+and+%28from_street+in+%28%2731+AVENUE%27%2C%2733+STREET%27%29+or+to_street+in+%28%2731+AVENUE%27%2C%2733+STREET%27%29%29&%24limit=500&%24order=order_completed_on_date+asc",
+    "utc": "2026-12-27T12:16:26.693736+00:00"
+  },
+  "SEWER": {
+    "bytes": 9301,
+    "sha256": "f45c69c600f637179d8f013b46c9e5697679ffe8b9687740f8c6a3561d14a5ba",
+    "status": 200,
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=catch+basin&limit=6",
+    "utc": "2026-12-27T12:14:26.883453+00:00"
+  },
+  "SIG": {
+    "bytes": 53086,
+    "sha256": "4f6ba79d8d0c1184c0d280d647ab5b323743738a18f3d1f755a60aedd84756a2",
+    "status": 200,
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=street+signs&limit=6",
+    "utc": "2026-12-27T12:14:26.880489+00:00"
+  },
+  "SIGN": {
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/nyis-y4yr.json?%24select=job__%2Cbin__%2Chouse__%2Cstreet_name%2Cjob_status_descrp%2Csign_illumination%2Csign_height_roof%2Csign_height_curb%2Csign_sq_footage%2Capproved%2Cfully_permitted&%24where=bin__+in+%28%274008898%27%2C%274009053%27%2C%274008438%27%2C%274430931%27%2C%274430932%27%2C%274008581%27%2C%274008899%27%2C%274009054%27%29&%24limit=500",
+    "utc": "2026-12-27T12:15:29.589803+00:00"
+  },
+  "SIGNS": {
+    "bytes": 45950,
+    "sha256": "b2b4f66d36694ac0afa16ded4e1837ba354f9f18b74391ef2feb8409e3298233",
+    "status": 200,
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=traffic+signs&limit=6",
+    "utc": "2026-12-27T12:13:52.157543+00:00"
+  },
+  "VAULT": {
+    "bytes": 18221,
+    "sha256": "03e68986a73de97dc6ab3b2304f6df478612df080a37e4592ffdaa881c19eed3",
+    "status": 200,
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=sidewalk+vault&limit=6",
+    "utc": "2026-12-27T12:13:51.878212+00:00"
+  },
+  "bkfu-528j": {
+    "bytes": 26961,
+    "sha256": "ba633a712aa5e5ebcd04f1126be277aae0d26d05d46b236dcfc379a45b7a2078",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/api/views/bkfu-528j.json",
+    "utc": "2026-12-27T12:14:58.223509+00:00"
+  },
+  "bzkx-2q9z": {
+    "bytes": 113,
+    "sha256": "b3c9e84d1973edd78eab9d7951b5f7762203a2d686b477e46f478e59ea6cb0bf",
+    "status": 404,
+    "url": "https://data.cityofnewyork.us/api/views/bzkx-2q9z.json",
+    "utc": "2026-12-27T12:13:51.122287+00:00"
+  },
+  "ffaf-8mrv": {
+    "bytes": 92398,
+    "sha256": "598da193d17554da822e300585a78d4e4f72e7486facd3dd91cc2405bf818cdc",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/api/views/ffaf-8mrv.json",
+    "utc": "2026-12-27T12:14:25.335714+00:00"
+  },
+  "fpeh-f7ci": {
+    "bytes": 41902,
+    "sha256": "fa9255ea6b091307e84f46c7be4449b075cbb25492fdcbc61b1f0945ac2fbefd",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/api/views/fpeh-f7ci.json",
+    "utc": "2026-12-27T12:14:24.858391+00:00"
+  },
+  "guiy-frxt": {
+    "bytes": 21240,
+    "sha256": "ce4a262e9e000fd9a616950ad031fd78807cf9bf18aee3e6264449292768a897",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/api/views/guiy-frxt.json",
+    "utc": "2026-12-27T12:14:58.606475+00:00"
+  },
+  "mqt5-ctec": {
+    "bytes": 6031,
+    "sha256": "3e5e9bac896f5bcfe1a2f2eb6e91bb42beabdbf7e39d536d9c31d3fb274a0dbc",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/api/views/mqt5-ctec.json",
+    "utc": "2026-12-27T12:14:25.946180+00:00"
+  },
+  "nfid-uabd": {
+    "bytes": 44941,
+    "sha256": "94bed5022b7308e248204aef1c5070147a9317b599595b5b9a2ed4de24fa1c5d",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/api/views/nfid-uabd.json",
+    "utc": "2026-12-27T12:14:58.497017+00:00"
+  },
+  "nyis-y4yr": {
+    "bytes": 26612,
+    "sha256": "3e83f65c505444d87d5937bc154509a66b96f39aebfcbb5b6f37b34a0a2309ff",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/api/views/nyis-y4yr.json",
+    "utc": "2026-12-27T12:14:58.836521+00:00"
+  },
+  "pitm-atqc": {
+    "bytes": 57527,
+    "sha256": "2f1440b91b8b7cd0047c1ede34b50cb94779121d1c38723bdf130a2fad744818",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/api/views/pitm-atqc.json",
+    "utc": "2026-12-27T12:13:50.587457+00:00"
+  },
+  "qcdj-rwhu": {
+    "bytes": 82193,
+    "sha256": "2a1429e0a298bb70853463f478c34bc677b7df3ea166d0504e64aa0c71ddb55e",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/api/views/qcdj-rwhu.json",
+    "utc": "2026-12-27T12:14:24.984533+00:00"
+  },
+  "qt6m-xctn": {
+    "bytes": 44445,
+    "sha256": "7d723a82a1a9eb96511caae8716bf3aa7dd311b9a1cd03a9e04789c7aa81c5eb",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/api/views/qt6m-xctn.json",
+    "utc": "2026-12-27T12:14:58.507153+00:00"
+  },
+  "tqtj-sjs8": {
+    "bytes": 77306,
+    "sha256": "4cac6a786503f13121c2d9636598421e66938a24bff05b34fa1eddf3b54a3ba3",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/api/views/tqtj-sjs8.json",
+    "utc": "2026-12-27T12:14:25.286435+00:00"
+  },
+  "tvpp-9vvx": {
+    "bytes": 25443,
+    "sha256": "70587bb49835e364628e7c38b56e06b70cb5aad05b2fa25464fae6eaf6539482",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/api/views/tvpp-9vvx.json",
+    "utc": "2026-12-27T12:13:50.754413+00:00"
+  },
+  "uebm-cmjr": {
+    "bytes": 9261,
+    "sha256": "ae33800f95ad8ef374b971050bded15b6929d6f54444ee950096f6a04e9edf77",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/api/views/uebm-cmjr.json",
+    "utc": "2026-12-27T12:14:58.847148+00:00"
+  },
+  "ufzp-rrqu": {
+    "bytes": 50245,
+    "sha256": "eacd1835b9acc8a7053a0caf378921f5ba2422b4e55d68451832107674b5f8e2",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/api/views/ufzp-rrqu.json",
+    "utc": "2026-12-27T12:14:24.993040+00:00"
+  },
+  "uiay-nctu": {
+    "bytes": 50323,
+    "sha256": "0627162612fabf3214b93864fce9392e2257fe79429c28800ec852bd4434db86",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/api/views/uiay-nctu.json",
+    "utc": "2026-12-27T12:14:58.896187+00:00"
+  }
+}

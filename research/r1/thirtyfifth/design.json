@@ -1,0 +1,44 @@
+{
+  "base": "585a90d730d178fa13cf7b97570e98175bf50c6e",
+  "pilot": "41d90933f282ceccd2512b254f5d1d06425ab48540d34a65b40f7886d72388e0",
+  "before": {
+    "verification.json": "8a0b3e7261d2e0ac2969a5ecac817fc58085a5f66b94a71af8e5246b29ba9e72",
+    "light.csv": "30b10783a61e99a06945f368f4bad8a915c866ab70f9f946699562944a5978b5",
+    "light.json": "5591f340a07fe0ba304943332de73c944a0cc21ba63faaf6e0fd40c4a216c6bd",
+    "results.json": "be9e907b720adb931ffe02942bd045d21b964456a76af166024943febd359bc8",
+    "replan.json": "3f8b8507e4b4127dd26ede1253793683459f43c45a9d867c9a3100fc6b602ec8"
+  },
+  "years": [
+    1996,
+    1951,
+    2024
+  ],
+  "drag": [
+    403,
+    427
+  ],
+  "from_xy": [
+    368,
+    394
+  ],
+  "day": 45,
+  "clock": "2026 noon",
+  "site": "eastern_pkwy",
+  "modes": [
+    "all",
+    "tag",
+    "none",
+    "terrain",
+    "photoWithModels",
+    "native",
+    "terrainNative",
+    "repeat",
+    "image"
+  ],
+  "design": "New 1160x760 orbit. Keep sun, inventory, tags and projection fixed across years. Skip only tagged onscreen model draws for terrain. Keep models over unshaded native imagery for photoWithModels. Force colorization to zero for native and terrainNative. No snow on either tagged surface for none. Require identical ordinary repeat and exclude previous rotated and default poses.",
+  "scores": "Every non-tag mode, whole and common strict 3x3 ground interior. Score against flip, four shifts and three other years. Strict advantage over every alternative, >100 samples and >=25% retained. No tuning. Decompose full correlation difference against each other year into within and between terms on four exhaustive nearest tags ground/up/other/unknown with global standardization. Sum tolerance 1e-8.",
+  "predictions": "Every isolated image should pass. Removing tagged buildings should improve the 1996 margin over 1951. On ordinary full-region wrong-year losses the between-class term should be negative enough to reverse a positive within-class term. No historical weather inference.",
+  "application": "Check narrow heading and paving line before and after. Add browsing for unreferenced questions with precise sources, retain historical holds and verify rejection and camera independence. No model change.",
+  "accepted": 0,
+  "public": false
+}

@@ -17,10 +17,12 @@ from chrononyc.p2_vault_pipeline import get_pilot_bbox_wgs84
 
 def main() -> int:
     ap = argparse.ArgumentParser(description="ChronoNYC 4D P2 Sanborn Vectorization")
-    ap.add_argument("--plate-id", default="nypl_bx_v14_p39_1901")
+    ap.add_argument("--plate-id", help="Required for live extraction")
     ap.add_argument("--pilot", choices=("charlotte_st", "eastern_pkwy"), default="charlotte_st")
-    ap.add_argument("--pub-year", type=int, default=1901)
-    ap.add_argument("--source-url", default="https://api-collections.nypl.org/manifests/1cdfd490-c5fc-012f-d90e-58d385a7bc34")
+    ap.add_argument("--pub-year", type=int)
+    ap.add_argument("--source-url", help="Source manifest for this plate")
+    ap.add_argument("--bounds-wgs84", type=float, nargs=4, metavar=("WEST", "SOUTH", "EAST", "NORTH"),
+                    help="Registered north-up plate extent, required for live extraction")
     ap.add_argument("--width", type=int, default=2048)
     ap.add_argument("--height", type=int, default=1536)
     ap.add_argument("--image", type=Path, help="Optional local raster plate path")
@@ -32,13 +34,17 @@ def main() -> int:
     ap.add_argument("--out", type=Path, default=Path("/tmp/chrononyc_p2_sanborn.json"))
     args = ap.parse_args()
 
+    if args.backend != "cpu_dry_run" and not all(
+        (args.image, args.plate_id, args.pub_year, args.source_url, args.bounds_wgs84)
+    ):
+        ap.error("Live extraction requires --image, --plate-id, --pub-year, --source-url and --bounds-wgs84")
     b = get_pilot_bbox_wgs84(args.pilot)
     spec = SanbornPlateSpec(
-        plate_id=args.plate_id,
+        plate_id=args.plate_id or "nypl_bx_v14_p39_1901",
         pilot_slug=args.pilot,
-        pub_year=args.pub_year,
-        source_url=args.source_url,
-        bounds_wgs84=(b["west"], b["south"], b["east"], b["north"]),
+        pub_year=args.pub_year if args.pub_year is not None else 1901,
+        source_url=args.source_url or "https://api-collections.nypl.org/manifests/1cdfd490-c5fc-012f-d90e-58d385a7bc34",
+        bounds_wgs84=tuple(args.bounds_wgs84) if args.bounds_wgs84 else (b["west"], b["south"], b["east"], b["north"]),
     )
     res = run_sanborn_vectorize(
         spec=spec,

@@ -1,6 +1,60 @@
 # ChronoNYC 4D
 
+**[Mobile 3D controls, verification and handoff](docs/program/MOBILE_3D_HANDOFF.md)**
+
 Open-source, provenance-tracked **4D historical reconstruction engine for New York City**, verified from **Waves 1–10** research through **Sprints 1–10** and **Reconstruction Policy v2.0** (`sql/001–003`, multi-material LoD2.5/3 KTX2 PBR, hard zero-window monument protection, seasonal NOAA weather/phenology, OGC 3D Tiles 1.1, Vite + Three.js viewer).
+
+**[Reconstruction program](docs/program/PROGRAM.md)** · 0 of 6 complete · [Search queue](research/program/search_queue.csv) · [Shot list](research/program/camera_plan.csv) · [Area assignments](research/program/charters.csv)
+
+**[Latest R1 investigation](docs/program/R1W_EXECUTION.md)** · [Warren and the Arch](docs/program/R1W_BROOKLYN.md) · [Other three areas](docs/program/R1W_AREAS.md) · [Shadow checks](docs/program/R1W_VALIDATION.md) · [Replay](docs/program/R1W_REPLAY.md)
+
+**[Transit investigation](docs/program/R1V_EXECUTION.md)** · [Transit in both pilots](docs/program/R1V_PILOTS.md) · [Union Square and Astoria](docs/program/R1V_ATLAS.md) · [Geometry and overlay controls](docs/program/R1V_VALIDATION.md) · [Replay](docs/program/R1V_REPLAY.md)
+
+**[1888–89 survey](docs/program/R1U_EXECUTION.md)** · [School and library](docs/program/R1U_PILOTS.md) · [Bank and Astoria](docs/program/R1U_ATLAS.md) · [Survey checks](docs/program/R1U_VALIDATION.md) · [Replay](docs/program/R1U_REPLAY.md)
+
+**[Shared ground](docs/program/R1T_EXECUTION.md)** · [School and library](docs/program/R1T_PILOTS.md) · [Bank and Astoria](docs/program/R1T_ATLAS.md) · [Terrain checks](docs/program/R1T_VALIDATION.md) · [Replay](docs/program/R1T_REPLAY.md)
+
+**[Earlier approach strips](docs/program/R1S_EXECUTION.md)** · [School and library](docs/program/R1S_PILOTS.md) · [Bank and Astoria](docs/program/R1S_ATLAS.md) · [Terrain checks](docs/program/R1S_VALIDATION.md) · [Replay](docs/program/R1S_REPLAY.md)
+
+**[Ground profiles](docs/program/R1R_EXECUTION.md)** · [Ground and entrances](docs/program/R1R_PILOTS.md) · [Bank and Astoria](docs/program/R1R_ATLAS.md) · [Survey review](docs/program/R1R_VALIDATION.md) · [Street level replay](docs/program/R1R_REPLAY.md)
+
+**[Street camera comparisons](docs/program/R1Q_EXECUTION.md)** · [Entrance studies](docs/program/R1Q_PILOTS.md) · [Bank and Astoria](docs/program/R1Q_ATLAS.md) · [Occlusion checks](docs/program/R1Q_RENDERER.md) · [Street comparison book](docs/program/R1Q_REPLAY.md)
+
+**[Earlier camera tests](docs/program/R1P_EXECUTION.md)** · [School and library](docs/program/R1P_PILOTS.md) · [Bank and Astoria](docs/program/R1P_ATLAS.md) · [Depth tests](docs/program/R1P_RENDERER.md) · [Private replay](docs/program/R1P_REPLAY.md)
+
+**[Earlier 2D atlas](docs/program/R1O_EXECUTION.md)** · [School and museum](docs/program/R1O_PILOTS.md) · [Bank and courtyard](docs/program/R1O_ATLAS.md) · [Delivery audit](docs/program/R1O_STORAGE.md) · [Private replay](docs/program/R1O_REPLAY.md)
+
+**[Earlier date studies](docs/program/R1N_EXECUTION.md)** · [Construction dates](docs/program/R1N_PILOTS.md) · [Address conflicts](docs/program/R1N_ATLAS.md) · [Independent checks](docs/program/R1N_INDEPENDENT.md) · [Private replay](docs/program/R1N_REPLAY.md)
+
+**[Earlier site sections](docs/program/R1M_EXECUTION.md)** · [Charlotte frontages](docs/program/R1M_BRONX.md) · [Arch bases](docs/program/R1M_BROOKLYN.md) · [Union Square and Astoria](docs/program/R1M_ATLAS.md) · [Private replay](docs/program/R1M_REPLAY.md)
+
+**[Earlier street views](docs/program/R1L_EXECUTION.md)** · [Two Arch photographs](docs/program/R1L_PILOTS.md) · [Six Union Square fronts](docs/program/R1L_ATLAS.md) · [Camera tests](docs/program/R1L_INDEPENDENT.md) · [Private replay](docs/program/R1L_REPLAY.md)
+
+**[R1K investigation](docs/program/R1K_EXECUTION.md)** · [Ground features](docs/program/R1K_PILOTS.md) · [Street crossings](docs/program/R1K_ATLAS.md) · [Independent tests](docs/program/R1K_INDEPENDENT.md) · [Replay](docs/program/R1K_REPLAY.md)
+
+**[R1J investigation](docs/program/R1J_EXECUTION.md)** · [Charlotte and Eastern Parkway](docs/program/R1J_PILOTS.md) · [Union Square and Astoria](docs/program/R1J_ATLAS.md) · [Independent tests](docs/program/R1J_INDEPENDENT.md) · [Replay](docs/program/R1J_REPLAY.md)
+
+**[R1I investigation](docs/program/R1I_EXECUTION.md)** · [Roof comparisons](docs/program/R1I_HEIGHT.md) · [Sightlines](docs/program/R1I_SIGHTLINES.md) · [Street levels](docs/program/R1I_STREETS.md) · [Replay](docs/program/R1I_REPLAY.md)
+
+**[R1H investigation](docs/program/R1H_EXECUTION.md)** · [School and Library](docs/program/R1H_PILOTS.md) · [Pavilion and intersection](docs/program/R1H_ATLAS.md) · [Weather](docs/program/R1H_WEATHER.md) · [Replay](docs/program/R1H_REPLAY.md)
+
+**[R1G investigation](docs/program/R1G_EXECUTION.md)** · [Charlotte Street and Eastern Parkway](docs/program/R1G_PILOTS.md) · [Union Square and Astoria](docs/program/R1G_ATLAS.md) · [Mobile visibility](docs/program/R1G_MOBILE.md) · [Replay](docs/program/R1G_REPLAY.md)
+
+**[R1F investigation](docs/program/R1F_EXECUTION.md)** · [Pilot controls](docs/program/R1F_PILOTS.md) · [Union Square and Astoria](docs/program/R1F_ATLAS.md) · [Browser recovery](docs/program/R1F_RESILIENCE.md) · [Replay](docs/program/R1F_REPLAY.md)
+
+**[R1E investigation](docs/program/R1E_EXECUTION.md)** · [Pilot reconciliation](docs/program/R1E_PILOTS.md) · [Manhattan and Queens](docs/program/R1E_ATLAS.md) · [Mobile inspection](docs/program/R1E_MOBILE.md) · [Reproduction](docs/program/R1E_REPLAY.md)
+
+**[R1D investigation](docs/program/R1D_EXECUTION.md)** · [Map controls](docs/program/R1D_MN_QN.md) · [Landmark checks](docs/program/R1D_BX_BK.md) · [Loading and recovery](docs/program/R1D_DELIVERY.md) · [Reproduction](docs/program/R1D_REPLAY.md)
+
+**[R1C investigation](docs/program/R1C_EXECUTION.md)** · [Brooklyn 3D studies](docs/program/R1C_INDEPENDENT.md) · [Reproduction](docs/program/R1C_REPLAY.md)
+
+**[Expanded windows](docs/program/R1B_EXECUTION.md)** · [Reproduce the expanded windows](docs/program/R1B_REPLAY.md) · [Independent inspection](docs/program/R1B_INDEPENDENT.md) · [Four site histories](docs/program/R1B_EPOCHS_REVIEW.md)
+
+**[R1 private four-area build](docs/program/R1_EXECUTION.md)** · [Visual challenges](docs/program/R1_CHALLENGE.md) · [80 follow-up checks](research/r1/followup/queue.csv) · [Open coverage gaps](docs/program/R1_OUTLIERS.md)
+
+**Private expansion studies** · [Union Square and Astoria field guide](docs/expansion/HYPERPLAN.md) · [Historic evidence](docs/expansion/HISTORY.md) · [Foundation checks](docs/expansion/ROUNDS.md) · [Storage](docs/expansion/STORAGE.md)
+
+Build the offline Field Atlas and source register with `PYTHONPATH=src python scripts/build_expansion_review.py ../ChronoNYC-Expansion`. These two survey studies are separate from the two original 4D pilots. Public deployment remains held.
 
 > [!IMPORTANT]
 > **Continuing as Astra or Contributor?** Start here:

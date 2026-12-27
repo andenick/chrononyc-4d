@@ -1,0 +1,2220 @@
+[
+  {
+    "id": "33",
+    "url": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=bin%2Cconstruction_year%2Cheight_roof%2Cdoitt_id%2Cbase_bbl%2Cmappluto_bbl&%24where=base_bbl+in+%28%272029390033%27%2C%272029390031%27%2C%272029650031%27%29&%24limit=1000",
+    "utc": "2026-12-27T01:45:34+00:00",
+    "sha256": "f6a9a6fd78759d5bbeb0b2278a1e55d1e2fbe18c61f0a0a03add2fb708b6307d",
+    "http": 200,
+    "bytes": 421,
+    "note": "Current building inventory on lot 33 and competing lot 31 records.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "AGR",
+    "url": "https://data.cityofnewyork.us/resource/8h5j-fqxa.json?%24select=document_id%2Cborough%2Cblock%2Clot%2Cpartial_lot%2Cstreet_name%2Cstreet_number&%24where=document_id%3D%27FT_2590000626359%27&%24limit=1000",
+    "utc": "2026-12-27T01:40:04+00:00",
+    "sha256": "db260159f0eb8192a2c78b71569f001dfad7bcc3a67c491b4a619fde6caa3353",
+    "http": 200,
+    "bytes": 12008,
+    "note": "Agreement FT_2590000626359 legal rows only, 80 records.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "AP1505",
+    "url": "https://data.cityofnewyork.us/resource/uf93-f8nk.json?%24select=bin%2Caddresspointid%2Chouse_number%2Cstreet_name%2Cpost_type%2Cthe_geom&%24where=street_name%3D%27BOSTON%27+and+house_number+in+%28%271505%27%2C%271500%27%2C%271510%27%29&%24limit=1000",
+    "utc": "2026-12-27T01:45:34+00:00",
+    "sha256": "38473e8f44089acacb1f3dc2aafaeb93085db2f7cc48e4eadccf1bbe6265c591",
+    "http": 200,
+    "bytes": 555,
+    "note": "Three public address associations, including address point 2017722.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "B1",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28bronx+press%29&fl%5B%5D=identifier%2Ctitle%2Cdate%2Ccollection&rows=120&output=json",
+    "utc": "2026-12-27T01:38:21+00:00",
+    "sha256": "e0ebc9662eb3a7d10005a8d0eab27563f06781a24373eb9ae99d059990e4fbdf",
+    "http": 200,
+    "bytes": 8009,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "B2",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28bronx+review%29+AND+year%3A1977&fl%5B%5D=identifier%2Ctitle%2Cdate%2Ccollection&rows=120&output=json",
+    "utc": "2026-12-27T01:38:21+00:00",
+    "sha256": "d752531e7fa7b6e161baeebe3b34d01af0091dcf842bcf7f897be24b8d7ad27b",
+    "http": 200,
+    "bytes": 265,
+    "note": "No matching IA records for this title query and year. No conclusion about issue publication.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "BFP",
+    "url": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=bin%2Cconstruction_year%2Cheight_roof%2Cdoitt_id%2Cbase_bbl%2Cmappluto_bbl%2Cthe_geom&%24where=base_bbl+in+%28%27229660084%27%2C%27229660080%27%2C%27229660111%27%2C%27229660140%27%2C%27229660076%27%2C%27229660056%27%2C%27229770373%27%2C%27229390275%27%2C%27229770363%27%2C%27229770349%27%2C%27229390264%27%2C%27229660023%27%2C%27229770301%27%2C%27229770329%27%2C%27229770324%27%2C%27229660222%27%2C%27229660032%27%2C%27229670166%27%2C%27229660090%27%2C%27229650064%27%2C%27229660107%27%2C%27229670016%27%2C%27229670023%27%2C%27229670135%27%2C%27229770365%27%2C%27229770368%27%2C%27229660105%27%2C%27229660219%27%2C%27229660207%27%2C%27229660144%27%2C%27229660103%27%2C%27229650019%27%2C%27229770342%27%2C%27229670160%27%2C%27229670137%27%2C%27229390261%27%2C%27229390256%27%2C%27229660028%27%2C%27229650066%27%2C%27229670163%27%2C%27229660097%27%2C%27229650034%27%2C%27229660211%27%2C%27229650030%27%2C%27229770378%27%2C%27229660101%27%2C%27229670157%27%2C%27229390273%27%2C%27229670002%27%2C%27229660168%27%2C%27229670169%27%2C%27229770336%27%2C%27229770354%27%2C%27229660136%27%2C%27229770347%27%2C%27229770357%27%2C%27229670133%27%2C%27229660109%27%2C%27229770316%27%2C%27229770319%27%2C%27229670176%27%2C%27229660064%27%2C%27229660142%27%2C%27229660072%27%2C%27229770345%27%2C%27229660030%27%2C%27229650068%27%2C%27229770307%27%2C%27229650031%27%2C%27229660016%27%2C%27229660134%27%2C%27229660138%27%2C%27229770304%27%2C%27229660113%27%2C%27229660215%27%2C%27229770322%27%2C%27229390254%27%2C%27229390267%27%2C%27229670130%27%2C%27229650023%27%29&%24limit=1000",
+    "utc": "2026-12-27T01:41:29+00:00",
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "http": 200,
+    "bytes": 3,
+    "note": "Rejected empty result due to missing borough-block padding. Superseded by FIXLOT.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "BUILD",
+    "url": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=bin%2Cconstruction_year%2Cheight_roof%2Cdoitt_id%2Cbase_bbl%2Cmappluto_bbl%2Cthe_geom&%24where=base_bbl+like+%2722939%25%27+or+base_bbl+like+%2722965%25%27+or+base_bbl+like+%2722966%25%27+or+base_bbl+like+%2722967%25%27+or+base_bbl+like+%2722977%25%27&%24limit=1000",
+    "utc": "2026-12-27T01:40:51+00:00",
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "http": 200,
+    "bytes": 3,
+    "note": "Rejected malformed block prefixes. No evidentiary value.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "BXH",
+    "url": "https://bronxhistoricalsociety.org/sitemap.xml",
+    "utc": "2026-12-27T01:38:23+00:00",
+    "sha256": "53188922ac2da7d41c4d904bcd077cb4679d24e07426b54a69f3ec247bc4c873",
+    "http": 200,
+    "bytes": 78315,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "BXHA",
+    "url": "https://bronxhistoricalsociety.org/about",
+    "utc": "2026-12-27T01:40:07+00:00",
+    "sha256": "ed071c8974e5ee77fc276ebc55e99f0b28a99b2eb14f76b8e9f755572ab53c6e",
+    "http": 200,
+    "bytes": 173953,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "CM1",
+    "url": "https://www.nyc.gov/assets/hpd/downloads/zip/Charlotte-Gardens.zip",
+    "utc": "2026-12-27T01:41:30+00:00",
+    "sha256": null,
+    "http": 404,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "CM2",
+    "url": "https://www.nyc.gov/assets/hpd/downloads/zip/Crotona-Park-East.zip",
+    "utc": "2026-12-27T01:41:30+00:00",
+    "sha256": null,
+    "http": 404,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "CM3",
+    "url": "https://www.nyc.gov/site/planning/applicants/zoning-application-portal.page",
+    "utc": "2026-12-27T01:41:30+00:00",
+    "sha256": null,
+    "http": 404,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "D1",
+    "url": "https://archive.org/advancedsearch.php?q=identifier%3Agov.archives.arc.548330&fl%5B%5D=identifier%2Ctitle%2Cdate%2Ccollection&rows=120&output=json",
+    "utc": "2026-12-27T01:38:20+00:00",
+    "sha256": "e523cc810bd4cfb165166c23a817b3b93b00b70ec3f78754a12ceeedf2edc609",
+    "http": 200,
+    "bytes": 264,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "DOB",
+    "url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24select=job__%2Cbin__%2Cjob_type%2Cjob_status_descrp%2Clatest_action_date%2Cpre__filing_date%2Csignoff_date%2Cjob_description&%24where=bin__+in+%28%272010278%27%2C%272009865%27%29&%24limit=1000",
+    "utc": "2026-12-27T01:39:16+00:00",
+    "sha256": "13e889eb9240e2c767eeaa594e20cbac38b56ae2846a1bc389066cfb7d178bab",
+    "http": 200,
+    "bytes": 20721,
+    "note": "Public job metadata and scope by BIN. Duplicate rows. No applicant details selected.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "E1",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28journal+board+education%29+AND+%28creator%3A%28city+new+york%29+OR+title%3A%28new+york%29%29+AND+year%3A%5B1919+TO+1925%5D&fl%5B%5D=identifier%2Ctitle%2Cdate%2Ccollection&rows=120&output=json",
+    "utc": "2026-12-27T01:38:19+00:00",
+    "sha256": "f1a74f27904dcd7b99e978e43cd957b78b2c50e2091c0360b480ee9d83cae1b9",
+    "http": 200,
+    "bytes": 406,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "E2",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28board+education+new+york%29+AND+year%3A%5B1919+TO+1925%5D&fl%5B%5D=identifier%2Ctitle%2Cdate%2Ccollection&rows=120&output=json",
+    "utc": "2026-12-27T01:38:19+00:00",
+    "sha256": "62241a7e4587af771c54c5da4a2b1214ea6bff2a7de2c7626aee6c84a134a985",
+    "http": 200,
+    "bytes": 903,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "E3",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28city+record+new+york%29+AND+year%3A%5B1919+TO+1925%5D&fl%5B%5D=identifier%2Ctitle%2Cdate%2Ccollection&rows=120&output=json",
+    "utc": "2026-12-27T01:38:19+00:00",
+    "sha256": "18d1d68ea8ec8bc1feb9d66b13165c33c3c41f1cb64afeb21b156302ac12e06d",
+    "http": 200,
+    "bytes": 1358,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "E4",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28education+department+new+york+city%29+AND+year%3A%5B1919+TO+1925%5D&fl%5B%5D=identifier%2Ctitle%2Cdate%2Ccollection&rows=120&output=json",
+    "utc": "2026-12-27T01:38:19+00:00",
+    "sha256": "361e68f314a941bf226b855ff9ba8fcc6a71bd8f20bf80ec0a972bc0f4191d6a",
+    "http": 200,
+    "bytes": 328,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "E5",
+    "url": "https://www.schools.nyc.gov/schools/X061",
+    "utc": "2026-12-27T01:39:17+00:00",
+    "sha256": "da6d4cd090a61c3945f9d215b59341e5c951c32359c0be8b99a0d4cfa0136e60",
+    "http": 200,
+    "bytes": 686896,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "E6",
+    "url": "https://www.schools.nyc.gov/schools/X044",
+    "utc": "2026-12-27T01:39:17+00:00",
+    "sha256": "2a447571e6358100bdf5231275b1a385566e1c979872957fadaa7b94dd41db1a",
+    "http": 200,
+    "bytes": 686439,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "E7",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28journal+board+education%29+AND+creator%3A%28new+york%29&fl%5B%5D=identifier%2Ctitle%2Cdate%2Ccollection&rows=120&output=json",
+    "utc": "2026-12-27T01:39:19+00:00",
+    "sha256": "a3ebc31cc923133d839026f536ae67fd7a09522948385aaff813f07eb97f4919",
+    "http": 200,
+    "bytes": 543,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "E8",
+    "url": "https://archive.org/advancedsearch.php?q=creator%3A%28new+york+board+education%29+AND+year%3A%5B1918+TO+1926%5D&fl%5B%5D=identifier%2Ctitle%2Cdate%2Ccollection&rows=120&output=json",
+    "utc": "2026-12-27T01:39:19+00:00",
+    "sha256": "0038090bd8d97f5bbb3528016b4c92ba7eb9637af46e00f804d006664ea92969",
+    "http": 200,
+    "bytes": 10118,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "E9",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28annual+report+board+education%29+AND+year%3A%5B1920+TO+1924%5D&fl%5B%5D=identifier%2Ctitle%2Cdate%2Ccollection&rows=120&output=json",
+    "utc": "2026-12-27T01:39:19+00:00",
+    "sha256": "d222cef1552b8c80f233dadc4d985b5e20d11a2d45437c7215bcf3b8ef309771",
+    "http": 200,
+    "bytes": 2261,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "EDU",
+    "url": "https://archive.org/download/newschoolbuildin00newy/newschoolbuildin00newy_djvu.txt",
+    "utc": "2026-12-27T01:40:04+00:00",
+    "sha256": "9337d43f739362849b35f319e25589597cddd186cb303b8bd2f8b1a5952f7170",
+    "http": 200,
+    "bytes": 67683,
+    "note": "Superintendent report 1920–22 OCR lines 2893–98 do not name this school.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "EDUM",
+    "url": "https://archive.org/metadata/newschoolbuildin00newy",
+    "utc": "2026-12-27T01:40:04+00:00",
+    "sha256": "7ddb11a0b8decfc429a4aa8fc4726dfc28b0436690e7d5780726cd221ab94c16",
+    "http": 200,
+    "bytes": 19437,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "EDUP",
+    "url": "https://archive.org/download/newschoolbuildin00newy/newschoolbuildin00newy.pdf",
+    "utc": "2026-12-27T01:40:50+00:00",
+    "sha256": "d319f4d1a15dd771f9f21d3b8dc42d7aea3f8ffb10b88c0c9f7b84d12166ad70",
+    "http": 200,
+    "bytes": 2312079,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "ERA0",
+    "url": "https://erausa.org/periodicals/bulletin-indexes/",
+    "utc": "2026-12-27T01:41:48+00:00",
+    "sha256": "1f14fd79549fe5537198345780ca6861b5de2dc74d695cefa071024840485d99",
+    "http": 200,
+    "bytes": 73280,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "ERA1",
+    "url": "https://erausa.org/periodicals/headlights-indexes/",
+    "utc": "2026-12-27T01:41:48+00:00",
+    "sha256": "2076f9de762863216fdb99f67feaf806bda58d1989136e7d58ac3468d6f87d45",
+    "http": 200,
+    "bytes": 73533,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "ERA1940",
+    "url": "https://erausa.org/periodicals/headlights-indexes/1940s/",
+    "utc": "2026-12-27T01:42:12+00:00",
+    "sha256": "f96787465f84ebac6433bd41e5dd20a6b4b0c0ecd0cbf3a5b539c41689238922",
+    "http": 200,
+    "bytes": 74993,
+    "note": "Headlights decade index jumps from 1947 to 1949. Catalog gap only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "ERA1950",
+    "url": "https://erausa.org/periodicals/headlights-indexes/1950s/",
+    "utc": "2026-12-27T01:44:20+00:00",
+    "sha256": "6210a50aeada072f14967690c950aafca0f6fbef6ef9c996f5cc05e05730b0af",
+    "http": 200,
+    "bytes": 78085,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "ERA1960",
+    "url": "https://erausa.org/periodicals/bulletin-indexes/1960s/",
+    "utc": "2026-12-27T01:42:12+00:00",
+    "sha256": "a0c13169d5e8d33b50c064f66eea741cfba6b29d199f3d763c3ef42ad4371a91",
+    "http": 200,
+    "bytes": 75041,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "ERA1970",
+    "url": "https://erausa.org/periodicals/bulletin-indexes/1970s/",
+    "utc": "2026-12-27T01:42:12+00:00",
+    "sha256": "c2a6fa869efc5f00fe281a2094683d25d443e79ecccef5c4ed359eb06b078ffb",
+    "http": 200,
+    "bytes": 75068,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "ERA1980",
+    "url": "https://erausa.org/periodicals/bulletin-indexes/1980s/",
+    "utc": "2026-12-27T01:42:12+00:00",
+    "sha256": "7d74b9d2229b5a3cd5e0d72c309d7a13de12a77f8519b5a3cf6cd62f5df5a01a",
+    "http": 200,
+    "bytes": 77728,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "ERA2",
+    "url": "https://erausa.org/periodicals/bulletin/",
+    "utc": "2026-12-27T01:41:48+00:00",
+    "sha256": "6ff778d0e5839cd5e314dc1558f1bf683fbba1418da50fc5d16e947cf32c6679",
+    "http": 200,
+    "bytes": 79281,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "ERAHEAD",
+    "url": "https://erausa.org/periodicals/headlights/",
+    "utc": "2026-12-27T01:44:20+00:00",
+    "sha256": "a5b6b3900b782b53aa881e79f581286b797f9307ca99ac138ff36aa4494ba2b5",
+    "http": 200,
+    "bytes": 74334,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "FIXLOT",
+    "url": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=bin%2Cconstruction_year%2Cheight_roof%2Cdoitt_id%2Cbase_bbl%2Cmappluto_bbl%2Cthe_geom&%24where=base_bbl+in+%28%272029660084%27%2C%272029660080%27%2C%272029660111%27%2C%272029660140%27%2C%272029660076%27%2C%272029660056%27%2C%272029770373%27%2C%272029390275%27%2C%272029770363%27%2C%272029770349%27%2C%272029390264%27%2C%272029660023%27%2C%272029770301%27%2C%272029770329%27%2C%272029770324%27%2C%272029660222%27%2C%272029660032%27%2C%272029670166%27%2C%272029660090%27%2C%272029650064%27%2C%272029660107%27%2C%272029670016%27%2C%272029670023%27%2C%272029670135%27%2C%272029770365%27%2C%272029770368%27%2C%272029660105%27%2C%272029660219%27%2C%272029660207%27%2C%272029660144%27%2C%272029660103%27%2C%272029650019%27%2C%272029770342%27%2C%272029670160%27%2C%272029670137%27%2C%272029390261%27%2C%272029390256%27%2C%272029660028%27%2C%272029650066%27%2C%272029670163%27%2C%272029660097%27%2C%272029650034%27%2C%272029660211%27%2C%272029650030%27%2C%272029770378%27%2C%272029660101%27%2C%272029670157%27%2C%272029390273%27%2C%272029670002%27%2C%272029660168%27%2C%272029670169%27%2C%272029770336%27%2C%272029770354%27%2C%272029660136%27%2C%272029770347%27%2C%272029770357%27%2C%272029670133%27%2C%272029660109%27%2C%272029770316%27%2C%272029770319%27%2C%272029670176%27%2C%272029660064%27%2C%272029660142%27%2C%272029660072%27%2C%272029770345%27%2C%272029660030%27%2C%272029650068%27%2C%272029770307%27%2C%272029650031%27%2C%272029660016%27%2C%272029660134%27%2C%272029660138%27%2C%272029770304%27%2C%272029660113%27%2C%272029660215%27%2C%272029770322%27%2C%272029390254%27%2C%272029390267%27%2C%272029670130%27%2C%272029650023%27%29&%24limit=1000",
+    "utc": "2026-12-27T01:41:48+00:00",
+    "sha256": "bb464bd5b9f03c9bfc11e0b55f6c0927a66a2d57fc7ac8b0ee6c415f924109ec",
+    "http": 200,
+    "bytes": 52063,
+    "note": "Corrected ten-digit base BBL membership filter for 80 agreement lots. A footprint is not necessarily a dwelling.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "FPL",
+    "url": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=bin%2Cthe_geom%2Cconstruction_year%2Cdoitt_id%2Cbase_bbl%2Cmappluto_bbl&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.895+40.8335%2C-73.895+40.838%2C-73.891+40.838%2C-73.891+40.8335%2C-73.895+40.8335%29%29%27%29&%24limit=1000",
+    "utc": "2026-12-27T01:39:16+00:00",
+    "sha256": "a9ec43f2d4d3d1ade68e120be9b1530de3cc5d270475cee8823efea4367e1938",
+    "http": 200,
+    "bytes": 68722,
+    "note": "Window footprint polygons in longitude, latitude.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "FT",
+    "url": "https://data.cityofnewyork.us/resource/hn5i-inap.json?%24select=objectid%2Ctpstructure%2Ctpcondition%2Cgenusspecies%2Cplanteddate%2Clocation&%24where=intersects%28location%2C%27POLYGON%28%28-73.895+40.8335%2C-73.895+40.838%2C-73.891+40.838%2C-73.891+40.8335%2C-73.895+40.8335%29%29%27%29&%24limit=1000",
+    "utc": "2026-12-27T01:40:03+00:00",
+    "sha256": "85ca764db90e82452f9f9b4a7db64dd453c19811b5b06ac1f951b0519232e875",
+    "http": 200,
+    "bytes": 122352,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "GARDENS",
+    "url": "https://data.cityofnewyork.us/resource/p78i-pat6.json?%24select=gardenname%2Cparksid%2Cbbl%2Cstatus%2Cmultipolygon&%24where=intersects%28multipolygon%2C%27POLYGON%28%28-73.895+40.8335%2C-73.895+40.838%2C-73.891+40.838%2C-73.891+40.8335%2C-73.895+40.8335%29%29%27%29&%24limit=1000",
+    "utc": "2026-12-27T01:39:16+00:00",
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "http": 200,
+    "bytes": 3,
+    "note": "No active garden polygon returned for the original bounding rectangle. See GD outside rectangle.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "GD",
+    "url": "https://data.cityofnewyork.us/resource/p78i-pat6.json?%24select=gardenname%2Cparksid%2Cbbl%2Cstatus%2Cmultipolygon&%24where=parksid%3D%27X342-GT001%27&%24limit=1000",
+    "utc": "2026-12-27T01:41:29+00:00",
+    "sha256": "9bc802cc1974f4821df54df487e4e70890892f179a48b215afe0a1acf63b343e",
+    "http": 200,
+    "bytes": 360,
+    "note": "Model T Community Garden, X342-GT001. Spatial control outside the initial window.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "GDCOUNT",
+    "url": "https://data.cityofnewyork.us/resource/hn5i-inap.json?%24select=objectid%2Ctpstructure%2Ctpcondition%2Clocation&%24where=intersects%28location%2C%27POLYGON%28%28-73.89447+40.83079%2C-73.89447+40.8312%2C-73.89366+40.8312%2C-73.89366+40.83079%2C-73.89447+40.83079%29%29%27%29&%24limit=1000",
+    "utc": "2026-12-27T01:45:34+00:00",
+    "sha256": "91ea134c2c8d3712f5d482f27dbe42a4ae7c7428e4436a106ce72eed10cbc5dd",
+    "http": 200,
+    "bytes": 4132,
+    "note": "Bounded Forestry query around GD, separate from the original count window.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "GLOT",
+    "url": "https://data.cityofnewyork.us/resource/fsjc-9fyh.json?%24select=parksid%2Cblock%2Clotnum%2Careacovered&%24where=block+in+%28%272939%27%2C%272965%27%2C%272966%27%2C%272967%27%2C%272977%27%29&%24limit=1000",
+    "utc": "2026-12-27T01:40:52+00:00",
+    "sha256": "b0ff17631f542cdbb8a131975b87909a4a6883d02b501ac09173b906b12d068b",
+    "http": 200,
+    "bytes": 57,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "H1",
+    "url": "https://archive.org/advancedsearch.php?q=%22Charlotte+Gardens%22+AND+Bronx&fl%5B%5D=identifier%2Ctitle%2Cdate%2Ccollection&rows=120&output=json",
+    "utc": "2026-12-27T01:38:20+00:00",
+    "sha256": "3e29e7c9d74021123c9a1604fcaebab70b94d52177447378cf4a74da87b6219c",
+    "http": 200,
+    "bytes": 410,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "H2",
+    "url": "https://archive.org/advancedsearch.php?q=%22Crotona+Park+East%22&fl%5B%5D=identifier%2Ctitle%2Cdate%2Ccollection&rows=120&output=json",
+    "utc": "2026-12-27T01:38:20+00:00",
+    "sha256": "6dcc1fafb17b8cd97141a3d6856f3722fe6b53caefa47bfbda3b127c612dfa2f",
+    "http": 200,
+    "bytes": 630,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "H3",
+    "url": "https://archive.org/advancedsearch.php?q=%22DC2444R%22&fl%5B%5D=identifier%2Ctitle%2Cdate%2Ccollection&rows=120&output=json",
+    "utc": "2026-12-27T01:38:20+00:00",
+    "sha256": "7779c51dda13c7a7af09b043582e1a609ef82b3ead2ebd9faf6b9b2ca48a9e05",
+    "http": 200,
+    "bytes": 268,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "H4",
+    "url": "https://www.nyc.gov/site/hpd/services-and-information/urban-renewal.page",
+    "utc": "2026-12-27T01:40:51+00:00",
+    "sha256": "85a5605aab17b969ab47db740d4655b5799b4e600e5f2abdc35d7518aaba4b75",
+    "http": 200,
+    "bytes": 42039,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "HDF",
+    "url": "https://www.nyc.gov/site/hpd/services-and-information/urban-renewal-plans.page",
+    "utc": "2026-12-27T01:39:18+00:00",
+    "sha256": null,
+    "http": 404,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "HPD",
+    "url": "https://www.nyc.gov/site/hpd/services-and-information/urban-renewal.page",
+    "utc": "2026-12-27T01:39:18+00:00",
+    "sha256": "b5fe109e6c060a121188d683053d57fe22133966567721df40e900adf67c19de",
+    "http": 200,
+    "bytes": 42039,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "HPDM",
+    "url": "https://www.nyc.gov/assets/hpd/downloads/zip/Morrisania.zip",
+    "utc": "2026-12-27T01:40:04+00:00",
+    "sha256": null,
+    "http": 200,
+    "failure": "ValueError",
+    "note": "Initial size ceiling reached. No retained body in this attempt.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "HPDS",
+    "url": "https://www.nyc.gov/assets/hpd/downloads/zip/South-Bronx.zip",
+    "utc": "2026-12-27T01:40:04+00:00",
+    "sha256": null,
+    "http": 404,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "HUD",
+    "url": "https://www.huduser.gov/portal/sites/default/files/publications/pdf/HUD%20-%203954.pdf",
+    "utc": "2026-12-27T01:39:18+00:00",
+    "sha256": "37a481b20139352c65243a3c653da8669f30344533cdaa22ed2d0fa6c9afa319",
+    "http": 200,
+    "bytes": 4118469,
+    "note": "HUD-3954 printed pp. 18–32, including facsimile figures 24–29. Private inspection of public report only. Third party images and plans require separate clearance.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "IDX1947",
+    "url": "https://erausa.org/wp-content/uploads/era-legacy/pdf/headlights-indexes/1947-headlights-index.pdf",
+    "utc": "2026-12-27T01:42:44+00:00",
+    "sha256": null,
+    "http": 200,
+    "failure": "ValueError",
+    "note": "Initial size ceiling reached. No retained body in this attempt.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "IDX1949",
+    "url": "https://erausa.org/wp-content/uploads/era-legacy/pdf/headlights-indexes/1949-headlights-index.pdf",
+    "utc": "2026-12-27T01:42:44+00:00",
+    "sha256": "f8d4ff8828c678a302830c717b16ee0330029be3d4d24032b369f55199637c1f",
+    "http": 200,
+    "bytes": 5404841,
+    "note": "Public ERA index only. OCR coverage incomplete. No underlying article copied or accepted.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "IDX1961",
+    "url": "https://erausa.org/wp-content/uploads/era-legacy/pdf/bulletin-index/1961-bulletin-index.pdf",
+    "utc": "2026-12-27T01:42:44+00:00",
+    "sha256": "dca1b1c7683870736ad57b325ac032de5678a6aa48e5313875415fe8c14b7854",
+    "http": 200,
+    "bytes": 1986969,
+    "note": "Public ERA index only. OCR coverage incomplete. No underlying article copied or accepted.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "IDX1963",
+    "url": "https://erausa.org/wp-content/uploads/era-legacy/pdf/bulletin-index/1963-bulletin-index.pdf",
+    "utc": "2026-12-27T01:42:44+00:00",
+    "sha256": "9b00dd5ff08f17b2088e28ffa4a6d87e871f2639738786141953a3728d9813aa",
+    "http": 200,
+    "bytes": 1128757,
+    "note": "Public ERA index only. OCR coverage incomplete. No underlying article copied or accepted.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "IDX1965",
+    "url": "https://erausa.org/wp-content/uploads/era-legacy/pdf/bulletin-index/1965-bulletin-index.pdf",
+    "utc": "2026-12-27T01:42:45+00:00",
+    "sha256": "d71611dd69643a280a1ba5740ec1fc6ec6616e2ba5d26cfdb340b74c23f31df7",
+    "http": 200,
+    "bytes": 1214491,
+    "note": "Public ERA index only. OCR coverage incomplete. No underlying article copied or accepted.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "IDX1967",
+    "url": "https://erausa.org/wp-content/uploads/era-legacy/pdf/bulletin-index/1967-bulletin-index.pdf",
+    "utc": "2026-12-27T01:42:44+00:00",
+    "sha256": "4e90e1ad32b47da462bfa2aa2f83c44efccbebb637085bc1d16c203e2b27a720",
+    "http": 200,
+    "bytes": 1248061,
+    "note": "Public ERA index only. OCR coverage incomplete. No underlying article copied or accepted.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "IDX1969",
+    "url": "https://erausa.org/wp-content/uploads/era-legacy/pdf/bulletin-index/1969-bulletin-index.pdf",
+    "utc": "2026-12-27T01:42:45+00:00",
+    "sha256": "a0ef16386cb888d03fd2d7959f78197b9e65cefc810d5cac57e506aa976e6000",
+    "http": 200,
+    "bytes": 1054506,
+    "note": "Public ERA index only. OCR coverage incomplete. No underlying article copied or accepted.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "IDX1971",
+    "url": "https://erausa.org/wp-content/uploads/era-legacy/pdf/bulletin-index/1971-bulletin-index.pdf",
+    "utc": "2026-12-27T01:42:46+00:00",
+    "sha256": "7d2b7952a630430b29cd891a663de10fe9008c209c1c51f91bf4cd1bc6b6f7b0",
+    "http": 200,
+    "bytes": 1059966,
+    "note": "Public ERA index only. OCR coverage incomplete. No underlying article copied or accepted.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "IDX1973",
+    "url": "https://erausa.org/wp-content/uploads/era-legacy/pdf/bulletin-index/1973-bulletin-index.pdf",
+    "utc": "2026-12-27T01:42:45+00:00",
+    "sha256": "668c086288bbed8f150f4510f9a7bc901763d1d6e88324434366d1f32ee2ed61",
+    "http": 200,
+    "bytes": 1070465,
+    "note": "Public ERA index only. OCR coverage incomplete. No underlying article copied or accepted.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "IDX1975",
+    "url": "https://erausa.org/wp-content/uploads/era-legacy/pdf/bulletin-index/1975-bulletin-index.pdf",
+    "utc": "2026-12-27T01:42:45+00:00",
+    "sha256": "808efdd7e545cb26b5e8acbe811c062b1adc86f3346fb48924246b239baeee22",
+    "http": 200,
+    "bytes": 1034161,
+    "note": "Public ERA index only. OCR coverage incomplete. No underlying article copied or accepted.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "IDX1977",
+    "url": "https://erausa.org/wp-content/uploads/era-legacy/pdf/bulletin-index/1977-bulletin-index.pdf",
+    "utc": "2026-12-27T01:42:45+00:00",
+    "sha256": "d29db1e511c2e02c80f6d5986356ff9a9c23d4ee8d66e2bf87abb18210cb692c",
+    "http": 200,
+    "bytes": 1224703,
+    "note": "Public ERA index only. OCR coverage incomplete. No underlying article copied or accepted.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "IDX1979",
+    "url": "https://erausa.org/wp-content/uploads/era-legacy/pdf/bulletin-index/1979-bulletin-index.pdf",
+    "utc": "2026-12-27T01:42:45+00:00",
+    "sha256": "9c16678c26944b6a9c252c9e5e389b60554e466febb8a1656c5b143d66f19a86",
+    "http": 200,
+    "bytes": 1321666,
+    "note": "Public ERA index only. OCR coverage incomplete. No underlying article copied or accepted.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "IDX1980",
+    "url": "https://erausa.org/wp-content/uploads/era-legacy/pdf/bulletin-index/1980-bulletin-index.pdf",
+    "utc": "2026-12-27T01:42:47+00:00",
+    "sha256": "d60e2b9f1aa20d459a4e0d9c349a00edfc67f0394c369ae02147cbb71e674ac8",
+    "http": 200,
+    "bytes": 1027893,
+    "note": "Public ERA index only. OCR coverage incomplete. No underlying article copied or accepted.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "IDX1981",
+    "url": "https://erausa.org/wp-content/uploads/era-legacy/pdf/bulletin-index/1981-bulletin-index.pdf",
+    "utc": "2026-12-27T01:42:47+00:00",
+    "sha256": "82f099f10dad9a810771f5097aeeb823db0b500fc5ad8c243724c4db56029d8a",
+    "http": 200,
+    "bytes": 1080360,
+    "note": "Public ERA index only. OCR coverage incomplete. No underlying article copied or accepted.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "IDX1982",
+    "url": "https://erausa.org/wp-content/uploads/era-legacy/pdf/bulletin-index/1982-bulletin-index.pdf",
+    "utc": "2026-12-27T01:42:46+00:00",
+    "sha256": "58b0f7c3669eca226da5fd34b40f9b1c2b5a755bac85fa64ed805cd250796846",
+    "http": 200,
+    "bytes": 1069778,
+    "note": "Public ERA index only. OCR coverage incomplete. No underlying article copied or accepted.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "IDX1983",
+    "url": "https://erausa.org/wp-content/uploads/era-legacy/pdf/bulletin-index/1983-bulletin-index.pdf",
+    "utc": "2026-12-27T01:42:47+00:00",
+    "sha256": "f84e01ee978126d7ce72e2f0bbfabdb89ecbdc65447d686a5a965eec394469de",
+    "http": 200,
+    "bytes": 1082010,
+    "note": "Public ERA index only. OCR coverage incomplete. No underlying article copied or accepted.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "IDX1984",
+    "url": "https://erausa.org/wp-content/uploads/era-legacy/pdf/bulletin-index/1984-bulletin-index.pdf",
+    "utc": "2026-12-27T01:42:46+00:00",
+    "sha256": "818a0a3d94e58d7552cc0e1fbde41652c77ce1fe61befe85113759bff711f88c",
+    "http": 200,
+    "bytes": 1194946,
+    "note": "Public ERA index only. OCR coverage incomplete. No underlying article copied or accepted.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "IDX1985",
+    "url": "https://erausa.org/wp-content/uploads/era-legacy/pdf/bulletin-index/1985-bulletin-index.pdf",
+    "utc": "2026-12-27T01:42:46+00:00",
+    "sha256": "0f10eab8d39d61fe2b7430c8e840d9d0f77b1c3deeaa3a3b900dfa4a22105caf",
+    "http": 200,
+    "bytes": 1158145,
+    "note": "Public ERA index only. OCR coverage incomplete. No underlying article copied or accepted.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "IDX1986",
+    "url": "https://erausa.org/wp-content/uploads/era-legacy/pdf/bulletin-index/1986-bulletin-index.pdf",
+    "utc": "2026-12-27T01:42:46+00:00",
+    "sha256": "4f098df1b03e0cb07f08caa199d407c125fde3975d19b48d115aa8dc74fe7c56",
+    "http": 200,
+    "bytes": 1194832,
+    "note": "Public ERA index only. OCR coverage incomplete. No underlying article copied or accepted.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "IDX1987",
+    "url": "https://erausa.org/wp-content/uploads/era-legacy/pdf/bulletin-index/1987-bulletin-index.pdf",
+    "utc": "2026-12-27T01:42:47+00:00",
+    "sha256": "07367fc56c5fe2798482d084a58eeae7d27a9e7193970bbd965dcbccef736f65",
+    "http": 200,
+    "bytes": 1046042,
+    "note": "Public ERA index only. OCR coverage incomplete. No underlying article copied or accepted.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "IDX1988",
+    "url": "https://erausa.org/wp-content/uploads/era-legacy/pdf/bulletin-index/1988-bulletin-index.pdf",
+    "utc": "2026-12-27T01:42:47+00:00",
+    "sha256": "86e05f980e1adab1806b999b7042f96f213c5eb08f4fde08fd67e49d2e92acbe",
+    "http": 200,
+    "bytes": 1207227,
+    "note": "Public ERA index only. OCR coverage incomplete. No underlying article copied or accepted.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "IT1947",
+    "url": "https://erausa.org/wp-content/uploads/era-legacy/pdf/headlights-indexes/1947-headlights-index.pdf",
+    "utc": "2026-12-27T01:44:20+00:00",
+    "sha256": "76c0255abd536e6ff22364c34ed70baa7509a901d2093fa75756edaf54a2e50c",
+    "http": 200,
+    "bytes": 12816819,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "L1",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=Tax+lot+polygons&limit=20",
+    "utc": "2026-12-27T01:38:21+00:00",
+    "sha256": "352a91d0cfa86f6ec85dc85da59593b31d32bb1f658f76294982fcf17e5abe1d",
+    "http": 200,
+    "bytes": 195726,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "L10",
+    "url": "https://www.nysl.nysed.gov/nysnp/210.htm",
+    "utc": "2026-12-27T01:38:23+00:00",
+    "sha256": null,
+    "http": 503,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "L11",
+    "url": "https://www.nysl.nysed.gov/nysnp/210a.htm",
+    "utc": "2026-12-27T01:38:23+00:00",
+    "sha256": null,
+    "http": 503,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "L12",
+    "url": "https://www.nysl.nysed.gov/nysnp/210b.htm",
+    "utc": "2026-12-27T01:38:23+00:00",
+    "sha256": null,
+    "http": 503,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "L13",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=street+polygons&limit=20",
+    "utc": "2026-12-27T01:39:17+00:00",
+    "sha256": "c1e0ac1441f68c8ba564543cdccefae8b560f857efb7faa7e396e7f857921fae",
+    "http": 200,
+    "bytes": 202165,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "L14",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=urban+renewal+areas&limit=20",
+    "utc": "2026-12-27T01:39:17+00:00",
+    "sha256": "43916dd7590038e9814838fcea5e4781da7fc4ebebf8fe7cbff4fc2648e3addc",
+    "http": 200,
+    "bytes": 129,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "L15",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=school+facilities&limit=20",
+    "utc": "2026-12-27T01:39:17+00:00",
+    "sha256": "654a54bcce1d560e64568e4bc2715dccf24df2440f96820587b3ceacd51e1092",
+    "http": 200,
+    "bytes": 177120,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "L16",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=planimetric&limit=20",
+    "utc": "2026-12-27T01:39:17+00:00",
+    "sha256": "2a5268f6bd3c32dde20793456bfcb15ec6d4018c906d80fbaa8839e1d33416ae",
+    "http": 200,
+    "bytes": 71419,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "L2",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=GreenThumb+gardens&limit=20",
+    "utc": "2026-12-27T01:38:21+00:00",
+    "sha256": "9061e40e8b4a70a7113951870377127c13128b5de08b5c41eac44ce75f3dea3b",
+    "http": 200,
+    "bytes": 110745,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "L3",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=street+pavement&limit=20",
+    "utc": "2026-12-27T01:38:21+00:00",
+    "sha256": "b37e855d596b7f640ed1816303ad6d68ea02af0235dc2e30312ae009516cba7c",
+    "http": 200,
+    "bytes": 75817,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "L4",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=right+of+way&limit=20",
+    "utc": "2026-12-27T01:38:21+00:00",
+    "sha256": "dfe590e5783be1756f60c4474f39ca2afea4c3d664e3f1d4525acc1f5f40972b",
+    "http": 200,
+    "bytes": 419839,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "L5",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=school+construction&limit=20",
+    "utc": "2026-12-27T01:38:22+00:00",
+    "sha256": "3d9fae22528b5544244b19f872a36abfd560daa724a788c2dbbd414a44485d50",
+    "http": 200,
+    "bytes": 97262,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "L6",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=urban+renewal&limit=20",
+    "utc": "2026-12-27T01:38:22+00:00",
+    "sha256": "d5184acae98546b25335c1fd6c5a2562a34aeba56a52387601faa572e763859a",
+    "http": 200,
+    "bytes": 129,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "L7",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=street+lighting&limit=20",
+    "utc": "2026-12-27T01:38:22+00:00",
+    "sha256": "a5798b99741164721ce2a80e71f7130487435ba3ec0de1c1bb8922618a49197f",
+    "http": 200,
+    "bytes": 101116,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "L8",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=street+tree+forestry&limit=20",
+    "utc": "2026-12-27T01:38:22+00:00",
+    "sha256": "b5c7ddfb9660a47f54b9b36283ad434cbc81439bee8326c4fe4d45bf6c5df4a8",
+    "http": 200,
+    "bytes": 70657,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "L9",
+    "url": "https://www.loc.gov/newspapers/?fo=json&q=Bronx+Press-Review",
+    "utc": "2026-12-27T01:38:23+00:00",
+    "sha256": null,
+    "http": 403,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "LOTS",
+    "url": "https://data.cityofnewyork.us/resource/i38t-6if2.json?%24select=bbl%2Cblock%2Clot%2Cthe_geom&%24where=boro%3D%272%27+and+block+in+%28%272939%27%2C%272965%27%2C%272966%27%2C%272967%27%2C%272977%27%29&%24limit=1000",
+    "utc": "2026-12-27T01:40:51+00:00",
+    "sha256": "81a06691139cb235ba91cde3899b69d193adc15a3e4ac88b1bbde201dec28c9d",
+    "http": 200,
+    "bytes": 76737,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "M1",
+    "url": "https://data.cityofnewyork.us/api/views/ic3t-wcy2.json",
+    "utc": "2026-12-27T01:38:22+00:00",
+    "sha256": "efc64b7eca5e2042203fa92d92eea7454c97de3bd56aef359dc4c92ba821d6d5",
+    "http": 200,
+    "bytes": 142489,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "M2",
+    "url": "https://data.cityofnewyork.us/api/views/w9ak-ipjd.json",
+    "utc": "2026-12-27T01:38:22+00:00",
+    "sha256": "0f0bb697059a1433a2bf9794c29916fdfabe41906869c8344e2bd33f30d316bd",
+    "http": 200,
+    "bytes": 134152,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "M3",
+    "url": "https://data.cityofnewyork.us/api/views/5zhs-2jue.json",
+    "utc": "2026-12-27T01:38:23+00:00",
+    "sha256": "ffffca660f2eceef76793b76a8a81cc1145abb6c97e9f6c6eb5f15030c701550",
+    "http": 200,
+    "bytes": 28828,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "M4",
+    "url": "https://data.cityofnewyork.us/api/views/hn5i-inap.json",
+    "utc": "2026-12-27T01:39:17+00:00",
+    "sha256": "20cf88cec1a63946ac691283f599962c2fcdd9255d32823ff38939f48a686f4d",
+    "http": 200,
+    "bytes": 39358,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "M5",
+    "url": "https://data.cityofnewyork.us/api/views/5xvt-8cbk.json",
+    "utc": "2026-12-27T01:39:17+00:00",
+    "sha256": "fe85072348201ad6b3a71fe541c2deb6ced6be3d7f5f10582d244a6bcc0489b6",
+    "http": 200,
+    "bytes": 10192,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "M6",
+    "url": "https://data.cityofnewyork.us/api/views/i38t-6if2.json",
+    "utc": "2026-12-27T01:39:17+00:00",
+    "sha256": "190196cb17023b785b764437d27d424a559cd4222638a278479b551101f809aa",
+    "http": 200,
+    "bytes": 23247,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "M7",
+    "url": "https://data.cityofnewyork.us/api/views/8586-3zfm.json",
+    "utc": "2026-12-27T01:39:17+00:00",
+    "sha256": "526cdd216f90ecf3f3be2e62ddf8ef1073afadb6b17d5f2a605bfb4562538f9c",
+    "http": 200,
+    "bytes": 37346,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "META105",
+    "url": "https://archive.org/metadata/realestaterecord105newy",
+    "utc": "2026-12-27T01:41:29+00:00",
+    "sha256": "aa3bbe6e2cc41c130070b8daf52668a4e72bcda6e7c8b73bd3f2c9576a275232",
+    "http": 200,
+    "bytes": 281261,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "META106",
+    "url": "https://archive.org/metadata/realestaterecord106newy",
+    "utc": "2026-12-27T01:41:30+00:00",
+    "sha256": "f95ed29384af9035cead4e7fd252eeeb0d234f3bb11e9c073e71df41883ed9bd",
+    "http": 200,
+    "bytes": 238613,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "META108",
+    "url": "https://archive.org/metadata/realestaterecord108newy",
+    "utc": "2026-12-27T01:41:30+00:00",
+    "sha256": "08bebae143bd525ec5157e1688a3115e0425438ad1a1f1f55e18b16a3f704717",
+    "http": 200,
+    "bytes": 186445,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MUSE",
+    "url": "https://erausa.org/",
+    "utc": "2026-12-27T01:41:29+00:00",
+    "sha256": "b48bf593933882791a97b46a56f811cf30442f075ad51a2ca80f598dff8331fe",
+    "http": 200,
+    "bytes": 95686,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MUSE1",
+    "url": "https://www.nycsubway.org/wiki/Main_Page",
+    "utc": "2026-12-27T01:41:29+00:00",
+    "sha256": "d47a115dc92e79aa46b3c264d60786f65d7dc2752112924b292e55747a567bd1",
+    "http": 200,
+    "bytes": 27488,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MUSE2",
+    "url": "https://www.nycsubway.org/wiki/NYC_Transit_History",
+    "utc": "2026-12-27T01:41:29+00:00",
+    "sha256": null,
+    "http": 404,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MUSE3",
+    "url": "https://www.nycsubway.org/wiki/Maps",
+    "utc": "2026-12-27T01:41:29+00:00",
+    "sha256": null,
+    "http": 404,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "MUSE4",
+    "url": "https://www.nycsubway.org/wiki/Bronx_Streetcars",
+    "utc": "2026-12-27T01:41:29+00:00",
+    "sha256": null,
+    "http": 404,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "N1",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=%22548330%22+NARA&srnamespace=6&srlimit=20&format=json",
+    "utc": "2026-12-27T01:38:21+00:00",
+    "sha256": null,
+    "http": 403,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "N10",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=%22Charlotte+Gardens%22+%22Bronx%22&srnamespace=6&srlimit=10&srprop=size&format=json",
+    "utc": "2026-12-27T01:39:19+00:00",
+    "sha256": null,
+    "http": 403,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "N11",
+    "url": "https://www.archives.gov/research/catalog/bulk-downloads",
+    "utc": "2026-12-27T01:40:06+00:00",
+    "sha256": null,
+    "http": 404,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "N12",
+    "url": "https://www.archives.gov/research/environment/documerica",
+    "utc": "2026-12-27T01:40:07+00:00",
+    "sha256": null,
+    "http": 404,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "N13",
+    "url": "https://www.archives.gov/research/catalog/help/using/catalog-api",
+    "utc": "2026-12-27T01:40:07+00:00",
+    "sha256": null,
+    "http": 404,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "N14",
+    "url": "https://registry.opendata.aws/nara-national-archives-catalog/",
+    "utc": "2026-12-27T01:40:07+00:00",
+    "sha256": "73a4fb2c5414ee00ca77c7ea78f99f4c11d31dd86ca47000748e560b0abd85db",
+    "http": 200,
+    "bytes": 6498,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "N15",
+    "url": "https://www.archives.gov/developer/national-archives-catalog-dataset",
+    "utc": "2026-12-27T01:40:50+00:00",
+    "sha256": "1abeba716f4754e15993ad18510a3e82d28e6ca8b4cd912f51220968e3d8419b",
+    "http": 200,
+    "bytes": 1569552,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "N16",
+    "url": "https://nara-national-archives-catalog.s3.us-east-2.amazonaws.com/?list-type=2&delimiter=%2F&max-keys=30",
+    "utc": "2026-12-27T01:40:50+00:00",
+    "sha256": "cdf25ee30d4d6dd23801aace9a6e6311e43d8126977319ae64c902c77873d54d",
+    "http": 200,
+    "bytes": 526,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "N17",
+    "url": "https://www.archives.gov/research/environment/documerica-geographic",
+    "utc": "2026-12-27T01:40:51+00:00",
+    "sha256": "20aa150abb56beda542b4eaa6727f971ab8f0be9ef991558a862871c65a8bdcb",
+    "http": 200,
+    "bytes": 48930,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "N18",
+    "url": "https://nara-national-archives-catalog.s3.us-east-2.amazonaws.com/?list-type=2&prefix=descriptions%2Frecord-groups%2Frg_412%2F&max-keys=30",
+    "utc": "2026-12-27T01:41:29+00:00",
+    "sha256": "50614ba3d7b893b78ea42cca4489566f05e322c688d47b6ea419f98638510721",
+    "http": 200,
+    "bytes": 10906,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "N19",
+    "url": "https://nara-national-archives-catalog.s3.us-east-2.amazonaws.com/?list-type=2&prefix=descriptions%2Frecord-groups%2Frg_412%2F&max-keys=1000",
+    "utc": "2026-12-27T01:42:12+00:00",
+    "sha256": "151c268fe6576e841cfbd1a8293d4975107583e66e22c3df0d63d2a50ef00cec",
+    "http": 200,
+    "bytes": 139393,
+    "note": "Official RG 412 manifest, 400 JSONL shards.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "N2",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=%22Boston+Road%22+Bronx+trolley&srnamespace=6&srlimit=20&format=json",
+    "utc": "2026-12-27T01:38:21+00:00",
+    "sha256": null,
+    "http": 403,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "N3",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=%22Charlotte+Gardens%22+Bronx&srnamespace=6&srlimit=20&format=json",
+    "utc": "2026-12-27T01:38:21+00:00",
+    "sha256": null,
+    "http": 403,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "N4",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=%22Charlotte+Street%22+Bronx&srnamespace=6&srlimit=20&format=json",
+    "utc": "2026-12-27T01:38:21+00:00",
+    "sha256": null,
+    "http": 403,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "N5",
+    "url": "https://catalog.archives.gov/proxy/records/548330",
+    "utc": "2026-12-27T01:38:23+00:00",
+    "sha256": "0a95631a348545b4117f681ceb0958d41eb379db4d74ce0760803d8497f19015",
+    "http": 200,
+    "bytes": 5454,
+    "note": "Identical catalog shell to prior run. No item content.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "N6",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=%22548330%22&srnamespace=6&srlimit=10&srprop=size&format=json",
+    "utc": "2026-12-27T01:39:18+00:00",
+    "sha256": null,
+    "http": 403,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "N7",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=%22Boston+Road%22+%22Bronx%22&srnamespace=6&srlimit=10&srprop=size&format=json",
+    "utc": "2026-12-27T01:39:18+00:00",
+    "sha256": null,
+    "http": 403,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "N8",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=%22Charlotte+Street%22+%22Bronx%22&srnamespace=6&srlimit=10&srprop=size&format=json",
+    "utc": "2026-12-27T01:39:18+00:00",
+    "sha256": null,
+    "http": 403,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "N9",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=%22Public+School%22+%22Crotona%22&srnamespace=6&srlimit=10&srprop=size&format=json",
+    "utc": "2026-12-27T01:39:18+00:00",
+    "sha256": null,
+    "http": 403,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "NOW",
+    "url": "https://data.cityofnewyork.us/resource/w9ak-ipjd.json?%24select=bin%2Cjob_filing_number%2Cjob_type%2Cfiling_status%2Cfiling_date%2Capproved_date%2Cfirst_permit_date%2Csignoff_date%2Cjob_description&%24where=bin+in+%28%272010278%27%2C%272009865%27%29&%24limit=1000",
+    "utc": "2026-12-27T01:39:16+00:00",
+    "sha256": "944cc15a6309bea20f48eb62d5e3abd354d7a805e3114ffdcaaed89aa7da110d",
+    "http": 200,
+    "bytes": 6079,
+    "note": "Public filing scope, issuance and approval dates. No applicant details selected.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OS",
+    "url": "https://data.cityofnewyork.us/resource/y6ja-fw4f.json?%24select=the_geom&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.895+40.8335%2C-73.895+40.838%2C-73.891+40.838%2C-73.891+40.8335%2C-73.895+40.8335%29%29%27%29&%24limit=1000",
+    "utc": "2026-12-27T01:40:03+00:00",
+    "sha256": "f838b2ca6dc02f6f2723e4a084c8758de33326b2567c8ea4731951eb1b7c4095",
+    "http": 200,
+    "bytes": 29003,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "P1",
+    "url": "https://www.ny.gov/new-york-state-library",
+    "utc": "2026-12-27T01:39:17+00:00",
+    "sha256": null,
+    "http": 404,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "P10",
+    "url": "https://bronxhistoricalsociety.org/researchprojects",
+    "utc": "2026-12-27T01:40:51+00:00",
+    "sha256": "988ac64ce4004aa91ac39e5d2473bf6cbb71dd1ee9bcbcca2119c65c41c050cf",
+    "http": 200,
+    "bytes": 310363,
+    "note": "Bronx historical society project guide only. No verified issue or subdivision accession.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "P2",
+    "url": "https://www.nysl.nysed.gov/nysnp/bronx.htm",
+    "utc": "2026-12-27T01:39:17+00:00",
+    "sha256": null,
+    "http": 503,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "P3",
+    "url": "https://www.nysl.nysed.gov/nysnp/210-title.htm",
+    "utc": "2026-12-27T01:39:17+00:00",
+    "sha256": null,
+    "http": 503,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "P4",
+    "url": "https://nyshistoricnewspapers.org/",
+    "utc": "2026-12-27T01:40:08+00:00",
+    "sha256": null,
+    "http": 403,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "P5",
+    "url": "https://www.nysed.gov/archives-library/library",
+    "utc": "2026-12-27T01:40:08+00:00",
+    "sha256": null,
+    "http": 503,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "P6",
+    "url": "https://www.nysed.gov/new-york-state-library",
+    "utc": "2026-12-27T01:40:08+00:00",
+    "sha256": null,
+    "http": 503,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "P7",
+    "url": "https://www.loc.gov/collections/chronicling-america/directory/?q=Bronx+Press+Review&fo=json",
+    "utc": "2026-12-27T01:40:08+00:00",
+    "sha256": null,
+    "http": 403,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "P8",
+    "url": "https://www.nysl.nysed.gov/",
+    "utc": "2026-12-27T01:40:08+00:00",
+    "sha256": null,
+    "http": 503,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "P9",
+    "url": "https://www.loc.gov/item/sn84031428/?fo=json",
+    "utc": "2026-12-27T01:40:08+00:00",
+    "sha256": null,
+    "http": 403,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "PARKX",
+    "url": "https://www.nycgovparks.org/parks/crotona-park",
+    "utc": "2026-12-27T01:39:17+00:00",
+    "sha256": null,
+    "http": 403,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "PHOTO14879899",
+    "url": "https://s3.amazonaws.com/NARAprodstorage/opastorage/live/30/5483/548330/content/arcmedia/media/images/9/6/09-0523a.gif",
+    "utc": "2026-12-27T01:43:59+00:00",
+    "sha256": null,
+    "http": 403,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "R1",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28union+railway+bronx%29&fl%5B%5D=identifier%2Ctitle%2Cdate%2Ccollection&rows=120&output=json",
+    "utc": "2026-12-27T01:38:19+00:00",
+    "sha256": "58593004445d5b56f608c75e8b190e21a8a1847e1893e29bebf2bb881c74ff0b",
+    "http": 200,
+    "bytes": 250,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "R2",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28third+avenue+railway%29&fl%5B%5D=identifier%2Ctitle%2Cdate%2Ccollection&rows=120&output=json",
+    "utc": "2026-12-27T01:38:20+00:00",
+    "sha256": "b7a39ce58696ed94bd69a8941fd78b0d86cd073003b99049b0babe66d4e2978a",
+    "http": 200,
+    "bytes": 1590,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "R3",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28surface+transportation+bronx%29&fl%5B%5D=identifier%2Ctitle%2Cdate%2Ccollection&rows=120&output=json",
+    "utc": "2026-12-27T01:38:20+00:00",
+    "sha256": "3c274580f4ccff3f2c0025bf3aa899267f8d5641e8fb98815121425cf1bae1cf",
+    "http": 200,
+    "bytes": 268,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "R4",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22third+avenue%22%29+AND+subject%3A%28transportation+OR+railway%29&fl%5B%5D=identifier%2Ctitle%2Cdate%2Ccollection&rows=120&output=json",
+    "utc": "2026-12-27T01:39:19+00:00",
+    "sha256": "7dc0aae45d677b654e624caa841b0a8f06f7cb0a076b2d6ea526b25a574c1918",
+    "http": 200,
+    "bytes": 339,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "R5",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28bronx+trolley%29&fl%5B%5D=identifier%2Ctitle%2Cdate%2Ccollection&rows=120&output=json",
+    "utc": "2026-12-27T01:39:19+00:00",
+    "sha256": "090350c52de6a0c8d22323b436b5a1546d3ae969525d4059cf2a921f2e51bcdd",
+    "http": 200,
+    "bytes": 1153,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "R6",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28street+railways+new+york%29&fl%5B%5D=identifier%2Ctitle%2Cdate%2Ccollection&rows=120&output=json",
+    "utc": "2026-12-27T01:39:19+00:00",
+    "sha256": "196d095523c6f0f15cf3985f1ae60d7c3aeac6515d9d85241a5f3a85a483d2cb",
+    "http": 200,
+    "bytes": 2293,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "RA",
+    "url": "https://erausa.org/publications/the-bulletin/",
+    "utc": "2026-12-27T01:40:50+00:00",
+    "sha256": null,
+    "http": 404,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "RB",
+    "url": "https://www.nycsubway.org/wiki/The_Bronx_and_Westchester",
+    "utc": "2026-12-27T01:40:50+00:00",
+    "sha256": null,
+    "http": 404,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "RC",
+    "url": "https://www.nycsubway.org/wiki/Streetcar_Lines_in_the_Bronx",
+    "utc": "2026-12-27T01:40:50+00:00",
+    "sha256": null,
+    "http": 404,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "RD",
+    "url": "https://data.cityofnewyork.us/resource/i36f-5ih7.json?%24select=the_geom&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.895+40.8335%2C-73.895+40.838%2C-73.891+40.838%2C-73.891+40.8335%2C-73.895+40.8335%29%29%27%29&%24limit=1000",
+    "utc": "2026-12-27T01:40:03+00:00",
+    "sha256": "e46f741eeb63398e819f971454a04fea81e6d6e25f3cfd5299a15b239e607b4f",
+    "http": 200,
+    "bytes": 129449,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "RD1",
+    "url": "https://www.nycsubway.org/wiki/New_York_City_Transit_History",
+    "utc": "2026-12-27T01:40:50+00:00",
+    "sha256": null,
+    "http": 404,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "RE",
+    "url": "https://www.nycsubway.org/wiki/Streetcar_and_Interurban_Lines",
+    "utc": "2026-12-27T01:40:51+00:00",
+    "sha256": null,
+    "http": 404,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "RENEW",
+    "url": "https://data.cityofnewyork.us/resource/i38t-6if2.json?%24select=bbl%2Cblock%2Clot%2Cthe_geom&%24where=boro%3D%272%27+and+block+in+%28%272966%27%2C%272977%27%2C%272978%27%2C%272979%27%2C%272965%27%2C%272976%27%2C%272964%27%2C%272963%27%2C%272975%27%29&%24limit=1000",
+    "utc": "2026-12-27T01:40:04+00:00",
+    "sha256": "4f3e3387dc95d7c055307cf1375434e75f641580f97eb9492ac631e5afd2c252",
+    "http": 200,
+    "bytes": 116241,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "RF",
+    "url": "https://www.nycsubway.org/wiki/New_York_City_Streetcars",
+    "utc": "2026-12-27T01:40:51+00:00",
+    "sha256": null,
+    "http": 404,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "RG",
+    "url": "https://www.nycsubway.org/wiki/Third_Avenue_Railway",
+    "utc": "2026-12-27T01:40:51+00:00",
+    "sha256": null,
+    "http": 404,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "RG1",
+    "url": "https://nara-national-archives-catalog.s3.us-east-2.amazonaws.com/descriptions/record-groups/rg_412/rg_412-1.jsonl",
+    "utc": "2026-12-27T01:41:48+00:00",
+    "sha256": "570cdb57f0278a1d24a7bdced35fe62ef45646c3a688b3e4585981bd92c52a9b",
+    "http": 200,
+    "bytes": 1780291,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "RG10",
+    "url": "https://nara-national-archives-catalog.s3.us-east-2.amazonaws.com/descriptions/record-groups/rg_412/rg_412-10.jsonl",
+    "utc": "2026-12-27T01:41:48+00:00",
+    "sha256": "f67925953aa3dc538058c515997172aa90e9b9b8b190fd71323b6d15c208fb1d",
+    "http": 200,
+    "bytes": 1476571,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "RG2",
+    "url": "https://nara-national-archives-catalog.s3.us-east-2.amazonaws.com/descriptions/record-groups/rg_412/rg_412-2.jsonl",
+    "utc": "2026-12-27T01:41:48+00:00",
+    "sha256": "8c92e2909207546254e7c7b44b0b68bf04356391e631e26793dacad880c4ffa7",
+    "http": 200,
+    "bytes": 1348645,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "RG20",
+    "url": "https://nara-national-archives-catalog.s3.us-east-2.amazonaws.com/descriptions/record-groups/rg_412/rg_412-20.jsonl",
+    "utc": "2026-12-27T01:41:48+00:00",
+    "sha256": "2e6613823696ca864cb14b4f101e02c83bc08319492d508d88bec21dcd9d3dbd",
+    "http": 200,
+    "bytes": 1869743,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "RG30",
+    "url": "https://nara-national-archives-catalog.s3.us-east-2.amazonaws.com/descriptions/record-groups/rg_412/rg_412-30.jsonl",
+    "utc": "2026-12-27T01:41:48+00:00",
+    "sha256": "18dfbbe53a15f65aa57f3491a49b887b36bc77b9922477fe61402f0eb31933f3",
+    "http": 200,
+    "bytes": 4569774,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "RG335",
+    "url": "https://nara-national-archives-catalog.s3.us-east-2.amazonaws.com/descriptions/record-groups/rg_412/rg_412-335.jsonl",
+    "utc": "2026-12-27T01:43:26+00:00",
+    "sha256": "c20afaeaf9b90724871ba6cf4788e859ecb5dbe1a4fff48a593eb11636b690d6",
+    "http": 200,
+    "bytes": 1507845,
+    "note": "NARA unrestricted item metadata on JSONL line 22. Match by record.naId 548330.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "RG5",
+    "url": "https://nara-national-archives-catalog.s3.us-east-2.amazonaws.com/descriptions/record-groups/rg_412/rg_412-5.jsonl",
+    "utc": "2026-12-27T01:41:48+00:00",
+    "sha256": "7f0e760651d0711b204571c66a5628fa11c7df02fe5637b2a112a7c6a8eb9062",
+    "http": 200,
+    "bytes": 1557309,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "RH",
+    "url": "https://transitmap.net/tag/bronx/",
+    "utc": "2026-12-27T01:40:51+00:00",
+    "sha256": null,
+    "http": 406,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "RI",
+    "url": "https://www.nytransitmuseum.org/collections/",
+    "utc": "2026-12-27T01:40:51+00:00",
+    "sha256": null,
+    "http": 403,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "RJ",
+    "url": "https://en.wikipedia.org/wiki/List_of_streetcar_lines_in_the_Bronx",
+    "utc": "2026-12-27T01:40:51+00:00",
+    "sha256": null,
+    "http": 403,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "RK",
+    "url": "https://en.wikipedia.org/wiki/Third_Avenue_Railway",
+    "utc": "2026-12-27T01:40:51+00:00",
+    "sha256": null,
+    "http": 403,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "SCA",
+    "url": "https://data.cityofnewyork.us/resource/8586-3zfm.json?%24select=name%2Cbuildingid%2Cprojdesc%2Caward%2Cbuilding_address&%24where=buildingid%3D%27X061%27&%24limit=1000",
+    "utc": "2026-12-27T01:40:03+00:00",
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "http": 200,
+    "bytes": 3,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "SW",
+    "url": "https://data.cityofnewyork.us/resource/52n9-sdep.json?%24select=the_geom&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.895+40.8335%2C-73.895+40.838%2C-73.891+40.838%2C-73.891+40.8335%2C-73.895+40.8335%29%29%27%29&%24limit=1000",
+    "utc": "2026-12-27T01:40:03+00:00",
+    "sha256": "2c0fd30da34a2a099cb530020df4bfa092b5f57dd5dda44b67e5da1e8a9ecd14",
+    "http": 200,
+    "bytes": 366483,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "T105",
+    "url": "https://archive.org/download/realestaterecord105newy/realestaterecord105newy_djvu.txt",
+    "utc": "2026-12-27T01:44:20+00:00",
+    "sha256": "872afa1ed68755bfad5349a8449bb2a367458afbe157eb71af1eb3152117483a",
+    "http": 200,
+    "bytes": 18829080,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "T106",
+    "url": "https://archive.org/download/realestaterecord106newy/realestaterecord106newy_djvu.txt",
+    "utc": "2026-12-27T01:44:20+00:00",
+    "sha256": "639349ebef7f3872816a24e84ffa70f5bd972ace57206d26456c620e5661b464",
+    "http": 200,
+    "bytes": 15822865,
+    "note": "Record and Guide OCR lines 462389–94, 471064–69 discuss PS 61 bids. Avoid matching 447766 (Manhattan).",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "T108",
+    "url": "https://archive.org/download/realestaterecord108newy/realestaterecord108newy_djvu.txt",
+    "utc": "2026-12-27T01:44:20+00:00",
+    "sha256": "4baa676917aaf231ee2495d50edf63bf2246e2365aca7977688597d21b97457b",
+    "http": 200,
+    "bytes": 16717745,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "TAX",
+    "url": "https://data.cityofnewyork.us/resource/i38t-6if2.json?%24select=bbl%2Cblock%2Clot%2Cthe_geom&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.895+40.8335%2C-73.895+40.838%2C-73.891+40.838%2C-73.891+40.8335%2C-73.895+40.8335%29%29%27%29&%24limit=1000",
+    "utc": "2026-12-27T01:39:16+00:00",
+    "sha256": "70d87d780a8cdfc10b3b62a8e1c74f048c58e277c455a3b772ddaf4dd4b29bf1",
+    "http": 200,
+    "bytes": 46020,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "TIF209227188",
+    "url": "https://s3.us-east-1.amazonaws.com/NARAprodstorage/lz/stillpix/412-da/412-DA-05843_09-0523M.TIF",
+    "utc": "2026-12-27T01:44:20+00:00",
+    "sha256": null,
+    "http": 403,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "TRA",
+    "url": "https://archive.org/download/yourstreetcarser00newy/yourstreetcarser00newy_djvu.txt",
+    "utc": "2026-12-27T01:40:05+00:00",
+    "sha256": "c796a96e717d02a8b9ee67070e1bc33d55088fe7b22c742fa48c54d8cab1c78f",
+    "http": 200,
+    "bytes": 56967,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "TRAM",
+    "url": "https://archive.org/metadata/yourstreetcarser00newy",
+    "utc": "2026-12-27T01:40:05+00:00",
+    "sha256": "2ebf6e1dd94f0853d963c2b3f560328f54a93b1a0d114840f6ea2293fae13bcb",
+    "http": 200,
+    "bytes": 17079,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "TRB",
+    "url": "https://archive.org/download/memorandumwithre00whit/memorandumwithre00whit_djvu.txt",
+    "utc": "2026-12-27T01:40:05+00:00",
+    "sha256": "f8c391913b5c5e98c0ae073e2f9e20ad4425071d79be434a2e790cfd952d0d25",
+    "http": 200,
+    "bytes": 33101,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "TRBM",
+    "url": "https://archive.org/metadata/memorandumwithre00whit",
+    "utc": "2026-12-27T01:40:06+00:00",
+    "sha256": "7944f7f1d829712341f82e58dfbf1cf0bbac78e119e6f47e63c6737ae1ba591f",
+    "http": 200,
+    "bytes": 11463,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "V105",
+    "url": "https://archive.org/download/realestaterecord105newy/realestaterecord105newy_djvu.txt",
+    "utc": "2026-12-27T01:40:52+00:00",
+    "sha256": null,
+    "http": 200,
+    "failure": "ValueError",
+    "note": "Initial size ceiling reached. No retained body in this attempt.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "V106",
+    "url": "https://archive.org/download/realestaterecord106newy/realestaterecord106newy_djvu.txt",
+    "utc": "2026-12-27T01:40:52+00:00",
+    "sha256": null,
+    "http": 200,
+    "failure": "ValueError",
+    "note": "Initial size ceiling reached. No retained body in this attempt.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "V107",
+    "url": "https://archive.org/download/realestaterecord107newy/realestaterecord107newy_djvu.txt",
+    "utc": "2026-12-27T01:40:52+00:00",
+    "sha256": null,
+    "http": 503,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "V108",
+    "url": "https://archive.org/download/realestaterecord108newy/realestaterecord108newy_djvu.txt",
+    "utc": "2026-12-27T01:40:52+00:00",
+    "sha256": null,
+    "http": 200,
+    "failure": "ValueError",
+    "note": "Initial size ceiling reached. No retained body in this attempt.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "V109",
+    "url": "https://archive.org/download/realestaterecord109newy/realestaterecord109newy_djvu.txt",
+    "utc": "2026-12-27T01:40:52+00:00",
+    "sha256": "139d190df3d3fa5627aeae6cddc94ce489fd96f038ff1e9a8039822625ab5fc4",
+    "http": 200,
+    "bytes": 7167437,
+    "note": "Public discovery lead or comparison record. No independent claim of location, completion or reuse rights.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "V110",
+    "url": "https://archive.org/download/realestaterecord110newy/realestaterecord110newy_djvu.txt",
+    "utc": "2026-12-27T01:40:54+00:00",
+    "sha256": null,
+    "http": 200,
+    "failure": "ValueError",
+    "note": "Initial size ceiling reached. No retained body in this attempt.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "V111",
+    "url": "https://archive.org/download/realestaterecord111newy/realestaterecord111newy_djvu.txt",
+    "utc": "2026-12-27T01:40:54+00:00",
+    "sha256": null,
+    "http": 503,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "V112",
+    "url": "https://archive.org/download/realestaterecord112newy/realestaterecord112newy_djvu.txt",
+    "utc": "2026-12-27T01:40:55+00:00",
+    "sha256": null,
+    "http": 503,
+    "failure": "HTTPError",
+    "note": "Unavailable response. No evidence of absence.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "prior-VOL104",
+    "url": "https://archive.org/download/realestaterecord104newy/realestaterecord104newy_djvu.txt",
+    "sha256": "bdf92b2484557519382af226ec320f9ee49ba79e150a9ed72a0f84588bb827ac",
+    "utc": "2026-12-27T00:28:35+00:00",
+    "note": "Existing R1 cache verified locally. Earlier rights restrictions retained.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "prior-XT95",
+    "url": "https://data.cityofnewyork.us/resource/kyad-zm4j.json?%24select=recordid%2Ccondition%2Cspc_common%2Clatitude%2Clongitude&%24limit=1000&%24where=longitude+between+-73.895+and+-73.891+and+latitude+between+40.8335+and+40.838&%24order=recordid",
+    "sha256": "ee33498eac60c11f567a02f614cef60d96daccd91c95963632c22779e08d5b43",
+    "utc": "2026-12-27T00:37:54+00:00",
+    "note": "Existing R1 cache verified locally. Earlier rights restrictions retained.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "prior-XT05",
+    "url": "https://data.cityofnewyork.us/resource/29bw-z7pj.json?%24select=objectid%2Cstatus%2Cspc_common%2Clatitude%2Clongitude&%24limit=1000&%24where=longitude+between+-73.895+and+-73.891+and+latitude+between+40.8335+and+40.838&%24order=objectid",
+    "sha256": "a4786b3573b9bb4f9db9d9d4bb03c50c3da5c17640b4f2c1bfb441fc94698613",
+    "utc": "2026-12-27T00:37:54+00:00",
+    "note": "Existing R1 cache verified locally. Earlier rights restrictions retained.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "prior-XTREE",
+    "url": "https://data.cityofnewyork.us/resource/uvpi-gqnh.json?%24select=tree_id%2Cstatus%2Cspc_latin%2Cspc_common%2Clongitude%2Clatitude%2Ccreated_at&%24limit=1000&%24where=longitude+between+-73.895+and+-73.891+and+latitude+between+40.8335+and+40.838&%24order=tree_id",
+    "sha256": "acd60c52c8f0152d60b82703d2747d588064bb0aed07262c34cc6964cb395f90",
+    "utc": "2026-12-27T00:29:58+00:00",
+    "note": "Existing R1 cache verified locally. Earlier rights restrictions retained.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "prior-DEEDMASTER",
+    "url": "https://data.cityofnewyork.us/resource/bnx9-e6tj.json?%24select=document_id%2Cdoc_type%2Cdocument_date%2Crecorded_datetime%2Creel_yr%2Creel_nbr%2Creel_pg&%24limit=1000&%24where=document_id%3D%27FT_2590000626359%27",
+    "sha256": "935697e0118a356b1b9cf7ceb5371e93bcba2abc4a7ce66537d13d2f8d5a65cc",
+    "utc": "2026-12-27T00:29:57+00:00",
+    "note": "Existing R1 cache verified locally. Earlier rights restrictions retained.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "prior-CARTER",
+    "url": "https://docsteach.org/document/hud-patricia-harris-jimmy-carter-and-mayor-beame-south-bronx/",
+    "sha256": "544aa805c8ba7aa0e0503797139ee66e369ed6738cf21a5e3801dc22c7c639b1",
+    "utc": "2026-12-27T00:28:35+00:00",
+    "note": "Existing R1 cache verified locally. Earlier rights restrictions retained.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "prior-P4",
+    "url": "https://archive.org/download/proceedingspubl01distgoog/proceedingspubl01distgoog_djvu.txt",
+    "sha256": "4a1c773c5fdbb9444880fdfda1b267ec869eca4d85b35c7459042c5a41896c56",
+    "utc": "2026-12-27T00:45:59+00:00",
+    "note": "Existing R1 cache verified locally. Earlier rights restrictions retained.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "prior-P5",
+    "url": "https://archive.org/download/reportsdecision01distgoog/reportsdecision01distgoog_djvu.txt",
+    "sha256": "d3c9c08ffeb903864c91c96d749072e3f3d71a2a011f7cf8fd1a26dd89740a43",
+    "utc": "2026-12-27T00:45:53+00:00",
+    "note": "Existing R1 cache verified locally. Earlier rights restrictions retained.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "prior-T2",
+    "url": "https://archive.org/download/compilationofleg00unio/compilationofleg00unio_djvu.txt",
+    "sha256": "21ba2babd7b874570d325f45a7c13fe031cc76fffed859b7a518117d272f55f6",
+    "utc": "2026-12-27T00:45:38+00:00",
+    "note": "Existing R1 cache verified locally. Earlier rights restrictions retained.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "prior-BKAP",
+    "url": "https://data.cityofnewyork.us/resource/uf93-f8nk.json?%24select=bin%2Caddresspointid%2Chouse_number%2Cstreet_name%2Cpost_type%2Caddress_status%2Cthe_geom&%24limit=1000&%24where=bin+in+%283259310%2C3029352%2C3395389%2C3029628%2C3029351%2C3029629%2C3029665%2C2009865%2C2010278%29&%24order=bin%2Caddresspointid",
+    "sha256": "4bc5e09342f5fde0e28b0d36b736cc2cc962044764163b87d06b14c24cf2ce04",
+    "utc": "2026-12-27T00:37:54+00:00",
+    "note": "Existing R1 cache verified locally. Earlier rights restrictions retained.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-1924-77264-98441",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98441/77264",
+    "sha256": "187c45116f1b47972556af0b872602fa2ddf5297f2d122144ee34694102f3bcf",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-1924-77265-98441",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98441/77265",
+    "sha256": "51046648f18d3fbaad767b5e166ce6142d8bd976d0286dd2d476c8d9704aeeb0",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-1924-77264-98442",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98442/77264",
+    "sha256": "70d527276e5ab346096a308f42d86841bae66a4cf37569eb26ad40283b15f980",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-1924-77265-98442",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98442/77265",
+    "sha256": "91197aaf808a75af3fd37b4cec2a688019dad72a43e87c0c36699fa3b509d3bd",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-1924-77264-98443",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98443/77264",
+    "sha256": "a851e61f3f917f99fff065d52b56ca8456ea020be92a4e0a10d0a224b523c0d8",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-1924-77265-98443",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98443/77265",
+    "sha256": "bb5ff486aa11d25435e1f2a2070f3fc0907cbb5d4544d7b5456a7a25f9884a4a",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-1951-77264-98441",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98441/77264",
+    "sha256": "4d81e2f37bc99a4cef6c497a13ce42cd65b846caf6430dd80607fdc8cc79230e",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-1951-77265-98441",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98441/77265",
+    "sha256": "a572adc5527a1bf1ca5d73a0c6811e0c9cbdc1a1f0eab50b2b3ca774e8d67d09",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-1951-77264-98442",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98442/77264",
+    "sha256": "37ba6667d35a0c7529700241074452be0a480498739f0df0f51341b54a285f32",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-1951-77265-98442",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98442/77265",
+    "sha256": "bc1b12c53b4e82b58e2f55a41e288a0275276bb5172f73f5850c50d7c74566fd",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-1951-77264-98443",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98443/77264",
+    "sha256": "ebdd6912ddb33096ff9c646f2a727f13cba1af8bc82b9237a15510e72caa54df",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-1951-77265-98443",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98443/77265",
+    "sha256": "98983874fd0513169db6e6c9863466eec3cb760985b86eae5dfd9d90c8b92efa",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-1996-77264-98441",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98441/77264",
+    "sha256": "5572a778d42736065c97511c36a0ea95ffa2892e0a7b6b7afd0b8fe4b39d7c21",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-1996-77265-98441",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98441/77265",
+    "sha256": "dd3e55c2d93fa2674d8b01662de655124e5cb0440cfd4f44a5685016afbe0047",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-1996-77264-98442",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98442/77264",
+    "sha256": "55c445437399a60160d8d6108e6f5256e3201766fd2aed7518fc19ef49979b56",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-1996-77265-98442",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98442/77265",
+    "sha256": "53062cc4234f94022d0f242b2ba69e268e7471cab55263ba56d8e1c218d06e1d",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-1996-77264-98443",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98443/77264",
+    "sha256": "3b8617283e9f7903dc6f8831b348e4818b682383f0f3ca1e69f6bb51e219dec7",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-1996-77265-98443",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98443/77265",
+    "sha256": "1c50ce2ca99a30a1e9217512c5fdd58e9d2e6927d7edd84eac1959ee4435faaf",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-2024-77264-98441",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/18/98441/77264",
+    "sha256": "d9e238f4882491bb0c647c4a5ea153df4d298f44b3d3abd78031b173ca2cffd0",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-2024-77265-98441",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/18/98441/77265",
+    "sha256": "b5db5cea0aa67f3877bbecbdd0acd39c719977733c977329f65594b5ccc433f7",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-2024-77264-98442",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/18/98442/77264",
+    "sha256": "371ee2bb083f4337bb1b3920ff86784b1a697978a76cf60333aa8c81e723498f",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-2024-77265-98442",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/18/98442/77265",
+    "sha256": "1c3116ed981c10dfbb9c24a151545a0ea1c5a02fa51e108b308bd41edb3ecf8f",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-2024-77264-98443",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/18/98443/77264",
+    "sha256": "6d802d3e2e5512b787f112c3eadbb0f1cb338a58917f959f15d69eae125b92b8",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-2024-77265-98443",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/18/98443/77265",
+    "sha256": "c53af35fc883d6b2aff35a9c791ff2ffd25eb76e4d7890f3a3c3984e084b7a42",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-1924-77263-98442",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98442/77263",
+    "sha256": "1d595caf4a95298e9687b10ff9a26bcd861ee0f5f3cce5d7685f270f7344e541",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-1924-77263-98443",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98443/77263",
+    "sha256": "1dda80cdb68ea6b570e7560709c86df933cc31adf029999d1c8f08f99b103c6a",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-1924-77263-98444",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98444/77263",
+    "sha256": "d32338ba0d10c7172d3653448deb95da717c1e933fb2c65f780584cab2dba3bf",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-1924-77264-98444",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98444/77264",
+    "sha256": "b455031a5b3814cb7a6dd5e0c1d9272fd947ec0d51407cb011fd68993f38e45c",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-1924-77265-98444",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98444/77265",
+    "sha256": "a1484b5f1c792ba92d85af932c5f72b57ea7725da3f91c16ef07bc196db0f1fc",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-1951-77263-98442",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98442/77263",
+    "sha256": "7f232f1eabd0c56098ac33748da0b26b721885f9877cc3dd3feef3f8d61de03b",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-1951-77263-98443",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98443/77263",
+    "sha256": "3c4ebf842802be46735efbf4a0221f5872b9157a6bc98684a8ad4ddb67048b44",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-1951-77263-98444",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98444/77263",
+    "sha256": "a9f256b10afcd0801795b31abcfa037b2b1aecf8823e0aa4be1e160190818a05",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-1951-77264-98444",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98444/77264",
+    "sha256": "4926447a1786434f538806372e86c8cfbdd4b699b785aaa3fe069661dbe0dd97",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-1951-77265-98444",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98444/77265",
+    "sha256": "eec19e3ec182b246caa82fbf3a700ad9084386e21d3c7946805b427db0eb712b",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-1996-77263-98442",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98442/77263",
+    "sha256": "e000be25dee8b9d1aaa62fb1f33bbad7d6012a545854800cdb6cf508ed1bff71",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-1996-77263-98443",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98443/77263",
+    "sha256": "7a902d45934fa238160208a9e6aa841e9ec61f891ee1c1e46c4d6057d05c3be8",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-1996-77263-98444",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98444/77263",
+    "sha256": "2aea26981803cdd3a33e343d524d00e467028530cff6d6d9cc0958667173d8c0",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-1996-77264-98444",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98444/77264",
+    "sha256": "2fa687f32cf3586ccf1e27eec30b71c529208197c9240267b01f71750ea755a6",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-1996-77265-98444",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98444/77265",
+    "sha256": "e4187dc172a712ee427f8dceef19ba3d63b213de914100e97bbd933b83086412",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-2024-77263-98442",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/18/98442/77263",
+    "sha256": "159e16ba786e20c27c0949c2f355be5495c27db069cbf425998db0207effc3ef",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-2024-77263-98443",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/18/98443/77263",
+    "sha256": "2da85a7dee64d9f909517a773b88b5ed807f9ca26b3ec7c661edd3a8c6af3e4d",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-2024-77263-98444",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/18/98444/77263",
+    "sha256": "f4676402afc83157819016b0cae3e5ebf64c6632290a98c82b1926a138d20adc",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-2024-77264-98444",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/18/98444/77264",
+    "sha256": "3478bc98c4ce3c790537c7caac351909cdda44c7b3d6847c0048581eaec54ed0",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  },
+  {
+    "id": "OTI-2024-77265-98444",
+    "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/18/98444/77265",
+    "sha256": "cf3c250d4e2da0662edc014ed8211a65f250b5101f1d1f6bd8f597a83105ffe8",
+    "note": "NYC Office of Technology and Innovation. CC BY 4.0. Existing R1B z18 tile digest checked. Used in private crops and diagnostic overlay only.",
+    "export_allowed_public_tiles": false
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "phase": "R1I",
+  "base": "fa10d5e",
+  "public": false,
+  "accepted": false,
+  "design": "Sealed before downloading or reading any new returns. Source horizontal EPSG 6347 and vertical EPSG 5703 in metres. Transform through longitude and latitude to each scene CRS, then via extent and box. Keep all records provisional. No horizontal registration or calibration from test errors.",
+  "areas": {
+    "charlotte_st": {"bin":"2009865","window":[593302,4521146,593395,4521217],"flat_reference":26.31},
+    "eastern_pkwy": {"bin":"3029665","window":[587147,4502791,587282,4502956],"flat_reference":29.30}
+  },
+  "selection": "Only nodes intersecting the two fixed windows, NAVD88 elevation -3 to 120 m. Roof sample uses non-withheld class 1 first returns. Ground reference is median non-withheld class 2 in the first 6 m outside model footprint, separately for each survey. Ground slope and uncertain absolute datum remain limitations.",
+  "train": "Layer 9306 NYC Topobathy 2017 only. Develop simple constant, piecewise planar or stepped hypotheses within the existing footprint. Test candidate for drum vs wings. Freeze all geometry and dimensions with digest before opening holdout.",
+  "holdout": "Layer 4920 Post Sandy 2013-14 only. Independent acquisition. Class 17 overlap excluded. Do not use for design, calibration or repairs. Changes between surveys remain possible. If unavailable state the limitation, no substitution.",
+  "scoring": "Evaluate every sampled point inside the 1.5 m footprint inset, and separately the remaining inner border. Report n, MAE, median absolute error, p90 absolute error and signed mean (model minus sample) in metres. Compare against flat_reference and mapped design. Check spatial variation and sample coverage. Keep baseline when the candidate does not improve interior MAE and p90. No pass of historical status, walls, chronology, rights or other release gates."
+}

@@ -1,0 +1,455 @@
+{
+  "design": "64ed471e357f37683038ccdf28f7dc8901e11bf8fd1e7a34a2ba04558e508429",
+  "scene": "023f32154577624e40954d51e8458c3dc6a9ec6d061e51de895a3481c62e76a8",
+  "frames": {
+    "areas/astoria_33_31-1924-1924.jpg": "7f257f004accf76f235dcf8953172554935d4297ed7379287677a0e4ca23a6ba",
+    "areas/astoria_33_31-1924-2026.jpg": "98ebc1d4b6d4ab5367d01936fe3909a2ecd463e69757c94ac2f62b53d37382df",
+    "areas/astoria_33_31-1951-2026.jpg": "a1e19863f60fc304be83f7cb124085788f6491496cd5b937ea1b9b611c2d5b64",
+    "areas/astoria_33_31-1996-2026.jpg": "500ed49db2be3011dcb4505855bfd5b1917ab6253a8c72cc9e729a32ba420158",
+    "areas/astoria_33_31-2024-2026.jpg": "31bc5cd53339672115534bef555333d5092799846551f5493dec516c92b6eeea",
+    "routes/astoria_33_31-orbit.jpg": "6ddbd157615fc9f9a55388773cb205182657ec984f37bbcfbdcf5b08f2fcd0f7",
+    "shelf/astoria_33_31-1280-zoom0.jpg": "31ff19a7c383b3f81dcec6cc52f0320d74803b2469c2bd5ad83814c61d070bcb",
+    "shelf/astoria_33_31-1280-zoom2.jpg": "c36410c626ced3614dd1d966927e1185d2fcaf51e7391322670e7f3ee1e01b33"
+  },
+  "sources": {
+    "abbr13": {
+      "url": "https://archive.org/download/trowsbusinessres00unse/page/n13_w470.jpg",
+      "utc": "2026-12-27T18:23:05.793764+00:00",
+      "sha256": "045c7225dd984b3e7f991500c49e7585b08a71c91630c5a1f7fec2d5aa3c105e",
+      "status": 200,
+      "size": 139121
+    },
+    "abbr14": {
+      "url": "https://archive.org/download/trowsbusinessres00unse/page/n14_w470.jpg",
+      "utc": "2026-12-27T18:23:05.795664+00:00",
+      "sha256": "e78e4189d4e42691eb6a4acac1b494189b88baa3f1eb688985e7ab9509d83811",
+      "status": 200,
+      "size": 145570
+    },
+    "abbr15": {
+      "url": "https://archive.org/download/trowsbusinessres00unse/page/n15_w470.jpg",
+      "utc": "2026-12-27T18:23:05.796858+00:00",
+      "sha256": "b4287b4dd733e33889240bd52321c2bde9aac09d63cdcff4f358006f0801e4fc",
+      "status": 200,
+      "size": 65165
+    },
+    "abbr16": {
+      "url": "https://archive.org/download/trowsbusinessres00unse/page/n16_w470.jpg",
+      "utc": "2026-12-27T18:23:07.346005+00:00",
+      "sha256": "e276c88c081716a8e5acfca0d27c42254b73770a1df7da765635a5dfd46d01d1",
+      "status": 200,
+      "size": 133316
+    },
+    "albany0": {
+      "url": "https://digitalcollections.archives.nysed.gov/index.php/Search/objects/search/land+papers",
+      "utc": "2026-12-27T18:19:03.738905+00:00",
+      "sha256": "956f27b25479731725bf0f7a28114afc955b3f50d19dda26b41ada1e9b44b783",
+      "status": 200,
+      "size": 13367
+    },
+    "albany1": {
+      "url": "https://digitalcollections.archives.nysed.gov/index.php/Search/objects/search/Hallett",
+      "utc": "2026-12-27T18:19:03.779299+00:00",
+      "sha256": "7f3091232f748695f976e0a231a8c2145a7ebbf7dd4c1e39a4c32f0d7f3a26f5",
+      "status": 200,
+      "size": 13367
+    },
+    "albany2": {
+      "url": "https://digitalcollections.archives.nysed.gov/index.php/Search/objects/search/Cortelyou",
+      "utc": "2026-12-27T18:19:04.265963+00:00",
+      "sha256": "1bc267aa5f0a5657061a4782bbadff18d053a78b27ea3feb9d17534418bc0d00",
+      "status": 200,
+      "size": 13367
+    },
+    "albany3": {
+      "url": "https://digitalcollections.archives.nysed.gov/index.php/Search/objects/search/Newtown+1712",
+      "utc": "2026-12-27T18:19:04.308276+00:00",
+      "sha256": "5d8d1098dab7db4f98c0d04acbb56dcec4539ffa760d5ac8eafe1e76c83efd92",
+      "status": 200,
+      "size": 13367
+    },
+    "c29": {
+      "url": "https://archive.org/download/trowsbusinessres00unse/page/29_w750.jpg",
+      "utc": "2026-12-27T18:21:17.219534+00:00",
+      "sha256": "f7759aa6d5c740df5b9227b4eecf4cbdfd6f434fa40ed262fa3b22f671aa375a",
+      "status": 200,
+      "size": 331760
+    },
+    "c30": {
+      "url": "https://archive.org/download/trowsbusinessres00unse/page/30_w750.jpg",
+      "utc": "2026-12-27T18:21:17.220127+00:00",
+      "sha256": "286977d0e0787e20ce086867d7ba61d3baa3888e72ea87d6c7a2f88359fe09cb",
+      "status": 200,
+      "size": 398601
+    },
+    "c51": {
+      "url": "https://archive.org/download/trowsbusinessres00unse/page/51_w750.jpg",
+      "utc": "2026-12-27T18:21:17.219826+00:00",
+      "sha256": "23c9587d6a106acd04234642af03a892af603a2f84468bc4808d0a4ec96a35e6",
+      "status": 200,
+      "size": 268997
+    },
+    "c52": {
+      "url": "https://archive.org/download/trowsbusinessres00unse/page/52_w750.jpg",
+      "utc": "2026-12-27T18:21:18.435384+00:00",
+      "sha256": "2ebfb942d3eb781b854531b2f512080876905b6d550c19a8c0f927f540fd4615",
+      "status": 200,
+      "size": 368371
+    },
+    "c54": {
+      "url": "https://archive.org/download/trowsbusinessres00unse/page/54_w750.jpg",
+      "utc": "2026-12-27T18:21:18.620301+00:00",
+      "sha256": "9981f90adcc504a399d0f437366dd99de74b4c59fa453ec0c63781dbc783202c",
+      "status": 200,
+      "size": 279338
+    },
+    "c55": {
+      "url": "https://archive.org/download/trowsbusinessres00unse/page/55_w750.jpg",
+      "utc": "2026-12-27T18:21:19.638475+00:00",
+      "sha256": "f8f5124ecb8ebccab65603870514026a0abc60bc13bcd4c7ea522bc2462e805b",
+      "status": 200,
+      "size": 319143
+    },
+    "d112": {
+      "url": "https://archive.org/download/trowsbusinessres00unse_0/page/112_w750.jpg",
+      "utc": "2026-12-27T18:21:21.149599+00:00",
+      "sha256": "d9b526a9d2a6d6e553293d0036ecda874e5c5b9fb585a7d32080adc59cb223c9",
+      "status": 200,
+      "size": 395777
+    },
+    "d113": {
+      "url": "https://archive.org/download/trowsbusinessres00unse_0/page/113_w750.jpg",
+      "utc": "2026-12-27T18:21:21.486335+00:00",
+      "sha256": "56f4f82ef36f6b2cd18bdd3c89fd3211ce71a0dc765e893873795f9ea64c5b40",
+      "status": 200,
+      "size": 392579
+    },
+    "ia0": {
+      "url": "https://archive.org/advancedsearch.php?q=identifier%3Atrowbusinessdire%2A+AND+date%3A%5B1898+TO+1930%5D&output=json&rows=120&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date",
+      "utc": "2026-12-27T18:18:24.539316+00:00",
+      "sha256": "ddf998de3caf3bfcd32abc02bba84cc3f2bcdc87eef01a6d00d4402eeaa01d30",
+      "status": 200,
+      "size": 1263
+    },
+    "ia1": {
+      "url": "https://archive.org/advancedsearch.php?q=identifier%3Aannualreportofpr%2Aquee%2A+AND+date%3A%5B1898+TO+1930%5D&output=json&rows=120&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date",
+      "utc": "2026-12-27T18:18:24.539976+00:00",
+      "sha256": "f01f974d9fef10d4d56ecad65354ae1d4c080ec27b37173414135d341ed2b2f2",
+      "status": 200,
+      "size": 340
+    },
+    "ia2": {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28directory%29+AND+title%3A%28queens%29+AND+date%3A%5B1880+TO+1930%5D&output=json&rows=120&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date",
+      "utc": "2026-12-27T18:18:24.540507+00:00",
+      "sha256": "5ee23af8e8b3cd00036ea4231711100baa4d339a031e5733129521f1f40f30f3",
+      "status": 200,
+      "size": 4393
+    },
+    "ia3": {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28directory%29+AND+title%3A%28Long+Island+City%29+AND+date%3A%5B1870+TO+1930%5D&output=json&rows=120&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date",
+      "utc": "2026-12-27T18:18:25.054211+00:00",
+      "sha256": "33234b4fa7e3e098e9aa84e5169e7e5c681411011fc8b00eb6daaa7b4665d312",
+      "status": 200,
+      "size": 1297
+    },
+    "ia4": {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28Queens%29+AND+title%3A%28map%29+AND+date%3A%5B1890+TO+1930%5D&output=json&rows=120&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date",
+      "utc": "2026-12-27T18:18:25.096269+00:00",
+      "sha256": "c2af3dcbb3be8fdbfe2157bdedfa013baa9d8a90529b422edf7ea61b7329de7d",
+      "status": 200,
+      "size": 329
+    },
+    "ia5": {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28land+papers%29+AND+creator%3A%28New+York%29+AND+date%3A%5B1700+TO+1930%5D&output=json&rows=120&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date",
+      "utc": "2026-12-27T18:18:25.105479+00:00",
+      "sha256": "314e449733fbf7aa64439d2e3cf13a5fc826e9f8766cc0360f9e840b6a939f03",
+      "status": 200,
+      "size": 561
+    },
+    "ia6": {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28minutes%29+AND+title%3A%28estimate%29+AND+date%3A%5B1900+TO+1930%5D&output=json&rows=120&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date",
+      "utc": "2026-12-27T18:18:25.517737+00:00",
+      "sha256": "d371ba1bddf812a82eac72d4d923a1fb3a53cf009ea7a4d06a99da9355a2f0e1",
+      "status": 200,
+      "size": 342
+    },
+    "idx0": {
+      "url": "https://archive.org/download/trowsbusinessres00unse/trowsbusinessres00unse_hocr_pageindex.json.gz",
+      "utc": "2026-12-27T18:20:43.079712+00:00",
+      "sha256": null,
+      "status": 500
+    },
+    "idx1": {
+      "url": "https://archive.org/download/trowsbusinessres00unse_0/trowsbusinessres00unse_0_hocr_pageindex.json.gz",
+      "utc": "2026-12-27T18:20:43.080064+00:00",
+      "sha256": "5d3a32f85ae0684d1116705ae414bf3666c6bca1d36a19dab68fe1bb5f01ef0d",
+      "status": 200,
+      "size": 10211
+    },
+    "m0": {
+      "url": "https://archive.org/metadata/trowsbusinessres00unse",
+      "utc": "2026-12-27T18:19:00.139627+00:00",
+      "sha256": "53dc017dec0444e792135909fc74ed7b92e7ef086e962f60d11f1641e599d3d7",
+      "status": 200,
+      "size": 72465
+    },
+    "m1": {
+      "url": "https://archive.org/metadata/trowsbusinessres00unse_0",
+      "utc": "2026-12-27T18:19:00.143095+00:00",
+      "sha256": "514b652f20fb0a0eafc681699d566de4353b1eabd8c002ad375e93a361bdfdc3",
+      "status": 200,
+      "size": 153406
+    },
+    "m2": {
+      "url": "https://archive.org/metadata/trowbusinessdire00newy",
+      "utc": "2026-12-27T18:19:00.140239+00:00",
+      "sha256": "f7161d930924af85871328223ca2d91ab5e68f6086321b40c5a4c1e948dc52f7",
+      "status": 200,
+      "size": 230905
+    },
+    "m3": {
+      "url": "https://archive.org/metadata/brooklynqueensne1922polk",
+      "utc": "2026-12-27T18:19:01.203610+00:00",
+      "sha256": "09ae3f0a77cd453fd247a8f3c7703fc06e096d21451622e3adacb908af319f79",
+      "status": 200,
+      "size": 160316
+    },
+    "m4": {
+      "url": "https://archive.org/metadata/brooklynqueensne00broo",
+      "utc": "2026-12-27T18:19:01.284548+00:00",
+      "sha256": "cad8264aa9b0a586a4fb5b5532c702f9f00a0f16d3af7e4819df7d48ba69c51c",
+      "status": 200,
+      "size": 155796
+    },
+    "m5": {
+      "url": "https://archive.org/metadata/donnelleysredbo1927reub_0",
+      "utc": "2026-12-27T18:19:01.759090+00:00",
+      "sha256": "7e71fd5694230dae03c6c4605871dfc68db40ab6c0c324a101034e784f2e27b6",
+      "status": 200,
+      "size": 36173
+    },
+    "m6": {
+      "url": "https://archive.org/metadata/donnelleysredbo1928reub_0",
+      "utc": "2026-12-27T18:19:02.214989+00:00",
+      "sha256": "8d34f9e2d367e4b707882284e163011be3bbaf3eb6f5990e006e588ca296e2d3",
+      "status": 200,
+      "size": 37050
+    },
+    "m7": {
+      "url": "https://archive.org/metadata/newyorkcitytelep1924newy",
+      "utc": "2026-12-27T18:19:03.489797+00:00",
+      "sha256": "bc25206dbb42f0886479332e5b9bd452e51f5ec0dc0525a6da9c542a928b54a8",
+      "status": 200,
+      "size": 78764
+    },
+    "nys1": {
+      "url": "https://findingaids.nysed.gov/search?query=land+papers",
+      "utc": "2026-12-27T18:18:25.679342+00:00",
+      "sha256": null,
+      "status": 503
+    },
+    "nys2": {
+      "url": "https://digitalcollections.archives.nysed.gov/index.php/Search/objects/search/Hallett",
+      "utc": "2026-12-27T18:18:25.880973+00:00",
+      "sha256": "c78148b79e9984482a2a8580c856f8edf6e3a69f63a6a1c3003622606163a578",
+      "status": 200,
+      "size": 13367
+    },
+    "p0n100": {
+      "url": "https://archive.org/download/trowsbusinessres00unse/page/n100_w700.jpg",
+      "utc": "2026-12-27T18:21:51.959251+00:00",
+      "sha256": "28b2fcad75114f20ca97df737af085e00eae7121d7472adb95375a24bef65e47",
+      "status": 200,
+      "size": 486150
+    },
+    "p0n20": {
+      "url": "https://archive.org/download/trowsbusinessres00unse/page/n20_w700.jpg",
+      "utc": "2026-12-27T18:21:49.336576+00:00",
+      "sha256": "5670f0344804438940b49ab6625ec479aeeb13cebcb8ae60fa953ee72141a1b6",
+      "status": 200,
+      "size": 493079
+    },
+    "p0n34": {
+      "url": "https://archive.org/download/trowsbusinessres00unse/page/n34_w700.jpg",
+      "utc": "2026-12-27T18:21:50.502820+00:00",
+      "sha256": "8e6db21d3fa7ab2b8f9380914b9a1ed224643640184bb89b5353ebe9073bc0ef",
+      "status": 200,
+      "size": 482555
+    },
+    "p0n44": {
+      "url": "https://archive.org/download/trowsbusinessres00unse/page/n44_w640.jpg",
+      "utc": "2026-12-27T18:22:10.190274+00:00",
+      "sha256": "8659c0ab4066a95ba474ef0bc4850cebaf534a90f2907da6ada9396d5f0c3e31",
+      "status": 200,
+      "size": 495358
+    },
+    "p0n50": {
+      "url": "https://archive.org/download/trowsbusinessres00unse/page/n50_w700.jpg",
+      "utc": "2026-12-27T18:21:50.691687+00:00",
+      "sha256": "ab1dff7c013b48298453eb70e08f8ce034be655d03d5b2bda9dd10163e1170ac",
+      "status": 200,
+      "size": 498755
+    },
+    "p0n6": {
+      "url": "https://archive.org/download/trowsbusinessres00unse/page/n6_w700.jpg",
+      "utc": "2026-12-27T18:21:49.335585+00:00",
+      "sha256": "ecd44c2081016aa266a0e1b1d0aefe1c13d45f11a27f63c51d11147fa03b93bc",
+      "status": 200,
+      "size": 206542
+    },
+    "p0n65": {
+      "url": "https://archive.org/download/trowsbusinessres00unse/page/n65_w640.jpg",
+      "utc": "2026-12-27T18:22:10.549447+00:00",
+      "sha256": "f41c156f1ddeabfab71b2df27397be2027ecfbf62acbc6e09b376c84a92e2ba4",
+      "status": 200,
+      "size": 467930
+    },
+    "p0n66": {
+      "url": "https://archive.org/download/trowsbusinessres00unse/page/n66_w640.jpg",
+      "utc": "2026-12-27T18:22:11.438797+00:00",
+      "sha256": "f93532d42f44edbc0726299f06fa43067978517af84af175aabfd5521acdaa92",
+      "status": 200,
+      "size": 483248
+    },
+    "p0n67": {
+      "url": "https://archive.org/download/trowsbusinessres00unse/page/n67_w700.jpg",
+      "utc": "2026-12-27T18:21:50.704582+00:00",
+      "sha256": "58372c3cc0fee77eb484ed9265635f24ccd08efb7d301fd2cb47abc5749e5715",
+      "status": 200,
+      "size": 462115
+    },
+    "p0n69": {
+      "url": "https://archive.org/download/trowsbusinessres00unse/page/n69_w640.jpg",
+      "utc": "2026-12-27T18:22:14.947080+00:00",
+      "sha256": "e6d5c9cfe4350d0f7b9a9b7b6dc88a55b386c1052b69e30ef80f6d11555d85f3",
+      "status": 200,
+      "size": 485027
+    },
+    "p1n256": {
+      "url": "https://archive.org/download/trowsbusinessres00unse_0/page/n256_w640.jpg",
+      "utc": "2026-12-27T18:22:08.627419+00:00",
+      "sha256": "03b9475d79f19d284c993e9c33228fa5408ecc4e62b2b7aa6acbef9e96255411",
+      "status": 200,
+      "size": 474239
+    },
+    "p1n257": {
+      "url": "https://archive.org/download/trowsbusinessres00unse_0/page/n257_w700.jpg",
+      "utc": "2026-12-27T18:21:49.333708+00:00",
+      "sha256": "a82e9678854a0892977da7b66aa162577dee916893336113db0d25349206edf4",
+      "status": 200,
+      "size": 124231
+    },
+    "p1n258": {
+      "url": "https://archive.org/download/trowsbusinessres00unse_0/page/n258_w640.jpg",
+      "utc": "2026-12-27T18:22:08.627709+00:00",
+      "sha256": "c4a0e78c7caff28e7574a6fba4bbd674068385bc209003f1fc520b17c3c43178",
+      "status": 200,
+      "size": 521646
+    },
+    "p1n7": {
+      "url": "https://archive.org/download/trowsbusinessres00unse_0/page/n7_w640.jpg",
+      "utc": "2026-12-27T18:22:08.630522+00:00",
+      "sha256": "3a40b7abf55bf87f71bb443aebd3ea7a8224788f16d3e6969348591b17f09ee6",
+      "status": 200,
+      "size": 113680
+    },
+    "p1n8": {
+      "url": "https://archive.org/download/trowsbusinessres00unse_0/page/n8_w640.jpg",
+      "utc": "2026-12-27T18:22:10.043427+00:00",
+      "sha256": "c8869c29f572fff87df77a40a6fa652f5ce9c1fadcca8ec2ffe23f17fe89be74",
+      "status": 200,
+      "size": 857538
+    },
+    "sd0": {
+      "url": "https://archive.org/download/trowsbusinessres00unse/trowsbusinessres00unse_scandata.xml",
+      "utc": "2026-12-27T18:21:06.571788+00:00",
+      "sha256": "a83b954cf1491a28b8403bdfe7b30d25060b3fb47c783746299bed17bb9cfbf9",
+      "status": 200,
+      "size": 482760
+    },
+    "sd1": {
+      "url": "https://archive.org/download/trowsbusinessres00unse_0/trowsbusinessres00unse_0_scandata.xml",
+      "utc": "2026-12-27T18:21:06.570545+00:00",
+      "sha256": "586b1236594a0142ba4524779998c8f9ee0a22368a08f994145628775d27bece",
+      "status": 200,
+      "size": 1124277
+    },
+    "t0": {
+      "url": "https://archive.org/download/trowsbusinessres00unse/trowsbusinessres00unse_djvu.txt",
+      "utc": "2026-12-27T18:19:26.054410+00:00",
+      "sha256": "ab43633f582aba8e818ed53d7a51775329956843519c15cc433896abb224d09f",
+      "status": 200,
+      "size": 1450014
+    },
+    "t1": {
+      "url": "https://archive.org/download/trowsbusinessres00unse_0/trowsbusinessres00unse_0_djvu.txt",
+      "utc": "2026-12-27T18:19:26.054696+00:00",
+      "sha256": "54ee53bcff20266f482d016a65379171ca92790ddfbce234d41deb25042bc60a",
+      "status": 200,
+      "size": 1822817
+    },
+    "t2": {
+      "url": "https://archive.org/download/trowbusinessdire00newy/trowbusinessdire00newy_djvu.txt",
+      "utc": "2026-12-27T18:19:26.054851+00:00",
+      "sha256": "131760e24c80e259b2cc4e1bf36b27d37bade735dd5e3f2515d07b0b766d765b",
+      "status": 200,
+      "size": 3110562
+    },
+    "t3": {
+      "url": "https://archive.org/download/brooklynqueensne1922polk/brooklynqueensne1922polk_djvu.txt",
+      "utc": "2026-12-27T18:19:27.862952+00:00",
+      "sha256": "87747d258779ce6634641cb3bd9dee4f7a3ea5515dfd6a6d459c30e3fc8ff9be",
+      "status": 200,
+      "size": 2409907
+    },
+    "t4": {
+      "url": "https://archive.org/download/brooklynqueensne00broo/brooklynqueensne00broo_djvu.txt",
+      "utc": "2026-12-27T18:19:28.556396+00:00",
+      "sha256": "d87bc49b2429bbb6bb695c738f01c87ec67b1bca2722d7b36844fafe87965215",
+      "status": 200,
+      "size": 1311682
+    },
+    "t5": {
+      "url": "https://archive.org/download/donnelleysredbo1927reub_0/donnelleysredbo1927reub_0_djvu.txt",
+      "utc": "2026-12-27T18:19:28.809974+00:00",
+      "sha256": "6a7456ba7d7fc821747690faec5cbef9123579ae992f8930f678da5b4904c40a",
+      "status": 200,
+      "size": 1227678
+    },
+    "t6": {
+      "url": "https://archive.org/download/donnelleysredbo1928reub_0/donnelleysredbo1928reub_0_djvu.txt",
+      "utc": "2026-12-27T18:19:31.093385+00:00",
+      "sha256": "b124979097e63e03f53fec65d72fcd1a0e7982da0261067449a355ad61895ba7",
+      "status": 200,
+      "size": 2001118
+    },
+    "t7": {
+      "url": "https://archive.org/download/newyorkcitytelep1924newy/newyorkcitytelep1924newy_djvu.txt",
+      "utc": "2026-12-27T18:19:31.927570+00:00",
+      "sha256": "cf494d5797a70392e76be298723e3462956f4149971a7c60445536152e3159ec",
+      "status": 200,
+      "size": 11480613
+    },
+    "title": {
+      "url": "https://archive.org/download/trowsbusinessres00unse_0/page/n6_w630.jpg",
+      "utc": "2026-12-27T18:22:34.303623+00:00",
+      "sha256": "27e180b72dda6787bb422bb3ddc9f9748a94bb1c79cd621c00618ad4115e0803",
+      "status": 200,
+      "size": 293014
+    },
+    "txt0": {
+      "url": "https://archive.org/download/trowsbusinessres00unse/trowsbusinessres00unse_hocr_searchtext.txt.gz",
+      "utc": "2026-12-27T18:20:43.079534+00:00",
+      "sha256": "b16424003a7630110c4e5c21b839886bc9d74e533a5a6bbce6f01c4c57080b19",
+      "status": 200,
+      "size": 444837
+    },
+    "txt1": {
+      "url": "https://archive.org/download/trowsbusinessres00unse_0/trowsbusinessres00unse_0_hocr_searchtext.txt.gz",
+      "utc": "2026-12-27T18:20:44.121586+00:00",
+      "sha256": "334eba5e4307a4c15613d2e86286eb53924e547c3207980741c9fde2236dc13c",
+      "status": 200,
+      "size": 586336
+    }
+  }
+}

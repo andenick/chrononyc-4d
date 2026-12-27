@@ -1,0 +1,168 @@
+.review{--teal:#71e1cd;--muted:#b2c7cd;color:#f1f7fa;background:#0e1a25;font-size:14px;height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr)}
+.review header,.review nav,.review .tools,.review .pair,.review #dates{display:flex;align-items:center;gap:6px}
+.review header{background:#0a151e;justify-content:space-between;gap:18px;padding:12px 20px;border-bottom:1px solid #344753}
+.review nav{overflow:auto}
+.review a{color:var(--teal);text-underline-offset:4px}
+.review .wordmark{font-weight:700;color:white;font-size:19px;letter-spacing:-.5px;white-space:nowrap;text-decoration:none}
+.review b,.review small{color:var(--teal)}
+.review button,.review select,.review input,.review nav a{appearance:auto;font:inherit;line-height:1.3;color:#e4edef;padding:10px 12px;border:1px solid #415561;border-radius:7px;background:#172a37;cursor:pointer;min-height:42px;min-width:0}
+.review button:hover,.review nav a:hover{border-color:var(--teal)}
+.review nav a{white-space:nowrap;min-width:max-content;text-decoration:none;border-color:transparent;background:transparent}
+.review [aria-current],.review [aria-pressed=true]{background:var(--teal);color:#0a252b;font-weight:650;border-color:transparent}
+.review .work{display:grid;grid-template-columns:minmax(0,1fr) 348px;min-height:0}
+.review #stage{position:relative;overflow:hidden}
+.review canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
+/* Chromium can replace a lost drawing buffer with a white error surface
+   on resize. Keep the canvas in layout so recovery uses its new dimensions. */
+.review canvas[data-state="lost"]{visibility:hidden}
+.review .caption,.review .compass,.review .tools{position:absolute;background:#0d1c28ec;padding:12px 15px;border:1px solid #415460;border-radius:10px}
+.review .caption{max-width:calc(100% - 96px);top:16px;left:16px;pointer-events:none}
+.review .compass{right:16px;top:16px;pointer-events:none}
+.review .caption strong{display:block;font:700 25px/1.1 system-ui;letter-spacing:-.6px}
+.review .caption span{font-size:12px;color:#c5d9dc}
+.review .tools{left:50%;bottom:16px;transform:translateX(-50%);padding:6px}
+.review .tools button{min-width:42px}
+.review aside{overflow:auto;padding:23px 20px 32px;border-left:1px solid #344753}
+.review small{letter-spacing:1.8px;font-size:11px;text-transform:uppercase;font-weight:700}
+.review h1{font-size:26px;line-height:1.15;margin:7px 0 18px;letter-spacing:-.8px}
+.review label{display:block;margin:16px 0 6px;color:var(--muted)}
+.review select,.review input{display:block;width:100%}
+.review input[type=range]{padding:0;accent-color:var(--teal)}
+.review #choices,.review .pair{margin-top:6px}
+.review .pair button,.review #dates button{flex:1}
+.review .notice,.review #record:not(:empty){background:#22333e;padding:11px 14px;border-left:3px solid #fcb976;border-radius:4px;font-size:13px;color:#ffddaf}
+.review #record:not(:empty){color:white;border-color:var(--teal);white-space:pre-line;overflow-wrap:anywhere;margin-top:10px}
+.review details{border-top:1px solid #344753;margin:16px 0;padding-top:13px}
+.review summary{font-weight:600;cursor:pointer}
+.review p{color:var(--muted);margin:10px 0}
+.review footer{font-size:12px;color:var(--muted);margin-top:20px}
+@media(max-width:830px){
+ .review{height:auto;display:block}
+ .review header{display:block;padding:8px 12px}
+ .review nav{margin-top:4px}
+ .review .work{display:block}
+ .review #stage{height:48dvh;min-height:270px;position:sticky;top:0;z-index:1;background:#12202b}
+ .review .caption{top:8px;left:8px;padding:8px 12px}
+ .review .compass{top:8px;right:8px}
+ .review .tools{bottom:8px}
+ .review aside{overflow:visible;padding:14px 16px 50px}
+ .review h1{font-size:22px;margin:4px 0 12px}
+ .review button,.review select,.review input,.review nav a{min-height:44px}
+ .review input,.review select{font-size:16px}
+ .review input,.review select,.review button{scroll-margin-top:52dvh}
+}
+.review #dates button{padding-inline:5px;font-size:13px}
+.review #held{display:inline;width:17px;height:17px;min-height:auto;vertical-align:middle}
+.review #held-row{font-size:13px;margin-top:8px}
+.review #source-note{font-size:13px;color:#f3cb94}
+.review #source-note:empty{display:none}
+@media(max-width:830px){.review nav{display:grid;grid-template-columns:1fr 1fr}.review nav a{text-align:center;font-size:13px;padding-inline:3px}}
+.review #audit{padding:14px;background:#192f3d;border-radius:8px;margin-top:12px}
+.review #audit strong{color:var(--teal)}
+.review #audit button{font-size:13px;padding-inline:7px}
+.review .subarea{display:block;margin:18px 0 6px;padding:12px 0;color:var(--teal)}
+.review [hidden]{display:none!important}
+
+@media(max-width:830px){
+ .review #dates{position:sticky;top:max(270px,48dvh);background:#12202b;padding:4px 0;z-index:1}
+ .review aside :is(button,select,input):not(#dates button){scroll-margin-top:calc(max(270px,48dvh) + 58px)}
+}
+@media(max-height:540px) and (max-width:830px){
+ .review #stage,.review #dates{position:relative;top:auto}
+}
+.review #progress,.review #context-loss,.review #failure{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);padding:14px 18px;max-width:420px;width:max-content;max-width:min(90%,420px);border:1px solid #4e6a75;border-radius:10px;background:#132b37;box-shadow:0 4px 20px #0004}
+.review #context-loss,.review #failure{border-color:#fcb976}
+.review #retry{margin-left:6px;background:var(--teal);color:#09242b}
+.review #recovery{margin:auto;padding:32px}
+.review #studies{margin:12px 0;padding:10px 12px;background:#1a313a;border-radius:8px}
+.review #studies label{margin:0 0 8px;font-weight:600}
+.review #phase{display:inline;width:18px;height:18px;min-height:auto;vertical-align:middle}
+.review .milestones{display:flex;gap:3px}
+.review .milestones button{flex:1;padding:6px 1px;font-size:13px}
+.review #phase-note{font-size:13px;color:#f7ce99;margin-bottom:0}
+.review #cases h3{font-size:14px;margin:16px 0 4px}.review #cases p{font-size:13px;color:var(--muted);margin-top:8px}
+.review #record:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+@media(max-width:830px){
+ .review nav{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .review nav a{min-width:0;white-space:normal;overflow-wrap:anywhere;align-content:center}
+ .review aside{overflow-wrap:anywhere;min-width:0}
+ .review .pair button,.review #dates button,.review .milestones button{min-width:0;padding-inline:2px;overflow-wrap:anywhere}
+ .review .tools{max-width:calc(100% - 12px);gap:4px}
+ .review .tools button{padding-inline:8px;min-width:38px}
+}
+.review #extra-note{white-space:pre-line;border-left:3px solid var(--teal);padding:6px 10px;overflow-wrap:anywhere}
+.review #extra-list,.review #example,.review #plan-list{margin-top:10px}
+.review #extra-count,.review #plan-status{font-size:13px}
+.review .milestones{flex-wrap:wrap}
+.review .milestones button{flex:1 1 calc(4ch + 7px);white-space:nowrap;overflow-wrap:normal}
+/* At narrow widths, reserve actual rows for both the warning and controls.
+   A taller caption under text zoom must never cover the selected site. */
+@media(max-width:365px){
+ .review #stage{display:grid;grid-template-rows:auto minmax(0,1fr) auto;grid-template-columns:100%}
+ .review #stage canvas{position:static;grid-row:2;min-height:0}
+ .review .caption{position:static;grid-row:1;margin:3px 0 3px 4px;max-width:calc(100% - 69px);line-height:1.15;padding:4px 6px}
+ .review .caption strong{font-size:14px;display:inline;margin-right:6px}
+ .review .compass{right:4px;top:4px;padding:4px;font-size:12px}
+ .review .tools{position:static;transform:none;grid-row:3;justify-self:center;margin:2px 0;padding:2px}
+}
+/* Let enlarged navigation wrap in phone landscape without triggering
+   shrink-to-fit or pushing the final date outside the sidebar. */
+@media(min-width:831px) and (max-width:930px) and (max-height:480px){
+ .review{grid-template-columns:minmax(0,1fr)}
+ .review nav{min-width:0}
+ .review nav a{min-width:0;white-space:normal;text-align:center;align-content:center}
+ .review aside{overflow-wrap:anywhere}
+ .review #dates button{min-width:0;padding-inline:2px}
+}
+@media(max-width:830px),(max-width:930px) and (max-height:480px){
+ .review canvas:is([data-state="lost"],[data-state="error"])~.caption{padding:4px 8px;line-height:1.2}
+ .review canvas:is([data-state="lost"],[data-state="error"])~.caption strong{display:inline;font-size:16px;margin-right:6px}
+ .review #context-loss,.review #failure{top:50%;padding:9px 12px;line-height:1.2}
+}
+/* Close-up studies and inventory paths need both ends free of overlays.
+   Leave ordinary aerial, map and fixed-width comparison views unchanged. */
+@media(min-width:366px) and (max-width:830px),
+      (min-width:831px) and (max-width:930px) and (max-height:480px){
+ .review #stage.detail{display:grid;grid-template-rows:auto minmax(0,1fr) auto;grid-template-columns:100%}
+ .review #stage.detail canvas{position:static;grid-row:2;min-height:0}
+ .review #stage.detail .caption{position:static;grid-row:1;margin:4px 0 4px 5px;max-width:calc(100% - 72px);line-height:1.2;padding:4px 8px}
+ .review #stage.detail .caption strong{display:inline;font-size:16px;margin-right:6px}
+ .review #stage.detail .compass{right:5px;top:4px;padding:4px;font-size:12px}
+ .review #stage.detail .tools{position:static;transform:none;grid-row:3;justify-self:center;margin:3px 0;padding:3px}
+}
+/* The inventory camera fits the path before the first redraw. Tall phones
+   have room for compact captions in its margins. Preserve that full frame
+   so entering inventory and reselecting its example show the same scale. */
+@media(min-width:366px) and (max-width:830px) and (min-height:720px) and (orientation:portrait){
+ .review #stage.inventory canvas{position:absolute;grid-row:auto}
+ .review #stage.inventory :is(.caption,.tools){z-index:1}
+ .review #stage.inventory :is(#context-loss,#failure,#progress){z-index:2}
+}
+/* Long phones also have clear space above the Arch. Keep the original
+   buffer in this orientation so recovery and the first draw align. */
+@media(min-width:366px) and (min-height:820px) and (max-width:830px) and (max-aspect-ratio:47/100){
+ .review #stage.detail canvas{position:absolute;grid-row:auto}
+ .review #stage.detail :is(.caption,.tools){z-index:1}
+ .review #stage.detail :is(#context-loss,#failure,#progress){z-index:2}
+ .review #stage.detail:not(.inventory) .caption{line-height:1.05;padding:2px 4px;margin-top:2px}
+ .review #stage.detail:not(.inventory) .caption strong{font-size:14px}
+}
+
+.review #tally {white-space:pre-line;font-variant-numeric:tabular-nums}
+.review #date-error {color:#ffddae}
+.review #counts {margin-top:10px}
+.review #clock{margin:12px 0;padding:12px;border:1px solid #41636a;border-radius:10px;background:#122630}
+.review #clock .pair button{padding-inline:4px;font-size:13px}
+.review #clock-note{margin:8px 0 0;font-size:13px;line-height:1.35}
+.review #clock:has([aria-pressed=true]) #clock-note,.review .caption .different{font-weight:650;color:#ffcb88}
+.review .caption:has(.different){border-color:#eeb16b}
+/* Hold the canvas steady across both dates and keep the lower road visible. */
+.review #clock-evidence{font-size:13px;margin:6px 0 0}
+@media(max-width:480px){
+ .review #stage.outline{display:grid;grid-template-rows:auto minmax(0,1fr) auto;grid-template-columns:100%}
+ .review #stage.outline canvas{position:static;grid-row:2;min-height:0}
+ .review #stage.outline .caption{position:static;grid-row:1;margin:3px 0 3px 4px;max-width:calc(100% - 56px);line-height:1.15;padding:4px 6px;min-height:calc(2.3em + 10px)}
+ .review #stage.outline .caption strong{display:inline;font-size:14px;margin-right:6px}
+ .review #stage.outline .compass{right:4px;top:4px;padding:4px;font-size:12px}
+ .review #stage.outline .tools{position:static;transform:none;grid-row:3;justify-self:center;margin:2px 0;padding:2px}
+}

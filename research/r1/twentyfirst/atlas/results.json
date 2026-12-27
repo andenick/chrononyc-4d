@@ -1,0 +1,106 @@
+{
+  "design": "dd3e8cec12005c4639f94d7125d405ed16b969d98d6812b03bc2594ec1a68691",
+  "sources": "40ee2725dde1dce658b68833a25bb01cc4f1a2ff71c25b807eb2cba7df595853",
+  "approved": false,
+  "crops": {
+    "MAN": {
+      "source_size": [
+        9922,
+        30790
+      ],
+      "scale": 4,
+      "preview_level": 13,
+      "preview_box": [
+        1160,
+        4930,
+        2110,
+        5680
+      ],
+      "nominal_source_box": [
+        4640,
+        19720,
+        8440,
+        22720
+      ],
+      "size": [
+        950,
+        750
+      ],
+      "sha256": "6b070b7e8d8368a5e2d186ca601e46884c4ab89873b2efe3162ce8a5416855b8"
+    },
+    "BL": {
+      "source_size": [
+        9667,
+        24724
+      ],
+      "scale": 2,
+      "preview_level": 14,
+      "preview_box": [
+        1440,
+        6400,
+        2520,
+        8000
+      ],
+      "nominal_source_box": [
+        2880,
+        12800,
+        5040,
+        16000
+      ],
+      "size": [
+        1080,
+        1600
+      ],
+      "sha256": "079eab683b584f37db760b70394c78b2215d145cfa56bc129eb612a59ca72ef6"
+    },
+    "HGA": {
+      "source_size": [
+        10989,
+        7963
+      ],
+      "scale": 4,
+      "preview_level": 12,
+      "preview_box": [
+        220,
+        1030,
+        1160,
+        1480
+      ],
+      "nominal_source_box": [
+        880,
+        4120,
+        4640,
+        5920
+      ],
+      "size": [
+        940,
+        450
+      ],
+      "sha256": "77a580caef29c9cc89588e0ed0874e24b181d0ed8f88755e08506fa193ee64aa"
+    }
+  },
+  "assets": {
+    "union_square": {
+      "scene": "d610fe12ee8f3b918a40e7e819e56b1fc65b4b141caea4fd71cb2d33c6754086",
+      "1924": "c014b1a7427c404f5289127979564408788b22dedd63ccfcc46afdf83dbcf2e4",
+      "1951": "2900d4d4ca11bb49f18d642c26f9931d4a1ac7bc3c98a322f0cb75d357c6b6fc",
+      "2024": "9e9f4ebffbd1a53e0748847c56f52512a37852883ebcb517fe3c2e7957269872"
+    },
+    "astoria_33_31": {
+      "scene": "023f32154577624e40954d51e8458c3dc6a9ec6d061e51de895a3481c62e76a8",
+      "1924": "45da724de30c8f1457e29b187f83df797f8544b9351d74453b9f9b560bf64fba",
+      "1951": "2cea759403134eaad4822e8b1e5d8627fc803a1aa2ef509b93a5598e2600131d",
+      "2024": "33b46025f4117248f3335bbcdc2f817c98d7ba80177371e68e0de37712bfd2b7"
+    }
+  },
+  "modern_only": {
+    "xy": [
+      -28.6909,
+      29.4252
+    ],
+    "west_edge": -52.7,
+    "east_edge": 76.81,
+    "section_fraction": 0.1854,
+    "expansion": "5b3279fb9eefb6fcce4a4625dec2d81a23b49978cc08256e13b3e7bd0eed0167"
+  }
+}

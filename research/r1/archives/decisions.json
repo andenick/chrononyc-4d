@@ -1,0 +1,1113 @@
+[
+  {
+    "id": "BX01",
+    "area": "charlotte_st",
+    "rights": "edition_review",
+    "outcome": "metadata",
+    "evidence": [
+      "PL1cdf",
+      "NY700721f-a",
+      "NY701758f-a"
+    ],
+    "finding": "NYPL 2003328 is Bronx vol. 14 plate 39 issued 1901, bounded by E 176th, Bryant, E 173rd and Crotona Park East. Separate records label Charlotte at Boston in 1906 and Seabury at Charlotte in 1905.",
+    "limit": "No plate pixels acquired. Coverage and revision states for plates 41–42 and the 1915 edition remain open.",
+    "decision": "Require block index and matched corners before tracing 2978.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "BX02",
+    "area": "charlotte_st",
+    "rights": "edition_review",
+    "outcome": "unresolved",
+    "evidence": [
+      "IAX",
+      "Atrowsgeneraldir1905p1trow",
+      "BRONXDIR",
+      "NY701462f-a"
+    ],
+    "finding": "No exact 1443, 1516 or 1565 plus Charlotte match in Trow 1905 part 1 OCR. NYPL 0059-E2 places Minford at Charlotte in 1942.",
+    "limit": "This alphabetical subset predates the target editions. OCR misses and personal names are ambiguous.",
+    "decision": "Hold odd/even sequences and tenancies until the street guides are found.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "BX03",
+    "area": "charlotte_st",
+    "rights": "edition_review",
+    "outcome": "observed",
+    "evidence": [
+      "VOL104"
+    ],
+    "finding": "Real Estate Record 104 OCR lines 84043–48 report 1443 on 11:2977 north of Jennings and lines 107612–17 report 1516 on 11:2966 north of Seabury. Both are five-story brick tenements. The second entry describes a 50×100 parcel.",
+    "limit": "No source page numbers verified. The reported lot is not a façade measurement.",
+    "decision": "Use two individual 1919 type constraints. Do not extend five stories to neighboring fronts or later years.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "BX04",
+    "area": "charlotte_st",
+    "rights": "finding_aid",
+    "outcome": "observed",
+    "evidence": [
+      "AGENCY",
+      "IAXPS",
+      "VOL104",
+      "BKAP",
+      "LOT",
+      "FP",
+      "BIS",
+      "NOW"
+    ],
+    "finding": "Plan 470 at Crotona Park East and Charlotte cites C. B. J. Snyder, brick, slag roof and $250,000 (vol. 104 lines 140833–36). AP and PLUTO tie 1550 Crotona Park East to BIN 2009865, BBL 2029390045. Footprint 484278 reports 1921.",
+    "limit": "Story count OCR is broken. The Board search yielded no acceptance minutes. Later job entries cannot establish as-built scope.",
+    "decision": "Keep the 1919 design distinct from the 1921 inventory date. Hold annex dating.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "BX05",
+    "area": "charlotte_st",
+    "rights": "adr019",
+    "outcome": "blocked",
+    "evidence": [
+      "HOLD_DORIS"
+    ],
+    "finding": "REC-0040 and REC-0041 remain outside the extraction workflow under ADR-019.",
+    "limit": "Only the public citywide collections landing page was read for BX04. No tax series or block index queried and no image requested.",
+    "decision": "Leave the 1939–41 and 1980s image joins null.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "BX06",
+    "area": "charlotte_st",
+    "rights": "finding_aid",
+    "outcome": "unresolved",
+    "evidence": [
+      "MTAHOLD",
+      "MTAREF",
+      "ROADBX",
+      "BXTOPO",
+      "CENTRAL",
+      "NY700509f-a",
+      "NY700510f-a",
+      "NY700513f-a",
+      "NY701880f-a"
+    ],
+    "finding": "Central Park 122894 shows Boston Post Road skirting Crotona Park in its 1943 road compilation. NYPL indexes Boston crossings at Bristow, Wilkins and Suburban. The museum separates its finding aids and object catalogs.",
+    "limit": "A title search returned no conversion record. Generalized map symbols and captions cannot establish track centers or the proposed August 1948 change.",
+    "decision": "Retain Class C. Require dated service and lifting records separately.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "BX07",
+    "area": "charlotte_st",
+    "rights": "frame_review",
+    "outcome": "unresolved",
+    "evidence": [
+      "NOAACAT",
+      "BXAIR",
+      "BXTOPO",
+      "CENTRAL"
+    ],
+    "finding": "The EROS guide identifies the single-frame product. Central Park 122894 cites 1941 source photography. A TNM NAIP query returned zero candidates.",
+    "limit": "NAIP is a different product. No authenticated flight index or 1954, 1966, 1974 or 1980 frame with four borders was obtained.",
+    "decision": "Do not create a stereo pair, flight timestamp or elevation change.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "BX08",
+    "area": "charlotte_st",
+    "rights": "item_review",
+    "outcome": "unresolved",
+    "evidence": [
+      "DOCUM",
+      "NA542493",
+      "NA548330",
+      "NA176392"
+    ],
+    "finding": "The three NARA item endpoints returned byte-identical application shells. The geographic index gives collection context only.",
+    "limit": "No item caption identified a Charlotte block or camera direction for 548330.",
+    "decision": "Reject automated placement and parcel-specific condition claims.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "BX09",
+    "area": "charlotte_st",
+    "rights": "item_review",
+    "outcome": "observed",
+    "evidence": [
+      "CARTER",
+      "CARTERVIEW",
+      "CARTER2",
+      "NA176392"
+    ],
+    "finding": "DocsTeach identifies C-02906-02A as NARA 176392 on 1977-10-05. The inspected 298×196 public-domain view shows rough open ground and a partial background façade with dark window openings.",
+    "limit": "South Bronx location alone is insufficient. Roofline, street plate and reliable pose are absent. Diary link failed.",
+    "decision": "No individual building, damage cause, route, or identity linkage. Keep the frame outside the viewer.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "BX10",
+    "area": "charlotte_st",
+    "rights": "citation_only",
+    "outcome": "unresolved",
+    "evidence": [
+      "NYPAPER",
+      "CABX",
+      "IAXNEWS",
+      "CARTER"
+    ],
+    "finding": "The title query Bronx AND Press AND review returned no Internet Archive results. Two newspaper portals denied access. DocsTeach supplies a day for the visit.",
+    "limit": "No local issue or resident testimony verified.",
+    "decision": "Hold quotations, resident narrative and street-level timing pending the October 3–12 run.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "BX11",
+    "area": "charlotte_st",
+    "rights": "consent",
+    "outcome": "metadata",
+    "evidence": [
+      "HOSTOS",
+      "HOSTBX",
+      "HOSTFIND",
+      "HUD"
+    ],
+    "finding": "Hostos lists a Bronx history resource, finding aids and scheduled research visits with separate reproduction policy. HUD documents the housing program.",
+    "limit": "The public guides examined yielded no verified MBD collection or participant consent.",
+    "decision": "Keep the agency account explicitly separate from community testimony.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "BX12",
+    "area": "charlotte_st",
+    "rights": "item_review",
+    "outcome": "observed",
+    "evidence": [
+      "HUD"
+    ],
+    "finding": "HUD-3954 pp. 18–19 reports 10 of 90 homes complete by March 1984 on a planned 15-acre project, 6,000 ft² lots, 24×48 ft homes assembled from two modules each, aluminum siding, double-hung wood windows, white picket fences and exposed parking pads. Cost detail lines 1562–66 budgets 70 ft of fence and 360 ft² of pad.",
+    "limit": "Demonstration specification and budget do not date an individual parcel. Report figures do not support a brick-veneer garage default.",
+    "decision": "Queue a 1,152 ft² siding variant with outdoor parking. Require separate evidence for each installation date.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "BX13",
+    "area": "charlotte_st",
+    "rights": "facts_only",
+    "outcome": "observed",
+    "evidence": [
+      "DEEDS",
+      "DEEDMASTER",
+      "LOT",
+      "BAP",
+      "FP"
+    ],
+    "finding": "ACRIS FT_2590000626359 has 80 legal rows including block 2966 lot 32 and 2977 lot 322. Master type AGMT, recorded 1985-10-16, reel 614 p. 537. Current 1565 maps to AP 2018531 and BIN 2010282, DOITT 163077 dated 1985.",
+    "limit": "No lot 20 on 2977 in this instrument. Execution date missing. Agreement does not prove title transfer or site identity in 1977.",
+    "decision": "Reject a deed label and the lot 20 shortcut. Trace predecessor lots separately.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "BX14",
+    "area": "charlotte_st",
+    "rights": "finding_aid",
+    "outcome": "metadata",
+    "evidence": [
+      "HBRONX",
+      "HBRREF",
+      "NY700562f-a",
+      "NY701328f-a",
+      "NY701329f-a",
+      "NY701330f-a"
+    ],
+    "finding": "The Bronx County Historical Society lists research visits by appointment. NYPL identifies 1942 Jennings crossings at Bristow and Stebbins as comparison locations.",
+    "limit": "The linked research page returned 404. No accession number or neighborhood plan verified there.",
+    "decision": "Hold renaming and reconstruction chronology pending map accession and dated records.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "BX15",
+    "area": "charlotte_st",
+    "rights": "facts_only",
+    "outcome": "observed",
+    "evidence": [
+      "BKAP",
+      "FP",
+      "FPH",
+      "LOT",
+      "BIS",
+      "NOW",
+      "NY700721f-a",
+      "OLDINDEX"
+    ],
+    "finding": "1500 Boston and 1500 Louis Nine appear against BIN 2010278. DOITT 416305 gives 1933 and height_roof 67.88 ft. Legacy and NOW filters give 12 and 5 rows. NYPL 0029-F3 catalogs Charlotte at Boston in 1906 while the discovery index also lists 1932.",
+    "limit": "No matched historical footprint for this filter. The 1906 view predates the building year. Neither caption proves storefront, radius or party-wall finish.",
+    "decision": "Use modern aliases for searching only. Compare plan jackets before accepting wall changes.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "BX16",
+    "area": "charlotte_st",
+    "rights": "facts_only",
+    "outcome": "observed",
+    "evidence": [
+      "XT95",
+      "XT05",
+      "XTREE",
+      "XTNOW",
+      "TREE"
+    ],
+    "finding": "The same coordinate limits return 85 records in 1995 including six planting spaces, 103 in 2005, 247 in 2015 including four stumps and 586 Forestry records. Separately tree 194624 was a live silver maple at 1435 Charlotte on 2015-09-01.",
+    "limit": "The named tree lies just south of the count window. Sampling, feature types and dates differ. No school planting plan verified.",
+    "decision": "Keep survey vintages separate and avoid inferring growth or schoolyard canopy.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "BK01",
+    "area": "eastern_pkwy",
+    "rights": "edition_review",
+    "outcome": "rejected",
+    "evidence": [
+      "PLf4c9"
+    ],
+    "finding": "NYPL 1810516 names Schenectady, Crown and Troy with Eastern Parkway on Brooklyn vol. 7 plate 68.",
+    "limit": "The common street name is east of the plaza study area. Replacement plate not identified.",
+    "decision": "Exclude this plate from the plaza control set.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "BK02",
+    "area": "eastern_pkwy",
+    "rights": "finding_aid",
+    "outcome": "observed",
+    "evidence": [
+      "IAW",
+      "Abrooklynwaterwor00broo",
+      "WATER",
+      "PARK",
+      "BKPARK",
+      "BROOKLYN"
+    ],
+    "finding": "Brooklyn Water Works and Sewers (1867) lines 4202–27, 4277–4338 gives 20 ft water depth, crest 20 ft wide, 4 ft freeboard, side slopes 1.5H to 1V, sodded exterior, iron enclosure and Flatbush entrance. Gatehouse has coursed granite below and pressed Croton brick with Jersey sandstone above. Parks B159 records 7.79 acres acquired 1940-03-07.",
+    "limit": "The relative high water references Ridgewood. Reported grounds cover 11.08 acres, distinct from the later park. No modern vertical datum tie, drainage date or removal order. The Parks history page denied access.",
+    "decision": "Keep historical reservoir, gatehouse and later park separate. Use plates 49–54 to resolve plan before modeling.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "BK03",
+    "area": "eastern_pkwy",
+    "rights": "frame_review",
+    "outcome": "unresolved",
+    "evidence": [
+      "BKTOPO",
+      "BKAIR",
+      "BROOKLYN",
+      "NY704678f-a"
+    ],
+    "finding": "Brooklyn 123124 shows the plaza oval and contour rings east of Flatbush. Orthogonal scan artifacts cross the vicinity. NYPL 0185-E4 is dated 1938-02-21.",
+    "limit": "The federal map is a 1940 photography compilation. Neither it nor the 1938 catalog item supplies a same-exposure 1924 or 1951 shadow, seam or acquisition time.",
+    "decision": "No independent shadow calibration. Do not adjust the Arch based on a second view of its own shadow.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "BK04",
+    "area": "eastern_pkwy",
+    "rights": "item_review",
+    "outcome": "observed",
+    "evidence": [
+      "LPC",
+      "LPC0821",
+      "MON",
+      "FP",
+      "NY2040755",
+      "NY706345f-a"
+    ],
+    "finding": "LP-00821 p. 1 states 80 ft width and height with a 35 ft wide by 50 ft high opening. South groups and empty north pedestals are distinct. Parks 1463 gives 50 ft depth and dedication on 1892-10-21. DOITT 16376 reports 76 ft.",
+    "limit": "Roof height and architectural height disagree. NYPL 0256-C6 date 1928 is marked questionable. Roof field cannot settle the sculptural envelope.",
+    "decision": "Use the LPC opening as a dimension check. Retain opaque monument geometry with COLOR_1.a = 0.0.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "BK05",
+    "area": "eastern_pkwy",
+    "rights": "facts_only",
+    "outcome": "observed",
+    "evidence": [
+      "MON",
+      "PARK",
+      "LPC0821"
+    ],
+    "finding": "Brooklyn B040 registers Quadriga 1632 in 1898, Army 52 in 1900 and Navy 1090 in 1901. Bailey Fountain 70 carries 1932 and approximate height 25 ft. B040 covers 14.257 acres.",
+    "limit": "Dedications may use January 1 as a year placeholder. Dedicated and installed dates differ. No earlier basin position verified.",
+    "decision": "Split bronze groups from the 1892 stone phase and leave predecessor fountains unresolved.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "BK06",
+    "area": "eastern_pkwy",
+    "rights": "edition_review",
+    "outcome": "observed",
+    "evidence": [
+      "IAB",
+      "A1899xBPL",
+      "BROOKDIR",
+      "LPC2314"
+    ],
+    "finding": "Lain and Healy 1899 OCR line 4319 expands East P’kway as Eastern Parkway. The directory also lists 281 and 287 Sterling and numbered Underhill addresses.",
+    "limit": "These are address tokens. Sterling odds cannot date the even-side row. No complete 1915 or 1927 guide verified.",
+    "decision": "Add street spellings to retrieval. Suppress speculative shop signs.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "BK07",
+    "area": "eastern_pkwy",
+    "rights": "item_review",
+    "outcome": "observed",
+    "evidence": [
+      "LPC2314"
+    ],
+    "finding": "LP-2314 profiles identify 268 Sterling as three bays with two in a projection and a brownstone stoop with iron railings. 180 Underhill has grouped fenestration above a later aluminum-and-glass storefront. 288 Sterling also has three main bays.",
+    "limit": "Designation condition cannot date the later shopfront or prove adjacent stoops intact.",
+    "decision": "Differentiate the three profiles. Keep the later storefront off early variants.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "BK08",
+    "area": "eastern_pkwy",
+    "rights": "finding_aid",
+    "outcome": "unresolved",
+    "evidence": [
+      "IAT",
+      "Abrooklynrapidtra00broo",
+      "Acontractno2being00newyrich",
+      "IRT",
+      "BRT",
+      "MTAREF",
+      "LPC2314",
+      "BROOKLYN",
+      "NY704067f-a",
+      "NY704207f-a"
+    ],
+    "finding": "Contract 2 lines 2324–38 reach Flatbush and Atlantic. The 1918 BRT document is an indenture. Brooklyn 123124 shows ladder markings along Flatbush and east of the plaza. NYPL indexes the junction in 1937 and 1941.",
+    "limit": "Subway contract and generalized symbols cannot distinguish track gauge, overhead, subway or surface operation here. No abandonment docket verified.",
+    "decision": "Keep surface rail Class C through the Washington Avenue leg. Require track sheets and service records.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "BK09",
+    "area": "eastern_pkwy",
+    "rights": "citation_only",
+    "outcome": "unresolved",
+    "evidence": [
+      "CABK",
+      "BPL",
+      "IABNEWS",
+      "IAEAGLE",
+      "MON",
+      "LPC1963"
+    ],
+    "finding": "No IA title hit for Brooklyn Daily Eagle dated 1892-10-21 through 10-28. Library and newspaper portals denied access. Parks and LPC provide independent 1892 dedication and 1941 library milestones.",
+    "limit": "Newspaper coverage, fountain commissioning and reservoir drainage dates remain unchecked.",
+    "decision": "No press-derived exact dates. Keep events in separate source families.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "BK10",
+    "area": "eastern_pkwy",
+    "rights": "item_review",
+    "outcome": "observed",
+    "evidence": [
+      "LPC",
+      "LPC1963",
+      "FP",
+      "BKAP"
+    ],
+    "finding": "LP-01963 dates the Githens and Keally work to 1935–41 and distinguishes the 50 ft entrance, 40 ft bronze screen and 15 panels. BIN 3029665 DOITT 770043 carries 1941.",
+    "limit": "Inventory height 96.14 ft is neither the portal nor screen height. Earlier design requires separate plans.",
+    "decision": "Split portal, panels and wings. Preserve zero-window lock.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "BK11",
+    "area": "eastern_pkwy",
+    "rights": "facts_only",
+    "outcome": "observed",
+    "evidence": [
+      "LOT",
+      "FP",
+      "XFP",
+      "BKAP",
+      "BIS",
+      "NOW"
+    ],
+    "finding": "135 Eastern Parkway maps to BIN 3029628 BBL 3011790047, 1926 and 171.37 ft. 35 maps to 3029351 BBL 3011720001, 1961 and 67.74 ft. 125 maps to 3029629 BBL 3011790061, 1923 and 74.72 ft.",
+    "limit": "Legacy filing rows number 291 for 135 and seven for 35. Application dates cannot establish occupancy.",
+    "decision": "Reject the 35/135 transfer and preserve an independent 125 envelope.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "BK12",
+    "area": "eastern_pkwy",
+    "rights": "edition_review",
+    "outcome": "metadata",
+    "evidence": [
+      "AVERY",
+      "AVREF",
+      "LOT",
+      "FP"
+    ],
+    "finding": "Avery Drawings and Archives lists a separate finding-aids database and advance reading-room reservations. Inventory links the 1926 lead to 135 Eastern Parkway.",
+    "limit": "No signed Sugarman and Berger drawing, exterior schedule or tower section verified.",
+    "decision": "Hold court geometry and designer attribution pending plans.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "BK13",
+    "area": "eastern_pkwy",
+    "rights": "item_review",
+    "outcome": "metadata",
+    "evidence": [
+      "OLDINDEX",
+      "BKGUIDE",
+      "NY704676f-a",
+      "NY704677f-a",
+      "NY704678f-a",
+      "NY706342f-a",
+      "NY706344f-a",
+      "NY706345f-a",
+      "NY706346f-a",
+      "NY706384f",
+      "NY706385f",
+      "NY704067f-a",
+      "NY704207f-a"
+    ],
+    "finding": "NYPL verifies Prospect Park Plaza and Grand Army Plaza title variants. 0185-E4 has the date 1938-02-21. The 1941 Eastern Parkway at Flatbush record groups 0161-C6 through C8.",
+    "limit": "Catalog references and canvases are not calibrated exposures. No photography pixels retrieved.",
+    "decision": "Retain the dated junction candidates for authorized inspection. Do not assign orientation from title order.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "BK14",
+    "area": "eastern_pkwy",
+    "rights": "finding_aid",
+    "outcome": "unresolved",
+    "evidence": [
+      "BPL",
+      "WATER",
+      "NY706344f-a"
+    ],
+    "finding": "The BPL host returned 403. The engineering memoir identifies plates 49–54. NYPL indexes a separate Prospect Park entrance.",
+    "limit": "No Center for Brooklyn History collection accession verified. The memoir and photo refer to different asset types.",
+    "decision": "Keep the reservoir stairs distinct from the park entrance.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "BK15",
+    "area": "eastern_pkwy",
+    "rights": "facts_only",
+    "outcome": "observed",
+    "evidence": [
+      "LOT",
+      "XFP",
+      "BKAP",
+      "BIS",
+      "NOW"
+    ],
+    "finding": "AP and PLUTO separate 17 Eastern BIN 3259310, 25 Eastern BIN 3029352 and 1 Grand Army Plaza BIN 3395389. Legacy/NOW row counts are 58/31, 6/1 and 52/49. DOITT years are 1920, 1925 and 2006 respectively.",
+    "limit": "These filings include different work types. No religious use or façade continuity can be inferred solely from the year.",
+    "decision": "Retain three identities and defer specific alterations to document review.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "BK16",
+    "area": "eastern_pkwy",
+    "rights": "facts_only",
+    "outcome": "observed",
+    "evidence": [
+      "GAPCURB",
+      "PARK",
+      "BTREE",
+      "TREE"
+    ],
+    "finding": "The plaza query returns 52 features, 46 unchanged, four updated and two new. A wider 2015 tree sample has 130 alive, three dead and three stumps. Tree 189700 is at 26 Eighth Avenue.",
+    "limit": "The named tree sits outside the sample. Feature update metadata lacks lamp installation dates.",
+    "decision": "Do not substitute a nearby willow oak for a plaza tree or backdate modern curbs.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "MN01",
+    "area": "union_square",
+    "rights": "item_review",
+    "outcome": "observed",
+    "evidence": [
+      "NPS",
+      "PARK"
+    ],
+    "finding": "NRIS 97001678 p. 4 dates Union Place to 1815, opening to July 19, 1839 and north squaring, fence removal and pavilion to about 1872. Parks M089 gives 1833-04-04 acquisition and 6.51 acres.",
+    "limit": "Acquisition and opening are distinct. The Hayward drawing is referenced but was not measured.",
+    "decision": "Separate the north plaza and earlier fenced phase. Do not apply current acreage to the original layout.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "MN02",
+    "area": "union_square",
+    "rights": "edition_review",
+    "outcome": "unresolved",
+    "evidence": [
+      "MNGUIDE",
+      "NPS",
+      "hist-west1874",
+      "hist-east1890"
+    ],
+    "finding": "The LOC map query was denied. NYPL labels west frontage between 16th and 17th and an east frontage at 15th. NPS locates the north change at 17th.",
+    "limit": "Photograph catalog titles cannot establish map bounds, plate revisions or easements.",
+    "decision": "Hold historical parcel geometry for indexed street atlases.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "MN03",
+    "area": "union_square",
+    "rights": "edition_review",
+    "outcome": "observed",
+    "evidence": [
+      "IAM",
+      "IAX",
+      "Atrowsgeneraldir1905p1trow",
+      "BRONXDIR",
+      "LPC1537",
+      "hist-broadway",
+      "hist-west1924",
+      "hist-west1928"
+    ],
+    "finding": "Trow 1905 part 1 OCR lines 14345 and 15790 places publishing and printing listings at 31 Union Sq W. LP-1537 describes a bank and office tower built 1902–03.",
+    "limit": "The business-directory search includes Queens titles. A listing may refer to an office upstairs. The NYPL western views have other dates.",
+    "decision": "Allow mixed office uses in the research record. No sign copy, specific entrance, or ground-floor business assigned.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "MN04",
+    "area": "union_square",
+    "rights": "edition_review",
+    "outcome": "observed",
+    "evidence": [
+      "CAMN",
+      "IAMNEWS",
+      "MARCH",
+      "IAsim_new-york-times_1882-09-05_31_9671",
+      "IAsim_new-york-times_1882-09-06_31_9672",
+      "TIMES05",
+      "TIMES06",
+      "NPS"
+    ],
+    "finding": "NY Times issues 9671 and 9672, September 5–6 1882, OCR 17355–65 and 16400–07 agree on Broadway to 14th, Fourth Avenue, 17th and Fifth. The report places review in the cottage on Union Square plaza. NPS p. 4 identifies the north pavilion.",
+    "limit": "Announcement and report are the same newspaper. No page image, labor-paper check or dimensioned stand plan. LOC access denied.",
+    "decision": "Preserve route sequence and historical focal point separately from the modern pavilion. Avoid crowd counts or exact lane placement.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "MN05",
+    "area": "union_square",
+    "rights": "frame_review",
+    "outcome": "unresolved",
+    "evidence": [
+      "MNAIR",
+      "BROOKLYN",
+      "hist-south1924",
+      "NPS"
+    ],
+    "finding": "Brooklyn 123124 labels Union Square, 14th and the oblique road grid. NYPL indexes Broadway at 14th in 1924.",
+    "limit": "The federal quadrangle cites 1940 photography. It has neither 1924 nor 1951 seam or timing information. The NAIP query timed out.",
+    "decision": "Use only as a coarse comparison. No flight or kiosk placement inferred.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "MN06",
+    "area": "union_square",
+    "rights": "finding_aid",
+    "outcome": "observed",
+    "evidence": [
+      "IRT2",
+      "IAinterboroughrapi00interich",
+      "IRT1904",
+      "NPS",
+      "MTAREF"
+    ],
+    "finding": "Interborough Rapid Transit 1904 OCR 1485–89 reports rock on the west of Fourth Avenue at Union Square. Lines 1654–60 describe two central conduit tracks north of the square. NPS p. 6 describes grade work in 1915 and again in 1935–36 for a concourse.",
+    "limit": "The first source describes construction. Neither gives absolute finished grades for the later stations.",
+    "decision": "Keep utility, subway and surface stages separate. Do not extrapolate a constant height offset.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "MN07",
+    "area": "union_square",
+    "rights": "item_review",
+    "outcome": "observed",
+    "evidence": [
+      "NPS",
+      "MON",
+      "hist-fountain",
+      "hist-washington",
+      "hist-lafayette"
+    ],
+    "finding": "NRIS pp. 5–6 places Washington and Lincoln moves in 1931–36. Parks 1676 gives Washington overall 26 ft 4 in. Lincoln 913 has 8 ft figure and 11½ ft pedestal. Fountain 797 has total height 19 ft.",
+    "limit": "Lafayette dedication differs between NPS July 4 and Parks 884 September 6, 1876. NPS Liberty Pole 1924–26 at 80 ft and Parks 766 Independence Flagstaff 1930 at 100 ft need phase and identity checks.",
+    "decision": "Retain two date claims and both pole hypotheses. No exact moving day or combined pole geometry.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "MN08",
+    "area": "union_square",
+    "rights": "item_review",
+    "outcome": "metadata",
+    "evidence": [
+      "hist-abbott",
+      "hist-park1931",
+      "hist-undated"
+    ],
+    "finding": "NYPL catalogs Abbott CNY 80 as 1002-E5 in 1936 and the park view 1002-B4 in 1931. The general Union Square title also appears on 1003-F1.",
+    "limit": "Two canvases per record cannot establish camera heading or two independent dates. No image inspection permitted here.",
+    "decision": "Keep each catalog record distinct and hold the camera match.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "MN09",
+    "area": "union_square",
+    "rights": "item_review",
+    "outcome": "observed",
+    "evidence": [
+      "LPC",
+      "LPC1539",
+      "LPC1945",
+      "LPC2490",
+      "FP",
+      "AP",
+      "BIS",
+      "NOW"
+    ],
+    "finding": "LP-1539 identifies the Century Building built 1880–81, LP-1945 Union Square Savings Bank 1905–07 and LP-2490 Tammany Hall 1928–29. BINs 1016130, 1017788 and 1017839 have footprint years 1881, 1907 and 1929 respectively.",
+    "limit": "Current height fields and job filings do not describe original roof profiles. Agreement with completion year may reflect shared sources.",
+    "decision": "Use construction intervals for comparison. Separate later roof and entrance changes.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "MN10",
+    "area": "union_square",
+    "rights": "facts_only",
+    "outcome": "observed",
+    "evidence": [
+      "PLAZA",
+      "LPC1537",
+      "BAP",
+      "FP",
+      "LOT"
+    ],
+    "finding": "LP-1537 gives 31 Union Square West a/k/a 19–23 East 16th on block 844 lot 17 and describes a limestone tower and bowed granite-column portico. Two 1902 records share the parcel and address. DOITT 45280/BIN 1078690 is 57.51 ft and 74013/BIN 1078701 is 199.18 ft.",
+    "limit": "An address does not disambiguate the structures. Architectural coverage of each polygon remains unresolved.",
+    "decision": "Do not flatten the lot or assign the tower height to both.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "MN11",
+    "area": "union_square",
+    "rights": "citation_only",
+    "outcome": "metadata",
+    "evidence": [
+      "hist-klein",
+      "NY723606f-b",
+      "hist-east1928",
+      "NY723619f-b",
+      "hist-east1933",
+      "LPC2490",
+      "OLDINDEX"
+    ],
+    "finding": "S. Klein 1002-F1 to F3 share one 1933 NYPL record. 1003-C1/C2 share a 1928 record for 36–44 and 46–48. The 17th Street east corner is separately cataloged in 1933.",
+    "limit": "OldNYC suffixes repeat manifest URLs. Its date lists include other years. Catalog years cannot verify exposure, tenant range or sign design.",
+    "decision": "Count each primary record once and keep corner identity open across the 1928–29 Tammany Hall build.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "MN12",
+    "area": "union_square",
+    "rights": "facts_only",
+    "outcome": "observed",
+    "evidence": [
+      "hist-market",
+      "NPS"
+    ],
+    "finding": "GrowNYC dates market origins to 1976. Current listed market hours are Monday, Wednesday, Friday, Saturday 08:00–18:00 with December 25, 2026 and January 1, 2027 holiday closures. NPS p. 6 lists Wednesdays and Saturdays in its period.",
+    "limit": "No year-by-year calendar verified. Compost hours differ and live pages change.",
+    "decision": "Treat the current local schedule and exceptions as a dated overlay. Do not repeat four days back to 1976.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "MN13",
+    "area": "union_square",
+    "rights": "edition_review",
+    "outcome": "observed",
+    "evidence": [
+      "MNMAP",
+      "MNTOPO",
+      "BROOKLYN"
+    ],
+    "finding": "The 1947 Brooklyn 1:24,000 GeoTIFF 123124 covers Union Square despite its title. The sheet credits 1940 aerials, 1942 road data and a 1943 AMS source. A 1947 grid and margin revision is printed.",
+    "limit": "Earlier and later editions remain catalog candidates only. Labels obscure some paths and intersections.",
+    "decision": "Use the 1947 edition as regional context with separate source years. No parcel tracing.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "MN14",
+    "area": "union_square",
+    "rights": "finding_aid",
+    "outcome": "observed",
+    "evidence": [
+      "NPS",
+      "RECORD",
+      "NOV"
+    ],
+    "finding": "NRIS p. 6 attributes statue restoration and general work to Parks over 1987–93 and the north plaza to DOT. The digital City Record minimum start_date is 2003-01-02 in this snapshot.",
+    "limit": "The 25 filtered modern notices cannot resolve 1987–93 sequences. A missing procurement entry cannot prove absence.",
+    "decision": "Keep the interval, separate agencies and hold individual restoration dates.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "MN15",
+    "area": "union_square",
+    "rights": "facts_only",
+    "outcome": "observed",
+    "evidence": [
+      "MTA",
+      "MTAREF",
+      "NPS"
+    ],
+    "finding": "Twelve 14 St-Union Sq entrance records occur within the window, ten stairs and two street easements. IDs span complexes 602 and 607 and stations 406, 117 and 12.",
+    "limit": "Entrance rows may share physical infrastructure. The 1915 northwest sign described by NPS lacks coordinate continuity.",
+    "decision": "Retain station keys and inspect duplicate portals before making stair meshes.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "MN16",
+    "area": "union_square",
+    "rights": "facts_only",
+    "outcome": "observed",
+    "evidence": [
+      "PARK",
+      "MTREE",
+      "MFORMS",
+      "NPS"
+    ],
+    "finding": "The M089-area rectangle yields 249 census rows from 2015 including 236 alive, ten dead and three stumps. Forestry reports 498 points in the rectangle. NPS describes mature deciduous planting.",
+    "limit": "Neither rectangular count isolates the park. No individual planting contracts or historical tree links were obtained.",
+    "decision": "Keep dates and survey populations distinct and omit inferred individual historical trees.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "QN01",
+    "area": "astoria_33_31",
+    "rights": "edition_review",
+    "outcome": "metadata",
+    "evidence": [
+      "GAHS",
+      "hist-gahs"
+    ],
+    "finding": "Greater Astoria Historical Society describes Long Island City maps, atlases, photographs and newspapers in its research and collection guides.",
+    "limit": "No numbered Hyde, Bromley or Sanborn index page verified for this junction.",
+    "decision": "Require a dated edition and street crosswalk before tracing pre-numbering lots.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "QN02",
+    "area": "astoria_33_31",
+    "rights": "finding_aid",
+    "outcome": "observed",
+    "evidence": [
+      "hist-bureau",
+      "QNST",
+      "QAP"
+    ],
+    "finding": "The Queens bureau lists house-number certification. Street segment 9130 carries the 33- ranges and 9131 the 32- ranges on 31 Ave. Segments 24511 and 190748 carry 31- and 30- ranges on 33 St.",
+    "limit": "Modern segment identifiers cannot establish the renumbering date or old street spelling.",
+    "decision": "Use ranges to reject swapped street and avenue labels. Hold historic aliases for a certificate.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "QN03",
+    "area": "astoria_33_31",
+    "rights": "edition_review",
+    "outcome": "unresolved",
+    "evidence": [
+      "IAQ",
+      "Atrowbusinessdire1908newy",
+      "QUEENSDIR",
+      "hist-crossing"
+    ],
+    "finding": "Trow business directory for Queens 1908 includes Long Island City listings on Grand Avenue and Newtown Road. The volume also contains Brooklyn entries. No matching Presbyterian listing verified.",
+    "limit": "1908 predates the sought 1924–31 editions. A denomination and an unmatched street token are insufficient.",
+    "decision": "Do not assign an institution or convert old addresses to modern parcels.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "QN04",
+    "area": "astoria_33_31",
+    "rights": "citation_only",
+    "outcome": "metadata",
+    "evidence": [
+      "hist-crossing"
+    ],
+    "finding": "NYPL UUID 18d9d0d0-c556-012f-3371-58d385a7bc34 catalogs 1070-E7 as Queens 33rd Street at 31st Avenue in 1927. The manifest has two canvases and a NYPL-managed rights statement.",
+    "limit": "No pixels, inferred camera side, church identity or second independent exposure.",
+    "decision": "Allow the catalog citation only and hold all visual derivatives.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "QN05",
+    "area": "astoria_33_31",
+    "rights": "citation_only",
+    "outcome": "rejected",
+    "evidence": [
+      "hist-west",
+      "hist-drive",
+      "hist-drivepair",
+      "hist-east",
+      "hist-crossing"
+    ],
+    "finding": "1070-A1 is 31st Street at 31st Avenue with an approximate 1870–1980 span. A2–A5 point to 30th Drive. 1069-D6 names 36th Street with a questionable 1927 date.",
+    "limit": "The secondary 1931 suggestion cannot narrow A1. None names both target streets.",
+    "decision": "Reject all four neighboring records as direct corner evidence.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "QN06",
+    "area": "astoria_33_31",
+    "rights": "frame_review",
+    "outcome": "unresolved",
+    "evidence": [
+      "QNAIR",
+      "CENTRAL",
+      "QNTOPO",
+      "QAP"
+    ],
+    "finding": "Central Park 122894 shows the diagonal street grid and a distinct crosshatched corridor west of the study intersection. The compiled map credits 1941 photography.",
+    "limit": "No courtyard or roof heights are separable here. TNM NAIP request timed out and cannot replace 1924 or 1951 ortho work.",
+    "decision": "Retain broad corridor context only. No historical building survival classification.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "QN07",
+    "area": "astoria_33_31",
+    "rights": "facts_only",
+    "outcome": "observed",
+    "evidence": [
+      "AP",
+      "QAP",
+      "FP",
+      "XFP",
+      "LOT"
+    ],
+    "finding": "BBL 4006160072 has two buildings. 30-94 33 St points to 4430931. 4430932 carries 30-98 33 St and 32-17 31 Ave. Other pairings are 4009053 at 30-95/33-01, 4008438 at 31-04/32-18 and 4008898 at 31-05 and 31-07/33-02, ordered 33 St then 31 Ave.",
+    "limit": "AP records are address associations, not verified entrances. Construction years and party walls require separate evidence.",
+    "decision": "Reject 30-94 as the address of 4430932. Preserve both building IDs on the lot.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "QN08",
+    "area": "astoria_33_31",
+    "rights": "finding_aid",
+    "outcome": "observed",
+    "evidence": [
+      "QNRAIL",
+      "QNRAILBIG",
+      "QNLINES",
+      "MTAREF",
+      "CENTRAL"
+    ],
+    "finding": "The original railroad-structure query returned zero. Widening west yields nine structure and nine line features. Nearest distances from the 33 St × 31 Ave anchor are 269.90 m to structure 10214000298 and 153.77 m to line 10241001055 in EPSG:32618.",
+    "limit": "Distances are to sampled geometries in a bounded query. They do not measure pier spacing or 1910–50 alignment. No historical viaduct sections verified.",
+    "decision": "Exclude the elevated from the target intersection. Seek original sections for the western corridor.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "QN09",
+    "area": "astoria_33_31",
+    "rights": "citation_only",
+    "outcome": "unresolved",
+    "evidence": [
+      "NYPAPER",
+      "CAQN",
+      "IAQNEWS",
+      "QUEENSDIR"
+    ],
+    "finding": "A title search returned three candidates including an Astoria, Oregon church item. No local dated dedication report verified. Newspaper portals denied access.",
+    "limit": "Place-name collisions make the church title alone unsafe. Directory evidence remains inconclusive.",
+    "decision": "Leave identity, relocation and use dates unassigned.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "QN10",
+    "area": "astoria_33_31",
+    "rights": "edition_review",
+    "outcome": "observed",
+    "evidence": [
+      "QNTOPO",
+      "CENTRAL"
+    ],
+    "finding": "The Central Park sheet 122894 includes Queens. Printed legend credits 1943 road data and US Army Air Force 1941 photography. The map uses a NAD27 transverse Mercator grid. The 31st label and tilted grid are visible.",
+    "limit": "The sheet is a 1947 edition. Harlem and later Central Park sheets remain catalog-only. A generalized line symbol cannot establish pier geometry.",
+    "decision": "Use for regional orientation with explicit vintage labels. No building-level registration.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "QN11",
+    "area": "astoria_33_31",
+    "rights": "facts_only",
+    "outcome": "observed",
+    "evidence": [
+      "hist-neighbors",
+      "hist-collective",
+      "DOT"
+    ],
+    "finding": "The organizer places the two-block closure at 33rd–35th in 2020, a curb extension and bike parking at 34th in 2022 and a workshop on September 14 in the 2023 timeline.",
+    "limit": "Organizer history is distinct from construction acceptance. Seasonal closures include operational exceptions.",
+    "decision": "Separate the temporary program from permanent work and do not move the 34th treatment to 33rd.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "QN12",
+    "area": "astoria_33_31",
+    "rights": "item_review",
+    "outcome": "observed",
+    "evidence": [
+      "DOT",
+      "QNEV"
+    ],
+    "finding": "June 2024 DOT slide 25 proposes eastbound contraflow and a westbound shared lane from 31st to 33rd. Slide 27 proposes expanded pedestrian space and chicanes for 33rd–35th. Slide 30 describes 12:00–20:00 weekends.",
+    "limit": "No scaled cross section confirmed for this corner. Proposed treatment positions await engineering detail.",
+    "decision": "Separate the gateway and shared segment. Do not render the design as a 2024 as-built.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "QN13",
+    "area": "astoria_33_31",
+    "rights": "facts_only",
+    "outcome": "observed",
+    "evidence": [
+      "DOT25",
+      "QNBIKE",
+      "hist-collective",
+      "QNEV"
+    ],
+    "finding": "DOT announced the 33rd–35th shared street on July 3, 2025. Segments 0067779, 0067781 and 0067896 switch from a Class III record to Class II effective 2025-09-23 in the facility inventory.",
+    "limit": "The press date precedes the inventory transition. Neither establishes the exact paint day. The organizer reports season seven has ended.",
+    "decision": "Store announcement, inventory validity and closure sessions independently.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "QN14",
+    "area": "astoria_33_31",
+    "rights": "consent",
+    "outcome": "blocked",
+    "evidence": [
+      "HOLD_QPL"
+    ],
+    "finding": "The queue records a previous 403 at Queens Public Library. No fresh restricted request or outreach made.",
+    "limit": "No consent, finding-aid identifier or locally grounded testimony available from this route.",
+    "decision": "Withhold oral histories and photographs pending authorized review.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "QN15",
+    "area": "astoria_33_31",
+    "rights": "facts_only",
+    "outcome": "observed",
+    "evidence": [
+      "QNEV",
+      "DOT",
+      "hist-collective"
+    ],
+    "finding": "Open Streets objects 214 and 215 cover 0067781 and 0067896 on 31 Avenue from 33 to 35. Both approvedFull for Saturdays and Sundays 12:00–20:00, April 6–December 29, 2024.",
+    "limit": "Interpret as local New York wall time. Permit validity cannot confirm attendance, cancellations or another season.",
+    "decision": "Represent one program across two segments. No automatic renewal.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  },
+  {
+    "id": "QN16",
+    "area": "astoria_33_31",
+    "rights": "facts_only",
+    "outcome": "observed",
+    "evidence": [
+      "QNSEAT",
+      "QNRACK",
+      "QNRAMP",
+      "QRAMP",
+      "QTREE",
+      "DOT"
+    ],
+    "finding": "DOT lists backed seat BB2-2013-0527 on 31 Avenue between 34 and 33 installed June 11, 2013. The ramp query corrected to ramp_running_slope_total returns eight ramps on four corners. A broader window includes 21 small hoop and 11 bike corral rows, plus 50 live trees and one stump in 2015.",
+    "limit": "The initial ramp field returned 400. Inventory point counts need object grouping and curb checks. No current planter placement verified.",
+    "decision": "Keep the seat, ramp and rack inventory separate from movable tables and event props.",
+    "export_allowed_public_tiles": false,
+    "accepted_for_geometry": false
+  }
+]

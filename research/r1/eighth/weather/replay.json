@@ -1,0 +1,398 @@
+{
+  "failed": 0,
+  "cases": [
+    {
+      "test": "Preset evidence qualifications",
+      "passed": true,
+      "evidence": [
+        "1888-03-13 Blizzard",
+        "1924-06-15 Summer",
+        "1941-02-01 Library inspection",
+        "1977-07-13 Blackout",
+        "1977-10-05 Carter",
+        "1996-10-20 Precipitation"
+      ]
+    },
+    {
+      "test": "Library public inspection and station scope",
+      "passed": true,
+      "evidence": {
+        "label": "1941-02-01 Library inspection",
+        "title": "Central Library public inspection. Limited service began February 3. Central Park snow depth was 51 mm."
+      }
+    },
+    {
+      "test": "Library inspection · measured depth",
+      "passed": true,
+      "evidence": {
+        "iso": "1941-02-01",
+        "tminC": -6.1,
+        "tmaxC": 2.2,
+        "prcpMm": 0,
+        "snowMm": 0,
+        "snwdEffMm": 51,
+        "gdd10Cum": 0,
+        "snowCover": 0.425,
+        "rainWetness": 0,
+        "isBlackout": false,
+        "steam": 1,
+        "ice": true,
+        "badge": "1941-02-01 · Central Park · -6.1 / 2.2 °C · Snow depth 51 mm",
+        "details": "NOAA USW00094728 · 1869-01-01 to 2026-12-16."
+      }
+    },
+    {
+      "test": "After cutoff · no residual ice or steam",
+      "passed": true,
+      "evidence": {
+        "iso": "2026-12-17",
+        "tminC": null,
+        "tmaxC": null,
+        "prcpMm": null,
+        "snowMm": null,
+        "snwdEffMm": null,
+        "gdd10Cum": null,
+        "snowCover": 0,
+        "rainWetness": 0,
+        "isBlackout": false,
+        "steam": 0,
+        "ice": false,
+        "badge": "2026-12-17 · Central Park · Weather unavailable",
+        "details": "NOAA USW00094728 · 1869-01-01 to 2026-12-16. Selected day outside the station record."
+      }
+    },
+    {
+      "test": "Synthesized depth distinguished",
+      "passed": true,
+      "evidence": {
+        "iso": "1888-03-13",
+        "tminC": -14.4,
+        "tmaxC": -11.1,
+        "prcpMm": 0,
+        "snowMm": 76,
+        "snwdEffMm": 330,
+        "gdd10Cum": 0,
+        "snowCover": 1,
+        "rainWetness": 0,
+        "isBlackout": false,
+        "steam": 1,
+        "ice": true,
+        "badge": "1888-03-13 · Central Park · -14.4 / -11.1 °C · Snowfall 76 mm · Estimated depth 330 mm",
+        "details": "NOAA USW00094728 · 1869-01-01 to 2026-12-16. Snow depth estimated from earlier snow, snowfall and melt."
+      }
+    },
+    {
+      "test": "Warm · precip is a daily total",
+      "passed": true,
+      "evidence": {
+        "iso": "1996-10-20",
+        "tminC": 8.3,
+        "tmaxC": 15,
+        "prcpMm": 3.8,
+        "snowMm": 0,
+        "snwdEffMm": null,
+        "gdd10Cum": 1830.5,
+        "snowCover": 0,
+        "rainWetness": 0.8540000000000001,
+        "isBlackout": false,
+        "steam": 0,
+        "ice": false,
+        "badge": "1996-10-20 · Central Park · 8.3 / 15 °C · Precip 3.8 mm",
+        "details": "NOAA USW00094728 · 1869-01-01 to 2026-12-16."
+      }
+    },
+    {
+      "test": "Before coverage · no lingering wetness",
+      "passed": true,
+      "evidence": {
+        "iso": "1856-01-01",
+        "tminC": null,
+        "tmaxC": null,
+        "prcpMm": null,
+        "snowMm": null,
+        "snwdEffMm": null,
+        "gdd10Cum": null,
+        "snowCover": 0,
+        "rainWetness": 0,
+        "isBlackout": false,
+        "steam": 0,
+        "ice": false,
+        "badge": "1856-01-01 · Central Park · Weather unavailable",
+        "details": "NOAA USW00094728 · 1869-01-01 to 2026-12-16. Selected day outside the station record."
+      }
+    },
+    {
+      "test": "Missing temperature with independent PRCP",
+      "passed": true,
+      "evidence": {
+        "iso": "1869-05-02",
+        "tminC": null,
+        "tmaxC": null,
+        "prcpMm": 17.8,
+        "snowMm": 0,
+        "snwdEffMm": null,
+        "gdd10Cum": null,
+        "snowCover": 0,
+        "rainWetness": 0,
+        "isBlackout": false,
+        "steam": 0,
+        "ice": false,
+        "badge": "1869-05-02 · Central Park · Temperature unavailable · Precip 17.8 mm",
+        "details": "NOAA USW00094728 · 1869-01-01 to 2026-12-16."
+      }
+    },
+    {
+      "test": "Flagged daily range withheld",
+      "passed": true,
+      "evidence": {
+        "iso": "1897-02-07",
+        "tminC": null,
+        "tmaxC": null,
+        "prcpMm": 4.3,
+        "snowMm": 0,
+        "snwdEffMm": null,
+        "gdd10Cum": null,
+        "snowCover": 0,
+        "rainWetness": 0,
+        "isBlackout": false,
+        "steam": 0,
+        "ice": false,
+        "badge": "1897-02-07 · Central Park · Temperature unavailable · Precip 4.3 mm",
+        "details": "NOAA USW00094728 · 1869-01-01 to 2026-12-16."
+      }
+    },
+    {
+      "test": "Flagged positive snow depth withheld",
+      "passed": true,
+      "evidence": {
+        "iso": "2001-01-23",
+        "tminC": -3.3,
+        "tmaxC": 2.8,
+        "prcpMm": 0,
+        "snowMm": null,
+        "snwdEffMm": null,
+        "gdd10Cum": 0,
+        "snowCover": 0,
+        "rainWetness": 0,
+        "isBlackout": false,
+        "steam": 1,
+        "ice": true,
+        "badge": "2001-01-23 · Central Park · -3.3 / 2.8 °C",
+        "details": "NOAA USW00094728 · 1869-01-01 to 2026-12-16. Snowfall unavailable."
+      }
+    },
+    {
+      "test": "Suspect model seed excluded on later date",
+      "passed": true,
+      "evidence": {
+        "iso": "1875-02-03",
+        "tminC": -3.3,
+        "tmaxC": 11.1,
+        "prcpMm": 12.2,
+        "snowMm": 0,
+        "snwdEffMm": null,
+        "gdd10Cum": 0,
+        "snowCover": 0,
+        "rainWetness": 0,
+        "isBlackout": false,
+        "steam": 1,
+        "ice": true,
+        "badge": "1875-02-03 · Central Park · -3.3 / 11.1 °C · Precip 12.2 mm",
+        "details": "NOAA USW00094728 · 1869-01-01 to 2026-12-16."
+      }
+    },
+    {
+      "test": "Mixed precipitation does not assert rain",
+      "passed": true,
+      "evidence": {
+        "iso": "1888-03-12",
+        "tminC": -13.3,
+        "tmaxC": 0.6,
+        "prcpMm": 36.8,
+        "snowMm": 419,
+        "snwdEffMm": 254,
+        "gdd10Cum": 0,
+        "snowCover": 1,
+        "rainWetness": 0,
+        "isBlackout": false,
+        "steam": 1,
+        "ice": true,
+        "badge": "1888-03-12 · Central Park · -13.3 / 0.6 °C · Precip 36.8 mm · Snowfall 419 mm · Snow depth 254 mm",
+        "details": "NOAA USW00094728 · 1869-01-01 to 2026-12-16."
+      }
+    },
+    {
+      "test": "Quality-flagged positive summer snowfall withheld",
+      "passed": true,
+      "evidence": {
+        "iso": "1937-06-14",
+        "tminC": 16.1,
+        "tmaxC": 30,
+        "prcpMm": 18,
+        "snowMm": null,
+        "snwdEffMm": null,
+        "gdd10Cum": 468.7,
+        "snowCover": 0,
+        "rainWetness": 0,
+        "isBlackout": false,
+        "steam": 0,
+        "ice": false,
+        "badge": "1937-06-14 · Central Park · 16.1 / 30 °C · Precip 18 mm",
+        "details": "NOAA USW00094728 · 1869-01-01 to 2026-12-16. Snowfall unavailable."
+      }
+    },
+    {
+      "test": "Blackout lighting separate from weather",
+      "passed": true,
+      "evidence": {
+        "iso": "1977-07-13",
+        "tminC": 22.8,
+        "tmaxC": 33.9,
+        "prcpMm": 0,
+        "snowMm": 0,
+        "snwdEffMm": null,
+        "gdd10Cum": 948.6,
+        "snowCover": 0,
+        "rainWetness": 0,
+        "isBlackout": true,
+        "steam": 0,
+        "ice": false,
+        "badge": "1977-07-13 · Central Park · 22.8 / 33.9 °C · Blackout · 21:36 EDT",
+        "details": "NOAA USW00094728 · 1869-01-01 to 2026-12-16."
+      }
+    },
+    {
+      "test": "Coverage includes final daily row",
+      "passed": true,
+      "evidence": {
+        "iso": "2026-12-16",
+        "tminC": 2.8,
+        "tmaxC": 13.9,
+        "prcpMm": 2.8,
+        "snowMm": 0,
+        "snwdEffMm": null,
+        "gdd10Cum": 2242.1,
+        "snowCover": 0,
+        "rainWetness": 0.774,
+        "isBlackout": false,
+        "steam": 1,
+        "ice": false,
+        "badge": "2026-12-16 · Central Park · 2.8 / 13.9 °C · Precip 2.8 mm",
+        "details": "NOAA USW00094728 · 1869-01-01 to 2026-12-16."
+      }
+    },
+    {
+      "test": "Year end has no data",
+      "passed": true,
+      "evidence": {
+        "iso": "2026-12-31",
+        "tminC": null,
+        "tmaxC": null,
+        "prcpMm": null,
+        "snowMm": null,
+        "snwdEffMm": null,
+        "gdd10Cum": null,
+        "snowCover": 0,
+        "rainWetness": 0,
+        "isBlackout": false,
+        "steam": 0,
+        "ice": false,
+        "badge": "2026-12-31 · Central Park · Weather unavailable",
+        "details": "NOAA USW00094728 · 1869-01-01 to 2026-12-16. Selected day outside the station record."
+      }
+    },
+    {
+      "test": "All station dates screened",
+      "passed": true,
+      "evidence": {
+        "dates": 57693,
+        "missingTemperature": 74,
+        "missingSnowfall": 178,
+        "snowfall": 2151,
+        "observedDepth": 2638,
+        "modelDepth": 1575,
+        "wet": 15315
+      }
+    },
+    {
+      "test": "HTTP failure",
+      "passed": true,
+      "evidence": {
+        "iso": "1941-02-01",
+        "tminC": null,
+        "tmaxC": null,
+        "prcpMm": null,
+        "snowMm": null,
+        "snwdEffMm": null,
+        "gdd10Cum": null,
+        "snowCover": 0,
+        "rainWetness": 0,
+        "isBlackout": false,
+        "steam": 0,
+        "ice": false,
+        "badge": "1941-02-01 · Central Park · Weather unavailable",
+        "details": "NOAA USW00094728 unavailable. Reload to retry."
+      }
+    },
+    {
+      "test": "Truncated gzip",
+      "passed": true,
+      "evidence": {
+        "iso": "1941-02-01",
+        "tminC": null,
+        "tmaxC": null,
+        "prcpMm": null,
+        "snowMm": null,
+        "snwdEffMm": null,
+        "gdd10Cum": null,
+        "snowCover": 0,
+        "rainWetness": 0,
+        "isBlackout": false,
+        "steam": 0,
+        "ice": false,
+        "badge": "1941-02-01 · Central Park · Weather unavailable",
+        "details": "NOAA USW00094728 unavailable. Reload to retry."
+      }
+    },
+    {
+      "test": "Wrong station",
+      "passed": true,
+      "evidence": {
+        "iso": "1941-02-01",
+        "tminC": null,
+        "tmaxC": null,
+        "prcpMm": null,
+        "snowMm": null,
+        "snwdEffMm": null,
+        "gdd10Cum": null,
+        "snowCover": 0,
+        "rainWetness": 0,
+        "isBlackout": false,
+        "steam": 0,
+        "ice": false,
+        "badge": "1941-02-01 · Central Park · Weather unavailable",
+        "details": "NOAA USW00094728 unavailable. Reload to retry."
+      }
+    },
+    {
+      "test": "Altered day",
+      "passed": true,
+      "evidence": {
+        "iso": "1941-02-01",
+        "tminC": null,
+        "tmaxC": null,
+        "prcpMm": null,
+        "snowMm": null,
+        "snwdEffMm": null,
+        "gdd10Cum": null,
+        "snowCover": 0,
+        "rainWetness": 0,
+        "isBlackout": false,
+        "steam": 0,
+        "ice": false,
+        "badge": "1941-02-01 · Central Park · Weather unavailable",
+        "details": "NOAA USW00094728 unavailable. Reload to retry."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1246 @@
+{
+  "app": "bab725ae04faefe2559dcda3690e0c963091e64a21ecf68964d149c7b28cf803",
+  "browser": "156.0.8078.79",
+  "viewport": [
+    1440,
+    900
+  ],
+  "errors": [],
+  "areas": {
+    "charlotte_st": {
+      "scene": "637611007bc12ad871c0cf96d678dacdbc2d4db101a9ffb67fad68a17a103f15",
+      "damaged": {
+        "1924": {
+          "count": 6,
+          "subject_clear": true
+        }
+      },
+      "initial": {
+        "camera": {
+          "xyz": [
+            460.2949000000001,
+            -754.6495,
+            1101.9999999999993
+          ],
+          "quaternion": [
+            0.2910488397751762,
+            0.08304215311003652,
+            0.2615021515961115,
+            0.9165212481895754
+          ],
+          "projection": [
+            0.020258767449778683,
+            0,
+            0,
+            0,
+            0,
+            0.023809523809523808,
+            0,
+            0,
+            0,
+            0,
+            -0.0005001250312578145,
+            0,
+            0,
+            0,
+            -1.0005001250312577,
+            1
+          ],
+          "target": [
+            50.2949,
+            -94.6495,
+            2
+          ]
+        },
+        "center": [
+          50.2949,
+          -94.6495
+        ],
+        "width": 108,
+        "visible": 18,
+        "bbox_only": [],
+        "selection": {
+          "id": "bldg_bx_b2966_2010282",
+          "present": true,
+          "label": "1565 CHARLOTTE STREET \u00b7 2010282 \u00b7 In model"
+        }
+      },
+      "triangles": 5484,
+      "mask_touch_home": {
+        "1924": false
+      },
+      "picks": [
+        {
+          "test": "clear initial selection",
+          "view": "plan",
+          "xy": [
+            1145.556,
+            380.966
+          ],
+          "point": [
+            34.0,
+            -91.0
+          ],
+          "id": "",
+          "present": false,
+          "label": "No selection \u00b7 Pick a shape in either view"
+        },
+        {
+          "test": "2010282 footprint",
+          "view": "plan",
+          "xy": [
+            1209.885,
+            394.751
+          ],
+          "point": [
+            50.24016584365401,
+            -94.4801
+          ],
+          "id": "bldg_bx_b2966_2010282",
+          "present": true,
+          "label": "1565 CHARLOTTE STREET \u00b7 2010282 \u00b7 In model"
+        },
+        {
+          "test": "2010282 empty ray",
+          "view": "3d",
+          "xy": [
+            274.177,
+            441.85
+          ],
+          "point": null,
+          "id": "",
+          "present": false,
+          "label": "No selection \u00b7 Pick a shape in either view"
+        },
+        {
+          "test": "2010282 surface",
+          "view": "3d",
+          "xy": [
+            490.027,
+            461.847
+          ],
+          "point": [
+            50.24016584365398,
+            -94.48009999999988,
+            5.539999999999964
+          ],
+          "id": "bldg_bx_b2966_2010282",
+          "present": true,
+          "label": "1565 CHARLOTTE STREET \u00b7 2010282 \u00b7 In model"
+        },
+        {
+          "test": "2010282 empty plan",
+          "view": "plan",
+          "xy": [
+            1145.556,
+            380.966
+          ],
+          "point": [
+            34.0,
+            -91.0
+          ],
+          "id": "",
+          "present": false,
+          "label": "No selection \u00b7 Pick a shape in either view"
+        }
+      ],
+      "plan_frame": {
+        "file": "charlotte_st-map.jpg",
+        "sha256": "8c170c20158e5d574b8cc62069de73a649593f49c75e4415ac95a2c2e8c6b7c7"
+      },
+      "scene_frame": {
+        "file": "charlotte_st-surface.jpg",
+        "sha256": "8c170c20158e5d574b8cc62069de73a649593f49c75e4415ac95a2c2e8c6b7c7"
+      },
+      "withdrawn_clicks": [
+        {
+          "day": "1984-02-29",
+          "xy": [
+            1209.885,
+            394.751
+          ],
+          "view": "plan",
+          "id": "",
+          "present": false,
+          "label": "No selection \u00b7 Pick a shape in either view"
+        },
+        {
+          "day": "1984-02-29",
+          "xy": [
+            490.027,
+            461.847
+          ],
+          "view": "3d",
+          "id": "",
+          "present": false,
+          "label": "No selection \u00b7 Pick a shape in either view"
+        }
+      ],
+      "withheld_frame": {
+        "file": "charlotte_st-withheld.jpg",
+        "sha256": "000183e8353d8d0ffd06bea75e1552716f8ead94d13437e9d259c161c55acee1"
+      },
+      "dates": [
+        {
+          "day": "1984-02-29",
+          "visible": "",
+          "phase": null,
+          "id": "bldg_bx_b2966_2010282",
+          "present": false,
+          "label": "1565 CHARLOTTE STREET \u00b7 2010282 \u00b7 No supported start by this date"
+        },
+        {
+          "day": "1985-11-21",
+          "visible": "",
+          "phase": null,
+          "id": "bldg_bx_b2966_2010282",
+          "present": false,
+          "label": "1565 CHARLOTTE STREET \u00b7 2010282 \u00b7 No supported start by this date"
+        },
+        {
+          "day": "1985-12-31",
+          "visible": "",
+          "phase": null,
+          "id": "bldg_bx_b2966_2010282",
+          "present": false,
+          "label": "1565 CHARLOTTE STREET \u00b7 2010282 \u00b7 No supported start by this date"
+        },
+        {
+          "day": "1986-01-01",
+          "visible": "1",
+          "phase": null,
+          "id": "bldg_bx_b2966_2010282",
+          "present": true,
+          "label": "1565 CHARLOTTE STREET \u00b7 2010282 \u00b7 In model"
+        },
+        {
+          "day": "2026-12-26",
+          "visible": "1",
+          "phase": null,
+          "id": "bldg_bx_b2966_2010282",
+          "present": true,
+          "label": "1565 CHARLOTTE STREET \u00b7 2010282 \u00b7 In model"
+        }
+      ],
+      "reset_and_reopen": true
+    },
+    "eastern_pkwy": {
+      "scene": "fd48490549c0a20bda26365b85a1db78fe6cbf4305ddcb1cef02fc27c4a22bfd",
+      "damaged": {
+        "1924": {
+          "count": 1,
+          "subject_clear": true
+        }
+      },
+      "initial": {
+        "camera": {
+          "xyz": [
+            -208.8057,
+            -1015.9220999999993,
+            353.0000000000001
+          ],
+          "quaternion": [
+            0.5770580100385928,
+            -0.026990418840615725,
+            -0.03813665246405454,
+            0.8153656640305278
+          ],
+          "projection": [
+            0.02502553626149132,
+            0,
+            0,
+            0,
+            0,
+            0.029411764705882353,
+            0,
+            0,
+            0,
+            0,
+            -0.0005001250312578145,
+            0,
+            0,
+            0,
+            -1.0005001250312577,
+            1
+          ],
+          "target": [
+            -118.80570000000003,
+            -55.9221,
+            13
+          ]
+        },
+        "center": [
+          -118.8057,
+          -55.9221
+        ],
+        "width": 100,
+        "visible": 1,
+        "bbox_only": [],
+        "selection": {
+          "id": "bldg_bk_gap_arch_1892",
+          "present": true,
+          "label": "Soldiers' and Sailors' Memorial Arch \u00b7 3347227 \u00b7 1901 study"
+        }
+      },
+      "triangles": 12621,
+      "mask_touch_home": {
+        "1924": false
+      },
+      "picks": [
+        {
+          "test": "clear initial selection",
+          "view": "plan",
+          "xy": [
+            1213.548,
+            318.754
+          ],
+          "point": [
+            -118.0,
+            -38.0
+          ],
+          "id": "",
+          "present": false,
+          "label": "No selection \u00b7 Pick a shape in either view"
+        },
+        {
+          "test": "3347227 footprint",
+          "view": "plan",
+          "xy": [
+            1210.074,
+            395.349
+          ],
+          "point": [
+            -118.81212014822279,
+            -55.90495
+          ],
+          "id": "bldg_bk_gap_arch_1892",
+          "present": true,
+          "label": "Soldiers' and Sailors' Memorial Arch \u00b7 3347227 \u00b7 1901 study"
+        },
+        {
+          "test": "3347227 empty ray",
+          "view": "3d",
+          "xy": [
+            274.177,
+            441.85
+          ],
+          "point": null,
+          "id": "",
+          "present": false,
+          "label": "No selection \u00b7 Pick a shape in either view"
+        },
+        {
+          "test": "3347227 surface",
+          "view": "3d",
+          "xy": [
+            383.019,
+            492.763
+          ],
+          "point": [
+            -128.2225089259386,
+            -63.1734285433447,
+            15.053922609101221
+          ],
+          "id": "bldg_bk_gap_arch_1892",
+          "present": true,
+          "label": "Soldiers' and Sailors' Memorial Arch \u00b7 3347227 \u00b7 1901 study"
+        },
+        {
+          "test": "3347227 empty plan",
+          "view": "plan",
+          "xy": [
+            1213.548,
+            318.754
+          ],
+          "point": [
+            -118.0,
+            -38.0
+          ],
+          "id": "",
+          "present": false,
+          "label": "No selection \u00b7 Pick a shape in either view"
+        },
+        {
+          "test": "bridge footprint",
+          "view": "plan",
+          "xy": [
+            1210.102,
+            395.422
+          ],
+          "point": [
+            -118.8057,
+            -55.9221
+          ],
+          "id": "bldg_bk_gap_arch_1892",
+          "present": true,
+          "label": "Soldiers' and Sailors' Memorial Arch \u00b7 3347227 \u00b7 1901 study"
+        },
+        {
+          "test": "through opening",
+          "view": "3d",
+          "xy": [
+            489.602,
+            575.922
+          ],
+          "point": null,
+          "id": "",
+          "present": false,
+          "label": "No selection \u00b7 Pick a shape in either view"
+        }
+      ],
+      "plan_frame": {
+        "file": "eastern_pkwy-map.jpg",
+        "sha256": "74bdd19fbe4d18d7c7cce6cfdbc28922879a144031409e7b0faeeefc55a09fdb"
+      },
+      "scene_frame": {
+        "file": "eastern_pkwy-surface.jpg",
+        "sha256": "74bdd19fbe4d18d7c7cce6cfdbc28922879a144031409e7b0faeeefc55a09fdb"
+      },
+      "withdrawn_clicks": [
+        {
+          "day": "1892-10-20",
+          "xy": [
+            1210.074,
+            395.349
+          ],
+          "view": "plan",
+          "id": "",
+          "present": false,
+          "label": "No selection \u00b7 Pick a shape in either view"
+        },
+        {
+          "day": "1892-10-20",
+          "xy": [
+            383.019,
+            492.763
+          ],
+          "view": "3d",
+          "id": "",
+          "present": false,
+          "label": "No selection \u00b7 Pick a shape in either view"
+        }
+      ],
+      "withheld_frame": {
+        "file": "eastern_pkwy-withheld.jpg",
+        "sha256": "2eb026e604c7abfcf621fccbe53e16d5783583501173b8f4543fd9ab95b80083"
+      },
+      "dates": [
+        {
+          "day": "1892-10-20",
+          "visible": "",
+          "phase": null,
+          "id": "bldg_bk_gap_arch_1892",
+          "present": false,
+          "label": "Soldiers' and Sailors' Memorial Arch \u00b7 3347227 \u00b7 Phase withheld"
+        },
+        {
+          "day": "1892-10-21",
+          "visible": "1",
+          "phase": 1892,
+          "id": "bldg_bk_gap_arch_1892",
+          "present": true,
+          "label": "Soldiers' and Sailors' Memorial Arch \u00b7 3347227 \u00b7 1892 study"
+        },
+        {
+          "day": "1898-01-01",
+          "visible": "",
+          "phase": null,
+          "id": "bldg_bk_gap_arch_1892",
+          "present": false,
+          "label": "Soldiers' and Sailors' Memorial Arch \u00b7 3347227 \u00b7 Phase withheld"
+        },
+        {
+          "day": "1898-12-30",
+          "visible": "",
+          "phase": null,
+          "id": "bldg_bk_gap_arch_1892",
+          "present": false,
+          "label": "Soldiers' and Sailors' Memorial Arch \u00b7 3347227 \u00b7 Phase withheld"
+        },
+        {
+          "day": "1898-12-31",
+          "visible": "1",
+          "phase": 1898,
+          "id": "bldg_bk_gap_arch_1892",
+          "present": true,
+          "label": "Soldiers' and Sailors' Memorial Arch \u00b7 3347227 \u00b7 1898 study"
+        },
+        {
+          "day": "1899-01-01",
+          "visible": "1",
+          "phase": 1898,
+          "id": "bldg_bk_gap_arch_1892",
+          "present": true,
+          "label": "Soldiers' and Sailors' Memorial Arch \u00b7 3347227 \u00b7 1898 study"
+        },
+        {
+          "day": "1900-05-01",
+          "visible": "",
+          "phase": null,
+          "id": "bldg_bk_gap_arch_1892",
+          "present": false,
+          "label": "Soldiers' and Sailors' Memorial Arch \u00b7 3347227 \u00b7 Phase withheld"
+        },
+        {
+          "day": "1900-12-31",
+          "visible": "1",
+          "phase": 1900,
+          "id": "bldg_bk_gap_arch_1892",
+          "present": true,
+          "label": "Soldiers' and Sailors' Memorial Arch \u00b7 3347227 \u00b7 1900 study"
+        },
+        {
+          "day": "1901-12-30",
+          "visible": "",
+          "phase": null,
+          "id": "bldg_bk_gap_arch_1892",
+          "present": false,
+          "label": "Soldiers' and Sailors' Memorial Arch \u00b7 3347227 \u00b7 Phase withheld"
+        },
+        {
+          "day": "1901-12-31",
+          "visible": "1",
+          "phase": 1901,
+          "id": "bldg_bk_gap_arch_1892",
+          "present": true,
+          "label": "Soldiers' and Sailors' Memorial Arch \u00b7 3347227 \u00b7 1901 study"
+        },
+        {
+          "day": "2026-12-26",
+          "visible": "1",
+          "phase": 1901,
+          "id": "bldg_bk_gap_arch_1892",
+          "present": true,
+          "label": "Soldiers' and Sailors' Memorial Arch \u00b7 3347227 \u00b7 1901 study"
+        }
+      ],
+      "reset_and_reopen": true
+    },
+    "union_square": {
+      "scene": "f46711d712ba863c8c211b3e7c23aa1b50b316277d453122abc5a7e8a537904d",
+      "damaged": {
+        "1924": {
+          "count": 54,
+          "subject_clear": true
+        },
+        "1951": {
+          "count": 21,
+          "subject_clear": true
+        }
+      },
+      "initial": {
+        "camera": {
+          "xyz": [
+            91.01059999999998,
+            -851.8854999999995,
+            921.7999999999993
+          ],
+          "quaternion": [
+            0.35175550383044935,
+            0.025153149706176752,
+            0.06674298278462522,
+            0.9333706438676207
+          ],
+          "projection": [
+            0.058680567785565844,
+            0,
+            0,
+            0,
+            0,
+            0.06896551724137931,
+            0,
+            0,
+            0,
+            0,
+            -0.0005001250312578145,
+            0,
+            0,
+            0,
+            -1.0005001250312577,
+            1
+          ],
+          "target": [
+            -23.989400000000003,
+            -51.8855,
+            1.8
+          ]
+        },
+        "center": [
+          -23.9894,
+          -51.8855
+        ],
+        "width": 56,
+        "visible": 2,
+        "bbox_only": [],
+        "selection": {
+          "id": "6rrm-vxj9-1676-0",
+          "present": true,
+          "label": "Washington \u00b7 1676 \u00b7 Plinth study"
+        }
+      },
+      "triangles": 10048,
+      "mask_touch_home": {
+        "1924": false,
+        "1951": false
+      },
+      "picks": [
+        {
+          "test": "clear initial selection",
+          "view": "plan",
+          "xy": [
+            1263.495,
+            388.658
+          ],
+          "point": [
+            -16.999999999999996,
+            -51.0
+          ],
+          "id": "",
+          "present": false,
+          "label": "No selection \u00b7 Pick a shape in either view"
+        },
+        {
+          "test": "1676 footprint",
+          "view": "plan",
+          "xy": [
+            1210.102,
+            395.422
+          ],
+          "point": [
+            -23.9894,
+            -51.8855
+          ],
+          "id": "6rrm-vxj9-1676-0",
+          "present": true,
+          "label": "Washington \u00b7 1676 \u00b7 Plinth study"
+        },
+        {
+          "test": "1676 empty ray",
+          "view": "3d",
+          "xy": [
+            274.177,
+            441.85
+          ],
+          "point": null,
+          "id": "",
+          "present": false,
+          "label": "No selection \u00b7 Pick a shape in either view"
+        },
+        {
+          "test": "1676 surface",
+          "view": "3d",
+          "xy": [
+            489.602,
+            440.989
+          ],
+          "point": [
+            -23.989400000000018,
+            -51.88550000000021,
+            4.042400000000157
+          ],
+          "id": "6rrm-vxj9-1676-0",
+          "present": true,
+          "label": "Washington \u00b7 1676 \u00b7 Plinth study"
+        },
+        {
+          "test": "1676 empty plan",
+          "view": "plan",
+          "xy": [
+            1263.495,
+            388.658
+          ],
+          "point": [
+            -16.999999999999996,
+            -51.0
+          ],
+          "id": "",
+          "present": false,
+          "label": "No selection \u00b7 Pick a shape in either view"
+        },
+        {
+          "test": "plinth center",
+          "view": "plan",
+          "xy": [
+            1210.102,
+            395.422
+          ],
+          "point": [
+            -23.9894,
+            -51.8855
+          ],
+          "id": "6rrm-vxj9-1676-0",
+          "present": true,
+          "label": "Washington \u00b7 1676 \u00b7 Plinth study"
+        },
+        {
+          "test": "outside plinth",
+          "view": "plan",
+          "xy": [
+            1226.627,
+            404.208
+          ],
+          "point": [
+            -21.826178397495628,
+            -53.035705328825436
+          ],
+          "id": "",
+          "present": false,
+          "label": "No selection \u00b7 Pick a shape in either view"
+        }
+      ],
+      "plan_frame": {
+        "file": "union_square-map.jpg",
+        "sha256": "847743fb408ff9fe9d86b9465c8020c094ea42196f025c54fec8a2925e44e2ac"
+      },
+      "scene_frame": {
+        "file": "union_square-surface.jpg",
+        "sha256": "847743fb408ff9fe9d86b9465c8020c094ea42196f025c54fec8a2925e44e2ac"
+      },
+      "withdrawn_clicks": [
+        {
+          "day": "1931-01-01",
+          "xy": [
+            1210.102,
+            395.422
+          ],
+          "view": "plan",
+          "id": "",
+          "present": false,
+          "label": "No selection \u00b7 Pick a shape in either view"
+        },
+        {
+          "day": "1931-01-01",
+          "xy": [
+            489.602,
+            440.989
+          ],
+          "view": "3d",
+          "id": "",
+          "present": false,
+          "label": "No selection \u00b7 Pick a shape in either view"
+        }
+      ],
+      "withheld_frame": {
+        "file": "union_square-withheld.jpg",
+        "sha256": "31069249b778882a00f1eb9ae8806f02f510e8cb537a6500e06c8ae3e69d87de"
+      },
+      "dates": [
+        {
+          "day": "1931-01-01",
+          "visible": "",
+          "phase": null,
+          "id": "6rrm-vxj9-1676-0",
+          "present": false,
+          "label": "Washington \u00b7 1676 \u00b7 Modern inventory only"
+        },
+        {
+          "day": "1936-12-31",
+          "visible": "",
+          "phase": null,
+          "id": "6rrm-vxj9-1676-0",
+          "present": false,
+          "label": "Washington \u00b7 1676 \u00b7 Modern inventory only"
+        },
+        {
+          "day": "2026-01-01",
+          "visible": "",
+          "phase": null,
+          "id": "6rrm-vxj9-1676-0",
+          "present": false,
+          "label": "Washington \u00b7 1676 \u00b7 Modern inventory only"
+        },
+        {
+          "day": "2026-12-25",
+          "visible": "",
+          "phase": null,
+          "id": "6rrm-vxj9-1676-0",
+          "present": false,
+          "label": "Washington \u00b7 1676 \u00b7 Modern inventory only"
+        },
+        {
+          "day": "2026-12-27",
+          "visible": "",
+          "phase": null,
+          "id": "6rrm-vxj9-1676-0",
+          "present": false,
+          "label": "Washington \u00b7 1676 \u00b7 Modern inventory only"
+        },
+        {
+          "day": "2026-12-26",
+          "visible": "1",
+          "phase": null,
+          "id": "6rrm-vxj9-1676-0",
+          "present": true,
+          "label": "Washington \u00b7 1676 \u00b7 Plinth study"
+        }
+      ],
+      "reset_and_reopen": true
+    },
+    "astoria_33_31": {
+      "scene": "2c16f265ceecbefac1b3850b22f445d1676a620f559c9ec4f4dc31b5b7e91b71",
+      "damaged": {},
+      "initial": {
+        "camera": {
+          "xyz": [
+            -209.9999999999999,
+            -432.99999999999955,
+            1292.9999999999998
+          ],
+          "quaternion": [
+            0.1736998768330847,
+            -0.03973365297910163,
+            -0.21942064314609766,
+            0.9592206059976299
+          ],
+          "projection": [
+            0.012421434056798613,
+            0,
+            0,
+            0,
+            0,
+            0.014598540145985401,
+            0,
+            0,
+            0,
+            0,
+            -0.0005001250312578145,
+            0,
+            0,
+            0,
+            -1.0005001250312577,
+            1
+          ],
+          "target": [
+            0,
+            2,
+            3
+          ]
+        },
+        "center": [
+          0,
+          2
+        ],
+        "width": 156,
+        "visible": 60,
+        "bbox_only": [],
+        "selection": {
+          "id": "5zhs-2jue-212751-0",
+          "present": true,
+          "label": "33-02 31 AVENUE \u00b7 4008898 \u00b7 In model"
+        }
+      },
+      "triangles": 22088,
+      "mask_touch_home": {},
+      "picks": [
+        {
+          "test": "clear initial selection",
+          "view": "plan",
+          "xy": [
+            1210.102,
+            400.906
+          ],
+          "point": [
+            0.0,
+            -4.440892098500626e-15
+          ],
+          "id": "",
+          "present": false,
+          "label": "No selection \u00b7 Pick a shape in either view"
+        },
+        {
+          "test": "4008898 footprint",
+          "view": "plan",
+          "xy": [
+            1207.257,
+            479.143
+          ],
+          "point": [
+            -1.037297642072154,
+            -28.530900000000013
+          ],
+          "id": "5zhs-2jue-212751-0",
+          "present": true,
+          "label": "33-02 31 AVENUE \u00b7 4008898 \u00b7 In model"
+        },
+        {
+          "test": "4008898 empty ray",
+          "view": "3d",
+          "xy": [
+            489.602,
+            483.5
+          ],
+          "point": null,
+          "id": "",
+          "present": false,
+          "label": "No selection \u00b7 Pick a shape in either view"
+        },
+        {
+          "test": "4008898 surface",
+          "view": "3d",
+          "xy": [
+            564.643,
+            625.698
+          ],
+          "point": [
+            -1.037297642072133,
+            -28.530899999999974,
+            10.940000000000055
+          ],
+          "id": "5zhs-2jue-212751-0",
+          "present": true,
+          "label": "33-02 31 AVENUE \u00b7 4008898 \u00b7 In model"
+        },
+        {
+          "test": "4008898 empty plan",
+          "view": "plan",
+          "xy": [
+            1210.102,
+            400.906
+          ],
+          "point": [
+            0.0,
+            -4.440892098500626e-15
+          ],
+          "id": "",
+          "present": false,
+          "label": "No selection \u00b7 Pick a shape in either view"
+        },
+        {
+          "test": "4009053 footprint",
+          "view": "plan",
+          "xy": [
+            1272.509,
+            369.856
+          ],
+          "point": [
+            22.757296904252016,
+            11.323000000000002
+          ],
+          "id": "5zhs-2jue-385197-0",
+          "present": true,
+          "label": "33-01 31 AVENUE \u00b7 4009053 \u00b7 In model"
+        },
+        {
+          "test": "4009053 empty ray",
+          "view": "3d",
+          "xy": [
+            489.602,
+            483.5
+          ],
+          "point": null,
+          "id": "",
+          "present": false,
+          "label": "No selection \u00b7 Pick a shape in either view"
+        },
+        {
+          "test": "4009053 surface",
+          "view": "3d",
+          "xy": [
+            589.588,
+            369.143
+          ],
+          "point": [
+            22.75729690425206,
+            11.323000000000093,
+            7.789999999999964
+          ],
+          "id": "5zhs-2jue-385197-0",
+          "present": true,
+          "label": "33-01 31 AVENUE \u00b7 4009053 \u00b7 In model"
+        },
+        {
+          "test": "4009053 empty plan",
+          "view": "plan",
+          "xy": [
+            1210.102,
+            400.906
+          ],
+          "point": [
+            0.0,
+            -4.440892098500626e-15
+          ],
+          "id": "",
+          "present": false,
+          "label": "No selection \u00b7 Pick a shape in either view"
+        },
+        {
+          "test": "4008438 footprint",
+          "view": "plan",
+          "xy": [
+            1142.035,
+            436.249
+          ],
+          "point": [
+            -24.82115817104659,
+            -12.888349999999996
+          ],
+          "id": "5zhs-2jue-612465-0",
+          "present": true,
+          "label": "31-04 33 STREET \u00b7 4008438 \u00b7 In model"
+        },
+        {
+          "test": "4008438 empty ray",
+          "view": "3d",
+          "xy": [
+            489.602,
+            483.5
+          ],
+          "point": null,
+          "id": "",
+          "present": false,
+          "label": "No selection \u00b7 Pick a shape in either view"
+        },
+        {
+          "test": "4008438 surface",
+          "view": "3d",
+          "xy": [
+            393.026,
+            601.377
+          ],
+          "point": [
+            -24.82115817104662,
+            -12.88835000000006,
+            12.340000000000146
+          ],
+          "id": "5zhs-2jue-612465-0",
+          "present": true,
+          "label": "31-04 33 STREET \u00b7 4008438 \u00b7 In model"
+        },
+        {
+          "test": "4008438 empty plan",
+          "view": "plan",
+          "xy": [
+            1210.102,
+            400.906
+          ],
+          "point": [
+            0.0,
+            -4.440892098500626e-15
+          ],
+          "id": "",
+          "present": false,
+          "label": "No selection \u00b7 Pick a shape in either view"
+        },
+        {
+          "test": "4430932 footprint",
+          "view": "plan",
+          "xy": [
+            1205.094,
+            333.104
+          ],
+          "point": [
+            -1.8262286901721168,
+            24.725499999999997
+          ],
+          "id": "5zhs-2jue-454461-0",
+          "present": true,
+          "label": "32-17 31 AVE / 30-98 33 ST \u00b7 4430932 \u00b7 In model"
+        },
+        {
+          "test": "4430932 empty ray",
+          "view": "3d",
+          "xy": [
+            489.602,
+            483.5
+          ],
+          "point": null,
+          "id": "",
+          "present": false,
+          "label": "No selection \u00b7 Pick a shape in either view"
+        },
+        {
+          "test": "4430932 surface",
+          "view": "3d",
+          "xy": [
+            419.515,
+            352.979
+          ],
+          "point": [
+            -1.8262286901721438,
+            24.725499999999897,
+            11.680000000000064
+          ],
+          "id": "5zhs-2jue-454461-0",
+          "present": true,
+          "label": "32-17 31 AVE / 30-98 33 ST \u00b7 4430932 \u00b7 In model"
+        },
+        {
+          "test": "4430932 empty plan",
+          "view": "plan",
+          "xy": [
+            1210.102,
+            400.906
+          ],
+          "point": [
+            0.0,
+            -4.440892098500626e-15
+          ],
+          "id": "",
+          "present": false,
+          "label": "No selection \u00b7 Pick a shape in either view"
+        },
+        {
+          "test": "4430931 footprint",
+          "view": "plan",
+          "xy": [
+            1230.535,
+            290.411
+          ],
+          "point": [
+            7.45139499598856,
+            40.294399999999996
+          ],
+          "id": "5zhs-2jue-146442-0",
+          "present": true,
+          "label": "30-94 33 STREET \u00b7 4430931 \u00b7 In model"
+        },
+        {
+          "test": "4430931 empty ray",
+          "view": "3d",
+          "xy": [
+            489.602,
+            483.5
+          ],
+          "point": null,
+          "id": "",
+          "present": false,
+          "label": "No selection \u00b7 Pick a shape in either view"
+        },
+        {
+          "test": "4430931 surface",
+          "view": "3d",
+          "xy": [
+            429.163,
+            251.562
+          ],
+          "point": [
+            7.451394995988522,
+            40.29439999999994,
+            11.0300000000002
+          ],
+          "id": "5zhs-2jue-146442-0",
+          "present": true,
+          "label": "30-94 33 STREET \u00b7 4430931 \u00b7 In model"
+        },
+        {
+          "test": "4430931 empty plan",
+          "view": "plan",
+          "xy": [
+            1210.102,
+            400.906
+          ],
+          "point": [
+            0.0,
+            -4.440892098500626e-15
+          ],
+          "id": "",
+          "present": false,
+          "label": "No selection \u00b7 Pick a shape in either view"
+        }
+      ],
+      "plan_frame": {
+        "file": "astoria_33_31-map.jpg",
+        "sha256": "2011663468ccc4dd8147c3131cf8c5c54f7903a4e0e337e8805b051d5a765647"
+      },
+      "scene_frame": {
+        "file": "astoria_33_31-surface.jpg",
+        "sha256": "2011663468ccc4dd8147c3131cf8c5c54f7903a4e0e337e8805b051d5a765647"
+      },
+      "withdrawn_clicks": [
+        {
+          "day": "1900-12-31",
+          "xy": [
+            1207.257,
+            479.143
+          ],
+          "view": "plan",
+          "id": "",
+          "present": false,
+          "label": "No selection \u00b7 Pick a shape in either view"
+        },
+        {
+          "day": "1900-12-31",
+          "xy": [
+            564.643,
+            625.698
+          ],
+          "view": "3d",
+          "id": "",
+          "present": false,
+          "label": "No selection \u00b7 Pick a shape in either view"
+        }
+      ],
+      "withheld_frame": {
+        "file": "astoria_33_31-withheld.jpg",
+        "sha256": "1815d414cb4a676bded1e275b21c96464ff61d1fc4e416e35b1b027e9b04550a"
+      },
+      "dates": [
+        {
+          "day": "1900-12-31",
+          "visible": "",
+          "phase": null,
+          "id": "5zhs-2jue-212751-0",
+          "present": false,
+          "label": "33-02 31 AVENUE \u00b7 4008898 \u00b7 Withheld"
+        },
+        {
+          "day": "1910-12-31",
+          "visible": "2",
+          "phase": null,
+          "id": "5zhs-2jue-212751-0",
+          "present": false,
+          "label": "33-02 31 AVENUE \u00b7 4008898 \u00b7 Withheld"
+        },
+        {
+          "day": "1911-01-01",
+          "visible": "245",
+          "phase": null,
+          "id": "5zhs-2jue-212751-0",
+          "present": false,
+          "label": "33-02 31 AVENUE \u00b7 4008898 \u00b7 Withheld"
+        },
+        {
+          "day": "1924-12-31",
+          "visible": "245",
+          "phase": null,
+          "id": "5zhs-2jue-212751-0",
+          "present": false,
+          "label": "33-02 31 AVENUE \u00b7 4008898 \u00b7 Construction year uncertain"
+        },
+        {
+          "day": "1925-01-01",
+          "visible": "1245",
+          "phase": null,
+          "id": "5zhs-2jue-212751-0",
+          "present": true,
+          "label": "33-02 31 AVENUE \u00b7 4008898 \u00b7 In model"
+        },
+        {
+          "day": "1928-12-31",
+          "visible": "1245",
+          "phase": null,
+          "id": "5zhs-2jue-212751-0",
+          "present": true,
+          "label": "33-02 31 AVENUE \u00b7 4008898 \u00b7 In model"
+        },
+        {
+          "day": "1929-01-01",
+          "visible": "12345",
+          "phase": null,
+          "id": "5zhs-2jue-212751-0",
+          "present": true,
+          "label": "33-02 31 AVENUE \u00b7 4008898 \u00b7 In model"
+        },
+        {
+          "day": "2026-12-26",
+          "visible": "12345",
+          "phase": null,
+          "id": "5zhs-2jue-212751-0",
+          "present": true,
+          "label": "33-02 31 AVENUE \u00b7 4008898 \u00b7 In model"
+        }
+      ],
+      "reset_and_reopen": true
+    }
+  }
+}

@@ -1,0 +1,772 @@
+{
+ "public": false,
+ "approved": false,
+ "c": "0ec637cd31d5e11e89e5c71cf5ea617fcd0f4a6998128bc20ad9aa3b950c3ae8",
+ "d": "46c216058672544c92a6a2b31f86aaaf0eddcae3f4bf60598dce19286596afda",
+ "changes": {
+  "survey/bx-2024-07-01-bxFront": {
+   "new_failures": 0,
+   "same_plan": true,
+   "plan_rgb": {
+    "changed": 0,
+    "above8": 0,
+    "largest": 0
+   },
+   "id": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "depth": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "color": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "map": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "trace": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   }
+  },
+  "survey/bx-2024-07-01-bxCorner": {
+   "new_failures": 0,
+   "same_plan": false,
+   "plan_rgb": {
+    "changed": 1191,
+    "above8": 0,
+    "largest": 1
+   },
+   "id": {
+    "different": 6,
+    "outside_failures": 0,
+    "in_failures": 6,
+    "changes": [
+     [
+      0,
+      408,
+      10152,
+      162
+     ],
+     [
+      1,
+      408,
+      10152,
+      162
+     ],
+     [
+      2,
+      408,
+      10152,
+      162
+     ],
+     [
+      2,
+      411,
+      10090,
+      0
+     ],
+     [
+      3,
+      408,
+      10152,
+      162
+     ],
+     [
+      4,
+      408,
+      10152,
+      162
+     ]
+    ]
+   },
+   "depth": {
+    "different": 6,
+    "outside_failures": 0,
+    "in_failures": 6,
+    "changes": [
+     [
+      0,
+      408,
+      49072,
+      310647
+     ],
+     [
+      1,
+      408,
+      49235,
+      310452
+     ],
+     [
+      2,
+      408,
+      49400,
+      310258
+     ],
+     [
+      2,
+      411,
+      44408,
+      0
+     ],
+     [
+      3,
+      408,
+      49565,
+      310064
+     ],
+     [
+      4,
+      408,
+      49732,
+      309870
+     ]
+    ]
+   },
+   "color": {
+    "different": 6,
+    "outside_failures": 0,
+    "in_failures": 6
+   },
+   "map": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "trace": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   }
+  },
+  "survey/bx-2024-07-01-bxWalk": {
+   "new_failures": 0,
+   "same_plan": true,
+   "plan_rgb": {
+    "changed": 0,
+    "above8": 0,
+    "largest": 0
+   },
+   "id": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "depth": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "color": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "map": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "trace": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   }
+  },
+  "survey-study/bx-2024-07-01-bxFront": {
+   "new_failures": 0,
+   "same_plan": true,
+   "plan_rgb": {
+    "changed": 0,
+    "above8": 0,
+    "largest": 0
+   },
+   "id": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "depth": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "color": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "map": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "trace": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   }
+  },
+  "survey-study/bx-2024-07-01-bxCorner": {
+   "new_failures": 0,
+   "same_plan": false,
+   "plan_rgb": {
+    "changed": 1191,
+    "above8": 0,
+    "largest": 1
+   },
+   "id": {
+    "different": 6,
+    "outside_failures": 0,
+    "in_failures": 6,
+    "changes": [
+     [
+      0,
+      408,
+      10152,
+      162
+     ],
+     [
+      1,
+      408,
+      10152,
+      162
+     ],
+     [
+      2,
+      408,
+      10152,
+      162
+     ],
+     [
+      2,
+      411,
+      10090,
+      0
+     ],
+     [
+      3,
+      408,
+      10152,
+      162
+     ],
+     [
+      4,
+      408,
+      10152,
+      162
+     ]
+    ]
+   },
+   "depth": {
+    "different": 6,
+    "outside_failures": 0,
+    "in_failures": 6,
+    "changes": [
+     [
+      0,
+      408,
+      49072,
+      310647
+     ],
+     [
+      1,
+      408,
+      49235,
+      310452
+     ],
+     [
+      2,
+      408,
+      49400,
+      310258
+     ],
+     [
+      2,
+      411,
+      44408,
+      0
+     ],
+     [
+      3,
+      408,
+      49565,
+      310064
+     ],
+     [
+      4,
+      408,
+      49732,
+      309870
+     ]
+    ]
+   },
+   "color": {
+    "different": 6,
+    "outside_failures": 0,
+    "in_failures": 6
+   },
+   "map": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "trace": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   }
+  },
+  "survey-study/bx-2024-07-01-bxWalk": {
+   "new_failures": 0,
+   "same_plan": false,
+   "plan_rgb": {
+    "changed": 48,
+    "above8": 2,
+    "largest": 25
+   },
+   "id": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "depth": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "color": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "map": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "trace": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   }
+  },
+  "survey/bk-2024-07-01-bkFront": {
+   "new_failures": 0,
+   "same_plan": true,
+   "plan_rgb": {
+    "changed": 0,
+    "above8": 0,
+    "largest": 0
+   },
+   "id": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "depth": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "color": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "map": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "trace": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   }
+  },
+  "survey/bk-2024-07-01-bkWing": {
+   "new_failures": 0,
+   "same_plan": true,
+   "plan_rgb": {
+    "changed": 0,
+    "above8": 0,
+    "largest": 0
+   },
+   "id": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "depth": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "color": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "map": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "trace": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   }
+  },
+  "survey-study/bk-2024-07-01-bkFront": {
+   "new_failures": 0,
+   "same_plan": true,
+   "plan_rgb": {
+    "changed": 0,
+    "above8": 0,
+    "largest": 0
+   },
+   "id": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "depth": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "color": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "map": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "trace": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   }
+  },
+  "survey-study/bk-2024-07-01-bkWing": {
+   "new_failures": 0,
+   "same_plan": false,
+   "plan_rgb": {
+    "changed": 10,
+    "above8": 1,
+    "largest": 16
+   },
+   "id": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "depth": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "color": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "map": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "trace": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   }
+  },
+  "survey/mn-2024-07-01-bankfront": {
+   "new_failures": 0,
+   "same_plan": true,
+   "plan_rgb": {
+    "changed": 0,
+    "above8": 0,
+    "largest": 0
+   },
+   "id": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "depth": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "color": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "map": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "trace": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   }
+  },
+  "survey/mn-2024-07-01-bankcorner": {
+   "new_failures": 0,
+   "same_plan": true,
+   "plan_rgb": {
+    "changed": 0,
+    "above8": 0,
+    "largest": 0
+   },
+   "id": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "depth": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "color": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "map": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "trace": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   }
+  },
+  "survey-study/mn-2024-07-01-bankfront": {
+   "new_failures": 0,
+   "same_plan": true,
+   "plan_rgb": {
+    "changed": 0,
+    "above8": 0,
+    "largest": 0
+   },
+   "id": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "depth": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "color": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "map": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "trace": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   }
+  },
+  "survey-study/mn-2024-07-01-bankcorner": {
+   "new_failures": 0,
+   "same_plan": true,
+   "plan_rgb": {
+    "changed": 0,
+    "above8": 0,
+    "largest": 0
+   },
+   "id": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "depth": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "color": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "map": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "trace": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   }
+  },
+  "survey/qn-2024-07-01-north31": {
+   "new_failures": 0,
+   "same_plan": true,
+   "plan_rgb": {
+    "changed": 0,
+    "above8": 0,
+    "largest": 0
+   },
+   "id": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "depth": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "color": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "map": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "trace": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   }
+  },
+  "survey/qn-2024-07-01-south31": {
+   "new_failures": 0,
+   "same_plan": true,
+   "plan_rgb": {
+    "changed": 0,
+    "above8": 0,
+    "largest": 0
+   },
+   "id": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "depth": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "color": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "map": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "trace": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   }
+  },
+  "survey-study/qn-2024-07-01-north31": {
+   "new_failures": 0,
+   "same_plan": true,
+   "plan_rgb": {
+    "changed": 0,
+    "above8": 0,
+    "largest": 0
+   },
+   "id": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "depth": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "color": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "map": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "trace": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   }
+  },
+  "survey-study/qn-2024-07-01-south31": {
+   "new_failures": 0,
+   "same_plan": true,
+   "plan_rgb": {
+    "changed": 0,
+    "above8": 0,
+    "largest": 0
+   },
+   "id": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "depth": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "color": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "map": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   },
+   "trace": {
+    "different": 0,
+    "outside_failures": 0,
+    "in_failures": 0
+   }
+  }
+ }
+}

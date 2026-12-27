@@ -1,0 +1,7 @@
+{
+ "base":"R1P C. 2024 proxy. No acceptance.",
+ "expected":{"bankfront":"left 14 to right 13 fully visible on front","bankcorner":"14 to 13 left, 9 to 8 right, Wurts coarse order only","north31":"2 to 1 facing 31 Ave","south31":"5 to 4 facing 31 Ave"},
+ "tests":"720x480 pixels, 55 degree horizontal, 1.65 m above common zero. For each edge test 101 evenly spaced interior markers at 1.65 m, halfway up and 0.1 m under the top. Count projected width at 1.65 m and look for >=130 px, all probes inside frame and unobstructed by any 2024 building. Obtain true bearing. Check nearest sidewalk boundary, 4 m 2013-14 and 2017 class 2 median local grade. Sample straight optical axis and horizontal eye-height line separately. Flag any unclassified, vegetation or roof returns within radius 0.5m of a line before its last 1m, first 3m separately. Check station clearance, mapped grade, pose suitability separately.",
+ "later":"Compare captured address and visible orders. Verify corner alongside proposal and Wurts visually, never rectify by assumed photo alignment.",
+ "accepted":false
+}

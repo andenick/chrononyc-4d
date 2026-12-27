@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.0.0",
+  "wave": 6,
+  "metrics": {
+    "survey": {
+      "dir": "higher",
+      "floor": 1,
+      "target": 1,
+      "epsilon": 0,
+      "unit": "pass",
+      "rail": "RAIL-E01",
+      "capAtTarget": true
+    },
+    "catalog": {
+      "dir": "higher",
+      "floor": 1,
+      "target": 1,
+      "epsilon": 0,
+      "unit": "pass",
+      "rail": "RAIL-E02",
+      "capAtTarget": true
+    },
+    "asset_data": {
+      "dir": "higher",
+      "floor": 1,
+      "target": 1,
+      "epsilon": 0,
+      "unit": "pass",
+      "rail": "RAIL-E03",
+      "capAtTarget": true
+    },
+    "storage_contract": {
+      "dir": "higher",
+      "floor": 1,
+      "target": 1,
+      "epsilon": 0,
+      "unit": "pass",
+      "rail": "RAIL-E04",
+      "capAtTarget": true
+    },
+    "offline_atlas": {
+      "dir": "higher",
+      "floor": 1,
+      "target": 1,
+      "epsilon": 0,
+      "unit": "pass",
+      "rail": "RAIL-E05",
+      "capAtTarget": true
+    },
+    "release_denied": {
+      "dir": "higher",
+      "floor": 1,
+      "target": 1,
+      "epsilon": 0,
+      "unit": "pass",
+      "rail": "RAIL-E06",
+      "capAtTarget": true
+    }
+  },
+  "overrides": []
+}

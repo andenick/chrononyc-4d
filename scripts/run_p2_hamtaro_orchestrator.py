@@ -11,6 +11,7 @@ from __future__ import annotations
 import argparse
 import datetime
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -58,9 +59,11 @@ def _probe_hardware() -> dict[str, Any]:
             gpu_name = parts[0]
             if len(parts) > 1:
                 cuda_cap = parts[1]
+    target = cuda_cap == "12.0" and "RTX 5090" in (gpu_name or "")
     return {
-        "execution_mode": "rtx5090_sm120" if cuda_cap == "12.0" else ("cuda_gpu" if gpu_name else "cpu_only"),
+        "execution_mode": "rtx5090_sm120" if target else ("cuda_gpu" if gpu_name else "cpu_only"),
         "gpu_name": gpu_name,
+        "gemini_key_present": bool(os.getenv("GEMINI_API_KEY", "").strip()),
         "compute_cap": cuda_cap,
         "is_blackwell_sm120": cuda_cap == "12.0",
         "binaries": {
@@ -118,19 +121,56 @@ def main(argv: list[str] | None = None) -> int:
         "stages": {},
     }
 
+    planning = args.dry_run or args.preflight
+    missing: list[str] = []
+    def finish(status: str, code: int) -> int:
+        receipt["overall_status"] = status
+        receipt["missing_prerequisites"] = missing
+        text = json.dumps(receipt, indent=2) + "\n"
+        if args.receipt_out:
+            args.receipt_out.parent.mkdir(parents=True, exist_ok=True)
+            args.receipt_out.write_text(text, encoding="utf-8")
+        print(text, end="")
+        return code
+
+    hw = receipt["hardware"]
     if "vault" in stages:
         topo = validate_vault_topology(args.vault_root, drive_sync_roots=args.drive_sync_root, repo_root=REPO_ROOT)
         receipt["stages"]["vault"] = {
-            "status": "validated" if topo["passed"] else "failed",
+            "status": "validated" if topo["passed"] else ("failed" if topo["errors"] else "missing"),
+            "vault_exists": topo["vault_exists"],
+            "errors": topo["errors"],
             "topology_passed": topo["passed"],
             "missing_subdirs": topo["missing_subdirs"],
             "doris_public_leaks": topo["doris_quarantine"]["public_leak_count"],
             "lidar_plans": {p: build_lidar_clip_plan(p, args.vault_root)["target_cog_id"] for p in pilots},
         }
-        if not topo["passed"]:
-            receipt["overall_status"] = "failed"
-            print(json.dumps(receipt, indent=2))
-            return 1
+        missing.extend(str(args.vault_root / d) for d in topo["missing_subdirs"])
+        if topo["errors"] or (not planning and not topo["passed"]):
+            return finish("failed", 1)
+
+    if ("vault" in stages or "micmac" in stages) and geoid_error:
+        missing.append(geoid_error)
+        return finish("failed", 1)
+    if ("splat" in stages or "sanborn" in stages) and hw["execution_mode"] != "rtx5090_sm120":
+        missing.append("RTX 5090 sm_120")
+    if "sanborn" in stages and not hw["gemini_key_present"]:
+        missing.append("GEMINI_API_KEY")
+    for stage, binaries in (("micmac", ["mm3d", "pdal"]), ("splat", ["colmap", "gotiler"]), ("pbr2k", ["toktx"])):
+        if stage in stages:
+            missing.extend(tool for tool in binaries if not hw["binaries"][tool])
+    if "micmac" in stages:
+        for pilot in pilots:
+            folder = args.vault_root / "usgs_aerials" / pilot
+            for control in ("Appuis.xml", "SaisieAppuis.xml"):
+                if not (folder / control).is_file():
+                    missing.append(str(folder / control))
+            for year in DEFAULT_EPOCHS:
+                epoch = folder / str(year)
+                if not epoch.is_dir() or len(list(epoch.glob("*.tif"))) < 2:
+                    missing.append(f"Stereo pair in {epoch}")
+    if missing and not planning:
+        return finish("blocked", 1)
 
     if "sanborn" in stages:
         sanborn_out: dict[str, Any] = {}
@@ -171,7 +211,7 @@ def main(argv: list[str] | None = None) -> int:
                 epochs=list(DEFAULT_EPOCHS),
                 vault_usgs_dir=args.vault_root / "usgs_aerials" / p,
                 work_dir=Path(f"/tmp/chrononyc_micmac_{p}"),
-                gcp_path=REPO_ROOT / "data/curated/aerial_gcps.json",
+                gcp_path=args.vault_root / "usgs_aerials" / p / "Appuis.xml",
             )
             entry: dict[str, Any] = {
                 "status": "plan_only" if (args.dry_run or args.preflight or not dag["mm3d_available"]) else "executed",
@@ -204,7 +244,7 @@ def main(argv: list[str] | None = None) -> int:
                 },
                 Path(f"/tmp/chrononyc_splat_{p}"),
             )
-            can_run = dag["tools_present"]["colmap"] and dag["tools_present"]["gotiler"] and receipt["hardware"]["is_blackwell_sm120"]
+            can_run = dag["tools_present"]["colmap"] and dag["tools_present"]["gotiler"] and hw["execution_mode"] == "rtx5090_sm120"
             entry = {
                 "status": "plan_only" if (args.dry_run or args.preflight or not can_run) else "executed",
                 "feature_extractor": dag["validated_config"]["feature_extractor"],
@@ -236,13 +276,13 @@ def main(argv: list[str] | None = None) -> int:
             pbr_entry["status"] = "built" if res.returncode == 0 else f"failed:{res.returncode}"
         receipt["stages"]["pbr2k"] = pbr_entry
 
-    receipt["overall_status"] = "ok"
-    text = json.dumps(receipt, indent=2) + "\n"
-    if args.receipt_out:
-        args.receipt_out.parent.mkdir(parents=True, exist_ok=True)
-        args.receipt_out.write_text(text, encoding="utf-8")
-    print(text, end="")
-    return 0
+        if pbr_entry["status"].startswith("failed"):
+            return finish("failed", 1)
+
+    # Dry runs describe a plan. They never certify a trained model or a populated vault.
+    if missing:
+        return finish("blocked", 0 if planning else 1)
+    return finish("plan_only" if planning else ("partial" if "sanborn" in stages or "vault" in stages else "ok"), 0)
 
 
 if __name__ == "__main__":

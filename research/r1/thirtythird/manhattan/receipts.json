@@ -1,0 +1,978 @@
+{
+ "nominal": 7.2666493486964026,
+ "design": [
+  "8a27749c821d349a89ea4a5be5a7219d60a51d885ec238d7dd695b5f44527308",
+  "b4fe132eee81a1dcada2fa8906879c957e85bd3074bb37ae9cfe3f87012bb799"
+ ],
+ "sources": [
+  {
+   "id": "b0",
+   "url": "https://data.cityofnewyork.us/resource/buis-pvji.json?%24q=Union+Building&%24limit=12",
+   "utc": "2026-12-27T14:30:39.423231+00:00",
+   "status": 200,
+   "bytes": 5888,
+   "sha256": "4dfac20acf7b60b193a45b30e085da6d8304a2e704348ef0357babcfcff874fb"
+  },
+  {
+   "id": "b1",
+   "url": "https://data.cityofnewyork.us/resource/buis-pvji.json?%24q=1008440019&%24limit=12",
+   "utc": "2026-12-27T14:30:39.556580+00:00",
+   "status": 200,
+   "bytes": 796,
+   "sha256": "c5e5606ed63b36e50e8b5e4b73337868778618f5c0e63cecdf034d817ebdf1f4"
+  },
+  {
+   "id": "b2",
+   "url": "https://data.cityofnewyork.us/resource/buis-pvji.json?%24q=33+Union+Square+West&%24limit=12",
+   "utc": "2026-12-27T14:30:39.560435+00:00",
+   "status": 200,
+   "bytes": 796,
+   "sha256": "c5e5606ed63b36e50e8b5e4b73337868778618f5c0e63cecdf034d817ebdf1f4"
+  },
+  {
+   "id": "b3",
+   "url": "https://data.cityofnewyork.us/resource/buis-pvji.json?%24q=1016085&%24limit=12",
+   "utc": "2026-12-27T14:30:39.742545+00:00",
+   "status": 200,
+   "bytes": 3,
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  {
+   "id": "b4",
+   "url": "https://data.cityofnewyork.us/resource/buis-pvji.json?%24q=Lincoln+Building&%24limit=12",
+   "utc": "2026-12-27T14:30:39.962176+00:00",
+   "status": 200,
+   "bytes": 799,
+   "sha256": "d55fe7f2f9f516e1f1fd70c49ab8aa03f8704eb648f2600fd623488d0ec0e90e"
+  },
+  {
+   "id": "celebration",
+   "url": "https://archive.org/metadata/nationalcelebrat00yapa",
+   "utc": "2026-12-27T14:29:34.986721+00:00",
+   "status": 200,
+   "bytes": 23261,
+   "sha256": "cacd3d483d4468400391963974e7d8e4d04d8696f2282a436e77ab85b6a3210d"
+  },
+  {
+   "id": "celebration.n",
+   "url": "https://archive.org/download/nationalcelebrat00yapa/nationalcelebrat00yapa_page_numbers.json",
+   "utc": "2026-12-27T14:29:39.500991+00:00",
+   "status": 200,
+   "bytes": 13464,
+   "sha256": "0d83535bdfaeea7917842546f28b22e7d79eaaa62c0d1542cb6d3f9eb7b45c31"
+  },
+  {
+   "id": "celebration.txt",
+   "url": "https://archive.org/download/nationalcelebrat00yapa/nationalcelebrat00yapa_djvu.txt",
+   "utc": "2026-12-27T14:29:38.139345+00:00",
+   "status": 200,
+   "bytes": 257985,
+   "sha256": "1b85d6845984e0658b133903f1f24ad0e7430dc94a2c2e6cf6cc036224fb67fa"
+  },
+  {
+   "id": "decker",
+   "url": "https://archive.org/advancedsearch.php?q=%22decker+building%22+AND+%28%22union+square%22+OR+manhattan%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:28:28.826950+00:00",
+   "status": 200,
+   "bytes": 557,
+   "sha256": "096ff22fb49a2bf30313724e4290153f08e8d80fd1c13e8dfba93238c6588f82"
+  },
+  {
+   "id": "early",
+   "url": "https://archive.org/advancedsearch.php?q=%28%22spingler%22+OR+%22bloomingdale+road%22%29+AND+year%3A%5B1760+TO+1840%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:29:06.295951+00:00",
+   "status": 200,
+   "bytes": 1048,
+   "sha256": "221c46fede52fcb11ff367b1d22711ecd5c59176638f6144ec8bee1b0e7b06a9"
+  },
+  {
+   "id": "earlyguide",
+   "url": "https://archive.org/metadata/ldpd_6733514_000",
+   "utc": "2026-12-27T14:29:36.728927+00:00",
+   "status": 200,
+   "bytes": 4773,
+   "sha256": "0cdef3b639dc136dff00619a1e33104833a8ffcbf0ea2fbbaff6493d7675221e"
+  },
+  {
+   "id": "earlyguide.txt",
+   "url": "https://archive.org/download/ldpd_6733514_000/ldpd_6733514_000_djvu.txt",
+   "utc": "2026-12-27T14:29:38.293205+00:00",
+   "status": 200,
+   "bytes": 366253,
+   "sha256": "0bff9b60f63dfaafc559454b7bf9ce73d2309cbb69d32712cf8faf7e2a35105e"
+  },
+  {
+   "id": "earlyhotel",
+   "url": "https://archive.org/metadata/welcometogoldwi00newy",
+   "utc": "2026-12-27T14:29:31.133056+00:00",
+   "status": 200,
+   "bytes": 21436,
+   "sha256": "3aed7c63f7d8cd26a7cd613392971a2141ad293fc5895355897c25f1ecf70eca"
+  },
+  {
+   "id": "earlyhotel.n",
+   "url": "https://archive.org/download/welcometogoldwi00newy/welcometogoldwi00newy_page_numbers.json",
+   "utc": "2026-12-27T14:29:33.422380+00:00",
+   "status": 200,
+   "bytes": 11467,
+   "sha256": "088779c7695a823492e28018554233d430c99fde1aaadc0176b13973ebe4512b"
+  },
+  {
+   "id": "earlyhotel.txt",
+   "url": "https://archive.org/download/welcometogoldwi00newy/welcometogoldwi00newy_djvu.txt",
+   "utc": "2026-12-27T14:29:32.606591+00:00",
+   "status": 200,
+   "bytes": 183422,
+   "sha256": "d3f4cca66e7c80a56bf3b2145f57d6ba043c4e4943791dfbe29a253a34815ecc"
+  },
+  {
+   "id": "earlyhotel.xml",
+   "url": "https://archive.org/download/welcometogoldwi00newy/welcometogoldwi00newy_djvu.xml",
+   "utc": "2026-12-27T14:31:19.791121+00:00",
+   "status": 200,
+   "bytes": 2124103,
+   "sha256": "c9b6d003e4e9ede9d50a7882b1a504d041d062d039fad805a3a52bd57cac9d0e"
+  },
+  {
+   "id": "east",
+   "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22union+place+hotel%22+OR+%22clarendon+hotel%22+OR+%22everett+house%22+OR+%22union+square%22+OR+%22spingler%22%29+AND+year%3A%5B1820+TO+1865%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:28:29.512149+00:00",
+   "status": 200,
+   "bytes": 12201,
+   "sha256": "ae053b21692e43ba8d965aeb0968c4938112a13f7ab5257c5fbbc2bbdd1c427e"
+  },
+  {
+   "id": "event",
+   "url": "https://archive.org/advancedsearch.php?q=%28title%3A%28union+AND+square%29+OR+description%3A%28%22union+square%22%29%29+AND+year%3A%5B1931+TO+1936%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:29:06.399301+00:00",
+   "status": 200,
+   "bytes": 1105,
+   "sha256": "8f7ee87a19795e2f094f8f81fbcf63fc420fbc28e3c1514da34a2b5cae2abda8"
+  },
+  {
+   "id": "fount-1s07645v.jpg",
+   "url": "https://archive.org/download/loc-stereograph-cards-2017657043-union-square-fountain-and-the-metropolit/1s07645v.jpg",
+   "utc": "2026-12-27T14:29:29.796684+00:00",
+   "status": 200,
+   "bytes": 322719,
+   "sha256": "a33fce21829376affe53531a7091a1ee306e75ccf723a7b8d5928e9fc70bd807"
+  },
+  {
+   "id": "fount",
+   "url": "https://archive.org/metadata/loc-stereograph-cards-2017657043-union-square-fountain-and-the-metropolit",
+   "utc": "2026-12-27T14:28:59.503953+00:00",
+   "status": 200,
+   "bytes": 5077,
+   "sha256": "0950ffcb62061be03dc4760034bf8a96aa7c5d9239613bc26348e4e5dc758e16"
+  },
+  {
+   "id": "g0",
+   "url": "https://data.cityofnewyork.us/resource/gpmc-yuvp.json?%24q=Union+Building&%24limit=12",
+   "utc": "2026-12-27T14:30:39.959480+00:00",
+   "status": 200,
+   "bytes": 18345,
+   "sha256": "71598f0463f7573bc03fb9d41fd5c945d8608fbe5e430e3156a97df5e731b970"
+  },
+  {
+   "id": "g1",
+   "url": "https://data.cityofnewyork.us/resource/gpmc-yuvp.json?%24q=1008440019&%24limit=12",
+   "utc": "2026-12-27T14:30:40.252213+00:00",
+   "status": 200,
+   "bytes": 1329,
+   "sha256": "b3d3316eedd054f086c48b36d856adbcfc69e4620a13d9d925bead60882959b7"
+  },
+  {
+   "id": "g2",
+   "url": "https://data.cityofnewyork.us/resource/gpmc-yuvp.json?%24q=33+Union+Square+West&%24limit=12",
+   "utc": "2026-12-27T14:30:40.423944+00:00",
+   "status": 200,
+   "bytes": 1329,
+   "sha256": "b3d3316eedd054f086c48b36d856adbcfc69e4620a13d9d925bead60882959b7"
+  },
+  {
+   "id": "g3",
+   "url": "https://data.cityofnewyork.us/resource/gpmc-yuvp.json?%24q=1016085&%24limit=12",
+   "utc": "2026-12-27T14:30:40.304808+00:00",
+   "status": 200,
+   "bytes": 1329,
+   "sha256": "b3d3316eedd054f086c48b36d856adbcfc69e4620a13d9d925bead60882959b7"
+  },
+  {
+   "id": "g4",
+   "url": "https://data.cityofnewyork.us/resource/gpmc-yuvp.json?%24q=Lincoln+Building&%24limit=12",
+   "utc": "2026-12-27T14:30:40.635402+00:00",
+   "status": 200,
+   "bytes": 21278,
+   "sha256": "be85bd589ba26e2887276d5168ed688ea41fbfc4af780cb67bcc8ffe2918c8d7"
+  },
+  {
+   "id": "jame",
+   "url": "https://archive.org/metadata/jamesfountainpro00jame",
+   "utc": "2026-12-27T14:29:00.608742+00:00",
+   "status": 200,
+   "bytes": 16571,
+   "sha256": "0a9ad986663999852667dd78b100f60a180e49502609a017e51733811fe40b93"
+  },
+  {
+   "id": "jour",
+   "url": "https://archive.org/metadata/newyorkillustrat00witt",
+   "utc": "2026-12-27T14:29:05.914086+00:00",
+   "status": 200,
+   "bytes": 20049,
+   "sha256": "1008f5de1e807470c2abaa78bf70c53581e8e271a03a104ed051bff661a6cda7"
+  },
+  {
+   "id": "loc1",
+   "url": "https://www.loc.gov/item/94500023/?fo=json",
+   "utc": "2026-12-27T14:29:30.188792+00:00",
+   "status": 403,
+   "bytes": 5895,
+   "sha256": "1daf889f2d139cf878b2bcf446f59edca5fc389cbd6801e1ea5a9115bc5b7c50"
+  },
+  {
+   "id": "loc2",
+   "url": "https://www.loc.gov/item/2020600000/?fo=json",
+   "utc": "2026-12-27T14:29:30.192676+00:00",
+   "status": 403,
+   "bytes": 5903,
+   "sha256": "efc98ab2443d6b7f58d5cee1bb0e80a8fe73a232f0fbf1fccc44f10bc527154e"
+  },
+  {
+   "id": "loc3",
+   "url": "https://www.loc.gov/item/2017657043/?fo=json",
+   "utc": "2026-12-27T14:29:30.192468+00:00",
+   "status": 403,
+   "bytes": 5904,
+   "sha256": "03e5a8b26150aa4b10e5714046282267c542230b103a84d4bba33716a45c5586"
+  },
+  {
+   "id": "lpc",
+   "url": "https://data.cityofnewyork.us/resource/ncre-qhxs.json?%24q=Decker+Building",
+   "utc": "2026-12-27T14:29:57.695438+00:00",
+   "status": 200,
+   "bytes": 3,
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  {
+   "id": "lpc3",
+   "url": "https://data.cityofnewyork.us/resource/gpmc-yuvp.json?%24q=Decker+Building",
+   "utc": "2026-12-27T14:29:57.468833+00:00",
+   "status": 200,
+   "bytes": 2743,
+   "sha256": "5612f3beac34cafc5142b83c07421cb48a421b31e4a9184da5821d9e6a04fa61"
+  },
+  {
+   "id": "lpcsite",
+   "url": "https://data.cityofnewyork.us/resource/buis-pvji.json?%24q=Decker+Building",
+   "utc": "2026-12-27T14:29:57.286427+00:00",
+   "status": 200,
+   "bytes": 3,
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  {
+   "id": "mass",
+   "url": "https://archive.org/metadata/proceedingsatmas00massiala",
+   "utc": "2026-12-27T14:29:05.790498+00:00",
+   "status": 200,
+   "bytes": 31931,
+   "sha256": "0c463287e099cf270e8fd53156aea446c8c8cf2cc35737b2a3ae4fe7b8964e24"
+  },
+  {
+   "id": "massmtg",
+   "url": "https://archive.org/metadata/proceedingsatmas00massiala",
+   "utc": "2026-12-27T14:29:30.392937+00:00",
+   "status": 200,
+   "bytes": 31931,
+   "sha256": "0c463287e099cf270e8fd53156aea446c8c8cf2cc35737b2a3ae4fe7b8964e24"
+  },
+  {
+   "id": "massmtg.n",
+   "url": "https://archive.org/download/proceedingsatmas00massiala/proceedingsatmas00massiala_page_numbers.json",
+   "utc": "2026-12-27T14:29:33.284303+00:00",
+   "status": 200,
+   "bytes": 20962,
+   "sha256": "23dbb544638c976608f404a007cf990759437d4c99897d85522642f340337fc3"
+  },
+  {
+   "id": "massmtg.txt",
+   "url": "https://archive.org/download/proceedingsatmas00massiala/proceedingsatmas00massiala_djvu.txt",
+   "utc": "2026-12-27T14:29:32.322554+00:00",
+   "status": 200,
+   "bytes": 385136,
+   "sha256": "1f5e99bd35a6d07eec3958f2e961c07626a4d5e6e208d5ea4862e4e2e1ea00d9"
+  },
+  {
+   "id": "massmtg.xml",
+   "url": "https://archive.org/download/proceedingsatmas00massiala/proceedingsatmas00massiala_djvu.xml",
+   "utc": "2026-12-27T14:31:22.390879+00:00",
+   "status": 200,
+   "bytes": 4445679,
+   "sha256": "65abaf61272ac7da7b88aca1b8719399ddad1db722743baf15d58a49f31ed276"
+  },
+  {
+   "id": "mov-00179355_000005.jpg",
+   "url": "https://archive.org/download/loc-film-94500023-broadway-union-square-new-york/loc-film-94500023-broadway-union-square-new-york.thumbs/00179355_000005.jpg",
+   "utc": "2026-12-27T14:29:55.835881+00:00",
+   "status": 200,
+   "bytes": 34108,
+   "sha256": "62cf51a6bfb6144d23159543f986395a1e49d5566e17f8a36c477fc175edd967"
+  },
+  {
+   "id": "mov-00179355_000010.jpg",
+   "url": "https://archive.org/download/loc-film-94500023-broadway-union-square-new-york/loc-film-94500023-broadway-union-square-new-york.thumbs/00179355_000010.jpg",
+   "utc": "2026-12-27T14:29:55.976791+00:00",
+   "status": 200,
+   "bytes": 20739,
+   "sha256": "fd26984dd19dd13be750b8931395977ed614d582898b0950f743b426ae787b2e"
+  },
+  {
+   "id": "mov-00179355_000015.jpg",
+   "url": "https://archive.org/download/loc-film-94500023-broadway-union-square-new-york/loc-film-94500023-broadway-union-square-new-york.thumbs/00179355_000015.jpg",
+   "utc": "2026-12-27T14:29:56.073052+00:00",
+   "status": 200,
+   "bytes": 3281,
+   "sha256": "4f7dcfcd67a45b2585ca0f8821d83f9084cdb44d310d1b2df8b82fbb38247ee0"
+  },
+  {
+   "id": "mov-00179355_000020.jpg",
+   "url": "https://archive.org/download/loc-film-94500023-broadway-union-square-new-york/loc-film-94500023-broadway-union-square-new-york.thumbs/00179355_000020.jpg",
+   "utc": "2026-12-27T14:29:56.280587+00:00",
+   "status": 200,
+   "bytes": 56682,
+   "sha256": "f66cc0976db8f3a70e2146bbeb221d1be0de0826bed7074ec5fc177dcdc37eb4"
+  },
+  {
+   "id": "mov-00179355_000025.jpg",
+   "url": "https://archive.org/download/loc-film-94500023-broadway-union-square-new-york/loc-film-94500023-broadway-union-square-new-york.thumbs/00179355_000025.jpg",
+   "utc": "2026-12-27T14:29:56.511799+00:00",
+   "status": 200,
+   "bytes": 53638,
+   "sha256": "7782a31993ae156aea9665a96fcf821d44dd5a96831111a7aba81d17796f6cbf"
+  },
+  {
+   "id": "mov-00179355_000030.jpg",
+   "url": "https://archive.org/download/loc-film-94500023-broadway-union-square-new-york/loc-film-94500023-broadway-union-square-new-york.thumbs/00179355_000030.jpg",
+   "utc": "2026-12-27T14:29:56.478481+00:00",
+   "status": 200,
+   "bytes": 48352,
+   "sha256": "7dd404dba939424fecd2cd1f24c464b1689d9f3e228de451338530c232d21021"
+  },
+  {
+   "id": "mov-00179355_000035.jpg",
+   "url": "https://archive.org/download/loc-film-94500023-broadway-union-square-new-york/loc-film-94500023-broadway-union-square-new-york.thumbs/00179355_000035.jpg",
+   "utc": "2026-12-27T14:29:56.650791+00:00",
+   "status": 200,
+   "bytes": 48418,
+   "sha256": "eb9a57c5627a044d03d3cf4f8d85fce5601b3f0d1350739325aa18c41ca6ad2d"
+  },
+  {
+   "id": "mov",
+   "url": "https://archive.org/metadata/loc-film-94500023-broadway-union-square-new-york",
+   "utc": "2026-12-27T14:28:59.136931+00:00",
+   "status": 200,
+   "bytes": 6340,
+   "sha256": "2fb6074c0180a8b890dee626e17f22b7e04b465c5a457deb3ebf7e0dcfcd6bad"
+  },
+  {
+   "id": "mov2-00214311_000005.jpg",
+   "url": "https://archive.org/download/loc-film-2020600000-hendricks-gordon-collection-no-38-new-york-city-street-scene/loc-film-2020600000-hendricks-gordon-collection-no-38-new-york-city-street-scene.thumbs/00214311_000005.jpg",
+   "utc": "2026-12-27T14:29:55.425060+00:00",
+   "status": 200,
+   "bytes": 34108,
+   "sha256": "62cf51a6bfb6144d23159543f986395a1e49d5566e17f8a36c477fc175edd967"
+  },
+  {
+   "id": "mov2-00214311_000010.jpg",
+   "url": "https://archive.org/download/loc-film-2020600000-hendricks-gordon-collection-no-38-new-york-city-street-scene/loc-film-2020600000-hendricks-gordon-collection-no-38-new-york-city-street-scene.thumbs/00214311_000010.jpg",
+   "utc": "2026-12-27T14:29:55.495723+00:00",
+   "status": 200,
+   "bytes": 31446,
+   "sha256": "0e43e87dd9710a5115367390b1072357f6a38e4b8986a493afb40803a4c2bd0e"
+  },
+  {
+   "id": "mov2-00214311_000015.jpg",
+   "url": "https://archive.org/download/loc-film-2020600000-hendricks-gordon-collection-no-38-new-york-city-street-scene/loc-film-2020600000-hendricks-gordon-collection-no-38-new-york-city-street-scene.thumbs/00214311_000015.jpg",
+   "utc": "2026-12-27T14:29:55.308531+00:00",
+   "status": 200,
+   "bytes": 49194,
+   "sha256": "44ddf2fdd42229852eb5639966c0e4ca0f7359118e11f8e891cda90a2f3c935a"
+  },
+  {
+   "id": "mov2-00214311_000020.jpg",
+   "url": "https://archive.org/download/loc-film-2020600000-hendricks-gordon-collection-no-38-new-york-city-street-scene/loc-film-2020600000-hendricks-gordon-collection-no-38-new-york-city-street-scene.thumbs/00214311_000020.jpg",
+   "utc": "2026-12-27T14:29:55.693572+00:00",
+   "status": 200,
+   "bytes": 63501,
+   "sha256": "42abbb216fc9fd2011ec18cd2abec5aa459955042dc102772f0a892f85e8ed74"
+  },
+  {
+   "id": "mov2-00214311_000025.jpg",
+   "url": "https://archive.org/download/loc-film-2020600000-hendricks-gordon-collection-no-38-new-york-city-street-scene/loc-film-2020600000-hendricks-gordon-collection-no-38-new-york-city-street-scene.thumbs/00214311_000025.jpg",
+   "utc": "2026-12-27T14:29:55.987096+00:00",
+   "status": 200,
+   "bytes": 55834,
+   "sha256": "c6345fe0306f6e9f62e2a2ee1bc5a0dde4b173340dfb52454951d13bba92553c"
+  },
+  {
+   "id": "mov2",
+   "url": "https://archive.org/metadata/loc-film-2020600000-hendricks-gordon-collection-no-38-new-york-city-street-scene",
+   "utc": "2026-12-27T14:28:59.023738+00:00",
+   "status": 200,
+   "bytes": 6328,
+   "sha256": "8176ff343d1c7b593fdbba12d709790b57ea4bd545dc088b5ea6f7a4d5c0f100"
+  },
+  {
+   "id": "off",
+   "url": "https://archive.org/metadata/fewofficebuildin00remi",
+   "utc": "2026-12-27T14:29:01.596737+00:00",
+   "status": 200,
+   "bytes": 16268,
+   "sha256": "2d3f38041cec590f3f7ca702432528a3847fa3d5eb3511877bb26b3ad9fb5f79"
+  },
+  {
+   "id": "offices",
+   "url": "https://archive.org/metadata/fewofficebuildin00remi",
+   "utc": "2026-12-27T14:29:38.830008+00:00",
+   "status": 200,
+   "bytes": 16268,
+   "sha256": "2d3f38041cec590f3f7ca702432528a3847fa3d5eb3511877bb26b3ad9fb5f79"
+  },
+  {
+   "id": "offices.n",
+   "url": "https://archive.org/download/fewofficebuildin00remi/fewofficebuildin00remi_page_numbers.json",
+   "utc": "2026-12-27T14:29:42.346443+00:00",
+   "status": 200,
+   "bytes": 6228,
+   "sha256": "93786029dfaa1daf1bf4ef50aed27b065b91418094c5e57656c0ca7b39b236b4"
+  },
+  {
+   "id": "offices.txt",
+   "url": "https://archive.org/download/fewofficebuildin00remi/fewofficebuildin00remi_djvu.txt",
+   "utc": "2026-12-27T14:29:40.319622+00:00",
+   "status": 500,
+   "bytes": 170,
+   "sha256": "9e93ecf12d78a8c4c278708706bd249fe086983fb28f82eb880f5c7795043962"
+  },
+  {
+   "id": "oth",
+   "url": "https://archive.org/metadata/greatquestionsof00loya",
+   "utc": "2026-12-27T14:29:02.730515+00:00",
+   "status": 200,
+   "bytes": 15907,
+   "sha256": "5731623ea34fb2f43e490bae4d8153c076f9a72b29a7f838b3aecaf22b657b06"
+  },
+  {
+   "id": "park",
+   "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22union+square%22+OR+%22Parks%22+OR+%22Robert+Moses%22+OR+%22borougH+of+manhattan%22%29+AND+year%3A%5B1931+TO+1936%5D+AND+%28creator%3A%28New+York%29+OR+subject%3A%28%22new+york%22%29%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:28:29.419598+00:00",
+   "status": 200,
+   "bytes": 978,
+   "sha256": "81180c20cec09bd8b781c1556a7fb8ffb6480f98ff52457a147f322fb73a48a0"
+  },
+  {
+   "id": "permits",
+   "url": "https://data.cityofnewyork.us/api/views/bkfu-528j.json",
+   "utc": "2026-12-27T14:34:00.768207+00:00",
+   "status": 200,
+   "bytes": 26961,
+   "sha256": "8d1283eec2b7fe83f5f1ddfa666b4ae7af37e575b4ef739d1d1495313b520820"
+  },
+  {
+   "id": "piano",
+   "url": "https://archive.org/advancedsearch.php?q=%28%22Decker+brothers%22+OR+%22Decker+Brothers+Pianos%22+OR+%22Decker+building%22%29+AND+year%3A%5B1860+TO+1920%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:28:28.096190+00:00",
+   "status": 200,
+   "bytes": 1062,
+   "sha256": "774deaed8fff09177f9613bacfe8f42dca11c4961eebbcf8689be3f042fc93e8"
+  },
+  {
+   "id": "rail",
+   "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22street+railway%22+OR+%22metropolitan+street+railway%22%29+AND+year%3A%5B1895+TO+1898%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:28:29.515710+00:00",
+   "status": 200,
+   "bytes": 12560,
+   "sha256": "b5da1beb8dd0ac43318bd08fea7ce2004abded78e11bd1108195a7aad4b139d9"
+  },
+  {
+   "id": "totals",
+   "url": "https://data.cityofnewyork.us/resource/bkfu-528j.json?%24select=event_type%2Cevent_location%2Ccount%28%2A%29+as+rows&%24where=event_borough%3D%27Manhattan%27+AND+start_date_time+between+%272024-01-01T00%3A00%3A00%27+and+%272024-12-31T23%3A59%3A59%27+AND+upper%28event_location%29+like+%27%25UNION+SQUARE+PARK%25%27&%24group=event_type%2Cevent_location&%24order=rows+DESC&%24limit=15",
+   "utc": "2026-12-27T14:34:02.858673+00:00",
+   "status": 200,
+   "bytes": 1706,
+   "sha256": "3968a82056398c6c5a5233e961c7c7d287102017745947c2d086918749d7439c"
+  },
+  {
+   "id": "tower",
+   "url": "https://archive.org/advancedsearch.php?q=%28title%3A%28%22New+York%22+AND+%28pictorial+OR+illustrated+OR+buildings%29%29+AND+year%3A%5B1893+TO+1902%5D%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:28:28.893122+00:00",
+   "status": 200,
+   "bytes": 20049,
+   "sha256": "39f2989b01275489b4723d27f72cdb4b6ffdde82726bf4635456334e4167b2c0"
+  },
+  {
+   "id": "trip",
+   "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22new+york%22+AND+%28walks+OR+journey+OR+guide%29%29+AND+year%3A%5B1844+TO+1864%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:29:06.623403+00:00",
+   "status": 200,
+   "bytes": 46611,
+   "sha256": "6c115b58b2d64a0b3a363c5902aedc04e293b34f6fbfdcf8127f231e236f8ed2"
+  },
+  {
+   "id": "u0",
+   "url": "https://data.cityofnewyork.us/resource/ncre-qhxs.json?%24q=Union+Building&%24limit=12",
+   "utc": "2026-12-27T14:30:38.591152+00:00",
+   "status": 200,
+   "bytes": 3448,
+   "sha256": "46ace82fd560780a290be1a796f54db76134d2baf380511d2fbb7751bf732ed4"
+  },
+  {
+   "id": "u1",
+   "url": "https://data.cityofnewyork.us/resource/ncre-qhxs.json?%24q=1008440019&%24limit=12",
+   "utc": "2026-12-27T14:30:38.619464+00:00",
+   "status": 200,
+   "bytes": 651,
+   "sha256": "2505a24d68e5ff33f1ff1cebdf665696be5c05cf31ac2a5b78bcb7f41cea30f3"
+  },
+  {
+   "id": "u2",
+   "url": "https://data.cityofnewyork.us/resource/ncre-qhxs.json?%24q=33+Union+Square+West&%24limit=12",
+   "utc": "2026-12-27T14:30:38.460866+00:00",
+   "status": 200,
+   "bytes": 3,
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  {
+   "id": "u3",
+   "url": "https://data.cityofnewyork.us/resource/ncre-qhxs.json?%24q=1016085&%24limit=12",
+   "utc": "2026-12-27T14:30:38.996358+00:00",
+   "status": 200,
+   "bytes": 651,
+   "sha256": "2505a24d68e5ff33f1ff1cebdf665696be5c05cf31ac2a5b78bcb7f41cea30f3"
+  },
+  {
+   "id": "u4",
+   "url": "https://data.cityofnewyork.us/resource/ncre-qhxs.json?%24q=Lincoln+Building&%24limit=12",
+   "utc": "2026-12-27T14:30:38.990634+00:00",
+   "status": 200,
+   "bytes": 3375,
+   "sha256": "243ca98626ceda2d731ead05a517931360d3195643a7cb9be280f7fb7579d97a"
+  },
+  {
+   "id": "views",
+   "url": "https://archive.org/metadata/newyork1894illus00unse",
+   "utc": "2026-12-27T14:29:34.390022+00:00",
+   "status": 200,
+   "bytes": 64940,
+   "sha256": "68c02177fc79348ecc2249242b1912aafd1f6a0ae10105cb28aa212f8ac5c5f3"
+  },
+  {
+   "id": "views.n",
+   "url": "https://archive.org/download/newyork1894illus00unse/newyork1894illus00unse_page_numbers.json",
+   "utc": "2026-12-27T14:29:38.614239+00:00",
+   "status": 200,
+   "bytes": 55317,
+   "sha256": "c2b65db64a13c958a39981fe263d2bf4a81c457aa93521f6098a775324f32e97"
+  },
+  {
+   "id": "views.txt",
+   "url": "https://archive.org/download/newyork1894illus00unse/newyork1894illus00unse_djvu.txt",
+   "utc": "2026-12-27T14:29:37.819368+00:00",
+   "status": 200,
+   "bytes": 1739216,
+   "sha256": "3070612f6f4cfa361ac253d72518b303baff8f17d09f3c4908b4353cb88ed6f3"
+  },
+  {
+   "id": "westbuilding",
+   "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22union+square%22%29+AND+%28%22new+york%22+OR+%22ny%22%29+AND+year%3A%5B1830+TO+1940%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=100",
+   "utc": "2026-12-27T14:28:28.817698+00:00",
+   "status": 200,
+   "bytes": 26673,
+   "sha256": "de539c6656e5dde0c73a0753527c036f3004e89fc8a9cfae2008240d29ea8062"
+  },
+  {
+   "id": "winter",
+   "url": "https://archive.org/metadata/mma_winter_in_union_square_16881",
+   "utc": "2026-12-27T14:28:59.375767+00:00",
+   "status": 200,
+   "bytes": 7465,
+   "sha256": "bd397ad5c16204fb7a6df9c155378ad0017f3818aa60e79ffe3bdc8a1d510c08"
+  },
+  {
+   "id": "witt",
+   "url": "https://archive.org/metadata/newyorkillustrat00witt",
+   "utc": "2026-12-27T14:29:38.538050+00:00",
+   "status": 200,
+   "bytes": 20049,
+   "sha256": "1008f5de1e807470c2abaa78bf70c53581e8e271a03a104ed051bff661a6cda7"
+  },
+  {
+   "id": "witt.n",
+   "url": "https://archive.org/download/newyorkillustrat00witt/newyorkillustrat00witt_page_numbers.json",
+   "utc": "2026-12-27T14:29:40.065631+00:00",
+   "status": 200,
+   "bytes": 10628,
+   "sha256": "56a7f3e4b017dc52dc0f8f1a873f6f23aab6bdc57b870c8ba06782c80cc25fc2"
+  },
+  {
+   "id": "witt.txt",
+   "url": "https://archive.org/download/newyorkillustrat00witt/newyorkillustrat00witt_djvu.txt",
+   "utc": "2026-12-27T14:29:39.581613+00:00",
+   "status": 200,
+   "bytes": 962,
+   "sha256": "fefb84aa05d1354ba132599d9ac11a0e1fb965422f4d2c010042dc6b3f94debd"
+  },
+  {
+   "id": "witt.xml",
+   "url": "https://archive.org/download/newyorkillustrat00witt/newyorkillustrat00witt_djvu.xml",
+   "utc": "2026-12-27T14:31:17.243808+00:00",
+   "status": 200,
+   "bytes": 36707,
+   "sha256": "f06090a1a8a48b72d785b883d5c52451b24016d0ab7ce338503ef1c83a10c63c"
+  },
+  {
+   "id": "earlyhotel.s8.jpg",
+   "url": "https://archive.org/download/welcometogoldwi00newy/page/n8_w1200.jpg",
+   "utc": "2026-12-27T14:31:22.927037+00:00",
+   "status": 200,
+   "bytes": 277687,
+   "sha256": "c7d35a6403bfcefa752b6a4cdef54168f79ccba47a191157f42d774822a62cfb",
+   "size": [
+    1326,
+    2203
+   ],
+   "private_preview_sha256": "9843f370a29647767b9a7ac685b4c8d8de3f20709370d34a9bd06cf144ee445a"
+  },
+  {
+   "id": "massmtg.s17.jpg",
+   "url": "https://archive.org/download/proceedingsatmas00massiala/page/n17_w1200.jpg",
+   "utc": "2026-12-27T14:31:28.859071+00:00",
+   "status": 200,
+   "bytes": 574030,
+   "sha256": "30ec3876d5495999c4bb9591e888b7ec1678f2f7478f0599dd7536172c5cc5b5",
+   "size": [
+    1776,
+    3152
+   ],
+   "private_preview_sha256": "66e5189cbe2d744f0af517b87e1bcf075b5c99cadf85c21ac64670bc2cfaee60"
+  },
+  {
+   "id": "witt.s30.jpg",
+   "url": "https://archive.org/download/newyorkillustrat00witt/page/n30_w1200.jpg",
+   "utc": "2026-12-27T14:31:19.620006+00:00",
+   "status": 200,
+   "bytes": 143414,
+   "sha256": "c020f0cd87791059fc8dfd8032a9a5e6417eee9196cd3c70df8bb8def4cc92c9",
+   "size": [
+    1454,
+    1145
+   ],
+   "private_preview_sha256": "8d7a96add6a3b06dc87114d3842ecce617d20a8303776a6ed759ea4af9089700",
+   "private_original": "witt.s30.original.jpg"
+  },
+  {
+   "id": "witt.s4.jpg",
+   "url": "https://archive.org/download/newyorkillustrat00witt/page/n4_w1200.jpg",
+   "utc": "2026-12-27T14:32:14.206838+00:00",
+   "status": 200,
+   "bytes": 68259,
+   "sha256": "2b7aa70182a75943599b3616b4bb705a11512be5e33d4659fc0ae7f671a5abe3",
+   "size": [
+    1393,
+    1135
+   ],
+   "private_preview_sha256": "158195241ef29d27fc8dfb249a55d4c3fbf0f65ece317672a352773f54793368"
+  },
+  {
+   "id": "lincoln",
+   "url": "https://s-media.nyc.gov/agencies/lpc/lp/1536.pdf",
+   "utc": "2026-12-27T14:31:03.061614+00:00",
+   "status": 200,
+   "bytes": 8294600,
+   "sha256": "61c16a4829feb331ff5d96f086a9910098dafe3104020aa0addf054805077fc6",
+   "text_sha": "1c182bd3f5e92a310dfe4988c544898fedc497f6f6a7c69862bdbcf2b5b618db"
+  },
+  {
+   "id": "union",
+   "url": "https://s-media.nyc.gov/agencies/lpc/lp/1538.pdf",
+   "utc": "2026-12-27T14:31:03.266826+00:00",
+   "status": 200,
+   "bytes": 11218484,
+   "sha256": "d39b8f0dfeea85a5666e5339cd008bd188198a1695e7193071b16874719ecb94",
+   "text_sha": "5e5da8983a011a8f46713474c08a308da7f04ea6d3049304e36d91d9fbf408c0"
+  },
+  {
+   "id": "jenk2.s266.jpg",
+   "url": "https://archive.org/download/greateststreeti00jenk/page/n266_w1200.jpg",
+   "utc": "2026-12-27T14:06:07.413508+00:00",
+   "status": 200,
+   "bytes": 580298,
+   "sha256": "d05d6e1e410a6ff3cf9599e0b5ccaca97b9edef130c5d4060c85a014c5314c82",
+   "size": [
+    1943,
+    3262
+   ],
+   "private_preview_sha256": "70750b55f5a4ed2368628c35874efae52a4a073402905c8c934b6fd14e165300"
+  }
+ ],
+ "captures": [
+  {
+   "file": "areas-c/union_square-1924-1924.jpg",
+   "index": "77dc5b7bd33a6d2ada6383040b44a4da2342958174e92b51b3abb7c48b23236f",
+   "sha256": "7298e9a111733ba307bf78602af8a57ca6b1c7070ece6184ffc73f7e91d8d118"
+  },
+  {
+   "file": "areas-c/union_square-1924-2026.jpg",
+   "index": "77dc5b7bd33a6d2ada6383040b44a4da2342958174e92b51b3abb7c48b23236f",
+   "sha256": "d9ec0f02c1fb9e27b51168505fc21ce05e017795af378f4f4b9bcd0849e2d10e"
+  },
+  {
+   "file": "areas-c/union_square-1951-2026.jpg",
+   "index": "77dc5b7bd33a6d2ada6383040b44a4da2342958174e92b51b3abb7c48b23236f",
+   "sha256": "5b32b5b7c239d6ffab8e413e318c53f2344e6984ac219c8e4955f38b9dced488"
+  },
+  {
+   "file": "areas-c/union_square-1996-2026.jpg",
+   "index": "77dc5b7bd33a6d2ada6383040b44a4da2342958174e92b51b3abb7c48b23236f",
+   "sha256": "f1bb5dca13175863e117792c1be5bd19eb95f688dacf2bc34737e85a9498d1f8"
+  },
+  {
+   "file": "areas-c/union_square-2024-2026.jpg",
+   "index": "77dc5b7bd33a6d2ada6383040b44a4da2342958174e92b51b3abb7c48b23236f",
+   "sha256": "c8794a9e92a70e0d51fd61933a2ad01dbb1d4eb5fb506071e564e78870694710"
+  },
+  {
+   "file": "field-c/1280-MN-1951.jpg",
+   "index": "c24f9b50512df243c40f4a36ea56f67b606323defe6d4fba7606b4ccf263dfda",
+   "sha256": "dca770b7b6c451017bbff123d0d2e1b02c27683296f8750e76768142002df863"
+  },
+  {
+   "file": "field-c/1280-MN-1996.jpg",
+   "index": "c24f9b50512df243c40f4a36ea56f67b606323defe6d4fba7606b4ccf263dfda",
+   "sha256": "2e1466da2f036652e0f642d34dda3cac339589b3044dfd437b70715ff199bf72"
+  },
+  {
+   "file": "field-c/1280-MN-2024.jpg",
+   "index": "c24f9b50512df243c40f4a36ea56f67b606323defe6d4fba7606b4ccf263dfda",
+   "sha256": "b5c36d8f32229252fef471b8758249f2b99e1f217b11667bc069ec28541a8dc8"
+  },
+  {
+   "file": "field-c/1280-MN-new-card.jpg",
+   "index": "c24f9b50512df243c40f4a36ea56f67b606323defe6d4fba7606b4ccf263dfda",
+   "sha256": "b5c36d8f32229252fef471b8758249f2b99e1f217b11667bc069ec28541a8dc8"
+  },
+  {
+   "file": "field-c/1280-MN-new-plate.jpg",
+   "index": "c24f9b50512df243c40f4a36ea56f67b606323defe6d4fba7606b4ccf263dfda",
+   "sha256": "cb17e30b31257608804a3910add85bcd963e36bd2bf178543beecef479640a7d"
+  },
+  {
+   "file": "field-c/1280-MN-new-zoom.jpg",
+   "index": "c24f9b50512df243c40f4a36ea56f67b606323defe6d4fba7606b4ccf263dfda",
+   "sha256": "4a65696841017f9183c131c37e099391461777cb26ea215c00703fbd306579cd"
+  },
+  {
+   "file": "field-c/1280-MN-prior-card.jpg",
+   "index": "c24f9b50512df243c40f4a36ea56f67b606323defe6d4fba7606b4ccf263dfda",
+   "sha256": "55fcd33df2f2195ba2dff61510d1379d7876426e4396cd900599e67f9584ee4d"
+  },
+  {
+   "file": "field-c/1280-MN-prior-plate.jpg",
+   "index": "c24f9b50512df243c40f4a36ea56f67b606323defe6d4fba7606b4ccf263dfda",
+   "sha256": "565ff8304d55c515cd2c1eec6442cfa3d8c27792e36e811a5238d59d70530111"
+  },
+  {
+   "file": "field-c/1280-MN-prior-zoom.jpg",
+   "index": "c24f9b50512df243c40f4a36ea56f67b606323defe6d4fba7606b4ccf263dfda",
+   "sha256": "26a4ad5e2cb7852919ce1b86a20edcfea9ffebf8c365834cc8cfe825bd517e6b"
+  },
+  {
+   "file": "field-c/1280-MN-records.jpg",
+   "index": "c24f9b50512df243c40f4a36ea56f67b606323defe6d4fba7606b4ccf263dfda",
+   "sha256": "74aafb535fc01395a4bfb906b777503510e06109c5df77df213eb083b4728875"
+  },
+  {
+   "file": "field-c/1280-MN-register.jpg",
+   "index": "c24f9b50512df243c40f4a36ea56f67b606323defe6d4fba7606b4ccf263dfda",
+   "sha256": "5ac7bfd8e904199d78e9edd95072839163a86ebaaedd2fc81c461d2c5fc082ce"
+  },
+  {
+   "file": "field-c/320-MN-new-card.jpg",
+   "index": "c24f9b50512df243c40f4a36ea56f67b606323defe6d4fba7606b4ccf263dfda",
+   "sha256": "ed3a389216e26ad124974729fa61927e0ae29040deac01d6b729a814c86954a4"
+  },
+  {
+   "file": "field-c/320-MN-new-plate.jpg",
+   "index": "c24f9b50512df243c40f4a36ea56f67b606323defe6d4fba7606b4ccf263dfda",
+   "sha256": "278feb8c711ca8b268a53d73ec4af770841a5e4eb6889c529b91e4241db07da6"
+  },
+  {
+   "file": "field-c/320-MN-new-zoom.jpg",
+   "index": "c24f9b50512df243c40f4a36ea56f67b606323defe6d4fba7606b4ccf263dfda",
+   "sha256": "2e1279d06d7e5ef33d2974021f3b062b15e812c8ad81d996146edfca81e23369"
+  },
+  {
+   "file": "field-c/320-MN-prior-card.jpg",
+   "index": "c24f9b50512df243c40f4a36ea56f67b606323defe6d4fba7606b4ccf263dfda",
+   "sha256": "1cc69ecf69f77a9f5defb9dcfd8a45028f6f28fdb09a98f4a74d3852d01599bd"
+  },
+  {
+   "file": "field-c/320-MN-prior-plate.jpg",
+   "index": "c24f9b50512df243c40f4a36ea56f67b606323defe6d4fba7606b4ccf263dfda",
+   "sha256": "28679f1c2b261e685213aa77a387008160a6d17abaa0e19e0c9a65234331c6c6"
+  },
+  {
+   "file": "field-c/320-MN-prior-zoom.jpg",
+   "index": "c24f9b50512df243c40f4a36ea56f67b606323defe6d4fba7606b4ccf263dfda",
+   "sha256": "2e1403ed051f9b54088c30a7333c06912bbe7fd35e4b73f51622744840eb1e13"
+  },
+  {
+   "file": "field-c/320-MN-records.jpg",
+   "index": "c24f9b50512df243c40f4a36ea56f67b606323defe6d4fba7606b4ccf263dfda",
+   "sha256": "ed3a389216e26ad124974729fa61927e0ae29040deac01d6b729a814c86954a4"
+  },
+  {
+   "file": "field-c/320-MN-register.jpg",
+   "index": "c24f9b50512df243c40f4a36ea56f67b606323defe6d4fba7606b4ccf263dfda",
+   "sha256": "96d3ffe07f6168bc4f7e6617a0fad9c62e91b059c09277eff7875dad11c70d36"
+  },
+  {
+   "file": "field-c/390-MN-records.jpg",
+   "index": "c24f9b50512df243c40f4a36ea56f67b606323defe6d4fba7606b4ccf263dfda",
+   "sha256": "ead8fb2d65c873e18584f3b095316950591b7f4ac63506dabe855dfd5f8479db"
+  }
+ ],
+ "scene_sha256": "d610fe12ee8f3b918a40e7e819e56b1fc65b4b141caea4fd71cb2d33c6754086",
+ "aerial": {
+  "path": "review/union_square/1924.webp",
+  "sha256": "c014b1a7427c404f5289127979564408788b22dedd63ccfcc46afdf83dbcf2e4",
+  "rgb_sha256": "4a83fb897510f204d66e6977e7b88bd4f765d84d02c811bb29e8936838a2afbe",
+  "size": [
+   1460,
+   1520
+  ],
+  "source_year": 1924,
+  "source_tiles": 42,
+  "original_window_rmse": 7.44
+ },
+ "axes": {
+  "lincoln": {
+   "gridNorth_deg": 28.35710446287048,
+   "origin": [
+    -111.8076,
+    -52.4347
+   ],
+   "offsets": {
+    "SW": [
+     23.881,
+     38.538
+    ],
+    "SE": [
+     144.325,
+     144.325
+    ],
+    "Marquis de Lafayette": [
+     113.06,
+     113.06
+    ],
+    "Abraham Lincoln": [
+     74.81,
+     74.81
+    ]
+   }
+  },
+  "decker": {
+   "gridNorth_deg": 28.24649041984813,
+   "origin": [
+    -29.8062,
+    98.9841
+   ],
+   "offsets": {
+    "SW": [
+     23.308,
+     37.957
+    ],
+    "SE": [
+     143.764,
+     143.764
+    ],
+    "Marquis de Lafayette": [
+     112.681,
+     112.681
+    ],
+    "Abraham Lincoln": [
+     74.52,
+     74.52
+    ]
+   }
+  },
+  "centroids": {
+   "gridNorth_deg": 27.446858678316737,
+   "origin": [
+    -123.5037,
+    -37.5228
+   ],
+   "offsets": {
+    "SW": [
+     41.154,
+     55.738
+    ],
+    "SE": [
+     161.677,
+     161.677
+    ],
+    "Marquis de Lafayette": [
+     131.918,
+     131.918
+    ],
+    "Abraham Lincoln": [
+     94.406,
+     94.406
+    ]
+   }
+  }
+ },
+ "points": {
+  "SW": [
+   -84.7105,
+   -67.9387
+  ],
+  "SE": [
+   18.707,
+   -114.485
+  ],
+  "Marquis de Lafayette": [
+   36.1284,
+   -16.3799
+  ],
+  "Abraham Lincoln": [
+   24.3909,
+   42.4054
+  ]
+ },
+ "eye": [
+  -90.1594,
+  -99.0885
+ ],
+ "front": [
+  -27.6419,
+  103.0127
+ ],
+ "left_angles_deg": {
+  "SW": [
+   -15.92,
+   31.383
+  ],
+  "SE": [
+   -84.116,
+   -77.845
+  ],
+  "Marquis de Lafayette": [
+   -41.098,
+   -38.09
+  ],
+  "Abraham Lincoln": [
+   -22.585,
+   -21.044
+  ]
+ }
+}

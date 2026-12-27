@@ -1,0 +1,8 @@
+{
+ "baseline":"765ef4d04afc007295432b837f70fd82df4a9d30fe7ba883661e2b241710b241",
+ "targets":["2010282","2010285"],
+ "reason":"The B west-east profiles show a sloping band around the uniform inventory roof at two Charlotte sites. Test a separate modern hypothesis. Both distributions, aerials and some earlier profiles were already seen. This is a cross-flight replication, not blind.",
+ "model":"Midline gable on the minimum rotated rectangle with ridge parallel to the long side. Fixed footprint, no added projections. Fit median intercept at each slope 0 to 0.60 by 0.01 minimizing mean absolute error on 2017 first returns (classes 1 and 6) inside 0.50 m. Independent grade as before. Reject the transposed ridge and constant-height fit on the separate earlier acquisition. Reject unless even the smaller improvement in mean absolute error relative to these two controls is at least 20% in the 1.50 m inset and at least 10% in the 0.50 m inset, at least 50 samples at each and neither slope boundary wins. Retain the original inventory as a third control. Include all outliers in scoring.",
+ "display":"Surviving examples may appear only as an optional modern challenge with muted inventory reference in site sections. Do not date by survey. Neither training nor test supports the timeline or an interpretation as an earlier house.",
+ "public":false,"accepted":false
+}

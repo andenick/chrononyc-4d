@@ -1,0 +1,207 @@
+{
+  "public": false,
+  "accepted": false,
+  "source": "aa42eed7a7808f56faac82048e44754960177e6e1e5e9c089c6b49157380455b",
+  "cases": {
+    "80-9": {
+      "arch": {
+        "all": {
+          "count": 20688,
+          "half_dark_iou": 0.771637
+        },
+        "back": {
+          "count": 15828,
+          "half_dark_iou": 0.915953
+        },
+        "legacy": {
+          "count": 15792,
+          "half_dark_iou": 0.917011
+        },
+        "double_sided": {
+          "count": 20648,
+          "half_dark_iou": 0.773038
+        },
+        "captured_half_dark": 16178
+      },
+      "box": {
+        "all": {
+          "count": 8600,
+          "half_dark_iou": 0.871166
+        },
+        "back": {
+          "count": 8600,
+          "half_dark_iou": 0.871166
+        },
+        "legacy": {
+          "count": 7000,
+          "half_dark_iou": 0.907059
+        },
+        "double_sided": {
+          "count": 8600,
+          "half_dark_iou": 0.871166
+        },
+        "captured_half_dark": 7507
+      }
+    },
+    "80-12": {
+      "arch": {
+        "all": {
+          "count": 12838,
+          "half_dark_iou": 0.621729
+        },
+        "back": {
+          "count": 8173,
+          "half_dark_iou": 0.853274
+        },
+        "legacy": {
+          "count": 8116,
+          "half_dark_iou": 0.856306
+        },
+        "double_sided": {
+          "count": 12793,
+          "half_dark_iou": 0.623909
+        },
+        "captured_half_dark": 8045
+      },
+      "box": {
+        "all": {
+          "count": 4360,
+          "half_dark_iou": 0.669495
+        },
+        "back": {
+          "count": 4360,
+          "half_dark_iou": 0.669495
+        },
+        "legacy": {
+          "count": 2760,
+          "half_dark_iou": 0.915992
+        },
+        "double_sided": {
+          "count": 4360,
+          "half_dark_iou": 0.669495
+        },
+        "captured_half_dark": 2919
+      }
+    },
+    "80-15": {
+      "arch": {
+        "all": {
+          "count": 18952,
+          "half_dark_iou": 0.792675
+        },
+        "back": {
+          "count": 14951,
+          "half_dark_iou": 0.913711
+        },
+        "legacy": {
+          "count": 14917,
+          "half_dark_iou": 0.914956
+        },
+        "double_sided": {
+          "count": 18916,
+          "half_dark_iou": 0.794175
+        },
+        "captured_half_dark": 15211
+      },
+      "box": {
+        "all": {
+          "count": 8520,
+          "half_dark_iou": 0.864947
+        },
+        "back": {
+          "count": 8520,
+          "half_dark_iou": 0.864947
+        },
+        "legacy": {
+          "count": 6920,
+          "half_dark_iou": 0.905753
+        },
+        "double_sided": {
+          "count": 8520,
+          "half_dark_iou": 0.864947
+        },
+        "captured_half_dark": 7457
+      }
+    },
+    "32-12": {
+      "arch": {
+        "all": {
+          "count": 18916,
+          "half_dark_iou": 0.76671
+        },
+        "back": {
+          "count": 14751,
+          "half_dark_iou": 0.894368
+        },
+        "legacy": {
+          "count": 14732,
+          "half_dark_iou": 0.895341
+        },
+        "double_sided": {
+          "count": 18887,
+          "half_dark_iou": 0.767788
+        },
+        "captured_half_dark": 14678
+      },
+      "box": {
+        "all": {
+          "count": 6720,
+          "half_dark_iou": 0.846987
+        },
+        "back": {
+          "count": 6720,
+          "half_dark_iou": 0.846987
+        },
+        "legacy": {
+          "count": 5120,
+          "half_dark_iou": 0.893331
+        },
+        "double_sided": {
+          "count": 6720,
+          "half_dark_iou": 0.846987
+        },
+        "captured_half_dark": 5725
+      }
+    },
+    "167-12": {
+      "arch": {
+        "all": {
+          "count": 8470,
+          "half_dark_iou": 0.357875
+        },
+        "back": {
+          "count": 3258,
+          "half_dark_iou": 0.757095
+        },
+        "legacy": {
+          "count": 3225,
+          "half_dark_iou": 0.757203
+        },
+        "double_sided": {
+          "count": 8447,
+          "half_dark_iou": 0.358847
+        },
+        "captured_half_dark": 3057
+      },
+      "box": {
+        "all": {
+          "count": 2600,
+          "half_dark_iou": 0.385666
+        },
+        "back": {
+          "count": 2600,
+          "half_dark_iou": 0.385666
+        },
+        "legacy": {
+          "count": 960,
+          "half_dark_iou": 0.909005
+        },
+        "double_sided": {
+          "count": 2560,
+          "half_dark_iou": 0.391606
+        },
+        "captured_half_dark": 1054
+      }
+    }
+  }
+}

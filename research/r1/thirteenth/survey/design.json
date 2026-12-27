@@ -1,0 +1,175 @@
+{
+  "base": "875efbf72dcd84a7b86859c9566b6af3723458d1",
+  "accepted": false,
+  "public": false,
+  "areas": {
+    "charlotte_st": {
+      "sha256": "c5d2b86627c28be2593b571bcd06de91142a6d7f6c979473b8543402adf0c40b",
+      "targets": {
+        "2010282": {
+          "uid": "bldg_bx_b2966_2010282",
+          "window": [
+            593323,
+            4520993,
+            593360,
+            4521034
+          ]
+        },
+        "2010285": {
+          "uid": "bldg_bx_b2966_2010285",
+          "window": [
+            593367,
+            4520978,
+            593405,
+            4521020
+          ]
+        },
+        "2010278": {
+          "uid": "bldg_bx_b2966_2010278",
+          "window": [
+            593267,
+            4521016,
+            593321,
+            4521080
+          ]
+        },
+        "2010279": {
+          "uid": "bldg_bx_b2966_2010279",
+          "window": [
+            593296,
+            4521052,
+            593338,
+            4521091
+          ]
+        },
+        "2009865": {
+          "uid": "bldg_bx_b2939_2009865",
+          "window": [
+            593306,
+            4521148,
+            593392,
+            4521213
+          ]
+        },
+        "2010521": {
+          "uid": "bldg_bx_b2978_2010521",
+          "window": [
+            593643,
+            4521156,
+            593693,
+            4521208
+          ]
+        }
+      }
+    },
+    "eastern_pkwy": {
+      "sha256": "578f6bf4e2eb498ddf1332abbe7c800336ea8caf5bf2651b67e5f999abc81b6c",
+      "targets": {
+        "3347227": {
+          "uid": "bldg_bk_gap_arch_1892",
+          "window": [
+            587035,
+            4502949,
+            587085,
+            4502986
+          ]
+        },
+        "3029665": {
+          "uid": "bldg_bk_central_library_1941",
+          "window": [
+            587153,
+            4502798,
+            587275,
+            4502951
+          ]
+        }
+      }
+    },
+    "union_square": {
+      "sha256": "d144d1d8ebefff1fdc26f074afa7340880ea3d6e17d24c1f61c815436ff30476",
+      "targets": {
+        "1078701": {
+          "uid": "5zhs-2jue-74013-0",
+          "window": [
+            585153,
+            4510001,
+            585231,
+            4510076
+          ]
+        },
+        "1078690": {
+          "uid": "5zhs-2jue-45280-0",
+          "window": [
+            585146,
+            4510027,
+            585189,
+            4510077
+          ]
+        }
+      }
+    },
+    "astoria_33_31": {
+      "sha256": "db5c4f503a3e4babb55fc1ffc24aa8a1c5393fe4838b1fea95cb715bfabc6d02",
+      "targets": {
+        "4008898": {
+          "uid": "5zhs-2jue-212751-0",
+          "window": [
+            590972,
+            4513018,
+            591016,
+            4513068
+          ]
+        },
+        "4009053": {
+          "uid": "5zhs-2jue-385197-0",
+          "window": [
+            590998,
+            4513061,
+            591044,
+            4513115
+          ]
+        },
+        "4008438": {
+          "uid": "5zhs-2jue-612465-0",
+          "window": [
+            590947,
+            4513033,
+            590992,
+            4513083
+          ]
+        },
+        "4430932": {
+          "uid": "5zhs-2jue-454461-0",
+          "window": [
+            590975,
+            4513078,
+            591012,
+            4513115
+          ]
+        },
+        "4430931": {
+          "uid": "5zhs-2jue-146442-0",
+          "window": [
+            590985,
+            4513094,
+            591021,
+            4513130
+          ]
+        },
+        "4008581": {
+          "uid": "5zhs-2jue-364893-0",
+          "window": [
+            590969,
+            4513079,
+            591010,
+            4513125
+          ]
+        }
+      }
+    }
+  },
+  "inputs": "All intersecting NOAA EPT 4920 and 9306 nodes, -3 to 120 m NAVD88, clipped per target. Some nodes reused from earlier challenges. No blind sample claim.",
+  "selection": "Transform through EPSG 4326 into scene XY. Exclude withheld. Class 2 exterior ground within 8 m defines local median grade. First returns of classes 1 and 6 strictly inside each footprint. Audit counts, median, 10th and 90th percentiles of the 1.5 m inset, compared to the unchanged inventory height. No roof adjustment or geometric fit. For display preserve top in each 25 cm plan cell per target per acquisition and express XYZ in cm. No use for early dimensions.",
+  "compare": "Present-day diagnostic independent of aerial epoch. Inspect both elevation axes, four aerial dates per subject, near misses, no model date fallback. Preserve gap versus vacancy, alternate segment, separate low and high roof and both pier tests. Historical access, fit and verification remain open.",
+  "controls": "Preflight must reject single-roof collapse, wrong road axis, 4 m pier displacement, and vacancy promoted from missing data. A sheet-edge challenge may hide source pixels only. Verify building IDs persist. A historical reference is never substituted by LiDAR. Compare captured views with originals. No observed contacts become legal walls or doors."
+}

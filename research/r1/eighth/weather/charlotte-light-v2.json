@@ -1,0 +1,121 @@
+{
+  "version": "R1H v2",
+  "light_sha256": "ae0d90398dfec11b50c155ec8dac2d55820d89b995b79df63ffd03017090a0cb",
+  "source_sha256": "410206b5c0e612dfd43665aee8211e0cac62b139d9d5badbd050e9d078444be1",
+  "days": {
+    "2026-01-15": {
+      "TMAX": 8.3,
+      "TMIN": -4.4,
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "SNWD": 0.0
+    },
+    "2026-07-15": {
+      "TMAX": 35.0,
+      "TMIN": 23.9,
+      "PRCP": 6.9,
+      "SNOW": 0.0,
+      "SNWD": 0.0
+    },
+    "2026-02-25": {
+      "TMAX": 6.7,
+      "TMIN": -3.3,
+      "PRCP": 2.3,
+      "SNOW": 36.0,
+      "SNWD": 279.0
+    }
+  },
+  "frames_sha256": "311953513b44a70edc0ee7bc143d9eaa10499e36aa1c3c237e7b21072f2a3e99",
+  "verified_pngs": 97,
+  "shape": {
+    "mesh_sha256": "a3bdf62794090b803c987fd92f53182da4df28fa0702e36d05ef56c687060863",
+    "mesh_m2": 1102.2401040649565,
+    "pilot_m2": 1523.9745781049996,
+    "overlap_m2": 772.0782035583093,
+    "iou": 0.416408507391231,
+    "discrete_hausdorff_m": 8.642494899823735,
+    "tree_centers_inside": 0
+  },
+  "trees": {
+    "trunks": 58,
+    "crowns": 31,
+    "off": 8
+  },
+  "comparisons": [
+    {
+      "iso": "2026-01-15",
+      "hour": 9,
+      "cover": "neutral",
+      "differing_from_dry": 0
+    },
+    {
+      "iso": "2026-01-15",
+      "hour": 12,
+      "cover": "neutral",
+      "differing_from_dry": 0,
+      "snow_test_green_pixels": 0
+    },
+    {
+      "iso": "2026-01-15",
+      "hour": 17,
+      "cover": "neutral",
+      "differing_from_dry": 0
+    },
+    {
+      "iso": "2026-01-15",
+      "hour": 22,
+      "cover": "neutral",
+      "differing_from_dry": 0
+    },
+    {
+      "iso": "2026-07-15",
+      "hour": 9,
+      "cover": "rain",
+      "differing_from_dry": 356432
+    },
+    {
+      "iso": "2026-07-15",
+      "hour": 12,
+      "cover": "rain",
+      "differing_from_dry": 349631,
+      "snow_test_green_pixels": 27967
+    },
+    {
+      "iso": "2026-07-15",
+      "hour": 17,
+      "cover": "rain",
+      "differing_from_dry": 350702
+    },
+    {
+      "iso": "2026-07-15",
+      "hour": 22,
+      "cover": "rain",
+      "differing_from_dry": 141834
+    },
+    {
+      "iso": "2026-02-25",
+      "hour": 9,
+      "cover": "snow",
+      "differing_from_dry": 385105
+    },
+    {
+      "iso": "2026-02-25",
+      "hour": 12,
+      "cover": "snow",
+      "differing_from_dry": 385105,
+      "snow_test_green_pixels": 0
+    },
+    {
+      "iso": "2026-02-25",
+      "hour": 17,
+      "cover": "snow",
+      "differing_from_dry": 385105
+    },
+    {
+      "iso": "2026-02-25",
+      "hour": 22,
+      "cover": "snow",
+      "differing_from_dry": 384911
+    }
+  ]
+}

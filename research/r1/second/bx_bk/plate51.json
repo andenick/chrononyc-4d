@@ -1,0 +1,92 @@
+{
+  "source": "WATERBOOK",
+  "pdf_page": 295,
+  "plate": 51,
+  "render": "pdftoppm -f 295 -l 295 -singlefile -scale-to 1600 -png WATERPDF p51",
+  "render_sha256": "d3d4a8392c8e2a4b95368b5eee84738e08e9e3671447798dcbb859b4de91e30f",
+  "size_px": [
+    1263,
+    1600
+  ],
+  "space": "Sheet pixels, origin upper left. Coarse manual screen picks, no ground reference or height.",
+  "grounds": [
+    [
+      246,
+      591
+    ],
+    [
+      336,
+      489
+    ],
+    [
+      782,
+      476
+    ],
+    [
+      804,
+      1261
+    ],
+    [
+      264,
+      1278
+    ],
+    [
+      246,
+      591
+    ]
+  ],
+  "inner_outline_approx": [
+    [
+      355,
+      714
+    ],
+    [
+      479,
+      577
+    ],
+    [
+      690,
+      570
+    ],
+    [
+      712,
+      582
+    ],
+    [
+      724,
+      939
+    ],
+    [
+      710,
+      958
+    ],
+    [
+      383,
+      969
+    ],
+    [
+      362,
+      951
+    ],
+    [
+      355,
+      714
+    ]
+  ],
+  "landmarks": {
+    "flatbush_steps": [
+      315,
+      534
+    ],
+    "gatehouse": [
+      400,
+      622
+    ],
+    "influent": [
+      738,
+      890
+    ]
+  },
+  "accepted_for_geometry": false,
+  "export_allowed_public_tiles": false
+}

@@ -1,0 +1,2107 @@
+{
+ "public": false,
+ "approved": false,
+ "version": "b",
+ "design": "715458a5c74ec1eea063a1afdde8c3e5251f45b1b3ebc9dd8631b83b160aa3a8",
+ "source": "a026e6f84b6b36a6733a457c8717ffa083e7ec5527b3f498fe9e0bca86e123aa",
+ "areas": {
+  "astoria_33_31": {
+   "audit": {
+    "exclusions": [
+     [
+      3,
+      -9,
+      "edge"
+     ],
+     [
+      5,
+      -7,
+      "edge"
+     ],
+     [
+      5,
+      -5,
+      "edge"
+     ],
+     [
+      5,
+      -3,
+      "edge"
+     ],
+     [
+      7,
+      -1,
+      "edge"
+     ],
+     [
+      13,
+      -3,
+      "sparse"
+     ],
+     [
+      17,
+      -15,
+      "edge"
+     ],
+     [
+      17,
+      -13,
+      "edge"
+     ],
+     [
+      17,
+      -9,
+      "sparse"
+     ],
+     [
+      19,
+      -11,
+      "sparse"
+     ],
+     [
+      19,
+      -9,
+      "sparse"
+     ],
+     [
+      19,
+      -7,
+      "sparse"
+     ],
+     [
+      19,
+      -5,
+      "edge"
+     ]
+    ],
+    "full": 43,
+    "reasons": {
+     "eligible": 43,
+     "source_boundary": 8,
+     "sparse": 5
+    },
+    "precision_miss": [],
+    "partial": [],
+    "below_half": 0,
+    "outside_area": 0.0,
+    "minimum_fraction": 1
+   },
+   "edges": {
+    "shared": 66,
+    "open": 0,
+    "above15cm": 0,
+    "maximum": 0.0,
+    "external": 40
+   },
+   "poses": {
+    "north31": {
+     "eye": null,
+     "comparison": {
+      "common": 62,
+      "lost": 15,
+      "gained": 0,
+      "all_a": {
+       "n": 77,
+       "matched": 77,
+       "void": 0,
+       "ambiguous": 0,
+       "flags": 0,
+       "median": -0.011823,
+       "abs": 0.025761,
+       "p95": 0.064832,
+       "worst": 0.089004
+      },
+      "all_b": {
+       "n": 77,
+       "matched": 62,
+       "void": 15,
+       "ambiguous": 0,
+       "flags": 0,
+       "median": -0.000122,
+       "abs": 0.01531,
+       "p95": 0.043373,
+       "worst": 0.091522
+      },
+      "common_a": {
+       "n": 62,
+       "matched": 62,
+       "void": 0,
+       "ambiguous": 0,
+       "flags": 0,
+       "median": -0.00142,
+       "abs": 0.022844,
+       "p95": 0.046281,
+       "worst": 0.089004
+      },
+      "common_b": {
+       "n": 62,
+       "matched": 62,
+       "void": 0,
+       "ambiguous": 0,
+       "flags": 0,
+       "median": -0.000122,
+       "abs": 0.01531,
+       "p95": 0.043373,
+       "worst": 0.091522
+      }
+     }
+    },
+    "south31": {
+     "eye": null,
+     "comparison": {
+      "common": 113,
+      "lost": 25,
+      "gained": 0,
+      "all_a": {
+       "n": 138,
+       "matched": 138,
+       "void": 0,
+       "ambiguous": 0,
+       "flags": 0,
+       "median": -0.00258,
+       "abs": 0.026429,
+       "p95": 0.090014,
+       "worst": 0.154776
+      },
+      "all_b": {
+       "n": 138,
+       "matched": 113,
+       "void": 25,
+       "ambiguous": 0,
+       "flags": 0,
+       "median": -0.001607,
+       "abs": 0.022862,
+       "p95": 0.064424,
+       "worst": 0.12155
+      },
+      "common_a": {
+       "n": 113,
+       "matched": 113,
+       "void": 0,
+       "ambiguous": 0,
+       "flags": 0,
+       "median": 0.002231,
+       "abs": 0.023617,
+       "p95": 0.066566,
+       "worst": 0.136515
+      },
+      "common_b": {
+       "n": 113,
+       "matched": 113,
+       "void": 0,
+       "ambiguous": 0,
+       "flags": 0,
+       "median": -0.001607,
+       "abs": 0.022862,
+       "p95": 0.064424,
+       "worst": 0.12155
+      }
+     }
+    }
+   },
+   "repeat": {
+    "n": 0,
+    "matched": 0,
+    "void": 0,
+    "ambiguous": 0,
+    "flags": 0,
+    "median": null,
+    "abs": null,
+    "p95": null,
+    "worst": null
+   },
+   "earlier_unique": 215,
+   "X": {
+    "population": 1022,
+    "score": {
+     "n": 269,
+     "matched": 191,
+     "void": 78,
+     "ambiguous": 0,
+     "flags": 0,
+     "median": -0.000838,
+     "abs": 0.019118,
+     "p95": 0.065937,
+     "worst": 0.12155
+    }
+   },
+   "Y": {
+    "population": 653,
+    "score": {
+     "n": 48,
+     "matched": 24,
+     "void": 24,
+     "ambiguous": 0,
+     "flags": 0,
+     "median": 0.006366,
+     "abs": 0.016192,
+     "p95": 0.046656,
+     "worst": 0.049199
+    }
+   }
+  },
+  "charlotte_st": {
+   "audit": {
+    "exclusions": [
+     [
+      5,
+      99,
+      "edge"
+     ],
+     [
+      7,
+      97,
+      "edge"
+     ],
+     [
+      9,
+      97,
+      "edge"
+     ],
+     [
+      9,
+      105,
+      "edge"
+     ],
+     [
+      11,
+      95,
+      "edge"
+     ],
+     [
+      11,
+      103,
+      "edge"
+     ],
+     [
+      13,
+      93,
+      "edge"
+     ],
+     [
+      13,
+      103,
+      "edge"
+     ],
+     [
+      15,
+      93,
+      "edge"
+     ],
+     [
+      15,
+      101,
+      "edge"
+     ],
+     [
+      17,
+      91,
+      "edge"
+     ],
+     [
+      17,
+      99,
+      "edge"
+     ],
+     [
+      19,
+      89,
+      "edge"
+     ],
+     [
+      19,
+      91,
+      "edge"
+     ],
+     [
+      19,
+      99,
+      "edge"
+     ],
+     [
+      21,
+      89,
+      "edge"
+     ],
+     [
+      21,
+      97,
+      "edge"
+     ],
+     [
+      23,
+      87,
+      "edge"
+     ],
+     [
+      23,
+      95,
+      "edge"
+     ],
+     [
+      23,
+      97,
+      "sparse"
+     ],
+     [
+      25,
+      95,
+      "edge"
+     ],
+     [
+      27,
+      93,
+      "edge"
+     ],
+     [
+      29,
+      93,
+      "edge"
+     ],
+     [
+      31,
+      83,
+      "building"
+     ],
+     [
+      31,
+      85,
+      "building"
+     ],
+     [
+      31,
+      87,
+      "building"
+     ],
+     [
+      33,
+      81,
+      "building"
+     ],
+     [
+      33,
+      83,
+      "building"
+     ],
+     [
+      33,
+      85,
+      "building"
+     ],
+     [
+      33,
+      87,
+      "building"
+     ],
+     [
+      35,
+      79,
+      "building"
+     ],
+     [
+      35,
+      81,
+      "building"
+     ],
+     [
+      35,
+      83,
+      "building"
+     ],
+     [
+      35,
+      85,
+      "building"
+     ],
+     [
+      35,
+      87,
+      "building"
+     ],
+     [
+      37,
+      83,
+      "building"
+     ],
+     [
+      37,
+      85,
+      "building"
+     ],
+     [
+      37,
+      87,
+      "building"
+     ],
+     [
+      39,
+      85,
+      "building"
+     ],
+     [
+      39,
+      87,
+      "building"
+     ],
+     [
+      55,
+      95,
+      "edge"
+     ],
+     [
+      55,
+      97,
+      "sparse"
+     ],
+     [
+      55,
+      99,
+      "edge"
+     ],
+     [
+      55,
+      101,
+      "sparse"
+     ],
+     [
+      55,
+      103,
+      "sparse"
+     ],
+     [
+      55,
+      105,
+      "sparse"
+     ],
+     [
+      55,
+      107,
+      "sparse"
+     ],
+     [
+      57,
+      109,
+      "edge"
+     ],
+     [
+      57,
+      111,
+      "edge"
+     ],
+     [
+      57,
+      113,
+      "sparse"
+     ],
+     [
+      57,
+      115,
+      "sparse"
+     ],
+     [
+      59,
+      117,
+      "edge"
+     ],
+     [
+      59,
+      119,
+      "edge"
+     ],
+     [
+      59,
+      121,
+      "edge"
+     ],
+     [
+      59,
+      123,
+      "edge"
+     ],
+     [
+      59,
+      125,
+      "edge"
+     ],
+     [
+      59,
+      127,
+      "edge"
+     ],
+     [
+      59,
+      129,
+      "edge"
+     ],
+     [
+      59,
+      131,
+      "sparse"
+     ],
+     [
+      59,
+      133,
+      "sparse"
+     ],
+     [
+      61,
+      135,
+      "edge"
+     ],
+     [
+      61,
+      137,
+      "edge"
+     ],
+     [
+      61,
+      139,
+      "edge"
+     ],
+     [
+      61,
+      141,
+      "edge"
+     ],
+     [
+      61,
+      143,
+      "edge"
+     ],
+     [
+      63,
+      95,
+      "edge"
+     ],
+     [
+      63,
+      97,
+      "edge"
+     ],
+     [
+      65,
+      99,
+      "sparse"
+     ],
+     [
+      65,
+      101,
+      "sparse"
+     ],
+     [
+      65,
+      103,
+      "edge"
+     ],
+     [
+      65,
+      105,
+      "edge"
+     ],
+     [
+      65,
+      107,
+      "edge"
+     ],
+     [
+      65,
+      109,
+      "edge"
+     ],
+     [
+      65,
+      111,
+      "edge"
+     ],
+     [
+      65,
+      113,
+      "edge"
+     ],
+     [
+      65,
+      115,
+      "edge"
+     ],
+     [
+      65,
+      117,
+      "edge"
+     ],
+     [
+      67,
+      119,
+      "edge"
+     ],
+     [
+      67,
+      121,
+      "edge"
+     ],
+     [
+      67,
+      123,
+      "edge"
+     ],
+     [
+      67,
+      125,
+      "edge"
+     ],
+     [
+      67,
+      127,
+      "edge"
+     ],
+     [
+      67,
+      129,
+      "edge"
+     ],
+     [
+      67,
+      131,
+      "edge"
+     ],
+     [
+      67,
+      133,
+      "edge"
+     ],
+     [
+      67,
+      135,
+      "edge"
+     ],
+     [
+      69,
+      137,
+      "sparse"
+     ],
+     [
+      69,
+      139,
+      "edge"
+     ],
+     [
+      69,
+      141,
+      "edge"
+     ],
+     [
+      69,
+      143,
+      "edge"
+     ]
+    ],
+    "full": 131,
+    "reasons": {
+     "source_boundary": 60,
+     "eligible": 131,
+     "sparse": 13,
+     "obstacle": 17
+    },
+    "precision_miss": [],
+    "partial": [],
+    "below_half": 0,
+    "outside_area": 0.0,
+    "minimum_fraction": 1
+   },
+   "edges": {
+    "shared": 201,
+    "open": 48,
+    "above15cm": 5,
+    "maximum": 0.31,
+    "external": 122
+   },
+   "poses": {
+    "bxFront": {
+     "eye": null,
+     "comparison": {
+      "common": 424,
+      "lost": 22,
+      "gained": 0,
+      "all_a": {
+       "n": 446,
+       "matched": 446,
+       "void": 0,
+       "ambiguous": 0,
+       "flags": 0,
+       "median": -0.002903,
+       "abs": 0.016659,
+       "p95": 0.065444,
+       "worst": 0.169789
+      },
+      "all_b": {
+       "n": 446,
+       "matched": 424,
+       "void": 22,
+       "ambiguous": 0,
+       "flags": 0,
+       "median": -0.002807,
+       "abs": 0.017817,
+       "p95": 0.059455,
+       "worst": 0.139533
+      },
+      "common_a": {
+       "n": 424,
+       "matched": 424,
+       "void": 0,
+       "ambiguous": 0,
+       "flags": 0,
+       "median": -0.002536,
+       "abs": 0.016513,
+       "p95": 0.062805,
+       "worst": 0.169789
+      },
+      "common_b": {
+       "n": 424,
+       "matched": 424,
+       "void": 0,
+       "ambiguous": 0,
+       "flags": 0,
+       "median": -0.002807,
+       "abs": 0.017817,
+       "p95": 0.059455,
+       "worst": 0.139533
+      }
+     }
+    },
+    "bxCorner": {
+     "eye": null,
+     "comparison": {
+      "common": 191,
+      "lost": 48,
+      "gained": 9,
+      "all_a": {
+       "n": 257,
+       "matched": 239,
+       "void": 18,
+       "ambiguous": 0,
+       "flags": 0,
+       "median": -0.001996,
+       "abs": 0.015596,
+       "p95": 0.055792,
+       "worst": 0.119567
+      },
+      "all_b": {
+       "n": 257,
+       "matched": 200,
+       "void": 57,
+       "ambiguous": 0,
+       "flags": 0,
+       "median": -0.00236,
+       "abs": 0.016345,
+       "p95": 0.059952,
+       "worst": 0.112565
+      },
+      "common_a": {
+       "n": 191,
+       "matched": 191,
+       "void": 0,
+       "ambiguous": 0,
+       "flags": 0,
+       "median": -0.001631,
+       "abs": 0.016581,
+       "p95": 0.05919,
+       "worst": 0.119567
+      },
+      "common_b": {
+       "n": 191,
+       "matched": 191,
+       "void": 0,
+       "ambiguous": 0,
+       "flags": 0,
+       "median": -0.001242,
+       "abs": 0.016249,
+       "p95": 0.047432,
+       "worst": 0.112565
+      }
+     }
+    },
+    "bxWalk": {
+     "eye": 28.545,
+     "comparison": {
+      "common": 112,
+      "lost": 6,
+      "gained": 0,
+      "all_a": {
+       "n": 118,
+       "matched": 118,
+       "void": 0,
+       "ambiguous": 0,
+       "flags": 0,
+       "median": -0.007346,
+       "abs": 0.017964,
+       "p95": 0.080685,
+       "worst": 0.12532
+      },
+      "all_b": {
+       "n": 118,
+       "matched": 112,
+       "void": 6,
+       "ambiguous": 0,
+       "flags": 0,
+       "median": -0.001039,
+       "abs": 0.020576,
+       "p95": 0.082412,
+       "worst": 0.139533
+      },
+      "common_a": {
+       "n": 112,
+       "matched": 112,
+       "void": 0,
+       "ambiguous": 0,
+       "flags": 0,
+       "median": -0.005108,
+       "abs": 0.019392,
+       "p95": 0.081887,
+       "worst": 0.12532
+      },
+      "common_b": {
+       "n": 112,
+       "matched": 112,
+       "void": 0,
+       "ambiguous": 0,
+       "flags": 0,
+       "median": -0.001039,
+       "abs": 0.020576,
+       "p95": 0.082412,
+       "worst": 0.139533
+      }
+     }
+    }
+   },
+   "repeat": {
+    "n": 101,
+    "matched": 100,
+    "void": 1,
+    "ambiguous": 0,
+    "flags": 0,
+    "median": -0.001602,
+    "abs": 0.020198,
+    "p95": 0.07321,
+    "worst": 0.139533
+   },
+   "earlier_unique": 720,
+   "X": {
+    "population": 2582,
+    "score": {
+     "n": 1008,
+     "matched": 735,
+     "void": 273,
+     "ambiguous": 0,
+     "flags": 0,
+     "median": -0.002979,
+     "abs": 0.018678,
+     "p95": 0.06,
+     "worst": 0.139533
+    }
+   },
+   "Y": {
+    "population": 1473,
+    "score": {
+     "n": 254,
+     "matched": 73,
+     "void": 181,
+     "ambiguous": 0,
+     "flags": 0,
+     "median": 0.001663,
+     "abs": 0.022579,
+     "p95": 0.075324,
+     "worst": 0.11
+    }
+   }
+  },
+  "eastern_pkwy": {
+   "audit": {
+    "exclusions": [
+     [
+      -37,
+      -89,
+      "edge"
+     ],
+     [
+      -35,
+      -91,
+      "sparse"
+     ],
+     [
+      -35,
+      -89,
+      "edge"
+     ],
+     [
+      -33,
+      -91,
+      "edge"
+     ],
+     [
+      -33,
+      -83,
+      "edge"
+     ],
+     [
+      -31,
+      -93,
+      "edge"
+     ],
+     [
+      -31,
+      -85,
+      "edge"
+     ],
+     [
+      -31,
+      -83,
+      "sparse"
+     ],
+     [
+      -29,
+      -93,
+      "edge"
+     ],
+     [
+      -29,
+      -85,
+      "edge"
+     ],
+     [
+      -27,
+      -95,
+      "edge"
+     ],
+     [
+      -27,
+      -93,
+      "spread"
+     ],
+     [
+      -27,
+      -91,
+      "spread"
+     ],
+     [
+      -27,
+      -87,
+      "edge"
+     ],
+     [
+      -25,
+      -97,
+      "sparse"
+     ],
+     [
+      -25,
+      -95,
+      "edge"
+     ],
+     [
+      -25,
+      -89,
+      "spread"
+     ],
+     [
+      -25,
+      -87,
+      "edge"
+     ],
+     [
+      -23,
+      -97,
+      "spread"
+     ],
+     [
+      -23,
+      -89,
+      "edge"
+     ],
+     [
+      -21,
+      -99,
+      "edge"
+     ],
+     [
+      -21,
+      -93,
+      "spread"
+     ],
+     [
+      -21,
+      -91,
+      "edge"
+     ],
+     [
+      -21,
+      -89,
+      "sparse"
+     ],
+     [
+      -19,
+      -99,
+      "edge"
+     ],
+     [
+      -19,
+      -91,
+      "edge"
+     ],
+     [
+      -17,
+      -101,
+      "edge"
+     ],
+     [
+      -17,
+      -97,
+      "spread"
+     ],
+     [
+      -17,
+      -93,
+      "edge"
+     ],
+     [
+      -15,
+      -103,
+      "edge"
+     ],
+     [
+      -15,
+      -95,
+      "spread"
+     ],
+     [
+      -15,
+      -93,
+      "sparse"
+     ],
+     [
+      -13,
+      -103,
+      "edge"
+     ],
+     [
+      -13,
+      -95,
+      "edge"
+     ],
+     [
+      -11,
+      -105,
+      "edge"
+     ],
+     [
+      -11,
+      -97,
+      "edge"
+     ],
+     [
+      -9,
+      -107,
+      "sparse"
+     ],
+     [
+      -9,
+      -105,
+      "edge"
+     ],
+     [
+      -9,
+      -97,
+      "edge"
+     ],
+     [
+      -7,
+      -107,
+      "edge"
+     ],
+     [
+      -7,
+      -99,
+      "edge"
+     ],
+     [
+      -5,
+      -109,
+      "sparse"
+     ],
+     [
+      -5,
+      -101,
+      "edge"
+     ],
+     [
+      -5,
+      -99,
+      "edge"
+     ],
+     [
+      -3,
+      -109,
+      "spread"
+     ],
+     [
+      -3,
+      -101,
+      "edge"
+     ],
+     [
+      -1,
+      -107,
+      "spread"
+     ],
+     [
+      -1,
+      -105,
+      "spread"
+     ],
+     [
+      -1,
+      -103,
+      "edge"
+     ],
+     [
+      1,
+      -105,
+      "spread"
+     ],
+     [
+      1,
+      -103,
+      "edge"
+     ],
+     [
+      39,
+      -55,
+      "sparse"
+     ],
+     [
+      39,
+      -53,
+      "sparse"
+     ],
+     [
+      39,
+      -51,
+      "sparse"
+     ],
+     [
+      39,
+      -49,
+      "edge"
+     ],
+     [
+      39,
+      -47,
+      "edge"
+     ],
+     [
+      39,
+      -45,
+      "edge"
+     ],
+     [
+      39,
+      -43,
+      "edge"
+     ],
+     [
+      39,
+      -41,
+      "edge"
+     ],
+     [
+      39,
+      -39,
+      "edge"
+     ],
+     [
+      39,
+      -37,
+      "edge"
+     ],
+     [
+      41,
+      -77,
+      "sparse"
+     ],
+     [
+      41,
+      -75,
+      "sparse"
+     ],
+     [
+      41,
+      -73,
+      "edge"
+     ],
+     [
+      41,
+      -71,
+      "edge"
+     ],
+     [
+      41,
+      -69,
+      "edge"
+     ],
+     [
+      41,
+      -67,
+      "edge"
+     ],
+     [
+      41,
+      -65,
+      "edge"
+     ],
+     [
+      41,
+      -63,
+      "edge"
+     ],
+     [
+      41,
+      -61,
+      "edge"
+     ],
+     [
+      41,
+      -59,
+      "edge"
+     ],
+     [
+      41,
+      -57,
+      "edge"
+     ],
+     [
+      43,
+      -83,
+      "edge"
+     ],
+     [
+      43,
+      -81,
+      "edge"
+     ],
+     [
+      43,
+      -79,
+      "edge"
+     ],
+     [
+      47,
+      -57,
+      "edge"
+     ],
+     [
+      47,
+      -55,
+      "edge"
+     ],
+     [
+      47,
+      -53,
+      "edge"
+     ],
+     [
+      47,
+      -51,
+      "edge"
+     ],
+     [
+      47,
+      -49,
+      "edge"
+     ],
+     [
+      47,
+      -47,
+      "edge"
+     ],
+     [
+      47,
+      -45,
+      "edge"
+     ],
+     [
+      47,
+      -43,
+      "edge"
+     ],
+     [
+      47,
+      -41,
+      "edge"
+     ],
+     [
+      47,
+      -39,
+      "sparse"
+     ],
+     [
+      47,
+      -37,
+      "sparse"
+     ],
+     [
+      49,
+      -79,
+      "edge"
+     ],
+     [
+      49,
+      -77,
+      "edge"
+     ],
+     [
+      49,
+      -75,
+      "edge"
+     ],
+     [
+      49,
+      -73,
+      "edge"
+     ],
+     [
+      49,
+      -71,
+      "edge"
+     ],
+     [
+      49,
+      -69,
+      "edge"
+     ],
+     [
+      49,
+      -67,
+      "edge"
+     ],
+     [
+      49,
+      -65,
+      "edge"
+     ],
+     [
+      49,
+      -63,
+      "edge"
+     ],
+     [
+      49,
+      -61,
+      "sparse"
+     ],
+     [
+      49,
+      -59,
+      "sparse"
+     ],
+     [
+      51,
+      -83,
+      "edge"
+     ],
+     [
+      51,
+      -81,
+      "sparse"
+     ]
+    ],
+    "full": 123,
+    "reasons": {
+     "source_boundary": 71,
+     "sparse": 17,
+     "eligible": 123,
+     "spread": 11
+    },
+    "precision_miss": [],
+    "partial": [],
+    "below_half": 0,
+    "outside_area": 0.0,
+    "minimum_fraction": 1
+   },
+   "edges": {
+    "shared": 176,
+    "open": 21,
+    "above15cm": 3,
+    "maximum": 0.5,
+    "external": 140
+   },
+   "poses": {
+    "bkFront": {
+     "eye": null,
+     "comparison": {
+      "common": 176,
+      "lost": 76,
+      "gained": 14,
+      "all_a": {
+       "n": 281,
+       "matched": 252,
+       "void": 29,
+       "ambiguous": 0,
+       "flags": 9,
+       "median": 0.0035,
+       "abs": 0.013453,
+       "p95": 0.161937,
+       "worst": 0.405
+      },
+      "all_b": {
+       "n": 281,
+       "matched": 190,
+       "void": 91,
+       "ambiguous": 0,
+       "flags": 5,
+       "median": 9e-05,
+       "abs": 0.013176,
+       "p95": 0.120667,
+       "worst": 0.32
+      },
+      "common_a": {
+       "n": 176,
+       "matched": 176,
+       "void": 0,
+       "ambiguous": 0,
+       "flags": 4,
+       "median": 0.003361,
+       "abs": 0.013257,
+       "p95": 0.133713,
+       "worst": 0.29034
+      },
+      "common_b": {
+       "n": 176,
+       "matched": 176,
+       "void": 0,
+       "ambiguous": 0,
+       "flags": 5,
+       "median": 0.002266,
+       "abs": 0.013299,
+       "p95": 0.083106,
+       "worst": 0.32
+      }
+     }
+    },
+    "bkWing": {
+     "eye": null,
+     "comparison": {
+      "common": 303,
+      "lost": 12,
+      "gained": 2,
+      "all_a": {
+       "n": 317,
+       "matched": 315,
+       "void": 2,
+       "ambiguous": 0,
+       "flags": 0,
+       "median": 0.001312,
+       "abs": 0.022501,
+       "p95": 0.070874,
+       "worst": 0.140733
+      },
+      "all_b": {
+       "n": 317,
+       "matched": 305,
+       "void": 12,
+       "ambiguous": 0,
+       "flags": 1,
+       "median": -0.000354,
+       "abs": 0.023686,
+       "p95": 0.080093,
+       "worst": 0.201459
+      },
+      "common_a": {
+       "n": 303,
+       "matched": 303,
+       "void": 0,
+       "ambiguous": 0,
+       "flags": 0,
+       "median": 0.001901,
+       "abs": 0.022046,
+       "p95": 0.071768,
+       "worst": 0.140733
+      },
+      "common_b": {
+       "n": 303,
+       "matched": 303,
+       "void": 0,
+       "ambiguous": 0,
+       "flags": 1,
+       "median": -0.000103,
+       "abs": 0.023356,
+       "p95": 0.080167,
+       "worst": 0.201459
+      }
+     }
+    }
+   },
+   "repeat": {
+    "n": 0,
+    "matched": 0,
+    "void": 0,
+    "ambiguous": 0,
+    "flags": 0,
+    "median": null,
+    "abs": null,
+    "p95": null,
+    "worst": null
+   },
+   "earlier_unique": 598,
+   "X": {
+    "population": 3491,
+    "score": {
+     "n": 820,
+     "matched": 554,
+     "void": 266,
+     "ambiguous": 0,
+     "flags": 6,
+     "median": -2.6e-05,
+     "abs": 0.018362,
+     "p95": 0.080041,
+     "worst": 0.32
+    }
+   },
+   "Y": {
+    "population": 2397,
+    "score": {
+     "n": 195,
+     "matched": 21,
+     "void": 174,
+     "ambiguous": 0,
+     "flags": 0,
+     "median": -3.6e-05,
+     "abs": 0.01217,
+     "p95": 0.101383,
+     "worst": 0.109676
+    }
+   }
+  },
+  "union_square": {
+   "audit": {
+    "exclusions": [
+     [
+      25,
+      -57,
+      "sparse"
+     ],
+     [
+      27,
+      -65,
+      "edge"
+     ],
+     [
+      27,
+      -57,
+      "edge"
+     ],
+     [
+      29,
+      -65,
+      "edge"
+     ],
+     [
+      29,
+      -57,
+      "edge"
+     ],
+     [
+      31,
+      -65,
+      "edge"
+     ],
+     [
+      31,
+      -57,
+      "edge"
+     ],
+     [
+      33,
+      -65,
+      "edge"
+     ],
+     [
+      33,
+      -57,
+      "edge"
+     ],
+     [
+      35,
+      -63,
+      "edge"
+     ],
+     [
+      35,
+      -57,
+      "edge"
+     ],
+     [
+      37,
+      -63,
+      "edge"
+     ],
+     [
+      37,
+      -55,
+      "sparse"
+     ],
+     [
+      39,
+      -63,
+      "edge"
+     ],
+     [
+      39,
+      -55,
+      "edge"
+     ],
+     [
+      39,
+      -37,
+      "sparse"
+     ],
+     [
+      41,
+      -63,
+      "edge"
+     ],
+     [
+      41,
+      -55,
+      "edge"
+     ],
+     [
+      41,
+      -37,
+      "edge"
+     ],
+     [
+      43,
+      -63,
+      "edge"
+     ],
+     [
+      43,
+      -55,
+      "edge"
+     ],
+     [
+      43,
+      -39,
+      "edge"
+     ],
+     [
+      43,
+      -31,
+      "edge"
+     ],
+     [
+      43,
+      -29,
+      "sparse"
+     ],
+     [
+      45,
+      -63,
+      "edge"
+     ],
+     [
+      45,
+      -55,
+      "edge"
+     ],
+     [
+      45,
+      -39,
+      "edge"
+     ],
+     [
+      45,
+      -31,
+      "edge"
+     ],
+     [
+      47,
+      -61,
+      "edge"
+     ],
+     [
+      47,
+      -55,
+      "edge"
+     ],
+     [
+      47,
+      -41,
+      "edge"
+     ],
+     [
+      47,
+      -33,
+      "edge"
+     ],
+     [
+      49,
+      -61,
+      "edge"
+     ],
+     [
+      49,
+      -53,
+      "sparse"
+     ],
+     [
+      49,
+      -41,
+      "edge"
+     ],
+     [
+      49,
+      -33,
+      "edge"
+     ],
+     [
+      51,
+      -61,
+      "edge"
+     ],
+     [
+      51,
+      -53,
+      "edge"
+     ],
+     [
+      51,
+      -43,
+      "edge"
+     ],
+     [
+      51,
+      -35,
+      "edge"
+     ],
+     [
+      53,
+      -61,
+      "edge"
+     ],
+     [
+      53,
+      -53,
+      "edge"
+     ],
+     [
+      53,
+      -43,
+      "edge"
+     ],
+     [
+      53,
+      -35,
+      "edge"
+     ],
+     [
+      55,
+      -61,
+      "edge"
+     ],
+     [
+      55,
+      -53,
+      "edge"
+     ],
+     [
+      55,
+      -45,
+      "edge"
+     ],
+     [
+      55,
+      -37,
+      "edge"
+     ],
+     [
+      57,
+      -61,
+      "sparse"
+     ],
+     [
+      57,
+      -47,
+      "edge"
+     ],
+     [
+      57,
+      -45,
+      "edge"
+     ],
+     [
+      57,
+      -37,
+      "edge"
+     ],
+     [
+      59,
+      -39,
+      "edge"
+     ],
+     [
+      61,
+      -39,
+      "edge"
+     ]
+    ],
+    "full": 81,
+    "reasons": {
+     "eligible": 81,
+     "sparse": 6,
+     "source_boundary": 48
+    },
+    "precision_miss": [],
+    "partial": [],
+    "below_half": 0,
+    "outside_area": 0.0,
+    "minimum_fraction": 1
+   },
+   "edges": {
+    "shared": 120,
+    "open": 4,
+    "above15cm": 1,
+    "maximum": 0.18,
+    "external": 84
+   },
+   "poses": {
+    "bankfront": {
+     "eye": null,
+     "comparison": {
+      "common": 201,
+      "lost": 66,
+      "gained": 0,
+      "all_a": {
+       "n": 267,
+       "matched": 267,
+       "void": 0,
+       "ambiguous": 0,
+       "flags": 0,
+       "median": -0.002971,
+       "abs": 0.019445,
+       "p95": 0.061973,
+       "worst": 0.10192
+      },
+      "all_b": {
+       "n": 267,
+       "matched": 201,
+       "void": 66,
+       "ambiguous": 0,
+       "flags": 0,
+       "median": -0.003315,
+       "abs": 0.017114,
+       "p95": 0.072532,
+       "worst": 0.165621
+      },
+      "common_a": {
+       "n": 201,
+       "matched": 201,
+       "void": 0,
+       "ambiguous": 0,
+       "flags": 0,
+       "median": 0.000447,
+       "abs": 0.019453,
+       "p95": 0.06212,
+       "worst": 0.10192
+      },
+      "common_b": {
+       "n": 201,
+       "matched": 201,
+       "void": 0,
+       "ambiguous": 0,
+       "flags": 0,
+       "median": -0.003315,
+       "abs": 0.017114,
+       "p95": 0.072532,
+       "worst": 0.165621
+      }
+     }
+    },
+    "bankcorner": {
+     "eye": 13.34,
+     "comparison": {
+      "common": 393,
+      "lost": 59,
+      "gained": 0,
+      "all_a": {
+       "n": 452,
+       "matched": 452,
+       "void": 0,
+       "ambiguous": 0,
+       "flags": 0,
+       "median": -0.000637,
+       "abs": 0.01394,
+       "p95": 0.045935,
+       "worst": 0.141985
+      },
+      "all_b": {
+       "n": 452,
+       "matched": 393,
+       "void": 59,
+       "ambiguous": 0,
+       "flags": 0,
+       "median": -0.002126,
+       "abs": 0.013005,
+       "p95": 0.043129,
+       "worst": 0.130618
+      },
+      "common_a": {
+       "n": 393,
+       "matched": 393,
+       "void": 0,
+       "ambiguous": 0,
+       "flags": 0,
+       "median": -0.000277,
+       "abs": 0.013465,
+       "p95": 0.042802,
+       "worst": 0.141985
+      },
+      "common_b": {
+       "n": 393,
+       "matched": 393,
+       "void": 0,
+       "ambiguous": 0,
+       "flags": 0,
+       "median": -0.002126,
+       "abs": 0.013005,
+       "p95": 0.043129,
+       "worst": 0.130618
+      }
+     }
+    }
+   },
+   "repeat": {
+    "n": 0,
+    "matched": 0,
+    "void": 0,
+    "ambiguous": 0,
+    "flags": 0,
+    "median": null,
+    "abs": null,
+    "p95": null,
+    "worst": null
+   },
+   "earlier_unique": 719,
+   "X": {
+    "population": 1887,
+    "score": {
+     "n": 980,
+     "matched": 628,
+     "void": 352,
+     "ambiguous": 0,
+     "flags": 0,
+     "median": -0.002723,
+     "abs": 0.014515,
+     "p95": 0.051143,
+     "worst": 0.165621
+    }
+   },
+   "Y": {
+    "population": 930,
+    "score": {
+     "n": 213,
+     "matched": 30,
+     "void": 183,
+     "ambiguous": 0,
+     "flags": 0,
+     "median": 0.011404,
+     "abs": 0.023484,
+     "p95": 0.047745,
+     "worst": 0.054366
+    }
+   }
+  }
+ },
+ "scores": {
+  "repeat": {
+   "n": 101,
+   "matched": 100,
+   "void": 1,
+   "ambiguous": 0,
+   "flags": 0,
+   "median": -0.001602,
+   "abs": 0.020198,
+   "p95": 0.07321,
+   "worst": 0.139533
+  },
+  "X": {
+   "n": 3077,
+   "matched": 2108,
+   "void": 969,
+   "ambiguous": 0,
+   "flags": 6,
+   "median": -0.001824,
+   "abs": 0.017277,
+   "p95": 0.06374,
+   "worst": 0.32
+  },
+  "Y": {
+   "n": 710,
+   "matched": 148,
+   "void": 562,
+   "ambiguous": 0,
+   "flags": 0,
+   "median": 0.003014,
+   "abs": 0.021154,
+   "p95": 0.072571,
+   "worst": 0.11
+  },
+  "prior": {
+   "common": 1975,
+   "lost": 329,
+   "gained": 25,
+   "all_a": {
+    "n": 2353,
+    "matched": 2304,
+    "void": 49,
+    "ambiguous": 0,
+    "flags": 9,
+    "median": -0.001448,
+    "abs": 0.017166,
+    "p95": 0.067158,
+    "worst": 0.405
+   },
+   "all_b": {
+    "n": 2353,
+    "matched": 2000,
+    "void": 353,
+    "ambiguous": 0,
+    "flags": 6,
+    "median": -0.001585,
+    "abs": 0.016923,
+    "p95": 0.06318,
+    "worst": 0.32
+   },
+   "common_a": {
+    "n": 1975,
+    "matched": 1975,
+    "void": 0,
+    "ambiguous": 0,
+    "flags": 4,
+    "median": -1.6e-05,
+    "abs": 0.016859,
+    "p95": 0.06496,
+    "worst": 0.29034
+   },
+   "common_b": {
+    "n": 1975,
+    "matched": 1975,
+    "void": 0,
+    "ambiguous": 0,
+    "flags": 6,
+    "median": -0.001291,
+    "abs": 0.016915,
+    "p95": 0.062832,
+    "worst": 0.32
+   }
+  }
+ }
+}

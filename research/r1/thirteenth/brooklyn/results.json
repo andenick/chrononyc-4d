@@ -1,0 +1,1129 @@
+{
+  "design": "71cc641ebcfb8f5aa1ffe46f107aacc4a4e1bc58038631fc0566348d9f8cba4b",
+  "marks": "a19cf126d806794f1eda98ffea34c09da208c0b019376fb5adbdd16381516701",
+  "bases": "624af1d5b1959b796e83a12e5079fd43a86450c109e866aecdec14c31bcbd2c6",
+  "ends": "f1c7f4b5a7c049b6dde410fdd89c85f4a88a12fe34d0c9a1cb726eb12b4c916d",
+  "public": false,
+  "accepted": false,
+  "scene": "578f6bf4e2eb498ddf1332abbe7c800336ea8caf5bf2651b67e5f999abc81b6c",
+  "inventory_area": 147.9458,
+  "inventory_bridge": 69.744,
+  "images": {
+    "1924": {
+      "sha256": "d334126dd2274cba916668c2b0b62da636a26b90c77ce1152f7e5bf0f43ed2d8",
+      "m_per_pixel": [
+        0.6493,
+        0.6466
+      ],
+      "direct_controls": 0,
+      "the_ends": {
+        "west": {
+          "scene_xy": [
+            -122.0073,
+            -55.8178
+          ],
+          "delta_EN": [
+            5.865,
+            1.5857
+          ]
+        },
+        "east": {
+          "scene_xy": [
+            -106.4245,
+            -54.5246
+          ],
+          "delta_EN": [
+            3.3332,
+            -0.0433
+          ]
+        }
+      },
+      "midpoint_EN": [
+        4.5897,
+        0.7509
+      ],
+      "span_m": 15.6362,
+      "tip": [
+        5.8882,
+        29.8495
+      ],
+      "relative_EN": [
+        1.2985,
+        29.0986
+      ]
+    },
+    "1951": {
+      "sha256": "914bf22bc1398159ff72a2fca19bc931a53f28723529c8e02e5b4a0ba942ded5",
+      "m_per_pixel": [
+        0.6493,
+        0.6466
+      ],
+      "direct_controls": 0,
+      "the_ends": {
+        "west": {
+          "scene_xy": [
+            -136.2915,
+            -56.4645
+          ],
+          "delta_EN": [
+            -8.4191,
+            0.939
+          ]
+        },
+        "east": {
+          "scene_xy": [
+            -118.1116,
+            -53.2313
+          ],
+          "delta_EN": [
+            -8.3537,
+            1.2499
+          ]
+        }
+      },
+      "midpoint_EN": [
+        -8.3958,
+        1.0742
+      ],
+      "span_m": 18.465,
+      "tip": null,
+      "relative_EN": null
+    },
+    "1996": {
+      "sha256": "5252bb282ce8247ce34f483d099fb2ee58d977a9ed8d9bb7ee2b4bb65f07da77",
+      "m_per_pixel": [
+        0.6493,
+        0.6466
+      ],
+      "direct_controls": 0,
+      "the_ends": {
+        "west": {
+          "scene_xy": [
+            -126.5523,
+            -60.3442
+          ],
+          "delta_EN": [
+            1.3201,
+            -2.9408
+          ]
+        },
+        "east": {
+          "scene_xy": [
+            -108.3724,
+            -57.7577
+          ],
+          "delta_EN": [
+            1.3854,
+            -3.2765
+          ]
+        }
+      },
+      "midpoint_EN": [
+        1.3433,
+        -3.129
+      ],
+      "span_m": 18.3628,
+      "tip": [
+        4.5897,
+        23.3831
+      ],
+      "relative_EN": [
+        3.2464,
+        26.5121
+      ]
+    },
+    "2024": {
+      "sha256": "1adecfaa8f0287745e02c5434a3386ed9368b4a66b39a87956c2bfd225394c52",
+      "m_per_pixel": [
+        0.6493,
+        0.6466
+      ],
+      "direct_controls": 0,
+      "the_ends": {
+        "west": {
+          "scene_xy": [
+            -127.8509,
+            -56.4645
+          ],
+          "delta_EN": [
+            0.0215,
+            0.939
+          ]
+        },
+        "east": {
+          "scene_xy": [
+            -109.671,
+            -53.2313
+          ],
+          "delta_EN": [
+            0.0868,
+            1.2499
+          ]
+        }
+      },
+      "midpoint_EN": [
+        0.0448,
+        1.0742
+      ],
+      "span_m": 18.465,
+      "tip": null,
+      "relative_EN": null
+    }
+  },
+  "meshes": {
+    "released": {
+      "areas": [
+        264.7599,
+        224.8001,
+        182.5443
+      ],
+      "gaps": [
+        8.6,
+        9.2,
+        10.2
+      ],
+      "parts": [
+        2,
+        2,
+        4
+      ],
+      "projection": 397.12,
+      "undersides": 0,
+      "clear": true
+    },
+    "1892": {
+      "areas": [
+        247.3944,
+        222.5162,
+        165.5283
+      ],
+      "gaps": [
+        10.668,
+        10.668,
+        10.668
+      ],
+      "parts": [
+        2,
+        2,
+        2
+      ],
+      "projection": 408.32,
+      "undersides": 0,
+      "clear": true
+    },
+    "1898": {
+      "areas": [
+        247.3944,
+        222.5162,
+        165.5283
+      ],
+      "gaps": [
+        10.668,
+        10.668,
+        10.668
+      ],
+      "parts": [
+        2,
+        2,
+        2
+      ],
+      "projection": 408.32,
+      "undersides": 0,
+      "clear": true
+    },
+    "1900": {
+      "areas": [
+        247.3944,
+        222.5162,
+        171.2283
+      ],
+      "gaps": [
+        10.668,
+        10.668,
+        10.668
+      ],
+      "parts": [
+        2,
+        2,
+        3
+      ],
+      "projection": 408.32,
+      "undersides": 0,
+      "clear": true
+    },
+    "raised": {
+      "areas": [
+        247.3944,
+        222.5162,
+        179.8579
+      ],
+      "gaps": [
+        10.668,
+        10.668,
+        10.668
+      ],
+      "parts": [
+        2,
+        2,
+        4
+      ],
+      "projection": 411.052,
+      "undersides": 0,
+      "clear": true
+    },
+    "study": {
+      "areas": [
+        247.3944,
+        222.5162,
+        176.9283
+      ],
+      "gaps": [
+        10.668,
+        10.668,
+        10.668
+      ],
+      "parts": [
+        2,
+        2,
+        4
+      ],
+      "projection": 408.32,
+      "undersides": 0,
+      "clear": true
+    }
+  },
+  "surveys": {
+    "9306": {
+      "cache": "1b7ce676bfcec02ec04e4f838ef17dbdc823cc2afd562a2f555b99a7ebb1ed76",
+      "z0": 42.98,
+      "sites": {
+        "ends": {
+          "west": {
+            "area": 38.966,
+            "centroid": [
+              -127.8724,
+              -57.4035
+            ],
+            "ground": {
+              "0": 0,
+              "0.5": 0,
+              "1": 0,
+              "1.5": 0,
+              "2": 0
+            },
+            "first_returns": 0,
+            "depth": 0.0,
+            "z_core": null,
+            "highest_penetration": null,
+            "cardinal_inset": {
+              "2": [
+                4,
+                1,
+                27,
+                0
+              ],
+              "4": [
+                19,
+                30,
+                90,
+                0
+              ]
+            },
+            "low": {
+              "candidates": 43,
+              "face_counts": [
+                0,
+                2,
+                2,
+                3
+              ],
+              "faces_5": 0
+            },
+            "middle": {
+              "candidates": 33,
+              "face_counts": [
+                1,
+                10,
+                0,
+                2
+              ],
+              "faces_5": 1
+            }
+          },
+          "east": {
+            "area": 39.2357,
+            "centroid": [
+              -109.7578,
+              -54.4813
+            ],
+            "ground": {
+              "0": 0,
+              "0.5": 0,
+              "1": 0,
+              "1.5": 0,
+              "2": 0
+            },
+            "first_returns": 0,
+            "depth": 0.0,
+            "z_core": null,
+            "highest_penetration": null,
+            "cardinal_inset": {
+              "2": [
+                21,
+                0,
+                5,
+                0
+              ],
+              "4": [
+                72,
+                24,
+                35,
+                0
+              ]
+            },
+            "low": {
+              "candidates": 43,
+              "face_counts": [
+                4,
+                0,
+                2,
+                4
+              ],
+              "faces_5": 0
+            },
+            "middle": {
+              "candidates": 17,
+              "face_counts": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "faces_5": 0
+            }
+          }
+        },
+        "released": {
+          "west": {
+            "area": 132.3799,
+            "centroid": [
+              -127.4656,
+              -57.3897
+            ],
+            "ground": {
+              "0": 202,
+              "0.5": 117,
+              "1": 52,
+              "1.5": 21,
+              "2": 7
+            },
+            "first_returns": 88,
+            "depth": 2.6288,
+            "z_core": [
+              43.0,
+              43.05,
+              43.134
+            ],
+            "highest_penetration": [
+              -126.1801,
+              -52.7038,
+              43.16,
+              2.0,
+              1.0
+            ],
+            "cardinal_inset": {
+              "2": [
+                153,
+                159,
+                198,
+                121
+              ],
+              "4": [
+                217,
+                227,
+                315,
+                176
+              ]
+            }
+          },
+          "east": {
+            "area": 132.3799,
+            "centroid": [
+              -110.0257,
+              -55.1983
+            ],
+            "ground": {
+              "0": 174,
+              "0.5": 88,
+              "1": 38,
+              "1.5": 16,
+              "2": 2
+            },
+            "first_returns": 63,
+            "depth": 2.0576,
+            "z_core": [
+              42.97,
+              43.03,
+              43.07
+            ],
+            "highest_penetration": [
+              -113.1056,
+              -50.186,
+              43.02,
+              2.0,
+              2.0
+            ],
+            "cardinal_inset": {
+              "2": [
+                146,
+                146,
+                145,
+                135
+              ],
+              "4": [
+                265,
+                204,
+                242,
+                190
+              ]
+            }
+          }
+        },
+        "study": {
+          "west": {
+            "area": 123.6972,
+            "centroid": [
+              -128.0167,
+              -57.1004
+            ],
+            "ground": {
+              "0": 189,
+              "0.5": 111,
+              "1": 45,
+              "1.5": 16,
+              "2": 3
+            },
+            "first_returns": 86,
+            "depth": 2.3221,
+            "z_core": [
+              43.0,
+              43.04,
+              43.13
+            ],
+            "highest_penetration": [
+              -129.0247,
+              -51.3,
+              43.08,
+              2.0,
+              1.0
+            ],
+            "cardinal_inset": {
+              "2": [
+                137,
+                152,
+                210,
+                101
+              ],
+              "4": [
+                202,
+                211,
+                321,
+                148
+              ]
+            }
+          },
+          "east": {
+            "area": 123.6972,
+            "centroid": [
+              -109.5633,
+              -54.7816
+            ],
+            "ground": {
+              "0": 163,
+              "0.5": 78,
+              "1": 25,
+              "1.5": 4,
+              "2": 0
+            },
+            "first_returns": 49,
+            "depth": 1.8977,
+            "z_core": [
+              42.917,
+              43.015,
+              43.06
+            ],
+            "highest_penetration": [
+              -110.2201,
+              -48.1091,
+              42.89,
+              2.0,
+              2.0
+            ],
+            "cardinal_inset": {
+              "2": [
+                166,
+                131,
+                123,
+                99
+              ],
+              "4": [
+                285,
+                189,
+                219,
+                153
+              ]
+            }
+          }
+        }
+      },
+      "inv_core": 67,
+      "inventory": 87,
+      "projected_end_gap": 13.1964,
+      "shadow": {
+        "inferred_sun": false,
+        "apparent_column_slope_EN": [
+          0.0262,
+          0.8341
+        ],
+        "receiver_delta": 0.31,
+        "previous": [
+          2.721,
+          28.238
+        ],
+        "cases": {
+          "released_crown": {
+            "max_z": 29.6,
+            "support_EN": [
+              2.3861,
+              25.9347
+            ],
+            "apparent_minus_prediction": [
+              -1.0876,
+              3.1639
+            ],
+            "fixed_minus_prediction": [
+              3.5021,
+              3.9148
+            ],
+            "old_apparent_minus_prediction": [
+              0.3349,
+              2.3033
+            ]
+          },
+          "released_envelope": {
+            "max_z": 29.6,
+            "support_EN": [
+              12.4323,
+              27.9572
+            ],
+            "apparent_minus_prediction": [
+              -11.1338,
+              1.1414
+            ],
+            "fixed_minus_prediction": [
+              -6.5441,
+              1.8923
+            ],
+            "old_apparent_minus_prediction": [
+              -9.7113,
+              0.2808
+            ]
+          },
+          "study_crown": {
+            "max_z": 29.6,
+            "support_EN": [
+              2.3861,
+              25.9347
+            ],
+            "apparent_minus_prediction": [
+              -1.0876,
+              3.1639
+            ],
+            "fixed_minus_prediction": [
+              3.5021,
+              3.9148
+            ],
+            "old_apparent_minus_prediction": [
+              0.3349,
+              2.3033
+            ]
+          },
+          "study_envelope": {
+            "max_z": 29.6,
+            "support_EN": [
+              12.4323,
+              27.9572
+            ],
+            "apparent_minus_prediction": [
+              -11.1338,
+              1.1414
+            ],
+            "fixed_minus_prediction": [
+              -6.5441,
+              1.8923
+            ],
+            "old_apparent_minus_prediction": [
+              -9.7113,
+              0.2808
+            ]
+          },
+          "raised_crown": {
+            "max_z": 29.6,
+            "support_EN": [
+              2.3861,
+              25.9347
+            ],
+            "apparent_minus_prediction": [
+              -1.0876,
+              3.1639
+            ],
+            "fixed_minus_prediction": [
+              3.5021,
+              3.9148
+            ],
+            "old_apparent_minus_prediction": [
+              0.3349,
+              2.3033
+            ]
+          },
+          "raised_envelope": {
+            "max_z": 29.6,
+            "support_EN": [
+              12.4323,
+              27.9572
+            ],
+            "apparent_minus_prediction": [
+              -11.1338,
+              1.1414
+            ],
+            "fixed_minus_prediction": [
+              -6.5441,
+              1.8923
+            ],
+            "old_apparent_minus_prediction": [
+              -9.7113,
+              0.2808
+            ]
+          }
+        }
+      },
+      "approved": false
+    },
+    "4920": {
+      "cache": "5de0f9edaea902e657498965f04544ef4a152e89a9c9894bd137d5f3e2ea2b67",
+      "z0": 42.97,
+      "sites": {
+        "ends": {
+          "west": {
+            "area": 38.966,
+            "centroid": [
+              -127.8724,
+              -57.4035
+            ],
+            "ground": {
+              "0": 0,
+              "0.5": 0,
+              "1": 0,
+              "1.5": 0,
+              "2": 0
+            },
+            "first_returns": 0,
+            "depth": 0.0,
+            "z_core": null,
+            "highest_penetration": null,
+            "cardinal_inset": {
+              "2": [
+                1,
+                0,
+                3,
+                0
+              ],
+              "4": [
+                4,
+                16,
+                23,
+                0
+              ]
+            },
+            "low": {
+              "candidates": 2,
+              "face_counts": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "faces_5": 0
+            },
+            "middle": {
+              "candidates": 0,
+              "face_counts": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "faces_5": 0
+            }
+          },
+          "east": {
+            "area": 39.2357,
+            "centroid": [
+              -109.7578,
+              -54.4813
+            ],
+            "ground": {
+              "0": 0,
+              "0.5": 0,
+              "1": 0,
+              "1.5": 0,
+              "2": 0
+            },
+            "first_returns": 0,
+            "depth": 0.0,
+            "z_core": null,
+            "highest_penetration": null,
+            "cardinal_inset": {
+              "2": [
+                7,
+                0,
+                1,
+                0
+              ],
+              "4": [
+                28,
+                13,
+                7,
+                1
+              ]
+            },
+            "low": {
+              "candidates": 2,
+              "face_counts": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "faces_5": 0
+            },
+            "middle": {
+              "candidates": 0,
+              "face_counts": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "faces_5": 0
+            }
+          }
+        },
+        "released": {
+          "west": {
+            "area": 132.3799,
+            "centroid": [
+              -127.4656,
+              -57.3897
+            ],
+            "ground": {
+              "0": 64,
+              "0.5": 33,
+              "1": 17,
+              "1.5": 9,
+              "2": 3
+            },
+            "first_returns": 28,
+            "depth": 2.4753,
+            "z_core": [
+              42.99,
+              43.05,
+              43.15
+            ],
+            "highest_penetration": [
+              -125.9747,
+              -53.1063,
+              43.15,
+              2.0,
+              1.0
+            ],
+            "cardinal_inset": {
+              "2": [
+                49,
+                55,
+                57,
+                36
+              ],
+              "4": [
+                70,
+                80,
+                92,
+                50
+              ]
+            }
+          },
+          "east": {
+            "area": 132.3799,
+            "centroid": [
+              -110.0257,
+              -55.1983
+            ],
+            "ground": {
+              "0": 65,
+              "0.5": 33,
+              "1": 9,
+              "1.5": 2,
+              "2": 0
+            },
+            "first_returns": 25,
+            "depth": 1.943,
+            "z_core": [
+              42.952,
+              43.0,
+              43.06
+            ],
+            "highest_penetration": [
+              -113.152,
+              -50.7357,
+              43.0,
+              2.0,
+              2.0
+            ],
+            "cardinal_inset": {
+              "2": [
+                62,
+                51,
+                43,
+                41
+              ],
+              "4": [
+                108,
+                73,
+                62,
+                63
+              ]
+            }
+          }
+        },
+        "study": {
+          "west": {
+            "area": 123.6972,
+            "centroid": [
+              -128.0167,
+              -57.1004
+            ],
+            "ground": {
+              "0": 61,
+              "0.5": 36,
+              "1": 17,
+              "1.5": 6,
+              "2": 3
+            },
+            "first_returns": 32,
+            "depth": 2.4167,
+            "z_core": [
+              43.005,
+              43.05,
+              43.135
+            ],
+            "highest_penetration": [
+              -129.1386,
+              -51.6288,
+              43.12,
+              2.0,
+              1.0
+            ],
+            "cardinal_inset": {
+              "2": [
+                49,
+                55,
+                65,
+                27
+              ],
+              "4": [
+                65,
+                73,
+                91,
+                40
+              ]
+            }
+          },
+          "east": {
+            "area": 123.6972,
+            "centroid": [
+              -109.5633,
+              -54.7816
+            ],
+            "ground": {
+              "0": 61,
+              "0.5": 36,
+              "1": 11,
+              "1.5": 2,
+              "2": 1
+            },
+            "first_returns": 28,
+            "depth": 2.0267,
+            "z_core": [
+              42.9,
+              42.97,
+              43.045
+            ],
+            "highest_penetration": [
+              -110.0316,
+              -48.2414,
+              42.96,
+              2.0,
+              1.0
+            ],
+            "cardinal_inset": {
+              "2": [
+                68,
+                49,
+                40,
+                33
+              ],
+              "4": [
+                115,
+                68,
+                59,
+                53
+              ]
+            }
+          }
+        }
+      },
+      "inv_core": 5,
+      "inventory": 11,
+      "projected_end_gap": 13.1964,
+      "shadow": {
+        "inferred_sun": false,
+        "apparent_column_slope_EN": [
+          0.028,
+          0.8624
+        ],
+        "receiver_delta": 0.325,
+        "previous": [
+          2.721,
+          28.238
+        ],
+        "cases": {
+          "released_crown": {
+            "max_z": 29.6,
+            "support_EN": [
+              2.4395,
+              26.7929
+            ],
+            "apparent_minus_prediction": [
+              -1.141,
+              2.3057
+            ],
+            "fixed_minus_prediction": [
+              3.4487,
+              3.0566
+            ],
+            "old_apparent_minus_prediction": [
+              0.2815,
+              1.4451
+            ]
+          },
+          "released_envelope": {
+            "max_z": 29.6,
+            "support_EN": [
+              12.4752,
+              28.6458
+            ],
+            "apparent_minus_prediction": [
+              -11.1767,
+              0.4528
+            ],
+            "fixed_minus_prediction": [
+              -6.587,
+              1.2037
+            ],
+            "old_apparent_minus_prediction": [
+              -9.7542,
+              -0.4078
+            ]
+          },
+          "study_crown": {
+            "max_z": 29.6,
+            "support_EN": [
+              2.4395,
+              26.7929
+            ],
+            "apparent_minus_prediction": [
+              -1.141,
+              2.3057
+            ],
+            "fixed_minus_prediction": [
+              3.4487,
+              3.0566
+            ],
+            "old_apparent_minus_prediction": [
+              0.2815,
+              1.4451
+            ]
+          },
+          "study_envelope": {
+            "max_z": 29.6,
+            "support_EN": [
+              12.4752,
+              28.6458
+            ],
+            "apparent_minus_prediction": [
+              -11.1767,
+              0.4528
+            ],
+            "fixed_minus_prediction": [
+              -6.587,
+              1.2037
+            ],
+            "old_apparent_minus_prediction": [
+              -9.7542,
+              -0.4078
+            ]
+          },
+          "raised_crown": {
+            "max_z": 29.6,
+            "support_EN": [
+              2.4395,
+              26.7929
+            ],
+            "apparent_minus_prediction": [
+              -1.141,
+              2.3057
+            ],
+            "fixed_minus_prediction": [
+              3.4487,
+              3.0566
+            ],
+            "old_apparent_minus_prediction": [
+              0.2815,
+              1.4451
+            ]
+          },
+          "raised_envelope": {
+            "max_z": 29.6,
+            "support_EN": [
+              12.4752,
+              28.6458
+            ],
+            "apparent_minus_prediction": [
+              -11.1767,
+              0.4528
+            ],
+            "fixed_minus_prediction": [
+              -6.587,
+              1.2037
+            ],
+            "old_apparent_minus_prediction": [
+              -9.7542,
+              -0.4078
+            ]
+          }
+        }
+      },
+      "approved": false
+    }
+  }
+}

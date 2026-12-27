@@ -1,0 +1,379 @@
+{
+  "app": "7f977573accf803195dff4b96f34ac3d79db64bd73718c939ec67ada85a6af7c",
+  "accepted": false,
+  "public": false,
+  "areas": {
+    "charlotte_st": {
+      "result": "b0cef09c094f94d6aa30879872f0c62167d48d7d54be54273124a0a477309f0a",
+      "observations": {
+        "1924": {
+          "peak": [
+            0,
+            0
+          ],
+          "correlation": 0.999992,
+          "control": [
+            0.687472,
+            0.675473,
+            0.721778,
+            0.715118
+          ],
+          "mae": 0.0224,
+          "p99": 1,
+          "accepted": false,
+          "transfer": true
+        },
+        "1947": {
+          "peak": [
+            0,
+            0
+          ],
+          "correlation": 0.999998,
+          "control": [
+            0.79691,
+            0.796096,
+            0.95384,
+            0.960558
+          ],
+          "mae": 0.0133,
+          "p99": 1,
+          "accepted": false,
+          "transfer": true
+        },
+        "1951": {
+          "peak": [
+            0,
+            0
+          ],
+          "correlation": 0.999993,
+          "control": [
+            0.643722,
+            0.658315,
+            0.703978,
+            0.699836
+          ],
+          "mae": 0.0216,
+          "p99": 1,
+          "accepted": false,
+          "transfer": true
+        },
+        "1996": {
+          "peak": [
+            0,
+            0
+          ],
+          "correlation": 0.99998,
+          "control": [
+            0.285269,
+            0.286134,
+            0.30555,
+            0.309525
+          ],
+          "mae": 0.0581,
+          "p99": 1,
+          "accepted": false,
+          "transfer": true
+        },
+        "2024": {
+          "peak": [
+            0,
+            0
+          ],
+          "correlation": 0.999979,
+          "control": [
+            0.431694,
+            0.434003,
+            0.376226,
+            0.378315
+          ],
+          "mae": 0.0384,
+          "p99": 1,
+          "accepted": false,
+          "transfer": true
+        }
+      },
+      "screens": 28,
+      "maps": 24,
+      "draws": 2
+    },
+    "eastern_pkwy": {
+      "result": "1349e25e84da594350e5c671e7ccb31b21a047e1aab7f960a08ee52117548bd1",
+      "observations": {
+        "1924": {
+          "peak": [
+            0,
+            0
+          ],
+          "correlation": 0.999997,
+          "control": [
+            0.747307,
+            0.755236,
+            0.846152,
+            0.848361
+          ],
+          "mae": 0.0151,
+          "p99": 1,
+          "accepted": false,
+          "transfer": true
+        },
+        "1947": {
+          "peak": [
+            0,
+            0
+          ],
+          "correlation": 0.999997,
+          "control": [
+            0.808818,
+            0.813298,
+            0.738659,
+            0.730315
+          ],
+          "mae": 0.0253,
+          "p99": 1,
+          "accepted": false,
+          "transfer": true
+        },
+        "1951": {
+          "peak": [
+            0,
+            0
+          ],
+          "correlation": 0.999996,
+          "control": [
+            0.854707,
+            0.863046,
+            0.866062,
+            0.862025
+          ],
+          "mae": 0.013,
+          "p99": 1,
+          "accepted": false,
+          "transfer": true
+        },
+        "1996": {
+          "peak": [
+            0,
+            0
+          ],
+          "correlation": 0.999982,
+          "control": [
+            0.499905,
+            0.506794,
+            0.580084,
+            0.580742
+          ],
+          "mae": 0.038,
+          "p99": 1,
+          "accepted": false,
+          "transfer": true
+        },
+        "2024": {
+          "peak": [
+            0,
+            0
+          ],
+          "correlation": 0.999987,
+          "control": [
+            0.628092,
+            0.632503,
+            0.620907,
+            0.604914
+          ],
+          "mae": 0.0339,
+          "p99": 1,
+          "accepted": false,
+          "transfer": true
+        }
+      },
+      "screens": 32,
+      "maps": 28,
+      "draws": 2
+    },
+    "union_square": {
+      "result": "352e7dd7565e7ebb61f483b7490e3f6ac578ed4219b67712d087bc8da3904219",
+      "observations": {
+        "1924": {
+          "peak": [
+            0,
+            0
+          ],
+          "correlation": 0.999986,
+          "control": [
+            0.823554,
+            0.803255,
+            0.798758,
+            0.793771
+          ],
+          "mae": 0.0088,
+          "p99": 0,
+          "accepted": false,
+          "transfer": true
+        },
+        "1947": {
+          "peak": [
+            0,
+            0
+          ],
+          "correlation": 1.0,
+          "control": [
+            0.890353,
+            0.90153,
+            0.943153,
+            0.944279
+          ],
+          "mae": 0.0147,
+          "p99": 1,
+          "accepted": false,
+          "transfer": true
+        },
+        "1951": {
+          "peak": [
+            0,
+            0
+          ],
+          "correlation": 0.999994,
+          "control": [
+            0.86683,
+            0.862681,
+            0.917754,
+            0.917626
+          ],
+          "mae": 0.0104,
+          "p99": 1,
+          "accepted": false,
+          "transfer": true
+        },
+        "1996": {
+          "peak": [
+            0,
+            0
+          ],
+          "correlation": 0.999996,
+          "control": [
+            0.755454,
+            0.756431,
+            0.76178,
+            0.768414
+          ],
+          "mae": 0.0347,
+          "p99": 1,
+          "accepted": false,
+          "transfer": true
+        },
+        "2024": {
+          "peak": [
+            0,
+            0
+          ],
+          "correlation": 0.999994,
+          "control": [
+            0.781964,
+            0.79239,
+            0.790967,
+            0.790272
+          ],
+          "mae": 0.0122,
+          "p99": 1,
+          "accepted": false,
+          "transfer": true
+        }
+      },
+      "screens": 32,
+      "maps": 26,
+      "draws": 3
+    },
+    "astoria_33_31": {
+      "result": "47f7aae38c556dd395c565df9d6425482ab613886e0d1ad3a7f3a5b16cfb075e",
+      "observations": {
+        "1924": {
+          "peak": [
+            0,
+            0
+          ],
+          "correlation": 0.999996,
+          "control": [
+            0.578127,
+            0.590554,
+            0.625091,
+            0.614659
+          ],
+          "mae": 0.0258,
+          "p99": 1,
+          "accepted": false,
+          "transfer": true
+        },
+        "1947": {
+          "peak": [
+            0,
+            0
+          ],
+          "correlation": 1.0,
+          "control": [
+            0.824624,
+            0.828853,
+            0.900057,
+            0.898405
+          ],
+          "mae": 0.0144,
+          "p99": 1,
+          "accepted": false,
+          "transfer": true
+        },
+        "1951": {
+          "peak": [
+            0,
+            0
+          ],
+          "correlation": 0.999996,
+          "control": [
+            0.539379,
+            0.537714,
+            0.522695,
+            0.519242
+          ],
+          "mae": 0.0263,
+          "p99": 1,
+          "accepted": false,
+          "transfer": true
+        },
+        "1996": {
+          "peak": [
+            0,
+            0
+          ],
+          "correlation": 0.999988,
+          "control": [
+            0.294534,
+            0.298501,
+            0.275509,
+            0.267877
+          ],
+          "mae": 0.052,
+          "p99": 1,
+          "accepted": false,
+          "transfer": true
+        },
+        "2024": {
+          "peak": [
+            0,
+            0
+          ],
+          "correlation": 0.999992,
+          "control": [
+            0.310668,
+            0.307737,
+            0.28118,
+            0.286461
+          ],
+          "mae": 0.0476,
+          "p99": 1,
+          "accepted": false,
+          "transfer": true
+        }
+      },
+      "screens": 32,
+      "maps": 24,
+      "draws": 3
+    }
+  }
+}

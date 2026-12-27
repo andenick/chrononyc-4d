@@ -1,0 +1,22 @@
+{
+  "approved":false,
+  "public":false,
+  "stage":"R1Q. Independent protocol prior to receiving new camera or raster diagnostics. Use R1P C compact inputs as immutable reference.",
+  "dates":["2024-07-01","1924-07-01","1951-07-01","1996-07-01"],
+  "pins":{
+    "charlotte_st":"b58bc53d1ff5f33e3828b396b47b085d756f335bb608b1b075fefefcf5ec0945",
+    "eastern_pkwy":"4bb86232a3da3dd6cc40150ca3c1230db96a51ea98ef00c3f9f391080bc9e686",
+    "union_square":"d610fe12ee8f3b918a40e7e819e56b1fc65b4b141caea4fd71cb2d33c6754086",
+    "astoria_33_31":"023f32154577624e40954d51e8458c3dc6a9ec6d061e51de895a3481c62e76a8"
+  },
+  "excluded":[
+    "bldg_bx_charlotte_1565_tenement_1924","bldg_bx_charlotte_1565_ruin_1977","bldg_bx_charlotte_1565_ranch_1985",
+    "bldg_bk_mt_prospect_reservoir_1856","bldg_bk_gap_mckim_columns_1901","bldg_bk_gap_bailey_fountain_1932",
+    "bldg_bx_b2965_2117970","bldg_bx_b2977_2088011","bldg_bk_b1183_3029669","bldg_bx_b2965_2127567"
+  ],
+  "source":"Use unheld dossiers inclusive on start and stop. For annual records require prior build year and a building or explicit end after year, with heights and footprints. Hold retired proxies and contested dates. Audit duplicates, missing rows, positive heights and paths. Keep all modeled parts including holes. No stepped roofs, textures, elevated ground or assumed historical access.",
+  "geometry":"Double-sided solid prisms from zero to dossier height. Use independent double-precision first-hit rays per pixel via R1P checker. Perspective 55 degrees horizontal, Z up, near 0.10 m, far 2000 m, 720 x 480. IDs packed RGB against 1-based original record position and depth in rounded forward millimetres. Verify returned metadata, geometry admissions, frontmost subjects, occupancy relative to frame and isolated support, border, centerline and primary blockers.",
+  "acceptance":"Require matching dimensions, finite poses and codes, identical background in browser passes, no unknown IDs, >=99 percent interior ID agreement, p95 common-foreground depth discrepancy <=50 mm in each frame and projected target. Stress tests require zero ID differences beyond a predicted 8-neighbor boundary, per-record IoU >=.995 with at least 256 support pixels, and stable interior p99 <=2 mm and max <=10 mm. Report smaller IDs separately, no fitting, report unresolved ties and failures.",
+  "clearance":"Check signed plan clearance to admitted prism footprints and closed-volume eye membership. Also report omitted mapped candidates and independently intersect a continuous optic-axis ray with vertical intervals, with eye inside declared as a blocker at distance zero. Flag intersections or near-plane clearances under 0.10 m. Describe unsupported accessibility and mask clipping. No assumption of walkability or geometry outside the clip.",
+  "negative":"Synthetic prisms, holes, clipping, axis, camera at boundary and inside footprint, targets behind blockers and absent from frustum. Perturb the observed ID four pixels and depth by 250 mm, try improper date and wrong BIN. Record any insensitivity in blank or one-ID frames. Keep original failures separate."
+}

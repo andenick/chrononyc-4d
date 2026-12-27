@@ -1,0 +1,5 @@
+{
+ "C_failure":"At the school corner six distinct edge pixels in each of two states unproject more than 20 mm beyond the assigned cell. Largest horizontal overreach 638 mm, despite low plane residual. Do not drop edge pixels from scoring.",
+ "D":"Keep the unmodified C survey and cameras. Interpolate offsets in square-local metres in the shared-grid shader. Reject fragments with either component beyond 1.01 m from center before ID, depth and color. Allow 10 mm raster tolerance, compare against 20 mm frozen check. Rebuild and rerender, compare all outputs to C including the pixels revealed behind rejected candidates. Retain any residual. Do not alter the default street or R1S strip material.",
+ "approved":false
+}

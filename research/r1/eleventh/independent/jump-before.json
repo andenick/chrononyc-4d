@@ -1,0 +1,713 @@
+{
+  "app": "32d95ebcb745d1a8d667069ead5f14ff3d9fb61e3fca3ae0fa264eb74fca13a9",
+  "browser": "156.0.8078.79",
+  "viewport": [
+    1440,
+    900
+  ],
+  "errors": [],
+  "areas": {
+    "charlotte_st": {
+      "scene": "944440920909b3ed70d83af836126591b3a2aad81abec858c03190983fa4be34",
+      "previous": "bldg_bx_b2966_2010282",
+      "layout": {
+        "overflow": 0,
+        "jumpBottom": 606.203125,
+        "height": 862
+      },
+      "checks": [
+        {
+          "id": "BX02",
+          "year": 1996,
+          "ref": [
+            349.5,
+            324.5
+          ],
+          "delta": [
+            4.302321,
+            4.017295
+          ],
+          "text": "5.9 m offset \u00b7 E +4.3 m \u00b7 N +4.0 m",
+          "span": "96",
+          "target": [
+            -106.381059113178,
+            181.45936164616572,
+            0
+          ],
+          "modal_frame": {
+            "file": "charlotte_st-BX02-1996-modal.jpg",
+            "sha256": "0ff43f29d47862d16a28a9036f427c6411c88cdcbf0129cb43cb481bbce1f474"
+          },
+          "modal": false,
+          "current": "",
+          "selected": "",
+          "date": "2026-12-26",
+          "layer": "mass",
+          "record": "",
+          "caption": "Aerial mosaic \u00b7 2026-12-26 records",
+          "center": "review-scene",
+          "notice": "177 candidates \u00b7 Disputed shapes hidden. Gaps do not establish vacancy.",
+          "css": [
+            1092,
+            833
+          ],
+          "plan": false,
+          "draws": 2,
+          "offset_px": 0.0,
+          "target_error_m": 3.1776437161565096e-14,
+          "center_occluder": null,
+          "camera": {
+            "xyz": [
+              313.61894088682203,
+              -758.540638353834,
+              889.9999999999998
+            ],
+            "quaternion": [
+              0.406804162312169,
+              0.08674906410613016,
+              0.18965823095451564,
+              0.8893900881128642
+            ],
+            "projection": [
+              0.018677503052503052,
+              0,
+              0,
+              0,
+              0,
+              0.02448479391756703,
+              0,
+              0,
+              0,
+              0,
+              -0.0005001250312578145,
+              0,
+              0,
+              0,
+              -1.0005001250312577,
+              1
+            ],
+            "target": [
+              -106.38105911317798,
+              181.4593616461657,
+              0
+            ]
+          },
+          "stale": false,
+          "scene_frame": {
+            "file": "charlotte_st-BX02-1996-scene.jpg",
+            "sha256": "de30fd35dbcd954b3a978af48adf3f9f4a25a1fc6d64b702b47d659e81b520a4"
+          }
+        },
+        {
+          "id": "BX01",
+          "year": 1924,
+          "ref": [
+            196,
+            118
+          ],
+          "delta": null,
+          "text": "No reliable match for this year",
+          "span": "48",
+          "target": [
+            -188.93185273841613,
+            292.0688765968041,
+            0
+          ],
+          "modal_frame": {
+            "file": "charlotte_st-BX01-1924-modal.jpg",
+            "sha256": "8e21113c88288d001c560ab343979e044a0ba669a1621c392718345f1540a89b"
+          },
+          "modal": false,
+          "current": "",
+          "selected": "",
+          "date": "2026-12-26",
+          "layer": "mass",
+          "record": "",
+          "caption": "Aerial mosaic \u00b7 2026-12-26 records",
+          "center": "review-scene",
+          "notice": "177 candidates \u00b7 Disputed shapes hidden. Gaps do not establish vacancy.",
+          "css": [
+            1092,
+            833
+          ],
+          "plan": false,
+          "draws": 2,
+          "offset_px": 0.0,
+          "target_error_m": 0.0,
+          "center_occluder": null,
+          "camera": {
+            "xyz": [
+              231.06814726158387,
+              -647.9311234031956,
+              889.9999999999998
+            ],
+            "quaternion": [
+              0.406804162312169,
+              0.08674906410613016,
+              0.18965823095451564,
+              0.8893900881128642
+            ],
+            "projection": [
+              0.041666666666666664,
+              0,
+              0,
+              0,
+              0,
+              0.0546218487394958,
+              0,
+              0,
+              0,
+              0,
+              -0.0005001250312578145,
+              0,
+              0,
+              0,
+              -1.0005001250312577,
+              1
+            ],
+            "target": [
+              -188.93185273841613,
+              292.0688765968041,
+              0
+            ]
+          },
+          "stale": false,
+          "scene_frame": {
+            "file": "charlotte_st-BX01-1924-scene.jpg",
+            "sha256": "f2ed75714c93dd44a398926b3d93a5cf60afb74385c8ffc7bc1f3e0c7645fb43"
+          }
+        }
+      ]
+    },
+    "eastern_pkwy": {
+      "scene": "0759559c21134cc8d76bdbf498371030f58d7eae7dcfde051e1eb030bfcc63fb",
+      "previous": "bldg_bk_gap_arch_1892",
+      "layout": {
+        "overflow": 0,
+        "jumpBottom": 606.203125,
+        "height": 862
+      },
+      "checks": [
+        {
+          "id": "BK04",
+          "year": 1996,
+          "ref": [
+            495,
+            470
+          ],
+          "delta": [
+            0.324641,
+            -0.323314
+          ],
+          "text": "0.5 m offset \u00b7 E +0.3 m \u00b7 N -0.3 m",
+          "span": "96",
+          "target": [
+            -134.6683271563095,
+            42.792816003455926,
+            0
+          ],
+          "modal_frame": {
+            "file": "eastern_pkwy-BK04-1996-modal.jpg",
+            "sha256": "8762f3349b5ff5bc47c693e1df9d287ab356876d7f5edd071d0e93af8fbeb3b0"
+          },
+          "modal": false,
+          "current": "",
+          "selected": "",
+          "date": "2026-12-26",
+          "layer": "mass",
+          "record": "",
+          "caption": "Aerial mosaic \u00b7 2026-12-26 records",
+          "center": "review-scene",
+          "notice": "92 candidates \u00b7 Disputed shapes hidden. Gaps do not establish vacancy.",
+          "css": [
+            1092,
+            833
+          ],
+          "plan": false,
+          "draws": 2,
+          "offset_px": 0.0,
+          "target_error_m": 8.556067554929069e-14,
+          "center_occluder": null,
+          "camera": {
+            "xyz": [
+              285.33167284369046,
+              -897.2071839965437,
+              889.9999999999998
+            ],
+            "quaternion": [
+              0.406804162312169,
+              0.08674906410613016,
+              0.18965823095451564,
+              0.8893900881128642
+            ],
+            "projection": [
+              0.019044666896887923,
+              0,
+              0,
+              0,
+              0,
+              0.024966117948861482,
+              0,
+              0,
+              0,
+              0,
+              -0.0005001250312578145,
+              0,
+              0,
+              0,
+              -1.0005001250312577,
+              1
+            ],
+            "target": [
+              -134.66832715630954,
+              42.79281600345599,
+              0
+            ]
+          },
+          "stale": false,
+          "scene_frame": {
+            "file": "eastern_pkwy-BK04-1996-scene.jpg",
+            "sha256": "f20a7c3cdb1dd22aeb8423e6c6d06b873d699b37a0a9de1b6b068166e577202c"
+          }
+        },
+        {
+          "id": "BK01",
+          "year": 1924,
+          "ref": [
+            80.5,
+            229.5
+          ],
+          "delta": null,
+          "text": "No reliable match for this year",
+          "span": "48",
+          "target": [
+            -403.795831428654,
+            198.30665531368572,
+            0
+          ],
+          "modal_frame": {
+            "file": "eastern_pkwy-BK01-1924-modal.jpg",
+            "sha256": "a963539ca5fed9caef3fe8dd1941ef014d439baaa87de3613e703bba8a1a5e4b"
+          },
+          "modal": false,
+          "current": "",
+          "selected": "",
+          "date": "2026-12-26",
+          "layer": "mass",
+          "record": "",
+          "caption": "Aerial mosaic \u00b7 2026-12-26 records",
+          "center": "review-scene",
+          "notice": "92 candidates \u00b7 Disputed shapes hidden. Gaps do not establish vacancy.",
+          "css": [
+            1092,
+            833
+          ],
+          "plan": false,
+          "draws": 2,
+          "offset_px": 0.0,
+          "target_error_m": 0.0,
+          "center_occluder": null,
+          "camera": {
+            "xyz": [
+              16.204168571345974,
+              -741.6933446863139,
+              889.9999999999998
+            ],
+            "quaternion": [
+              0.406804162312169,
+              0.08674906410613016,
+              0.18965823095451564,
+              0.8893900881128642
+            ],
+            "projection": [
+              0.041666666666666664,
+              0,
+              0,
+              0,
+              0,
+              0.0546218487394958,
+              0,
+              0,
+              0,
+              0,
+              -0.0005001250312578145,
+              0,
+              0,
+              0,
+              -1.0005001250312577,
+              1
+            ],
+            "target": [
+              -403.795831428654,
+              198.30665531368572,
+              0
+            ]
+          },
+          "stale": false,
+          "scene_frame": {
+            "file": "eastern_pkwy-BK01-1924-scene.jpg",
+            "sha256": "04cb26aa44369e18c8159b55154646feb8751b321f6834692b1abd1cbe6a482d"
+          }
+        }
+      ]
+    },
+    "union_square": {
+      "scene": "7db99697c2e8bde4b0d142cb922e6770eba960b08417b5755c73d87e4cbb9de1",
+      "previous": "6rrm-vxj9-1676-0",
+      "layout": {
+        "overflow": 0,
+        "jumpBottom": 606.203125,
+        "height": 862
+      },
+      "checks": [
+        {
+          "id": "MN01",
+          "year": 1996,
+          "ref": [
+            420,
+            141.5
+          ],
+          "delta": [
+            -1.343084,
+            4.563362
+          ],
+          "text": "4.8 m offset \u00b7 E -1.3 m \u00b7 N +4.6 m",
+          "span": "96",
+          "target": [
+            -120.52605035834728,
+            295.0767103366229,
+            0
+          ],
+          "modal_frame": {
+            "file": "union_square-MN01-1996-modal.jpg",
+            "sha256": "2d2329195eeed8a3228148e494828c1cf0ed661b6a4205363052d826319d6aab"
+          },
+          "modal": false,
+          "current": "",
+          "selected": "",
+          "date": "2026-12-26",
+          "layer": "mass",
+          "record": "",
+          "caption": "Aerial mosaic \u00b7 2026-12-26 records",
+          "center": "review-scene",
+          "notice": "289 candidates \u00b7 Survey shapes and point symbols. Gaps do not establish vacancy.",
+          "css": [
+            1092,
+            833
+          ],
+          "plan": false,
+          "draws": 2,
+          "offset_px": 0.0,
+          "target_error_m": 1.4210854715202004e-14,
+          "center_occluder": {
+            "id": "5zhs-2jue-776919-0",
+            "point": [
+              -98.28492676284168,
+              245.2989575276339,
+              47.129999999999995
+            ]
+          },
+          "camera": {
+            "xyz": [
+              299.4739496416527,
+              -644.9232896633767,
+              889.9999999999998
+            ],
+            "quaternion": [
+              0.406804162312169,
+              0.08674906410613016,
+              0.18965823095451564,
+              0.8893900881128642
+            ],
+            "projection": [
+              0.018677503052503056,
+              0,
+              0,
+              0,
+              0,
+              0.02448479391756703,
+              0,
+              0,
+              0,
+              0,
+              -0.0005001250312578145,
+              0,
+              0,
+              0,
+              -1.0005001250312577,
+              1
+            ],
+            "target": [
+              -120.52605035834729,
+              295.0767103366229,
+              0
+            ]
+          },
+          "stale": false,
+          "scene_frame": {
+            "file": "union_square-MN01-1996-scene.jpg",
+            "sha256": "517c76371c9005a17355fa4500106fbe2acf0f4800cf4ec571e73a84b3426735"
+          }
+        },
+        {
+          "id": "MN01",
+          "year": 1924,
+          "ref": [
+            420,
+            141.5
+          ],
+          "delta": null,
+          "text": "No reliable match for this year",
+          "span": "48",
+          "target": [
+            -120.52605035834728,
+            295.0767103366229,
+            0
+          ],
+          "modal_frame": {
+            "file": "union_square-MN01-1924-modal.jpg",
+            "sha256": "9fbf737dcf1579717fd839eed48169e8f0f6092a08e419ecf54a335e76ded90f"
+          },
+          "modal": false,
+          "current": "",
+          "selected": "",
+          "date": "2026-12-26",
+          "layer": "mass",
+          "record": "",
+          "caption": "Aerial mosaic \u00b7 2026-12-26 records",
+          "center": "review-scene",
+          "notice": "289 candidates \u00b7 Survey shapes and point symbols. Gaps do not establish vacancy.",
+          "css": [
+            1092,
+            833
+          ],
+          "plan": false,
+          "draws": 2,
+          "offset_px": 0.0,
+          "target_error_m": 1.4210854715202004e-14,
+          "center_occluder": {
+            "id": "5zhs-2jue-776919-0",
+            "point": [
+              -98.28492676284168,
+              245.2989575276339,
+              47.129999999999995
+            ]
+          },
+          "camera": {
+            "xyz": [
+              299.4739496416527,
+              -644.9232896633767,
+              889.9999999999998
+            ],
+            "quaternion": [
+              0.406804162312169,
+              0.08674906410613016,
+              0.18965823095451564,
+              0.8893900881128642
+            ],
+            "projection": [
+              0.041666666666666664,
+              0,
+              0,
+              0,
+              0,
+              0.0546218487394958,
+              0,
+              0,
+              0,
+              0,
+              -0.0005001250312578145,
+              0,
+              0,
+              0,
+              -1.0005001250312577,
+              1
+            ],
+            "target": [
+              -120.52605035834729,
+              295.0767103366229,
+              0
+            ]
+          },
+          "stale": false,
+          "scene_frame": {
+            "file": "union_square-MN01-1924-scene.jpg",
+            "sha256": "3887cb770eb1ea372838a7f48afbc7e29c6996f047d62ac59b0de583b11d5a3e"
+          }
+        }
+      ]
+    },
+    "astoria_33_31": {
+      "scene": "9bfce161da4701b86716831ad797c5075532e3318ccffa0c12fc9c3873f1ef0e",
+      "previous": "5zhs-2jue-212751-0",
+      "layout": {
+        "overflow": 0,
+        "jumpBottom": 606.203125,
+        "height": 862
+      },
+      "checks": [
+        {
+          "id": "QN06",
+          "year": 1996,
+          "ref": [
+            514,
+            569
+          ],
+          "delta": [
+            -0.670814,
+            -2.282572
+          ],
+          "text": "2.4 m offset \u00b7 E -0.7 m \u00b7 N -2.3 m",
+          "span": "96",
+          "target": [
+            -66.30373099583497,
+            44.895146205010235,
+            0
+          ],
+          "modal_frame": {
+            "file": "astoria_33_31-QN06-1996-modal.jpg",
+            "sha256": "e8705ddfa5dfd9b885168ac37362444059de4bfc54e91b4fbcf34baa8f0d78a6"
+          },
+          "modal": false,
+          "current": "",
+          "selected": "",
+          "date": "2026-12-26",
+          "layer": "mass",
+          "record": "",
+          "caption": "Aerial mosaic \u00b7 2026-12-26 records",
+          "center": "review-scene",
+          "notice": "754 candidates \u00b7 Survey shapes and point symbols. Gaps do not establish vacancy.",
+          "css": [
+            1092,
+            833
+          ],
+          "plan": false,
+          "draws": 2,
+          "offset_px": 0.0,
+          "target_error_m": 2.929642751054232e-14,
+          "center_occluder": null,
+          "camera": {
+            "xyz": [
+              353.69626900416506,
+              -895.1048537949895,
+              889.9999999999998
+            ],
+            "quaternion": [
+              0.406804162312169,
+              0.08674906410613016,
+              0.18965823095451564,
+              0.8893900881128642
+            ],
+            "projection": [
+              0.018677503052503052,
+              0,
+              0,
+              0,
+              0,
+              0.02448479391756702,
+              0,
+              0,
+              0,
+              0,
+              -0.0005001250312578145,
+              0,
+              0,
+              0,
+              -1.0005001250312577,
+              1
+            ],
+            "target": [
+              -66.30373099583494,
+              44.89514620501023,
+              0
+            ]
+          },
+          "stale": false,
+          "scene_frame": {
+            "file": "astoria_33_31-QN06-1996-scene.jpg",
+            "sha256": "2b7ba5b276819785dcabb9c1b642e3945e26c5e1453c9d0037b656d5ccac1916"
+          }
+        },
+        {
+          "id": "QN01",
+          "year": 1924,
+          "ref": [
+            189.5,
+            86.5
+          ],
+          "delta": null,
+          "text": "No reliable match for this year",
+          "span": "48",
+          "target": [
+            -211.42313825041208,
+            265.1633321628776,
+            0
+          ],
+          "modal_frame": {
+            "file": "astoria_33_31-QN01-1924-modal.jpg",
+            "sha256": "2f5f88952b4bfa31d15989b416fa58ed6f3ebf091a39da178600b94d2f73667a"
+          },
+          "modal": false,
+          "current": "",
+          "selected": "",
+          "date": "2026-12-26",
+          "layer": "mass",
+          "record": "",
+          "caption": "Aerial mosaic \u00b7 2026-12-26 records",
+          "center": "review-scene",
+          "notice": "754 candidates \u00b7 Survey shapes and point symbols. Gaps do not establish vacancy. Later records can cover open ground in this image.",
+          "css": [
+            1092,
+            833
+          ],
+          "plan": false,
+          "draws": 2,
+          "offset_px": 0.0,
+          "target_error_m": 0.0,
+          "center_occluder": null,
+          "camera": {
+            "xyz": [
+              208.57686174958792,
+              -674.836667837122,
+              889.9999999999998
+            ],
+            "quaternion": [
+              0.406804162312169,
+              0.08674906410613016,
+              0.18965823095451564,
+              0.8893900881128642
+            ],
+            "projection": [
+              0.041666666666666664,
+              0,
+              0,
+              0,
+              0,
+              0.0546218487394958,
+              0,
+              0,
+              0,
+              0,
+              -0.0005001250312578145,
+              0,
+              0,
+              0,
+              -1.0005001250312577,
+              1
+            ],
+            "target": [
+              -211.42313825041208,
+              265.1633321628776,
+              0
+            ]
+          },
+          "stale": false,
+          "scene_frame": {
+            "file": "astoria_33_31-QN01-1924-scene.jpg",
+            "sha256": "134a50c994878cb804a6cdff268da06ff351fb119f5375c3c5ada2d63e81faea"
+          }
+        }
+      ]
+    }
+  }
+}

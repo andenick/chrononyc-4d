@@ -1,0 +1,15 @@
+{
+  "base": "25ec8d8",
+  "site": "astoria_33_31",
+  "prior": "R1Y geometry, OTI images, permit history and tabulated heights known. Neither target's airborne returns inspected.",
+  "predictions": [
+    "Q12 common interior is >12 m high and closer to 60.81 ft than 16 ft in both acquisitions. 70 ft approved height is a third comparison only.",
+    "Q14 and both Q16 subregions have medians closer to current roof fields than former ones. If Q16 pair differ by <1 m in both flights, do not discriminate by median height.",
+    "For Q16 shift only old polygon by +/-0.5 and +/-1 m across the shared boundary. Test whether top ranking reverses. No geometry corrections or empirical uncertainty claimed.",
+    "The two outside disks should have first-return median within 1 m of grade. Keep failures. No inference of building identity or occupancy from any result."
+  ],
+  "pairs": {"Q12":["4007600"],"Q14":["4538650"],"Q16":["4538649","4538648"]},
+  "control_disks": {"Q12":[-102,194,2.5],"Q14_Q16":[209,-266,2.5]},
+  "method": "NOAA EPT 4920 first, 9306 held independent acquisition. No fits. Unwithheld first returns (class 1 or 6) at least 1m inside shared polygon, compare modern outline and extra 0.5m inset. Class 2 median within 8m outside modern polygon, check against control disk class 2 median. Exterior disk uses all first returns. At least 30 per primary test. Use point GPS and publication metadata to bound epochs. Historical geometry eligibility remains withheld.",
+  "constraints": "Private diagnostics, no public export. EPT incompleteness must be flagged. Raw assets read-only."
+}

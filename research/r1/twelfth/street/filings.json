@@ -1,0 +1,407 @@
+{
+  "accepted": false,
+  "public": false,
+  "sources": [
+    {
+      "dataset": "kj4p-ruqc",
+      "utc": "2026-12-27T05:28:10.662522+00:00",
+      "url": "https://data.cityofnewyork.us/resource/kj4p-ruqc.json?%24select=bin%2Ccount%28%2A%29+as+n&%24where=bin+in+%28%272009865%27%2C%272010278%27%2C%273347227%27%2C%273029665%27%2C%271017788%27%2C%271078701%27%2C%274008898%27%2C%274009053%27%29&%24limit=10000&%24group=bin",
+      "bytes": 109,
+      "sha256": "d836e5d87edad88ee25bb77eaca8e3ddadfe7c7d3e2839b6dc3d5efc3d7b34bb",
+      "public": false
+    },
+    {
+      "dataset": "kj4p-ruqc",
+      "utc": "2026-12-27T05:28:11.149206+00:00",
+      "url": "https://data.cityofnewyork.us/resource/kj4p-ruqc.json?%24select=buildingid%2Cbin%2Cblock%2Clot%2Chousenumber%2Cstreetname%2Clegalstories%2Crecordstatus&%24where=bin+in+%28%272009865%27%2C%272010278%27%2C%273347227%27%2C%273029665%27%2C%271017788%27%2C%271078701%27%2C%274008898%27%2C%274009053%27%29&%24limit=10000",
+      "bytes": 631,
+      "sha256": "97a29e499ce94264a33713f56ef078d2adb3f8fde175e53438550f7ad32956f3",
+      "public": false
+    },
+    {
+      "dataset": "ic3t-wcy2",
+      "utc": "2026-12-27T05:28:13.470208+00:00",
+      "url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24select=bin__%2Ccount%28%2A%29+as+n&%24where=bin__+in+%28%272009865%27%2C%272010278%27%2C%273347227%27%2C%273029665%27%2C%271017788%27%2C%271078701%27%2C%274008898%27%2C%274009053%27%29&%24limit=10000&%24group=bin__",
+      "bytes": 211,
+      "sha256": "14327bdc21599d37173de026268e0682994d18f1c4cad27bbe0d8b8f117e5b11",
+      "public": false
+    },
+    {
+      "dataset": "ic3t-wcy2",
+      "utc": "2026-12-27T05:28:14.147550+00:00",
+      "url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24select=bin__%2Cjob__%2Cdoc__%2Cjob_type%2Cjob_status_descrp%2Chouse__%2Cstreet_name%2Cblock%2Clot%2Capproved%2Cfully_permitted%2Csignoff_date%2Cexistingno_of_stories%2Cproposed_no_of_stories%2Cexisting_height%2Cproposed_height&%24where=bin__+in+%28%272009865%27%2C%272010278%27%2C%273347227%27%2C%273029665%27%2C%271017788%27%2C%271078701%27%2C%274008898%27%2C%274009053%27%29&%24limit=10000",
+      "bytes": 106661,
+      "sha256": "791e3665531aea063072efee8d65b7377e105b22d58857612c582b9838a05cfe",
+      "public": false
+    },
+    {
+      "dataset": "w9ak-ipjd",
+      "utc": "2026-12-27T05:28:11.946838+00:00",
+      "url": "https://data.cityofnewyork.us/resource/w9ak-ipjd.json?%24select=bin%2Ccount%28%2A%29+as+n&%24where=bin+in+%28%272009865%27%2C%272010278%27%2C%273347227%27%2C%273029665%27%2C%271017788%27%2C%271078701%27%2C%274008898%27%2C%274009053%27%29&%24limit=10000&%24group=bin",
+      "bytes": 167,
+      "sha256": "a21396efc823f3f140db133d595b6b92a7f71fb2e40e4103fab186adef78887b",
+      "public": false
+    },
+    {
+      "dataset": "w9ak-ipjd",
+      "utc": "2026-12-27T05:28:12.724633+00:00",
+      "url": "https://data.cityofnewyork.us/resource/w9ak-ipjd.json?%24select=bin%2Chouse_no%2Cstreet_name%2Cexisting_height%2Cexisting_stories%2Cproposed_height%2Cproposed_no_of_stories%2Cfiling_date%2Cwork_on_floor&%24where=bin+in+%28%272009865%27%2C%272010278%27%2C%273347227%27%2C%273029665%27%2C%271017788%27%2C%271078701%27%2C%274008898%27%2C%274009053%27%29&%24limit=10000",
+      "bytes": 33678,
+      "sha256": "3ea58a6b95eb5b33b8156b30a633f0e908f800e78ffd4115eaccb90726a3ccf8",
+      "public": false
+    }
+  ],
+  "records": {
+    "2009865": {
+      "kj4p-ruqc": {
+        "rows": 0,
+        "stories": {
+          "positive": 0,
+          "values": []
+        },
+        "feet": {
+          "positive": 0,
+          "values": []
+        }
+      },
+      "ic3t-wcy2": {
+        "rows": 53,
+        "stories": {
+          "positive": 12,
+          "values": [
+            5.0
+          ]
+        },
+        "feet": {
+          "positive": 12,
+          "values": [
+            55.0,
+            83.0
+          ]
+        }
+      },
+      "w9ak-ipjd": {
+        "rows": 11,
+        "stories": {
+          "positive": 5,
+          "values": [
+            5.0
+          ]
+        },
+        "feet": {
+          "positive": 5,
+          "values": [
+            83.0
+          ]
+        }
+      }
+    },
+    "2010278": {
+      "kj4p-ruqc": {
+        "rows": 1,
+        "stories": {
+          "positive": 1,
+          "values": [
+            6.0
+          ]
+        },
+        "feet": {
+          "positive": 0,
+          "values": []
+        }
+      },
+      "ic3t-wcy2": {
+        "rows": 12,
+        "stories": {
+          "positive": 5,
+          "values": [
+            6.0
+          ]
+        },
+        "feet": {
+          "positive": 5,
+          "values": [
+            60.0,
+            65.0,
+            70.0,
+            80.0
+          ]
+        }
+      },
+      "w9ak-ipjd": {
+        "rows": 5,
+        "stories": {
+          "positive": 2,
+          "values": [
+            6.0
+          ]
+        },
+        "feet": {
+          "positive": 1,
+          "values": [
+            70.0
+          ]
+        }
+      }
+    },
+    "3347227": {
+      "kj4p-ruqc": {
+        "rows": 0,
+        "stories": {
+          "positive": 0,
+          "values": []
+        },
+        "feet": {
+          "positive": 0,
+          "values": []
+        }
+      },
+      "ic3t-wcy2": {
+        "rows": 0,
+        "stories": {
+          "positive": 0,
+          "values": []
+        },
+        "feet": {
+          "positive": 0,
+          "values": []
+        }
+      },
+      "w9ak-ipjd": {
+        "rows": 0,
+        "stories": {
+          "positive": 0,
+          "values": []
+        },
+        "feet": {
+          "positive": 0,
+          "values": []
+        }
+      }
+    },
+    "3029665": {
+      "kj4p-ruqc": {
+        "rows": 1,
+        "stories": {
+          "positive": 1,
+          "values": [
+            5.0
+          ]
+        },
+        "feet": {
+          "positive": 0,
+          "values": []
+        }
+      },
+      "ic3t-wcy2": {
+        "rows": 102,
+        "stories": {
+          "positive": 41,
+          "values": [
+            4.0,
+            5.0
+          ]
+        },
+        "feet": {
+          "positive": 41,
+          "values": [
+            45.0,
+            62.0
+          ]
+        }
+      },
+      "w9ak-ipjd": {
+        "rows": 62,
+        "stories": {
+          "positive": 30,
+          "values": [
+            4.0,
+            5.0
+          ]
+        },
+        "feet": {
+          "positive": 29,
+          "values": [
+            62.0
+          ]
+        }
+      }
+    },
+    "1017788": {
+      "kj4p-ruqc": {
+        "rows": 0,
+        "stories": {
+          "positive": 0,
+          "values": []
+        },
+        "feet": {
+          "positive": 0,
+          "values": []
+        }
+      },
+      "ic3t-wcy2": {
+        "rows": 41,
+        "stories": {
+          "positive": 14,
+          "values": [
+            4.0
+          ]
+        },
+        "feet": {
+          "positive": 14,
+          "values": [
+            49.0,
+            50.0
+          ]
+        }
+      },
+      "w9ak-ipjd": {
+        "rows": 44,
+        "stories": {
+          "positive": 12,
+          "values": [
+            4.0
+          ]
+        },
+        "feet": {
+          "positive": 7,
+          "values": [
+            49.0
+          ]
+        }
+      }
+    },
+    "1078701": {
+      "kj4p-ruqc": {
+        "rows": 0,
+        "stories": {
+          "positive": 0,
+          "values": []
+        },
+        "feet": {
+          "positive": 0,
+          "values": []
+        }
+      },
+      "ic3t-wcy2": {
+        "rows": 72,
+        "stories": {
+          "positive": 37,
+          "values": [
+            16.0
+          ]
+        },
+        "feet": {
+          "positive": 37,
+          "values": [
+            146.0,
+            160.0,
+            165.0
+          ]
+        }
+      },
+      "w9ak-ipjd": {
+        "rows": 51,
+        "stories": {
+          "positive": 31,
+          "values": [
+            16.0
+          ]
+        },
+        "feet": {
+          "positive": 12,
+          "values": [
+            146.0,
+            160.0
+          ]
+        }
+      }
+    },
+    "4008898": {
+      "kj4p-ruqc": {
+        "rows": 1,
+        "stories": {
+          "positive": 1,
+          "values": [
+            3.0
+          ]
+        },
+        "feet": {
+          "positive": 0,
+          "values": []
+        }
+      },
+      "ic3t-wcy2": {
+        "rows": 8,
+        "stories": {
+          "positive": 3,
+          "values": [
+            3.0
+          ]
+        },
+        "feet": {
+          "positive": 3,
+          "values": [
+            30.0
+          ]
+        }
+      },
+      "w9ak-ipjd": {
+        "rows": 3,
+        "stories": {
+          "positive": 1,
+          "values": [
+            3.0
+          ]
+        },
+        "feet": {
+          "positive": 1,
+          "values": [
+            30.0
+          ]
+        }
+      }
+    },
+    "4009053": {
+      "kj4p-ruqc": {
+        "rows": 1,
+        "stories": {
+          "positive": 1,
+          "values": [
+            2.0
+          ]
+        },
+        "feet": {
+          "positive": 0,
+          "values": []
+        }
+      },
+      "ic3t-wcy2": {
+        "rows": 18,
+        "stories": {
+          "positive": 1,
+          "values": [
+            2.0
+          ]
+        },
+        "feet": {
+          "positive": 1,
+          "values": [
+            20.0
+          ]
+        }
+      },
+      "w9ak-ipjd": {
+        "rows": 0,
+        "stories": {
+          "positive": 0,
+          "values": []
+        },
+        "feet": {
+          "positive": 0,
+          "values": []
+        }
+      }
+    }
+  }
+}

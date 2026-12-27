@@ -1,0 +1,5 @@
+{
+ "failed":"The light 390 px Union Square 1947 comparison differs in 174 positions on the nominal earlier side. Reproduced on the last row (381). Changing the layer below the clip changes its RGB. Wrapping the clip did not fix this. Integral dimensions did.",
+ "correction":"Extend the clipping rectangle past the outer three edges and clip both layers at the same interior divider. Constrain to the unchanged frame with overflow hidden. Explicitly hide the absent layer at either endpoint.",
+ "accept":"Repeat all year, site and format comparisons without dropping any outer row or column from the check. Exclude only the original ten-column divider zone. Preserve the source, aspect and registration hold."
+}

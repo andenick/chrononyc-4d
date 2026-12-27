@@ -1,0 +1,1045 @@
+{
+  "public": false,
+  "accepted": false,
+  "app": "472346d2d544dc1dc754f6b1810e493208492ea702bade29ac66e4d8728cf45a",
+  "areas": {
+    "charlotte_st": {
+      "roles": {
+        "orbit": 60,
+        "earlier": 36,
+        "pose": 18,
+        "isolated": 3,
+        "source": 4,
+        "map": 4,
+        "spot": 14,
+        "tap": 1,
+        "prior": 1,
+        "recovered": 1
+      },
+      "frames": 142,
+      "max_draws": 4,
+      "shifted": {
+        "1924": [
+          0.706981,
+          0.698181,
+          0.747121,
+          0.748855
+        ],
+        "1951": [
+          0.70009,
+          0.694678,
+          0.761974,
+          0.765287
+        ],
+        "1996": [
+          0.295584,
+          0.316112,
+          0.471515,
+          0.484757
+        ],
+        "2024": [
+          0.526736,
+          0.531554,
+          0.615955,
+          0.617528
+        ]
+      },
+      "max_pose": 1.8551418179413304e-09,
+      "max_ray_error": 7.105427357601002e-14,
+      "rays": 45,
+      "views": [
+        {
+          "view": "high",
+          "mode": "study",
+          "id": "9306",
+          "adjusted": false,
+          "target": 86.36830387748516,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            -49.75392463745433,
+            74.11803415309703,
+            42
+          ],
+          "grade": null
+        },
+        {
+          "view": "high",
+          "mode": "old",
+          "id": "9306",
+          "adjusted": false,
+          "target": 93.0413372901236,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            -49.75392463745433,
+            74.11803415309703,
+            42
+          ],
+          "grade": null
+        },
+        {
+          "view": "eye",
+          "mode": "study",
+          "id": "9306",
+          "adjusted": false,
+          "target": 43.83401468366705,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            60.24604040457797,
+            9.117963327307336,
+            1.65
+          ],
+          "grade": {
+            "n": 0,
+            "z": 0
+          }
+        },
+        {
+          "view": "eye",
+          "mode": "old",
+          "id": "9306",
+          "adjusted": false,
+          "target": 52.926035390954375,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            60.24604040457797,
+            9.117963327307336,
+            1.65
+          ],
+          "grade": {
+            "n": 0,
+            "z": 0
+          }
+        },
+        {
+          "view": "study",
+          "mode": "study",
+          "id": "9306",
+          "adjusted": false,
+          "target": 98.63497355175369,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            32.81161042856752,
+            -28.27047981932992,
+            65
+          ],
+          "grade": null
+        },
+        {
+          "view": "study",
+          "mode": "old",
+          "id": "9306",
+          "adjusted": false,
+          "target": 109.16674887861616,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            32.81161042856752,
+            -28.27047981932992,
+            65
+          ],
+          "grade": null
+        }
+      ],
+      "frame_index": "716575d826d1f6abdb8a4a209b96b3450c90a3c508cb8ee4bccee76850735295",
+      "browser": "c1733167fe52908cd858bd3aae6215d26a3bdf46131c0017d28508fbf6652a32"
+    },
+    "eastern_pkwy": {
+      "roles": {
+        "orbit": 60,
+        "earlier": 36,
+        "pose": 24,
+        "isolated": 4,
+        "raised": 6,
+        "stair": 2,
+        "source": 4,
+        "map": 4,
+        "spot": 20,
+        "tap": 1,
+        "prior": 1,
+        "recovered": 1
+      },
+      "frames": 163,
+      "max_draws": 4,
+      "shifted": {
+        "1924": [
+          0.62276,
+          0.616451,
+          0.548551,
+          0.540051
+        ],
+        "1951": [
+          0.569166,
+          0.55094,
+          0.562935,
+          0.549916
+        ],
+        "1996": [
+          0.550437,
+          0.544365,
+          0.578809,
+          0.568124
+        ],
+        "2024": [
+          0.667612,
+          0.661044,
+          0.700433,
+          0.698673
+        ]
+      },
+      "max_pose": 1.9170443010807503e-09,
+      "max_ray_error": 8.526512829121202e-14,
+      "rays": 60,
+      "views": [
+        {
+          "view": "high",
+          "mode": "study",
+          "id": "9306",
+          "adjusted": false,
+          "target": 84.5942912446647,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            -51.96451150048068,
+            -54.30228238602581,
+            38
+          ],
+          "grade": null
+        },
+        {
+          "view": "high",
+          "mode": "old",
+          "id": "9306",
+          "adjusted": false,
+          "target": 83.22099871625277,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            -51.96451150048068,
+            -54.30228238602581,
+            38
+          ],
+          "grade": null
+        },
+        {
+          "view": "eye",
+          "mode": "study",
+          "id": "9306",
+          "adjusted": false,
+          "target": 0.6477638560292731,
+          "context": null,
+          "nearFace": true,
+          "obstruction": false,
+          "eye": [
+            4.604789524698447,
+            -110.86929139478087,
+            1.65
+          ],
+          "grade": {
+            "n": 35,
+            "z": 0.25
+          }
+        },
+        {
+          "view": "eye",
+          "mode": "old",
+          "id": "9306",
+          "adjusted": false,
+          "target": 0.6619363983190723,
+          "context": null,
+          "nearFace": true,
+          "obstruction": false,
+          "eye": [
+            4.604789524698447,
+            -110.86929139478087,
+            1.65
+          ],
+          "grade": {
+            "n": 35,
+            "z": 0.25
+          }
+        },
+        {
+          "view": "eye",
+          "mode": "both",
+          "id": "9306",
+          "adjusted": true,
+          "target": 0.6477765078607202,
+          "context": null,
+          "nearFace": true,
+          "obstruction": false,
+          "eye": [
+            4.604789524698447,
+            -110.86929139478087,
+            1.9
+          ],
+          "grade": {
+            "n": 35,
+            "z": 0.25
+          }
+        },
+        {
+          "view": "eye",
+          "mode": "both",
+          "id": "4920",
+          "adjusted": true,
+          "target": 0.6477886533855939,
+          "context": null,
+          "nearFace": true,
+          "obstruction": false,
+          "eye": [
+            4.604789524698447,
+            -110.86929139478087,
+            1.9999999940395354
+          ],
+          "grade": {
+            "n": 12,
+            "z": 0.3499999940395355
+          }
+        },
+        {
+          "view": "study",
+          "mode": "study",
+          "id": "9306",
+          "adjusted": false,
+          "target": 32.92162097398317,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            -18.02282756143171,
+            -88.2424873890833,
+            1.65
+          ],
+          "grade": {
+            "n": 30,
+            "z": -1.9199999570846558
+          }
+        },
+        {
+          "view": "study",
+          "mode": "old",
+          "id": "9306",
+          "adjusted": false,
+          "target": 31.601406426815405,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            -18.02282756143171,
+            -88.2424873890833,
+            1.65
+          ],
+          "grade": {
+            "n": 30,
+            "z": -1.9199999570846558
+          }
+        },
+        {
+          "view": "study",
+          "mode": "both",
+          "id": "9306",
+          "adjusted": true,
+          "target": 33.04501937165881,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            -18.02282756143171,
+            -88.2424873890833,
+            -0.26999995708465585
+          ],
+          "grade": {
+            "n": 30,
+            "z": -1.9199999570846558
+          }
+        },
+        {
+          "view": "study",
+          "mode": "both",
+          "id": "4920",
+          "adjusted": true,
+          "target": 33.04642305789967,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            -18.02282756143171,
+            -88.2424873890833,
+            -0.2900000572204591
+          ],
+          "grade": {
+            "n": 7,
+            "z": -1.940000057220459
+          }
+        },
+        {
+          "view": "landing",
+          "mode": "study",
+          "id": "9306",
+          "adjusted": false,
+          "target": 20.896782530130267,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            -9.537455010430165,
+            -96.72753882727585,
+            1.65
+          ],
+          "grade": {
+            "n": 38,
+            "z": -0.9300000071525574
+          }
+        },
+        {
+          "view": "landing",
+          "mode": "old",
+          "id": "9306",
+          "adjusted": false,
+          "target": 19.571758645186332,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            -9.537455010430165,
+            -96.72753882727585,
+            1.65
+          ],
+          "grade": {
+            "n": 38,
+            "z": -0.9300000071525574
+          }
+        },
+        {
+          "view": "landing",
+          "mode": "both",
+          "id": "9306",
+          "adjusted": true,
+          "target": 20.948448317793034,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            -9.537455010430165,
+            -96.72753882727585,
+            0.7199999928474425
+          ],
+          "grade": {
+            "n": 38,
+            "z": -0.9300000071525574
+          }
+        },
+        {
+          "view": "landing",
+          "mode": "both",
+          "id": "4920",
+          "adjusted": true,
+          "target": 20.941514092376888,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            -9.537455010430165,
+            -96.72753882727585,
+            0.8399999976158141
+          ],
+          "grade": {
+            "n": 11,
+            "z": -0.8100000023841858
+          }
+        }
+      ],
+      "frame_index": "8633c5342ad21cdd2f7030b94d0ed1d1580e0a4787b1245fe373c3a5b258666e",
+      "browser": "8d5d8138bf78ee5b4118f3558c64e58258fdab1019d717aed4f808179a3584d9"
+    },
+    "union_square": {
+      "roles": {
+        "orbit": 60,
+        "earlier": 36,
+        "pose": 30,
+        "isolated": 5,
+        "raised": 6,
+        "source": 4,
+        "map": 4,
+        "spot": 33,
+        "tap": 1,
+        "prior": 1,
+        "recovered": 1
+      },
+      "frames": 181,
+      "max_draws": 4,
+      "shifted": {
+        "1924": [
+          0.608587,
+          0.622235,
+          0.782137,
+          0.783278
+        ],
+        "1951": [
+          0.686804,
+          0.703789,
+          0.685497,
+          0.692654
+        ],
+        "1996": [
+          0.56123,
+          0.560078,
+          0.54883,
+          0.542273
+        ],
+        "2024": [
+          0.598989,
+          0.597307,
+          0.596166,
+          0.589849
+        ]
+      },
+      "max_pose": 2.6721380663730088e-09,
+      "max_ray_error": 4.263256414560601e-14,
+      "rays": 63,
+      "views": [
+        {
+          "view": "high",
+          "mode": "study",
+          "id": "9306",
+          "adjusted": false,
+          "target": 122.70668884139748,
+          "context": 1.119057014548249,
+          "nearFace": true,
+          "obstruction": true,
+          "eye": [
+            160.71672331995796,
+            69.88664364814764,
+            52
+          ],
+          "grade": null
+        },
+        {
+          "view": "high",
+          "mode": "old",
+          "id": "9306",
+          "adjusted": false,
+          "target": 122.70668884139751,
+          "context": 1.119057014548249,
+          "nearFace": true,
+          "obstruction": true,
+          "eye": [
+            160.71672331995796,
+            69.88664364814764,
+            52
+          ],
+          "grade": null
+        },
+        {
+          "view": "eye",
+          "mode": "study",
+          "id": "9306",
+          "adjusted": false,
+          "target": 24.805882275202883,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            61.72313734469935,
+            89.95567575283349,
+            1.65
+          ],
+          "grade": {
+            "n": 79,
+            "z": -0.11999999731779099
+          }
+        },
+        {
+          "view": "eye",
+          "mode": "old",
+          "id": "9306",
+          "adjusted": false,
+          "target": 24.805882275202883,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            61.72313734469935,
+            89.95567575283349,
+            1.65
+          ],
+          "grade": {
+            "n": 79,
+            "z": -0.11999999731779099
+          }
+        },
+        {
+          "view": "eye",
+          "mode": "both",
+          "id": "9306",
+          "adjusted": true,
+          "target": 24.806080844729728,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            61.72313734469935,
+            89.95567575283349,
+            1.530000002682209
+          ],
+          "grade": {
+            "n": 79,
+            "z": -0.11999999731779099
+          }
+        },
+        {
+          "view": "eye",
+          "mode": "both",
+          "id": "4920",
+          "adjusted": true,
+          "target": 24.806034305147566,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            61.72313734469935,
+            89.95567575283349,
+            1.544999999552965
+          ],
+          "grade": {
+            "n": 6,
+            "z": -0.10500000044703484
+          }
+        },
+        {
+          "view": "study",
+          "mode": "study",
+          "id": "9306",
+          "adjusted": false,
+          "target": 95.39640195990704,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            130.72801569954026,
+            69.54160275124013,
+            52
+          ],
+          "grade": null
+        },
+        {
+          "view": "study",
+          "mode": "old",
+          "id": "9306",
+          "adjusted": false,
+          "target": 95.39640195990707,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            130.72801569954026,
+            69.54160275124013,
+            52
+          ],
+          "grade": null
+        },
+        {
+          "view": "plaza",
+          "mode": "study",
+          "id": "9306",
+          "adjusted": false,
+          "target": 32.99671546360927,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            59.37624956306536,
+            101.62157815415412,
+            1.65
+          ],
+          "grade": {
+            "n": 87,
+            "z": -0.20999999344348907
+          }
+        },
+        {
+          "view": "plaza",
+          "mode": "old",
+          "id": "9306",
+          "adjusted": false,
+          "target": 32.99671546360927,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            59.37624956306536,
+            101.62157815415412,
+            1.65
+          ],
+          "grade": {
+            "n": 87,
+            "z": -0.20999999344348907
+          }
+        },
+        {
+          "view": "plaza",
+          "mode": "both",
+          "id": "9306",
+          "adjusted": true,
+          "target": 32.997219635307545,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            59.37624956306536,
+            101.62157815415412,
+            1.4400000065565108
+          ],
+          "grade": {
+            "n": 87,
+            "z": -0.20999999344348907
+          }
+        },
+        {
+          "view": "plaza",
+          "mode": "both",
+          "id": "4920",
+          "adjusted": true,
+          "target": 32.99717276256879,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            59.37624956306536,
+            101.62157815415412,
+            1.4499999970197677
+          ],
+          "grade": {
+            "n": 9,
+            "z": -0.20000000298023224
+          }
+        },
+        {
+          "view": "inset",
+          "mode": "study",
+          "id": "9306",
+          "adjusted": false,
+          "target": 22.000130262532753,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            53.98788658750709,
+            92.03562851343304,
+            1.65
+          ],
+          "grade": {
+            "n": 81,
+            "z": -0.14000000059604645
+          }
+        },
+        {
+          "view": "inset",
+          "mode": "old",
+          "id": "9306",
+          "adjusted": false,
+          "target": 22.000130262532753,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            53.98788658750709,
+            92.03562851343304,
+            1.65
+          ],
+          "grade": {
+            "n": 81,
+            "z": -0.14000000059604645
+          }
+        },
+        {
+          "view": "inset",
+          "mode": "both",
+          "id": "9306",
+          "adjusted": true,
+          "target": 22.000426193615315,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            53.98788658750709,
+            92.03562851343304,
+            1.5099999994039535
+          ],
+          "grade": {
+            "n": 81,
+            "z": -0.14000000059604645
+          }
+        },
+        {
+          "view": "inset",
+          "mode": "both",
+          "id": "4920",
+          "adjusted": true,
+          "target": 22.000385427814365,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            53.98788658750709,
+            92.03562851343304,
+            1.5200000047683715
+          ],
+          "grade": {
+            "n": 8,
+            "z": -0.12999999523162842
+          }
+        }
+      ],
+      "frame_index": "1643e0976b0ba77db669e2091f5f4b485ef9aaf0b34127b465a939130532fc6e",
+      "browser": "b9acbe9621dd26d9fab95e3adc1ff9096e2f8cc9c941f4f52f0907e42978eab2"
+    },
+    "astoria_33_31": {
+      "roles": {
+        "orbit": 60,
+        "earlier": 36,
+        "pose": 18,
+        "isolated": 3,
+        "raised": 4,
+        "source": 4,
+        "map": 4,
+        "spot": 11,
+        "tap": 1,
+        "prior": 1,
+        "recovered": 1
+      },
+      "frames": 143,
+      "max_draws": 4,
+      "shifted": {
+        "1924": [
+          0.60139,
+          0.597301,
+          0.560171,
+          0.558591
+        ],
+        "1951": [
+          0.503086,
+          0.497226,
+          0.459302,
+          0.454418
+        ],
+        "1996": [
+          0.255771,
+          0.254433,
+          0.246395,
+          0.252531
+        ],
+        "2024": [
+          0.243754,
+          0.243595,
+          0.261467,
+          0.266297
+        ]
+      },
+      "max_pose": 4.810971176993917e-09,
+      "max_ray_error": 0,
+      "rays": 53,
+      "views": [
+        {
+          "view": "high",
+          "mode": "study",
+          "id": "9306",
+          "adjusted": false,
+          "target": null,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            69.8157215899555,
+            71.55281801149249,
+            38
+          ],
+          "grade": null
+        },
+        {
+          "view": "high",
+          "mode": "old",
+          "id": "9306",
+          "adjusted": false,
+          "target": null,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            69.8157215899555,
+            71.55281801149249,
+            38
+          ],
+          "grade": null
+        },
+        {
+          "view": "eye",
+          "mode": "study",
+          "id": "9306",
+          "adjusted": false,
+          "target": null,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            -20.924241866800003,
+            11.740218576975167,
+            1.65
+          ],
+          "grade": {
+            "n": 29,
+            "z": -0.23999999463558197
+          }
+        },
+        {
+          "view": "eye",
+          "mode": "old",
+          "id": "9306",
+          "adjusted": false,
+          "target": null,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            -20.924241866800003,
+            11.740218576975167,
+            1.65
+          ],
+          "grade": {
+            "n": 29,
+            "z": -0.23999999463558197
+          }
+        },
+        {
+          "view": "eye",
+          "mode": "both",
+          "id": "9306",
+          "adjusted": true,
+          "target": null,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            -20.924241866800003,
+            11.740218576975167,
+            1.410000005364418
+          ],
+          "grade": {
+            "n": 29,
+            "z": -0.23999999463558197
+          }
+        },
+        {
+          "view": "eye",
+          "mode": "both",
+          "id": "4920",
+          "adjusted": true,
+          "target": null,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            -20.924241866800003,
+            11.740218576975167,
+            1.4400000065565108
+          ],
+          "grade": {
+            "n": 8,
+            "z": -0.20999999344348907
+          }
+        },
+        {
+          "view": "study",
+          "mode": "study",
+          "id": "9306",
+          "adjusted": false,
+          "target": null,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            15.994023530278355,
+            0.196528734639287,
+            1.65
+          ],
+          "grade": {
+            "n": 47,
+            "z": -0.029999999329447746
+          }
+        },
+        {
+          "view": "study",
+          "mode": "old",
+          "id": "9306",
+          "adjusted": false,
+          "target": null,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            15.994023530278355,
+            0.196528734639287,
+            1.65
+          ],
+          "grade": {
+            "n": 47,
+            "z": -0.029999999329447746
+          }
+        },
+        {
+          "view": "study",
+          "mode": "both",
+          "id": "9306",
+          "adjusted": true,
+          "target": null,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            15.994023530278355,
+            0.196528734639287,
+            1.6200000006705522
+          ],
+          "grade": {
+            "n": 47,
+            "z": -0.029999999329447746
+          }
+        },
+        {
+          "view": "study",
+          "mode": "both",
+          "id": "4920",
+          "adjusted": true,
+          "target": null,
+          "context": null,
+          "nearFace": false,
+          "obstruction": false,
+          "eye": [
+            15.994023530278355,
+            0.196528734639287,
+            1.6300000004470347
+          ],
+          "grade": {
+            "n": 14,
+            "z": -0.019999999552965164
+          }
+        }
+      ],
+      "frame_index": "ceeb299304e7f53403143385a37cfe542eef577bb4ac3666562dff8472d9667a",
+      "browser": "f05d627bb00d76273d45848487cc4cca3425183a6e104461101d092402d94306"
+    }
+  }
+}

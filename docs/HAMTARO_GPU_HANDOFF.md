@@ -1,6 +1,6 @@
 # `hamtaro` RTX 5090 GPU & Local Vault Handoff Guide
 
-Everything CPU-runnable for **ChronoNYC 4D Sprints 1–10 and Reconstruction Policy v2.0** has already been built, verified, and pushed from the cloud Linux VM (see [ASTRA_AGENT_CONTINUATION_HANDOFF.md](ASTRA_AGENT_CONTINUATION_HANDOFF.md) and `docs/handoff/RECEIPT_20261226_CHRONONYC_4D_POLICY_V2_RECONSTRUCTION.json`). This guide contains exact copy-paste commands to continue the **RTX 5090 (`sm_120`) GPU**, **cold vault (`>64 MB`)**, and **optional Cloudflare R2/Pages deploy** stages locally on `hamtaro`.
+Start with the [CPU review and limits](P2_CPU_REVIEW.md). The cloud run tested the planning tools and local 2K tier. GPU execution and the physical vault remain unverified. Cloudflare Pages and R2 are **HELD**. Keep datasets off Drive.
 
 ---
 
@@ -22,8 +22,8 @@ New-Item -ItemType Directory -Force -Path `
   "G:\Arcanum\projects\ChronoNYC_4D\vault\usgs_aerials", `
   "G:\Arcanum\projects\ChronoNYC_4D\vault\doris_amber"
 
-# Clone the verified public repo pushed from the cloud VM
-git clone https://github.com/andenick/chrononyc-4d.git "D:\Arcanum\Projects\ChronoNYC_4D\Technical\repo"
+# Clone P2. Apply the local CPU review bundle if the remote still points to 27dca5b.
+git clone --branch p2-gpu-vault-pipeline https://github.com/andenick/chrononyc-4d.git "D:\Arcanum\Projects\ChronoNYC_4D\Technical\repo"
 ```
 
 ---
@@ -73,16 +73,16 @@ PYTHONPATH=src python3 scripts/build_dual_slice_tilesets.py
    - `vault/doris_amber/`: NYC DORIS `REC-0040`/`REC-0041` rasters and Richmond DSL Mapping Inequality GeoJSON (`CC-BY-NC`) — **keep `export_allowed_public_tiles = false`**.
 2. **Sanborn `SamGeo` (`SAM 2`) + Tiled Gemini VLM Extraction**:
    - Re-query LOC Sanborn IIIF manifests (`https://www.loc.gov/collections/sanborn-maps/`) once LOC HTTP 520/503 clears, ingest `<=1930` PD sheets (`1931` enters US PD on `2027-01-01`).
-   - Run `SamGeo` (`SAM 2`) polygon segmentation + `768×768` tiled Gemini VLM JSON extraction for story counts, construction material, and *Feist* (`499 U.S. 340`) pure factual footprint vectors on post-1931 sheets (**zero raster redistribution**).
+   - Run `SamGeo` (`SAM 2`) polygon segmentation + `768×768` tiled Gemini VLM JSON extraction for story counts, construction material, and *Feist* (`499 U.S. 340`) pure factual footprint vectors on sheets beyond the active cutoff (**zero raster redistribution**).
 3. **`MicMac v1.2.0` (`CeCILL-B`) `ReSampFid` + Joint Multi-Epoch `Time-SIFT` DSM**:
    - Run on uncropped USGS EROS stereo frames (`1954`→`1966`→`1974`→`1980`) to extract true roof and lot-clearance elevations (`EPSG:2263+6360` → `EPSG:4978`).
 4. **`colmap 4.2.1+` + Standalone `gsplat >= 1.5.3` + Offline `gotiler` (`AGPL-3.0`)**:
    - Use **ONLY** `ALIKED` (BSD-3) / `DISK` (Apache-2.0) features — **never** `SuperPoint`, `PerspectiveFields`, `EfficientLoFTR`, `DUSt3R`/`MASt3R`, `VGGT`, or INRIA `gaussian-splatting`.
    - Train selective hero-block splats with `gsplat >= 1.5.3` (`TORCH_CUDA_ARCH_LIST="12.0"`), package offline with `mfbonfigli/gotiler` (`AGPL-3.0` local CLI only) into `KHR_gaussian_splatting` + `.spz`, and drop `.spz` files into `viewer/` (via `?splat=<url>&splat_enu=x,y,z` or **Load Local .spz / .ply** button).
 
-### Turnkey P2 Orchestrator & Stage CLIs (Added on Branch `p2-gpu-vault-pipeline`)
+### P2 preflight and planning commands
 
-All CPU-verifiable guardrails, license firewalls, DAG generators, and the optional `2048×2048` desktop PBR tier are implemented and tested in `tests/test_p2_gpu_vault_pipeline.py` (see [P2_CONTINUATION_REPORT.md](P2_CONTINUATION_REPORT.md)). On `hamtaro` WSL2:
+Read `overall_status` and `missing_prerequisites` in the receipt. A successful planning command can report `blocked`. The orchestrator validates topology and plans Sanborn tiles. It does not download the archive or extract plates. The following MicMac and splat commands generate plans only. Resolve the [integration gaps](P2_CPU_REVIEW.md#before-gpu-execution) before attempting execution.
 
 ```bash
 export PYTHONPATH=src
@@ -97,15 +97,19 @@ python3 scripts/run_p2_vault_stage.py --vault-root /mnt/g/Arcanum/projects/Chron
   --pilot eastern_pkwy --clip-citygml /mnt/g/Arcanum/projects/ChronoNYC_4D/vault/citygml/DA_WISE_GML.zip
 
 # 3. Sanborn SamGeo (SAM 2) + 768x768 Gemini VLM Feist vectorization (GEMINI_API_KEY from env only)
-python3 scripts/run_p2_sanborn_vectorize.py --pilot charlotte_st --pub-year 1931 --backend samgeo2 --probe-loc
+python3 scripts/run_p2_sanborn_vectorize.py --pilot charlotte_st --backend cpu_dry_run --probe-loc
+# Actual extraction requires a verified, north-up georeferenced image and matching provenance.
+# Supply --image, --plate-id, --source-url, --pub-year and --bounds-wgs84 WEST SOUTH EAST NORTH.
+# SamGeo2 writes local mask vectors for review. Gemini is a separate external request.
+# Send crops only when permitted by the source terms and project owner.
 
 # 4. MicMac v1.2.0 (CeCILL-B) ReSampFid + Time-SIFT multi-epoch DSM (uncropped USGS frames required)
 python3 scripts/run_p2_micmac_timesift.py --pilot charlotte_st \
-  --vault-usgs /mnt/g/Arcanum/projects/ChronoNYC_4D/vault/usgs_aerials/charlotte_st --execute
+  --vault-usgs /mnt/g/Arcanum/projects/ChronoNYC_4D/vault/usgs_aerials/charlotte_st --plan-only
 
 # 5. COLMAP 4.2.1+ (ALIKED/DISK) + standalone gsplat >=1.5.3 + offline gotiler -> Spark.js .spz
 python3 scripts/run_p2_splat_pipeline.py --pilot charlotte_st --hero-block 2966 \
-  --feature-extractor aliked --execute
+  --feature-extractor aliked --plan-only
 
 # 6. Optional lazy 2048x2048 desktop PBR pack (stays outside r2_dist; opt-in local viewer copy only)
 python3 scripts/build_pbr_ktx2_materials.py --tier 2k --sync-viewer-2k
@@ -114,8 +118,6 @@ python3 scripts/build_pbr_ktx2_materials.py --tier 2k --sync-viewer-2k
 
 ---
 
-## 4. Optional Cloudflare R2 + Pages Production Deploy (HELD Pending User & Community Review)
+## 4. Release held
 
-1. Apply `infra/03_cloudflare_r2_cors_policy.json` to your Cloudflare R2 bucket and upload `r2_dist/pilot_zone_a_charlotte_st/` and `r2_dist/pilot_zone_b_eastern_pkwy/`.
-2. Confirm HTTP `206 Partial Content` Byte-Range headers return cleanly for `.pmtiles` and `.spz`.
-3. Build and deploy `viewer/dist/` to Cloudflare Pages (every file in `viewer/dist/` is already verified `< 5 MB`, well under the `25 MiB` Pages limit).
+Keep public Cloudflare Pages and R2 deployment **HELD** through [community review and explicit human sign-off](ethics/P3_REVIEW_LOG.md#release-gate). A local viewer build with the optional 2K pack includes that directory in `dist`. Keep the pack out of any future default distribution and recheck its budget independently.

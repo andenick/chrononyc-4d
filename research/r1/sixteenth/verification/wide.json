@@ -1,0 +1,13 @@
+{
+ "accepted":false,
+ "public":false,
+ "stage":"B extension after inspecting TS pose definitions and before seeing B diagnostics. Keep the original controls and error thresholds. Exclude separate 2017 roof experiment.",
+ "wide":{
+  "charlotte_st":[110,15,[0,30,60,90,120,150,180,210,240,270,300,330]],
+  "eastern_pkwy":[220,22,[0,30,60,90,120,150,180,210,240,270,300,330]],
+  "union_square":[110,25,[245,315]],
+  "astoria_33_31":[110,25,[135,315]]
+ },
+ "extra_plan":{"astoria_33_31":126},
+ "tests":"Zero subject border samples in wider variants. Preserve the 1 mm camera position test for a bearing corrected at the subject center. Also compare against the app's area-origin true-north correction, independently derived from the scene CRS. Report both methods because on the Manhattan 110 m radius the convergence difference alone predicts a 1.29 mm station offset. Never adjust the rendered vertices or camera to minimize disagreement."
+}

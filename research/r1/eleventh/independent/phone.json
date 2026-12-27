@@ -1,0 +1,735 @@
+{
+  "app": "aecdd0cde8304b0be65d9881eb5294efc28f3a600db7fa73dd58758dbc2799fc",
+  "browser": "156.0.8078.79",
+  "viewport": [
+    390,
+    844
+  ],
+  "errors": [],
+  "areas": {
+    "charlotte_st": {
+      "scene": "a36eac1e4a6ae0e08dd3e8b77ae1c68077743f0d34bfcc9472a4ba4fe576f405",
+      "previous": "bldg_bx_b2966_2010282",
+      "layout": {
+        "overflow": 0,
+        "jumpBottom": 738.78125,
+        "height": 844
+      },
+      "checks": [
+        {
+          "id": "BX02",
+          "year": 1996,
+          "ref": [
+            349.5,
+            324.5
+          ],
+          "delta": [
+            4.302321,
+            4.017295
+          ],
+          "text": "5.9 m offset \u00b7 E +4.3 m \u00b7 N +4.0 m",
+          "span": "96",
+          "target": [
+            -106.381059113178,
+            181.45936164616572,
+            0
+          ],
+          "modal_frame": {
+            "file": "charlotte_st-BX02-1996-modal.jpg",
+            "sha256": "702c5d49c0e1d6d13c7d7ba31e8a30dbcfd8101a2a00971fde549628161a206f"
+          },
+          "overlay_ink": [
+            3690,
+            3273
+          ],
+          "modal": false,
+          "current": "",
+          "selected": "",
+          "date": "2026-12-26",
+          "layer": "mass",
+          "record": "",
+          "caption": "2026-12-26 records \u00b7 BX02 at 2024 reference \u00b7 Provisional match",
+          "center": "review-scene",
+          "notice": "177 candidates \u00b7 Disputed shapes hidden. Gaps do not establish vacancy.",
+          "css": [
+            390,
+            405.109375
+          ],
+          "plan": false,
+          "draws": 1,
+          "offset_px": 0.0,
+          "target_error_m": 2.842170943040401e-14,
+          "center_occluder": null,
+          "camera": {
+            "xyz": [
+              -22.381059113178154,
+              -6.540638353833742,
+              889.9999999999997
+            ],
+            "quaternion": [
+              0.11094189455722654,
+              0.023657834443727103,
+              0.20720992148427428,
+              0.9716976131183853
+            ],
+            "projection": [
+              0.03375,
+              0,
+              0,
+              0,
+              0,
+              0.0325,
+              0,
+              0,
+              0,
+              0,
+              -0.0005001250312578145,
+              0,
+              0,
+              0,
+              -1.0005001250312577,
+              1
+            ],
+            "target": [
+              -106.381059113178,
+              181.4593616461657,
+              0
+            ]
+          },
+          "stale": false,
+          "scene_frame": {
+            "file": "charlotte_st-BX02-1996-scene.jpg",
+            "sha256": "9e57d6511585884d055365b0fb921fc069516aff34e1741bfc19b0f448087405"
+          }
+        },
+        {
+          "id": "BX01",
+          "year": 1924,
+          "ref": [
+            196,
+            118
+          ],
+          "delta": null,
+          "text": "No reliable match for this year",
+          "span": "56",
+          "target": [
+            -188.93185273841613,
+            292.0688765968041,
+            0
+          ],
+          "modal_frame": {
+            "file": "charlotte_st-BX01-1924-modal.jpg",
+            "sha256": "e8fc9651bd608bab5c561d4c0b669cd27ca0b0af1f1fadde4daf38af5a10a976"
+          },
+          "overlay_ink": [
+            0,
+            4857
+          ],
+          "modal": false,
+          "current": "",
+          "selected": "",
+          "date": "2026-12-26",
+          "layer": "mass",
+          "record": "",
+          "caption": "2026-12-26 records \u00b7 BX01 at 2024 reference \u00b7 No older match",
+          "center": "review-scene",
+          "notice": "177 candidates \u00b7 Disputed shapes hidden. Gaps do not establish vacancy.",
+          "css": [
+            390,
+            405.109375
+          ],
+          "plan": false,
+          "draws": 1,
+          "offset_px": 0.0,
+          "target_error_m": 0.0,
+          "center_occluder": null,
+          "camera": {
+            "xyz": [
+              -104.93185273841628,
+              104.06887659680467,
+              889.9999999999997
+            ],
+            "quaternion": [
+              0.11094189455722654,
+              0.023657834443727103,
+              0.20720992148427428,
+              0.9716976131183853
+            ],
+            "projection": [
+              0.03571428571428571,
+              0,
+              0,
+              0,
+              0,
+              0.0343915343915344,
+              0,
+              0,
+              0,
+              0,
+              -0.0005001250312578145,
+              0,
+              0,
+              0,
+              -1.0005001250312577,
+              1
+            ],
+            "target": [
+              -188.93185273841613,
+              292.0688765968041,
+              0
+            ]
+          },
+          "stale": false,
+          "scene_frame": {
+            "file": "charlotte_st-BX01-1924-scene.jpg",
+            "sha256": "b0d19398a54e68ea5d283f97f42e90a3da9b296c8d44419710cdead9b4e084c3"
+          }
+        }
+      ],
+      "switch": "eastern_pkwy"
+    },
+    "eastern_pkwy": {
+      "scene": "8a19252333c9b9ec8094c633b1794aeb17f7452955a674cac01ec17ae227ca8f",
+      "previous": "bldg_bk_gap_arch_1892",
+      "layout": {
+        "overflow": 0,
+        "jumpBottom": 738.78125,
+        "height": 844
+      },
+      "checks": [
+        {
+          "id": "BK04",
+          "year": 1996,
+          "ref": [
+            495,
+            470
+          ],
+          "delta": [
+            0.324641,
+            -0.323314
+          ],
+          "text": "0.5 m offset \u00b7 E +0.3 m \u00b7 N -0.3 m",
+          "span": "96",
+          "target": [
+            -134.6683271563095,
+            42.792816003455926,
+            0
+          ],
+          "modal_frame": {
+            "file": "eastern_pkwy-BK04-1996-modal.jpg",
+            "sha256": "2443fd7f2f4c35669d787334fded432a74e761118d74a4e9bf50845f26388d6f"
+          },
+          "overlay_ink": [
+            3503,
+            3273
+          ],
+          "modal": false,
+          "current": "",
+          "selected": "",
+          "date": "2026-12-26",
+          "layer": "mass",
+          "record": "",
+          "caption": "2026-12-26 records \u00b7 BK04 at 2024 reference \u00b7 Provisional match",
+          "center": "review-scene",
+          "notice": "92 candidates \u00b7 Disputed shapes hidden. Gaps do not establish vacancy.",
+          "css": [
+            390,
+            405.109375
+          ],
+          "plan": false,
+          "draws": 2,
+          "offset_px": 0.0,
+          "target_error_m": 9.099386826154683e-14,
+          "center_occluder": null,
+          "camera": {
+            "xyz": [
+              -50.6683271563097,
+              -145.20718399654345,
+              889.9999999999997
+            ],
+            "quaternion": [
+              0.11094189455722654,
+              0.023657834443727103,
+              0.20720992148427428,
+              0.9716976131183853
+            ],
+            "projection": [
+              0.02712008870262547,
+              0,
+              0,
+              0,
+              0,
+              0.0261156409728986,
+              0,
+              0,
+              0,
+              0,
+              -0.0005001250312578145,
+              0,
+              0,
+              0,
+              -1.0005001250312577,
+              1
+            ],
+            "target": [
+              -134.66832715630954,
+              42.792816003456,
+              0
+            ]
+          },
+          "stale": false,
+          "scene_frame": {
+            "file": "eastern_pkwy-BK04-1996-scene.jpg",
+            "sha256": "8fc48647c47353720727da4dc48a42f440e6de1ebf54dc297f29fbb9eaf66553"
+          }
+        },
+        {
+          "id": "BK01",
+          "year": 1924,
+          "ref": [
+            80.5,
+            229.5
+          ],
+          "delta": null,
+          "text": "No reliable match for this year",
+          "span": "56",
+          "target": [
+            -403.795831428654,
+            198.30665531368572,
+            0
+          ],
+          "modal_frame": {
+            "file": "eastern_pkwy-BK01-1924-modal.jpg",
+            "sha256": "ba16986d6c88ff027d5c8d14d5b59b2947e9ba4d949d5f77115abde060bf5ae5"
+          },
+          "overlay_ink": [
+            0,
+            4857
+          ],
+          "modal": false,
+          "current": "",
+          "selected": "",
+          "date": "2026-12-26",
+          "layer": "mass",
+          "record": "",
+          "caption": "2026-12-26 records \u00b7 BK01 at 2024 reference \u00b7 No older match",
+          "center": "review-scene",
+          "notice": "92 candidates \u00b7 Disputed shapes hidden. Gaps do not establish vacancy.",
+          "css": [
+            390,
+            405.109375
+          ],
+          "plan": false,
+          "draws": 2,
+          "offset_px": 0.0,
+          "target_error_m": 2.842170943040401e-14,
+          "center_occluder": null,
+          "camera": {
+            "xyz": [
+              -319.7958314286542,
+              10.306655313686264,
+              889.9999999999997
+            ],
+            "quaternion": [
+              0.11094189455722654,
+              0.0236578344437271,
+              0.20720992148427428,
+              0.9716976131183853
+            ],
+            "projection": [
+              0.03571428571428571,
+              0,
+              0,
+              0,
+              0,
+              0.0343915343915344,
+              0,
+              0,
+              0,
+              0,
+              -0.0005001250312578145,
+              0,
+              0,
+              0,
+              -1.0005001250312577,
+              1
+            ],
+            "target": [
+              -403.795831428654,
+              198.3066553136857,
+              0
+            ]
+          },
+          "stale": false,
+          "scene_frame": {
+            "file": "eastern_pkwy-BK01-1924-scene.jpg",
+            "sha256": "ee8052fd6b7eeeb1153150901af4fcddded58094fd0eb8b3f7134f4ed295aefd"
+          }
+        }
+      ],
+      "switch": "union_square"
+    },
+    "union_square": {
+      "scene": "7db99697c2e8bde4b0d142cb922e6770eba960b08417b5755c73d87e4cbb9de1",
+      "previous": "6rrm-vxj9-1676-0",
+      "layout": {
+        "overflow": 0,
+        "jumpBottom": 738.78125,
+        "height": 844
+      },
+      "checks": [
+        {
+          "id": "MN01",
+          "year": 1996,
+          "ref": [
+            420,
+            141.5
+          ],
+          "delta": [
+            -1.343084,
+            4.563362
+          ],
+          "text": "4.8 m offset \u00b7 E -1.3 m \u00b7 N +4.6 m",
+          "span": "96",
+          "target": [
+            -120.52605035834728,
+            295.0767103366229,
+            0
+          ],
+          "modal_frame": {
+            "file": "union_square-MN01-1996-modal.jpg",
+            "sha256": "9173081c58f72e127b1d923b57db694c38b821f1d88efb99445c0e1cf1b11d46"
+          },
+          "overlay_ink": [
+            3659,
+            3273
+          ],
+          "modal": false,
+          "current": "",
+          "selected": "",
+          "date": "2026-12-26",
+          "layer": "mass",
+          "record": "",
+          "caption": "2026-12-26 records \u00b7 MN01 at 2024 reference \u00b7 Provisional match",
+          "center": "review-scene",
+          "notice": "289 candidates \u00b7 Survey shapes and point symbols. Gaps do not establish vacancy.",
+          "css": [
+            390,
+            405.109375
+          ],
+          "plan": false,
+          "draws": 2,
+          "offset_px": 0.0,
+          "target_error_m": 2.842170943040401e-14,
+          "center_occluder": null,
+          "camera": {
+            "xyz": [
+              -36.52605035834746,
+              107.07671033662348,
+              889.9999999999997
+            ],
+            "quaternion": [
+              0.11094189455722654,
+              0.023657834443727103,
+              0.20720992148427428,
+              0.9716976131183853
+            ],
+            "projection": [
+              0.03375,
+              0,
+              0,
+              0,
+              0,
+              0.0325,
+              0,
+              0,
+              0,
+              0,
+              -0.0005001250312578145,
+              0,
+              0,
+              0,
+              -1.0005001250312577,
+              1
+            ],
+            "target": [
+              -120.5260503583473,
+              295.0767103366229,
+              0
+            ]
+          },
+          "stale": false,
+          "scene_frame": {
+            "file": "union_square-MN01-1996-scene.jpg",
+            "sha256": "b6cb186b59991c822ac05047c1dd66742a60177addb31403341d7af0c50e16bb"
+          }
+        },
+        {
+          "id": "MN01",
+          "year": 1924,
+          "ref": [
+            420,
+            141.5
+          ],
+          "delta": null,
+          "text": "No reliable match for this year",
+          "span": "56",
+          "target": [
+            -120.52605035834728,
+            295.0767103366229,
+            0
+          ],
+          "modal_frame": {
+            "file": "union_square-MN01-1924-modal.jpg",
+            "sha256": "e898b428ecec1e3a6a00f60eea7a0a6b88872d2b56716133899c1ad6543a5983"
+          },
+          "overlay_ink": [
+            0,
+            4857
+          ],
+          "modal": false,
+          "current": "",
+          "selected": "",
+          "date": "2026-12-26",
+          "layer": "mass",
+          "record": "",
+          "caption": "2026-12-26 records \u00b7 MN01 at 2024 reference \u00b7 No older match",
+          "center": "review-scene",
+          "notice": "289 candidates \u00b7 Survey shapes and point symbols. Gaps do not establish vacancy.",
+          "css": [
+            390,
+            405.109375
+          ],
+          "plan": false,
+          "draws": 2,
+          "offset_px": 0.0,
+          "target_error_m": 2.842170943040401e-14,
+          "center_occluder": null,
+          "camera": {
+            "xyz": [
+              -36.52605035834746,
+              107.07671033662348,
+              889.9999999999997
+            ],
+            "quaternion": [
+              0.11094189455722654,
+              0.023657834443727103,
+              0.20720992148427428,
+              0.9716976131183853
+            ],
+            "projection": [
+              0.03571428571428571,
+              0,
+              0,
+              0,
+              0,
+              0.03439153439153439,
+              0,
+              0,
+              0,
+              0,
+              -0.0005001250312578145,
+              0,
+              0,
+              0,
+              -1.0005001250312577,
+              1
+            ],
+            "target": [
+              -120.5260503583473,
+              295.0767103366229,
+              0
+            ]
+          },
+          "stale": false,
+          "scene_frame": {
+            "file": "union_square-MN01-1924-scene.jpg",
+            "sha256": "16376dfee5e877fc334f907bd8ea6be4722e4a3e55824f4a7dcca2f5ab037a78"
+          }
+        }
+      ],
+      "switch": "astoria_33_31"
+    },
+    "astoria_33_31": {
+      "scene": "9bfce161da4701b86716831ad797c5075532e3318ccffa0c12fc9c3873f1ef0e",
+      "previous": "5zhs-2jue-212751-0",
+      "layout": {
+        "overflow": 0,
+        "jumpBottom": 738.78125,
+        "height": 844
+      },
+      "checks": [
+        {
+          "id": "QN06",
+          "year": 1996,
+          "ref": [
+            514,
+            569
+          ],
+          "delta": [
+            -0.670814,
+            -2.282572
+          ],
+          "text": "2.4 m offset \u00b7 E -0.7 m \u00b7 N -2.3 m",
+          "span": "96",
+          "target": [
+            -66.30373099583497,
+            44.895146205010235,
+            0
+          ],
+          "modal_frame": {
+            "file": "astoria_33_31-QN06-1996-modal.jpg",
+            "sha256": "adfc39aecc446240c41643fddb224c4f5f5eaaf4b717498061019589ad8e99ce"
+          },
+          "overlay_ink": [
+            3493,
+            3273
+          ],
+          "modal": false,
+          "current": "",
+          "selected": "",
+          "date": "2026-12-26",
+          "layer": "mass",
+          "record": "",
+          "caption": "2026-12-26 records \u00b7 QN06 at 2024 reference \u00b7 Provisional match",
+          "center": "review-scene",
+          "notice": "754 candidates \u00b7 Survey shapes and point symbols. Gaps do not establish vacancy.",
+          "css": [
+            390,
+            405.109375
+          ],
+          "plan": false,
+          "draws": 2,
+          "offset_px": 0.0,
+          "target_error_m": 2.842170943040401e-14,
+          "center_occluder": null,
+          "camera": {
+            "xyz": [
+              17.696269004164904,
+              -143.1048537949892,
+              889.9999999999997
+            ],
+            "quaternion": [
+              0.11094189455722654,
+              0.023657834443727103,
+              0.20720992148427428,
+              0.9716976131183853
+            ],
+            "projection": [
+              0.033376841397758636,
+              0,
+              0,
+              0,
+              0,
+              0.03214066208673053,
+              0,
+              0,
+              0,
+              0,
+              -0.0005001250312578145,
+              0,
+              0,
+              0,
+              -1.0005001250312577,
+              1
+            ],
+            "target": [
+              -66.30373099583494,
+              44.895146205010235,
+              0
+            ]
+          },
+          "stale": false,
+          "scene_frame": {
+            "file": "astoria_33_31-QN06-1996-scene.jpg",
+            "sha256": "8959614eadeb50537b1ba21c04e6f5f9b23adef7a43e0607b98ee003d54790fc"
+          }
+        },
+        {
+          "id": "QN01",
+          "year": 1924,
+          "ref": [
+            189.5,
+            86.5
+          ],
+          "delta": null,
+          "text": "No reliable match for this year",
+          "span": "56",
+          "target": [
+            -211.42313825041208,
+            265.1633321628776,
+            0
+          ],
+          "modal_frame": {
+            "file": "astoria_33_31-QN01-1924-modal.jpg",
+            "sha256": "5cae58c0b72633854e83e168638aac0d98d2319fde35b2048349b0f53da55482"
+          },
+          "overlay_ink": [
+            0,
+            4857
+          ],
+          "modal": false,
+          "current": "",
+          "selected": "",
+          "date": "2026-12-26",
+          "layer": "mass",
+          "record": "",
+          "caption": "2026-12-26 records \u00b7 QN01 at 2024 reference \u00b7 No older match",
+          "center": "review-scene",
+          "notice": "754 candidates \u00b7 Survey shapes and point symbols. Gaps do not establish vacancy. Later records can cover open ground in this image.",
+          "css": [
+            390,
+            405.109375
+          ],
+          "plan": false,
+          "draws": 2,
+          "offset_px": 0.0,
+          "target_error_m": 0.0,
+          "center_occluder": null,
+          "camera": {
+            "xyz": [
+              -127.42313825041224,
+              77.16333216287819,
+              889.9999999999997
+            ],
+            "quaternion": [
+              0.11094189455722654,
+              0.023657834443727103,
+              0.20720992148427428,
+              0.9716976131183853
+            ],
+            "projection": [
+              0.03571428571428571,
+              0,
+              0,
+              0,
+              0,
+              0.03439153439153439,
+              0,
+              0,
+              0,
+              0,
+              -0.0005001250312578145,
+              0,
+              0,
+              0,
+              -1.0005001250312577,
+              1
+            ],
+            "target": [
+              -211.42313825041208,
+              265.1633321628776,
+              0
+            ]
+          },
+          "stale": false,
+          "scene_frame": {
+            "file": "astoria_33_31-QN01-1924-scene.jpg",
+            "sha256": "487c4bd127fe137b26e48a7f1c8db3cd7ad49aa2b4e18eb832d97acd85445545"
+          }
+        }
+      ],
+      "switch": "charlotte_st"
+    }
+  }
+}

@@ -1,0 +1,337 @@
+{
+  "pixelConvention": "All coordinates are approximate pixel centers indexed from upper left at (0,0). EN displacements use geodesic forward bearing in true north basis. Positive v is south. No manual origin shift.",
+  "Park": {
+    "center": "NYC Parks 289",
+    "size": 344,
+    "years": {
+      "1924": [
+        [
+          [
+            114,
+            159
+          ],
+          [
+            115,
+            129
+          ]
+        ],
+        [
+          [
+            183,
+            168
+          ],
+          [
+            184,
+            137
+          ]
+        ],
+        [
+          [
+            237,
+            159
+          ],
+          [
+            239,
+            127
+          ]
+        ],
+        [
+          [
+            300,
+            128
+          ],
+          [
+            301,
+            94
+          ]
+        ]
+      ],
+      "1951": null,
+      "1996": [
+        [
+          [
+            105,
+            152
+          ],
+          [
+            110,
+            130
+          ]
+        ],
+        [
+          [
+            172,
+            162
+          ],
+          [
+            178,
+            140
+          ]
+        ],
+        [
+          [
+            226,
+            153
+          ],
+          [
+            231,
+            132
+          ]
+        ],
+        [
+          [
+            288,
+            122
+          ],
+          [
+            293,
+            100
+          ]
+        ]
+      ],
+      "2024": [
+        [
+          [
+            105,
+            154
+          ],
+          [
+            111,
+            129
+          ]
+        ],
+        [
+          [
+            172,
+            164
+          ],
+          [
+            178,
+            139
+          ]
+        ],
+        [
+          [
+            226,
+            156
+          ],
+          [
+            231,
+            130
+          ]
+        ],
+        [
+          [
+            287,
+            125
+          ],
+          [
+            292,
+            98
+          ]
+        ]
+      ]
+    },
+    "limits": "Broad and narrow ends of four repeated dark streaks in order of increasing raw x. Unverified points, no known base survey, ambiguous overlap of shaft and shadow. 1951 park group occluded."
+  },
+  "PS": {
+    "center": "centroid of unprojected BIN 2009865 polygon",
+    "size": 256,
+    "years": {
+      "1924": [
+        [
+          56,
+          91
+        ],
+        [
+          198,
+          81
+        ]
+      ],
+      "1951": [
+        [
+          80,
+          122
+        ],
+        [
+          201,
+          114
+        ]
+      ],
+      "1996": [
+        [
+          61,
+          96
+        ],
+        [
+          208,
+          87
+        ]
+      ],
+      "2024": [
+        [
+          60,
+          99
+        ],
+        [
+          190,
+          89
+        ]
+      ]
+    },
+    "limits": "Outer roof endpoints along north side. 1951 left corner lost in deep shade and 1996 includes orange strip at west. Estimate only. 2024 excludes projecting short roof bump.",
+    "alternate1996": [
+      [
+        78,
+        96
+      ],
+      [
+        208,
+        87
+      ]
+    ]
+  },
+  "Arch": {
+    "year": 1924,
+    "center": "NYC Parks 1463",
+    "size": 256,
+    "darkEnds": [
+      [
+        105,
+        119
+      ],
+      [
+        151,
+        112
+      ]
+    ],
+    "candidateTip": [
+      134,
+      53
+    ]
+  },
+  "Hyde": {
+    "scale": 3,
+    "north": [
+      [
+        3858,
+        1505
+      ],
+      [
+        3420,
+        551
+      ]
+    ],
+    "scaleChecks": [
+      [
+        [
+          5269,
+          3441
+        ],
+        [
+          5572,
+          3438
+        ]
+      ],
+      [
+        [
+          5269,
+          3441
+        ],
+        [
+          5274,
+          4035
+        ]
+      ]
+    ],
+    "arch": [
+      8084,
+      4025
+    ],
+    "symbol": [
+      [
+        7958,
+        4076
+      ],
+      [
+        8169,
+        3920
+      ],
+      [
+        8210,
+        3974
+      ],
+      [
+        8002,
+        4132
+      ]
+    ],
+    "fountain": [
+      7495,
+      3266
+    ],
+    "corners": {
+      "1061NE": [
+        5572,
+        3438
+      ],
+      "1062NW": [
+        5771,
+        3430
+      ],
+      "1062SW": [
+        5780,
+        4023
+      ],
+      "1066NW": [
+        5792,
+        5008
+      ],
+      "1064SW": [
+        5788,
+        4775
+      ],
+      "1066NE": [
+        7943,
+        5039
+      ]
+    }
+  },
+  "cropOrigins_z18": {
+    "park": [
+      19765271,
+      25241439
+    ],
+    "PS": [
+      19779690,
+      25201099
+    ],
+    "Arch": [
+      19765321,
+      25241310
+    ]
+  },
+  "parksMilestones": {
+    "1900": {
+      "number": "52",
+      "wgs84": [
+        -73.96998996238189,
+        40.6729352129678
+      ]
+    },
+    "1901": {
+      "number": "1090",
+      "wgs84": [
+        -73.9697723620284,
+        40.67295969684177
+      ]
+    },
+    "1898": {
+      "number": "1632",
+      "wgs84": [
+        -73.96987757909551,
+        40.67300512931268
+      ]
+    }
+  }
+}

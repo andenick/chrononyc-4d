@@ -1,0 +1,409 @@
+{
+  "charlotte_st": {
+    "scene": "019380be1425a64d4eb260974371163cfc3c21350b45445406e1ca8d79cfcc34",
+    "mask_1924_hits": [
+      "bldg_bx_b2977_2010512",
+      "bldg_bx_b2977_2010513",
+      "bldg_bx_b2977_2010516",
+      "bldg_bx_b2977_2124436",
+      "bldg_bx_b2977_2124572",
+      "bldg_bx_b2978_2126608"
+    ],
+    "locators": {
+      "2009865": {
+        "id": "bldg_bx_b2939_2009865",
+        "point": [
+          52.5276,
+          72.0632
+        ],
+        "point_masked": false,
+        "mask_m2": 0.0,
+        "fraction": 0.0
+      },
+      "2124572": {
+        "id": "bldg_bx_b2977_2124572",
+        "point": [
+          316.8819,
+          -37.0087
+        ],
+        "point_masked": false,
+        "mask_m2": 5.248,
+        "fraction": 0.011376
+      },
+      "2010282": {
+        "id": "bldg_bx_b2966_2010282",
+        "point": [
+          50.2402,
+          -94.4801
+        ],
+        "point_masked": false,
+        "mask_m2": 0.0,
+        "fraction": 0.0
+      }
+    },
+    "layers": {
+      "1924": {
+        "image_sha256": "ef0ddfc2a01ac6f10e5b6039de0d4e408f1e5b0808ef9af6eb1a191c05b2e4cd",
+        "size": [
+          1355,
+          1536
+        ],
+        "xy": {
+          "2009865": [
+            644.98,
+            528.73
+          ],
+          "2124572": [
+            1136.54,
+            732.36
+          ],
+          "2010282": [
+            640.73,
+            839.66
+          ]
+        },
+        "item": "afbb5db6b3fd494384357923e6c72622",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer"
+      },
+      "1947": {
+        "image_sha256": "f305aa5aff80c042b677bc8d6efd3284ecd4886ed4d6015488d98acf0d74c4f2",
+        "size": [
+          768,
+          768
+        ],
+        "xy": {
+          "2009865": [
+            365.57,
+            264.37
+          ],
+          "2124572": [
+            644.18,
+            366.18
+          ],
+          "2010282": [
+            363.16,
+            419.83
+          ]
+        },
+        "sheet": {
+          "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Central%20Park_122894_1947_24000_geo.tif",
+          "sha256": "6d0f5fe2f26fdc92784673b670a85e1528a2f06958f5b2f76cdd6730a3c47365",
+          "photo": 1941,
+          "roads": 1943,
+          "approximate_scan_bounds": [
+            4922,
+            2299,
+            5281,
+            2703
+          ],
+          "row": {
+            "peak": 2482,
+            "n": 128,
+            "span": 359,
+            "over_40pct_at_tile_end": 0,
+            "over_40pct_at_tile_center": 0,
+            "total": 16
+          },
+          "column": {
+            "peak": 5214,
+            "n": 118,
+            "span": 404,
+            "over_40pct_at_tile_end": 0,
+            "over_40pct_at_tile_center": 0,
+            "total": 12
+          }
+        },
+        "row": {
+          "index": 352,
+          "n": 171,
+          "span": 768
+        },
+        "column": {
+          "index": 349,
+          "n": 146,
+          "span": 768
+        }
+      },
+      "1951": {
+        "image_sha256": "88c03c76e969c544455fa318e118f6c5ffbed8ed2d092dd4bbd77673f1377e35",
+        "size": [
+          1355,
+          1536
+        ],
+        "xy": {
+          "2009865": [
+            644.98,
+            528.73
+          ],
+          "2124572": [
+            1136.54,
+            732.36
+          ],
+          "2010282": [
+            640.73,
+            839.66
+          ]
+        },
+        "item": "bca6c3f866f844b490925cc9c26d2e40",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer"
+      },
+      "1996": {
+        "image_sha256": "fb73a5ce790d046e3f5d213ae96f9e72e3c5251f2883b7056f6b015c5b328bee",
+        "size": [
+          1355,
+          1536
+        ],
+        "xy": {
+          "2009865": [
+            644.98,
+            528.73
+          ],
+          "2124572": [
+            1136.54,
+            732.36
+          ],
+          "2010282": [
+            640.73,
+            839.66
+          ]
+        },
+        "item": "bf7f000f52ad405bb49a55b578d7a2ee",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer"
+      },
+      "2024": {
+        "image_sha256": "8fed77324e98cc7ce82d23b9995be3bbf4f680eade73317e57ec5fcdda4d4c54",
+        "size": [
+          1355,
+          1536
+        ],
+        "xy": {
+          "2009865": [
+            644.98,
+            528.73
+          ],
+          "2124572": [
+            1136.54,
+            732.36
+          ],
+          "2010282": [
+            640.73,
+            839.66
+          ]
+        },
+        "item": "423f15185bd04f8dad8d99fba736772f",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer"
+      }
+    }
+  },
+  "eastern_pkwy": {
+    "scene": "0653a42940eccab96724981495720b940c5012f9f40609f1a62539489dad1aa6",
+    "mask_1924_hits": [
+      "bldg_bk_b1183_3029667"
+    ],
+    "locators": {
+      "3347227": {
+        "id": "bldg_bk_gap_arch_1892",
+        "point": [
+          -118.8121,
+          -55.9049
+        ],
+        "point_masked": false,
+        "mask_m2": 0.0,
+        "fraction": 0.0
+      },
+      "3029665": {
+        "id": "bldg_bk_central_library_1941",
+        "point": [
+          26.2321,
+          -150.6752
+        ],
+        "point_masked": false,
+        "mask_m2": 0.0,
+        "fraction": 0.0
+      },
+      "3029667": {
+        "id": "bldg_bk_b1183_3029667",
+        "point": [
+          438.2327,
+          -286.4609
+        ],
+        "point_masked": false,
+        "mask_m2": 448.266,
+        "fraction": 0.057771
+      }
+    },
+    "layers": {
+      "1924": {
+        "image_sha256": "d334126dd2274cba916668c2b0b62da636a26b90c77ce1152f7e5bf0f43ed2d8",
+        "size": [
+          1536,
+          1287
+        ],
+        "xy": {
+          "3347227": [
+            519.42,
+            622.63
+          ],
+          "3029665": [
+            742.81,
+            769.2
+          ],
+          "3029667": [
+            1377.36,
+            979.19
+          ]
+        },
+        "item": "afbb5db6b3fd494384357923e6c72622",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer"
+      },
+      "1947": {
+        "image_sha256": "617c25846bed87d35ae7e26d117c08ae065eda80dcd61bf78dad837adf4c049b",
+        "size": [
+          768,
+          768
+        ],
+        "xy": {
+          "3347227": [
+            259.71,
+            371.55
+          ],
+          "3029665": [
+            371.41,
+            459.01
+          ],
+          "3029667": [
+            688.68,
+            584.32
+          ]
+        },
+        "sheet": {
+          "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Brooklyn_123124_1947_24000_geo.tif",
+          "sha256": "9a6b41d409a17934510d59d7f13d1517c4d35836633b22c6220986b0908a7952",
+          "photo": 1940,
+          "roads": 1942,
+          "approximate_scan_bounds": [
+            1763,
+            4323,
+            2253,
+            4732
+          ],
+          "row": {
+            "peak": 4607,
+            "n": 418,
+            "span": 490,
+            "over_40pct_at_tile_end": 11,
+            "over_40pct_at_tile_center": 0,
+            "total": 16
+          },
+          "column": {
+            "peak": 2047,
+            "n": 246,
+            "span": 409,
+            "over_40pct_at_tile_end": 9,
+            "over_40pct_at_tile_center": 0,
+            "total": 13
+          }
+        },
+        "row": {
+          "index": 533,
+          "n": 603,
+          "span": 768,
+          "crosses": [
+            "bldg_bk_b1183_3029667"
+          ]
+        },
+        "column": {
+          "index": 446,
+          "n": 408,
+          "span": 768,
+          "crosses": [
+            "bldg_bk_b1179_3029618",
+            "bldg_bk_b1179_3029636",
+            "bldg_bk_b1179_3029619",
+            "bldg_bk_b1171_3029329",
+            "bldg_bk_b1171_3029349",
+            "bldg_bk_b1171_3029350",
+            "bldg_bk_b1171_3029348",
+            "bldg_bk_b1171_3029347",
+            "bldg_bk_b1171_3029346",
+            "bldg_bk_b1171_3029345",
+            "bldg_bk_b1171_3029344",
+            "bldg_bk_b1171_3029343",
+            "bldg_bk_b1171_3029342",
+            "bldg_bk_b1171_3029340",
+            "bldg_bk_mt_prospect_reservoir_1856"
+          ]
+        }
+      },
+      "1951": {
+        "image_sha256": "914bf22bc1398159ff72a2fca19bc931a53f28723529c8e02e5b4a0ba942ded5",
+        "size": [
+          1536,
+          1287
+        ],
+        "xy": {
+          "3347227": [
+            519.42,
+            622.63
+          ],
+          "3029665": [
+            742.81,
+            769.2
+          ],
+          "3029667": [
+            1377.36,
+            979.19
+          ]
+        },
+        "item": "bca6c3f866f844b490925cc9c26d2e40",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer"
+      },
+      "1996": {
+        "image_sha256": "5252bb282ce8247ce34f483d099fb2ee58d977a9ed8d9bb7ee2b4bb65f07da77",
+        "size": [
+          1536,
+          1287
+        ],
+        "xy": {
+          "3347227": [
+            519.42,
+            622.63
+          ],
+          "3029665": [
+            742.81,
+            769.2
+          ],
+          "3029667": [
+            1377.36,
+            979.19
+          ]
+        },
+        "item": "bf7f000f52ad405bb49a55b578d7a2ee",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer"
+      },
+      "2024": {
+        "image_sha256": "1adecfaa8f0287745e02c5434a3386ed9368b4a66b39a87956c2bfd225394c52",
+        "size": [
+          1536,
+          1287
+        ],
+        "xy": {
+          "3347227": [
+            519.42,
+            622.63
+          ],
+          "3029665": [
+            742.81,
+            769.2
+          ],
+          "3029667": [
+            1377.36,
+            979.19
+          ]
+        },
+        "item": "423f15185bd04f8dad8d99fba736772f",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer"
+      }
+    }
+  }
+}

@@ -1,0 +1,376 @@
+{
+  "public": false,
+  "historical_approval": false,
+  "scope": "Rejected grid layout. Mobile only, two failures of twelve recovery flows. Hashes refer to private PNGs.",
+  "index_sha256": "68165b36235384bb71cfc3a076a96ecd58a48758f530ac63943ad4f41834bd3f",
+  "flows": [
+    {
+      "case": "study",
+      "checks_failed": [
+        "restored different rendered pixels",
+        "inverse different rendered pixels",
+        "restored-again different rendered pixels"
+      ],
+      "steps": {
+        "before": {
+          "frame": "390-study-before.png",
+          "sha256": "a955036ea37fcbb09f79a541a2b077bde47e884b2e25c2bba52dddee73bc6d4d",
+          "sample": "4a4e0d95c7dd386b3e835af49c0f96434279cc9c18f6514a2e953fd2096c63a7",
+          "sample_bounds": [
+            156,
+            582,
+            624,
+            768
+          ],
+          "year": "1924",
+          "selected": "bldg_bk_gap_arch_1892",
+          "label": "Aerial mosaic \u00b7 1898-12-31 schematic study",
+          "box": [
+            0,
+            179.34375,
+            390,
+            310.3125
+          ],
+          "pixels": [
+            780,
+            620
+          ],
+          "date": "1898-12-31"
+        },
+        "lost": {
+          "frame": "390-study-lost.png",
+          "sha256": "d67c8431af8c1692e28a24208a76cc171d18441f99359f2569e5f48d523e47db",
+          "sample": "86642851c0b6b2e8dfe79fbf6e4a639851c7ad131e1ce71ca0bffef03185aee8",
+          "sample_bounds": [
+            156,
+            582,
+            624,
+            768
+          ],
+          "year": "",
+          "selected": "bldg_bk_gap_arch_1892",
+          "label": "Graphics paused",
+          "box": [
+            0,
+            179.34375,
+            390,
+            310.3125
+          ],
+          "pixels": [
+            780,
+            620
+          ],
+          "date": "1898-12-31"
+        },
+        "restored": {
+          "frame": "390-study-restored.png",
+          "sha256": "ae9735f411f1116955aa54b692c13225a9ff41c66571dbf033d6cee3c2d38a33",
+          "sample": "55dc48ddab95970f94654f2461b03a6f26d0feaeaf6cbc1ef8d982f6d8dc2187",
+          "sample_bounds": [
+            156,
+            582,
+            624,
+            768
+          ],
+          "year": "1924",
+          "selected": "bldg_bk_gap_arch_1892",
+          "label": "Aerial mosaic \u00b7 1898-12-31 schematic study",
+          "box": [
+            0,
+            179.34375,
+            390,
+            310.3125
+          ],
+          "pixels": [
+            780,
+            620
+          ],
+          "date": "1898-12-31"
+        },
+        "zoom": {
+          "frame": "390-study-zoom.png",
+          "sha256": "da3c48cc8f092773dcb8dcdee04e5bb7c83fa84213f02933ef910162b4aae7f1",
+          "sample": "fa1c39bc932d1082b4042f63677b3e9ae96a8979e1fd7df7108b6fe72b03ba88",
+          "sample_bounds": [
+            156,
+            582,
+            624,
+            768
+          ],
+          "year": "1924",
+          "selected": "bldg_bk_gap_arch_1892",
+          "label": "Aerial mosaic \u00b7 1898-12-31 schematic study",
+          "box": [
+            0,
+            179.34375,
+            390,
+            310.3125
+          ],
+          "pixels": [
+            780,
+            620
+          ],
+          "date": "1898-12-31"
+        },
+        "inverse": {
+          "frame": "390-study-inverse.png",
+          "sha256": "04ecf26436eb64e9a08f3a5a07b1a3cdf4a3866cad1c6ffc835273543c1c6002",
+          "sample": "55dc48ddab95970f94654f2461b03a6f26d0feaeaf6cbc1ef8d982f6d8dc2187",
+          "sample_bounds": [
+            156,
+            582,
+            624,
+            768
+          ],
+          "year": "1924",
+          "selected": "bldg_bk_gap_arch_1892",
+          "label": "Aerial mosaic \u00b7 1898-12-31 schematic study",
+          "box": [
+            0,
+            179.34375,
+            390,
+            310.3125
+          ],
+          "pixels": [
+            780,
+            620
+          ],
+          "date": "1898-12-31"
+        },
+        "lost-again": {
+          "frame": "390-study-lost-again.png",
+          "sha256": "41369e926f88e2b2a3cd26023e0e12382169f5775dab8dfb3fce45e8f254d8e4",
+          "sample": "86642851c0b6b2e8dfe79fbf6e4a639851c7ad131e1ce71ca0bffef03185aee8",
+          "sample_bounds": [
+            156,
+            582,
+            624,
+            768
+          ],
+          "year": "",
+          "selected": "bldg_bk_gap_arch_1892",
+          "label": "Graphics paused",
+          "box": [
+            0,
+            179.34375,
+            390,
+            310.3125
+          ],
+          "pixels": [
+            780,
+            620
+          ],
+          "date": "1898-12-31"
+        },
+        "restored-again": {
+          "frame": "390-study-restored-again.png",
+          "sha256": "04ecf26436eb64e9a08f3a5a07b1a3cdf4a3866cad1c6ffc835273543c1c6002",
+          "sample": "55dc48ddab95970f94654f2461b03a6f26d0feaeaf6cbc1ef8d982f6d8dc2187",
+          "sample_bounds": [
+            156,
+            582,
+            624,
+            768
+          ],
+          "year": "1924",
+          "selected": "bldg_bk_gap_arch_1892",
+          "label": "Aerial mosaic \u00b7 1898-12-31 schematic study",
+          "box": [
+            0,
+            179.34375,
+            390,
+            310.3125
+          ],
+          "pixels": [
+            780,
+            620
+          ],
+          "date": "1898-12-31"
+        }
+      }
+    },
+    {
+      "case": "mesh",
+      "checks_failed": [
+        "redrawn different rendered pixels"
+      ],
+      "steps": {
+        "before": {
+          "frame": "390-mesh-before.png",
+          "sha256": "5473c835a69b6653398830adf09d6e504ba16271a4ce4229ea72eecf9317bc0c",
+          "sample": "4779178ea885f6205cc76b7f824e41f04d36db2b87037968272ed74c6baf070f",
+          "sample_bounds": [
+            156,
+            577,
+            624,
+            820
+          ],
+          "year": "1924",
+          "selected": "",
+          "label": "Aerial mosaic \u00b7 2026-12-26 records",
+          "box": [
+            0,
+            142.546875,
+            390,
+            405.109375
+          ],
+          "pixels": [
+            780,
+            810
+          ],
+          "date": "2026-12-26"
+        },
+        "loading": {
+          "frame": "390-mesh-loading.png",
+          "sha256": "a19a841f45e9c1057b23a9561bd1d7ce55327071a3c53ba7c24e7cf6b2125e7e",
+          "sample": "cd3e6b077e20481ac3a2fcb86626ed2a4defd43ae652584404648632c8db161e",
+          "sample_bounds": [
+            156,
+            582,
+            624,
+            768
+          ],
+          "year": "",
+          "selected": "bldg_bk_gap_arch_1892",
+          "label": "Waiting for reference",
+          "box": [
+            0,
+            179.34375,
+            390,
+            310.3125
+          ],
+          "pixels": [
+            780,
+            620
+          ],
+          "date": "1898-12-31"
+        },
+        "lost": {
+          "frame": "390-mesh-lost.png",
+          "sha256": "2e1e812792f5a166cb3423bdc93e2b51d5c577236342a27802bfd8b3b86666bb",
+          "sample": "86642851c0b6b2e8dfe79fbf6e4a639851c7ad131e1ce71ca0bffef03185aee8",
+          "sample_bounds": [
+            156,
+            582,
+            624,
+            768
+          ],
+          "year": "",
+          "selected": "bldg_bk_gap_arch_1892",
+          "label": "Graphics paused",
+          "box": [
+            0,
+            179.34375,
+            390,
+            310.3125
+          ],
+          "pixels": [
+            780,
+            620
+          ],
+          "date": "1898-12-31"
+        },
+        "new-study": {
+          "frame": "390-mesh-new-study.png",
+          "sha256": "3a2d06ec0db8d65e0d8cadf112d170bb019a0a5ebd1b07d3a7ce31e8c2a16c17",
+          "sample": "86642851c0b6b2e8dfe79fbf6e4a639851c7ad131e1ce71ca0bffef03185aee8",
+          "sample_bounds": [
+            156,
+            582,
+            624,
+            768
+          ],
+          "year": "",
+          "selected": "bldg_bk_central_library_1941",
+          "label": "Graphics paused",
+          "box": [
+            0,
+            179.34375,
+            390,
+            310.3125
+          ],
+          "pixels": [
+            780,
+            620
+          ],
+          "date": "1941-12-31"
+        },
+        "restored": {
+          "frame": "390-mesh-restored.png",
+          "sha256": "0c550949bb8cd7ec2baac95bfa22fdfaef2c75d4b8a9c58baefd37a17ad68b75",
+          "sample": "ffc0e55b73c717099b9f33284b65e0cc2590a1727bec31dc3a312e1ea5c91e84",
+          "sample_bounds": [
+            156,
+            582,
+            624,
+            768
+          ],
+          "year": "1924",
+          "selected": "bldg_bk_central_library_1941",
+          "label": "Aerial mosaic \u00b7 1941-12-31 schematic study",
+          "box": [
+            0,
+            179.34375,
+            390,
+            310.3125
+          ],
+          "pixels": [
+            780,
+            620
+          ],
+          "date": "1941-12-31"
+        },
+        "late": {
+          "frame": "390-mesh-late.png",
+          "sha256": "0c550949bb8cd7ec2baac95bfa22fdfaef2c75d4b8a9c58baefd37a17ad68b75",
+          "sample": "ffc0e55b73c717099b9f33284b65e0cc2590a1727bec31dc3a312e1ea5c91e84",
+          "sample_bounds": [
+            156,
+            582,
+            624,
+            768
+          ],
+          "year": "1924",
+          "selected": "bldg_bk_central_library_1941",
+          "label": "Aerial mosaic \u00b7 1941-12-31 schematic study",
+          "box": [
+            0,
+            179.34375,
+            390,
+            310.3125
+          ],
+          "pixels": [
+            780,
+            620
+          ],
+          "date": "1941-12-31"
+        },
+        "redrawn": {
+          "frame": "390-mesh-redrawn.png",
+          "sha256": "f062abc23999bcac1185a4e18773e8f5dfa3d315c4317c7a62de22e3beadc53f",
+          "sample": "9e4b1e4b207db8dcf2abaefaf0d84d8dccaad12f0ba3fc178bdf7da884230fee",
+          "sample_bounds": [
+            156,
+            582,
+            624,
+            768
+          ],
+          "year": "1924",
+          "selected": "bldg_bk_central_library_1941",
+          "label": "Aerial mosaic \u00b7 1941-12-31 schematic study",
+          "box": [
+            0,
+            179.34375,
+            390,
+            310.3125
+          ],
+          "pixels": [
+            780,
+            620
+          ],
+          "date": "1941-12-31"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,609 @@
+{
+  "charlotte_st": {
+    "cameras": {
+      "target": {
+        "x": 0,
+        "y": 0,
+        "hit": [],
+        "near_edge": false,
+        "curb": 21.912,
+        "sidewalk": 18.025,
+        "roadbed": 21.912,
+        "nearest_spot": "14300052033",
+        "offset": 38.633,
+        "raw": 89.58711783,
+        "n35": 0,
+        "range35": null
+      },
+      "high": {
+        "x": -110.0,
+        "y": -0.0,
+        "hit": [
+          "380000"
+        ],
+        "near_edge": false,
+        "curb": 1.845,
+        "sidewalk": 0.0,
+        "roadbed": 1.845,
+        "nearest_spot": "14300058014",
+        "offset": 3.469,
+        "raw": 81.7629493,
+        "n35": 16,
+        "range35": [
+          80.47102459,
+          84.29373197
+        ],
+        "camera_z": 42
+      },
+      "eye": {
+        "x": 0.0,
+        "y": -65.0,
+        "hit": [
+          "380000"
+        ],
+        "near_edge": false,
+        "curb": 2.99,
+        "sidewalk": 0.0,
+        "roadbed": 2.99,
+        "nearest_spot": "14300051528",
+        "offset": 23.194,
+        "raw": 86.01579999,
+        "n35": 3,
+        "range35": [
+          85.52417147,
+          86.75371565
+        ],
+        "camera_z": 1.65
+      },
+      "study": {
+        "x": -27.4348,
+        "y": -102.3881,
+        "hit": [],
+        "near_edge": false,
+        "curb": 10.26,
+        "sidewalk": 5.6,
+        "roadbed": 10.26,
+        "nearest_spot": "14300051527",
+        "offset": 23.394,
+        "raw": 85.52417147,
+        "n35": 2,
+        "range35": [
+          85.52417147,
+          86.01579999
+        ],
+        "camera_z": 65
+      },
+      "r1h_detail": {
+        "x": -27.4348,
+        "y": -102.3881,
+        "hit": [],
+        "near_edge": false,
+        "curb": 10.26,
+        "sidewalk": 5.6,
+        "roadbed": 10.26,
+        "nearest_spot": "14300051527",
+        "offset": 23.394,
+        "raw": 85.52417147,
+        "n35": 2,
+        "range35": [
+          85.52417147,
+          86.01579999
+        ],
+        "camera_z": 65
+      }
+    },
+    "geometry": {
+      "core_length": 1665.4,
+      "area_sidewalk": 10378.69,
+      "area_roadbed": 10692.43,
+      "overlap": 0.0,
+      "sidewalk_pct": 100.0,
+      "roadbed_pct": 100.0
+    },
+    "ramps": {
+      "n": 28,
+      "on_sidewalk": 28,
+      "on_roadbed": 0,
+      "negative_lengths": 28,
+      "dates": [
+        "2018-03-30",
+        "2018-04-09"
+      ],
+      "curb_median": 0.7695000000000001,
+      "curb_max": 1.356,
+      "controls": []
+    }
+  },
+  "eastern_pkwy": {
+    "cameras": {
+      "target": {
+        "x": 0,
+        "y": 0,
+        "hit": [],
+        "near_edge": false,
+        "curb": 47.886,
+        "sidewalk": 42.086,
+        "roadbed": 47.886,
+        "nearest_spot": "19300058556",
+        "offset": 57.232,
+        "raw": 147.73651504,
+        "n35": 0,
+        "range35": null
+      },
+      "high": {
+        "x": -84.8528,
+        "y": 84.8528,
+        "hit": [
+          "350000"
+        ],
+        "near_edge": false,
+        "curb": 3.19,
+        "sidewalk": 3.202,
+        "roadbed": 0.0,
+        "nearest_spot": "19300059791",
+        "offset": 3.906,
+        "raw": 139.37995,
+        "n35": 9,
+        "range35": [
+          138.27969999,
+          140.77051448
+        ],
+        "camera_z": 38
+      },
+      "eye": {
+        "x": -28.2843,
+        "y": 28.2843,
+        "hit": [],
+        "near_edge": false,
+        "curb": 35.7,
+        "sidewalk": 30.88,
+        "roadbed": 35.7,
+        "nearest_spot": "19300059038",
+        "offset": 46.086,
+        "raw": 144.46,
+        "n35": 0,
+        "range35": null,
+        "camera_z": 1.65
+      },
+      "study": {
+        "x": -50.9117,
+        "y": 50.9117,
+        "hit": [],
+        "near_edge": false,
+        "curb": 16.157,
+        "sidewalk": 6.146,
+        "roadbed": 16.157,
+        "nearest_spot": "19300059670",
+        "offset": 31.684,
+        "raw": 142.560502,
+        "n35": 4,
+        "range35": [
+          140.4802,
+          142.560502
+        ],
+        "camera_z": 1.65
+      },
+      "landing": {
+        "x": -42.4264,
+        "y": 42.4264,
+        "hit": [],
+        "near_edge": false,
+        "curb": 24.989,
+        "sidewalk": 17.878,
+        "roadbed": 24.989,
+        "nearest_spot": "19300059670",
+        "offset": 35.128,
+        "raw": 142.560502,
+        "n35": 0,
+        "range35": null,
+        "camera_z": 1.65
+      },
+      "r1h_detail": {
+        "x": -79.196,
+        "y": 79.196,
+        "hit": [
+          "350000"
+        ],
+        "near_edge": false,
+        "curb": 0.609,
+        "sidewalk": 1.693,
+        "roadbed": 0.0,
+        "nearest_spot": "19300059601",
+        "offset": 10.724,
+        "raw": 140.77051448,
+        "n35": 9,
+        "range35": [
+          138.27969999,
+          140.77051448
+        ],
+        "camera_z": 22
+      }
+    },
+    "geometry": {
+      "core_length": 2536.91,
+      "area_sidewalk": 10814.92,
+      "area_roadbed": 16854.99,
+      "overlap": 0.0,
+      "sidewalk_pct": 52.511,
+      "roadbed_pct": 100.0
+    },
+    "ramps": {
+      "n": 45,
+      "on_sidewalk": 34,
+      "on_roadbed": 0,
+      "negative_lengths": 35,
+      "dates": [
+        "2018-05-18",
+        "2018-10-26"
+      ],
+      "curb_median": 0.694,
+      "curb_max": 1.375,
+      "controls": []
+    }
+  },
+  "union_square": {
+    "cameras": {
+      "target": {
+        "x": 0,
+        "y": 0,
+        "hit": [],
+        "near_edge": false,
+        "curb": 35.263,
+        "sidewalk": 23.172,
+        "roadbed": 35.263,
+        "nearest_spot": "12300035397",
+        "offset": 25.648,
+        "raw": 46.11559678,
+        "n35": 3,
+        "range35": [
+          46.11559678,
+          47.64521291
+        ]
+      },
+      "high": {
+        "x": 120.0,
+        "y": 0.0,
+        "hit": [],
+        "near_edge": false,
+        "curb": 5.098,
+        "sidewalk": 1.241,
+        "roadbed": 5.098,
+        "nearest_spot": "12300013914",
+        "offset": 25.614,
+        "raw": 39.71760941,
+        "n35": 1,
+        "range35": [
+          39.71760941,
+          39.71760941
+        ],
+        "camera_z": 52
+      },
+      "eye": {
+        "x": 21.2132,
+        "y": 21.2132,
+        "hit": [],
+        "near_edge": false,
+        "curb": 6.462,
+        "sidewalk": 22.628,
+        "roadbed": 6.462,
+        "nearest_spot": "12300014061",
+        "offset": 15.108,
+        "raw": 41.6386,
+        "n35": 4,
+        "range35": [
+          40.57336019,
+          42.75800583
+        ],
+        "camera_z": 1.65
+      },
+      "study": {
+        "x": 90.0,
+        "y": 0.0,
+        "hit": [
+          "380000"
+        ],
+        "near_edge": true,
+        "curb": 0.148,
+        "sidewalk": 0.0,
+        "roadbed": 0.148,
+        "nearest_spot": "12300013914",
+        "offset": 5.363,
+        "raw": 39.71760941,
+        "n35": 7,
+        "range35": [
+          39.01696904,
+          41.0334
+        ],
+        "camera_z": 52
+      },
+      "plaza": {
+        "x": 19.0,
+        "y": 32.909,
+        "hit": [
+          "350000"
+        ],
+        "near_edge": false,
+        "curb": 2.727,
+        "sidewalk": 13.467,
+        "roadbed": 0.0,
+        "nearest_spot": "12300014061",
+        "offset": 12.868,
+        "raw": 41.6386,
+        "n35": 3,
+        "range35": [
+          40.57336019,
+          43.04732708
+        ],
+        "camera_z": 1.65
+      },
+      "inset": {
+        "x": 13.5,
+        "y": 23.3827,
+        "hit": [],
+        "near_edge": false,
+        "curb": 8.271,
+        "sidewalk": 24.465,
+        "roadbed": 8.271,
+        "nearest_spot": "12300014061",
+        "offset": 20.24,
+        "raw": 41.6386,
+        "n35": 3,
+        "range35": [
+          41.6386,
+          43.04732708
+        ],
+        "camera_z": 1.65
+      },
+      "r1h_detail": {
+        "x": 16.9047,
+        "y": -36.2523,
+        "hit": [
+          "380010"
+        ],
+        "near_edge": true,
+        "curb": 17.032,
+        "sidewalk": 0.0,
+        "roadbed": 17.032,
+        "nearest_spot": "12300035365",
+        "offset": 3.065,
+        "raw": 45.53241327,
+        "n35": 8,
+        "range35": [
+          41.05999999,
+          47.64521291
+        ],
+        "camera_z": 21
+      }
+    },
+    "geometry": {
+      "core_length": 2886.4,
+      "area_sidewalk": 11022.91,
+      "area_roadbed": 14967.58,
+      "overlap": 0.0,
+      "sidewalk_pct": 66.81,
+      "roadbed_pct": 100.0
+    },
+    "ramps": {
+      "n": 47,
+      "on_sidewalk": 29,
+      "on_roadbed": 3,
+      "negative_lengths": 34,
+      "dates": [
+        "2018-05-01",
+        "2019-05-03"
+      ],
+      "curb_median": 0.619,
+      "curb_max": 3.513,
+      "controls": []
+    }
+  },
+  "astoria_33_31": {
+    "cameras": {
+      "target": {
+        "x": 0,
+        "y": 0,
+        "hit": [
+          "350010"
+        ],
+        "near_edge": false,
+        "curb": 8.522,
+        "sidewalk": 8.522,
+        "roadbed": 0.0,
+        "nearest_spot": "10300041784",
+        "offset": 0.921,
+        "raw": 40.96,
+        "n35": 2,
+        "range35": [
+          40.96,
+          42.35591272
+        ]
+      },
+      "high": {
+        "x": 70.7107,
+        "y": 70.7107,
+        "hit": [],
+        "near_edge": false,
+        "curb": 16.93,
+        "sidewalk": 13.323,
+        "roadbed": 16.93,
+        "nearest_spot": "10300043015",
+        "offset": 24.668,
+        "raw": 41.56787811,
+        "n35": 1,
+        "range35": [
+          41.56787811,
+          41.56787811
+        ],
+        "camera_z": 38
+      },
+      "eye": {
+        "x": -20.7846,
+        "y": 12.0,
+        "hit": [
+          "350000"
+        ],
+        "near_edge": false,
+        "curb": 6.045,
+        "sidewalk": 6.045,
+        "roadbed": 0.0,
+        "nearest_spot": "10300042079",
+        "offset": 15.029,
+        "raw": 40.06629397,
+        "n35": 2,
+        "range35": [
+          40.06629397,
+          40.96
+        ],
+        "camera_z": 1.65
+      },
+      "study": {
+        "x": 16.0,
+        "y": 0.0,
+        "hit": [
+          "380000"
+        ],
+        "near_edge": false,
+        "curb": 3.021,
+        "sidewalk": 0.0,
+        "roadbed": 3.021,
+        "nearest_spot": "10300041784",
+        "offset": 15.917,
+        "raw": 40.96,
+        "n35": 2,
+        "range35": [
+          40.96,
+          42.14678879
+        ],
+        "camera_z": 1.65
+      },
+      "r1h_detail": {
+        "x": -27.4702,
+        "y": 58.91,
+        "hit": [],
+        "near_edge": false,
+        "curb": 19.817,
+        "sidewalk": 15.759,
+        "roadbed": 19.817,
+        "nearest_spot": "10300042878",
+        "offset": 26.466,
+        "raw": 39.34614997,
+        "n35": 1,
+        "range35": [
+          39.34614997,
+          39.34614997
+        ],
+        "camera_z": 43
+      }
+    },
+    "geometry": {
+      "core_length": 2362.54,
+      "area_sidewalk": 9161.51,
+      "area_roadbed": 13725.98,
+      "overlap": 0.0,
+      "sidewalk_pct": 100.0,
+      "roadbed_pct": 100.0
+    },
+    "ramps": {
+      "n": 36,
+      "on_sidewalk": 36,
+      "on_roadbed": 0,
+      "negative_lengths": 34,
+      "dates": [
+        "2018-03-16",
+        "2019-05-16"
+      ],
+      "curb_median": 0.7505,
+      "curb_max": 1.117,
+      "controls": [
+        {
+          "id": "37719",
+          "corner": "1039164",
+          "date": "2018-03-16",
+          "curb": 0.766,
+          "covers": [
+            "10380001567"
+          ],
+          "roadbed": false,
+          "invalid_length": true
+        },
+        {
+          "id": "37721",
+          "corner": "1039164",
+          "date": "2018-03-16",
+          "curb": 0.826,
+          "covers": [
+            "10380001567"
+          ],
+          "roadbed": false,
+          "invalid_length": true
+        },
+        {
+          "id": "37740",
+          "corner": "1039166",
+          "date": "2018-03-16",
+          "curb": 0.766,
+          "covers": [
+            "10380001682"
+          ],
+          "roadbed": false,
+          "invalid_length": true
+        },
+        {
+          "id": "37741",
+          "corner": "1039166",
+          "date": "2018-03-17",
+          "curb": 0.66,
+          "covers": [
+            "10380001682"
+          ],
+          "roadbed": false,
+          "invalid_length": true
+        },
+        {
+          "id": "37793",
+          "corner": "1039165",
+          "date": "2018-03-17",
+          "curb": 0.678,
+          "covers": [
+            "10380001787"
+          ],
+          "roadbed": false,
+          "invalid_length": true
+        },
+        {
+          "id": "37798",
+          "corner": "1039165",
+          "date": "2018-03-17",
+          "curb": 0.705,
+          "covers": [
+            "10380001787"
+          ],
+          "roadbed": false,
+          "invalid_length": true
+        },
+        {
+          "id": "37801",
+          "corner": "1039167",
+          "date": "2018-03-16",
+          "curb": 1.057,
+          "covers": [
+            "10380001561"
+          ],
+          "roadbed": false,
+          "invalid_length": true
+        },
+        {
+          "id": "37805",
+          "corner": "1039167",
+          "date": "2018-03-17",
+          "curb": 0.999,
+          "covers": [
+            "10380001561"
+          ],
+          "roadbed": false,
+          "invalid_length": true
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,576 @@
+{
+  "public": false,
+  "accepted": false,
+  "old_app": "b4750c75abf4d775be21182df6d31e77c1233175c640870dbf549f196a4d1c39",
+  "app": "0dc47cf7411a4e8354af59ce4ad417ea9bda144918200a1c2d75cadd1146a0e5",
+  "audit": "54191d85795abf8a81a4e05ca487f9855ce701500c92f9f132b51313da297c47",
+  "compared": 52,
+  "changed": {
+    "id": [],
+    "depth": [],
+    "color": [],
+    "map": [
+      "bx-2024-07-01-eye",
+      "bx-1924-07-01-eye",
+      "bx-1951-07-01-eye",
+      "bx-1996-07-01-eye",
+      "bk-2024-07-01-bkFront",
+      "bk-2024-07-01-bkWing",
+      "bk-2024-07-01-eye",
+      "bk-1924-07-01-bkFront",
+      "bk-1924-07-01-bkWing",
+      "bk-1924-07-01-eye",
+      "bk-1951-07-01-bkFront",
+      "bk-1951-07-01-bkWing",
+      "bk-1951-07-01-eye",
+      "bk-1996-07-01-bkFront",
+      "bk-1996-07-01-bkWing",
+      "bk-1996-07-01-eye",
+      "mn-2024-07-01-bankfront",
+      "mn-2024-07-01-bankcorner",
+      "mn-1924-07-01-bankfront",
+      "mn-1924-07-01-bankcorner",
+      "mn-1951-07-01-bankfront",
+      "mn-1951-07-01-bankcorner",
+      "mn-1996-07-01-bankfront",
+      "mn-1996-07-01-bankcorner",
+      "qn-2024-07-01-north31",
+      "qn-2024-07-01-south31",
+      "qn-2024-07-01-eye45",
+      "qn-2024-07-01-eye225",
+      "qn-1924-07-01-north31",
+      "qn-1924-07-01-south31",
+      "qn-1924-07-01-eye45",
+      "qn-1924-07-01-eye225",
+      "qn-1951-07-01-north31",
+      "qn-1951-07-01-south31",
+      "qn-1951-07-01-eye45",
+      "qn-1951-07-01-eye225",
+      "qn-1996-07-01-north31",
+      "qn-1996-07-01-south31",
+      "qn-1996-07-01-eye45",
+      "qn-1996-07-01-eye225"
+    ],
+    "trace": [
+      "bx-2024-07-01-eye",
+      "bx-1924-07-01-eye",
+      "bx-1951-07-01-eye",
+      "bx-1996-07-01-eye",
+      "bk-2024-07-01-bkFront",
+      "bk-2024-07-01-bkWing",
+      "bk-2024-07-01-eye",
+      "bk-1924-07-01-bkFront",
+      "bk-1924-07-01-bkWing",
+      "bk-1924-07-01-eye",
+      "bk-1951-07-01-bkFront",
+      "bk-1951-07-01-bkWing",
+      "bk-1951-07-01-eye",
+      "bk-1996-07-01-bkFront",
+      "bk-1996-07-01-bkWing",
+      "bk-1996-07-01-eye",
+      "mn-2024-07-01-bankfront",
+      "mn-2024-07-01-bankcorner",
+      "mn-1924-07-01-bankfront",
+      "mn-1924-07-01-bankcorner",
+      "mn-1951-07-01-bankfront",
+      "mn-1951-07-01-bankcorner",
+      "mn-1996-07-01-bankfront",
+      "mn-1996-07-01-bankcorner",
+      "qn-2024-07-01-north31",
+      "qn-2024-07-01-south31",
+      "qn-2024-07-01-eye45",
+      "qn-2024-07-01-eye225",
+      "qn-1924-07-01-north31",
+      "qn-1924-07-01-south31",
+      "qn-1924-07-01-eye45",
+      "qn-1924-07-01-eye225",
+      "qn-1951-07-01-north31",
+      "qn-1951-07-01-south31",
+      "qn-1951-07-01-eye45",
+      "qn-1951-07-01-eye225",
+      "qn-1996-07-01-north31",
+      "qn-1996-07-01-south31",
+      "qn-1996-07-01-eye45",
+      "qn-1996-07-01-eye225"
+    ]
+  },
+  "studies": {
+    "qn-2024-07-01-north31": {
+      "common_mm": {
+        "n": 66999,
+        "abs_sum": 46690,
+        "over_2": 7049,
+        "over_10": 562,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 4,
+        "p99": 10,
+        "maximum": 29
+      },
+      "stable_mm": {
+        "n": 63046,
+        "abs_sum": 26229,
+        "over_2": 4566,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 3,
+        "p99": 5,
+        "maximum": 6
+      },
+      "interior_accuracy": 1.0,
+      "different": 13,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "315": {
+          "bin": "4009053",
+          "expected": 67004,
+          "browser": 67007,
+          "iou": 0.999806,
+          "common_mm": {
+            "n": 66999,
+            "abs_sum": 46690,
+            "over_2": 7049,
+            "over_10": 562,
+            "over_50": 0,
+            "over_1000": 0,
+            "p50": 0,
+            "p95": 4,
+            "p99": 10,
+            "maximum": 29
+          },
+          "accuracy": 1.0,
+          "project": true
+        }
+      },
+      "tiny": [],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        535,
+        337,
+        315,
+        46932,
+        46903
+      ],
+      "center4": [
+        315,
+        315,
+        315,
+        315
+      ],
+      "negative": {
+        "shift": 2211,
+        "bias_p95": 251
+      },
+      "bin": "4009053",
+      "code": 315,
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 5.329070518200751e-15,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 1.1102230246251565e-16
+        },
+        "records": true
+      },
+      "full_center": 315,
+      "isolated_center": 315,
+      "center_prediction": 315,
+      "inside_full": [],
+      "full_target": 54153,
+      "gained": 12854,
+      "lost": 0,
+      "from_bins": {
+        "4009006": 12854
+      },
+      "common_depth_differences": 0,
+      "exposed_closer_than_blocker": 0,
+      "sha256": {
+        "id": "83b97c8fae76d549553872e8c718f40185c65c10036e9af6132b69b410142f38",
+        "depth": "024cb532634141d35962670c5b93e3589be4b2036bd0ec82e5f206dca9858927",
+        "color": "b58c064e58081c03ee445994a713b3ecc3b4a519ac558a72dd3bd65d4061bfba",
+        "trace": "2e1f111dfbf64e9451207456d75447bd78d294883fdf444006edbd993c1c43cc",
+        "map": "a7693b9de3ab88725acabf780364be91dfc7d8511ad705e3307df91b2d4b9279"
+      }
+    },
+    "qn-2024-07-01-south31": {
+      "common_mm": {
+        "n": 94959,
+        "abs_sum": 80227,
+        "over_2": 8451,
+        "over_10": 1919,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 5,
+        "p99": 15,
+        "maximum": 31
+      },
+      "stable_mm": {
+        "n": 89108,
+        "abs_sum": 32260,
+        "over_2": 4089,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 2,
+        "p99": 6,
+        "maximum": 8
+      },
+      "interior_accuracy": 1.0,
+      "different": 18,
+      "interior_errors": 0,
+      "project": true,
+      "precision": false,
+      "items": {
+        "176": {
+          "bin": "4008898",
+          "expected": 94974,
+          "browser": 94962,
+          "iou": 0.99981048,
+          "common_mm": {
+            "n": 94959,
+            "abs_sum": 80227,
+            "over_2": 8451,
+            "over_10": 1919,
+            "over_50": 0,
+            "over_1000": 0,
+            "p50": 0,
+            "p95": 5,
+            "p99": 15,
+            "maximum": 31
+          },
+          "accuracy": 1.0,
+          "project": true
+        }
+      },
+      "tiny": [],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        517,
+        222,
+        176,
+        43414,
+        43383
+      ],
+      "center4": [
+        176,
+        176,
+        176,
+        176
+      ],
+      "negative": {
+        "shift": 3186,
+        "bias_p95": 254
+      },
+      "bin": "4008898",
+      "code": 176,
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 1.7763568394002505e-15,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 3.3306690738754696e-16
+        },
+        "records": true
+      },
+      "full_center": 176,
+      "isolated_center": 176,
+      "center_prediction": 176,
+      "inside_full": [],
+      "full_target": 94962,
+      "gained": 0,
+      "lost": 0,
+      "from_bins": {},
+      "common_depth_differences": 0,
+      "exposed_closer_than_blocker": 0,
+      "sha256": {
+        "id": "8f93f063950b52b6f766aafde82f319b3176a65a32a15d99db7118ebbca229d8",
+        "depth": "2f6d01e6acffc8502cd8e5d271647d565e766db66323741252ca3682192cae11",
+        "color": "347ff952f661cd00325dccff34236ae307f57ed72a3ab66ac1adabd8733c7acb",
+        "trace": "f113693478421261c286333b77563d896bcb8414d1144ac59e17bd3881d5a549",
+        "map": "7a31327c970f4cdfdd41c18362616ce217f081e4ca874a242ed35dc27ccbd24a"
+      }
+    },
+    "qn-2024-07-01-eye45": {
+      "common_mm": {
+        "n": 194538,
+        "abs_sum": 56230,
+        "over_2": 0,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 1,
+        "maximum": 1
+      },
+      "stable_mm": {
+        "n": 194017,
+        "abs_sum": 55776,
+        "over_2": 0,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 1,
+        "maximum": 1
+      },
+      "interior_accuracy": 1.0,
+      "different": 0,
+      "interior_errors": 0,
+      "project": true,
+      "precision": true,
+      "items": {
+        "315": {
+          "bin": "4009053",
+          "expected": 194538,
+          "browser": 194538,
+          "iou": 1.0,
+          "common_mm": {
+            "n": 194538,
+            "abs_sum": 56230,
+            "over_2": 0,
+            "over_10": 0,
+            "over_50": 0,
+            "over_1000": 0,
+            "p50": 0,
+            "p95": 1,
+            "p99": 1,
+            "maximum": 1
+          },
+          "accuracy": 1.0,
+          "project": true
+        }
+      },
+      "tiny": [],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        312,
+        0,
+        315,
+        6402,
+        6403
+      ],
+      "center4": [
+        315,
+        315,
+        315,
+        315
+      ],
+      "negative": {
+        "shift": 1920,
+        "bias_p95": 251
+      },
+      "bin": "4009053",
+      "code": 315,
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 7.105427357601002e-15,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 2.3592239273284576e-16
+        },
+        "records": true
+      },
+      "full_center": 472,
+      "isolated_center": 315,
+      "center_prediction": 315,
+      "inside_full": [
+        "4009006"
+      ],
+      "full_target": 0,
+      "gained": 194538,
+      "lost": 0,
+      "from_bins": {
+        "4009006": 194538
+      },
+      "common_depth_differences": 0,
+      "exposed_closer_than_blocker": 0,
+      "sha256": {
+        "id": "0e96d7fa228524f50e2c9cace367df15452202e6c35250551b3cc3a943ceb3df",
+        "depth": "9781bf3c62de96154227e9665700a42150482a9faf79be11c670aa21db1b3704",
+        "color": "8b0df26f2277af88a633c0b80c38b695664e880f62bf4f4cc2a42bc73df8fbe7",
+        "trace": "1497d6bb7fd7b2e5607b18892d75f08a523b065be8e336419164dcbab6e3a7a9",
+        "map": "61513fc86f70b102592eeb552914b335abaf999d4c4bb47025f879c82952c7c8"
+      }
+    },
+    "qn-2024-07-01-eye225": {
+      "common_mm": {
+        "n": 160320,
+        "abs_sum": 59520,
+        "over_2": 0,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 1,
+        "maximum": 1
+      },
+      "stable_mm": {
+        "n": 159840,
+        "abs_sum": 59520,
+        "over_2": 0,
+        "over_10": 0,
+        "over_50": 0,
+        "over_1000": 0,
+        "p50": 0,
+        "p95": 1,
+        "p99": 1,
+        "maximum": 1
+      },
+      "interior_accuracy": 1.0,
+      "different": 0,
+      "interior_errors": 0,
+      "project": true,
+      "precision": true,
+      "items": {
+        "176": {
+          "bin": "4008898",
+          "expected": 160320,
+          "browser": 160320,
+          "iou": 1.0,
+          "common_mm": {
+            "n": 160320,
+            "abs_sum": 59520,
+            "over_2": 0,
+            "over_10": 0,
+            "over_50": 0,
+            "over_1000": 0,
+            "p50": 0,
+            "p95": 1,
+            "p99": 1,
+            "maximum": 1
+          },
+          "accuracy": 1.0,
+          "project": true
+        }
+      },
+      "tiny": [],
+      "big_fail": [],
+      "presence_diff": [],
+      "worst_xy_code_expected_actual": [
+        387,
+        0,
+        176,
+        4432,
+        4433
+      ],
+      "center4": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "negative": {
+        "shift": 1920,
+        "bias_p95": 251
+      },
+      "bin": "4008898",
+      "code": 176,
+      "metadata": {
+        "pose_err": 0.0,
+        "matrices": {
+          "matrix": 5.995204332975845e-15,
+          "projection": 2.220446049250313e-16,
+          "quaternion": 1.6653345369377348e-16
+        },
+        "records": true
+      },
+      "full_center": 315,
+      "isolated_center": 0,
+      "center_prediction": 0,
+      "inside_full": [],
+      "full_target": 160320,
+      "gained": 0,
+      "lost": 0,
+      "from_bins": {},
+      "common_depth_differences": 0,
+      "exposed_closer_than_blocker": 0,
+      "sha256": {
+        "id": "dd51112c8346950e45af5bd84a03f241bef1da8a5e749467dba10a46419c49f0",
+        "depth": "a8edbc3e19ce99ee906caf95963b3740e155fbfdae6395aa505da6b5a7226aa4",
+        "color": "3adb4739326caf2bdf5d38ab9bcbf4da1065388d59ec6cdc0b47deefbdeffaaf",
+        "trace": "81dcb09eec7c454fc0fb42bd63766d92adf0fc2720193d0360bf63fb382183e6",
+        "map": "b1ec47e24ee8a1f62763f1f10bb26e0010798918aa736adbb114bb51a21fe99e"
+      }
+    }
+  },
+  "fitted": {
+    "bx-bxFront": {
+      "before": 207,
+      "after": 207,
+      "min_margin_m": 4.9165
+    },
+    "bx-bxCorner": {
+      "before": 157,
+      "after": 157,
+      "min_margin_m": 11.8421
+    },
+    "bx-eye": {
+      "before": 94,
+      "after": 107,
+      "min_margin_m": 3.038107
+    },
+    "bk-bkFront": {
+      "before": 175,
+      "after": 363,
+      "min_margin_m": 3.1433
+    },
+    "bk-bkWing": {
+      "before": 199,
+      "after": 467,
+      "min_margin_m": 3.059967
+    },
+    "bk-eye": {
+      "before": 198,
+      "after": 260,
+      "min_margin_m": 3.109837
+    },
+    "mn-bankfront": {
+      "before": 106,
+      "after": 135,
+      "min_margin_m": 3.0331
+    },
+    "mn-bankcorner": {
+      "before": 144,
+      "after": 152,
+      "min_margin_m": 3.3741
+    },
+    "mn-eye": {
+      "before": 116,
+      "after": 116,
+      "min_margin_m": 14.365475
+    },
+    "qn-north31": {
+      "before": 94,
+      "after": 121,
+      "min_margin_m": 3.186028
+    },
+    "qn-south31": {
+      "before": 94,
+      "after": 108,
+      "min_margin_m": 3.11711
+    },
+    "qn-eye45": {
+      "before": 94,
+      "after": 101,
+      "min_margin_m": 3.138338
+    },
+    "qn-eye225": {
+      "before": 94,
+      "after": 96,
+      "min_margin_m": 3.322174
+    }
+  }
+}

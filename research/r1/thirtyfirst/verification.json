@@ -1,0 +1,91 @@
+{
+  "rounds": 0,
+  "approved": false,
+  "captures": {
+    "areas-c": {
+      "report": "727948269a716fba20e6a7e8fd732a4f5e21a59ce0579760d7aa9de93c3dad95",
+      "count": 20,
+      "index": "77dc5b7bd33a6d2ada6383040b44a4da2342958174e92b51b3abb7c48b23236f"
+    },
+    "winter": {
+      "report": "c82dc881b4cfd06a1edae9e959d0d03e406227c4985360f6d81b997ca3cb6710",
+      "count": 48,
+      "index": "eca2ff4f7ff78c8b9385cf7b9b31c1bc81e139fd4d98eb29e1c88110a32dcb2d"
+    },
+    "a": {
+      "report": "0d1cd3c560d5bb23d546263f87ae2311392268ed7fd0c2c90cac45ae1a3cf431",
+      "count": 12,
+      "index": "9495898e8a36194caf42e3517b184606f8d0232dece567c0e516d74ca3d3e100",
+      "minWithin8": 1.0
+    },
+    "more": {
+      "report": "d6dea8908bc47fc091b1c61fc894eef0373e40782b61adee492291b3888b6eb9",
+      "count": 24,
+      "index": "9495898e8a36194caf42e3517b184606f8d0232dece567c0e516d74ca3d3e100",
+      "minWithin8": 1.0
+    },
+    "field-a": {
+      "report": "a90e89d994f24b3379d1791030d315192a7cfc5a21342ab6e99fea2d18844ee6",
+      "count": 68,
+      "index": "c4f4c6e8acf09bf10439e250d6f228c8d928746a05d8da1d4c4269c70620b6f2"
+    },
+    "field-b": {
+      "report": "98437b3ce2315a0aaa20c3b261d13d57a801ffd50facbafd9c1272479e78e2d1",
+      "count": 68,
+      "index": "dba29ffab80d4e70066a9fdfde5d4c18f061e2d327c6cca6d14679ffd9a33f47"
+    },
+    "field-d": {
+      "report": "cfa188a1c6a8167349e21378b591f1ca6852666fbb6b0a81808dde0807e49d94",
+      "count": 68,
+      "index": "6a0e53400b05272e13770e72c0623d9811c02c15c0a583a4908212584af114fb"
+    },
+    "pick-b": {
+      "report": "a80ff0350606e81697507ba79835e8ed201bc6fc06d81b227ec79e07eb28b703",
+      "count": 8,
+      "index": "9495898e8a36194caf42e3517b184606f8d0232dece567c0e516d74ca3d3e100"
+    },
+    "pick-c": {
+      "report": "b4fdaa3f9ba63b4e2819cdb5026c693c9ebae1cbba96c8b4afd16ef4480835a5",
+      "count": 8,
+      "index": "9495898e8a36194caf42e3517b184606f8d0232dece567c0e516d74ca3d3e100"
+    }
+  },
+  "diagnostic": {
+    "counts": {
+      "False": 46,
+      "True": 62
+    },
+    "scores": "41507fef801aee30d57c656898beebd096f487342b126ddd701c812e0150f067",
+    "overlap": "cba09d4fb417dd676ba4db3022083c7b336e99752c70db36e297e86c799de9cd"
+  },
+  "coverage": {
+    "astoria_33_31": {
+      "referenced": 45,
+      "observations": 85
+    },
+    "charlotte_st": {
+      "referenced": 47,
+      "observations": 75
+    },
+    "eastern_pkwy": {
+      "referenced": 51,
+      "observations": 66
+    },
+    "union_square": {
+      "referenced": 69,
+      "observations": 103
+    }
+  },
+  "full": 82411391,
+  "compact": 47176421,
+  "pilots": {
+    "bronx-1940.png": "fd76a57522301a0da2ec47e600b26be431ef47a80c963a4077071feff4b3adda",
+    "bronx-1977.png": "a4bbfacff08cdcebc6b12d1c285c5a6580e0741ea6f9ba439e732716edd5b616",
+    "bronx-1986.png": "6e35b4947794c8b3ff8172fd44a66215fc0156e08ad3349c21ae7a996305e0dc",
+    "bronx-2026.png": "8e7eaca6080a1bd078b971fe6de360009957e7adf231a50af0a9f03ff1cdccb3",
+    "brooklyn-1924.png": "ccc3c933ab5c7bbbf23798c0fe62a44bca4a2a1d25839476cd3544b6e1a45d09",
+    "brooklyn-2026.png": "235c6d6b893ce9bfb67f610c5d3dd8749e0de6e963002409d6ebc0a812a9a1d3",
+    "brooklyn-overview.png": "bd376c442d7678aa111efe42caf8b9c7828d46b6a7db4f8589ae1e3fa02098a9",
+    "brooklyn-west.png": "2c98ee27490fe3f5e9db03d29aa38ca736eab351fd1a8f7db07b942e36128f7b"
+  }
+}

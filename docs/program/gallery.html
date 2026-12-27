@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ChronoNYC · R1 evidence review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.53 system-ui,sans-serif;background:#f8f6ef;color:#13353a}
+main,header{padding:25px max(4%,calc(50% - 630px))}
+header{background:#102d35;color:white}header p{margin:8px 0;color:#d3e4e3;max-width:820px}
+small{font-size:12px;letter-spacing:1.8px;font-weight:700;color:#f6c188}
+h1{font:normal clamp(32px,4vw,54px)/1.1 Georgia;margin:16px 0}
+h2{font:normal 29px Georgia;margin:26px 0 12px}
+select,input{font:inherit;background:white;color:#123f43;padding:9px 10px;border:1px solid #92abaa;border-radius:5px;width:100%;min-height:46px}
+label{color:#316462;font-size:14px;font-weight:650;display:block}
+nav,.pair{display:grid;gap:16px;grid-template-columns:1fr 1fr}nav{grid-template-columns:1fr 1fr 1fr}
+figure{margin:0;min-width:0}img{display:block;width:100%;cursor:zoom-in;background:#092433;object-fit:contain;border-radius:6px}
+.phone img{max-height:600px}figcaption{margin:10px 0;font-weight:600}p{max-width:940px}
+#finding{padding:12px 18px;border-left:4px solid #be5d32;background:#ede9dd}
+summary{cursor:pointer;font-weight:600;padding:12px 0}details{border-bottom:1px solid #baccc6;overflow-wrap:anywhere}
+summary span{display:inline-block;color:#976039;min-width:155px}
+article{margin:6px 0 20px}a{color:#066760}
+dialog{padding:0;width:98vw;max-width:98vw;border:0;background:#102d35;color:white}
+dialog img{cursor:zoom-out;max-height:92vh}dialog button{font:inherit;background:white;border:none;padding:11px}
+@media(max-width:720px){nav{grid-template-columns:1fr 1fr}nav label:first-child{grid-column:1/-1}.pair:not(.phone){grid-template-columns:1fr}main{padding-top:18px}.pair{gap:8px}figcaption{font-size:14px}}
+#challenge{border:1px solid #bccbc6;padding:18px;border-radius:10px;background:#fffdfa}
+#challenge h2{margin-top:0}
+#challenge li{margin:12px 0}#challenge ul{padding-left:20px}#challenge{overflow-wrap:anywhere}#challenge p{margin:10px 0;max-width:none}
+#challenge strong{color:#854120}
+#challenge button{cursor:pointer;background:#124b49;border:0;border-radius:5px;color:white;font:inherit;padding:11px 18px}
+#challenge textarea{margin:6px 0;width:100%;min-height:86px;font:inherit;padding:10px}
+#challenge select{margin:6px 0;max-width:100%}
+#challenge label{min-width:0}
+.answer{background:#ecf3ef;padding:10px;margin:8px 0;overflow-wrap:anywhere}
+#research{border-bottom:1px solid #bccbc6;margin-bottom:18px;padding-bottom:18px}
+#research select,#research input{width:100%;min-width:0}#research label{display:block;margin:10px 0}
+#requirements li:focus{outline:3px solid #0f8074;outline-offset:4px}
+#requirements .answer button{display:block;margin:10px 0;font-size:14px;padding:7px 12px}
+#requirements .answer div{margin:8px 0}
+</style>
+<header><small>CHRONONYC 4D &nbsp; / &nbsp; R1 OPEN &nbsp; / &nbsp; PRIVATE</small>
+<h1>What the viewer shows</h1>
+<p>Inspect 104 captured frames alongside 64 archive decisions and 80 follow-up checks. These comparisons test the built viewer and surface disagreements. Historical acceptance remains at 0 of 6 rounds.</p></header>
+<main>
+<nav>
+<label>Study area<select id="area">
+<option value="union_square">Union Square</option><option value="astoria_33_31">Astoria · 33rd St and 31st Ave</option>
+<option value="charlotte_st">Charlotte Street</option><option value="eastern_pkwy">Eastern Parkway</option></select></label>
+<label>Compare<select id="year">
+<option>1924</option><option value="1947">USGS map · 1947 edition</option><option>1951</option><option>1996</option><option>2024</option>
+<option value="swipe">1924 against 2024</option><option value="mass">3D and selected building</option></select></label>
+<label>Viewport<select id="width"><option value="1440">Desktop · 1440 × 900</option><option value="390">Emulated phone · 390 × 844</option></select></label>
+</nav>
+<p id="finding"></p>
+<div class="pair">
+<figure><figcaption></figcaption><img tabindex="0" alt=""></figure><figure><figcaption></figcaption><img tabindex="0" alt=""></figure>
+</div>
+<p id="note"></p>
+<p>Tap a frame to enlarge. The mobile controls scroll beneath a fixed scene. These compressed copies are for inspection. The numerical checks use the original captures. NYC OTI aerials, CC BY 4.0, cropped and projected for review. USGS 1:24,000 maps show generalized blocks.</p>
+<div id="challenge">
+<div id="research" hidden>
+<h2>Find a historical check</h2>
+<label>Search 80 follow-ups across all four areas<input type="search" id="query" placeholder="Address, event, source or ID"></label>
+<label id="matches" for="jump"></label><select id="jump"></select>
+<button id="goto">Show camera and finding</button>
+</div>
+<h2>Challenge a view</h2>
+<p>All 48 camera checks remain open. The pairs above give context. Each check still needs its prescribed camera and independent evidence.</p>
+<label>Planned check in this area<select id="shot"></select></label>
+<div id="requirements"></div>
+<label>Archive decision for this note<select id="source"></select></label>
+<label>Record a discrepancy or missing view<textarea id="defect" maxlength="3000" placeholder="Name the feature and describe what disagrees. Keep personal information out."></textarea></label>
+<button id="save">Save private note (.json)</button>
+<p id="feedback" role="status">Notes stay in this tab until downloaded. A note records a question and cannot approve a match.</p>
+</div>
+<h2>Archive decisions</h2>
+<label>Search within this area<input type="search" id="filter" placeholder="Question, evidence, source ID or status"></label>
+<section></section>
+<dialog><button>Close image</button><img alt=""></dialog>
+<script>
+const data=/*EVIDENCE*/{};
+const get=id=>document.getElementById(id);
+const notes={
+ union_square:"A white seam crosses the 1924 park image. The park paths change between 1924 and 1951. Current monument points cannot locate pre-regrading statues. The selected Savings Bank now appears from the park side.",
+ astoria_33_31:"The 1924 imagery is displaced east by roughly 12 m in the road-axis comparison. Two buildings share lot 4006160072. The 30-94 address belongs to BIN 4430931. Neither the map nor an address point proves a historic entrance.",
+ charlotte_st:"Missing tiles cannot establish vacancy. Three 1565 proxies were over 100 m from the current building. This view withholds them. The 2026 record layer shows the surveyed outline, independent of the 1924 aerial underneath.",
+ eastern_pkwy:"The Arch now uses its open passage. The 1924 reservoir image, model and terrain disagree by tens of metres. The disputed reservoir, colonnade and fountain remain available for explicit comparison only."
+};
+function node(tag,text,parent){const n=document.createElement(tag);n.textContent=text;parent.append(n);return n}
+function ledger(){
+ const body=document.querySelector('section');body.replaceChildren();
+ for(const r of data.decisions.filter(r=>r.area===get('area').value&&JSON.stringify(r).toLowerCase().includes(get('filter').value.toLowerCase()))){
+  const row=node('details','',body),summary=node('summary','',row);
+  node('span',r.id+'  ·  '+r.outcome,summary);summary.append(r.decision);
+  const text=node('article','',row);node('p',r.finding,text);node('p',r.limit,text);
+  node('strong','Evidence · '+r.rights.replaceAll('_',' '),text);
+  for(const id of r.evidence){
+   const source=data.receipts.find(i=>i.key===id);
+   const line=node('div',id+' · '+source.access+' · ',text);
+   if(source.url?.startsWith('https://')&&source.http===200){
+    const a=node('a',new URL(source.url).host,line);a.href=source.url;a.target='_blank';a.rel='noreferrer';
+   }else line.append(source.http?'HTTP '+source.http:'Withheld');
+  }
+ }
+ if(!body.children.length)body.textContent="No matches in this area.";
+}
+const drafts=new Map();
+let active='';
+function challenge(){
+ const area=get('area').value;
+ const shots=data.shots.filter(s=>s.area===area),sources=data.decisions.filter(d=>d.area===area);
+ if(get('shot').dataset.area!==area){
+  get('shot').dataset.area=area;
+  get('shot').replaceChildren(...shots.map(s=>new Option(s.id+' · '+s.subject,s.id)));
+  get('source').replaceChildren(new Option('No source selected',''),...sources.map(d=>new Option(d.id+' · '+d.decision,d.id)));
+ }
+ const shot=shots.find(s=>s.id===get('shot').value);
+ const req=get('requirements');req.replaceChildren();
+ for(const [title,key] of [['Time','epoch'],['Camera','view'],['Reference','reference'],['Risk','defect_test'],['Pass condition','acceptance']]){
+  const line=node('p','',req);node('strong',title+' · ',line);line.append(shot[key]);
+ }
+ const jobs=data.todo.filter(t=>t.camera_ids.split(' ').includes(shot.id));
+ node('strong','Archive checks still open · '+jobs.length,req);
+ const list=node('ul','',req);
+ for(const job of jobs){
+  const li=node('li','',list);
+  node('strong',job.id+' · '+job.priority+' · '+(job.review?'open':job.status)+' · ',li);
+  li.append(job.next_check+' '+job.decision_rule);
+  if(job.review){
+    const result=node('div','',li);result.className='answer';
+    node('strong','R1 follow-up · '+job.review.result+' ',result);
+    result.append(job.review.finding+' '+job.review.limit+' See '+job.review.report);
+    if(job.review.next) node('div','Next check · '+job.review.next,result);
+    if(job.review.sources){
+      const reveal=node('button','Source notes ('+job.review.sources.length+')',result);
+      const refs=node('div','',result);refs.hidden=true;
+      reveal.setAttribute('aria-expanded','false');
+      reveal.onclick=()=>{refs.hidden=!refs.hidden;reveal.setAttribute('aria-expanded',String(!refs.hidden))};
+      for(const src of job.review.sources){
+        const ref=node('div',src.id+' · '+src.note,refs);
+        if(src.url?.startsWith('https://')&&src.sha256){
+          ref.append(' '); const a=node('a',new URL(src.url).host,ref);
+          a.href=src.url;a.target='_blank';a.rel='noopener noreferrer';
+        }
+      }
+    }
+    li.id=job.id;li.tabIndex=-1;
+  }
+ }
+ active=[shot.id,get('year').value,get('width').value].join('/');
+ const draft=drafts.get(active);
+ get('defect').value=draft?.text||'';
+ get('source').value=draft?.source||'';
+ get('feedback').textContent='Notes stay in this tab until downloaded. A note records a question and cannot approve a match.';
+}
+function remember(){drafts.set(active,{source:get('source').value,text:get('defect').value})}
+get('defect').oninput=remember;
+get('save').onclick=()=>{
+ const [id,view,width]=active.split('/');
+ const issue=get('defect').value.trim();
+ if(!issue){get('feedback').textContent='Describe the discrepancy first.';get('defect').focus();return}
+ const receipt=data.decisions.find(d=>d.id===get('source').value);
+ const images=[...document.querySelectorAll('figure img')].map(img=>data.frames.find(f=>f.frame===img.dataset.frame));
+ const record={area:get('area').value,shot:id,view,width:Number(width),context_frames:images,
+  assignment:receipt?.id||null,search_log_ids:receipt?.evidence||[],issue,status:'open',historical_approval:false,publication:'HELD'};
+ const url=URL.createObjectURL(new Blob([JSON.stringify(record,null,2)],{type:'application/json'}));
+ const a=document.createElement('a');a.href=url;a.download=[id,view,width,'open.json'].join('-');a.click();
+ setTimeout(()=>URL.revokeObjectURL(url),10000);
+ get('feedback').textContent='Download requested for '+id+'. Keep the note private with the review evidence.';
+};
+function show(){
+ const a=get('area').value,y=get('year').value,w=get('width').value;
+ const [first,next,one,two,desc]=y==='mass'?['mass','selected','Survey massing','Selected record','The comparison uses 2026 records above the 1924 image. No historic dimensions can be inferred from this combination.']:
+ y==='swipe'?['1924','swipe','1924 reference','1924 at left · 2024 at right','An identical view reveals differences between acquisitions. Image shifts can also move apparent edges.']:
+ [y,y+'-outline',y==='1947'?'USGS map':'Aerial mosaic','Record outlines',y==='1947'?'The 1947 edition used 1940 or 1941 photographs. The comparison filter uses the photo year. A generalized symbol cannot verify an individual roof.':'The overlay uses candidate records filtered at July 1 of the mosaic year. A surviving current footprint does not prove its earlier shape.'];
+ get('finding').textContent=notes[a];get('note').textContent=desc;
+ document.querySelector('.pair').classList.toggle('phone',w==='390');
+ document.querySelectorAll('figure').forEach((f,i)=>{
+  const img=f.querySelector('img');
+  img.dataset.frame=w+"-"+a+"-"+[first,next][i]+".png";
+  img.src=data.images[a+'/'+w+'/'+[first,next][i]];img.alt=[one,two][i];f.querySelector('figcaption').textContent=img.alt;
+ });
+ ledger();challenge();
+}
+if(data.investigated){
+ get('research').hidden=false;
+ const jump=get('jump');
+ function search(){
+  const text=get('query').value.trim().toLowerCase();
+  const rows=data.todo.filter(j=>[j.id,j.area,j.challenge,j.next_check,JSON.stringify(j.review)].join(' ').toLowerCase().includes(text));
+  get('matches').textContent=rows.length+' matching checks';
+  jump.replaceChildren(...rows.map(j=>new Option(j.id+' · '+j.challenge,j.id)));
+  get('goto').disabled=!rows.length;
+ }
+ get('query').oninput=search;search();
+ get('goto').onclick=()=>{
+  const j=data.todo.find(r=>r.id===jump.value);
+  get('area').value=j.area;show();
+  get('shot').value=j.camera_ids.split(' ')[0];challenge();
+  get(j.id).focus();get(j.id).scrollIntoView({block:'center'});
+ };
+}
+const modal=document.querySelector('dialog');
+document.querySelectorAll('figure img').forEach(img=>{
+ img.onclick=()=>{modal.querySelector('img').src=img.src;modal.showModal()};
+ img.onkeydown=e=>{if(e.key==='Enter')img.click()};
+});
+modal.onclick=()=>modal.close();
+get('filter').oninput=ledger;document.querySelectorAll('nav select').forEach(s=>s.onchange=show);get('shot').onchange=challenge;get('source').onchange=remember;show();
+</script></main></html>

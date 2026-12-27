@@ -1,0 +1,11 @@
+{
+  "scope":"2024 source year, static virtual perspectives only, all cameras 55 degree horizontal at 720 by 480. Freeze after aerial, plan and road selection, before full grade, ray and new render checks.",
+  "controls":[
+    {"key":"bxFront","test":"Should reveal the north frontage and central roof between wing tips. Alternate survey envelope may reach a side edge. Test shadow and tall returns across the junction as occlusion alternatives. Flat eye at 1.65 may overstate actual eye height above school datum."},
+    {"key":"bxCorner","test":"Expect cropped wing and roof. Sidewalk opposite the school cannot establish a clear view through trees. Test whether the high side return hides the entrance line."},
+    {"key":"bkFront","test":"Expect both pylons, approach and top of central portal in the 1941 study where R1P street clipped the top. Compare loss in a 2017 generalized survey variant. Ground likely lower at camera than threshold."},
+    {"key":"bkWing","test":"Expect both sides cropped. The long middle part of the Eastern Parkway wing should be visible. Trees or vehicles may absorb much of this view. Portal axis not useful here."}
+  ],
+  "falsifiers":"Test all available building polygons against eye-to-target strips, actual source mesh bounds, ground returns at 1.5 m, 3 m and at 5 m intervals along ray, and first returns above ground. Treat unsampled terrain as unknown. Report touched frame edges and foreground obstructions even when contrary to expectations.",
+  "holds":"No terrain correction in the camera definitions. Missing context, LiDAR or trees cannot establish clear access. No fitted registration, date, geometry or publication approval."
+}

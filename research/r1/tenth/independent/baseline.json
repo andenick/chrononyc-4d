@@ -1,0 +1,658 @@
+{
+  "app": "a0123e7f0cfcfd0d067239512e72b0d59b56103d647e827a962bf0475d4d71be",
+  "browser": "156.0.8078.79",
+  "viewport": [
+    1440,
+    900
+  ],
+  "errors": [],
+  "areas": {
+    "charlotte_st": {
+      "scene": "637611007bc12ad871c0cf96d678dacdbc2d4db101a9ffb67fad68a17a103f15",
+      "damaged": {
+        "1924": {
+          "count": 6,
+          "subject_clear": true
+        }
+      },
+      "picks": [
+        {
+          "want": "bldg_bx_b2966_2010282",
+          "mode": "outline",
+          "xyz": [
+            50.24016584365401,
+            -94.4801,
+            0.08
+          ],
+          "screen": [
+            527.113,
+            520.162
+          ],
+          "got": "bldg_bx_b2966_2010282",
+          "visible": "visible",
+          "caption": "Aerial mosaic \u00b7 2026-12-26 records",
+          "frame": {
+            "file": "charlotte_st-hit-outline.jpg",
+            "sha256": "03b51c7b79165d6444fb8c99f33a83b94659770e8c132bf164efc977cfab77d8"
+          },
+          "blank": {
+            "screen": [
+              13.104,
+              500.16
+            ],
+            "id": "bldg_bx_b2966_2010282",
+            "selection": "visible",
+            "frame": {
+              "file": "charlotte_st-stale-outline.jpg",
+              "sha256": "03b51c7b79165d6444fb8c99f33a83b94659770e8c132bf164efc977cfab77d8"
+            }
+          }
+        },
+        {
+          "want": "bldg_bx_b2966_2010282",
+          "mode": "mass",
+          "xyz": [
+            50.24016584365401,
+            -94.4801,
+            5.54
+          ],
+          "screen": [
+            513.8,
+            496.348
+          ],
+          "got": "bldg_bx_b2966_2010282",
+          "visible": "visible",
+          "caption": "Aerial mosaic \u00b7 2026-12-26 records",
+          "frame": {
+            "file": "charlotte_st-hit-mass.jpg",
+            "sha256": "ef3910a436c78a346179934e3fa4e1f4285f86c06f7a933dc676171f8cc599d2"
+          },
+          "blank": {
+            "screen": [
+              13.104,
+              500.16
+            ],
+            "id": "bldg_bx_b2966_2010282",
+            "selection": "visible",
+            "frame": {
+              "file": "charlotte_st-stale-mass.jpg",
+              "sha256": "ef3910a436c78a346179934e3fa4e1f4285f86c06f7a933dc676171f8cc599d2"
+            }
+          }
+        }
+      ],
+      "dates": [
+        {
+          "id": "bldg_bx_charlotte_1565_ranch_1985",
+          "year": "1924",
+          "layer": "mass",
+          "date": "1980-09-01",
+          "selection": "withheld",
+          "held": true,
+          "caption": "Aerial mosaic \u00b7 1980-09-01 records \u00b7 Selection withheld",
+          "record": "1565 Charlotte St (Charlotte Gardens Ranch)\n1984-03-01 \u2013 2026-12-31\n5.8 m \u00b7 dossier height\nPilot dossier \u00b7 bldg_bx_charlotte_1565_ranch_1985\nDisputed placement or date\nOutside current filter or withheld",
+          "visible": true,
+          "notice": "35 candidates \u00b7 Pink marks disputed geometry. Gaps do not establish vacancy."
+        },
+        {
+          "id": "bldg_bx_charlotte_1565_ranch_1985",
+          "year": "1924",
+          "layer": "mass",
+          "date": "1984-02-29",
+          "selection": "withheld",
+          "held": true,
+          "caption": "Aerial mosaic \u00b7 1984-02-29 records \u00b7 Selection withheld",
+          "record": "1565 Charlotte St (Charlotte Gardens Ranch)\n1984-03-01 \u2013 2026-12-31\n5.8 m \u00b7 dossier height\nPilot dossier \u00b7 bldg_bx_charlotte_1565_ranch_1985\nDisputed placement or date\nOutside current filter or withheld",
+          "visible": true,
+          "notice": "35 candidates \u00b7 Pink marks disputed geometry. Gaps do not establish vacancy.",
+          "frame": {
+            "file": "charlotte_st-1984-02-29.jpg",
+            "sha256": "d887dd0defd2ad5a982298c5e43fec518ac2d23b093cbb20834d9bb1966b72a5"
+          }
+        },
+        {
+          "id": "bldg_bx_charlotte_1565_ranch_1985",
+          "year": "1924",
+          "layer": "mass",
+          "date": "1984-03-01",
+          "selection": "visible",
+          "held": true,
+          "caption": "Aerial mosaic \u00b7 1984-03-01 records",
+          "record": "1565 Charlotte St (Charlotte Gardens Ranch)\n1984-03-01 \u2013 2026-12-31\n5.8 m \u00b7 dossier height\n7.0 m \u00b7 rendered vertical span\nPilot dossier \u00b7 bldg_bx_charlotte_1565_ranch_1985\nDisputed placement or date",
+          "visible": true,
+          "notice": "36 candidates \u00b7 Pink marks disputed geometry. Gaps do not establish vacancy."
+        },
+        {
+          "id": "bldg_bx_charlotte_1565_ranch_1985",
+          "year": "1924",
+          "layer": "mass",
+          "date": "1985-01-01",
+          "selection": "visible",
+          "held": true,
+          "caption": "Aerial mosaic \u00b7 1985-01-01 records",
+          "record": "1565 Charlotte St (Charlotte Gardens Ranch)\n1984-03-01 \u2013 2026-12-31\n5.8 m \u00b7 dossier height\n7.0 m \u00b7 rendered vertical span\nPilot dossier \u00b7 bldg_bx_charlotte_1565_ranch_1985\nDisputed placement or date",
+          "visible": true,
+          "notice": "66 candidates \u00b7 Pink marks disputed geometry. Gaps do not establish vacancy."
+        }
+      ],
+      "damage_example": {
+        "id": "bldg_bx_b2977_2124572",
+        "year": "1924",
+        "layer": "audit",
+        "date": "1985-01-01",
+        "selection": "visible",
+        "held": true,
+        "caption": "Coverage \u00b7 mixed dates",
+        "record": "1554 MINFORD PLACE\nBIN 2124572 \u00b7 BBL 2029770142\nIntersects damaged imagery. Do not use for control.\n2003-01-01 \u2013 2026-12-31\n11.38 m \u00b7 dossier height\nPilot dossier \u00b7 bldg_bx_b2977_2124572",
+        "visible": true,
+        "notice": "Mixed dates for coverage checks only. Includes disputed records. Orange marks the selection.",
+        "frame": {
+          "file": "charlotte_st-gap.jpg",
+          "sha256": "58fd869a5f756c63752473bebf50cb1384f3ccb202e2ee104543673893c4a293"
+        }
+      }
+    },
+    "eastern_pkwy": {
+      "scene": "fd48490549c0a20bda26365b85a1db78fe6cbf4305ddcb1cef02fc27c4a22bfd",
+      "damaged": {
+        "1924": {
+          "count": 1,
+          "subject_clear": true
+        }
+      },
+      "picks": [
+        {
+          "want": "bldg_bk_gap_arch_1892",
+          "mode": "outline",
+          "xyz": [
+            -127.75,
+            -57.5,
+            0.08
+          ],
+          "screen": [
+            385.153,
+            472.266
+          ],
+          "got": "bldg_bk_gap_arch_1892",
+          "visible": "visible",
+          "caption": "Aerial mosaic \u00b7 2026-12-26 records",
+          "frame": {
+            "file": "eastern_pkwy-hit-outline.jpg",
+            "sha256": "1f6dd328fa931583d412a76db3eacb2c545224b99c23c7157e59f15dc0e63d61"
+          },
+          "blank": {
+            "screen": [
+              13.104,
+              500.16
+            ],
+            "id": "bldg_bk_gap_arch_1892",
+            "selection": "visible",
+            "frame": {
+              "file": "eastern_pkwy-stale-outline.jpg",
+              "sha256": "1f6dd328fa931583d412a76db3eacb2c545224b99c23c7157e59f15dc0e63d61"
+            }
+          }
+        },
+        {
+          "want": "bldg_bk_gap_arch_1892",
+          "mode": "mass",
+          "xyz": [
+            -127.75,
+            -57.5,
+            17.08
+          ],
+          "screen": [
+            403.728,
+            421.68
+          ],
+          "got": "bldg_bk_gap_arch_1892",
+          "visible": "visible",
+          "caption": "Aerial mosaic \u00b7 2026-12-26 records",
+          "frame": {
+            "file": "eastern_pkwy-hit-mass.jpg",
+            "sha256": "cae6d76a404939c4e15a940ce384f6ea1fed79b13c37dc11802e6590aab445bc"
+          },
+          "blank": {
+            "screen": [
+              13.104,
+              500.16
+            ],
+            "id": "bldg_bk_gap_arch_1892",
+            "selection": "visible",
+            "frame": {
+              "file": "eastern_pkwy-stale-mass.jpg",
+              "sha256": "cae6d76a404939c4e15a940ce384f6ea1fed79b13c37dc11802e6590aab445bc"
+            }
+          }
+        }
+      ],
+      "dates": [
+        {
+          "id": "bldg_bk_gap_arch_1892",
+          "year": "1924",
+          "layer": "mass",
+          "date": "1891-12-31",
+          "selection": "withheld",
+          "held": false,
+          "caption": "Aerial mosaic \u00b7 1891-12-31 records \u00b7 Selection withheld",
+          "record": "Soldiers' and Sailors' Memorial Arch\nBIN 3347227\n1892-01-01 \u2013 2026-12-31\n27.8 m \u00b7 dossier height\nLP-00821 \u00b7 bldg_bk_gap_arch_1892\nThe single model includes bronze groups dated 1898, 1900 and 1901. It cannot represent the 1892 dedication.\nOutside current filter or withheld",
+          "visible": true,
+          "notice": "0 candidates \u00b7 Disputed shapes hidden. Gaps do not establish vacancy."
+        },
+        {
+          "id": "bldg_bk_gap_arch_1892",
+          "year": "1924",
+          "layer": "mass",
+          "date": "1892-01-01",
+          "selection": "visible",
+          "held": false,
+          "caption": "Aerial mosaic \u00b7 1892-01-01 records",
+          "record": "Soldiers' and Sailors' Memorial Arch\nBIN 3347227\n1892-01-01 \u2013 2026-12-31\n27.8 m \u00b7 dossier height\n29.6 m \u00b7 rendered vertical span\nLP-00821 \u00b7 bldg_bk_gap_arch_1892\nThe single model includes bronze groups dated 1898, 1900 and 1901. It cannot represent the 1892 dedication.",
+          "visible": true,
+          "notice": "1 candidate \u00b7 Disputed shapes hidden. Gaps do not establish vacancy.",
+          "frame": {
+            "file": "eastern_pkwy-1892-01-01.jpg",
+            "sha256": "206fee10ceed594274cca24c07275103661ed01340cf3a9f9c8e534440ab01dd"
+          }
+        },
+        {
+          "id": "bldg_bk_gap_arch_1892",
+          "year": "1924",
+          "layer": "mass",
+          "date": "1892-10-21",
+          "selection": "visible",
+          "held": false,
+          "caption": "Aerial mosaic \u00b7 1892-10-21 records",
+          "record": "Soldiers' and Sailors' Memorial Arch\nBIN 3347227\n1892-01-01 \u2013 2026-12-31\n27.8 m \u00b7 dossier height\n29.6 m \u00b7 rendered vertical span\nLP-00821 \u00b7 bldg_bk_gap_arch_1892\nThe single model includes bronze groups dated 1898, 1900 and 1901. It cannot represent the 1892 dedication.",
+          "visible": true,
+          "notice": "1 candidate \u00b7 Disputed shapes hidden. Gaps do not establish vacancy."
+        },
+        {
+          "id": "bldg_bk_gap_arch_1892",
+          "year": "1924",
+          "layer": "mass",
+          "date": "1898-01-01",
+          "selection": "visible",
+          "held": false,
+          "caption": "Aerial mosaic \u00b7 1898-01-01 records",
+          "record": "Soldiers' and Sailors' Memorial Arch\nBIN 3347227\n1892-01-01 \u2013 2026-12-31\n27.8 m \u00b7 dossier height\n29.6 m \u00b7 rendered vertical span\nLP-00821 \u00b7 bldg_bk_gap_arch_1892\nThe single model includes bronze groups dated 1898, 1900 and 1901. It cannot represent the 1892 dedication.",
+          "visible": true,
+          "notice": "1 candidate \u00b7 Disputed shapes hidden. Gaps do not establish vacancy."
+        }
+      ],
+      "damage_example": {
+        "id": "bldg_bk_b1183_3029667",
+        "year": "1924",
+        "layer": "audit",
+        "date": "1898-01-01",
+        "selection": "visible",
+        "held": false,
+        "caption": "Coverage \u00b7 mixed dates",
+        "record": "186 EASTERN PARKWAY\nBIN 3029667 \u00b7 BBL 3011830026\nOutside earlier frame\nIntersects damaged imagery. Do not use for control.\n1915-01-01 \u2013 2026-12-31\n50.03 m \u00b7 dossier height\nPilot dossier \u00b7 bldg_bk_b1183_3029667",
+        "visible": true,
+        "notice": "Mixed dates for coverage checks only. Includes disputed records. Orange marks the selection.",
+        "frame": {
+          "file": "eastern_pkwy-gap.jpg",
+          "sha256": "ce2a088ea6ebba7e0e6ef3791b1382cf65e99dec298a1c0253bf4c916ed340dc"
+        }
+      }
+    },
+    "union_square": {
+      "scene": "05113ca45b821efd738e675b82bf923be958b45475fe2dc52a6a2c146aac7141",
+      "damaged": {
+        "1924": {
+          "count": 54,
+          "subject_clear": true
+        },
+        "1951": {
+          "count": 21,
+          "subject_clear": true
+        }
+      },
+      "picks": [
+        {
+          "want": "6rrm-vxj9-1676-0",
+          "mode": "outline",
+          "xyz": [
+            -23.9894,
+            -51.497271432346224,
+            0.08
+          ],
+          "screen": [
+            498.134,
+            556.383
+          ],
+          "got": "6rrm-vxj9-1676-0",
+          "visible": "visible",
+          "caption": "Aerial mosaic \u00b7 2026-12-26 records",
+          "frame": {
+            "file": "union_square-hit-outline.jpg",
+            "sha256": "af1abe95400e2ef55f35f48644d20829685feb65a672bdadf678e495d0c6f900"
+          },
+          "blank": {
+            "screen": [
+              13.104,
+              500.16
+            ],
+            "id": "6rrm-vxj9-1676-0",
+            "selection": "visible",
+            "frame": {
+              "file": "union_square-stale-outline.jpg",
+              "sha256": "af1abe95400e2ef55f35f48644d20829685feb65a672bdadf678e495d0c6f900"
+            }
+          }
+        },
+        {
+          "want": "6rrm-vxj9-1676-0",
+          "mode": "mass",
+          "xyz": [
+            -23.9894,
+            -51.497271432346224,
+            0.08
+          ],
+          "screen": [
+            472.566,
+            514.179
+          ],
+          "got": "6rrm-vxj9-1676-0",
+          "visible": "visible",
+          "caption": "Aerial mosaic \u00b7 2026-12-26 records",
+          "frame": {
+            "file": "union_square-hit-mass.jpg",
+            "sha256": "1aa0852d5756d716e14acba2f3b2973926e51cf8af0f15e4b0127ab5a8e5810f"
+          },
+          "blank": {
+            "screen": [
+              13.104,
+              500.16
+            ],
+            "id": "6rrm-vxj9-1676-0",
+            "selection": "visible",
+            "frame": {
+              "file": "union_square-stale-mass.jpg",
+              "sha256": "1aa0852d5756d716e14acba2f3b2973926e51cf8af0f15e4b0127ab5a8e5810f"
+            }
+          }
+        }
+      ],
+      "dates": [
+        {
+          "id": "6rrm-vxj9-1676-0",
+          "year": "1924",
+          "layer": "mass",
+          "date": "1934-07-01",
+          "selection": "withheld",
+          "held": false,
+          "caption": "Aerial mosaic \u00b7 1934-07-01 records \u00b7 Selection withheld",
+          "record": "George Washington\nModern inventory point only\nHeight unknown\n6rrm-vxj9 \u00b7 6rrm-vxj9-1676-0\nOutside current filter or withheld",
+          "visible": true,
+          "notice": "225 candidates \u00b7 Year-based hypothesis only. Present shapes and heights can differ from past ones. Gaps do not establish vacancy. Savings Bank omitted. Its modern outline includes a 1955 extension."
+        },
+        {
+          "id": "6rrm-vxj9-1676-0",
+          "year": "1924",
+          "layer": "mass",
+          "date": "2025-12-31",
+          "selection": "withheld",
+          "held": false,
+          "caption": "Aerial mosaic \u00b7 2025-12-31 records \u00b7 Selection withheld",
+          "record": "George Washington\nModern inventory point only\nHeight unknown\n6rrm-vxj9 \u00b7 6rrm-vxj9-1676-0\nOutside current filter or withheld",
+          "visible": true,
+          "notice": "277 candidates \u00b7 Year-based hypothesis only. Present shapes and heights can differ from past ones. Gaps do not establish vacancy."
+        },
+        {
+          "id": "6rrm-vxj9-1676-0",
+          "year": "1924",
+          "layer": "mass",
+          "date": "2026-01-01",
+          "selection": "visible",
+          "held": false,
+          "caption": "Aerial mosaic \u00b7 2026-01-01 records",
+          "record": "George Washington\nModern inventory point only\nHeight unknown\n6rrm-vxj9 \u00b7 6rrm-vxj9-1676-0",
+          "visible": true,
+          "notice": "289 candidates \u00b7 Survey shapes and point symbols. Gaps do not establish vacancy.",
+          "frame": {
+            "file": "union_square-2026-01-01.jpg",
+            "sha256": "ebb19c66159879c82385f84dee83b2e1d589ecb598af35cc3e8c93e861d8f33a"
+          }
+        },
+        {
+          "id": "6rrm-vxj9-1676-0",
+          "year": "1924",
+          "layer": "mass",
+          "date": "2026-12-26",
+          "selection": "visible",
+          "held": false,
+          "caption": "Aerial mosaic \u00b7 2026-12-26 records",
+          "record": "George Washington\nModern inventory point only\nHeight unknown\n6rrm-vxj9 \u00b7 6rrm-vxj9-1676-0",
+          "visible": true,
+          "notice": "289 candidates \u00b7 Survey shapes and point symbols. Gaps do not establish vacancy."
+        }
+      ],
+      "damage_example": {
+        "id": "5zhs-2jue-105730-0",
+        "year": "1924",
+        "layer": "audit",
+        "date": "2026-12-26",
+        "selection": "visible",
+        "held": false,
+        "caption": "Coverage \u00b7 mixed dates",
+        "record": "114 5 AVENUE\nBIN 1015394 \u00b7 BBL 1008180051\nIntersects damaged imagery. Do not use for control.\nRecorded years 1909 \u2013 open\n77.77 m \u00b7 recorded height\n5zhs-2jue \u00b7 5zhs-2jue-105730-0",
+        "visible": true,
+        "notice": "Mixed dates for coverage checks only. Includes disputed records. Orange marks the selection.",
+        "frame": {
+          "file": "union_square-gap.jpg",
+          "sha256": "a2fb000534d64446c1783454167b031bcccc79471c3da853d75520af8a32907f"
+        }
+      }
+    },
+    "astoria_33_31": {
+      "scene": "2c16f265ceecbefac1b3850b22f445d1676a620f559c9ec4f4dc31b5b7e91b71",
+      "damaged": {},
+      "picks": [
+        {
+          "want": "5zhs-2jue-212751-0",
+          "mode": "outline",
+          "xyz": [
+            -1.0372976420721578,
+            -28.530900000000003,
+            0.08
+          ],
+          "screen": [
+            545.099,
+            521.488
+          ],
+          "got": "5zhs-2jue-212751-0",
+          "visible": "visible",
+          "caption": "Aerial mosaic \u00b7 2026-12-26 records"
+        },
+        {
+          "want": "5zhs-2jue-385197-0",
+          "mode": "outline",
+          "xyz": [
+            22.75729690425201,
+            11.323,
+            0.08
+          ],
+          "screen": [
+            575.873,
+            469.944
+          ],
+          "got": "5zhs-2jue-385197-0",
+          "visible": "visible",
+          "caption": "Aerial mosaic \u00b7 2026-12-26 records"
+        },
+        {
+          "want": "5zhs-2jue-454461-0",
+          "mode": "outline",
+          "xyz": [
+            -1.8262286901721134,
+            24.725499999999997,
+            0.08
+          ],
+          "screen": [
+            544.078,
+            452.61
+          ],
+          "got": "5zhs-2jue-454461-0",
+          "visible": "visible",
+          "caption": "Aerial mosaic \u00b7 2026-12-26 records"
+        },
+        {
+          "want": "5zhs-2jue-612465-0",
+          "mode": "outline",
+          "xyz": [
+            -24.82115817104659,
+            -12.888349999999999,
+            0.08
+          ],
+          "screen": [
+            514.338,
+            501.257
+          ],
+          "got": "5zhs-2jue-612465-0",
+          "visible": "visible",
+          "caption": "Aerial mosaic \u00b7 2026-12-26 records",
+          "frame": {
+            "file": "astoria_33_31-hit-outline.jpg",
+            "sha256": "2a4987b93f555f4f99c534734ca4fa5c9b425d22001989ca05ca13d7919d55df"
+          },
+          "blank": {
+            "screen": [
+              13.104,
+              500.16
+            ],
+            "id": "5zhs-2jue-612465-0",
+            "selection": "visible",
+            "frame": {
+              "file": "astoria_33_31-stale-outline.jpg",
+              "sha256": "2a4987b93f555f4f99c534734ca4fa5c9b425d22001989ca05ca13d7919d55df"
+            }
+          }
+        },
+        {
+          "want": "5zhs-2jue-212751-0",
+          "mode": "mass",
+          "xyz": [
+            -1.0372976420721578,
+            -28.530900000000003,
+            10.94
+          ],
+          "screen": [
+            529.68,
+            495.237
+          ],
+          "got": "5zhs-2jue-212751-0",
+          "visible": "visible",
+          "caption": "Aerial mosaic \u00b7 2026-12-26 records"
+        },
+        {
+          "want": "5zhs-2jue-385197-0",
+          "mode": "mass",
+          "xyz": [
+            22.75729690425201,
+            11.323,
+            7.79
+          ],
+          "screen": [
+            578.804,
+            475.754
+          ],
+          "got": "5zhs-2jue-385197-0",
+          "visible": "visible",
+          "caption": "Aerial mosaic \u00b7 2026-12-26 records"
+        },
+        {
+          "want": "5zhs-2jue-454461-0",
+          "mode": "mass",
+          "xyz": [
+            -1.8262286901721134,
+            24.725499999999997,
+            11.68
+          ],
+          "screen": [
+            556.847,
+            453.116
+          ],
+          "got": "5zhs-2jue-454461-0",
+          "visible": "visible",
+          "caption": "Aerial mosaic \u00b7 2026-12-26 records"
+        },
+        {
+          "want": "5zhs-2jue-612465-0",
+          "mode": "mass",
+          "xyz": [
+            -24.82115817104659,
+            -12.888349999999999,
+            12.34
+          ],
+          "screen": [
+            509.849,
+            473.582
+          ],
+          "got": "5zhs-2jue-612465-0",
+          "visible": "visible",
+          "caption": "Aerial mosaic \u00b7 2026-12-26 records",
+          "frame": {
+            "file": "astoria_33_31-hit-mass.jpg",
+            "sha256": "621ea13e54f141e82411d0b53fa56bcba25b2c98dcea15e82bde315ed48c2ed0"
+          },
+          "blank": {
+            "screen": [
+              13.104,
+              500.16
+            ],
+            "id": "5zhs-2jue-612465-0",
+            "selection": "visible",
+            "frame": {
+              "file": "astoria_33_31-stale-mass.jpg",
+              "sha256": "621ea13e54f141e82411d0b53fa56bcba25b2c98dcea15e82bde315ed48c2ed0"
+            }
+          }
+        }
+      ],
+      "dates": [
+        {
+          "id": "5zhs-2jue-212751-0",
+          "year": "1924",
+          "layer": "mass",
+          "date": "1924-07-01",
+          "selection": "withheld",
+          "held": false,
+          "caption": "Aerial mosaic \u00b7 1924-07-01 records \u00b7 Selection withheld",
+          "record": "33-02 31 AVENUE\nBIN 4008898 \u00b7 BBL 4006230038\nRecorded years 1924 \u2013 open\n10.86 m \u00b7 recorded height\n5zhs-2jue \u00b7 5zhs-2jue-212751-0\n33-02 31 Ave \u00b7 31-05 and 31-07 33 St. DOB 420963577 proposed a new exterior door in 2014. No sign-off in this file. Door locations unresolved.\nOutside current filter or withheld",
+          "visible": true,
+          "notice": "270 candidates \u00b7 Year-based hypothesis only. Present shapes and heights can differ from past ones. Gaps do not establish vacancy. Buildings dated 1924 are excluded.",
+          "frame": {
+            "file": "astoria_33_31-1924-07-01.jpg",
+            "sha256": "ec9c1b4293dcc61279d56e2aeeb71ddd4643cbc3aa3033e7af377d284a41fcf8"
+          }
+        },
+        {
+          "id": "5zhs-2jue-212751-0",
+          "year": "1924",
+          "layer": "mass",
+          "date": "1924-12-31",
+          "selection": "withheld",
+          "held": false,
+          "caption": "Aerial mosaic \u00b7 1924-12-31 records \u00b7 Selection withheld",
+          "record": "33-02 31 AVENUE\nBIN 4008898 \u00b7 BBL 4006230038\nRecorded years 1924 \u2013 open\n10.86 m \u00b7 recorded height\n5zhs-2jue \u00b7 5zhs-2jue-212751-0\n33-02 31 Ave \u00b7 31-05 and 31-07 33 St. DOB 420963577 proposed a new exterior door in 2014. No sign-off in this file. Door locations unresolved.\nOutside current filter or withheld",
+          "visible": true,
+          "notice": "270 candidates \u00b7 Year-based hypothesis only. Present shapes and heights can differ from past ones. Gaps do not establish vacancy. Buildings dated 1924 are excluded."
+        },
+        {
+          "id": "5zhs-2jue-212751-0",
+          "year": "1924",
+          "layer": "mass",
+          "date": "1925-01-01",
+          "selection": "visible",
+          "held": false,
+          "caption": "Aerial mosaic \u00b7 1925-01-01 records",
+          "record": "33-02 31 AVENUE\nBIN 4008898 \u00b7 BBL 4006230038\nRecorded years 1924 \u2013 open\n10.86 m \u00b7 recorded height\n5zhs-2jue \u00b7 5zhs-2jue-212751-0\n33-02 31 Ave \u00b7 31-05 and 31-07 33 St. DOB 420963577 proposed a new exterior door in 2014. No sign-off in this file. Door locations unresolved.",
+          "visible": true,
+          "notice": "339 candidates \u00b7 Year-based hypothesis only. Present shapes and heights can differ from past ones. Gaps do not establish vacancy. Later records can cover open ground in this image."
+        }
+      ]
+    }
+  }
+}

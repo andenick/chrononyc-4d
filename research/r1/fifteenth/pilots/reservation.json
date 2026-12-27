@@ -1,0 +1,29 @@
+{
+  "base":"R1N C before fallback build. Development checks only. No blind controls, no fitting.",
+  "basis":"Visual inspection of every five-layer set at the six positions. Select display points inside each model polygon independently of the historical image.",
+  "years":["1924","1947","1951","1996","2024"],
+  "charlotte_st":{
+    "anchor":"2009865",
+    "challenge":["2124572","2010282"],
+    "notes":[
+      "The rear projection stands out against the bright schoolyard.",
+      "The print puts the school locator near the park edge. Check streets only.",
+      "Shadow obscures the north edge of the school.",
+      "A pale rectangle borders the rear wing.",
+      "Track and court lines differ from 1996. Their paint date is unresolved."
+    ],
+    "negative":"1924 stripe clips the Minford outline even though the locator misses the stripe. The 2003–13 holds affect 1554 and 1556. Do not activate any disputed 1565 proxy."
+  },
+  "eastern_pkwy":{
+    "anchor":"3347227",
+    "challenge":["3029665","3029667"],
+    "notes":[
+      "A gap cuts the dark projection. Its shadow origin is uncertain.",
+      "The plaza cross and 143 are printed symbols. Pale lines cross the scan.",
+      "A dark bar is visible. The passage is hard to resolve.",
+      "A light opening breaks the dark silhouette.",
+      "A dark perimeter appears during the 2023–25 restoration period."
+    ],
+    "negative":"Library off at the 1940 photo-year match, on by 1951. The 1924 museum outline crosses a supplied mask. Independently test a second pale line on the 1947 sheet. No new masks."
+  }
+}

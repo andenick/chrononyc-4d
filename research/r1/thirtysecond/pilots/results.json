@@ -1,0 +1,133 @@
+{
+  "public": false,
+  "accepted": false,
+  "hash_checks": {
+    "areas-c": 10,
+    "field-d": 48
+  },
+  "receipts": 46,
+  "proxy": 1.2041667036948422,
+  "tests": {
+    "1896_cap": {
+      "x": [
+        544,
+        1271,
+        1834,
+        2615
+      ],
+      "y": [
+        848,
+        791,
+        704,
+        508
+      ],
+      "middle_y_errors": [
+        62.35,
+        67.78
+      ],
+      "radial_range": [
+        1.45318,
+        1.52289
+      ],
+      "includes_proxy": false
+    },
+    "1896_pedestal": {
+      "x": [
+        556,
+        1275,
+        1842,
+        2631
+      ],
+      "y": [
+        1155,
+        1128,
+        1099,
+        1036
+      ],
+      "middle_y_errors": [
+        14.23,
+        17.75
+      ],
+      "radial_range": [
+        1.42863,
+        1.54204
+      ],
+      "includes_proxy": false
+    },
+    "1912_cap": {
+      "x": [
+        693,
+        981,
+        1172,
+        1323
+      ],
+      "y": [
+        799,
+        814,
+        834,
+        875
+      ],
+      "middle_y_errors": [
+        -19.74,
+        -22.78
+      ],
+      "radial_range": [
+        1.30532,
+        1.42629
+      ],
+      "includes_proxy": false
+    },
+    "1912_base": {
+      "x": [
+        690,
+        979,
+        1169,
+        1320
+      ],
+      "y": [
+        963,
+        1011,
+        1069,
+        1202
+      ],
+      "middle_y_errors": [
+        -61.64,
+        -75.72
+      ],
+      "radial_range": [
+        1.25934,
+        1.50531
+      ],
+      "includes_proxy": false
+    }
+  },
+  "BX": {
+    "bbl": "2029660017",
+    "start": "1933-01-01",
+    "area_m2": 719.895,
+    "tracts": {
+      "Charlotte": {
+        "calls_ft": [
+          54,
+          107.25,
+          54.25,
+          111.75
+        ],
+        "max_area_given_perimeter_m2": 791.734,
+        "conditional_shortfall_m2": -71.839,
+        "conditional_bound_m2": 604.101
+      },
+      "Wilkins": {
+        "calls_ft": [
+          43,
+          47.666666666666664,
+          50,
+          107.25,
+          70.16666666666667
+        ],
+        "max_area_given_perimeter_m2": 748.001,
+        "conditional_shortfall_m2": -28.106
+      }
+    }
+  }
+}

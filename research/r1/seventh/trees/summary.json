@@ -1,0 +1,211 @@
+{
+  "source": "e1bfc926c2922df94b93624b5f2161f6ecbd34fbcca0d960ab19884ce23e5d84",
+  "public": false,
+  "accepted": false,
+  "areas": {
+    "union_square": {
+      "1995": {
+        "count": 544,
+        "points": 251,
+        "max_group": 15,
+        "shared_rows": 414,
+        "conditions": {
+          "Good": 206,
+          "Poor": 37,
+          "Dead": 12,
+          "Excellent": 231,
+          "Unknown": 58
+        },
+        "collected": {}
+      },
+      "2005": {
+        "count": 498,
+        "points": 256,
+        "max_group": 11,
+        "shared_rows": 353,
+        "conditions": {
+          "Good": 334,
+          "Excellent": 90,
+          "Poor": 68,
+          "Dead": 6
+        },
+        "collected": {}
+      },
+      "2015": {
+        "count": 527,
+        "points": 527,
+        "max_group": 1,
+        "shared_rows": 0,
+        "conditions": {
+          "Alive": 509,
+          "Stump": 6,
+          "Dead": 12
+        },
+        "collected": {
+          "2015": 527
+        }
+      }
+    },
+    "astoria_33_31": {
+      "1995": {
+        "count": 636,
+        "points": 315,
+        "max_group": 21,
+        "shared_rows": 465,
+        "conditions": {
+          "Excellent": 174,
+          "Poor": 68,
+          "Dead": 11,
+          "Good": 333,
+          "Unknown": 19,
+          "Stump": 6,
+          "Planting Space": 25
+        },
+        "collected": {}
+      },
+      "2005": {
+        "count": 505,
+        "points": 185,
+        "max_group": 31,
+        "shared_rows": 442,
+        "conditions": {
+          "Poor": 51,
+          "Dead": 10,
+          "Good": 306,
+          "Excellent": 138
+        },
+        "collected": {}
+      },
+      "2015": {
+        "count": 480,
+        "points": 480,
+        "max_group": 1,
+        "shared_rows": 0,
+        "conditions": {
+          "Alive": 452,
+          "Stump": 19,
+          "Dead": 9
+        },
+        "collected": {
+          "2015": 389,
+          "2016": 91
+        }
+      }
+    },
+    "charlotte_st": {
+      "1995": {
+        "count": 251,
+        "points": 121,
+        "max_group": 16,
+        "shared_rows": 202,
+        "conditions": {
+          "Good": 183,
+          "Excellent": 28,
+          "Unknown": 5,
+          "Planting Space": 25,
+          "Dead": 8,
+          "Stump": 1,
+          "Poor": 1
+        },
+        "collected": {}
+      },
+      "2005": {
+        "count": 302,
+        "points": 150,
+        "max_group": 12,
+        "shared_rows": 224,
+        "conditions": {
+          "Good": 225,
+          "Poor": 23,
+          "Excellent": 47,
+          "Dead": 7
+        },
+        "collected": {}
+      },
+      "pilot": {
+        "counts": {
+          "Alive": 211,
+          "diameter_different": 181,
+          "Stump": 7,
+          "Dead": 2,
+          "illustrations": 22
+        },
+        "before": "e63ff591f316eeb7f4abda3028d697ba454b446a8ec22b819f68c292e9a3a0da",
+        "after": "57fc2ff71fac23982a137c8ae9559a4d4c8063f7fec1ec1e64c0ffb4f74efbfc"
+      },
+      "2015": {
+        "count": 785,
+        "points": 785,
+        "max_group": 1,
+        "shared_rows": 0,
+        "conditions": {
+          "Alive": 734,
+          "Stump": 26,
+          "Dead": 25
+        },
+        "collected": {
+          "2015": 780,
+          "2016": 5
+        }
+      }
+    },
+    "eastern_pkwy": {
+      "1995": {
+        "count": 707,
+        "points": 356,
+        "max_group": 24,
+        "shared_rows": 456,
+        "conditions": {
+          "Good": 325,
+          "Stump": 25,
+          "Excellent": 214,
+          "Planting Space": 66,
+          "Poor": 64,
+          "Dead": 9,
+          "Unknown": 4
+        },
+        "collected": {}
+      },
+      "2005": {
+        "count": 1078,
+        "points": 573,
+        "max_group": 20,
+        "shared_rows": 675,
+        "conditions": {
+          "Poor": 83,
+          "Good": 741,
+          "Dead": 15,
+          "Excellent": 239
+        },
+        "collected": {}
+      },
+      "pilot": {
+        "counts": {
+          "Alive": 212,
+          "diameter_different": 178,
+          "Stump": 5,
+          "Dead": 3,
+          "illustrations": 52
+        },
+        "before": "a4c7818235d209eaf46af61b9b04cff29ec511d168812e14429b9ac6b408e430",
+        "after": "0912562fc7cffadfb6a65436111d8473cae0b6e82f7d1f454903d8a1d06b34ad"
+      },
+      "2015": {
+        "count": 1127,
+        "points": 1125,
+        "max_group": 3,
+        "shared_rows": 3,
+        "conditions": {
+          "Alive": 1087,
+          "Stump": 23,
+          "Dead": 17
+        },
+        "collected": {
+          "2015": 1049,
+          "2016": 78
+        }
+      }
+    }
+  },
+  "payload": "745ef19e3bf1ac1be3309310069eaed77aca808b4db0b85ada9801555ad84829"
+}

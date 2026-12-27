@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<title>Street level · ChronoNYC 4D</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;padding:18px clamp(14px,3vw,54px);max-width:1440px;color:#e4eff0;background:#091e2b;font:16px/1.5 system-ui,sans-serif}
+header,nav,.bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:9px}
+header{border-bottom:1px solid #52616b;padding-bottom:12px}
+small,.label{color:#9fe7d5;font:bold 13px/1.5 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase}
+h1{font:normal clamp(36px,5vw,62px)/1.1 Georgia,serif;letter-spacing:-.035em;margin:16px 0 6px}
+nav{justify-content:start;margin:18px 0}
+select,button,summary{min-height:44px;max-width:100%;background:#132f3d;color:inherit;border:1px solid #54717c;border-radius:7px;font:inherit;cursor:pointer;padding:8px 11px}
+button[aria-pressed=true],button:hover{background:#a9ebdb;color:#071e2d}
+:focus-visible{outline:3px solid #ffba56}
+main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+section{min-width:0}
+.bar{min-height:48px;margin-bottom:8px}
+figure{position:relative;margin:0;overflow:hidden;border-radius:8px;background:#0c1820}
+img{display:block;width:100%;aspect-ratio:1.5;object-fit:contain}
+#front{position:absolute;inset:0}
+#seam{position:absolute;top:0;bottom:0;border-left:2px solid #f4b758;pointer-events:none}
+input{display:block;width:100%;margin:0;min-height:44px;accent-color:#ffc367;cursor:ew-resize}
+p{color:#c6d4d9;margin:4px 0 12px}
+aside{padding:14px 16px;color:#ffe1a9;background:#392f27;border-left:3px solid #f7ae50;margin:14px 0}
+#label{margin-top:10px}
+#label span:last-child{color:#ffc367}
+summary{margin-bottom:10px}
+table{border-collapse:collapse;text-align:right;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+td,th{padding:5px 3px;border-bottom:1px solid #395363}
+footer{margin:24px 0;color:#b8c6cb;font-size:14px}
+@media(max-width:830px){main{grid-template-columns:minmax(0,1fr);gap:10px}body{font-size:15px}nav select{width:100%}nav button{flex:auto}th{font-size:12px}}
+</style>
+<header><b>ChronoNYC 4D</b><small>Private · R1 open · 0/6</small></header>
+<h1>Street level</h1>
+<p>How much does the street slope change the view? Slide across two renders from the same spot. The 2017 survey changes only the height of the camera.</p>
+<nav id="areas" aria-label="Choose district"></nav>
+<main><section>
+<div class="bar"><small>01 / 2024 scene</small><button id="alt"></button></div>
+<figure id="pair"><img id="back" alt="2017 camera height"><img id="front" alt="Level camera">
+<div id="seam"></div></figure>
+<div id="label" class="label bar"><span>Level · +1.65 m</span><span id="height"></span></div>
+<input id="cut" type="range" aria-label="Share of frame from level camera" value="50">
+<p id="stats"></p></section>
+<section>
+<div class="bar"><small>02 / Reference</small><select id="source" aria-label="Reference image"></select></div>
+<figure><img id="map" alt=""></figure><p id="caption" style="margin-top:10px"></p>
+<aside id="note"></aside>
+</section></main>
+<details><summary>Ground samples along this view</summary>
+<p id="eyedata"></p>
+<table><thead><tr><th>From eye</th><th>2013–14</th><th>2017</th><th>2017 count</th></tr></thead><tbody id="rows"></tbody></table>
+<p>Each row covers a 2 m square. Dashes indicate weak or missing support. Excluded squares reach or pass the footprint. Elevations are NAVD88 metres. Registration may shift by metres near steps or curbs.</p>
+</details>
+<footer>Private research · No verified historical sightlines or safe routes. Virtual cameras only. Heights from NOAA OCM 4920 and 9306. NYC OTI aerials cropped, projected and compressed under CC BY 4.0 (creativecommons.org/licenses/by/4.0). NYC terms at nyc.gov/home/terms-of-use.page. Wurts Bros., Architecture, May 1907, plate XLI via Internet Archive, US public domain. Scene years and source dates are independent. No terrain mesh or verified vegetation.</footer>
+<script>
+const {views,images,data}=/*BOOK*/;
+const $=id=>document.getElementById(id);
+const select=document.createElement('select');
+select.id='view';
+select.setAttribute('aria-label','Viewpoint');
+const cut=$('cut'),src=$('source'),alt=$('alt');
+const areas={bx:'Charlotte Street',bk:'Eastern Parkway',mn:'Union Square',qn:'Astoria'};
+const notes={
+bxFront:"Virtual camera inside a dedicated children’s area. The school study has a recessed roof and no modeled north entrance.",
+bxCorner:"Watch the gap under the school. The square at 29 m clips its footprint and is excluded.",
+bxWalk:"This virtual camera sits outside the mapped children’s area but within park land. The close view cannot establish the door position.",
+bkFront:"Watch the gap below the library steps. At 43 m, the surveys differ by 31.5 cm. Neither dates the threshold.",
+bkWing:"No earlier support at the camera. The projected wing extends beyond the frame and the view cannot establish the roofline.",
+bankfront:"The four-column study is schematic. The earlier survey has too few returns at the camera.",
+bankcorner:"Compare both faces with the 1907 plate. The present footprint includes a later addition. Its rear height remains disputed.",
+north31:"33-03 hides part of 33-01. Removing neighbors reveals the side wall. The historical frontage date is unresolved.",
+south31:"The neighbor hides almost none of 33-02 here. The virtual station lies close to the mapped curb. Alignment remains provisional."
+};
+let study=true;
+function slide(){
+ $('front').style.clipPath=`inset(0 ${100-cut.value}% 0 0)`;
+ $('seam').style.left=cut.value+'%';
+ cut.setAttribute('aria-valuetext',cut.value+'% level, '+(100-cut.value)+'% survey');
+}
+function reference(){
+ const k=select.value,v=views[k],t=src.value;
+ $('map').src=images[v.maps[t]];
+ $('caption').textContent=t==='Wurts'?'Wurts Bros. · Published May 1907. Camera position unknown. Compare proportions only.':
+   t==='Sightline'?`2024 aerial · ${v.width} m across. The white dot marks the observer. The orange dot marks one sample. Outlines follow the 2024 inventory.`:
+   t+' aerial · '+(k==='bxWalk'&&t!=='2024'?'Wider school context from the front station.':'Same map window. ')+'The model stays in 2024.';
+ $('map').alt=$('caption').textContent;
+}
+function render(){
+ const key=select.value,v=views[key],r=data[key],s=study?'-study':'';
+ $('front').src=images[v.frames['level'+s]];
+ $('back').src=images[v.frames['survey'+s]];
+ alt.setAttribute('aria-pressed',String(study));
+ alt.textContent={bx:'School study',bk:'Library study',mn:'Colonnade study',qn:'Hide neighbors'}[v.tag]+(study?' · On':' · Off');
+ $('height').textContent='Survey · '+(r.relative>0?'+':'')+r.relative.toFixed(2)+' m';
+ const info=v.metrics['survey'+s];
+ $('stats').textContent=(study?(v.tag==='qn'?'Isolation test. Neighbors removed. ':'Schematic building. '):'Extruded footprint. ')+
+    `${info.silhouette_change.toLocaleString('en-US')} pixels changed between the two building silhouettes at 720 × 480. Heights are relative to the building base.`;
+ $('note').textContent=notes[key]+(r.relative<0?' The survey eye is below the model base. Gaps are rendering artifacts.':'');
+ $('eyedata').textContent=`Ground at camera · 2017 ${r.eye.mid.toFixed(2)} m · 2013–14 ${v.prior.eye==null?'unsupported':v.prior.eye.toFixed(2)+' m'} · Model zero ${r.base.toFixed(2)} m`;
+ $('rows').innerHTML=r.sections.map((w,i)=>`<tr><td>${w.s} m</td><td>${v.prior.grade[i]?.toFixed(3)??'—'}</td><td>${!w.before?'Excluded':w.valid?w.mid.toFixed(3):'—'}</td><td>${w.n}</td></tr>`).join('');
+ slide();
+}
+function choose(){
+ const v=views[select.value];
+ src.replaceChildren(new Option('2024 · Sightline','Sightline'));
+ for(const t of ['2024','1996','1951','1924','Wurts'])if(v.maps[t])src.add(new Option(t==='Wurts'?'1907 · Wurts':t+' · Aerial',t));
+ cut.value=50;render();reference();
+}
+function area(tag){
+ for(const b of $('areas').querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.id===tag));
+ select.replaceChildren();
+ for(const [k,v] of Object.entries(views))if(v.tag===tag)select.add(new Option(v.station.name,k));
+ study=tag!=='qn';choose();
+}
+for(const [tag,name] of Object.entries(areas)){
+ const b=document.createElement('button');b.id=tag;b.textContent=name;b.onclick=()=>area(tag);$('areas').append(b);
+}
+$('areas').append(select);
+select.onchange=choose;src.onchange=reference;alt.onclick=()=>{study=!study;render()};
+cut.oninput=slide;
+area('bk');
+</script></html>

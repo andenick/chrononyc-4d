@@ -1,3 +1,4 @@
+import aerialPins from "./aerialPins.json";
 import * as THREE from "three";
 import { KTX2Loader } from "three/examples/jsm/loaders/KTX2Loader.js";
 import type { PilotManifest } from "../types";
@@ -50,12 +51,32 @@ interface MapsManifest {
  *  - Split-screen temporal swipe & circular spotlight loupe
  *  - Class C world-space procedural streetscape detail (Belgian block/trolley rails -> asphalt -> rubble)
  *  - Seasonal snow cover, rain puddle specular roughness, autumn fallen leaf tint
- *  - Toggleable NARA RG 195 PD overlay ring (zero CC-BY-NC Richmond data)
+ *  - Toggleable rectangular study guide
  */
 export class MapLayerEngine {
   private group = new THREE.Group();
   private terrainMesh: THREE.Mesh | null = null;
   private material: THREE.ShaderMaterial;
+  private shadowStudy = false;
+  // Reuse the level pilot grid before displacement. Keep the aerial separate.
+  private readonly receiver = new THREE.ShaderMaterial({
+    lights: true,
+    side: THREE.DoubleSide,
+    uniforms: THREE.UniformsUtils.clone(THREE.UniformsLib.lights),
+    vertexShader: THREE.ShaderLib.shadow.vertexShader,
+    fragmentShader: /* glsl */ `
+      #include <common>
+      #include <bsdfs>
+      #include <lights_pars_begin>
+      #include <shadowmap_pars_fragment>
+      #include <shadowmask_pars_fragment>
+      void main() {
+        vec3 paper = vec3(0.76, 0.79, 0.78);
+        vec3 ink = vec3(0.20, 0.28, 0.36);
+        gl_FragColor = vec4(mix(ink, paper, getShadowMask()), 1.0);
+      }
+    `,
+  });
   private ktx2Loader: KTX2Loader;
   private texLoader = new THREE.TextureLoader();
   private texCache = new Map<string, THREE.Texture>();
@@ -64,10 +85,42 @@ export class MapLayerEngine {
 
   private terrainMeta: TerrainMeta | null = null;
   private mapsManifest: MapsManifest | null = null;
-  private holcOverlay: THREE.LineSegments | null = null;
+  private studyGuide: THREE.LineSegments | null = null;
   private activeYear = 1977;
   private primaryOrtho = 1951;
-  private compareOrtho = 2024;
+  private loadSequence = 0;
+  private shownPrimary = 0;
+  private shownCompare = 0;
+  private primaryPng = false;
+  private comparePng = false;
+
+  get aerial(){
+    return {primary:this.shownPrimary, compare:this.shownCompare,
+      primaryPng:this.primaryPng, comparePng:this.comparePng};
+  }
+
+  hideAerial(){
+    ++this.loadSequence;
+    this.shownPrimary = this.shownCompare = 0;
+    this.primaryPng = this.comparePng = false;
+    this.syncRails();
+    this.syncSurface();
+  }
+
+  private syncSurface(){
+    if(this.terrainMesh)this.terrainMesh.visible = this.shadowStudy ||
+      (this.shownPrimary>0 && this.material.uniforms.uOpacity.value>0.01);
+  }
+  private railsRequested = false;
+
+  // A simulator control, never an assertion about service dates or track alignment.
+  private syncRails(): void {
+    const u = this.material.uniforms;
+    u.uEstimatedRails.value = this.railsRequested && this.shownPrimary === 1924
+      && this.primaryOrtho === 1924 && this.activeYear >= 1900 && this.activeYear <= 1950
+      && u.uStreetscapeMix.value > 0 && u.uOpacity.value > 0.01;
+  }
+
 
   constructor(parent: THREE.Scene, ktx2Loader: KTX2Loader) {
     this.ktx2Loader = ktx2Loader;
@@ -99,11 +152,15 @@ export class MapLayerEngine {
         uDeltaMax: { value: 0.0 },
         uDeltaMix: { value: 0.0 },
         uTerrainExag: { value: 0.65 },
+        uGroundMask: { value: false },
+        uInspectAerial: { value: false },
         uOpacity: { value: 0.96 },
-        uColorizeMix: { value: 0.85 },
+        uColorizeMix: { value: 1.0 },
         uSwipePos: { value: 1.0 },
         uLoupeMode: { value: 0.0 },
         uStreetscapeMix: { value: 0.38 },
+        uEstimatedRails: { value: false },
+        uLake: { value: false },
         uTrack: { value: [] },
         uEraYear: { value: 1977.0 },
         uSnowCover: { value: 0.0 },
@@ -156,11 +213,15 @@ export class MapLayerEngine {
         uniform float uPrimaryFlipY;
         uniform float uCompareFlipY;
         uniform sampler2D uSplatTex;
+        uniform bool uGroundMask;
+        uniform bool uInspectAerial;
         uniform float uOpacity;
         uniform float uColorizeMix;
         uniform float uSwipePos;
         uniform float uLoupeMode;
         uniform float uStreetscapeMix;
+        uniform bool uEstimatedRails;
+        uniform bool uLake;
         uniform vec2 uTrack[10];
         uniform float uEraYear;
         uniform float uSnowCover;
@@ -190,6 +251,7 @@ export class MapLayerEngine {
         }
 
         void main() {
+          if (uGroundMask) { gl_FragColor = vec4(1.,0.,1.,1.); return; }
           // KTX2 textures load with flipY=false (row 0 North -> t=0.0); PNG fallbacks have flipY=true (t=1.0)
           vec2 primaryUv = vec2(vUv.x, mix(vUv.y, 1.0 - vUv.y, uPrimaryFlipY));
           vec2 compareUv = vec2(vUv.x, mix(vUv.y, 1.0 - vUv.y, uCompareFlipY));
@@ -209,6 +271,13 @@ export class MapLayerEngine {
             useCompare = step(uSwipePos, vUv.x);
             seam = step(0.001, 1.0 - abs(uSwipePos - 1.0)) * smoothstep(0.004, 0.0005, abs(vUv.x - uSwipePos));
           }
+          if (uInspectAerial) {
+            // Early layers use the grayscale texture. Modern layers use native RGB.
+            vec3 aerial = mix(bwRgb, secondary, useCompare);
+            gl_FragColor = vec4(mix(aerial, vec3(0.02, 0.69, 0.94), seam), 1.0);
+            #include <colorspace_fragment>
+            return;
+          }
           vec3 base = mix(primary, secondary, useCompare);
 
           // Class C procedural world-space streetscape micro-detail (PNG splatmap has flipY=true -> sample at vUv)
@@ -224,13 +293,16 @@ export class MapLayerEngine {
           // Paired embedded rails follow the displaced terrain, at standard gauge.
           float rail = 0.0;
           float pixel = max(.025, .5 * length(fwidth(wp)));
-          if (uEraYear >= 1900.0 && uEraYear < 1951.0) {
+          if (uEstimatedRails && useCompare < 0.5 && uEraYear >= 1900.0 && uEraYear < 1951.0) {
             float dist = 1e4;
             for (int i = 0; i < 9; i++) {
               vec2 a = uTrack[i], delta = uTrack[i+1] - a;
               float t = clamp(dot(wp-a, delta) / dot(delta, delta), 0.0, 1.0);
               dist = min(dist, length(wp - a - t*delta));
             }
+            // Stop at the ends of the illustration. Clamped distance invents U-turns.
+            if (dot(wp-uTrack[0],uTrack[1]-uTrack[0]) < 0.0 ||
+                dot(wp-uTrack[9],uTrack[9]-uTrack[8]) > 0.0) dist = 1e4;
             float head = abs(abs(dist - 1.65) - .7175);
             rail = (1.0 - smoothstep(.055, .055 + pixel, head)) * min(1.0, .22 / pixel);
           }
@@ -244,8 +316,8 @@ export class MapLayerEngine {
           vec3 procRgb = mix(base, roadDetail, wRoad * uStreetscapeMix * 0.48);
           procRgb = mix(procRgb, vec3(.57,.59,.60), rail * uStreetscapeMix);
           procRgb = mix(procRgb, parkDetail, wPark * uStreetscapeMix * 0.42);
-          // Soft water sheen where Mt. Prospect Reservoir / Indian Lake exist
-          float showWater = wWater * (uEraYear < 1940.0 ? 1.0 : 0.35);
+          // Only the Bronx lake remains enabled during the reservoir hold.
+          float showWater = uLake && uEraYear >= 1888.0 ? wWater : 0.0;
           vec3 waterTint = mix(vec3(0.13, 0.26, 0.34), vec3(0.76, 0.85, 0.91), uSnowCover * 0.8);
           procRgb = mix(procRgb, waterTint, showWater * 0.42);
 
@@ -277,7 +349,51 @@ export class MapLayerEngine {
     });
   }
 
-  private async loadTextureSafe(url: string, fallbackPng?: string): Promise<THREE.Texture> {
+  // Bind a manifest slot to its shipped pixels before either cache lookup or decode.
+  // Terrain and splat maps use a separate cache and cannot supply a dated image.
+  private readonly aerialCache = new Map<string, THREE.Texture>();
+
+  private async loadAerial(area: string, year: number, role: "bw"|"color"|"png", url: string) {
+    const variant = year >= 1996 ? "native" : role;
+    const path = role === "png" ? `./orthos/${area}_${year}.png` : `./maps/${area}/ortho_${year}_${variant}.ktx2`;
+    const hash = (aerialPins as Record<string, string>)[path];
+    if (!hash || path !== url) return this.fallbackTex;
+    const cached = this.aerialCache.get(path);
+    if (cached) return cached;
+    try {
+      const response = await fetch(path, {cache: "no-cache", redirect: "error"});
+      if (!response.ok) return this.fallbackTex;
+      const bytes = await response.arrayBuffer();
+      const sum = await crypto.subtle.digest("SHA-256", bytes);
+      const hex = Array.from(new Uint8Array(sum), n => n.toString(16).padStart(2, "0")).join("");
+      if (hex !== hash) return this.fallbackTex;
+      let tex: THREE.Texture;
+      if (role === "png") {
+        const blob = URL.createObjectURL(new Blob([bytes], {type: "image/png"}));
+        try {
+          tex = await this.texLoader.loadAsync(blob);
+        } finally {
+          URL.revokeObjectURL(blob);
+        }
+      } else {
+        tex = await new Promise<THREE.Texture>((resolve, reject) => this.ktx2Loader.parse(bytes, resolve, reject));
+      }
+      const other = this.aerialCache.get(path);
+      if (other) {
+        tex.dispose();
+        return other;
+      }
+      tex.colorSpace = THREE.SRGBColorSpace;
+      tex.wrapS = tex.wrapT = THREE.ClampToEdgeWrapping;
+      tex.needsUpdate = true;
+      this.aerialCache.set(path, tex);
+      return tex;
+    } catch {
+      return this.fallbackTex;
+    }
+  }
+
+  private async loadTextureSafe(url: string): Promise<THREE.Texture> {
     if (this.texCache.has(url)) {
       return this.texCache.get(url)!;
     }
@@ -292,31 +408,29 @@ export class MapLayerEngine {
       this.texCache.set(url, tex);
       return tex;
     } catch {
-      if (fallbackPng) {
-        try {
-          const fb = await this.texLoader.loadAsync(fallbackPng);
-          fb.colorSpace = THREE.SRGBColorSpace;
-          this.texCache.set(url, fb);
-          return fb;
-        } catch {
-          return this.fallbackTex;
-        }
-      }
       return this.fallbackTex;
     }
   }
 
   async loadPilot(manifest: PilotManifest): Promise<void> {
+    this.setShadowStudy(false);
+    this.hideAerial();
+    this.terrainMeta = null;
+    this.mapsManifest = null;
+    this.deltaCache.clear();
+    this.material.uniforms.uDemMin.value = this.material.uniforms.uDemMax.value = 0;
+    this.material.uniforms.uSplatTex.value = this.fallbackTex;
+    this.setEstimatedRails(false);
     if (this.terrainMesh) {
       this.group.remove(this.terrainMesh);
       this.terrainMesh.geometry.dispose();
       this.terrainMesh = null;
     }
-    if (this.holcOverlay) {
-      this.group.remove(this.holcOverlay);
-      this.holcOverlay.geometry.dispose();
-      (this.holcOverlay.material as THREE.Material).dispose();
-      this.holcOverlay = null;
+    if (this.studyGuide) {
+      this.group.remove(this.studyGuide);
+      this.studyGuide.geometry.dispose();
+      (this.studyGuide.material as THREE.Material).dispose();
+      this.studyGuide = null;
     }
 
     const rect = manifest.orthos[0].enu_rect;
@@ -356,7 +470,9 @@ export class MapLayerEngine {
       try {
         const res = await fetch(manifest.maps_manifest_url);
         if (res.ok) {
-          this.mapsManifest = (await res.json()) as MapsManifest;
+          const maps = (await res.json()) as MapsManifest;
+          if(maps.pilot_slug!==manifest.pilot_slug) throw Error("Aerial area mismatch");
+          this.mapsManifest = maps;
           const splatTex = await this.loadTextureSafe(this.mapsManifest.splatmap_url);
           splatTex.colorSpace = THREE.NoColorSpace;
           this.material.uniforms.uSplatTex.value = splatTex;
@@ -366,8 +482,9 @@ export class MapLayerEngine {
       }
     }
 
-    // Class C route estimates traced on the registered 1024px OTI mosaic.
+    // Legacy Class C illustration on a nominal 1024px grid. Historical registration is held.
     // Boston Road (SW→NE) and Eastern Parkway (west→east).
+    this.material.uniforms.uLake.value = manifest.pilot_slug === "charlotte_st";
     const route = manifest.pilot_slug === "charlotte_st"
       ? [[0,886],[152,790],[254,721],[330,633],[395,553],[467,509],[680,490],[779,470],[870,428],[1024,305]]
       : [[610,577],[645,577],[690,579],[735,582],[780,589],[825,598],[870,609],[922,622],[975,635],[1024,647]];
@@ -378,69 +495,79 @@ export class MapLayerEngine {
     const geom = new THREE.PlaneGeometry(w, d, segs, segs);
     geom.rotateX(-Math.PI / 2);
     this.terrainMesh = new THREE.Mesh(geom, this.material);
+    this.terrainMesh.layers.enable(2);
     this.terrainMesh.position.set(cx, -0.18, cz);
     this.terrainMesh.receiveShadow = true;
+    this.syncSurface();
     this.group.add(this.terrainMesh);
 
-    // 3. Clean-room NARA RG 195 PD overlay boundary box (toggleable policy context, zero CC-BY-NC)
+    // 3. Rectangular guide only. No archival HOLC boundaries are loaded.
     const boxGeom = new THREE.EdgesGeometry(new THREE.BoxGeometry(w * 0.55, 1.5, d * 0.55));
-    this.holcOverlay = new THREE.LineSegments(
+    this.studyGuide = new THREE.LineSegments(
       boxGeom,
       new THREE.LineBasicMaterial({ color: 0xf43f5e, transparent: true, opacity: 0.72 }),
     );
-    this.holcOverlay.position.set(cx, 1.0, cz);
-    this.holcOverlay.visible = false;
-    this.group.add(this.holcOverlay);
+    this.studyGuide.position.set(cx, 1.0, cz);
+    this.studyGuide.visible = false;
+    this.group.add(this.studyGuide);
 
-    await this.setOrthoLayers(this.primaryOrtho, this.compareOrtho, manifest);
+    // The caller requests the dated pair once all pilot resources are ready.
     this.setYear(this.activeYear);
   }
 
   async setOrthoLayers(primaryYr: number, compareYr: number, manifest?: PilotManifest): Promise<void> {
+    if(this.shownPrimary===primaryYr && this.shownCompare===compareYr)return;
+    if (this.primaryOrtho !== primaryYr) this.setEstimatedRails(false);
+    this.hideAerial();
+    const sequence=this.loadSequence;
     this.primaryOrtho = primaryYr;
-    this.compareOrtho = compareYr;
-
-    const fbPrimary = manifest?.orthos.find((o) => o.year === primaryYr)?.url;
-    const fbCompare = manifest?.orthos.find((o) => o.year === compareYr)?.url;
-    const lyr = this.mapsManifest?.layers.find((l) => l.year === primaryYr);
-    const cmp = this.mapsManifest?.layers.find((l) => l.year === compareYr);
-
-    if (lyr) {
-      const [bw, col] = await Promise.all([
-        this.loadTextureSafe(lyr.bw_url, fbPrimary),
-        this.loadTextureSafe(lyr.color_url, fbPrimary),
-      ]);
-      this.material.uniforms.uPrimaryBwTex.value = bw;
-      this.material.uniforms.uPrimaryColorTex.value = col;
-      this.material.uniforms.uPrimaryFlipY.value = bw.flipY ? 0.0 : 1.0;
-      this.material.uniforms.uPrimaryColorTier.value = (lyr.color_epistemic_tier - 1) / 3.0;
-    } else if (fbPrimary) {
-      const t = await this.loadTextureSafe(fbPrimary);
-      this.material.uniforms.uPrimaryBwTex.value = t;
-      this.material.uniforms.uPrimaryColorTex.value = t;
-      this.material.uniforms.uPrimaryFlipY.value = t.flipY ? 0.0 : 1.0;
-      this.material.uniforms.uPrimaryColorTier.value = primaryYr >= 1996 ? 0.0 : 0.66;
-    }
-
-    if (cmp) {
-      const cmpTex = await this.loadTextureSafe(cmp.color_url, fbCompare);
-      this.material.uniforms.uCompareTex.value = cmpTex;
-      this.material.uniforms.uCompareFlipY.value = cmpTex.flipY ? 0.0 : 1.0;
-    } else if (fbCompare) {
-      const cmpTex = await this.loadTextureSafe(fbCompare);
-      this.material.uniforms.uCompareTex.value = cmpTex;
-      this.material.uniforms.uCompareFlipY.value = cmpTex.flipY ? 0.0 : 1.0;
-    }
+    const pair=async(year:number)=>{
+      const layer=this.mapsManifest?.layers.find(l=>l.year===year);
+      const fallback=manifest?.orthos.find(o=>o.year===year);
+      if(!fallback || fallback.pilot_slug!==manifest?.pilot_slug)return null;
+      const area=fallback.pilot_slug;
+      if(layer && layer.color_epistemic_tier===(year<1996?3:1)){
+        const bw=await this.loadAerial(area, year, "bw", layer.bw_url);
+        const color=year>=1996 && layer.color_url===layer.bw_url?bw:await this.loadAerial(area, year, "color", layer.color_url);
+        if(bw!==this.fallbackTex && color!==this.fallbackTex && color.flipY===bw.flipY){
+          return {bw,color,png:false,tier:(layer.color_epistemic_tier-1)/3};
+        }
+      }
+      // A native PNG and registered KTX2 can have different transforms AND Y origins.
+      // Never blend them. Use the same unregistered fallback for both channels.
+      const png=await this.loadAerial(area, year, "png", fallback.url);
+      return png===this.fallbackTex?null:{bw:png,color:png,png:true,tier:year>=1996?0:0.66};
+    };
+    const primary=pair(primaryYr);
+    const [a,b]=await Promise.all([primary,primaryYr===compareYr?primary:pair(compareYr)]);
+    if(sequence!==this.loadSequence || !a || !b)return;
+    const u=this.material.uniforms;
+    u.uPrimaryBwTex.value=a.bw;
+    u.uPrimaryColorTex.value=a.color;
+    u.uPrimaryFlipY.value=a.bw.flipY?0:1;
+    u.uPrimaryColorTier.value=a.tier;
+    u.uCompareTex.value=b.color;
+    u.uCompareFlipY.value=b.color.flipY?0:1;
+    this.primaryPng=a.png;
+    this.comparePng=b.png;
+    this.shownPrimary=primaryYr;
+    this.shownCompare=compareYr;
+    this.syncSurface();
+    this.syncRails();
   }
 
   setYear(year: number): void {
+    if (year !== this.activeYear) this.setEstimatedRails(false);
     this.activeYear = year;
     this.material.uniforms.uEraYear.value = year;
     if (!this.terrainMeta) {
       this.material.uniforms.uDeltaMix.value = 0.0;
       return;
     }
-    const active = this.terrainMeta.deltas.find((d) => year >= d.edtf_start && year <= d.edtf_end);
+    // Do not resolve the overlapping Bronx 1984 intervals by array order.
+    const candidates = this.terrainMeta.deltas.filter(d =>
+      year >= d.edtf_start && year <= d.edtf_end && d.delta_id !== "td_bk_mt_prospect_reservoir_1856_1940");
+    const active = candidates.length === 1 ? candidates[0] : undefined;
     if (active && this.deltaCache.has(active.delta_id)) {
       this.material.uniforms.uDeltaTex.value = this.deltaCache.get(active.delta_id)!;
       this.material.uniforms.uDeltaMin.value = active.min_m;
@@ -451,9 +578,27 @@ export class MapLayerEngine {
     }
   }
 
+  setGroundMask(enabled:boolean):void {
+    this.material.uniforms.uGroundMask.value=enabled;
+  }
+
+  setAerialInspection(enabled: boolean): void {
+    this.material.uniforms.uInspectAerial.value = enabled;
+  }
+
+  setShadowStudy(enabled: boolean): void {
+    this.shadowStudy = enabled;
+    if (enabled) this.setEstimatedRails(false);
+    if (this.terrainMesh) {
+      this.terrainMesh.material = enabled ? this.receiver : this.material;
+      this.syncSurface();
+    }
+  }
+
   setOpacity(opacity: number): void {
+    if (opacity <= 0.01) this.setEstimatedRails(false);
     this.material.uniforms.uOpacity.value = opacity;
-    if (this.terrainMesh) this.terrainMesh.visible = opacity > 0.01;
+    this.syncSurface();
   }
 
   setColorizeMix(mix: number): void {
@@ -470,11 +615,19 @@ export class MapLayerEngine {
   }
 
   setStreetscapeMix(mix: number): void {
+    if (mix <= 0) this.setEstimatedRails(false);
     this.material.uniforms.uStreetscapeMix.value = mix;
   }
 
+  setEstimatedRails(visible: boolean): void {
+    this.railsRequested = !this.shadowStudy && visible && this.primaryOrtho === 1924
+      && this.activeYear >= 1900 && this.activeYear <= 1950
+      && this.material.uniforms.uOpacity.value > 0.01 && this.material.uniforms.uStreetscapeMix.value > 0;
+    this.syncRails();
+  }
+
   setPolicyOverlayVisible(visible: boolean): void {
-    if (this.holcOverlay) this.holcOverlay.visible = visible;
+    if (this.studyGuide) this.studyGuide.visible = visible;
   }
 
   updateWeather(
@@ -496,6 +649,9 @@ export class MapLayerEngine {
   dispose(): void {
     this.texCache.forEach((t) => t.dispose());
     this.texCache.clear();
+    this.aerialCache.forEach(t => t.dispose());
+    this.aerialCache.clear();
+    this.receiver.dispose();
     this.material.dispose();
     if (this.terrainMesh) this.terrainMesh.geometry.dispose();
   }

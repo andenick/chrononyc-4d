@@ -1,0 +1,6273 @@
+{
+  "approved": false,
+  "public": false,
+  "design": "73255c83364269928b9127c28545559945c7951bf74884e0e0568a67c00a902a",
+  "extension": "84fc8cc42374c6e8d3570dbf3a1542576104e72b8cfda436fa3dadff0b1a5843",
+  "flight": "9306",
+  "sources": {
+    "EPT9306": {
+      "folder": "r1i-height",
+      "sha256": "7f2af330cca47c88c4759900a55f716dcb641fdc68907c19ef0a224304d32dc6",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept.json"
+    },
+    "H9306": {
+      "folder": "r1i-height",
+      "sha256": "786b52eb7e0d0b56bc4124e77fc2012af790a18fa0e917a017ac5444d28bf6eb",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-hierarchy/0-0-0-0.json"
+    },
+    "L9306_0-0-0-0": {
+      "folder": "r1i-height",
+      "sha256": "19a49ddf87e38767957877e4dfd22d6a073a75845e1558ac3765789f32b9b228",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/0-0-0-0.laz"
+    },
+    "L9306_1-0-1-0": {
+      "folder": "r1h-atlas",
+      "sha256": "1c541f72c4edb1c721c0329e1ebd43cd0fe3b52a03475c6cc6063610bef585d0",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/1-0-1-0.laz"
+    },
+    "L9306_1-1-0-0": {
+      "folder": "r1i-height",
+      "sha256": "a8b717e79c7a108b72ccbd42da62725dbb5217641d04d70853c54839a413c810",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/1-1-0-0.laz"
+    },
+    "L9306_1-1-1-0": {
+      "folder": "r1i-height",
+      "sha256": "92907e508a1987fa5d48fed9cd5944daf1fdf9036c8ae153e8b636491d6eb300",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/1-1-1-0.laz"
+    },
+    "L9306_2-1-2-1": {
+      "folder": "r1h-atlas",
+      "sha256": "7270949e26d9b2b83d3c8e3ea6d9268f549a867a97acff8b417e8f728a5ae24b",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/2-1-2-1.laz"
+    },
+    "L9306_2-2-1-1": {
+      "folder": "r1i-height",
+      "sha256": "7bdff6d62b6cd0a883b2e5d561badd78c04e4f5433cc6d1d176a568b5b120609",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/2-2-1-1.laz"
+    },
+    "L9306_2-2-2-1": {
+      "folder": "r1h-atlas",
+      "sha256": "01f42b2721354e48a599916e4faeb907b89d7868f87ebf15271a840f05e39583",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/2-2-2-1.laz"
+    },
+    "L9306_2-2-3-1": {
+      "folder": "r1i-height",
+      "sha256": "07dd030d84929467d557d24cb292b5b81651e9480bae1f9d5e6e9b4ab04ee5f6",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/2-2-3-1.laz"
+    },
+    "L9306_3-3-4-3": {
+      "folder": "r1h-atlas",
+      "sha256": "d336881f0167267bbf0d0f8ebb00187f0c7cf06a2bd3c7c0ee1e6207b0549556",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/3-3-4-3.laz"
+    },
+    "L9306_3-4-3-3": {
+      "folder": "r1i-height",
+      "sha256": "5b47374cddb5d1c5df1248483b75a260b4248d6bd24f93766eb9bcaa88fd1a2a",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/3-4-3-3.laz"
+    },
+    "L9306_3-4-5-3": {
+      "folder": "r1h-atlas",
+      "sha256": "90f7d88871d71de2474603036b9c7f2acc34d5fbe43029164876fdf5d900a84b",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/3-4-5-3.laz"
+    },
+    "L9306_3-5-6-3": {
+      "folder": "r1i-height",
+      "sha256": "dc0527fa1ddc0df17f49169d90d59d059c7d53cb2ebc6ad224a60d5053286df7",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/3-5-6-3.laz"
+    },
+    "L9306_4-10-13-7": {
+      "folder": "r1i-height",
+      "sha256": "9afbf17726de17eac29aa0cf241b1c8389541d6a7320dfb46be2f616b0c9bd08",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/4-10-13-7.laz"
+    },
+    "L9306_4-7-9-7": {
+      "folder": "r1h-atlas",
+      "sha256": "dd89704c34119347e5002f24eee022d0ebae18923b4d530756ccac02a8655618",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/4-7-9-7.laz"
+    },
+    "L9306_4-8-6-7": {
+      "folder": "r1i-height",
+      "sha256": "89717a411d19e65cae72dd6cd478b85a14086cc535664b0e4284ca1a99eb15c8",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/4-8-6-7.laz"
+    },
+    "L9306_4-9-10-7": {
+      "folder": "r1h-atlas",
+      "sha256": "b559614b5a4060700e24bb9d705ce0668fb6858fc7b160a3ccd6e6f1996cc0d7",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/4-9-10-7.laz"
+    },
+    "L9306_5-15-18-15": {
+      "folder": "r1h-atlas",
+      "sha256": "ba399126141b5626dea9fe25f177a94e614877f0bc6a802029e5c50990dedd01",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/5-15-18-15.laz"
+    },
+    "L9306_5-16-13-15": {
+      "folder": "r1i-height",
+      "sha256": "a760cbfe0dfdbf6320bae3e6c05f7fd92b984873105f586beca9b74549ae6848",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/5-16-13-15.laz"
+    },
+    "L9306_5-19-20-15": {
+      "folder": "r1h-atlas",
+      "sha256": "c2b0e46e7287081eee581151cb3b5adb5fc33259eec6a5d4082b126f0d332225",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/5-19-20-15.laz"
+    },
+    "L9306_5-20-26-15": {
+      "folder": "r1i-height",
+      "sha256": "0253d087d52df5444245beb8aab20ccc042cc96d8c877cc845bc6e1bb5e7c68d",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/5-20-26-15.laz"
+    },
+    "H9306_6-30-36-31": {
+      "folder": "r1h-atlas",
+      "sha256": "0bfbc3bf0bfa1e36d8287681879ed888d84e298566f011dcfe77f6203b017cb0",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-hierarchy/6-30-36-31.json"
+    },
+    "L9306_10-490-588-507": {
+      "folder": "r1p-atlas",
+      "sha256": "afb6dd50b57c752122b5420260a7caad714d138ac2c5d9adae02827eb7dfb86f",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/10-490-588-507.laz"
+    },
+    "L9306_10-490-589-507": {
+      "folder": "r1p-atlas",
+      "sha256": "f5b69c18c8dd54fdeec13daae5359dd73d6c46a10b422a808342fe106373f72c",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/10-490-589-507.laz"
+    },
+    "L9306_10-491-588-508": {
+      "folder": "r1p-atlas",
+      "sha256": "f9ece9a757cc281dd6f44dbf2f83c232954a463abfef2e3f8e11451a1d617b5e",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/10-491-588-508.laz"
+    },
+    "L9306_10-491-589-507": {
+      "folder": "r1p-atlas",
+      "sha256": "fd467af56b204a662e964f03fd7f97bda8a53f73a261ae0ca1b0c17e0d7c75d3",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/10-491-589-507.laz"
+    },
+    "L9306_6-30-36-31": {
+      "folder": "r1h-atlas",
+      "sha256": "462c12a3a9b231d57db282df65b394bda6679abdfff4fcabac5dd384e1ccf788",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/6-30-36-31.laz"
+    },
+    "L9306_7-61-73-63": {
+      "folder": "r1h-atlas",
+      "sha256": "f095e85bcbf9ac802ac8a033302968f0c38815b25bd02fda65bbddb62d4a8f7c",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/7-61-73-63.laz"
+    },
+    "L9306_8-122-147-126": {
+      "folder": "r1h-atlas",
+      "sha256": "774d738776b9ee676b16bc4ee6e06accf2e84e269a70bf4a50f4ac8001a23417",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/8-122-147-126.laz"
+    },
+    "L9306_8-122-147-127": {
+      "folder": "r1h-atlas",
+      "sha256": "efb18f0a6366ba6ecc76b4448fa4da1b0dbd8b4b1e8a957800bec925a92bf76e",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/8-122-147-127.laz"
+    },
+    "L9306_9-245-294-253": {
+      "folder": "r1p-atlas",
+      "sha256": "e061cafeabe14143bf1f7b6a51375c8627f509b418b5f7d7bdce41a7d7d0a0ef",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/9-245-294-253.laz"
+    },
+    "L9306_9-245-294-254": {
+      "folder": "r1p-atlas",
+      "sha256": "dba7ec22ca3f8e51cdf29f9f4a250b8aabc7e6fdf68b4ff098ae55e46fbe2c59",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/9-245-294-254.laz"
+    },
+    "H9306_6-33-27-31": {
+      "folder": "r1i-height",
+      "sha256": "0d2c4b6b1348c1c8542ff1e23361e0611a2a59a3a669d76e369a6c1ccbf1d805",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-hierarchy/6-33-27-31.json"
+    },
+    "L9306_10-530-439-508": {
+      "folder": "r1i-height",
+      "sha256": "5cdb1acac7e1748e549a44030a718e790d75a1d0cc9e905a0b686b7dfea1bf6e",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/10-530-439-508.laz"
+    },
+    "L9306_10-531-439-508": {
+      "folder": "r1i-height",
+      "sha256": "4f386bab3f72b752753ea69a0b5f0875dcca8a2ab9243e1d832d4ef89ab06ee8",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/10-531-439-508.laz"
+    },
+    "L9306_10-532-439-508": {
+      "folder": "r1i-height",
+      "sha256": "f96c79c86e79726c6650f5a005d89ea44128a4d5ae22f811bdcd445709d6cd83",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/10-532-439-508.laz"
+    },
+    "L9306_6-33-27-31": {
+      "folder": "r1i-height",
+      "sha256": "14077ebb742aeeed680508833a8ab074445fb6df30667ee1456c96c438046264",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/6-33-27-31.laz"
+    },
+    "L9306_7-66-54-63": {
+      "folder": "r1i-height",
+      "sha256": "284b0dce4f897855fa872f2363b8e2a940d2662b15a5e5ddef5888e4ed199220",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/7-66-54-63.laz"
+    },
+    "L9306_7-66-55-63": {
+      "folder": "r1q-pilots",
+      "sha256": "4fb1cf1505bdd4470a6de65af30ea3173b96d7cc836c55cdebbb10827d8c8cdd",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/7-66-55-63.laz"
+    },
+    "L9306_8-132-109-127": {
+      "folder": "r1i-height",
+      "sha256": "3b6cf71e0beb28e5da5e759f5c93fa2e362192fc5afa9b4961f139f15a78194f",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/8-132-109-127.laz"
+    },
+    "L9306_8-133-109-127": {
+      "folder": "r1i-height",
+      "sha256": "2b8a4090a935d6969048cec3c436c8b2dabb858284c4554fed613567a0ede4c5",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/8-133-109-127.laz"
+    },
+    "L9306_8-133-110-127": {
+      "folder": "r1q-pilots",
+      "sha256": "bd98f80682688c3eb28ca386b6898b697dab59db33d92475e13420a7674f3b8b",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/8-133-110-127.laz"
+    },
+    "L9306_9-265-219-254": {
+      "folder": "r1i-height",
+      "sha256": "e0630457ba84f25004cddb1e2b4ae3e1ac4c9c4f599057a7dbab5e0317791ae2",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/9-265-219-254.laz"
+    },
+    "L9306_9-266-219-254": {
+      "folder": "r1i-height",
+      "sha256": "51c65218d4c10c6acb1c5e1a2fb123db425dab263061795a8b21ccb553a7c6ee",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/9-266-219-254.laz"
+    },
+    "L9306_9-266-220-254": {
+      "folder": "r1q-pilots",
+      "sha256": "1d04b9ee85b1069180f8e5a534d2b9964690d131b8715409809ddaeeb1f7b285",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/9-266-220-254.laz"
+    },
+    "H9306_6-38-41-31": {
+      "folder": "r1h-atlas",
+      "sha256": "7465056541c9d06ab4417ce39e617deb309b07aa455f4e82684e7ae59e790043",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-hierarchy/6-38-41-31.json"
+    },
+    "L9306_10-613-657-507": {
+      "folder": "r1h-atlas",
+      "sha256": "8e04fedf7f7289382752b953b27fa8e97885ea2a97a3f6cf0e8c45d8d47e93dc",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/10-613-657-507.laz"
+    },
+    "L9306_10-614-657-507": {
+      "folder": "r1h-atlas",
+      "sha256": "566365f3a9d8f3f8df11286c3c1df794e9360e821dd416ade9aa5a0cdab1c36f",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/10-614-657-507.laz"
+    },
+    "L9306_6-38-41-31": {
+      "folder": "r1h-atlas",
+      "sha256": "693b83ea576675a43aaff389d9e6c2636c647e0bfa8598a500abf76687e09f64",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/6-38-41-31.laz"
+    },
+    "L9306_7-76-82-63": {
+      "folder": "r1h-atlas",
+      "sha256": "daae219b58cdedcd27a71042c169328dbe6d7f27afe4bca7d04dbd1d1ad011ff",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/7-76-82-63.laz"
+    },
+    "L9306_8-153-164-126": {
+      "folder": "r1h-atlas",
+      "sha256": "40726e29d3adfcdde4baea882507d324a63bb8145e9b657244fb26cf31fe9d1c",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/8-153-164-126.laz"
+    },
+    "L9306_8-153-164-127": {
+      "folder": "r1h-atlas",
+      "sha256": "ac235409fcfd8343b9ace93eeb2ee81da638896f6a2e71095b30156cf34d0434",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/8-153-164-127.laz"
+    },
+    "L9306_9-306-328-253": {
+      "folder": "r1h-atlas",
+      "sha256": "eb4e9b3f72d07b84861c7436260ecfd0021d05582cee29ec238a80824cde8fe1",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/9-306-328-253.laz"
+    },
+    "L9306_9-307-328-253": {
+      "folder": "r1h-atlas",
+      "sha256": "cab0d757fd6eb6091a9f3efde674c718fe4893da4fc4f7978ff80b92dd13167a",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/9-307-328-253.laz"
+    },
+    "H9306_6-41-52-31": {
+      "folder": "r1i-height",
+      "sha256": "83cd950cb3c8d6a8e9f6e67417f885bf12d3fa6ba3974a9603fdd7e7a09ae714",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-hierarchy/6-41-52-31.json"
+    },
+    "L9306_10-663-833-508": {
+      "folder": "r1i-height",
+      "sha256": "4a88fb0a6c7ef69caaa12a6a64939a2e68e501dc58db49e0509c33c90ddf32f3",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/10-663-833-508.laz"
+    },
+    "L9306_10-664-833-507": {
+      "folder": "r1i-height",
+      "sha256": "09ebe314380bcb04ac7b2168fe7ef9570d36e8951992aba299dbf7fa66a07992",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/10-664-833-507.laz"
+    },
+    "L9306_10-664-833-508": {
+      "folder": "r1i-height",
+      "sha256": "5ef088957552ca1d65f3aa976c104fc856a304b23164b903aaea1a0f64964cff",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/10-664-833-508.laz"
+    },
+    "L9306_10-664-834-507": {
+      "folder": "r1q-pilots",
+      "sha256": "f5169413086a7d73bc62513663005b30fcc9ed8927697dc6979877f3b9194cc5",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/10-664-834-507.laz"
+    },
+    "L9306_10-664-834-508": {
+      "folder": "r1q-pilots",
+      "sha256": "4c5aad83a9c8dd4c3ead0195f91afd27b766a272f1f9e54a3018725a4d273646",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/10-664-834-508.laz"
+    },
+    "L9306_6-41-52-31": {
+      "folder": "r1i-height",
+      "sha256": "c71d5175c6e39504ae44cd4477ca5534406bd3a03a6181c39cb55374340fef35",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/6-41-52-31.laz"
+    },
+    "L9306_7-82-104-63": {
+      "folder": "r1i-height",
+      "sha256": "8226ea6c9de386e8fc9899a187e3bf3d041f9edf4feb9ae9d6d9181e1313a226",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/7-82-104-63.laz"
+    },
+    "L9306_7-83-104-63": {
+      "folder": "r1i-height",
+      "sha256": "245ae6517629a8f8f384f1d471d665331e81067f98a5df152ad7ae4cf2f181f4",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/7-83-104-63.laz"
+    },
+    "L9306_8-165-208-126": {
+      "folder": "r1i-height",
+      "sha256": "a521b1cb76b09a59d7fcfe566aba56fdd90cc25298cb64cc3ebc0ca5b3b2eaa4",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/8-165-208-126.laz"
+    },
+    "L9306_8-165-208-127": {
+      "folder": "r1i-height",
+      "sha256": "36497fd492dc88d0c0df90a63e08d9ae8f1d17c31d0a25951780a684bf760ac3",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/8-165-208-127.laz"
+    },
+    "L9306_8-166-208-126": {
+      "folder": "r1i-height",
+      "sha256": "14d5291a0a089f28af6b7c674888e476fb5f7ebc88108ee24187a087c3af5c7c",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/8-166-208-126.laz"
+    },
+    "L9306_8-166-208-127": {
+      "folder": "r1i-height",
+      "sha256": "4d6f5e5679e5be27cead1203aa5fc4a0f3489f26a57ba4f7e403fc325eb15f75",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/8-166-208-127.laz"
+    },
+    "L9306_9-331-416-253": {
+      "folder": "r1i-height",
+      "sha256": "4170227312f9c2855aa3f5650e1cb943cbe1774b24be9352bcd01d855591c245",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/9-331-416-253.laz"
+    },
+    "L9306_9-331-416-254": {
+      "folder": "r1i-height",
+      "sha256": "e7598872123c634c57e048d3647f4fcb1fdc0c55619254c17e98a9b77c2678a4",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/9-331-416-254.laz"
+    },
+    "L9306_9-332-416-253": {
+      "folder": "r1i-height",
+      "sha256": "9625ff38650691c20ea8c6e4e339895824fa9a2206acf0891969b2bbca011241",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/9-332-416-253.laz"
+    },
+    "L9306_9-332-416-254": {
+      "folder": "r1i-height",
+      "sha256": "3b1484e16c77c8f63ddd5e4bb480df389304e9d9d79534250c5314004b604538",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/9-332-416-254.laz"
+    },
+    "L9306_9-332-417-253": {
+      "folder": "r1q-pilots",
+      "sha256": "408677fb8fc5d14b77c882d36667b7395a2c76fed1565c19b74ed190b66d3975",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/9-332-417-253.laz"
+    },
+    "L9306_9-332-417-254": {
+      "folder": "r1q-pilots",
+      "sha256": "05f4cbe6822a9b0f401723af731425712b9f0c64ba3b5985af173b0ed367db0f",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/entwine/geoid18/9306/ept-data/9-332-417-254.laz"
+    }
+  },
+  "missing": {},
+  "plan_sources": {
+    "charlotte_st.geojson": "06814b631cc8b86705efe290c6534459dcf59494a15d1d4f973fb41d94bf3aa2",
+    "charlotte_st-plazas.geojson": "6d18edfe75b3149104038dcbca4d0096bbcb923f0f9fa4b49f4815344e75bb90",
+    "BXroad": "7ce3ebfc42146294e5530c8de7cea1730c9bd44c5452effe55de6f8683ed0ad3",
+    "BXwalk": "c60d71901a48d5e29759e464498d1b2c9bca4e7d5f8e64763ab541efa50099ef",
+    "BXcurb": "d3a9b3e036d47b9b7c91fe36bce1a5e0203351588e1641ac3e4e9f44116227f4",
+    "eastern_pkwy.geojson": "96ef7da1855f83aab9b837a92c38662c55d7e2e2fd48746424d6ebf27eba9136",
+    "eastern_pkwy-plazas.geojson": "8fb7f45e27ec22bcf7387d68013a47ec20417b20d560a30b2f46d07baa2d7aab",
+    "BKroadm2": "c51202c6716b4bdbd1d30a5c3790883487c2ac7a8e07f52ae7c20c681bb36de6",
+    "BKwalk2": "042eaadfaa27123569cd6ef7819aca8c79e032a26b01b6f26eb5bdccf459f7d3",
+    "BKcurb2": "ee2abc847f677694ba0892ec5f2b629673e7fa5a65ccf8f198ca645b0131793e",
+    "union_square.geojson": "e11a17266e391253e50d931eeb27d3fe6518c871b1fb56117acc2365e6b1de53",
+    "union_square-plazas.geojson": "d7464cdf539b03717b11623828c46137acb8e3ba6f5475ea37f4eaad57f77c5d",
+    "astoria_33_31.geojson": "2efe1c093aaafd873a4d48381374bef509fa8c4dc81741148be7e3e935aeb808",
+    "astoria_33_31-plazas.geojson": "6d18edfe75b3149104038dcbca4d0096bbcb923f0f9fa4b49f4815344e75bb90"
+  },
+  "locations": {
+    "bxFront": {
+      "reach": 57.31492,
+      "plan": {
+        "tags": [],
+        "curb_m": 38.77084
+      },
+      "eye": {
+        "n": 60,
+        "p10": 28.85,
+        "median": 28.87,
+        "p90": 28.92,
+        "span": 0.07,
+        "ok": true,
+        "q": 4
+      },
+      "small": {
+        "n": 16,
+        "p10": 28.86,
+        "median": 28.87,
+        "p90": 28.89,
+        "span": 0.03,
+        "ok": true,
+        "q": 4
+      },
+      "large": {
+        "n": 228,
+        "p10": 28.84,
+        "median": 28.88,
+        "p90": 28.95,
+        "span": 0.11,
+        "ok": true,
+        "q": 4
+      },
+      "offsets": {
+        "E": {
+          "n": 58,
+          "p10": 28.87,
+          "median": 28.915,
+          "p90": 28.95,
+          "span": 0.08,
+          "ok": true,
+          "q": 4
+        },
+        "N": {
+          "n": 52,
+          "p10": 28.831,
+          "median": 28.87,
+          "p90": 28.909,
+          "span": 0.078,
+          "ok": true,
+          "q": 4
+        },
+        "W": {
+          "n": 58,
+          "p10": 28.84,
+          "median": 28.86,
+          "p90": 28.88,
+          "span": 0.04,
+          "ok": true,
+          "q": 4
+        },
+        "S": {
+          "n": 65,
+          "p10": 28.85,
+          "median": 28.89,
+          "p90": 28.93,
+          "span": 0.08,
+          "ok": true,
+          "q": 4
+        }
+      },
+      "spread": 0.055,
+      "shift_flag": false,
+      "stations": [
+        {
+          "m": 1,
+          "center": {
+            "n": 38,
+            "p10": 28.857,
+            "median": 28.88,
+            "p90": 28.913,
+            "span": 0.056,
+            "ok": true
+          },
+          "left": {
+            "n": 35,
+            "p10": 28.93,
+            "median": 28.96,
+            "p90": 28.97,
+            "span": 0.04,
+            "ok": true
+          },
+          "right": {
+            "n": 25,
+            "p10": 28.84,
+            "median": 28.85,
+            "p90": 28.872,
+            "span": 0.032,
+            "ok": true
+          },
+          "plan": {
+            "tags": [],
+            "curb_m": 37.7837
+          }
+        },
+        {
+          "m": 3,
+          "center": {
+            "n": 37,
+            "p10": 28.88,
+            "median": 28.9,
+            "p90": 28.93,
+            "span": 0.05,
+            "ok": true
+          },
+          "left": {
+            "n": 32,
+            "p10": 28.94,
+            "median": 28.98,
+            "p90": 29.01,
+            "span": 0.07,
+            "ok": true
+          },
+          "right": {
+            "n": 24,
+            "p10": 28.85,
+            "median": 28.875,
+            "p90": 28.897,
+            "span": 0.047,
+            "ok": true
+          },
+          "plan": {
+            "tags": [],
+            "curb_m": 35.80943
+          }
+        },
+        {
+          "m": 5,
+          "center": {
+            "n": 29,
+            "p10": 28.9,
+            "median": 28.92,
+            "p90": 28.96,
+            "span": 0.06,
+            "ok": true
+          },
+          "left": {
+            "n": 29,
+            "p10": 28.95,
+            "median": 28.99,
+            "p90": 29.01,
+            "span": 0.06,
+            "ok": true
+          },
+          "right": {
+            "n": 23,
+            "p10": 28.842,
+            "median": 28.88,
+            "p90": 28.9,
+            "span": 0.058,
+            "ok": true
+          },
+          "plan": {
+            "tags": [],
+            "curb_m": 33.83517
+          }
+        },
+        {
+          "m": 7,
+          "center": {
+            "n": 33,
+            "p10": 28.91,
+            "median": 28.93,
+            "p90": 28.968,
+            "span": 0.058,
+            "ok": true
+          },
+          "left": {
+            "n": 34,
+            "p10": 28.963,
+            "median": 29.0,
+            "p90": 29.017,
+            "span": 0.054,
+            "ok": true
+          },
+          "right": {
+            "n": 29,
+            "p10": 28.868,
+            "median": 28.9,
+            "p90": 28.93,
+            "span": 0.062,
+            "ok": true
+          },
+          "plan": {
+            "tags": [],
+            "curb_m": 31.86091
+          }
+        },
+        {
+          "m": 9,
+          "center": {
+            "n": 31,
+            "p10": 28.9,
+            "median": 28.92,
+            "p90": 28.95,
+            "span": 0.05,
+            "ok": true
+          },
+          "left": {
+            "n": 37,
+            "p10": 28.976,
+            "median": 29.01,
+            "p90": 29.034,
+            "span": 0.058,
+            "ok": true
+          },
+          "right": {
+            "n": 33,
+            "p10": 28.84,
+            "median": 28.86,
+            "p90": 28.888,
+            "span": 0.048,
+            "ok": true
+          },
+          "plan": {
+            "tags": [],
+            "curb_m": 29.8868
+          }
+        },
+        {
+          "m": 11,
+          "center": {
+            "n": 31,
+            "p10": 28.9,
+            "median": 28.92,
+            "p90": 28.96,
+            "span": 0.06,
+            "ok": true
+          },
+          "left": {
+            "n": 35,
+            "p10": 28.98,
+            "median": 29.02,
+            "p90": 29.05,
+            "span": 0.07,
+            "ok": true
+          },
+          "right": {
+            "n": 30,
+            "p10": 28.83,
+            "median": 28.86,
+            "p90": 28.891,
+            "span": 0.061,
+            "ok": true
+          },
+          "plan": {
+            "tags": [],
+            "curb_m": 27.91486
+          }
+        },
+        {
+          "m": 13,
+          "center": {
+            "n": 31,
+            "p10": 28.92,
+            "median": 28.95,
+            "p90": 28.97,
+            "span": 0.05,
+            "ok": true
+          },
+          "left": {
+            "n": 32,
+            "p10": 28.991,
+            "median": 29.025,
+            "p90": 29.06,
+            "span": 0.069,
+            "ok": true
+          },
+          "right": {
+            "n": 34,
+            "p10": 28.83,
+            "median": 28.87,
+            "p90": 28.9,
+            "span": 0.07,
+            "ok": true
+          },
+          "plan": {
+            "tags": [],
+            "curb_m": 25.94333
+          }
+        },
+        {
+          "m": 15,
+          "center": {
+            "n": 31,
+            "p10": 28.92,
+            "median": 28.96,
+            "p90": 28.99,
+            "span": 0.07,
+            "ok": true
+          },
+          "left": {
+            "n": 30,
+            "p10": 28.988,
+            "median": 29.015,
+            "p90": 29.06,
+            "span": 0.072,
+            "ok": true
+          },
+          "right": {
+            "n": 28,
+            "p10": 28.837,
+            "median": 28.86,
+            "p90": 28.913,
+            "span": 0.076,
+            "ok": true
+          },
+          "plan": {
+            "tags": [],
+            "curb_m": 23.97181
+          }
+        },
+        {
+          "m": 17,
+          "center": {
+            "n": 36,
+            "p10": 28.93,
+            "median": 28.965,
+            "p90": 28.99,
+            "span": 0.06,
+            "ok": true
+          },
+          "left": {
+            "n": 25,
+            "p10": 28.98,
+            "median": 29.01,
+            "p90": 29.026,
+            "span": 0.046,
+            "ok": true
+          },
+          "right": {
+            "n": 32,
+            "p10": 28.84,
+            "median": 28.88,
+            "p90": 28.919,
+            "span": 0.079,
+            "ok": true
+          },
+          "plan": {
+            "tags": [],
+            "curb_m": 22.00029
+          }
+        },
+        {
+          "m": 19,
+          "center": {
+            "n": 38,
+            "p10": 28.93,
+            "median": 28.97,
+            "p90": 29.003,
+            "span": 0.073,
+            "ok": true
+          },
+          "left": {
+            "n": 26,
+            "p10": 29.01,
+            "median": 29.03,
+            "p90": 29.06,
+            "span": 0.05,
+            "ok": true
+          },
+          "right": {
+            "n": 39,
+            "p10": 28.84,
+            "median": 28.87,
+            "p90": 28.912,
+            "span": 0.072,
+            "ok": true
+          },
+          "plan": {
+            "tags": [],
+            "curb_m": 20.02876
+          }
+        },
+        {
+          "m": 21,
+          "center": {
+            "n": 33,
+            "p10": 28.95,
+            "median": 28.98,
+            "p90": 29.01,
+            "span": 0.06,
+            "ok": true
+          },
+          "left": {
+            "n": 31,
+            "p10": 29.03,
+            "median": 29.04,
+            "p90": 29.06,
+            "span": 0.03,
+            "ok": true
+          },
+          "right": {
+            "n": 31,
+            "p10": 28.86,
+            "median": 28.89,
+            "p90": 28.92,
+            "span": 0.06,
+            "ok": true
+          },
+          "plan": {
+            "tags": [],
+            "curb_m": 18.05724
+          }
+        },
+        {
+          "m": 23,
+          "center": {
+            "n": 31,
+            "p10": 28.95,
+            "median": 29.0,
+            "p90": 29.02,
+            "span": 0.07,
+            "ok": true
+          },
+          "left": {
+            "n": 36,
+            "p10": 29.03,
+            "median": 29.05,
+            "p90": 29.07,
+            "span": 0.04,
+            "ok": true
+          },
+          "right": {
+            "n": 32,
+            "p10": 28.841,
+            "median": 28.92,
+            "p90": 28.94,
+            "span": 0.099,
+            "ok": true
+          },
+          "plan": {
+            "tags": [],
+            "curb_m": 16.08571
+          }
+        },
+        {
+          "m": 25,
+          "center": {
+            "n": 24,
+            "p10": 28.92,
+            "median": 28.98,
+            "p90": 29.007,
+            "span": 0.087,
+            "ok": true
+          },
+          "left": {
+            "n": 28,
+            "p10": 29.007,
+            "median": 29.035,
+            "p90": 29.06,
+            "span": 0.053,
+            "ok": true
+          },
+          "right": {
+            "n": 28,
+            "p10": 28.86,
+            "median": 28.885,
+            "p90": 28.923,
+            "span": 0.063,
+            "ok": true
+          },
+          "plan": {
+            "tags": [],
+            "curb_m": 14.11419
+          }
+        },
+        {
+          "m": 27,
+          "center": {
+            "n": 29,
+            "p10": 28.93,
+            "median": 28.96,
+            "p90": 28.99,
+            "span": 0.06,
+            "ok": true
+          },
+          "left": {
+            "n": 30,
+            "p10": 29.0,
+            "median": 29.04,
+            "p90": 29.061,
+            "span": 0.061,
+            "ok": true
+          },
+          "right": {
+            "n": 24,
+            "p10": 28.87,
+            "median": 28.88,
+            "p90": 28.914,
+            "span": 0.044,
+            "ok": true
+          },
+          "plan": {
+            "tags": [],
+            "curb_m": 12.14266
+          }
+        },
+        {
+          "m": 29,
+          "center": {
+            "n": 26,
+            "p10": 28.95,
+            "median": 28.97,
+            "p90": 28.99,
+            "span": 0.04,
+            "ok": true
+          },
+          "left": {
+            "n": 25,
+            "p10": 29.0,
+            "median": 29.02,
+            "p90": 29.06,
+            "span": 0.06,
+            "ok": true
+          },
+          "right": {
+            "n": 21,
+            "p10": 28.86,
+            "median": 28.9,
+            "p90": 28.92,
+            "span": 0.06,
+            "ok": true
+          },
+          "plan": {
+            "tags": [],
+            "curb_m": 10.17114
+          }
+        },
+        {
+          "m": 31,
+          "center": {
+            "n": 19,
+            "p10": 28.94,
+            "median": 28.98,
+            "p90": 29.034,
+            "span": 0.094,
+            "ok": true
+          },
+          "left": {
+            "n": 22,
+            "p10": 28.892,
+            "median": 28.965,
+            "p90": 29.04,
+            "span": 0.148,
+            "ok": true
+          },
+          "right": {
+            "n": 20,
+            "p10": 28.908,
+            "median": 28.95,
+            "p90": 28.991,
+            "span": 0.083,
+            "ok": true
+          },
+          "plan": {
+            "tags": [],
+            "curb_m": 8.19962
+          }
+        },
+        {
+          "m": 33,
+          "center": {
+            "n": 21,
+            "p10": 28.73,
+            "median": 28.85,
+            "p90": 28.92,
+            "span": 0.19,
+            "ok": true
+          },
+          "left": {
+            "n": 22,
+            "p10": 28.75,
+            "median": 28.81,
+            "p90": 28.878,
+            "span": 0.128,
+            "ok": true
+          },
+          "right": {
+            "n": 20,
+            "p10": 28.739,
+            "median": 28.84,
+            "p90": 28.941,
+            "span": 0.202,
+            "ok": true
+          },
+          "plan": {
+            "tags": [],
+            "curb_m": 6.2281
+          }
+        },
+        {
+          "m": 35,
+          "center": {
+            "n": 27,
+            "p10": 28.596,
+            "median": 28.63,
+            "p90": 28.68,
+            "span": 0.084,
+            "ok": true
+          },
+          "left": {
+            "n": 22,
+            "p10": 28.681,
+            "median": 28.73,
+            "p90": 28.76,
+            "span": 0.079,
+            "ok": true
+          },
+          "right": {
+            "n": 23,
+            "p10": 28.52,
+            "median": 28.57,
+            "p90": 28.664,
+            "span": 0.144,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "sidewalk"
+            ],
+            "curb_m": 4.25658
+          }
+        },
+        {
+          "m": 37,
+          "center": {
+            "n": 31,
+            "p10": 28.56,
+            "median": 28.62,
+            "p90": 28.64,
+            "span": 0.08,
+            "ok": true
+          },
+          "left": {
+            "n": 21,
+            "p10": 28.63,
+            "median": 28.67,
+            "p90": 28.7,
+            "span": 0.07,
+            "ok": true
+          },
+          "right": {
+            "n": 23,
+            "p10": 28.48,
+            "median": 28.5,
+            "p90": 28.53,
+            "span": 0.05,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "sidewalk"
+            ],
+            "curb_m": 2.28507
+          }
+        },
+        {
+          "m": 39,
+          "center": {
+            "n": 16,
+            "p10": 28.485,
+            "median": 28.515,
+            "p90": 28.545,
+            "span": 0.06,
+            "ok": true
+          },
+          "left": {
+            "n": 24,
+            "p10": 28.533,
+            "median": 28.575,
+            "p90": 28.61,
+            "span": 0.077,
+            "ok": true
+          },
+          "right": {
+            "n": 28,
+            "p10": 28.37,
+            "median": 28.43,
+            "p90": 28.483,
+            "span": 0.113,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "sidewalk"
+            ],
+            "curb_m": 0.31355
+          }
+        },
+        {
+          "m": 41,
+          "center": {
+            "n": 13,
+            "p10": 28.47,
+            "median": 28.48,
+            "p90": 28.528,
+            "span": 0.058,
+            "ok": true
+          },
+          "left": {
+            "n": 23,
+            "p10": 28.54,
+            "median": 28.58,
+            "p90": 28.61,
+            "span": 0.07,
+            "ok": true
+          },
+          "right": {
+            "n": 4,
+            "p10": 28.369,
+            "median": 28.4,
+            "p90": 28.424,
+            "span": 0.055,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 1.65797
+          }
+        },
+        {
+          "m": 43,
+          "center": {
+            "n": 31,
+            "p10": 28.46,
+            "median": 28.51,
+            "p90": 28.54,
+            "span": 0.08,
+            "ok": true
+          },
+          "left": {
+            "n": 30,
+            "p10": 28.539,
+            "median": 28.585,
+            "p90": 28.63,
+            "span": 0.091,
+            "ok": true
+          },
+          "right": {
+            "n": 25,
+            "p10": 28.374,
+            "median": 28.4,
+            "p90": 28.45,
+            "span": 0.076,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 3.62949
+          }
+        },
+        {
+          "m": 45,
+          "center": {
+            "n": 23,
+            "p10": 28.472,
+            "median": 28.5,
+            "p90": 28.53,
+            "span": 0.058,
+            "ok": true
+          },
+          "left": {
+            "n": 19,
+            "p10": 28.53,
+            "median": 28.57,
+            "p90": 28.604,
+            "span": 0.074,
+            "ok": true
+          },
+          "right": {
+            "n": 30,
+            "p10": 28.36,
+            "median": 28.405,
+            "p90": 28.45,
+            "span": 0.09,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 4.06932
+          }
+        },
+        {
+          "m": 47,
+          "center": {
+            "n": 14,
+            "p10": 28.36,
+            "median": 28.395,
+            "p90": 28.43,
+            "span": 0.07,
+            "ok": true
+          },
+          "left": {
+            "n": 17,
+            "p10": 28.422,
+            "median": 28.47,
+            "p90": 28.532,
+            "span": 0.11,
+            "ok": true
+          },
+          "right": {
+            "n": 33,
+            "p10": 28.32,
+            "median": 28.34,
+            "p90": 28.388,
+            "span": 0.068,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 2.10937
+          }
+        },
+        {
+          "m": 49,
+          "center": {
+            "n": 25,
+            "p10": 28.34,
+            "median": 28.43,
+            "p90": 28.45,
+            "span": 0.11,
+            "ok": true
+          },
+          "left": {
+            "n": 22,
+            "p10": 28.413,
+            "median": 28.51,
+            "p90": 28.57,
+            "span": 0.157,
+            "ok": true
+          },
+          "right": {
+            "n": 21,
+            "p10": 28.26,
+            "median": 28.33,
+            "p90": 28.41,
+            "span": 0.15,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 0.14942
+          }
+        },
+        {
+          "m": 51,
+          "center": {
+            "n": 26,
+            "p10": 28.43,
+            "median": 28.46,
+            "p90": 28.485,
+            "span": 0.055,
+            "ok": true
+          },
+          "left": {
+            "n": 27,
+            "p10": 28.49,
+            "median": 28.54,
+            "p90": 28.574,
+            "span": 0.084,
+            "ok": true
+          },
+          "right": {
+            "n": 32,
+            "p10": 28.38,
+            "median": 28.41,
+            "p90": 28.439,
+            "span": 0.059,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "sidewalk"
+            ],
+            "curb_m": 1.81052
+          }
+        },
+        {
+          "m": 53,
+          "center": {
+            "n": 27,
+            "p10": 28.466,
+            "median": 28.5,
+            "p90": 28.53,
+            "span": 0.064,
+            "ok": true
+          },
+          "left": {
+            "n": 26,
+            "p10": 28.53,
+            "median": 28.57,
+            "p90": 28.595,
+            "span": 0.065,
+            "ok": true
+          },
+          "right": {
+            "n": 29,
+            "p10": 28.41,
+            "median": 28.45,
+            "p90": 28.49,
+            "span": 0.08,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "sidewalk"
+            ],
+            "curb_m": 3.77047
+          }
+        }
+      ],
+      "remainder": {
+        "n": 19,
+        "p10": 28.506,
+        "median": 28.53,
+        "p90": 28.552,
+        "span": 0.046,
+        "ok": true
+      },
+      "reference": 28.46,
+      "terminal_count": 3,
+      "rise": -0.41,
+      "pose": {
+        "area": "charlotte_st",
+        "key": "bxFront",
+        "bin": "2009865",
+        "eye": [
+          65,
+          145,
+          1.65
+        ],
+        "target": [
+          59,
+          88,
+          11.5
+        ],
+        "name": "Crotona Park East \u00b7 front",
+        "note": "Look from the park toward the main entrance side. Path access, tree cover and the door position are unverified."
+      }
+    },
+    "bxCorner": {
+      "reach": 43.56604,
+      "plan": {
+        "tags": [
+          "sidewalk"
+        ],
+        "curb_m": 5.98278
+      },
+      "eye": {
+        "n": 60,
+        "p10": 26.44,
+        "median": 26.48,
+        "p90": 26.5,
+        "span": 0.06,
+        "ok": true,
+        "q": 4
+      },
+      "small": {
+        "n": 16,
+        "p10": 26.46,
+        "median": 26.475,
+        "p90": 26.49,
+        "span": 0.03,
+        "ok": true,
+        "q": 4
+      },
+      "large": {
+        "n": 197,
+        "p10": 26.43,
+        "median": 26.49,
+        "p90": 26.53,
+        "span": 0.1,
+        "ok": true,
+        "q": 4
+      },
+      "offsets": {
+        "E": {
+          "n": 56,
+          "p10": 26.47,
+          "median": 26.5,
+          "p90": 26.53,
+          "span": 0.06,
+          "ok": true,
+          "q": 4
+        },
+        "N": {
+          "n": 54,
+          "p10": 26.423,
+          "median": 26.46,
+          "p90": 26.49,
+          "span": 0.067,
+          "ok": true,
+          "q": 4
+        },
+        "W": {
+          "n": 53,
+          "p10": 26.432,
+          "median": 26.47,
+          "p90": 26.51,
+          "span": 0.078,
+          "ok": true,
+          "q": 4
+        },
+        "S": {
+          "n": 61,
+          "p10": 26.47,
+          "median": 26.49,
+          "p90": 26.51,
+          "span": 0.04,
+          "ok": true,
+          "q": 4
+        }
+      },
+      "spread": 0.04,
+      "shift_flag": false,
+      "stations": [
+        {
+          "m": 1,
+          "center": {
+            "n": 40,
+            "p10": 26.479,
+            "median": 26.5,
+            "p90": 26.521,
+            "span": 0.042,
+            "ok": true
+          },
+          "left": {
+            "n": 31,
+            "p10": 26.48,
+            "median": 26.51,
+            "p90": 26.53,
+            "span": 0.05,
+            "ok": true
+          },
+          "right": {
+            "n": 26,
+            "p10": 26.47,
+            "median": 26.48,
+            "p90": 26.495,
+            "span": 0.025,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "sidewalk"
+            ],
+            "curb_m": 5.2571
+          }
+        },
+        {
+          "m": 3,
+          "center": {
+            "n": 33,
+            "p10": 26.49,
+            "median": 26.51,
+            "p90": 26.53,
+            "span": 0.04,
+            "ok": true
+          },
+          "left": {
+            "n": 25,
+            "p10": 26.52,
+            "median": 26.55,
+            "p90": 26.566,
+            "span": 0.046,
+            "ok": true
+          },
+          "right": {
+            "n": 36,
+            "p10": 26.455,
+            "median": 26.475,
+            "p90": 26.49,
+            "span": 0.035,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "sidewalk"
+            ],
+            "curb_m": 3.80572
+          }
+        },
+        {
+          "m": 5,
+          "center": {
+            "n": 31,
+            "p10": 26.5,
+            "median": 26.52,
+            "p90": 26.55,
+            "span": 0.05,
+            "ok": true
+          },
+          "left": {
+            "n": 27,
+            "p10": 26.55,
+            "median": 26.57,
+            "p90": 26.604,
+            "span": 0.054,
+            "ok": true
+          },
+          "right": {
+            "n": 26,
+            "p10": 26.375,
+            "median": 26.45,
+            "p90": 26.48,
+            "span": 0.105,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "sidewalk"
+            ],
+            "curb_m": 2.35451
+          }
+        },
+        {
+          "m": 7,
+          "center": {
+            "n": 30,
+            "p10": 26.48,
+            "median": 26.54,
+            "p90": 26.561,
+            "span": 0.081,
+            "ok": true
+          },
+          "left": {
+            "n": 32,
+            "p10": 26.58,
+            "median": 26.61,
+            "p90": 26.63,
+            "span": 0.05,
+            "ok": true
+          },
+          "right": {
+            "n": 23,
+            "p10": 26.342,
+            "median": 26.4,
+            "p90": 26.44,
+            "span": 0.098,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "sidewalk"
+            ],
+            "curb_m": 0.93024
+          }
+        },
+        {
+          "m": 9,
+          "center": {
+            "n": 31,
+            "p10": 26.5,
+            "median": 26.55,
+            "p90": 26.59,
+            "span": 0.09,
+            "ok": true
+          },
+          "left": {
+            "n": 31,
+            "p10": 26.57,
+            "median": 26.62,
+            "p90": 26.64,
+            "span": 0.07,
+            "ok": true
+          },
+          "right": {
+            "n": 23,
+            "p10": 26.5,
+            "median": 26.54,
+            "p90": 26.61,
+            "span": 0.11,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 0.47405
+          }
+        },
+        {
+          "m": 11,
+          "center": {
+            "n": 35,
+            "p10": 26.604,
+            "median": 26.65,
+            "p90": 26.676,
+            "span": 0.072,
+            "ok": true
+          },
+          "left": {
+            "n": 33,
+            "p10": 26.6,
+            "median": 26.63,
+            "p90": 26.68,
+            "span": 0.08,
+            "ok": true
+          },
+          "right": {
+            "n": 32,
+            "p10": 26.592,
+            "median": 26.64,
+            "p90": 26.67,
+            "span": 0.078,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 1.87834
+          }
+        },
+        {
+          "m": 13,
+          "center": {
+            "n": 34,
+            "p10": 26.66,
+            "median": 26.7,
+            "p90": 26.717,
+            "span": 0.057,
+            "ok": true
+          },
+          "left": {
+            "n": 26,
+            "p10": 26.685,
+            "median": 26.72,
+            "p90": 26.77,
+            "span": 0.085,
+            "ok": true
+          },
+          "right": {
+            "n": 31,
+            "p10": 26.66,
+            "median": 26.67,
+            "p90": 26.7,
+            "span": 0.04,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 3.28263
+          }
+        },
+        {
+          "m": 15,
+          "center": {
+            "n": 36,
+            "p10": 26.71,
+            "median": 26.74,
+            "p90": 26.77,
+            "span": 0.06,
+            "ok": true
+          },
+          "left": {
+            "n": 27,
+            "p10": 26.75,
+            "median": 26.78,
+            "p90": 26.814,
+            "span": 0.064,
+            "ok": true
+          },
+          "right": {
+            "n": 32,
+            "p10": 26.65,
+            "median": 26.68,
+            "p90": 26.7,
+            "span": 0.05,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 4.31576
+          }
+        },
+        {
+          "m": 17,
+          "center": {
+            "n": 29,
+            "p10": 26.69,
+            "median": 26.76,
+            "p90": 26.79,
+            "span": 0.1,
+            "ok": true
+          },
+          "left": {
+            "n": 28,
+            "p10": 26.79,
+            "median": 26.825,
+            "p90": 26.873,
+            "span": 0.083,
+            "ok": true
+          },
+          "right": {
+            "n": 23,
+            "p10": 26.63,
+            "median": 26.66,
+            "p90": 26.678,
+            "span": 0.048,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 2.77887
+          }
+        },
+        {
+          "m": 19,
+          "center": {
+            "n": 26,
+            "p10": 26.725,
+            "median": 26.75,
+            "p90": 26.785,
+            "span": 0.06,
+            "ok": true
+          },
+          "left": {
+            "n": 26,
+            "p10": 26.8,
+            "median": 26.835,
+            "p90": 26.865,
+            "span": 0.065,
+            "ok": true
+          },
+          "right": {
+            "n": 30,
+            "p10": 26.648,
+            "median": 26.715,
+            "p90": 26.73,
+            "span": 0.082,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 1.49731
+          }
+        },
+        {
+          "m": 21,
+          "center": {
+            "n": 29,
+            "p10": 26.748,
+            "median": 26.8,
+            "p90": 26.882,
+            "span": 0.134,
+            "ok": true
+          },
+          "left": {
+            "n": 28,
+            "p10": 26.79,
+            "median": 26.83,
+            "p90": 26.87,
+            "span": 0.08,
+            "ok": true
+          },
+          "right": {
+            "n": 32,
+            "p10": 26.76,
+            "median": 26.79,
+            "p90": 26.83,
+            "span": 0.07,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 0.24513
+          }
+        },
+        {
+          "m": 23,
+          "center": {
+            "n": 35,
+            "p10": 26.894,
+            "median": 26.93,
+            "p90": 26.976,
+            "span": 0.082,
+            "ok": true
+          },
+          "left": {
+            "n": 28,
+            "p10": 26.85,
+            "median": 26.95,
+            "p90": 27.02,
+            "span": 0.17,
+            "ok": true
+          },
+          "right": {
+            "n": 36,
+            "p10": 26.835,
+            "median": 26.88,
+            "p90": 26.92,
+            "span": 0.085,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "sidewalk"
+            ],
+            "curb_m": 1.00706
+          }
+        },
+        {
+          "m": 25,
+          "center": {
+            "n": 35,
+            "p10": 26.994,
+            "median": 27.03,
+            "p90": 27.08,
+            "span": 0.086,
+            "ok": true
+          },
+          "left": {
+            "n": 29,
+            "p10": 27.02,
+            "median": 27.06,
+            "p90": 27.1,
+            "span": 0.08,
+            "ok": true
+          },
+          "right": {
+            "n": 21,
+            "p10": 26.91,
+            "median": 26.95,
+            "p90": 26.98,
+            "span": 0.07,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "sidewalk"
+            ],
+            "curb_m": 2.25925
+          }
+        },
+        {
+          "m": 27,
+          "center": {
+            "n": 26,
+            "p10": 27.075,
+            "median": 27.12,
+            "p90": 27.155,
+            "span": 0.08,
+            "ok": true
+          },
+          "left": {
+            "n": 33,
+            "p10": 27.102,
+            "median": 27.15,
+            "p90": 27.18,
+            "span": 0.078,
+            "ok": true
+          },
+          "right": {
+            "n": 25,
+            "p10": 27.03,
+            "median": 27.11,
+            "p90": 27.16,
+            "span": 0.13,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "sidewalk"
+            ],
+            "curb_m": 3.51143
+          }
+        },
+        {
+          "m": 29,
+          "center": {
+            "n": 24,
+            "p10": 27.21,
+            "median": 27.275,
+            "p90": 27.34,
+            "span": 0.13,
+            "ok": true
+          },
+          "left": {
+            "n": 21,
+            "p10": 27.17,
+            "median": 27.24,
+            "p90": 27.27,
+            "span": 0.1,
+            "ok": true
+          },
+          "right": {
+            "n": 21,
+            "p10": 27.16,
+            "median": 27.21,
+            "p90": 27.26,
+            "span": 0.1,
+            "ok": true
+          },
+          "plan": {
+            "tags": [],
+            "curb_m": 4.76362
+          }
+        },
+        {
+          "m": 31,
+          "center": {
+            "n": 11,
+            "p10": 27.38,
+            "median": 27.42,
+            "p90": 27.5,
+            "span": 0.12,
+            "ok": true
+          },
+          "left": {
+            "n": 23,
+            "p10": 27.324,
+            "median": 27.42,
+            "p90": 27.47,
+            "span": 0.146,
+            "ok": true
+          },
+          "right": {
+            "n": 4,
+            "p10": 27.128,
+            "median": 27.185,
+            "p90": 27.221,
+            "span": 0.093,
+            "ok": true
+          },
+          "plan": {
+            "tags": [],
+            "curb_m": 6.0158
+          }
+        },
+        {
+          "m": 33,
+          "center": {
+            "n": 0,
+            "median": null,
+            "ok": false
+          },
+          "left": {
+            "n": 11,
+            "p10": 27.5,
+            "median": 27.53,
+            "p90": 27.56,
+            "span": 0.06,
+            "ok": true
+          },
+          "right": {
+            "n": 0,
+            "median": null,
+            "ok": false
+          },
+          "plan": {
+            "tags": [],
+            "curb_m": 7.26799
+          }
+        },
+        {
+          "m": 35,
+          "center": {
+            "n": 0,
+            "median": null,
+            "ok": false
+          },
+          "left": {
+            "n": 1,
+            "p10": 27.65,
+            "median": 27.65,
+            "p90": 27.65,
+            "span": 0.0,
+            "ok": false
+          },
+          "right": {
+            "n": 0,
+            "median": null,
+            "ok": false
+          },
+          "plan": {
+            "tags": [],
+            "curb_m": 8.52017
+          }
+        },
+        {
+          "m": 37,
+          "center": {
+            "n": 0,
+            "median": null,
+            "ok": false
+          },
+          "left": {
+            "n": 0,
+            "median": null,
+            "ok": false
+          },
+          "right": {
+            "n": 0,
+            "median": null,
+            "ok": false
+          },
+          "plan": {
+            "tags": [],
+            "curb_m": 9.77234
+          }
+        },
+        {
+          "m": 39,
+          "center": {
+            "n": 0,
+            "median": null,
+            "ok": false
+          },
+          "left": {
+            "n": 0,
+            "median": null,
+            "ok": false
+          },
+          "right": {
+            "n": 0,
+            "median": null,
+            "ok": false
+          },
+          "plan": {
+            "tags": [],
+            "curb_m": 11.02452
+          }
+        }
+      ],
+      "remainder": {
+        "n": 0,
+        "median": null,
+        "ok": false
+      },
+      "reference": null,
+      "terminal_count": 0,
+      "rise": null,
+      "pose": {
+        "area": "charlotte_st",
+        "key": "bxCorner",
+        "bin": "2009865",
+        "eye": [
+          5,
+          103,
+          1.65
+        ],
+        "target": [
+          42,
+          80,
+          10
+        ],
+        "name": "Charlotte Street \u00b7 corner",
+        "note": "Look southeast across the junction. Test the west return and near roof crop. A mapped sidewalk does not establish a clear view."
+      }
+    },
+    "bxWalk": {
+      "reach": 21.0238,
+      "plan": {
+        "tags": [
+          "sidewalk"
+        ],
+        "curb_m": 2.15435
+      },
+      "eye": {
+        "n": 49,
+        "p10": 28.48,
+        "median": 28.54,
+        "p90": 28.62,
+        "span": 0.14,
+        "ok": true,
+        "q": 4
+      },
+      "small": {
+        "n": 11,
+        "p10": 28.48,
+        "median": 28.54,
+        "p90": 28.59,
+        "span": 0.11,
+        "ok": true,
+        "q": 4
+      },
+      "large": {
+        "n": 176,
+        "p10": 28.43,
+        "median": 28.535,
+        "p90": 28.64,
+        "span": 0.21,
+        "ok": true,
+        "q": 4
+      },
+      "offsets": {
+        "E": {
+          "n": 52,
+          "p10": 28.511,
+          "median": 28.605,
+          "p90": 28.64,
+          "span": 0.129,
+          "ok": true,
+          "q": 4
+        },
+        "N": {
+          "n": 48,
+          "p10": 28.5,
+          "median": 28.57,
+          "p90": 28.62,
+          "span": 0.12,
+          "ok": true,
+          "q": 4
+        },
+        "W": {
+          "n": 47,
+          "p10": 28.45,
+          "median": 28.49,
+          "p90": 28.534,
+          "span": 0.084,
+          "ok": true,
+          "q": 4
+        },
+        "S": {
+          "n": 45,
+          "p10": 28.444,
+          "median": 28.5,
+          "p90": 28.596,
+          "span": 0.152,
+          "ok": true,
+          "q": 4
+        }
+      },
+      "spread": 0.115,
+      "shift_flag": false,
+      "stations": [
+        {
+          "m": 1,
+          "center": {
+            "n": 23,
+            "p10": 28.452,
+            "median": 28.5,
+            "p90": 28.548,
+            "span": 0.096,
+            "ok": true
+          },
+          "left": {
+            "n": 25,
+            "p10": 28.544,
+            "median": 28.59,
+            "p90": 28.64,
+            "span": 0.096,
+            "ok": true
+          },
+          "right": {
+            "n": 33,
+            "p10": 28.38,
+            "median": 28.45,
+            "p90": 28.488,
+            "span": 0.108,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "sidewalk"
+            ],
+            "curb_m": 1.16058
+          }
+        },
+        {
+          "m": 3,
+          "center": {
+            "n": 7,
+            "p10": 28.4,
+            "median": 28.43,
+            "p90": 28.5,
+            "span": 0.1,
+            "ok": true
+          },
+          "left": {
+            "n": 12,
+            "p10": 28.511,
+            "median": 28.53,
+            "p90": 28.558,
+            "span": 0.047,
+            "ok": true
+          },
+          "right": {
+            "n": 7,
+            "p10": 28.298,
+            "median": 28.33,
+            "p90": 28.386,
+            "span": 0.088,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 0.82697
+          }
+        },
+        {
+          "m": 5,
+          "center": {
+            "n": 22,
+            "p10": 28.43,
+            "median": 28.46,
+            "p90": 28.49,
+            "span": 0.06,
+            "ok": true
+          },
+          "left": {
+            "n": 25,
+            "p10": 28.5,
+            "median": 28.53,
+            "p90": 28.566,
+            "span": 0.066,
+            "ok": true
+          },
+          "right": {
+            "n": 25,
+            "p10": 28.334,
+            "median": 28.36,
+            "p90": 28.418,
+            "span": 0.084,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 2.81451
+          }
+        },
+        {
+          "m": 7,
+          "center": {
+            "n": 31,
+            "p10": 28.44,
+            "median": 28.48,
+            "p90": 28.53,
+            "span": 0.09,
+            "ok": true
+          },
+          "left": {
+            "n": 23,
+            "p10": 28.53,
+            "median": 28.56,
+            "p90": 28.598,
+            "span": 0.068,
+            "ok": true
+          },
+          "right": {
+            "n": 29,
+            "p10": 28.348,
+            "median": 28.39,
+            "p90": 28.41,
+            "span": 0.062,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 4.80205
+          }
+        },
+        {
+          "m": 9,
+          "center": {
+            "n": 24,
+            "p10": 28.383,
+            "median": 28.425,
+            "p90": 28.497,
+            "span": 0.114,
+            "ok": true
+          },
+          "left": {
+            "n": 16,
+            "p10": 28.455,
+            "median": 28.505,
+            "p90": 28.56,
+            "span": 0.105,
+            "ok": true
+          },
+          "right": {
+            "n": 34,
+            "p10": 28.31,
+            "median": 28.34,
+            "p90": 28.37,
+            "span": 0.06,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 2.90636
+          }
+        },
+        {
+          "m": 11,
+          "center": {
+            "n": 23,
+            "p10": 28.31,
+            "median": 28.36,
+            "p90": 28.398,
+            "span": 0.088,
+            "ok": true
+          },
+          "left": {
+            "n": 15,
+            "p10": 28.384,
+            "median": 28.43,
+            "p90": 28.476,
+            "span": 0.092,
+            "ok": true
+          },
+          "right": {
+            "n": 23,
+            "p10": 28.24,
+            "median": 28.29,
+            "p90": 28.328,
+            "span": 0.088,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 0.92682
+          }
+        },
+        {
+          "m": 13,
+          "center": {
+            "n": 27,
+            "p10": 28.416,
+            "median": 28.44,
+            "p90": 28.474,
+            "span": 0.058,
+            "ok": true
+          },
+          "left": {
+            "n": 26,
+            "p10": 28.465,
+            "median": 28.51,
+            "p90": 28.56,
+            "span": 0.095,
+            "ok": true
+          },
+          "right": {
+            "n": 29,
+            "p10": 28.34,
+            "median": 28.38,
+            "p90": 28.43,
+            "span": 0.09,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "sidewalk"
+            ],
+            "curb_m": 1.05271
+          }
+        },
+        {
+          "m": 15,
+          "center": {
+            "n": 26,
+            "p10": 28.45,
+            "median": 28.47,
+            "p90": 28.505,
+            "span": 0.055,
+            "ok": true
+          },
+          "left": {
+            "n": 29,
+            "p10": 28.508,
+            "median": 28.54,
+            "p90": 28.58,
+            "span": 0.072,
+            "ok": true
+          },
+          "right": {
+            "n": 36,
+            "p10": 28.39,
+            "median": 28.43,
+            "p90": 28.46,
+            "span": 0.07,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "sidewalk"
+            ],
+            "curb_m": 3.03225
+          }
+        },
+        {
+          "m": 17,
+          "center": {
+            "n": 29,
+            "p10": 28.5,
+            "median": 28.52,
+            "p90": 28.542,
+            "span": 0.042,
+            "ok": true
+          },
+          "left": {
+            "n": 23,
+            "p10": 28.542,
+            "median": 28.57,
+            "p90": 28.598,
+            "span": 0.056,
+            "ok": true
+          },
+          "right": {
+            "n": 33,
+            "p10": 28.434,
+            "median": 28.48,
+            "p90": 28.5,
+            "span": 0.066,
+            "ok": true
+          },
+          "plan": {
+            "tags": [],
+            "curb_m": 5.00788
+          }
+        }
+      ],
+      "remainder": {
+        "n": 7,
+        "p10": 28.526,
+        "median": 28.55,
+        "p90": 28.56,
+        "span": 0.034,
+        "ok": true
+      },
+      "reference": 28.47,
+      "terminal_count": 3,
+      "rise": -0.07,
+      "pose": {
+        "area": "charlotte_st",
+        "key": "bxWalk",
+        "bin": "2009865",
+        "name": "Crotona Park East \u00b7 sidewalk",
+        "eye": [
+          60,
+          108,
+          1.65
+        ],
+        "target": [
+          59,
+          87,
+          4.5
+        ],
+        "note": "Virtual sidewalk view outside the mapped children's area, within a park zone. Test the lower north wall. Access, traffic and the door position are unverified."
+      }
+    },
+    "bkFront": {
+      "reach": 48.34801,
+      "plan": {
+        "tags": [
+          "sidewalk"
+        ],
+        "curb_m": 7.96306
+      },
+      "eye": {
+        "n": 33,
+        "p10": 43.172,
+        "median": 43.22,
+        "p90": 43.248,
+        "span": 0.076,
+        "ok": true,
+        "q": 4
+      },
+      "small": {
+        "n": 7,
+        "p10": 43.196,
+        "median": 43.21,
+        "p90": 43.232,
+        "span": 0.036,
+        "ok": true,
+        "q": 4
+      },
+      "large": {
+        "n": 116,
+        "p10": 43.145,
+        "median": 43.21,
+        "p90": 43.26,
+        "span": 0.115,
+        "ok": true,
+        "q": 4
+      },
+      "offsets": {
+        "E": {
+          "n": 29,
+          "p10": 43.178,
+          "median": 43.22,
+          "p90": 43.26,
+          "span": 0.082,
+          "ok": true,
+          "q": 4
+        },
+        "N": {
+          "n": 31,
+          "p10": 43.14,
+          "median": 43.18,
+          "p90": 43.23,
+          "span": 0.09,
+          "ok": true,
+          "q": 4
+        },
+        "W": {
+          "n": 35,
+          "p10": 43.17,
+          "median": 43.21,
+          "p90": 43.24,
+          "span": 0.07,
+          "ok": true,
+          "q": 4
+        },
+        "S": {
+          "n": 33,
+          "p10": 43.21,
+          "median": 43.23,
+          "p90": 43.26,
+          "span": 0.05,
+          "ok": true,
+          "q": 4
+        }
+      },
+      "spread": 0.05,
+      "shift_flag": false,
+      "stations": [
+        {
+          "m": 1,
+          "center": {
+            "n": 20,
+            "p10": 43.21,
+            "median": 43.24,
+            "p90": 43.271,
+            "span": 0.061,
+            "ok": true
+          },
+          "left": {
+            "n": 14,
+            "p10": 43.15,
+            "median": 43.175,
+            "p90": 43.19,
+            "span": 0.04,
+            "ok": true
+          },
+          "right": {
+            "n": 18,
+            "p10": 43.227,
+            "median": 43.245,
+            "p90": 43.27,
+            "span": 0.043,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "sidewalk"
+            ],
+            "curb_m": 8.96303
+          }
+        },
+        {
+          "m": 3,
+          "center": {
+            "n": 16,
+            "p10": 43.245,
+            "median": 43.28,
+            "p90": 43.305,
+            "span": 0.06,
+            "ok": true
+          },
+          "left": {
+            "n": 19,
+            "p10": 43.188,
+            "median": 43.21,
+            "p90": 43.25,
+            "span": 0.062,
+            "ok": true
+          },
+          "right": {
+            "n": 17,
+            "p10": 43.27,
+            "median": 43.3,
+            "p90": 43.324,
+            "span": 0.054,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "sidewalk"
+            ],
+            "curb_m": 10.96239
+          }
+        },
+        {
+          "m": 5,
+          "center": {
+            "n": 15,
+            "p10": 43.294,
+            "median": 43.33,
+            "p90": 43.366,
+            "span": 0.072,
+            "ok": true
+          },
+          "left": {
+            "n": 14,
+            "p10": 43.25,
+            "median": 43.275,
+            "p90": 43.3,
+            "span": 0.05,
+            "ok": true
+          },
+          "right": {
+            "n": 15,
+            "p10": 43.32,
+            "median": 43.35,
+            "p90": 43.38,
+            "span": 0.06,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "sidewalk"
+            ],
+            "curb_m": 12.96137
+          }
+        },
+        {
+          "m": 7,
+          "center": {
+            "n": 22,
+            "p10": 43.37,
+            "median": 43.38,
+            "p90": 43.418,
+            "span": 0.048,
+            "ok": true
+          },
+          "left": {
+            "n": 18,
+            "p10": 43.324,
+            "median": 43.34,
+            "p90": 43.37,
+            "span": 0.046,
+            "ok": true
+          },
+          "right": {
+            "n": 18,
+            "p10": 43.384,
+            "median": 43.395,
+            "p90": 43.42,
+            "span": 0.036,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "sidewalk"
+            ],
+            "curb_m": 14.91502
+          }
+        },
+        {
+          "m": 9,
+          "center": {
+            "n": 20,
+            "p10": 43.389,
+            "median": 43.41,
+            "p90": 43.432,
+            "span": 0.043,
+            "ok": true
+          },
+          "left": {
+            "n": 17,
+            "p10": 43.366,
+            "median": 43.39,
+            "p90": 43.41,
+            "span": 0.044,
+            "ok": true
+          },
+          "right": {
+            "n": 18,
+            "p10": 43.4,
+            "median": 43.42,
+            "p90": 43.453,
+            "span": 0.053,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "sidewalk"
+            ],
+            "curb_m": 16.3611
+          }
+        },
+        {
+          "m": 11,
+          "center": {
+            "n": 24,
+            "p10": 43.41,
+            "median": 43.43,
+            "p90": 43.46,
+            "span": 0.05,
+            "ok": true
+          },
+          "left": {
+            "n": 20,
+            "p10": 43.4,
+            "median": 43.43,
+            "p90": 43.501,
+            "span": 0.101,
+            "ok": true
+          },
+          "right": {
+            "n": 17,
+            "p10": 43.42,
+            "median": 43.43,
+            "p90": 43.534,
+            "span": 0.114,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "sidewalk"
+            ],
+            "curb_m": 17.40966
+          }
+        },
+        {
+          "m": 13,
+          "center": {
+            "n": 23,
+            "p10": 43.574,
+            "median": 43.91,
+            "p90": 43.988,
+            "span": 0.414,
+            "ok": false
+          },
+          "left": {
+            "n": 22,
+            "p10": 43.522,
+            "median": 43.95,
+            "p90": 43.989,
+            "span": 0.467,
+            "ok": false
+          },
+          "right": {
+            "n": 22,
+            "p10": 43.612,
+            "median": 43.815,
+            "p90": 44.0,
+            "span": 0.388,
+            "ok": false
+          },
+          "plan": {
+            "tags": [
+              "plaza"
+            ],
+            "curb_m": 18.36851
+          }
+        },
+        {
+          "m": 15,
+          "center": {
+            "n": 15,
+            "p10": 43.99,
+            "median": 44.0,
+            "p90": 44.016,
+            "span": 0.026,
+            "ok": true
+          },
+          "left": {
+            "n": 19,
+            "p10": 43.98,
+            "median": 44.01,
+            "p90": 44.03,
+            "span": 0.05,
+            "ok": true
+          },
+          "right": {
+            "n": 25,
+            "p10": 43.99,
+            "median": 44.01,
+            "p90": 44.02,
+            "span": 0.03,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "plaza"
+            ],
+            "curb_m": 19.32718
+          }
+        },
+        {
+          "m": 17,
+          "center": {
+            "n": 25,
+            "p10": 44.02,
+            "median": 44.06,
+            "p90": 44.182,
+            "span": 0.162,
+            "ok": true
+          },
+          "left": {
+            "n": 20,
+            "p10": 44.01,
+            "median": 44.045,
+            "p90": 44.173,
+            "span": 0.163,
+            "ok": true
+          },
+          "right": {
+            "n": 21,
+            "p10": 44.02,
+            "median": 44.07,
+            "p90": 44.2,
+            "span": 0.18,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "plaza"
+            ],
+            "curb_m": 20.28579
+          }
+        },
+        {
+          "m": 19,
+          "center": {
+            "n": 26,
+            "p10": 44.37,
+            "median": 44.565,
+            "p90": 44.61,
+            "span": 0.24,
+            "ok": true
+          },
+          "left": {
+            "n": 18,
+            "p10": 44.294,
+            "median": 44.525,
+            "p90": 44.58,
+            "span": 0.286,
+            "ok": true
+          },
+          "right": {
+            "n": 19,
+            "p10": 44.374,
+            "median": 44.55,
+            "p90": 44.594,
+            "span": 0.22,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "plaza"
+            ],
+            "curb_m": 21.24438
+          }
+        },
+        {
+          "m": 21,
+          "center": {
+            "n": 20,
+            "p10": 44.588,
+            "median": 44.6,
+            "p90": 44.64,
+            "span": 0.052,
+            "ok": true
+          },
+          "left": {
+            "n": 21,
+            "p10": 44.58,
+            "median": 44.6,
+            "p90": 44.61,
+            "span": 0.03,
+            "ok": true
+          },
+          "right": {
+            "n": 21,
+            "p10": 44.59,
+            "median": 44.6,
+            "p90": 44.62,
+            "span": 0.03,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "plaza"
+            ],
+            "curb_m": 22.2031
+          }
+        },
+        {
+          "m": 23,
+          "center": {
+            "n": 20,
+            "p10": 44.629,
+            "median": 44.68,
+            "p90": 44.921,
+            "span": 0.292,
+            "ok": true
+          },
+          "left": {
+            "n": 23,
+            "p10": 44.62,
+            "median": 44.68,
+            "p90": 44.948,
+            "span": 0.328,
+            "ok": false
+          },
+          "right": {
+            "n": 17,
+            "p10": 44.62,
+            "median": 44.72,
+            "p90": 44.824,
+            "span": 0.204,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "plaza"
+            ],
+            "curb_m": 23.1621
+          }
+        },
+        {
+          "m": 25,
+          "center": {
+            "n": 23,
+            "p10": 45.072,
+            "median": 45.18,
+            "p90": 45.2,
+            "span": 0.128,
+            "ok": true
+          },
+          "left": {
+            "n": 19,
+            "p10": 45.124,
+            "median": 45.18,
+            "p90": 45.19,
+            "span": 0.066,
+            "ok": true
+          },
+          "right": {
+            "n": 21,
+            "p10": 45.16,
+            "median": 45.19,
+            "p90": 45.22,
+            "span": 0.06,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "plaza"
+            ],
+            "curb_m": 24.1211
+          }
+        },
+        {
+          "m": 27,
+          "center": {
+            "n": 17,
+            "p10": 45.2,
+            "median": 45.23,
+            "p90": 45.24,
+            "span": 0.04,
+            "ok": true
+          },
+          "left": {
+            "n": 20,
+            "p10": 45.2,
+            "median": 45.22,
+            "p90": 45.251,
+            "span": 0.051,
+            "ok": true
+          },
+          "right": {
+            "n": 25,
+            "p10": 45.2,
+            "median": 45.22,
+            "p90": 45.25,
+            "span": 0.05,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "plaza"
+            ],
+            "curb_m": 25.0801
+          }
+        },
+        {
+          "m": 29,
+          "center": {
+            "n": 24,
+            "p10": 45.24,
+            "median": 45.27,
+            "p90": 45.29,
+            "span": 0.05,
+            "ok": true
+          },
+          "left": {
+            "n": 20,
+            "p10": 45.24,
+            "median": 45.26,
+            "p90": 45.281,
+            "span": 0.041,
+            "ok": true
+          },
+          "right": {
+            "n": 21,
+            "p10": 45.25,
+            "median": 45.27,
+            "p90": 45.3,
+            "span": 0.05,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "plaza"
+            ],
+            "curb_m": 26.03897
+          }
+        },
+        {
+          "m": 31,
+          "center": {
+            "n": 21,
+            "p10": 45.28,
+            "median": 45.31,
+            "p90": 45.33,
+            "span": 0.05,
+            "ok": true
+          },
+          "left": {
+            "n": 26,
+            "p10": 45.275,
+            "median": 45.3,
+            "p90": 45.34,
+            "span": 0.065,
+            "ok": true
+          },
+          "right": {
+            "n": 20,
+            "p10": 45.27,
+            "median": 45.305,
+            "p90": 45.321,
+            "span": 0.051,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "plaza"
+            ],
+            "curb_m": 26.99783
+          }
+        },
+        {
+          "m": 33,
+          "center": {
+            "n": 24,
+            "p10": 45.32,
+            "median": 45.34,
+            "p90": 45.36,
+            "span": 0.04,
+            "ok": true
+          },
+          "left": {
+            "n": 21,
+            "p10": 45.31,
+            "median": 45.34,
+            "p90": 45.35,
+            "span": 0.04,
+            "ok": true
+          },
+          "right": {
+            "n": 20,
+            "p10": 45.319,
+            "median": 45.34,
+            "p90": 45.37,
+            "span": 0.051,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "plaza"
+            ],
+            "curb_m": 27.95668
+          }
+        },
+        {
+          "m": 35,
+          "center": {
+            "n": 21,
+            "p10": 45.36,
+            "median": 45.38,
+            "p90": 45.4,
+            "span": 0.04,
+            "ok": true
+          },
+          "left": {
+            "n": 23,
+            "p10": 45.35,
+            "median": 45.37,
+            "p90": 45.39,
+            "span": 0.04,
+            "ok": true
+          },
+          "right": {
+            "n": 22,
+            "p10": 45.36,
+            "median": 45.375,
+            "p90": 45.4,
+            "span": 0.04,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "plaza"
+            ],
+            "curb_m": 28.92868
+          }
+        },
+        {
+          "m": 37,
+          "center": {
+            "n": 25,
+            "p10": 45.39,
+            "median": 45.43,
+            "p90": 45.446,
+            "span": 0.056,
+            "ok": true
+          },
+          "left": {
+            "n": 22,
+            "p10": 45.381,
+            "median": 45.41,
+            "p90": 45.429,
+            "span": 0.048,
+            "ok": true
+          },
+          "right": {
+            "n": 20,
+            "p10": 45.39,
+            "median": 45.405,
+            "p90": 45.45,
+            "span": 0.06,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "plaza"
+            ],
+            "curb_m": 29.96049
+          }
+        },
+        {
+          "m": 39,
+          "center": {
+            "n": 19,
+            "p10": 45.418,
+            "median": 45.44,
+            "p90": 45.46,
+            "span": 0.042,
+            "ok": true
+          },
+          "left": {
+            "n": 19,
+            "p10": 45.418,
+            "median": 45.44,
+            "p90": 45.452,
+            "span": 0.034,
+            "ok": true
+          },
+          "right": {
+            "n": 26,
+            "p10": 45.42,
+            "median": 45.435,
+            "p90": 45.47,
+            "span": 0.05,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "plaza"
+            ],
+            "curb_m": 30.99491
+          }
+        },
+        {
+          "m": 41,
+          "center": {
+            "n": 26,
+            "p10": 45.46,
+            "median": 45.545,
+            "p90": 45.835,
+            "span": 0.375,
+            "ok": false
+          },
+          "left": {
+            "n": 20,
+            "p10": 45.45,
+            "median": 45.49,
+            "p90": 45.628,
+            "span": 0.178,
+            "ok": true
+          },
+          "right": {
+            "n": 18,
+            "p10": 45.457,
+            "median": 45.515,
+            "p90": 45.783,
+            "span": 0.326,
+            "ok": false
+          },
+          "plan": {
+            "tags": [
+              "plaza"
+            ],
+            "curb_m": 32.02933
+          }
+        },
+        {
+          "m": 43,
+          "center": {
+            "n": 27,
+            "p10": 46.094,
+            "median": 46.33,
+            "p90": 46.378,
+            "span": 0.284,
+            "ok": true
+          },
+          "left": {
+            "n": 27,
+            "p10": 45.862,
+            "median": 46.07,
+            "p90": 46.36,
+            "span": 0.498,
+            "ok": false
+          },
+          "right": {
+            "n": 26,
+            "p10": 46.005,
+            "median": 46.345,
+            "p90": 46.37,
+            "span": 0.365,
+            "ok": false
+          },
+          "plan": {
+            "tags": [
+              "plaza"
+            ],
+            "curb_m": 33.06382
+          }
+        },
+        {
+          "m": 45,
+          "center": {
+            "n": 23,
+            "p10": 46.372,
+            "median": 46.39,
+            "p90": 46.41,
+            "span": 0.038,
+            "ok": true
+          },
+          "left": {
+            "n": 20,
+            "p10": 46.36,
+            "median": 46.38,
+            "p90": 46.39,
+            "span": 0.03,
+            "ok": true
+          },
+          "right": {
+            "n": 21,
+            "p10": 46.36,
+            "median": 46.38,
+            "p90": 46.41,
+            "span": 0.05,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "plaza"
+            ],
+            "curb_m": 34.09838
+          }
+        }
+      ],
+      "remainder": {
+        "n": 3,
+        "p10": 46.39,
+        "median": 46.39,
+        "p90": 46.406,
+        "span": 0.016,
+        "ok": false
+      },
+      "reference": 46.33,
+      "terminal_count": 3,
+      "rise": 3.11,
+      "pose": {
+        "area": "eastern_pkwy",
+        "key": "bkFront",
+        "bin": "3029665",
+        "eye": [
+          -37,
+          -84.5,
+          1.65
+        ],
+        "target": [
+          4.2,
+          -109.8,
+          10.5
+        ],
+        "name": "Grand Army Plaza \u00b7 portal",
+        "note": "Aim along the model entrance axis. Grade and steps affect the threshold. February 1, 1941 marked a public inspection."
+      }
+    },
+    "bkWing": {
+      "reach": 55.02763,
+      "plan": {
+        "tags": [
+          "sidewalk"
+        ],
+        "curb_m": 2.63941
+      },
+      "eye": {
+        "n": 38,
+        "p10": 44.07,
+        "median": 44.12,
+        "p90": 44.19,
+        "span": 0.12,
+        "ok": true,
+        "q": 4
+      },
+      "small": {
+        "n": 12,
+        "p10": 44.092,
+        "median": 44.12,
+        "p90": 44.15,
+        "span": 0.058,
+        "ok": true,
+        "q": 4
+      },
+      "large": {
+        "n": 138,
+        "p10": 44.0,
+        "median": 44.09,
+        "p90": 44.19,
+        "span": 0.19,
+        "ok": true,
+        "q": 4
+      },
+      "offsets": {
+        "E": {
+          "n": 41,
+          "p10": 44.12,
+          "median": 44.16,
+          "p90": 44.21,
+          "span": 0.09,
+          "ok": true,
+          "q": 4
+        },
+        "N": {
+          "n": 29,
+          "p10": 44.078,
+          "median": 44.15,
+          "p90": 44.19,
+          "span": 0.112,
+          "ok": true,
+          "q": 4
+        },
+        "W": {
+          "n": 38,
+          "p10": 44.03,
+          "median": 44.08,
+          "p90": 44.15,
+          "span": 0.12,
+          "ok": true,
+          "q": 4
+        },
+        "S": {
+          "n": 38,
+          "p10": 44.037,
+          "median": 44.085,
+          "p90": 44.143,
+          "span": 0.106,
+          "ok": true,
+          "q": 4
+        }
+      },
+      "spread": 0.08,
+      "shift_flag": false,
+      "stations": [
+        {
+          "m": 1,
+          "center": {
+            "n": 19,
+            "p10": 44.04,
+            "median": 44.09,
+            "p90": 44.12,
+            "span": 0.08,
+            "ok": true
+          },
+          "left": {
+            "n": 28,
+            "p10": 44.15,
+            "median": 44.185,
+            "p90": 44.21,
+            "span": 0.06,
+            "ok": true
+          },
+          "right": {
+            "n": 25,
+            "p10": 43.97,
+            "median": 44.01,
+            "p90": 44.05,
+            "span": 0.08,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "sidewalk"
+            ],
+            "curb_m": 1.66008
+          }
+        },
+        {
+          "m": 3,
+          "center": {
+            "n": 10,
+            "p10": 43.967,
+            "median": 44.035,
+            "p90": 44.053,
+            "span": 0.086,
+            "ok": true
+          },
+          "left": {
+            "n": 17,
+            "p10": 43.94,
+            "median": 44.07,
+            "p90": 44.12,
+            "span": 0.18,
+            "ok": true
+          },
+          "right": {
+            "n": 9,
+            "p10": 43.83,
+            "median": 43.84,
+            "p90": 44.002,
+            "span": 0.172,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 0.29859
+          }
+        },
+        {
+          "m": 5,
+          "center": {
+            "n": 16,
+            "p10": 44.015,
+            "median": 44.07,
+            "p90": 44.13,
+            "span": 0.115,
+            "ok": true
+          },
+          "left": {
+            "n": 21,
+            "p10": 43.98,
+            "median": 44.09,
+            "p90": 44.15,
+            "span": 0.17,
+            "ok": true
+          },
+          "right": {
+            "n": 19,
+            "p10": 43.966,
+            "median": 44.01,
+            "p90": 44.042,
+            "span": 0.076,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 2.25726
+          }
+        },
+        {
+          "m": 7,
+          "center": {
+            "n": 16,
+            "p10": 44.095,
+            "median": 44.13,
+            "p90": 44.165,
+            "span": 0.07,
+            "ok": true
+          },
+          "left": {
+            "n": 20,
+            "p10": 44.129,
+            "median": 44.19,
+            "p90": 44.22,
+            "span": 0.091,
+            "ok": true
+          },
+          "right": {
+            "n": 22,
+            "p10": 44.05,
+            "median": 44.09,
+            "p90": 44.12,
+            "span": 0.07,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 4.21594
+          }
+        },
+        {
+          "m": 9,
+          "center": {
+            "n": 19,
+            "p10": 44.158,
+            "median": 44.2,
+            "p90": 44.244,
+            "span": 0.086,
+            "ok": true
+          },
+          "left": {
+            "n": 22,
+            "p10": 44.221,
+            "median": 44.27,
+            "p90": 44.3,
+            "span": 0.079,
+            "ok": true
+          },
+          "right": {
+            "n": 17,
+            "p10": 44.148,
+            "median": 44.16,
+            "p90": 44.2,
+            "span": 0.052,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 2.93546
+          }
+        },
+        {
+          "m": 11,
+          "center": {
+            "n": 8,
+            "p10": 44.191,
+            "median": 44.235,
+            "p90": 44.293,
+            "span": 0.102,
+            "ok": true
+          },
+          "left": {
+            "n": 3,
+            "p10": 44.316,
+            "median": 44.34,
+            "p90": 44.34,
+            "span": 0.024,
+            "ok": false
+          },
+          "right": {
+            "n": 10,
+            "p10": 44.16,
+            "median": 44.185,
+            "p90": 44.312,
+            "span": 0.152,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 0.99113
+          }
+        },
+        {
+          "m": 13,
+          "center": {
+            "n": 21,
+            "p10": 44.34,
+            "median": 44.4,
+            "p90": 44.41,
+            "span": 0.07,
+            "ok": true
+          },
+          "left": {
+            "n": 16,
+            "p10": 44.375,
+            "median": 44.44,
+            "p90": 44.485,
+            "span": 0.11,
+            "ok": true
+          },
+          "right": {
+            "n": 24,
+            "p10": 44.333,
+            "median": 44.38,
+            "p90": 44.41,
+            "span": 0.077,
+            "ok": true
+          },
+          "plan": {
+            "tags": [],
+            "curb_m": 0.95318
+          }
+        },
+        {
+          "m": 15,
+          "center": {
+            "n": 21,
+            "p10": 44.41,
+            "median": 44.44,
+            "p90": 44.47,
+            "span": 0.06,
+            "ok": true
+          },
+          "left": {
+            "n": 24,
+            "p10": 44.443,
+            "median": 44.485,
+            "p90": 44.52,
+            "span": 0.077,
+            "ok": true
+          },
+          "right": {
+            "n": 17,
+            "p10": 44.362,
+            "median": 44.41,
+            "p90": 44.444,
+            "span": 0.082,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "sidewalk"
+            ],
+            "curb_m": 2.8975
+          }
+        },
+        {
+          "m": 17,
+          "center": {
+            "n": 20,
+            "p10": 44.37,
+            "median": 44.39,
+            "p90": 44.441,
+            "span": 0.071,
+            "ok": true
+          },
+          "left": {
+            "n": 24,
+            "p10": 44.413,
+            "median": 44.51,
+            "p90": 44.54,
+            "span": 0.127,
+            "ok": true
+          },
+          "right": {
+            "n": 20,
+            "p10": 44.3,
+            "median": 44.34,
+            "p90": 44.37,
+            "span": 0.07,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "sidewalk"
+            ],
+            "curb_m": 3.76227
+          }
+        },
+        {
+          "m": 19,
+          "center": {
+            "n": 23,
+            "p10": 44.37,
+            "median": 44.41,
+            "p90": 44.44,
+            "span": 0.07,
+            "ok": true
+          },
+          "left": {
+            "n": 21,
+            "p10": 44.41,
+            "median": 44.44,
+            "p90": 44.48,
+            "span": 0.07,
+            "ok": true
+          },
+          "right": {
+            "n": 19,
+            "p10": 44.3,
+            "median": 44.34,
+            "p90": 44.38,
+            "span": 0.08,
+            "ok": true
+          },
+          "plan": {
+            "tags": [],
+            "curb_m": 1.79723
+          }
+        },
+        {
+          "m": 21,
+          "center": {
+            "n": 24,
+            "p10": 44.319,
+            "median": 44.42,
+            "p90": 44.45,
+            "span": 0.131,
+            "ok": true
+          },
+          "left": {
+            "n": 25,
+            "p10": 44.404,
+            "median": 44.48,
+            "p90": 44.516,
+            "span": 0.112,
+            "ok": true
+          },
+          "right": {
+            "n": 16,
+            "p10": 44.21,
+            "median": 44.26,
+            "p90": 44.37,
+            "span": 0.16,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 0.1678
+          }
+        },
+        {
+          "m": 23,
+          "center": {
+            "n": 26,
+            "p10": 44.27,
+            "median": 44.33,
+            "p90": 44.37,
+            "span": 0.1,
+            "ok": true
+          },
+          "left": {
+            "n": 20,
+            "p10": 44.328,
+            "median": 44.4,
+            "p90": 44.41,
+            "span": 0.082,
+            "ok": true
+          },
+          "right": {
+            "n": 26,
+            "p10": 44.26,
+            "median": 44.31,
+            "p90": 44.345,
+            "span": 0.085,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 2.13284
+          }
+        },
+        {
+          "m": 25,
+          "center": {
+            "n": 19,
+            "p10": 44.408,
+            "median": 44.44,
+            "p90": 44.48,
+            "span": 0.072,
+            "ok": true
+          },
+          "left": {
+            "n": 21,
+            "p10": 44.41,
+            "median": 44.48,
+            "p90": 44.51,
+            "span": 0.1,
+            "ok": true
+          },
+          "right": {
+            "n": 18,
+            "p10": 44.4,
+            "median": 44.42,
+            "p90": 44.473,
+            "span": 0.073,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 4.09781
+          }
+        },
+        {
+          "m": 27,
+          "center": {
+            "n": 18,
+            "p10": 44.501,
+            "median": 44.54,
+            "p90": 44.583,
+            "span": 0.082,
+            "ok": true
+          },
+          "left": {
+            "n": 27,
+            "p10": 44.52,
+            "median": 44.58,
+            "p90": 44.61,
+            "span": 0.09,
+            "ok": true
+          },
+          "right": {
+            "n": 26,
+            "p10": 44.475,
+            "median": 44.525,
+            "p90": 44.56,
+            "span": 0.085,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 6.04879
+          }
+        },
+        {
+          "m": 29,
+          "center": {
+            "n": 23,
+            "p10": 44.62,
+            "median": 44.65,
+            "p90": 44.686,
+            "span": 0.066,
+            "ok": true
+          },
+          "left": {
+            "n": 18,
+            "p10": 44.65,
+            "median": 44.69,
+            "p90": 44.72,
+            "span": 0.07,
+            "ok": true
+          },
+          "right": {
+            "n": 22,
+            "p10": 44.58,
+            "median": 44.61,
+            "p90": 44.65,
+            "span": 0.07,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 7.99976
+          }
+        },
+        {
+          "m": 31,
+          "center": {
+            "n": 19,
+            "p10": 44.65,
+            "median": 44.67,
+            "p90": 44.692,
+            "span": 0.042,
+            "ok": true
+          },
+          "left": {
+            "n": 21,
+            "p10": 44.7,
+            "median": 44.73,
+            "p90": 44.74,
+            "span": 0.04,
+            "ok": true
+          },
+          "right": {
+            "n": 23,
+            "p10": 44.61,
+            "median": 44.65,
+            "p90": 44.65,
+            "span": 0.04,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 8.47757
+          }
+        },
+        {
+          "m": 33,
+          "center": {
+            "n": 23,
+            "p10": 44.65,
+            "median": 44.67,
+            "p90": 44.69,
+            "span": 0.04,
+            "ok": true
+          },
+          "left": {
+            "n": 18,
+            "p10": 44.65,
+            "median": 44.69,
+            "p90": 44.733,
+            "span": 0.083,
+            "ok": true
+          },
+          "right": {
+            "n": 22,
+            "p10": 44.59,
+            "median": 44.62,
+            "p90": 44.65,
+            "span": 0.06,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 6.51802
+          }
+        },
+        {
+          "m": 35,
+          "center": {
+            "n": 26,
+            "p10": 44.58,
+            "median": 44.62,
+            "p90": 44.65,
+            "span": 0.07,
+            "ok": true
+          },
+          "left": {
+            "n": 15,
+            "p10": 44.624,
+            "median": 44.65,
+            "p90": 44.69,
+            "span": 0.066,
+            "ok": true
+          },
+          "right": {
+            "n": 17,
+            "p10": 44.538,
+            "median": 44.58,
+            "p90": 44.614,
+            "span": 0.076,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 4.55848
+          }
+        },
+        {
+          "m": 37,
+          "center": {
+            "n": 25,
+            "p10": 44.568,
+            "median": 44.61,
+            "p90": 44.63,
+            "span": 0.062,
+            "ok": true
+          },
+          "left": {
+            "n": 18,
+            "p10": 44.61,
+            "median": 44.65,
+            "p90": 44.676,
+            "span": 0.066,
+            "ok": true
+          },
+          "right": {
+            "n": 24,
+            "p10": 44.51,
+            "median": 44.55,
+            "p90": 44.58,
+            "span": 0.07,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 2.59893
+          }
+        },
+        {
+          "m": 39,
+          "center": {
+            "n": 24,
+            "p10": 44.49,
+            "median": 44.54,
+            "p90": 44.58,
+            "span": 0.09,
+            "ok": true
+          },
+          "left": {
+            "n": 15,
+            "p10": 44.528,
+            "median": 44.62,
+            "p90": 44.642,
+            "span": 0.114,
+            "ok": true
+          },
+          "right": {
+            "n": 25,
+            "p10": 44.48,
+            "median": 44.54,
+            "p90": 44.63,
+            "span": 0.15,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 0.63938
+          }
+        },
+        {
+          "m": 41,
+          "center": {
+            "n": 22,
+            "p10": 44.62,
+            "median": 44.65,
+            "p90": 44.669,
+            "span": 0.049,
+            "ok": true
+          },
+          "left": {
+            "n": 19,
+            "p10": 44.608,
+            "median": 44.69,
+            "p90": 44.762,
+            "span": 0.154,
+            "ok": true
+          },
+          "right": {
+            "n": 19,
+            "p10": 44.61,
+            "median": 44.65,
+            "p90": 44.69,
+            "span": 0.08,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "sidewalk"
+            ],
+            "curb_m": 1.32017
+          }
+        },
+        {
+          "m": 43,
+          "center": {
+            "n": 29,
+            "p10": 44.698,
+            "median": 44.74,
+            "p90": 44.79,
+            "span": 0.092,
+            "ok": true
+          },
+          "left": {
+            "n": 24,
+            "p10": 44.76,
+            "median": 44.79,
+            "p90": 44.837,
+            "span": 0.077,
+            "ok": true
+          },
+          "right": {
+            "n": 22,
+            "p10": 44.69,
+            "median": 44.72,
+            "p90": 44.74,
+            "span": 0.05,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "sidewalk"
+            ],
+            "curb_m": 3.27971
+          }
+        },
+        {
+          "m": 45,
+          "center": {
+            "n": 26,
+            "p10": 44.72,
+            "median": 44.79,
+            "p90": 44.81,
+            "span": 0.09,
+            "ok": true
+          },
+          "left": {
+            "n": 26,
+            "p10": 44.79,
+            "median": 44.83,
+            "p90": 44.85,
+            "span": 0.06,
+            "ok": true
+          },
+          "right": {
+            "n": 23,
+            "p10": 44.696,
+            "median": 44.74,
+            "p90": 44.76,
+            "span": 0.064,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "sidewalk"
+            ],
+            "curb_m": 5.23926
+          }
+        },
+        {
+          "m": 47,
+          "center": {
+            "n": 26,
+            "p10": 44.805,
+            "median": 44.875,
+            "p90": 44.92,
+            "span": 0.115,
+            "ok": true
+          },
+          "left": {
+            "n": 26,
+            "p10": 44.835,
+            "median": 44.88,
+            "p90": 44.95,
+            "span": 0.115,
+            "ok": true
+          },
+          "right": {
+            "n": 23,
+            "p10": 44.768,
+            "median": 44.86,
+            "p90": 44.9,
+            "span": 0.132,
+            "ok": true
+          },
+          "plan": {
+            "tags": [],
+            "curb_m": 7.19706
+          }
+        },
+        {
+          "m": 49,
+          "center": {
+            "n": 34,
+            "p10": 44.933,
+            "median": 44.99,
+            "p90": 45.04,
+            "span": 0.107,
+            "ok": true
+          },
+          "left": {
+            "n": 24,
+            "p10": 44.916,
+            "median": 45.01,
+            "p90": 45.04,
+            "span": 0.124,
+            "ok": true
+          },
+          "right": {
+            "n": 25,
+            "p10": 44.912,
+            "median": 44.94,
+            "p90": 44.99,
+            "span": 0.078,
+            "ok": true
+          },
+          "plan": {
+            "tags": [],
+            "curb_m": 9.14314
+          }
+        },
+        {
+          "m": 51,
+          "center": {
+            "n": 21,
+            "p10": 45.06,
+            "median": 45.08,
+            "p90": 45.11,
+            "span": 0.05,
+            "ok": true
+          },
+          "left": {
+            "n": 29,
+            "p10": 45.076,
+            "median": 45.11,
+            "p90": 45.134,
+            "span": 0.058,
+            "ok": true
+          },
+          "right": {
+            "n": 25,
+            "p10": 45.004,
+            "median": 45.05,
+            "p90": 45.08,
+            "span": 0.076,
+            "ok": true
+          },
+          "plan": {
+            "tags": [],
+            "curb_m": 11.08923
+          }
+        }
+      ],
+      "remainder": {
+        "n": 12,
+        "p10": 45.11,
+        "median": 45.12,
+        "p90": 45.159,
+        "span": 0.049,
+        "ok": true
+      },
+      "reference": 44.99,
+      "terminal_count": 3,
+      "rise": 0.87,
+      "pose": {
+        "area": "eastern_pkwy",
+        "key": "bkWing",
+        "bin": "3029665",
+        "eye": [
+          42,
+          -35,
+          1.65
+        ],
+        "target": [
+          47,
+          -89.8,
+          11
+        ],
+        "name": "Eastern Parkway \u00b7 wing",
+        "note": "Face the north wing across the parkway. Trees and traffic may obscure the lower wall. This angle does not verify the main door."
+      }
+    },
+    "bankfront": {
+      "reach": 29.16776,
+      "plan": {
+        "tags": [
+          "sidewalk"
+        ],
+        "curb_m": 3.09371
+      },
+      "eye": {
+        "n": 50,
+        "p10": 13.25,
+        "median": 13.29,
+        "p90": 13.34,
+        "span": 0.09,
+        "ok": true,
+        "q": 4
+      },
+      "small": {
+        "n": 14,
+        "p10": 13.283,
+        "median": 13.305,
+        "p90": 13.334,
+        "span": 0.051,
+        "ok": true,
+        "q": 4
+      },
+      "large": {
+        "n": 201,
+        "p10": 13.23,
+        "median": 13.29,
+        "p90": 13.55,
+        "span": 0.32,
+        "ok": false,
+        "q": 4
+      },
+      "offsets": {
+        "E": {
+          "n": 47,
+          "p10": 13.226,
+          "median": 13.26,
+          "p90": 13.31,
+          "span": 0.084,
+          "ok": true,
+          "q": 4
+        },
+        "N": {
+          "n": 40,
+          "p10": 13.25,
+          "median": 13.305,
+          "p90": 13.36,
+          "span": 0.11,
+          "ok": true,
+          "q": 4
+        },
+        "W": {
+          "n": 44,
+          "p10": 13.283,
+          "median": 13.325,
+          "p90": 13.414,
+          "span": 0.131,
+          "ok": true,
+          "q": 4
+        },
+        "S": {
+          "n": 52,
+          "p10": 13.24,
+          "median": 13.28,
+          "p90": 13.33,
+          "span": 0.09,
+          "ok": true,
+          "q": 4
+        }
+      },
+      "spread": 0.065,
+      "shift_flag": false,
+      "stations": [
+        {
+          "m": 1,
+          "center": {
+            "n": 30,
+            "p10": 13.229,
+            "median": 13.27,
+            "p90": 13.31,
+            "span": 0.081,
+            "ok": true
+          },
+          "left": {
+            "n": 29,
+            "p10": 13.198,
+            "median": 13.25,
+            "p90": 13.3,
+            "span": 0.102,
+            "ok": true
+          },
+          "right": {
+            "n": 29,
+            "p10": 13.238,
+            "median": 13.27,
+            "p90": 13.302,
+            "span": 0.064,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "sidewalk"
+            ],
+            "curb_m": 2.09373
+          }
+        },
+        {
+          "m": 3,
+          "center": {
+            "n": 31,
+            "p10": 13.07,
+            "median": 13.14,
+            "p90": 13.24,
+            "span": 0.17,
+            "ok": true
+          },
+          "left": {
+            "n": 31,
+            "p10": 13.07,
+            "median": 13.19,
+            "p90": 13.24,
+            "span": 0.17,
+            "ok": true
+          },
+          "right": {
+            "n": 28,
+            "p10": 13.087,
+            "median": 13.145,
+            "p90": 13.25,
+            "span": 0.163,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "sidewalk"
+            ],
+            "curb_m": 0.09375
+          }
+        },
+        {
+          "m": 5,
+          "center": {
+            "n": 27,
+            "p10": 13.07,
+            "median": 13.1,
+            "p90": 13.14,
+            "span": 0.07,
+            "ok": true
+          },
+          "left": {
+            "n": 42,
+            "p10": 13.07,
+            "median": 13.1,
+            "p90": 13.12,
+            "span": 0.05,
+            "ok": true
+          },
+          "right": {
+            "n": 31,
+            "p10": 13.08,
+            "median": 13.11,
+            "p90": 13.13,
+            "span": 0.05,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 1.90623
+          }
+        },
+        {
+          "m": 7,
+          "center": {
+            "n": 25,
+            "p10": 13.07,
+            "median": 13.09,
+            "p90": 13.11,
+            "span": 0.04,
+            "ok": true
+          },
+          "left": {
+            "n": 33,
+            "p10": 13.06,
+            "median": 13.08,
+            "p90": 13.11,
+            "span": 0.05,
+            "ok": true
+          },
+          "right": {
+            "n": 34,
+            "p10": 13.093,
+            "median": 13.11,
+            "p90": 13.15,
+            "span": 0.057,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 3.9062
+          }
+        },
+        {
+          "m": 9,
+          "center": {
+            "n": 47,
+            "p10": 13.06,
+            "median": 13.1,
+            "p90": 13.15,
+            "span": 0.09,
+            "ok": true
+          },
+          "left": {
+            "n": 35,
+            "p10": 13.06,
+            "median": 13.08,
+            "p90": 13.09,
+            "span": 0.03,
+            "ok": true
+          },
+          "right": {
+            "n": 38,
+            "p10": 13.09,
+            "median": 13.14,
+            "p90": 13.153,
+            "span": 0.063,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 3.94168
+          }
+        },
+        {
+          "m": 11,
+          "center": {
+            "n": 45,
+            "p10": 13.054,
+            "median": 13.07,
+            "p90": 13.09,
+            "span": 0.036,
+            "ok": true
+          },
+          "left": {
+            "n": 38,
+            "p10": 13.05,
+            "median": 13.06,
+            "p90": 13.08,
+            "span": 0.03,
+            "ok": true
+          },
+          "right": {
+            "n": 43,
+            "p10": 13.07,
+            "median": 13.1,
+            "p90": 13.138,
+            "span": 0.068,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 1.94169
+          }
+        },
+        {
+          "m": 13,
+          "center": {
+            "n": 21,
+            "p10": 13.07,
+            "median": 13.11,
+            "p90": 13.15,
+            "span": 0.08,
+            "ok": true
+          },
+          "left": {
+            "n": 17,
+            "p10": 13.052,
+            "median": 13.1,
+            "p90": 13.134,
+            "span": 0.082,
+            "ok": true
+          },
+          "right": {
+            "n": 17,
+            "p10": 13.09,
+            "median": 13.12,
+            "p90": 13.152,
+            "span": 0.062,
+            "ok": true
+          },
+          "plan": {
+            "tags": [],
+            "curb_m": 0.0583
+          }
+        },
+        {
+          "m": 15,
+          "center": {
+            "n": 25,
+            "p10": 13.016,
+            "median": 13.05,
+            "p90": 13.06,
+            "span": 0.044,
+            "ok": true
+          },
+          "left": {
+            "n": 23,
+            "p10": 12.99,
+            "median": 13.01,
+            "p90": 13.06,
+            "span": 0.07,
+            "ok": true
+          },
+          "right": {
+            "n": 34,
+            "p10": 13.01,
+            "median": 13.06,
+            "p90": 13.087,
+            "span": 0.077,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 0.26433
+          }
+        },
+        {
+          "m": 17,
+          "center": {
+            "n": 37,
+            "p10": 12.94,
+            "median": 12.97,
+            "p90": 12.99,
+            "span": 0.05,
+            "ok": true
+          },
+          "left": {
+            "n": 34,
+            "p10": 12.95,
+            "median": 12.97,
+            "p90": 12.99,
+            "span": 0.04,
+            "ok": true
+          },
+          "right": {
+            "n": 43,
+            "p10": 12.96,
+            "median": 12.98,
+            "p90": 13.01,
+            "span": 0.05,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 2.26428
+          }
+        },
+        {
+          "m": 19,
+          "center": {
+            "n": 41,
+            "p10": 12.91,
+            "median": 12.93,
+            "p90": 12.96,
+            "span": 0.05,
+            "ok": true
+          },
+          "left": {
+            "n": 42,
+            "p10": 12.91,
+            "median": 12.92,
+            "p90": 12.95,
+            "span": 0.04,
+            "ok": true
+          },
+          "right": {
+            "n": 44,
+            "p10": 12.92,
+            "median": 12.94,
+            "p90": 12.998,
+            "span": 0.078,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 4.26424
+          }
+        },
+        {
+          "m": 21,
+          "center": {
+            "n": 45,
+            "p10": 12.87,
+            "median": 12.9,
+            "p90": 12.926,
+            "span": 0.056,
+            "ok": true
+          },
+          "left": {
+            "n": 39,
+            "p10": 12.87,
+            "median": 12.89,
+            "p90": 12.912,
+            "span": 0.042,
+            "ok": true
+          },
+          "right": {
+            "n": 42,
+            "p10": 12.89,
+            "median": 12.91,
+            "p90": 12.929,
+            "span": 0.039,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 3.26841
+          }
+        },
+        {
+          "m": 23,
+          "center": {
+            "n": 35,
+            "p10": 12.82,
+            "median": 12.85,
+            "p90": 12.87,
+            "span": 0.05,
+            "ok": true
+          },
+          "left": {
+            "n": 44,
+            "p10": 12.803,
+            "median": 12.83,
+            "p90": 12.86,
+            "span": 0.057,
+            "ok": true
+          },
+          "right": {
+            "n": 43,
+            "p10": 12.85,
+            "median": 12.88,
+            "p90": 12.9,
+            "span": 0.05,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 1.26844
+          }
+        },
+        {
+          "m": 25,
+          "center": {
+            "n": 34,
+            "p10": 12.88,
+            "median": 13.005,
+            "p90": 13.037,
+            "span": 0.157,
+            "ok": true
+          },
+          "left": {
+            "n": 47,
+            "p10": 12.926,
+            "median": 12.99,
+            "p90": 13.024,
+            "span": 0.098,
+            "ok": true
+          },
+          "right": {
+            "n": 39,
+            "p10": 12.888,
+            "median": 13.02,
+            "p90": 13.052,
+            "span": 0.164,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "sidewalk"
+            ],
+            "curb_m": 0.73153
+          }
+        }
+      ],
+      "remainder": {
+        "n": 21,
+        "p10": 13.04,
+        "median": 13.06,
+        "p90": 13.09,
+        "span": 0.05,
+        "ok": true
+      },
+      "reference": 12.9,
+      "terminal_count": 3,
+      "rise": -0.39,
+      "pose": {
+        "area": "union_square",
+        "key": "bankfront",
+        "bin": "1017788",
+        "eye": [
+          39,
+          -32,
+          1.65
+        ],
+        "target": [
+          64.6118,
+          -45.95685,
+          9
+        ],
+        "name": "Union Square East \u00b7 west front",
+        "note": "2024 envelope, facing the colonnade line. Columns and curb access unverified."
+      }
+    },
+    "bankcorner": {
+      "reach": 39.90541,
+      "plan": {
+        "tags": [
+          "sidewalk"
+        ],
+        "curb_m": 1.19476
+      },
+      "eye": {
+        "n": 66,
+        "p10": 13.29,
+        "median": 13.34,
+        "p90": 13.36,
+        "span": 0.07,
+        "ok": true,
+        "q": 4
+      },
+      "small": {
+        "n": 14,
+        "p10": 13.32,
+        "median": 13.34,
+        "p90": 13.357,
+        "span": 0.037,
+        "ok": true,
+        "q": 4
+      },
+      "large": {
+        "n": 264,
+        "p10": 13.23,
+        "median": 13.34,
+        "p90": 13.37,
+        "span": 0.14,
+        "ok": true,
+        "q": 4
+      },
+      "offsets": {
+        "E": {
+          "n": 73,
+          "p10": 13.24,
+          "median": 13.33,
+          "p90": 13.35,
+          "span": 0.11,
+          "ok": true,
+          "q": 4
+        },
+        "N": {
+          "n": 64,
+          "p10": 13.32,
+          "median": 13.34,
+          "p90": 13.36,
+          "span": 0.04,
+          "ok": true,
+          "q": 4
+        },
+        "W": {
+          "n": 68,
+          "p10": 13.31,
+          "median": 13.35,
+          "p90": 13.37,
+          "span": 0.06,
+          "ok": true,
+          "q": 4
+        },
+        "S": {
+          "n": 66,
+          "p10": 13.24,
+          "median": 13.33,
+          "p90": 13.35,
+          "span": 0.11,
+          "ok": true,
+          "q": 4
+        }
+      },
+      "spread": 0.02,
+      "shift_flag": false,
+      "stations": [
+        {
+          "m": 1,
+          "center": {
+            "n": 38,
+            "p10": 13.274,
+            "median": 13.33,
+            "p90": 13.35,
+            "span": 0.076,
+            "ok": true
+          },
+          "left": {
+            "n": 36,
+            "p10": 13.32,
+            "median": 13.35,
+            "p90": 13.37,
+            "span": 0.05,
+            "ok": true
+          },
+          "right": {
+            "n": 39,
+            "p10": 13.198,
+            "median": 13.23,
+            "p90": 13.266,
+            "span": 0.068,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "sidewalk"
+            ],
+            "curb_m": 0.45574
+          }
+        },
+        {
+          "m": 3,
+          "center": {
+            "n": 41,
+            "p10": 13.22,
+            "median": 13.25,
+            "p90": 13.27,
+            "span": 0.05,
+            "ok": true
+          },
+          "left": {
+            "n": 48,
+            "p10": 13.254,
+            "median": 13.35,
+            "p90": 13.37,
+            "span": 0.116,
+            "ok": true
+          },
+          "right": {
+            "n": 31,
+            "p10": 13.22,
+            "median": 13.24,
+            "p90": 13.25,
+            "span": 0.03,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 1.02231
+          }
+        },
+        {
+          "m": 5,
+          "center": {
+            "n": 46,
+            "p10": 13.23,
+            "median": 13.26,
+            "p90": 13.28,
+            "span": 0.05,
+            "ok": true
+          },
+          "left": {
+            "n": 51,
+            "p10": 13.23,
+            "median": 13.25,
+            "p90": 13.28,
+            "span": 0.05,
+            "ok": true
+          },
+          "right": {
+            "n": 40,
+            "p10": 13.258,
+            "median": 13.28,
+            "p90": 13.3,
+            "span": 0.042,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 2.50035
+          }
+        },
+        {
+          "m": 7,
+          "center": {
+            "n": 51,
+            "p10": 13.25,
+            "median": 13.27,
+            "p90": 13.29,
+            "span": 0.04,
+            "ok": true
+          },
+          "left": {
+            "n": 38,
+            "p10": 13.237,
+            "median": 13.27,
+            "p90": 13.29,
+            "span": 0.053,
+            "ok": true
+          },
+          "right": {
+            "n": 45,
+            "p10": 13.28,
+            "median": 13.3,
+            "p90": 13.32,
+            "span": 0.04,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 3.9784
+          }
+        },
+        {
+          "m": 9,
+          "center": {
+            "n": 34,
+            "p10": 13.29,
+            "median": 13.33,
+            "p90": 13.35,
+            "span": 0.06,
+            "ok": true
+          },
+          "left": {
+            "n": 32,
+            "p10": 13.24,
+            "median": 13.26,
+            "p90": 13.31,
+            "span": 0.07,
+            "ok": true
+          },
+          "right": {
+            "n": 39,
+            "p10": 13.308,
+            "median": 13.35,
+            "p90": 13.37,
+            "span": 0.062,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 5.05956
+          }
+        },
+        {
+          "m": 11,
+          "center": {
+            "n": 46,
+            "p10": 13.32,
+            "median": 13.36,
+            "p90": 13.38,
+            "span": 0.06,
+            "ok": true
+          },
+          "left": {
+            "n": 36,
+            "p10": 13.295,
+            "median": 13.33,
+            "p90": 13.345,
+            "span": 0.05,
+            "ok": true
+          },
+          "right": {
+            "n": 33,
+            "p10": 13.342,
+            "median": 13.37,
+            "p90": 13.39,
+            "span": 0.048,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 4.04242
+          }
+        },
+        {
+          "m": 13,
+          "center": {
+            "n": 45,
+            "p10": 13.344,
+            "median": 13.36,
+            "p90": 13.39,
+            "span": 0.046,
+            "ok": true
+          },
+          "left": {
+            "n": 38,
+            "p10": 13.29,
+            "median": 13.35,
+            "p90": 13.353,
+            "span": 0.063,
+            "ok": true
+          },
+          "right": {
+            "n": 43,
+            "p10": 13.36,
+            "median": 13.38,
+            "p90": 13.39,
+            "span": 0.03,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 3.71424
+          }
+        },
+        {
+          "m": 15,
+          "center": {
+            "n": 38,
+            "p10": 13.327,
+            "median": 13.36,
+            "p90": 13.37,
+            "span": 0.043,
+            "ok": true
+          },
+          "left": {
+            "n": 37,
+            "p10": 13.296,
+            "median": 13.32,
+            "p90": 13.34,
+            "span": 0.044,
+            "ok": true
+          },
+          "right": {
+            "n": 45,
+            "p10": 13.354,
+            "median": 13.37,
+            "p90": 13.38,
+            "span": 0.026,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 4.1967
+          }
+        },
+        {
+          "m": 17,
+          "center": {
+            "n": 38,
+            "p10": 13.3,
+            "median": 13.33,
+            "p90": 13.36,
+            "span": 0.06,
+            "ok": true
+          },
+          "left": {
+            "n": 32,
+            "p10": 13.252,
+            "median": 13.3,
+            "p90": 13.33,
+            "span": 0.078,
+            "ok": true
+          },
+          "right": {
+            "n": 39,
+            "p10": 13.3,
+            "median": 13.33,
+            "p90": 13.36,
+            "span": 0.06,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 5.3052
+          }
+        },
+        {
+          "m": 19,
+          "center": {
+            "n": 40,
+            "p10": 13.229,
+            "median": 13.25,
+            "p90": 13.301,
+            "span": 0.072,
+            "ok": true
+          },
+          "left": {
+            "n": 36,
+            "p10": 13.24,
+            "median": 13.275,
+            "p90": 13.315,
+            "span": 0.075,
+            "ok": true
+          },
+          "right": {
+            "n": 36,
+            "p10": 13.21,
+            "median": 13.24,
+            "p90": 13.305,
+            "span": 0.095,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 6.77795
+          }
+        },
+        {
+          "m": 21,
+          "center": {
+            "n": 40,
+            "p10": 13.17,
+            "median": 13.19,
+            "p90": 13.23,
+            "span": 0.06,
+            "ok": true
+          },
+          "left": {
+            "n": 41,
+            "p10": 13.17,
+            "median": 13.19,
+            "p90": 13.25,
+            "span": 0.08,
+            "ok": true
+          },
+          "right": {
+            "n": 41,
+            "p10": 13.17,
+            "median": 13.2,
+            "p90": 13.22,
+            "span": 0.05,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 8.40937
+          }
+        },
+        {
+          "m": 23,
+          "center": {
+            "n": 40,
+            "p10": 13.14,
+            "median": 13.16,
+            "p90": 13.18,
+            "span": 0.04,
+            "ok": true
+          },
+          "left": {
+            "n": 46,
+            "p10": 13.13,
+            "median": 13.15,
+            "p90": 13.18,
+            "span": 0.05,
+            "ok": true
+          },
+          "right": {
+            "n": 49,
+            "p10": 13.14,
+            "median": 13.16,
+            "p90": 13.21,
+            "span": 0.07,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 7.78054
+          }
+        },
+        {
+          "m": 25,
+          "center": {
+            "n": 41,
+            "p10": 13.11,
+            "median": 13.13,
+            "p90": 13.16,
+            "span": 0.05,
+            "ok": true
+          },
+          "left": {
+            "n": 49,
+            "p10": 13.09,
+            "median": 13.13,
+            "p90": 13.17,
+            "span": 0.08,
+            "ok": true
+          },
+          "right": {
+            "n": 46,
+            "p10": 13.1,
+            "median": 13.13,
+            "p90": 13.14,
+            "span": 0.04,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 7.49997
+          }
+        },
+        {
+          "m": 27,
+          "center": {
+            "n": 42,
+            "p10": 13.091,
+            "median": 13.12,
+            "p90": 13.14,
+            "span": 0.049,
+            "ok": true
+          },
+          "left": {
+            "n": 41,
+            "p10": 13.07,
+            "median": 13.08,
+            "p90": 13.11,
+            "span": 0.04,
+            "ok": true
+          },
+          "right": {
+            "n": 36,
+            "p10": 13.08,
+            "median": 13.1,
+            "p90": 13.115,
+            "span": 0.035,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 6.41798
+          }
+        },
+        {
+          "m": 29,
+          "center": {
+            "n": 37,
+            "p10": 13.06,
+            "median": 13.08,
+            "p90": 13.104,
+            "span": 0.044,
+            "ok": true
+          },
+          "left": {
+            "n": 43,
+            "p10": 13.05,
+            "median": 13.06,
+            "p90": 13.08,
+            "span": 0.03,
+            "ok": true
+          },
+          "right": {
+            "n": 35,
+            "p10": 13.09,
+            "median": 13.12,
+            "p90": 13.14,
+            "span": 0.05,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 4.49141
+          }
+        },
+        {
+          "m": 31,
+          "center": {
+            "n": 40,
+            "p10": 13.05,
+            "median": 13.07,
+            "p90": 13.09,
+            "span": 0.04,
+            "ok": true
+          },
+          "left": {
+            "n": 35,
+            "p10": 12.978,
+            "median": 13.04,
+            "p90": 13.06,
+            "span": 0.082,
+            "ok": true
+          },
+          "right": {
+            "n": 47,
+            "p10": 13.086,
+            "median": 13.1,
+            "p90": 13.12,
+            "span": 0.034,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 2.60381
+          }
+        },
+        {
+          "m": 33,
+          "center": {
+            "n": 47,
+            "p10": 13.02,
+            "median": 13.05,
+            "p90": 13.13,
+            "span": 0.11,
+            "ok": true
+          },
+          "left": {
+            "n": 34,
+            "p10": 12.953,
+            "median": 13.075,
+            "p90": 13.14,
+            "span": 0.187,
+            "ok": true
+          },
+          "right": {
+            "n": 46,
+            "p10": 13.04,
+            "median": 13.07,
+            "p90": 13.1,
+            "span": 0.06,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 0.79529
+          }
+        },
+        {
+          "m": 35,
+          "center": {
+            "n": 39,
+            "p10": 13.08,
+            "median": 13.15,
+            "p90": 13.17,
+            "span": 0.09,
+            "ok": true
+          },
+          "left": {
+            "n": 45,
+            "p10": 13.14,
+            "median": 13.16,
+            "p90": 13.18,
+            "span": 0.04,
+            "ok": true
+          },
+          "right": {
+            "n": 34,
+            "p10": 13.01,
+            "median": 13.03,
+            "p90": 13.134,
+            "span": 0.124,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "sidewalk"
+            ],
+            "curb_m": 0.78674
+          }
+        }
+      ],
+      "remainder": {
+        "n": 38,
+        "p10": 13.16,
+        "median": 13.18,
+        "p90": 13.193,
+        "span": 0.033,
+        "ok": true
+      },
+      "reference": 13.07,
+      "terminal_count": 3,
+      "rise": -0.27,
+      "pose": {
+        "area": "union_square",
+        "key": "bankcorner",
+        "bin": "1017788",
+        "eye": [
+          24,
+          -62,
+          1.65
+        ],
+        "target": [
+          63.2938,
+          -55.0402,
+          8.5
+        ],
+        "name": "East 15th \u00b7 two faces",
+        "note": "Compare the west front at left and street return at right with Wurts, May 1907 issue. Modern mass, unmatched pose."
+      }
+    },
+    "north31": {
+      "reach": 19.99404,
+      "plan": {
+        "tags": [
+          "sidewalk"
+        ],
+        "curb_m": 0.43787
+      },
+      "eye": {
+        "n": 17,
+        "p10": 12.532,
+        "median": 12.59,
+        "p90": 12.644,
+        "span": 0.112,
+        "ok": true,
+        "q": 4
+      },
+      "small": {
+        "n": 4,
+        "p10": 12.54,
+        "median": 12.565,
+        "p90": 12.59,
+        "span": 0.05,
+        "ok": false,
+        "q": 3
+      },
+      "large": {
+        "n": 77,
+        "p10": 12.52,
+        "median": 12.6,
+        "p90": 12.67,
+        "span": 0.15,
+        "ok": true,
+        "q": 4
+      },
+      "offsets": {
+        "E": {
+          "n": 11,
+          "p10": 12.54,
+          "median": 12.59,
+          "p90": 12.65,
+          "span": 0.11,
+          "ok": true,
+          "q": 4
+        },
+        "N": {
+          "n": 16,
+          "p10": 12.505,
+          "median": 12.53,
+          "p90": 12.565,
+          "span": 0.06,
+          "ok": true,
+          "q": 4
+        },
+        "W": {
+          "n": 28,
+          "p10": 12.52,
+          "median": 12.6,
+          "p90": 12.67,
+          "span": 0.15,
+          "ok": true,
+          "q": 4
+        },
+        "S": {
+          "n": 21,
+          "p10": 12.54,
+          "median": 12.61,
+          "p90": 12.65,
+          "span": 0.11,
+          "ok": true,
+          "q": 4
+        }
+      },
+      "spread": 0.08,
+      "shift_flag": false,
+      "stations": [
+        {
+          "m": 1,
+          "center": {
+            "n": 10,
+            "p10": 12.506,
+            "median": 12.53,
+            "p90": 12.545,
+            "span": 0.039,
+            "ok": true
+          },
+          "left": {
+            "n": 16,
+            "p10": 12.525,
+            "median": 12.555,
+            "p90": 12.6,
+            "span": 0.075,
+            "ok": true
+          },
+          "right": {
+            "n": 3,
+            "p10": 12.532,
+            "median": 12.54,
+            "p90": 12.556,
+            "span": 0.024,
+            "ok": false
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 0.51661
+          }
+        },
+        {
+          "m": 3,
+          "center": {
+            "n": 10,
+            "p10": 12.5,
+            "median": 12.555,
+            "p90": 12.622,
+            "span": 0.122,
+            "ok": true
+          },
+          "left": {
+            "n": 18,
+            "p10": 12.507,
+            "median": 12.535,
+            "p90": 12.563,
+            "span": 0.056,
+            "ok": true
+          },
+          "right": {
+            "n": 14,
+            "p10": 12.553,
+            "median": 12.59,
+            "p90": 12.617,
+            "span": 0.064,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 2.42559
+          }
+        },
+        {
+          "m": 5,
+          "center": {
+            "n": 23,
+            "p10": 12.56,
+            "median": 12.59,
+            "p90": 12.628,
+            "span": 0.068,
+            "ok": true
+          },
+          "left": {
+            "n": 22,
+            "p10": 12.54,
+            "median": 12.565,
+            "p90": 12.589,
+            "span": 0.049,
+            "ok": true
+          },
+          "right": {
+            "n": 18,
+            "p10": 12.604,
+            "median": 12.625,
+            "p90": 12.653,
+            "span": 0.049,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 4.33456
+          }
+        },
+        {
+          "m": 7,
+          "center": {
+            "n": 22,
+            "p10": 12.541,
+            "median": 12.585,
+            "p90": 12.62,
+            "span": 0.079,
+            "ok": true
+          },
+          "left": {
+            "n": 19,
+            "p10": 12.548,
+            "median": 12.57,
+            "p90": 12.602,
+            "span": 0.054,
+            "ok": true
+          },
+          "right": {
+            "n": 3,
+            "p10": 12.606,
+            "median": 12.63,
+            "p90": 12.662,
+            "span": 0.056,
+            "ok": false
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 5.91264
+          }
+        },
+        {
+          "m": 9,
+          "center": {
+            "n": 22,
+            "p10": 12.461,
+            "median": 12.495,
+            "p90": 12.53,
+            "span": 0.069,
+            "ok": true
+          },
+          "left": {
+            "n": 26,
+            "p10": 12.47,
+            "median": 12.51,
+            "p90": 12.555,
+            "span": 0.085,
+            "ok": true
+          },
+          "right": {
+            "n": 8,
+            "p10": 12.5,
+            "median": 12.51,
+            "p90": 12.543,
+            "span": 0.043,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 4.00718
+          }
+        },
+        {
+          "m": 11,
+          "center": {
+            "n": 23,
+            "p10": 12.402,
+            "median": 12.44,
+            "p90": 12.488,
+            "span": 0.086,
+            "ok": true
+          },
+          "left": {
+            "n": 31,
+            "p10": 12.44,
+            "median": 12.45,
+            "p90": 12.49,
+            "span": 0.05,
+            "ok": true
+          },
+          "right": {
+            "n": 9,
+            "p10": 12.37,
+            "median": 12.39,
+            "p90": 12.46,
+            "span": 0.09,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 2.10172
+          }
+        },
+        {
+          "m": 13,
+          "center": {
+            "n": 28,
+            "p10": 12.36,
+            "median": 12.395,
+            "p90": 12.463,
+            "span": 0.103,
+            "ok": true
+          },
+          "left": {
+            "n": 7,
+            "p10": 12.38,
+            "median": 12.41,
+            "p90": 12.434,
+            "span": 0.054,
+            "ok": true
+          },
+          "right": {
+            "n": 15,
+            "p10": 12.41,
+            "median": 12.47,
+            "p90": 12.522,
+            "span": 0.112,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 0.19626
+          }
+        },
+        {
+          "m": 15,
+          "center": {
+            "n": 30,
+            "p10": 12.48,
+            "median": 12.51,
+            "p90": 12.54,
+            "span": 0.06,
+            "ok": true
+          },
+          "left": {
+            "n": 31,
+            "p10": 12.42,
+            "median": 12.47,
+            "p90": 12.52,
+            "span": 0.1,
+            "ok": true
+          },
+          "right": {
+            "n": 23,
+            "p10": 12.492,
+            "median": 12.52,
+            "p90": 12.538,
+            "span": 0.046,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "sidewalk"
+            ],
+            "curb_m": 1.7092
+          }
+        }
+      ],
+      "remainder": {
+        "n": 30,
+        "p10": 12.52,
+        "median": 12.56,
+        "p90": 12.591,
+        "span": 0.071,
+        "ok": true
+      },
+      "reference": 12.44,
+      "terminal_count": 3,
+      "rise": -0.15,
+      "pose": {
+        "area": "astoria_33_31",
+        "key": "north31",
+        "bin": "4009053",
+        "eye": [
+          13.25568,
+          -16.35766,
+          1.65
+        ],
+        "target": [
+          17.8539,
+          3.10045,
+          3.85
+        ],
+        "name": "33-01 \u00b7 north side of 31 Avenue",
+        "note": "Look across the avenue from the south. Address point identifies the building only."
+      }
+    },
+    "south31": {
+      "reach": 18.99433,
+      "plan": {
+        "tags": [
+          "sidewalk"
+        ],
+        "curb_m": 0.40373
+      },
+      "eye": {
+        "n": 52,
+        "p10": 12.2,
+        "median": 12.27,
+        "p90": 12.34,
+        "span": 0.14,
+        "ok": true,
+        "q": 4
+      },
+      "small": {
+        "n": 12,
+        "p10": 12.201,
+        "median": 12.27,
+        "p90": 12.328,
+        "span": 0.127,
+        "ok": true,
+        "q": 4
+      },
+      "large": {
+        "n": 199,
+        "p10": 12.22,
+        "median": 12.33,
+        "p90": 12.412,
+        "span": 0.192,
+        "ok": true,
+        "q": 4
+      },
+      "offsets": {
+        "E": {
+          "n": 45,
+          "p10": 12.204,
+          "median": 12.33,
+          "p90": 12.396,
+          "span": 0.192,
+          "ok": true,
+          "q": 4
+        },
+        "N": {
+          "n": 50,
+          "p10": 12.21,
+          "median": 12.33,
+          "p90": 12.37,
+          "span": 0.16,
+          "ok": true,
+          "q": 4
+        },
+        "W": {
+          "n": 48,
+          "p10": 12.19,
+          "median": 12.27,
+          "p90": 12.333,
+          "span": 0.143,
+          "ok": true,
+          "q": 4
+        },
+        "S": {
+          "n": 52,
+          "p10": 12.201,
+          "median": 12.27,
+          "p90": 12.349,
+          "span": 0.148,
+          "ok": true,
+          "q": 4
+        }
+      },
+      "spread": 0.06,
+      "shift_flag": false,
+      "stations": [
+        {
+          "m": 1,
+          "center": {
+            "n": 29,
+            "p10": 12.198,
+            "median": 12.26,
+            "p90": 12.352,
+            "span": 0.154,
+            "ok": true
+          },
+          "left": {
+            "n": 28,
+            "p10": 12.24,
+            "median": 12.295,
+            "p90": 12.409,
+            "span": 0.169,
+            "ok": true
+          },
+          "right": {
+            "n": 26,
+            "p10": 12.245,
+            "median": 12.32,
+            "p90": 12.39,
+            "span": 0.145,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 0.55923
+          }
+        },
+        {
+          "m": 3,
+          "center": {
+            "n": 23,
+            "p10": 12.352,
+            "median": 12.4,
+            "p90": 12.436,
+            "span": 0.084,
+            "ok": true
+          },
+          "left": {
+            "n": 20,
+            "p10": 12.308,
+            "median": 12.38,
+            "p90": 12.4,
+            "span": 0.092,
+            "ok": true
+          },
+          "right": {
+            "n": 32,
+            "p10": 12.381,
+            "median": 12.44,
+            "p90": 12.46,
+            "span": 0.079,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 2.48514
+          }
+        },
+        {
+          "m": 5,
+          "center": {
+            "n": 27,
+            "p10": 12.42,
+            "median": 12.47,
+            "p90": 12.534,
+            "span": 0.114,
+            "ok": true
+          },
+          "left": {
+            "n": 26,
+            "p10": 12.41,
+            "median": 12.46,
+            "p90": 12.495,
+            "span": 0.085,
+            "ok": true
+          },
+          "right": {
+            "n": 26,
+            "p10": 12.47,
+            "median": 12.52,
+            "p90": 12.54,
+            "span": 0.07,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 4.41104
+          }
+        },
+        {
+          "m": 7,
+          "center": {
+            "n": 30,
+            "p10": 12.537,
+            "median": 12.57,
+            "p90": 12.6,
+            "span": 0.063,
+            "ok": true
+          },
+          "left": {
+            "n": 35,
+            "p10": 12.514,
+            "median": 12.58,
+            "p90": 12.61,
+            "span": 0.096,
+            "ok": true
+          },
+          "right": {
+            "n": 22,
+            "p10": 12.531,
+            "median": 12.57,
+            "p90": 12.59,
+            "span": 0.059,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 5.86005
+          }
+        },
+        {
+          "m": 9,
+          "center": {
+            "n": 22,
+            "p10": 12.522,
+            "median": 12.55,
+            "p90": 12.59,
+            "span": 0.068,
+            "ok": true
+          },
+          "left": {
+            "n": 25,
+            "p10": 12.54,
+            "median": 12.56,
+            "p90": 12.596,
+            "span": 0.056,
+            "ok": true
+          },
+          "right": {
+            "n": 35,
+            "p10": 12.52,
+            "median": 12.54,
+            "p90": 12.58,
+            "span": 0.06,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 3.93145
+          }
+        },
+        {
+          "m": 11,
+          "center": {
+            "n": 22,
+            "p10": 12.473,
+            "median": 12.525,
+            "p90": 12.558,
+            "span": 0.085,
+            "ok": true
+          },
+          "left": {
+            "n": 24,
+            "p10": 12.53,
+            "median": 12.54,
+            "p90": 12.584,
+            "span": 0.054,
+            "ok": true
+          },
+          "right": {
+            "n": 31,
+            "p10": 12.43,
+            "median": 12.47,
+            "p90": 12.52,
+            "span": 0.09,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 2.00285
+          }
+        },
+        {
+          "m": 13,
+          "center": {
+            "n": 20,
+            "p10": 12.45,
+            "median": 12.505,
+            "p90": 12.59,
+            "span": 0.14,
+            "ok": true
+          },
+          "left": {
+            "n": 5,
+            "p10": 12.514,
+            "median": 12.54,
+            "p90": 12.592,
+            "span": 0.078,
+            "ok": true
+          },
+          "right": {
+            "n": 25,
+            "p10": 12.43,
+            "median": 12.5,
+            "p90": 12.536,
+            "span": 0.106,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "roadbed"
+            ],
+            "curb_m": 0.07424
+          }
+        },
+        {
+          "m": 15,
+          "center": {
+            "n": 25,
+            "p10": 12.6,
+            "median": 12.63,
+            "p90": 12.65,
+            "span": 0.05,
+            "ok": true
+          },
+          "left": {
+            "n": 28,
+            "p10": 12.61,
+            "median": 12.64,
+            "p90": 12.66,
+            "span": 0.05,
+            "ok": true
+          },
+          "right": {
+            "n": 30,
+            "p10": 12.569,
+            "median": 12.6,
+            "p90": 12.64,
+            "span": 0.071,
+            "ok": true
+          },
+          "plan": {
+            "tags": [
+              "sidewalk"
+            ],
+            "curb_m": 1.85436
+          }
+        }
+      ],
+      "remainder": {
+        "n": 20,
+        "p10": 12.669,
+        "median": 12.67,
+        "p90": 12.682,
+        "span": 0.013,
+        "ok": true
+      },
+      "reference": 12.5375,
+      "terminal_count": 4,
+      "rise": 0.2675,
+      "pose": {
+        "area": "astoria_33_31",
+        "key": "south31",
+        "bin": "4008898",
+        "eye": [
+          10.4483,
+          0.47283,
+          1.65
+        ],
+        "target": [
+          5.4375,
+          -17.84865,
+          5.25
+        ],
+        "name": "33-02 \u00b7 south side of 31 Avenue",
+        "note": "Look across the avenue from the north. Door position, grade and current sightline unverified."
+      }
+    }
+  }
+}

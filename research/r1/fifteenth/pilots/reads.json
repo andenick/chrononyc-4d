@@ -1,0 +1,15 @@
+{
+  "purpose":"Context only. Visual landmark scale compared with prior DCP axes after reading enlarged USGS windows. No survey control or registration adjustment. All coordinates continuous from NW of the displayed 768-pixel maps.",
+  "resolution":"Approximate road ribbon centers by eye. A radius of 6 px is an exploratory reading allowance, larger streets and bends may exceed it.",
+  "crop":"Scale staged PNG by 2 by nearest pixel center for inspection, overlay 25 source pixel dots, crop x 300 through 1219 and y 320 through 1189 of enlarged image. The recorded values undo that crop and scale.",
+  "charlotte_st":[
+    ["Charlotte Street","Crotona Park East",305.5,291.5],
+    ["Charlotte Street","Boston Road",330,371.5]
+  ],
+  "eastern_pkwy":[
+    ["Vanderbilt Avenue","Eastern Parkway",430,394],
+    ["Vanderbilt Avenue","St. John's Place",441,315],
+    ["Vanderbilt Avenue","Sterling Place",459,248]
+  ],
+  "negative":"Printed cross near 143 approximately (262,375). Do not use this as a survey fix for the Arch."
+}

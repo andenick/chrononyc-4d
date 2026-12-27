@@ -1,0 +1,1267 @@
+{
+  "public": false,
+  "accepted": false,
+  "lon": -73.9685,
+  "lat": 40.6735,
+  "base": [
+    -118.805675,
+    -55.922059
+  ],
+  "top": 29.6,
+  "tile_height": 27.8,
+  "vertices": 559,
+  "triangles": 712,
+  "shader": {
+    "bundle": "index-_r3bGzYJ.js",
+    "sha256": "ab4e50e09992f507ffdb8e6fe4a1a11c904ca2165aa0b1d6e3e9a0b03507a577",
+    "fragment": "703ecad41ed8353048508f62927bb773b1cb54817f4ec36aeee5ec5dcabfe3e4",
+    "samplers": [
+      "uPrimaryBwTex",
+      "uPrimaryColorTex",
+      "uCompareTex",
+      "uSplatTex"
+    ]
+  },
+  "grids": {
+    "controls": 16,
+    "prior_loo_m": 1.54,
+    "marks": {
+      "west": {
+        "review": [
+          -3.201647,
+          0.104228
+        ],
+        "unwarped": [
+          -3.011577,
+          0.350008
+        ],
+        "registered": [
+          -1.382818,
+          3.808538
+        ]
+      },
+      "east": {
+        "review": [
+          12.381127,
+          1.397482
+        ],
+        "unwarped": [
+          12.548834,
+          1.637365
+        ],
+        "registered": [
+          14.223585,
+          5.252342
+        ]
+      },
+      "tip": {
+        "review": [
+          5.888304,
+          29.849079
+        ],
+        "unwarped": [
+          6.065329,
+          29.959213
+        ],
+        "registered": [
+          7.147003,
+          33.088888
+        ]
+      }
+    },
+    "tracks": {
+      "review": {
+        "midpoint": [
+          4.58974,
+          0.750855
+        ],
+        "tip": [
+          5.888304,
+          29.849079
+        ],
+        "displacement": [
+          1.298564,
+          29.098224
+        ]
+      },
+      "unwarped": {
+        "midpoint": [
+          4.768628,
+          0.993686
+        ],
+        "tip": [
+          6.065329,
+          29.959213
+        ],
+        "displacement": [
+          1.2967,
+          28.965526
+        ]
+      },
+      "registered": {
+        "midpoint": [
+          6.420384,
+          4.53044
+        ],
+        "tip": [
+          7.147003,
+          33.088888
+        ],
+        "displacement": [
+          0.72662,
+          28.558448
+        ]
+      }
+    }
+  },
+  "cases": {
+    "32-9": {
+      "solar_min": 540,
+      "doy": 32,
+      "utc": "1924-02-01T14:09:30+00:00",
+      "enu": [
+        0.674939,
+        -0.666044,
+        0.317556
+      ],
+      "az": 134.619963,
+      "elevation": 18.515216,
+      "error_deg": 0.008625,
+      "plus30_deg": 7.16584,
+      "east_reversed_deg": 84.890226,
+      "daylight": true,
+      "three": {
+        "max_error_m": 7.944109290391274e-14,
+        "outside": 0,
+        "plane_outside": 0
+      },
+      "zero": {
+        "crown": [
+          -61.309591,
+          63.069932
+        ],
+        "north": [
+          -61.309591,
+          63.069932
+        ],
+        "area_m2": 2274.134696,
+        "fixed_crown_m": 74.960924,
+        "relative_crown_m": 71.230783,
+        "fixed_distance_to_boundary_m": 12.244789,
+        "fixed_inside": false
+      },
+      "neutral": {
+        "crown": [
+          -61.692165,
+          63.447464
+        ],
+        "north": [
+          -61.692165,
+          63.447464
+        ],
+        "area_m2": 2274.134696,
+        "fixed_crown_m": 75.471378,
+        "relative_crown_m": 71.747254,
+        "fixed_distance_to_boundary_m": 12.244789,
+        "fixed_inside": false
+      },
+      "tip_translation": [
+        -63.294838,
+        62.460701
+      ],
+      "translation_loss_if_tile_height": 5.37489,
+      "tilt_max_shift_m": {
+        "-0.01": 1.935161,
+        "0.01": 1.855652
+      }
+    },
+    "32-12": {
+      "solar_min": 720,
+      "doy": 32,
+      "utc": "1924-02-01T17:09:31+00:00",
+      "enu": [
+        0.0,
+        -0.847929,
+        0.530111
+      ],
+      "az": 180.0,
+      "elevation": 32.012924,
+      "error_deg": 0.008669,
+      "plus30_deg": 7.167263,
+      "east_reversed_deg": 0.008669,
+      "daylight": true,
+      "three": {
+        "max_error_m": 3.552713678800501e-14,
+        "outside": 0,
+        "plane_outside": 0
+      },
+      "zero": {
+        "crown": [
+          1.602672,
+          48.332899
+        ],
+        "north": [
+          2.196171,
+          48.670239
+        ],
+        "area_m2": 1179.558756,
+        "fixed_crown_m": 18.973713,
+        "relative_crown_m": 19.236704,
+        "fixed_distance_to_boundary_m": 7.598571,
+        "fixed_inside": true
+      },
+      "neutral": {
+        "crown": [
+          1.602672,
+          48.620815
+        ],
+        "north": [
+          2.196171,
+          48.958155
+        ],
+        "area_m2": 1179.558756,
+        "fixed_crown_m": 19.254298,
+        "relative_crown_m": 19.524584,
+        "fixed_distance_to_boundary_m": 7.634467,
+        "fixed_inside": true
+      },
+      "tip_translation": [
+        -0.0,
+        47.634051
+      ],
+      "translation_loss_if_tile_height": 2.879157,
+      "tilt_max_shift_m": {
+        "-0.01": 0.790347,
+        "0.01": 0.765461
+      }
+    },
+    "32-15": {
+      "solar_min": 900,
+      "doy": 32,
+      "utc": "1924-02-01T20:09:32+00:00",
+      "enu": [
+        -0.675197,
+        -0.665325,
+        0.318514
+      ],
+      "az": 225.42192,
+      "elevation": 18.573104,
+      "error_deg": 0.008712,
+      "plus30_deg": 7.168687,
+      "east_reversed_deg": 84.945982,
+      "daylight": true,
+      "three": {
+        "max_error_m": 5.0242958677880804e-14,
+        "outside": 0,
+        "plane_outside": 0
+      },
+      "zero": {
+        "crown": [
+          64.349699,
+          62.816404
+        ],
+        "north": [
+          64.349699,
+          62.816404
+        ],
+        "area_m2": 2145.354779,
+        "fixed_crown_m": 67.116046,
+        "relative_crown_m": 71.500657,
+        "fixed_distance_to_boundary_m": 5.096663,
+        "fixed_inside": false
+      },
+      "neutral": {
+        "crown": [
+          64.731269,
+          63.192395
+        ],
+        "north": [
+          64.731269,
+          63.192395
+        ],
+        "area_m2": 2145.354779,
+        "fixed_crown_m": 67.633242,
+        "relative_crown_m": 72.014603,
+        "fixed_distance_to_boundary_m": 5.096663,
+        "fixed_inside": false
+      },
+      "tip_translation": [
+        63.128596,
+        62.205631
+      ],
+      "translation_loss_if_tile_height": 5.35691,
+      "tilt_max_shift_m": {
+        "-0.01": 1.920766,
+        "0.01": 1.842164
+      }
+    },
+    "80-9": {
+      "solar_min": 540,
+      "doy": 80,
+      "utc": "1924-03-20T14:03:26+00:00",
+      "enu": [
+        0.707105,
+        -0.462455,
+        0.534918
+      ],
+      "az": 123.185139,
+      "elevation": 32.338384,
+      "error_deg": 0.002259,
+      "plus30_deg": 7.499565,
+      "east_reversed_deg": 90.001723,
+      "daylight": true,
+      "three": {
+        "max_error_m": 7.944109290391274e-14,
+        "outside": 0,
+        "plane_outside": 0
+      },
+      "zero": {
+        "crown": [
+          -37.525372,
+          26.576946
+        ],
+        "north": [
+          -19.390482,
+          28.416694
+        ],
+        "area_m2": 1292.85111,
+        "fixed_crown_m": 43.536741,
+        "relative_crown_m": 38.905678,
+        "fixed_distance_to_boundary_m": 15.570126,
+        "fixed_inside": false
+      },
+      "neutral": {
+        "crown": [
+          -37.763312,
+          26.732562
+        ],
+        "north": [
+          -19.628423,
+          28.57231
+        ],
+        "area_m2": 1292.85111,
+        "fixed_crown_m": 43.762653,
+        "relative_crown_m": 39.133404,
+        "fixed_distance_to_boundary_m": 15.596124,
+        "fixed_inside": false
+      },
+      "tip_translation": [
+        -39.365985,
+        25.745798
+      ],
+      "translation_loss_if_tile_height": 2.8431,
+      "tilt_max_shift_m": {
+        "-0.01": 0.425923,
+        "0.01": 0.418622
+      }
+    },
+    "80-12": {
+      "solar_min": 720,
+      "doy": 80,
+      "utc": "1924-03-20T17:03:23+00:00",
+      "enu": [
+        0.0,
+        -0.652694,
+        0.757621
+      ],
+      "az": 180.0,
+      "elevation": 49.254954,
+      "error_deg": 0.002268,
+      "plus30_deg": 7.499563,
+      "east_reversed_deg": 0.002268,
+      "daylight": true,
+      "three": {
+        "max_error_m": 3.552713678800501e-14,
+        "outside": 0,
+        "plane_outside": 0
+      },
+      "zero": {
+        "crown": [
+          1.602672,
+          26.487296
+        ],
+        "north": [
+          11.806202,
+          28.345216
+        ],
+        "area_m2": 801.925914,
+        "fixed_crown_m": 5.447032,
+        "relative_crown_m": 2.62896,
+        "fixed_distance_to_boundary_m": 2.230372,
+        "fixed_inside": false
+      },
+      "neutral": {
+        "crown": [
+          1.602672,
+          26.642367
+        ],
+        "north": [
+          11.806202,
+          28.500287
+        ],
+        "area_m2": 801.925914,
+        "fixed_crown_m": 5.352705,
+        "relative_crown_m": 2.474995,
+        "fixed_distance_to_boundary_m": 2.076511,
+        "fixed_inside": false
+      },
+      "tip_translation": [
+        -0.0,
+        25.655603
+      ],
+      "translation_loss_if_tile_height": 1.550708,
+      "tilt_max_shift_m": {
+        "-0.01": 0.23152,
+        "0.01": 0.227565
+      }
+    },
+    "80-15": {
+      "solar_min": 900,
+      "doy": 80,
+      "utc": "1924-03-20T20:03:21+00:00",
+      "enu": [
+        -0.707107,
+        -0.461149,
+        0.536043
+      ],
+      "az": 236.889103,
+      "elevation": 32.414661,
+      "error_deg": 0.002277,
+      "plus30_deg": 7.499555,
+      "east_reversed_deg": 89.997983,
+      "daylight": true,
+      "three": {
+        "max_error_m": 5.0242958677880804e-14,
+        "outside": 0,
+        "plane_outside": 0
+      },
+      "zero": {
+        "crown": [
+          40.64873,
+          26.451152
+        ],
+        "north": [
+          42.937518,
+          28.316399
+        ],
+        "area_m2": 1184.583206,
+        "fixed_crown_m": 34.926254,
+        "relative_crown_m": 39.439189,
+        "fixed_distance_to_boundary_m": 9.487355,
+        "fixed_inside": false
+      },
+      "neutral": {
+        "crown": [
+          40.886173,
+          26.606003
+        ],
+        "north": [
+          43.174961,
+          28.47125
+        ],
+        "area_m2": 1184.583206,
+        "fixed_crown_m": 35.14795,
+        "relative_crown_m": 39.666067,
+        "fixed_distance_to_boundary_m": 9.475862,
+        "fixed_inside": false
+      },
+      "tip_translation": [
+        39.2835,
+        25.61924
+      ],
+      "translation_loss_if_tile_height": 2.834743,
+      "tilt_max_shift_m": {
+        "-0.01": 0.422642,
+        "0.01": 0.415433
+      }
+    },
+    "167-9": {
+      "solar_min": 540,
+      "doy": 167,
+      "utc": "1924-06-15T13:56:07+00:00",
+      "enu": [
+        0.649353,
+        -0.123002,
+        0.750474
+      ],
+      "az": 100.72604,
+      "elevation": 48.631461,
+      "error_deg": 0.004217,
+      "plus30_deg": 6.888494,
+      "east_reversed_deg": 80.981798,
+      "daylight": true,
+      "three": {
+        "max_error_m": 7.944109290391274e-14,
+        "outside": 0,
+        "plane_outside": 0
+      },
+      "zero": {
+        "crown": [
+          -24.008931,
+          5.838183
+        ],
+        "north": [
+          -6.233613,
+          11.879281
+        ],
+        "area_m2": 775.545234,
+        "fixed_crown_m": 38.345557,
+        "relative_crown_m": 34.373144,
+        "fixed_distance_to_boundary_m": 20.146265,
+        "fixed_inside": false
+      },
+      "neutral": {
+        "crown": [
+          -24.164677,
+          5.867685
+        ],
+        "north": [
+          -6.389359,
+          11.908783
+        ],
+        "area_m2": 775.545234,
+        "fixed_crown_m": 38.448704,
+        "relative_crown_m": 34.468084,
+        "fixed_distance_to_boundary_m": 20.187523,
+        "fixed_inside": false
+      },
+      "tip_translation": [
+        -25.767349,
+        4.880921
+      ],
+      "translation_loss_if_tile_height": 1.585158,
+      "tilt_max_shift_m": {
+        "-0.01": 0.051758,
+        "0.01": 0.051589
+      }
+    },
+    "167-12": {
+      "solar_min": 720,
+      "doy": 167,
+      "utc": "1924-06-15T16:56:08+00:00",
+      "enu": [
+        0.0,
+        -0.298216,
+        0.954498
+      ],
+      "az": 180.0,
+      "elevation": 72.649495,
+      "error_deg": 0.004204,
+      "plus30_deg": 6.888203,
+      "east_reversed_deg": 0.004204,
+      "daylight": true,
+      "three": {
+        "max_error_m": 3.552713678800501e-14,
+        "outside": 0,
+        "plane_outside": 0
+      },
+      "zero": {
+        "crown": [
+          1.602672,
+          10.234768
+        ],
+        "north": [
+          11.806202,
+          15.38712
+        ],
+        "area_m2": 529.70147,
+        "fixed_crown_m": 20.077437,
+        "relative_crown_m": 18.866284,
+        "fixed_distance_to_boundary_m": 15.087365,
+        "fixed_inside": false
+      },
+      "neutral": {
+        "crown": [
+          1.602672,
+          10.291006
+        ],
+        "north": [
+          11.806202,
+          15.443357
+        ],
+        "area_m2": 529.70147,
+        "fixed_crown_m": 20.022498,
+        "relative_crown_m": 18.810054,
+        "fixed_distance_to_boundary_m": 15.031566,
+        "fixed_inside": false
+      },
+      "tip_translation": [
+        -0.0,
+        9.304242
+      ],
+      "translation_loss_if_tile_height": 0.562379,
+      "tilt_max_shift_m": {
+        "-0.01": 0.032253,
+        "0.01": 0.032052
+      }
+    },
+    "167-15": {
+      "solar_min": 900,
+      "doy": 167,
+      "utc": "1924-06-15T19:56:10+00:00",
+      "enu": [
+        -0.649302,
+        -0.122844,
+        0.750544
+      ],
+      "az": 259.286637,
+      "elevation": 48.637494,
+      "error_deg": 0.004191,
+      "plus30_deg": 6.887917,
+      "east_reversed_deg": 80.979656,
+      "daylight": true,
+      "three": {
+        "max_error_m": 7.944109290391274e-14,
+        "outside": 0,
+        "plane_outside": 0
+      },
+      "zero": {
+        "crown": [
+          27.209912,
+          5.831488
+        ],
+        "north": [
+          30.450152,
+          11.874486
+        ],
+        "area_m2": 709.404984,
+        "fixed_crown_m": 32.116667,
+        "relative_crown_m": 34.824701,
+        "fixed_distance_to_boundary_m": 20.677914,
+        "fixed_inside": false
+      },
+      "neutral": {
+        "crown": [
+          27.365632,
+          5.860949
+        ],
+        "north": [
+          30.605872,
+          11.903947
+        ],
+        "area_m2": 709.404984,
+        "fixed_crown_m": 32.198302,
+        "relative_crown_m": 34.921108,
+        "fixed_distance_to_boundary_m": 20.668097,
+        "fixed_inside": false
+      },
+      "tip_translation": [
+        25.762959,
+        4.874185
+      ],
+      "translation_loss_if_tile_height": 1.584822,
+      "tilt_max_shift_m": {
+        "-0.01": 0.051688,
+        "0.01": 0.051519
+      }
+    },
+    "266-9": {
+      "solar_min": 540,
+      "doy": 266,
+      "utc": "1924-09-22T13:48:37+00:00",
+      "enu": [
+        0.707098,
+        -0.456978,
+        0.539615
+      ],
+      "az": 122.873502,
+      "elevation": 32.657409,
+      "error_deg": 0.005525,
+      "plus30_deg": 7.507049,
+      "east_reversed_deg": 89.9932,
+      "daylight": true,
+      "three": {
+        "max_error_m": 7.944109290391274e-14,
+        "outside": 0,
+        "plane_outside": 0
+      },
+      "zero": {
+        "crown": [
+          -37.184431,
+          26.053828
+        ],
+        "north": [
+          -19.118651,
+          27.999613
+        ],
+        "area_m2": 1278.982276,
+        "fixed_crown_m": 43.239549,
+        "relative_crown_m": 38.603194,
+        "fixed_distance_to_boundary_m": 15.65005,
+        "fixed_inside": false
+      },
+      "neutral": {
+        "crown": [
+          -37.420298,
+          26.206263
+        ],
+        "north": [
+          -19.354518,
+          28.152048
+        ],
+        "area_m2": 1278.982276,
+        "fixed_crown_m": 43.461468,
+        "relative_crown_m": 38.826678,
+        "fixed_distance_to_boundary_m": 15.673146,
+        "fixed_inside": false
+      },
+      "tip_translation": [
+        -39.02297,
+        25.219499
+      ],
+      "translation_loss_if_tile_height": 2.808379,
+      "tilt_max_shift_m": {
+        "-0.01": 0.412365,
+        "0.01": 0.405439
+      }
+    },
+    "266-12": {
+      "solar_min": 720,
+      "doy": 266,
+      "utc": "1924-09-22T16:48:35+00:00",
+      "enu": [
+        0.0,
+        -0.648515,
+        0.761202
+      ],
+      "az": 180.0,
+      "elevation": 49.570255,
+      "error_deg": 0.005519,
+      "plus30_deg": 7.507069,
+      "east_reversed_deg": 0.005519,
+      "daylight": true,
+      "three": {
+        "max_error_m": 3.552713678800501e-14,
+        "outside": 0,
+        "plane_outside": 0
+      },
+      "zero": {
+        "crown": [
+          1.602672,
+          26.204847
+        ],
+        "north": [
+          11.806202,
+          28.12002
+        ],
+        "area_m2": 797.125659,
+        "fixed_crown_m": 5.625766,
+        "relative_crown_m": 2.909695,
+        "fixed_distance_to_boundary_m": 2.45381,
+        "fixed_inside": false
+      },
+      "neutral": {
+        "crown": [
+          1.602672,
+          26.3582
+        ],
+        "north": [
+          11.806202,
+          28.273374
+        ],
+        "area_m2": 797.125659,
+        "fixed_crown_m": 5.527651,
+        "relative_crown_m": 2.757229,
+        "fixed_distance_to_boundary_m": 2.301654,
+        "fixed_inside": false
+      },
+      "tip_translation": [
+        -0.0,
+        25.371437
+      ],
+      "translation_loss_if_tile_height": 1.533532,
+      "tilt_max_shift_m": {
+        "-0.01": 0.226492,
+        "0.01": 0.222665
+      }
+    },
+    "266-15": {
+      "solar_min": 900,
+      "doy": 266,
+      "utc": "1924-09-22T19:48:32+00:00",
+      "enu": [
+        -0.707103,
+        -0.45827,
+        0.538511
+      ],
+      "az": 237.052893,
+      "elevation": 32.582332,
+      "error_deg": 0.005512,
+      "plus30_deg": 7.507083,
+      "east_reversed_deg": 90.004639,
+      "daylight": true,
+      "three": {
+        "max_error_m": 5.0242958677880804e-14,
+        "outside": 0,
+        "plane_outside": 0
+      },
+      "zero": {
+        "crown": [
+          40.469549,
+          26.176227
+        ],
+        "north": [
+          42.794657,
+          28.097202
+        ],
+        "area_m2": 1177.672878,
+        "fixed_crown_m": 34.775891,
+        "relative_crown_m": 39.27991,
+        "fixed_distance_to_boundary_m": 9.583694,
+        "fixed_inside": false
+      },
+      "neutral": {
+        "crown": [
+          40.705901,
+          26.329406
+        ],
+        "north": [
+          43.03101,
+          28.250381
+        ],
+        "area_m2": 1177.672878,
+        "fixed_crown_m": 34.995191,
+        "relative_crown_m": 39.504578,
+        "fixed_distance_to_boundary_m": 9.567555,
+        "fixed_inside": false
+      },
+      "tip_translation": [
+        39.103229,
+        25.342643
+      ],
+      "translation_loss_if_tile_height": 2.816495,
+      "tilt_max_shift_m": {
+        "-0.01": 0.415517,
+        "0.01": 0.408505
+      }
+    },
+    "356-9": {
+      "solar_min": 540,
+      "doy": 356,
+      "utc": "1924-12-21T13:54:05+00:00",
+      "enu": [
+        0.648724,
+        -0.724576,
+        0.232695
+      ],
+      "az": 138.16139,
+      "elevation": 13.455773,
+      "error_deg": 0.004457,
+      "plus30_deg": 6.88102,
+      "east_reversed_deg": 80.886733,
+      "daylight": true,
+      "three": {
+        "max_error_m": 1.0048591735576161e-13,
+        "outside": 0,
+        "plane_outside": 0
+      },
+      "zero": {
+        "crown": [
+          -80.918515,
+          93.156612
+        ],
+        "north": [
+          -80.918515,
+          93.156612
+        ],
+        "area_m2": 3061.344626,
+        "fixed_crown_m": 107.439267,
+        "relative_crown_m": 104.226035,
+        "fixed_distance_to_boundary_m": 11.016295,
+        "fixed_inside": false
+      },
+      "neutral": {
+        "crown": [
+          -81.420333,
+          93.717104
+        ],
+        "north": [
+          -81.420333,
+          93.717104
+        ],
+        "area_m2": 3061.344626,
+        "fixed_crown_m": 108.175093,
+        "relative_crown_m": 104.966453,
+        "fixed_distance_to_boundary_m": 11.016295,
+        "fixed_inside": false
+      },
+      "tip_translation": [
+        -83.023005,
+        92.73034
+      ],
+      "translation_loss_if_tile_height": 7.523119,
+      "tilt_max_shift_m": {
+        "-0.01": 4.042802,
+        "0.01": 3.798632
+      }
+    },
+    "356-12": {
+      "solar_min": 720,
+      "doy": 356,
+      "utc": "1924-12-21T16:54:09+00:00",
+      "enu": [
+        0.0,
+        -0.899711,
+        0.436487
+      ],
+      "az": 180.0,
+      "elevation": 25.879958,
+      "error_deg": 0.004429,
+      "plus30_deg": 6.880962,
+      "east_reversed_deg": 0.004429,
+      "daylight": true,
+      "three": {
+        "max_error_m": 7.105427357601002e-14,
+        "outside": 0,
+        "plane_outside": 0
+      },
+      "zero": {
+        "crown": [
+          1.602672,
+          61.999866
+        ],
+        "north": [
+          1.602672,
+          61.999866
+        ],
+        "area_m2": 1419.710711,
+        "fixed_crown_m": 32.434731,
+        "relative_crown_m": 32.902672,
+        "fixed_distance_to_boundary_m": 5.435332,
+        "fixed_inside": true
+      },
+      "neutral": {
+        "crown": [
+          1.602672,
+          62.370891
+        ],
+        "north": [
+          1.602672,
+          62.370891
+        ],
+        "area_m2": 1419.710711,
+        "fixed_crown_m": 32.80254,
+        "relative_crown_m": 33.273682,
+        "fixed_distance_to_boundary_m": 5.136353,
+        "fixed_inside": true
+      },
+      "tip_translation": [
+        -0.0,
+        61.384128
+      ],
+      "translation_loss_if_tile_height": 3.710257,
+      "tilt_max_shift_m": {
+        "-0.01": 1.31268,
+        "0.01": 1.259657
+      }
+    },
+    "356-15": {
+      "solar_min": 900,
+      "doy": 356,
+      "utc": "1924-12-21T19:54:12+00:00",
+      "enu": [
+        -0.648721,
+        -0.724583,
+        0.232683
+      ],
+      "az": 221.838154,
+      "elevation": 13.455102,
+      "error_deg": 0.004401,
+      "plus30_deg": 6.88091,
+      "east_reversed_deg": 80.892565,
+      "daylight": true,
+      "three": {
+        "max_error_m": 7.105427357601002e-14,
+        "outside": 0,
+        "plane_outside": 0
+      },
+      "zero": {
+        "crown": [
+          84.127397,
+          93.16204
+        ],
+        "north": [
+          84.127397,
+          93.16204
+        ],
+        "area_m2": 2964.16971,
+        "fixed_crown_m": 100.647154,
+        "relative_crown_m": 104.712705,
+        "fixed_distance_to_boundary_m": 3.146932,
+        "fixed_inside": false
+      },
+      "neutral": {
+        "crown": [
+          84.629237,
+          93.722565
+        ],
+        "north": [
+          84.629237,
+          93.722565
+        ],
+        "area_m2": 2964.16971,
+        "fixed_crown_m": 101.389937,
+        "relative_crown_m": 105.452684,
+        "fixed_distance_to_boundary_m": 3.146932,
+        "fixed_inside": false
+      },
+      "tip_translation": [
+        83.026564,
+        92.735802
+      ],
+      "translation_loss_if_tile_height": 7.523508,
+      "tilt_max_shift_m": {
+        "-0.01": 4.043255,
+        "0.01": 3.799043
+      }
+    },
+    "midnight": {
+      "solar_min": 0,
+      "doy": 80,
+      "utc": "1924-03-20T05:03:32+00:00",
+      "enu": [
+        0.0,
+        0.648179,
+        -0.761488
+      ],
+      "az": 0.0,
+      "elevation": -49.595549,
+      "error_deg": 0.002229,
+      "plus30_deg": 7.499541,
+      "east_reversed_deg": 0.002229,
+      "daylight": false
+    },
+    "ridge": {
+      "solar_min": 710,
+      "doy": 32,
+      "utc": "1924-02-01T16:59:31+00:00",
+      "enu": [
+        0.041643,
+        -0.847354,
+        0.529393
+      ],
+      "az": 177.186508,
+      "elevation": 31.96442,
+      "error_deg": 0.008666,
+      "plus30_deg": 7.167184,
+      "east_reversed_deg": 4.76504,
+      "daylight": true,
+      "three": {
+        "max_error_m": 5.0242958677880804e-14,
+        "outside": 0,
+        "plane_outside": 0
+      },
+      "zero": {
+        "crown": [
+          -0.725694,
+          48.36501
+        ],
+        "north": [
+          -0.006338,
+          48.700614
+        ],
+        "area_m2": 1163.221623,
+        "fixed_crown_m": 19.661325,
+        "relative_crown_m": 19.372453,
+        "fixed_distance_to_boundary_m": 6.133825,
+        "fixed_inside": true
+      },
+      "neutral": {
+        "crown": [
+          -0.739853,
+          48.653121
+        ],
+        "north": [
+          -0.020497,
+          48.988725
+        ],
+        "area_m2": 1163.221623,
+        "fixed_crown_m": 19.937584,
+        "relative_crown_m": 19.660472,
+        "fixed_distance_to_boundary_m": 6.155696,
+        "fixed_inside": true
+      },
+      "tip_translation": [
+        -2.342526,
+        47.666357
+      ],
+      "translation_loss_if_tile_height": 2.884587,
+      "tilt_max_shift_m": {
+        "-0.01": 0.792373,
+        "0.01": 0.767406
+      }
+    },
+    "summer": {
+      "solar_min": 784,
+      "doy": 167,
+      "utc": "1924-06-15T18:00:09+00:00",
+      "enu": [
+        -0.253111,
+        -0.275002,
+        0.927528
+      ],
+      "az": 222.626391,
+      "elevation": 68.052761,
+      "error_deg": 0.004199,
+      "plus30_deg": 6.888101,
+      "east_reversed_deg": 29.32592,
+      "daylight": true,
+      "three": {
+        "max_error_m": 5.0242958677880804e-14,
+        "outside": 0,
+        "plane_outside": 0
+      },
+      "zero": {
+        "crown": [
+          9.680141,
+          9.762828
+        ],
+        "north": [
+          18.246346,
+          15.010843
+        ],
+        "area_m2": 582.85437,
+        "fixed_crown_m": 20.441458,
+        "relative_crown_m": 21.074249,
+        "fixed_distance_to_boundary_m": 16.263629,
+        "fixed_inside": false
+      },
+      "neutral": {
+        "crown": [
+          9.729261,
+          9.816196
+        ],
+        "north": [
+          18.295466,
+          15.064211
+        ],
+        "area_m2": 582.85437,
+        "fixed_crown_m": 20.398211,
+        "relative_crown_m": 21.044924,
+        "fixed_distance_to_boundary_m": 16.216801,
+        "fixed_inside": false
+      },
+      "tip_translation": [
+        8.126589,
+        8.829433
+      ],
+      "translation_loss_if_tile_height": 0.72532,
+      "tilt_max_shift_m": {
+        "-0.01": 0.039673,
+        "0.01": 0.039438
+      }
+    }
+  },
+  "historical": {
+    "9306": {
+      "receiver": {
+        "crown": [
+          2.386314,
+          25.934695
+        ],
+        "north": [
+          12.432644,
+          27.957042
+        ],
+        "area_m2": 791.981835,
+        "fixed_crown_m": 5.252514,
+        "relative_crown_m": 3.345689,
+        "fixed_distance_to_boundary_m": 2.693619,
+        "fixed_inside": false
+      },
+      "neutral": {
+        "crown": [
+          2.382908,
+          25.826262
+        ],
+        "north": [
+          12.429238,
+          27.848609
+        ],
+        "area_m2": 791.981835,
+        "fixed_crown_m": 5.336058,
+        "relative_crown_m": 3.447338,
+        "fixed_distance_to_boundary_m": 2.800781,
+        "fixed_inside": false
+      },
+      "level": {
+        "crown": [
+          2.378192,
+          25.676124
+        ],
+        "north": [
+          12.424522,
+          27.698471
+        ],
+        "area_m2": 791.981835,
+        "fixed_crown_m": 5.453185,
+        "relative_crown_m": 3.588743,
+        "fixed_distance_to_boundary_m": 2.94916,
+        "fixed_inside": false
+      }
+    },
+    "4920": {
+      "receiver": {
+        "crown": [
+          2.440572,
+          26.794084
+        ],
+        "north": [
+          12.476102,
+          28.646631
+        ],
+        "area_m2": 806.680982,
+        "fixed_crown_m": 4.606702,
+        "relative_crown_m": 2.571988,
+        "fixed_distance_to_boundary_m": 2.014828,
+        "fixed_inside": false
+      },
+      "neutral": {
+        "crown": [
+          2.436512,
+          26.669036
+        ],
+        "north": [
+          12.472042,
+          28.521583
+        ],
+        "area_m2": 806.680982,
+        "fixed_crown_m": 4.693559,
+        "relative_crown_m": 2.682882,
+        "fixed_distance_to_boundary_m": 2.138395,
+        "fixed_inside": false
+      },
+      "level": {
+        "crown": [
+          2.431472,
+          26.513804
+        ],
+        "north": [
+          12.467002,
+          28.366351
+        ],
+        "area_m2": 806.680982,
+        "fixed_crown_m": 4.803731,
+        "relative_crown_m": 2.822197,
+        "fixed_distance_to_boundary_m": 2.291787,
+        "fixed_inside": false
+      }
+    }
+  },
+  "pins": {
+    "bldg_bk_gap_arch_1892.glb": "d46e2353ea1a245a5c635a2de56b5831c48a50366cd14891ad7b52b97ce1b457",
+    "scene.json": "ae3bd797a671541891efa3a9b000eb29736972ea5e1d1703e9b746d46f0c094c",
+    "1924.webp": "d334126dd2274cba916668c2b0b62da636a26b90c77ce1152f7e5bf0f43ed2d8",
+    "maps_manifest.json": "5fa2ccde5851d7c7adf1f2596776bd162b3592a1dba58c4ae78011a2dc79694f",
+    "terrain_meta.json": "fdf20bdcd5425dfc5575102a3f731a59b7ba5af8d1b7a0a6beebd114ae13ff78",
+    "pilots_manifest.json": "8b5ff20ca419034144ece5570f612e615e0fef6995d06e8d910a7dd29d83f7c1",
+    "usw00094728_daily_1869_2026.json.gz": "6a95356fbfe18f762b72c84458e3a8b3b631501c3601c8ea0ab10aacde471859",
+    "tileset.json": "db1295560f40e56f47951e5d8b65abf0ed9c8a1e0164e4579c1c0521ec6733ad",
+    "marks.json": "a19cf126d806794f1eda98ffea34c09da208c0b019376fb5adbdd16381516701",
+    "results.json": "50134d9e882b8a781ff2a0909c17974ae034d8c39593d9456674138d66f2da66",
+    "SolarClock.ts": "3ce4a4b7da2552f3510ff9e163701b06ebf80cd7a7443cbd4b5aecce07de2bce",
+    "three.cjs": "b326d5a8b9639e18e3d8debae1c331eaaf426ec703bf218c5ab72b9d6bfa1e94",
+    "design.json": "c1c2c5b8ba1e65c5926ddbe0c41dc42831644e96220a2b315a9a83c415a756ac",
+    "clock.cjs": "302bf7a51cd75260707cc6e06bfa19f41c470c9685403260298e62f2f0f7db73"
+  }
+}

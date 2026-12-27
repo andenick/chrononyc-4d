@@ -1,0 +1,6 @@
+{
+  "cause":"A draws beyond the R1R cut. B correctly requires full containment but loses 362 predictions on the second holdout. Four removed failures are not corrections. Only two observer XY positions remain supported.",
+  "C":"From the same pinned NOAA nodes re-extract class 2 only within a 3 m guard around the expanded corridor union. Extend rectangle starts 4 m behind each observer, retaining original far ends. Omit outside cells, all building touches, sparse and spread failures as in B. Same tolerance as B. Same corner method, datum and cameras. Require receipts and compare coordinates in the overlap. Widening the crop is not an assertion that source returns are complete.",
+  "holdouts":"Freeze the R1R primary and secondary sets as independent comparisons. Apply the two terrain masks to all new rows too. No camera/threshold adjustment or filling. Expect coverage at most eye positions and higher observed secondary coverage than B. Report losses, flags, through-base artifacts and changed coverage regardless. Keep model and strip controls unchanged.",
+  "release":false
+}

@@ -1,0 +1,212 @@
+{
+  "astoria_33_31": {
+    "excluded_current": {
+      "edge": 15,
+      "inside": 26
+    },
+    "exclusions": {
+      "openstreet": 2,
+      "street": 39
+    },
+    "flagged_rows": {
+      "address_alias_relabel": 1,
+      "cross_epoch_overlap": 73,
+      "missing_bin": 2,
+      "missing_height": 15,
+      "missing_year": 11,
+      "no_strict_interior_year": 15,
+      "same_layer_overlap": 16,
+      "shared_bbl": 192,
+      "shared_bin": 34,
+      "unresolved_1924": 69
+    },
+    "kinds": {
+      "building": 754,
+      "historic": 45,
+      "openstreet": 2,
+      "street": 39
+    },
+    "linked_pairs": {
+      "cross_epoch_overlap": 45,
+      "same_layer_overlap": 9,
+      "shared_bbl": 108,
+      "shared_bin": 17
+    },
+    "origin_utm_m": [
+      590995.4340671609,
+      4513072.0604793755
+    ],
+    "rows": 840,
+    "scene_sha256": "de3cc7e8886de1bd9bd6cab49605d6afff3f884af387e64e79222a744bb8a7da",
+    "served": 799,
+    "source_sha256": "e3a46ce80c6cc253ea5329df88db334aef96e37fe11622b1e81947fefada0627",
+    "sources": {
+      "5zhs-2jue": {
+        "features": 754,
+        "sha256": "cdbbd61fbae70feb7328a7d7e42eddcda6b9df8611f97d4dac26c7299151c466",
+        "source_rows": 754
+      },
+      "64uk-42ks": {
+        "features": 0,
+        "sha256": "79e44245943e751fe1a4cec348461ca5da0d9770736cd13eec76ca594094063d",
+        "source_rows": 623
+      },
+      "6rrm-vxj9": {
+        "features": 0,
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "source_rows": 0
+      },
+      "buis-pvji": {
+        "features": 0,
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "source_rows": 0
+      },
+      "dwer-xbgx": {
+        "features": 0,
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "source_rows": 0
+      },
+      "enfh-gkve": {
+        "features": 0,
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "source_rows": 0
+      },
+      "gpmc-yuvp": {
+        "features": 0,
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "source_rows": 0
+      },
+      "i9wp-a4ja": {
+        "features": 0,
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "source_rows": 0
+      },
+      "inkn-q76z": {
+        "features": 39,
+        "sha256": "ed4956b8d5f09e93670ff571465fdf783a896800242abd4d12c231aabb444dd4",
+        "source_rows": 39
+      },
+      "ipkp-snf6": {
+        "features": 45,
+        "sha256": "9022c79b439d6b0b4ded0c59ca3c374076ad9900ce7489037305e2892b0bac6d",
+        "source_rows": 45
+      },
+      "uiay-nctu": {
+        "features": 2,
+        "sha256": "e6cb7eb7872c233f2b47771ce0ee41fb14b46ec4f45ccb8708411cc7b0bf6d78",
+        "source_rows": 2
+      }
+    }
+  },
+  "union_square": {
+    "excluded_current": {
+      "edge": 12,
+      "inside": 142
+    },
+    "exclusions": {
+      "entrance": 12,
+      "openstreet": 2,
+      "park": 2,
+      "rail": 60,
+      "street": 78
+    },
+    "flagged_rows": {
+      "cross_epoch_overlap": 50,
+      "equal_geometry": 4,
+      "extension_hold_through_1955": 1,
+      "missing_bin": 1,
+      "missing_height": 10,
+      "missing_year": 11,
+      "multipart": 10,
+      "no_strict_interior_year": 17,
+      "same_layer_overlap": 29,
+      "scan_gap_1924": 54,
+      "scan_gap_1951": 21,
+      "shared_bbl": 50,
+      "shared_bin": 18
+    },
+    "kinds": {
+      "building": 280,
+      "entrance": 12,
+      "historic": 24,
+      "monument": 9,
+      "openstreet": 2,
+      "park": 2,
+      "rail": 60,
+      "street": 78
+    },
+    "linked_pairs": {
+      "cross_epoch_overlap": 42,
+      "equal_geometry": 2,
+      "multipart": 5,
+      "same_layer_overlap": 17,
+      "shared_bbl": 39,
+      "shared_bin": 9
+    },
+    "origin_utm_m": [
+      585246.6871986665,
+      4509922.981954902
+    ],
+    "rows": 467,
+    "scene_sha256": "94f62055cbc4dd46f2644b6eacdd602c02423236e14570f826b6a97ca2154c1f",
+    "served": 313,
+    "source_sha256": "5b3279fb9eefb6fcce4a4625dec2d81a23b49978cc08256e13b3e7bd0eed0167",
+    "sources": {
+      "5zhs-2jue": {
+        "features": 280,
+        "sha256": "53acd88f5b82cbc3d856d999f56c7707d803d22ea1ca49ae165c0b2533bdc654",
+        "source_rows": 280
+      },
+      "64uk-42ks": {
+        "features": 0,
+        "sha256": "8bed2bee628b8996b87fa81cc1e26cf9c0c41259212dd0fe17fff55e689118c3",
+        "source_rows": 226
+      },
+      "6rrm-vxj9": {
+        "features": 9,
+        "sha256": "960b56774af46eda875803aaa1faf818f673d6d6275787bccce83af1815f242a",
+        "source_rows": 9
+      },
+      "buis-pvji": {
+        "features": 0,
+        "sha256": "3ce12541635c497952b29bcfd3618ba806067f641bc00c7afc393b94d8670225",
+        "source_rows": 23
+      },
+      "dwer-xbgx": {
+        "features": 60,
+        "sha256": "ccd4c5e6ec1bfaa83b936bd5d093043a0e7f0272df5bc393b96240b86240e589",
+        "source_rows": 60
+      },
+      "enfh-gkve": {
+        "features": 2,
+        "sha256": "a9af740f1abc5a63ce7e55658238eb83568e14063d8227f9f737764aae69923c",
+        "source_rows": 1
+      },
+      "gpmc-yuvp": {
+        "features": 0,
+        "sha256": "cd55a66bf24b8b84ce3f5452e46df7e94351010dd8a863d3b780b110a149e4c7",
+        "source_rows": 131
+      },
+      "i9wp-a4ja": {
+        "features": 12,
+        "sha256": "474ca222728ee1098e99b47533ba8aa8595a32685a6203dd01bb55b7fbbf8167",
+        "source_rows": 12
+      },
+      "inkn-q76z": {
+        "features": 78,
+        "sha256": "84f4bf72ff404eb68bb151f95df87c9480cc50e89d5d6f95bd7eb77a8ce776ce",
+        "source_rows": 74
+      },
+      "ipkp-snf6": {
+        "features": 24,
+        "sha256": "fe0d9214023684729c7eb7a0ade3159b686cf3527c4b075d78a63d6e4180d7d2",
+        "source_rows": 24
+      },
+      "uiay-nctu": {
+        "features": 2,
+        "sha256": "72b214bc6689e5b724493cb50f6e7a2177700ef9845b997a9c672ba3c7219ac0",
+        "source_rows": 2
+      }
+    }
+  }
+}

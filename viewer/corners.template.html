@@ -1,0 +1,143 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<title>ChronoNYC · Two corners</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f0e6;color:#142c31;font:16px/1.45 system-ui,sans-serif}
+header{background:#122d34;color:#f4f0e6}header div,main,footer{max-width:1180px;margin:auto;padding:18px 4%}
+header div,nav,.tools,.line,.legend{display:flex;gap:8px;align-items:center;flex-wrap:wrap}header div,.line{justify-content:space-between}
+small,.eyebrow,figcaption{font-weight:700;text-transform:uppercase;font-size:12px;letter-spacing:.09em}
+button,select{font:inherit;font-size:.94rem;color:inherit;background:transparent;border:1px solid #798983;border-radius:3px;padding:8px 12px;cursor:pointer;min-height:44px}
+button[aria-pressed=true]{color:#fff;background:#153f40;border-color:#153f40}
+nav button[aria-pressed=true]{background:#efc366;color:#102e32}
+:focus-visible{outline:3px solid #ce5b21;outline-offset:3px}p{margin:.6em 0}
+h1{font:normal clamp(2rem,4.8vw,3.65rem)/1 Georgia,serif;margin:8px 0 12px;letter-spacing:-.03em}
+#lead{max-width:760px;font-size:1.05rem}.eyebrow{color:#923d21;margin-top:10px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0 0}
+figure{margin:0;min-width:0;position:relative}
+figcaption{padding:8px 10px;background:#18393e;color:white}
+svg{display:block;width:100%;background:#e8e1d4;aspect-ratio:1.23;max-height:455px}
+.legend{gap:8px 19px;font-size:.91rem;min-height:43px;margin:4px 0}
+#left-key:before,#right-key:before{content:"";display:inline-block;width:13px;height:13px;vertical-align:-1px;background:#b23a21;margin-right:6px;border-radius:50%}
+#right-key:before{background:#117473;border-radius:1px}
+.controls{border-block:1px solid #a6b0a2;padding:13px 0;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+#summary{background:#e6e6d8;padding:16px 18px;margin:14px 0;display:grid;grid-template-columns:30% 1fr;gap:16px;align-items:center}
+output{font:normal clamp(1.9rem,3vw,2.5rem)/1.1 Georgia,serif;display:block}
+#result{margin:0}details{padding:6px 0}summary{cursor:pointer;font-weight:650}
+footer{font-size:.86rem;border-top:1px solid #a6b0a2}label{display:flex;align-items:center;gap:9px}
+[hidden]{display:none!important}
+@media(max-width:700px){.pair,#summary{grid-template-columns:1fr;gap:10px}svg{max-height:none}button,select{padding:7px 9px}header div{gap:11px}header div,main,footer{padding:14px 4%}#lead{font-size:1rem}.legend{padding-block:7px}label{flex-wrap:wrap}}
+</style>
+<header><div><small>ChronoNYC &nbsp; / &nbsp; Private field notes</small>
+<nav aria-label="Study area"><button id="mn">Union Square</button><button id="qn">Astoria</button></nav></div></header>
+<main>
+<div class="eyebrow" id="place"></div>
+<h1 id="title"></h1><p id="lead"></p>
+<div class="line">
+<div class="tools"><button id="lines" aria-pressed="true">Guides</button><button id="closer" aria-pressed="false">Detail</button></div>
+<label>Viewer frame <select id="epoch" aria-label="Aerial year and scene records">
+<option value="1924-1924">1924 aerial · 1924 records</option><option selected value="1924-2026">1924 aerial · 2026 records</option>
+<option value="1951-2026">1951 aerial · 2026 records</option><option value="1996-2026">1996 aerial · 2026 records</option>
+<option value="2024-2026">2024 aerial · 2026 records</option></select></label></div>
+<div class="pair">
+<figure><figcaption id="lcap"></figcaption><svg id="left" role="img" aria-labelledby="lcap"></svg></figure>
+<figure><figcaption id="rcap"></figcaption><svg id="right" role="img" aria-labelledby="rcap"></svg></figure>
+</div>
+<div class="legend"><span id="left-key"></span><span id="right-key"></span></div>
+<div class="controls"><strong id="question"></strong><div class="tools" id="choices"></div></div>
+<div id="summary" role="status"><div><small id="unit"></small><output id="score"></output></div><p id="result"></p></div>
+<details><summary>How the comparison works</summary><p id="method"></p><p id="warning"></p></details>
+</main>
+<footer>Private research · William Perris, Maps of the City of New York, IV (1853), sheet 52 west, Columbia University Libraries via Internet Archive, US public domain. NYC OTI aerials cropped and projected under CC BY 4.0 (creativecommons.org/licenses/by/4.0/). Building outlines from the local ChronoNYC viewer. See R1AN Manhattan and Queens reports. All interpretations remain open.</footer>
+<script>
+const data=/*DATA*/;
+const $=k=>document.getElementById(k),set=(k,t)=>$(k).textContent=t;
+const ns="http://www.w3.org/2000/svg",ink="#ad3219",turq="#006968";
+let key="mn",pick=0,lines=true,close=false;
+function append(svg,tag,attrs){
+ const el=document.createElementNS(ns,tag);
+ for(const [k,v] of Object.entries(attrs))el.setAttribute(k,v);
+ svg.append(el);
+ return el;
+}
+function panel(id,src,box,page=false){
+ const svg=$(id);
+ svg.replaceChildren();
+ svg.setAttribute("viewBox",box.join(" "));
+ svg.setAttribute("preserveAspectRatio","xMidYMid slice");
+ append(svg,"image",{href:src,width:page?2400:1280,height:page?2800:840});
+ return svg;
+}
+function path(svg,pts,color,dashed=false,fill="none"){
+ for(const [stroke,w] of [["white",5],[color,2.5]]){
+    append(svg,"polyline",{points:pts.join(" "),fill,"fill-opacity":.19,stroke,"stroke-width":w,
+     "stroke-dasharray":dashed?"6 4":"none","vector-effect":"non-scaling-stroke"});
+ }
+}
+function dot(svg,[x,y],color,scale,square=false){
+ const r=scale*(close?2.8:5.8);
+ append(svg,square?"rect":"circle",{x:x-r,y:y-r,width:2*r,height:2*r,cx:x,cy:y,r,
+   stroke:"white","stroke-width":1.6,fill:color,"vector-effect":"non-scaling-stroke"});
+}
+function pressed(id,v){$(id).setAttribute("aria-pressed",String(v))}
+function draw(){
+ const mn=key==="mn",d=data[key],epoch=$("epoch").value;
+ const matches=epoch==="1924-1924";
+ const right=panel("right",d.frames[epoch],mn?(close?[622,458,162,132]:[496,421,420,342]):
+      (close?[376,392,184,150]:[240,280,460,374]));
+ set("rcap","App · "+epoch.slice(0,4)+" aerial / "+epoch.slice(-4)+" records");
+ set("lcap",mn?"1853 · Perris, sheet 52":"1924 · Aerial and period records");
+ pressed("lines",lines);pressed("closer",close);pressed("mn",mn);pressed("qn",!mn);
+ Array.from($("choices").children).forEach((b,i)=>b.setAttribute("aria-pressed",String(pick===i)));
+ if(mn){
+   const left=panel("left",data.page,close?[456,1131,241,196]:[328,1088,636,518],true);
+   const y=[1241,1238,1202][pick];
+   if(lines){
+     path(left,[[555,1157],[555,y],[780,1546]],ink);
+     path(left,[[555,1157],d.match,[780,1546]],turq,true);
+     dot(left,[555,y],ink,1.2);
+     dot(left,d.match,turq,1.1,true);
+     if(!matches){path(right,d.line,turq,true);dot(right,d.line[1],turq,.9,true)}
+   }
+   set("unit","Distance between turns");set("score",d.misses[pick].toFixed(2)+" m");
+   set("result",["The 1853 edge turns between 16 and 14. Joining the same street ends puts the modern turn one division too early.",
+      "Fitting the sloping ink independently moves the turn three scan pixels. The two outlines still disagree.",
+      "This close fit is misleading. The 1853 edge continues straight past the division between 18 and 16. Hide the guides and follow the ink."][pick]+
+      (matches?" The 1988 record is withheld in the 1924 app frame.":""));
+ }else{
+   const left=panel("left",d.frames["1924-1924"],close?[376,392,184,150]:[240,280,460,374]);
+   const step=d.steps[pick], [a,b]=step.scores;
+   if(lines){
+      path(left,step.line,ink,false,ink);
+      for(const panel of matches?[left]:[left,right]){
+        d.houses.forEach(pts=>path(panel,pts,turq,true));
+        d.centers.forEach(pt=>dot(panel,pt,turq,.86,true));
+      }
+   }
+   set("unit","33-02 · overlap");set("score",a.area.toFixed(1)+" m²");
+   set("result","The center of 33-02 is "+(a.hit?"inside":"outside")+" the strip. At 33-04 the overlap is "+b.area.toFixed(1)+" m² and the center is "+(b.hit?"inside":"outside")+". Moving the strip tests alignment only. The 1924 image cannot establish either doorway.");
+ }
+}
+function enter(k){
+ key=k;const mn=k==="mn";
+ pick=mn?0:2;lines=true;close=false;
+ set("place",mn?"Manhattan / East 14th to East 15th":"Queens / 33rd Street at 31st Avenue");
+ set("title",mn?"Where does the frontage turn?":"Which roof meets the strip?");
+ set("lead",mn?"Nine numbers face Union Park on the 1853 plan. A single modern record spans the bend. Fix both street ends and compare the position of the turn.":
+   "A pale strip crosses the 1924 photograph. Move the inferred edges east or west while the two modern footprints stay fixed.");
+ set("left-key",mn?"Selected 1853 division":"Interpreted strip");
+ set("right-key",mn?"Modern bend · endpoints aligned":"Modern outlines and centers");
+ set("question",mn?"Choose a turning point":"Shift the strip across 33rd Street");
+ set("method",mn?"The dashed line follows vertices 14, 11 and 7 of BIN 1083247. On the print, it is rotated and scaled to the two selected endpoints. The distance is expressed in scene metres. The unmatched middle point is the test. Choose Detail to inspect it.":"Each step translates the same five pairs of manual marks between 20 and 40 m toward Broadway. Overlap uses the full app footprints of 33-02 and 33-04. The dots mark centroids. The extra ±6.26 m cases use the median displacement from five other crossings.");
+ set("warning",mn?"The ends may represent different walls or curbs. The fit is a sensitivity test. The map numbers do not establish separate buildings or heights.":"At 33-02 the center changes sides after only 1.19 m westward. A held crossing differs by 6.50 m. Colored guides on the 1924 panel are analytical overlays. Neither modern shape has been admitted into the historical model.");
+ $("choices").replaceChildren();
+ const labels=mn?["16 / 14","Ink fit","18 / 16"]:["6.26 m W","2 m W","No shift","2 m E","6.26 m E"];
+ labels.forEach((label,i)=>{const b=document.createElement("button");b.textContent=label;b.onclick=()=>{pick=i;draw()};$("choices").append(b)});
+ draw();
+}
+$("mn").onclick=()=>enter("mn");$("qn").onclick=()=>enter("qn");
+$("lines").onclick=()=>{lines=!lines;draw()};
+$("closer").onclick=()=>{close=!close;draw()};
+$("epoch").onchange=draw;
+enter("mn");
+</script></html>

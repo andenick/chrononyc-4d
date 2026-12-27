@@ -1,0 +1,18 @@
+{
+  "scope": "R1O private map reader, 0 rounds accepted",
+  "base": "bcc68b9",
+  "artifacts": ["review mode", "compact", "standalone"],
+  "matrix": "Each principal area x 1924, 1947, 1951, 1996, 2024. Hold framing for raster, linework and local detail, compare to corresponding decoded city and USGS source crops. Repeat after corrections. Include detached control.",
+  "controls": {
+    "charlotte_st": ["2009865", 52.53, 72.06],
+    "eastern_pkwy": ["3347227", -118.81, -55.9],
+    "union_square": ["1017788", 81.0203, -55.1049],
+    "astoria_33_31": ["4008898", -1.0373, -28.5309]
+  },
+  "challenges": [
+    "Date holds, 1947 publication versus photo date and scan defects, empty courtyard versus solid in BIN 4008510, separate Minford structures, current-only context, damaged or substituted reference and retry",
+    "Disabled WebGL and deliberate map entry, keyboard and mobile input, independent source and geometry review. Test cold load bytes five times per principal area. No console or page errors in ordinary use.",
+    "Audit compact and full default independently, reject changed payloads, test ranges and verify all served files. Keep the full overrun visible."
+  ],
+  "exclusions": "No placement, roof height, door, occupancy, shadow or registration inference from the overlay. No phone or human approval by emulation."
+}

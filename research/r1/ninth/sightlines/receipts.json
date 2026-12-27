@@ -1,0 +1,609 @@
+[
+  {
+    "key": "BKcurb",
+    "url": "https://data.cityofnewyork.us/resource/5xvt-8cbk.json?%24where=within_circle%28the_geom%2C40.6722468799%2C-73.9681108344%2C105%29&%24limit=500",
+    "utc": "2026-12-27T04:13:57.260717+00:00",
+    "sha256": "eeaf496bc058044c166207a76e04bdccb7debd25dc9d28060dac77de9c1fd64c",
+    "http": 200,
+    "mime": "application/json;charset=utf-8",
+    "bytes": 19024,
+    "public_export": false
+  },
+  {
+    "key": "BKcurb2",
+    "url": "https://data.cityofnewyork.us/resource/5xvt-8cbk.json?%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.9695108344+40.6711468799%2C-73.96671083439999+40.6711468799%2C-73.96671083439999+40.6733468799%2C-73.9695108344+40.6733468799%2C-73.9695108344+40.6711468799%29%29%27%29&%24limit=500",
+    "utc": "2026-12-27T04:14:33.376032+00:00",
+    "sha256": "ee2abc847f677694ba0892ec5f2b629673e7fa5a65ccf8f198ca645b0131793e",
+    "http": 200,
+    "mime": "application/json;charset=utf-8",
+    "bytes": 104421,
+    "public_export": false
+  },
+  {
+    "key": "BKelev",
+    "url": "https://data.cityofnewyork.us/resource/9uxf-ng6q.json?%24where=within_circle%28the_geom%2C40.6722468799%2C-73.9681108344%2C105%29&%24limit=500",
+    "utc": "2026-12-27T04:13:57.254852+00:00",
+    "sha256": "28f4d2d9f7578e5d0fb05308e836762af7e8e30ded6cfdce120af54ea0e056cd",
+    "http": 200,
+    "mime": "application/json;charset=utf-8",
+    "bytes": 5269,
+    "public_export": false
+  },
+  {
+    "key": "BKplaza",
+    "url": "https://data.cityofnewyork.us/resource/m4mp-ji5y.json?%24where=within_circle%28the_geom%2C40.6722468799%2C-73.9681108344%2C105%29&%24limit=500",
+    "utc": "2026-12-27T04:13:57.542370+00:00",
+    "sha256": null,
+    "http": 400,
+    "mime": "application/json;charset=utf-8",
+    "public_export": false
+  },
+  {
+    "key": "BKroad2",
+    "url": "https://data.cityofnewyork.us/resource/xgwd-7vhd.json?%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.9695108344+40.6711468799%2C-73.96671083439999+40.6711468799%2C-73.96671083439999+40.6733468799%2C-73.9695108344+40.6733468799%2C-73.9695108344+40.6711468799%29%29%27%29&%24limit=500",
+    "utc": "2026-12-27T04:14:33.645968+00:00",
+    "sha256": null,
+    "http": 400,
+    "mime": "application/json;charset=utf-8",
+    "public_export": false
+  },
+  {
+    "key": "BKroadm2",
+    "url": "https://data.cityofnewyork.us/resource/i36f-5ih7.json?%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.9695108344+40.6711468799%2C-73.96671083439999+40.6711468799%2C-73.96671083439999+40.6733468799%2C-73.9695108344+40.6733468799%2C-73.9695108344+40.6711468799%29%29%27%29&%24limit=500",
+    "utc": "2026-12-27T04:14:47.173099+00:00",
+    "sha256": "c51202c6716b4bdbd1d30a5c3790883487c2ac7a8e07f52ae7c20c681bb36de6",
+    "http": 200,
+    "mime": "application/json;charset=utf-8",
+    "bytes": 248811,
+    "public_export": false
+  },
+  {
+    "key": "BKwalk",
+    "url": "https://data.cityofnewyork.us/resource/52n9-sdep.json?%24where=within_circle%28the_geom%2C40.6722468799%2C-73.9681108344%2C105%29&%24limit=500",
+    "utc": "2026-12-27T04:13:57.276854+00:00",
+    "sha256": "0a2a911b46370179070a26e0e6e1021cf1a778174719cdbf25c0eb1007a6ce5c",
+    "http": 200,
+    "mime": "application/json;charset=utf-8",
+    "bytes": 1171,
+    "public_export": false
+  },
+  {
+    "key": "BKwalk2",
+    "url": "https://data.cityofnewyork.us/resource/52n9-sdep.json?%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.9695108344+40.6711468799%2C-73.96671083439999+40.6711468799%2C-73.96671083439999+40.6733468799%2C-73.9695108344+40.6733468799%2C-73.9695108344+40.6711468799%29%29%27%29&%24limit=500",
+    "utc": "2026-12-27T04:14:33.479582+00:00",
+    "sha256": "042eaadfaa27123569cd6ef7819aca8c79e032a26b01b6f26eb5bdccf459f7d3",
+    "http": 200,
+    "mime": "application/json;charset=utf-8",
+    "bytes": 904738,
+    "public_export": false
+  },
+  {
+    "key": "MNcurb",
+    "url": "https://data.cityofnewyork.us/resource/5xvt-8cbk.json?%24where=within_circle%28the_geom%2C40.736447154%2C-73.989919588%2C105%29&%24limit=500",
+    "utc": "2026-12-27T04:13:56.535792+00:00",
+    "sha256": "daa59aa9ad57c2ab87435df095ce9ef24ead60551ce993cf9a6806d2f6e06233",
+    "http": 200,
+    "mime": "application/json;charset=utf-8",
+    "bytes": 31742,
+    "public_export": false
+  },
+  {
+    "key": "MNcurb2",
+    "url": "https://data.cityofnewyork.us/resource/5xvt-8cbk.json?%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.99131958800001+40.735347153999996%2C-73.988519588+40.735347153999996%2C-73.988519588+40.737547154%2C-73.99131958800001+40.737547154%2C-73.99131958800001+40.735347153999996%29%29%27%29&%24limit=500",
+    "utc": "2026-12-27T04:14:32.551886+00:00",
+    "sha256": "3348ae2f11a5a2967f79b5bc3449502fbfb628c1a808bdecdf375d32bdd0ddae",
+    "http": 200,
+    "mime": "application/json;charset=utf-8",
+    "bytes": 87484,
+    "public_export": false
+  },
+  {
+    "key": "MNelev",
+    "url": "https://data.cityofnewyork.us/resource/9uxf-ng6q.json?%24where=within_circle%28the_geom%2C40.736447154%2C-73.989919588%2C105%29&%24limit=500",
+    "utc": "2026-12-27T04:13:55.907254+00:00",
+    "sha256": "dd7ae66bebec595c2e0ece11cfccff4584ed596fcce001c9c7093ffdf60cf0db",
+    "http": 200,
+    "mime": "application/json;charset=utf-8",
+    "bytes": 9768,
+    "public_export": false
+  },
+  {
+    "key": "MNplaza",
+    "url": "https://data.cityofnewyork.us/resource/m4mp-ji5y.json?%24where=within_circle%28the_geom%2C40.736447154%2C-73.989919588%2C105%29&%24limit=500",
+    "utc": "2026-12-27T04:13:57.051454+00:00",
+    "sha256": null,
+    "http": 400,
+    "mime": "application/json;charset=utf-8",
+    "public_export": false
+  },
+  {
+    "key": "MNroad2",
+    "url": "https://data.cityofnewyork.us/resource/xgwd-7vhd.json?%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.99131958800001+40.735347153999996%2C-73.988519588+40.735347153999996%2C-73.988519588+40.737547154%2C-73.99131958800001+40.737547154%2C-73.99131958800001+40.735347153999996%29%29%27%29&%24limit=500",
+    "utc": "2026-12-27T04:14:33.373493+00:00",
+    "sha256": null,
+    "http": 400,
+    "mime": "application/json;charset=utf-8",
+    "public_export": false
+  },
+  {
+    "key": "MNroadm2",
+    "url": "https://data.cityofnewyork.us/resource/i36f-5ih7.json?%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.99131958800001+40.735347153999996%2C-73.988519588+40.735347153999996%2C-73.988519588+40.737547154%2C-73.99131958800001+40.737547154%2C-73.99131958800001+40.735347153999996%29%29%27%29&%24limit=500",
+    "utc": "2026-12-27T04:14:47.172683+00:00",
+    "sha256": "1a490e36acb87af57080763fe35a46ef83a7f84bccf7e8623575126becf1a822",
+    "http": 200,
+    "mime": "application/json;charset=utf-8",
+    "bytes": 113316,
+    "public_export": false
+  },
+  {
+    "key": "MNwalk",
+    "url": "https://data.cityofnewyork.us/resource/52n9-sdep.json?%24where=within_circle%28the_geom%2C40.736447154%2C-73.989919588%2C105%29&%24limit=500",
+    "utc": "2026-12-27T04:13:56.701492+00:00",
+    "sha256": "1ac5873d3351ca2325aeb95e89f225d916baf1ee065a03ab15972cac0ec76a7b",
+    "http": 200,
+    "mime": "application/json;charset=utf-8",
+    "bytes": 6582,
+    "public_export": false
+  },
+  {
+    "key": "MNwalk2",
+    "url": "https://data.cityofnewyork.us/resource/52n9-sdep.json?%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.99131958800001+40.735347153999996%2C-73.988519588+40.735347153999996%2C-73.988519588+40.737547154%2C-73.99131958800001+40.737547154%2C-73.99131958800001+40.735347153999996%29%29%27%29&%24limit=500",
+    "utc": "2026-12-27T04:14:33.043679+00:00",
+    "sha256": "3f43d7a134cb10e6909e7a60d34d6c65edf2bfb9d769f34a77f4c052bd0c0e5f",
+    "http": 200,
+    "mime": "application/json;charset=utf-8",
+    "bytes": 141122,
+    "public_export": false
+  },
+  {
+    "key": "NYCRULES",
+    "url": "https://www.nyc.gov/assets/parks/downloads/pdf/rules/nyc-parks-rules.pdf",
+    "utc": "2026-12-27T04:13:57.741455+00:00",
+    "sha256": null,
+    "http": 404,
+    "mime": "text/html; charset=utf-8",
+    "public_export": false
+  },
+  {
+    "key": "PDC07-20-26",
+    "url": "https://www.nyc.gov/assets/designcommission/downloads/pdf/certificates/07-20-26-meeting-minutes-certificates.pdf",
+    "utc": "2026-12-27T04:17:10.178949+00:00",
+    "sha256": "78cd7ab5d08e6befcdb30e6736058ef3762b585153ce3c937a573c0564f2f73b",
+    "http": 200,
+    "mime": "application/pdf",
+    "bytes": 774565,
+    "public_export": false
+  },
+  {
+    "key": "PDC3-23-26",
+    "url": "https://www.nyc.gov/assets/designcommission/downloads/pdf/agendas/3-23-26-PDC-Public-Agenda-Rev.pdf",
+    "utc": "2026-12-27T04:17:10.177604+00:00",
+    "sha256": "ef434abbf44784b1f07fba3137aa506265c198052a6638fcea0aab8133475436",
+    "http": 200,
+    "mime": "application/pdf",
+    "bytes": 91824,
+    "public_export": false
+  },
+  {
+    "key": "bes",
+    "url": "https://data.cityofnewyork.us/resource/bsin-59hv.json?%24where=bin+in+%28%271016108%27%2C%273029665%27%29&%24limit=500",
+    "utc": "2026-12-27T04:13:55.906319+00:00",
+    "sha256": "a138d7d80aa040fe9b4e36743aac1f4dc12041b8ac4ebaff4048ad5b4454d1d3",
+    "http": 200,
+    "mime": "application/json;charset=utf-8",
+    "bytes": 1436,
+    "public_export": false
+  },
+  {
+    "key": "construction",
+    "url": "https://data.cityofnewyork.us/resource/9yid-w4y8.json?%24select=inspection_id%2Cconstruction_id%2Cfull_capital%2Csign_present%2Cfenced_off%2Caccess&%24where=inspection_id+in+%28181802%2C184203%2C195961%2C189694%2C165078%2C146016%2C131478%2C126436%2C152511%2C178892%2C170605%2C158013%2C113431%2C198826%2C111081%2C118902%2C139710%2C193472%2C116175%2C124054%2C186857%2C133506%2C175940%2C97230%2C121427%2C91253%2C105268%2C108200%2C82065%2C85526%2C88664%2C94102%2C102102%2C99546%2C185547%2C176982%2C138609%2C199573%2C196287%2C130297%2C151207%2C191073%2C182829%2C172218%2C144429%2C165389%2C125476%2C112468%2C120036%2C117448%2C115026%2C193793%2C158014%2C61134%2C97721%2C10380%2C44650%2C74449%2C66737%2C16414%2C49702%2C72097%2C70937%2C9661%2C13091%2C81666%2C53786%2C10562%2C95185%2C38870%2C47974%2C100552%2C68182%2C35431%2C28601%2C59771%2C38118%2C33874%2C103643%2C76516%2C15744%2C42809%2C24841%2C30522%2C4430%2C87279%2C89720%2C92580%2C56229%2C62861%2C106874%2C46233%2C51344%2C109456%2C2684%2C84002%2C122422%2C180365%2C188008%2C47975%2C8770%2C33648%2C50788%2C60864%2C69839%2C75451%2C45755%2C37136%2C55769%2C42180%2C15445%2C31618%2C9125%2C59141%2C25646%2C64802%2C8169%2C72816%2C12218%2C62862%2C16991%2C57896%2C1164%2C47976%2C58407%2C75733%2C52145%2C52243%2C71349%2C62746%2C12182%2C26999%2C16260%2C32409%2C46234%2C35892%2C63850%2C10512%2C53401%2C14514%2C8875%2C41818%2C67500%2C48191%2C7931%2C43394%2C55926%29&%24limit=500",
+    "utc": "2026-12-27T04:16:15.597811+00:00",
+    "sha256": "3f4c38ffc1fd5e65e683232864efb3514eb32e1559586646348111fedcf9fa45",
+    "http": 200,
+    "mime": "application/json;charset=utf-8",
+    "bytes": 1641,
+    "public_export": false
+  },
+  {
+    "key": "design",
+    "url": "https://data.cityofnewyork.us/resource/tfrc-rjtr.json?%24where=upper%28title%29+like+%27%25CENTRAL+LIBRARY%25%27+or+upper%28title%29+like+%27%25UNION+SQUARE%25%27+or+upper%28title%29+like+%27%25BROOKLYN+PUBLIC+LIBRARY%25%27&%24limit=500",
+    "utc": "2026-12-27T04:16:15.592233+00:00",
+    "sha256": "34cc273a267a28269494ec4ca2fa15b5dad64d840867d972fba9cce2911ff2ad",
+    "http": 200,
+    "mime": "application/json;charset=utf-8",
+    "bytes": 3429,
+    "public_export": false
+  },
+  {
+    "key": "events",
+    "url": "https://data.cityofnewyork.us/resource/bkfu-528j.json?%24where=start_date_time%3E%272026-01-01%27+and+start_date_time%3C%272026-08-01%27+and+%28upper%28event_name%29+like+%27%25UNION+SQUARE+GREEN%25%27+or+upper%28event_location%29+like+%27%25UNION+SQUARE+PARK%25%27%29&%24limit=500",
+    "utc": "2026-12-27T04:16:15.598824+00:00",
+    "sha256": "98247f3e619d2df14f12be059b8826e750d258c66d6d99858972c25ab6f5ff85",
+    "http": 200,
+    "mime": "application/json;charset=utf-8",
+    "bytes": 15066,
+    "public_export": false
+  },
+  {
+    "key": "guidembes.pdf",
+    "url": "https://data.cityofnewyork.us/api/views/bsin-59hv/files/ae1b369c-6ce1-4805-9ad0-aca9f62f3182?download=true&filename=Building%20Elevation%20and%20Subgrade%20Dataset%20Guidance.pdf",
+    "utc": "2026-12-27T04:14:32.545741+00:00",
+    "sha256": "e4fb5ecdc8c42182ab6544d2cbb11d1b289898eec5b9691e4b750c5385c3dc89",
+    "http": 200,
+    "mime": "application/octet-stream",
+    "bytes": 217866,
+    "public_export": false
+  },
+  {
+    "key": "guidembesxlsx",
+    "url": "https://data.cityofnewyork.us/api/views/bsin-59hv/files/fa3da2f9-6edd-4eed-b995-423042340202?download=true&filename=Building_Elevation_and_Subgrade-Data_Dictionary.xlsx",
+    "utc": "2026-12-27T04:14:32.546514+00:00",
+    "sha256": "5fa93566d968c5b68dbb73cb49121c44194cc88db0ebb5ef731721408e7c1a69",
+    "http": 200,
+    "mime": "application/octet-stream",
+    "bytes": 114220,
+    "public_export": false
+  },
+  {
+    "key": "guidemelev2xlsx",
+    "url": "https://data.cityofnewyork.us/api/views/9uxf-ng6q/files/73e9030d-dd3d-47f5-968d-6ff08554ffea?download=true&filename=Elevation_Points_Data_Dictionary.xlsx",
+    "utc": "2026-12-27T04:14:32.545323+00:00",
+    "sha256": "771738458c967b381c79ea5698e6283775359c8d22ac9eb0102c7624ba93776a",
+    "http": 200,
+    "mime": "application/octet-stream",
+    "bytes": 95369,
+    "public_export": false
+  },
+  {
+    "key": "guidemwalk2xlsx",
+    "url": "https://data.cityofnewyork.us/api/views/52n9-sdep/files/d6c9a71c-f5b2-4b73-948a-891fde0467e7?download=true&filename=Sidewalk_Data%20Dictionary.xlsx",
+    "utc": "2026-12-27T04:14:32.550577+00:00",
+    "sha256": "740313dba269ffd6ee0f249b88c0b734768c10063e5fc1320ea3fcc785d53e80",
+    "http": 200,
+    "mime": "application/octet-stream",
+    "bytes": 101135,
+    "public_export": false
+  },
+  {
+    "key": "insp",
+    "url": "https://data.cityofnewyork.us/resource/yg3y-7juh.json?%24select=prop_id%2Cinspection_id%2Cdate%2Cclosed%2Cinspectiontype&%24where=prop_id+like+%27M089%25%27&%24limit=500",
+    "utc": "2026-12-27T04:15:59.906120+00:00",
+    "sha256": "e6b557e13143bd1a02696e7cb1a8648226d1cd6553c2b4ee1857170441db9a6e",
+    "http": 200,
+    "mime": "application/json;charset=utf-8",
+    "bytes": 15512,
+    "public_export": false
+  },
+  {
+    "key": "m8vwk-6iz2",
+    "url": "https://data.cityofnewyork.us/api/views/8vwk-6iz2.json",
+    "utc": "2026-12-27T04:15:59.301921+00:00",
+    "sha256": "5103d6922d6f7b6997d5b2a6e80b9d0ceeb364914ce470f1b8113e4fdd8c11b3",
+    "http": 200,
+    "mime": "application/json; charset=utf-8",
+    "bytes": 22489,
+    "public_export": false
+  },
+  {
+    "key": "m9yid-w4y8",
+    "url": "https://data.cityofnewyork.us/api/views/9yid-w4y8.json",
+    "utc": "2026-12-27T04:15:43.162515+00:00",
+    "sha256": "46450b5dbe378c2b575c588a89ff667ee423d9164e60b61793972837734e6e03",
+    "http": 200,
+    "mime": "application/json; charset=utf-8",
+    "bytes": 19450,
+    "public_export": false
+  },
+  {
+    "key": "marcert",
+    "url": "https://www.nyc.gov/assets/designcommission/downloads/pdf/certificates/3-23-26-meeting-minutes-certificates-rev.pdf",
+    "utc": "2026-12-27T04:17:18.828972+00:00",
+    "sha256": "6454140055dfc469398be85397e2aeba523a66f3c2649394d504857eea54f49b",
+    "http": 200,
+    "mime": "application/pdf",
+    "bytes": 823528,
+    "public_export": false
+  },
+  {
+    "key": "market",
+    "url": "https://data.cityofnewyork.us/resource/8vwk-6iz2.json?%24where=upper%28marketname%29+like+%27%25UNION+SQ%25%27&%24limit=500",
+    "utc": "2026-12-27T04:16:15.596901+00:00",
+    "sha256": "70fe4182d1bb79e048daa01b761be224406dac1d78389dc4d9e6e098bca1da6b",
+    "http": 200,
+    "mime": "application/json;charset=utf-8",
+    "bytes": 4800,
+    "public_export": false
+  },
+  {
+    "key": "mbes",
+    "url": "https://data.cityofnewyork.us/api/views/bsin-59hv.json",
+    "utc": "2026-12-27T04:13:36.997440+00:00",
+    "sha256": "4fa4f6746d1559b52453648501e282c37228cf3b5780ec96bbae6653c69c914c",
+    "http": 200,
+    "mime": "application/json; charset=utf-8",
+    "bytes": 55948,
+    "public_export": false
+  },
+  {
+    "key": "mbkfu-528j",
+    "url": "https://data.cityofnewyork.us/api/views/bkfu-528j.json",
+    "utc": "2026-12-27T04:15:59.299206+00:00",
+    "sha256": "ffee1056e408ffbdbaddc57389a0aaf977f6832054c6a62c592940768f581345",
+    "http": 200,
+    "mime": "application/json; charset=utf-8",
+    "bytes": 26961,
+    "public_export": false
+  },
+  {
+    "key": "mc5vm-g2dk",
+    "url": "https://data.cityofnewyork.us/api/views/c5vm-g2dk.json",
+    "utc": "2026-12-27T04:15:59.299866+00:00",
+    "sha256": "2bc4896f6be29d8b7c43f4a3e167d79b71e5ddc85c144af7581c8af55cf09a2c",
+    "http": 200,
+    "mime": "application/json; charset=utf-8",
+    "bytes": 31988,
+    "public_export": false
+  },
+  {
+    "key": "mcurb2",
+    "url": "https://data.cityofnewyork.us/api/views/5xvt-8cbk.json",
+    "utc": "2026-12-27T04:13:56.602001+00:00",
+    "sha256": "fe85072348201ad6b3a71fe541c2deb6ced6be3d7f5f10582d244a6bcc0489b6",
+    "http": 200,
+    "mime": "application/json; charset=utf-8",
+    "bytes": 10192,
+    "public_export": false
+  },
+  {
+    "key": "meet",
+    "url": "https://www.nyc.gov/site/designcommission/design-review/meetings/meetings.page",
+    "utc": "2026-12-27T04:16:52.925551+00:00",
+    "sha256": "0cd937d6c01858cc324d28a47703b7ab5ed415b42136bb28c01e309e6b92c5d1",
+    "http": 200,
+    "mime": "text/html;charset=UTF-8",
+    "bytes": 34642,
+    "public_export": false
+  },
+  {
+    "key": "melev2",
+    "url": "https://data.cityofnewyork.us/api/views/9uxf-ng6q.json",
+    "utc": "2026-12-27T04:13:56.517799+00:00",
+    "sha256": "b784a8fd049ef22b66d99a9655d1b0ce381110deb4c274e60eed416c11e4dcfd",
+    "http": 200,
+    "mime": "application/json; charset=utf-8",
+    "bytes": 13749,
+    "public_export": false
+  },
+  {
+    "key": "mparks",
+    "url": "https://data.cityofnewyork.us/api/views/kcqe-vnci.json",
+    "utc": "2026-12-27T04:13:36.998210+00:00",
+    "sha256": "0fc663c14cb24f84af56df72e3652c8bcb6de328717f1f78b9377025ebef215a",
+    "http": 200,
+    "mime": "application/json; charset=utf-8",
+    "bytes": 27014,
+    "public_export": false
+  },
+  {
+    "key": "mplay",
+    "url": "https://data.cityofnewyork.us/api/views/j55h-3upk.json",
+    "utc": "2026-12-27T04:13:37.726413+00:00",
+    "sha256": "95f2e84cd03faa05d0424e5fd3bae88af13c380edc3a97c5a6b0123f2951437b",
+    "http": 200,
+    "mime": "application/json; charset=utf-8",
+    "bytes": 16852,
+    "public_export": false
+  },
+  {
+    "key": "mplaza2",
+    "url": "https://data.cityofnewyork.us/api/views/m4mp-ji5y.json",
+    "utc": "2026-12-27T04:13:57.086443+00:00",
+    "sha256": "f91fdfcbcf719e4577bf7783ebe6669d94c2fa1185e7d672f594f8d879ce6639",
+    "http": 200,
+    "mime": "application/json; charset=utf-8",
+    "bytes": 5691,
+    "public_export": false
+  },
+  {
+    "key": "mroad",
+    "url": "https://data.cityofnewyork.us/api/views/i36f-5ih7.json",
+    "utc": "2026-12-27T04:14:47.177252+00:00",
+    "sha256": "98995e7ae8acb39f5fb875ce32d3b349d9e4cc857954372cd6ba1b59c54e2eb3",
+    "http": 200,
+    "mime": "application/json; charset=utf-8",
+    "bytes": 12522,
+    "public_export": false
+  },
+  {
+    "key": "msign",
+    "url": "https://data.cityofnewyork.us/api/views/hv9n-xgy4.json",
+    "utc": "2026-12-27T04:13:36.999826+00:00",
+    "sha256": "32035f94d763a1a07f6b6fc9ff3b5b3a95f652f1c79164d72629e455cc1af5cb",
+    "http": 200,
+    "mime": "application/json; charset=utf-8",
+    "bytes": 43895,
+    "public_export": false
+  },
+  {
+    "key": "mtfrc-rjtr",
+    "url": "https://data.cityofnewyork.us/api/views/tfrc-rjtr.json",
+    "utc": "2026-12-27T04:15:59.303995+00:00",
+    "sha256": "5800eb609de61b7c6abee59cd3dc99285b5829b386031b23e843551f78664184",
+    "http": 200,
+    "mime": "application/json; charset=utf-8",
+    "bytes": 21647,
+    "public_export": false
+  },
+  {
+    "key": "mwalk2",
+    "url": "https://data.cityofnewyork.us/api/views/52n9-sdep.json",
+    "utc": "2026-12-27T04:13:56.732085+00:00",
+    "sha256": "d5b6017a98dace3e2b798acb2df2ce425d72ea1efbcdc2a34d75f9810914643d",
+    "http": 200,
+    "mime": "application/json; charset=utf-8",
+    "bytes": 12302,
+    "public_export": false
+  },
+  {
+    "key": "myg3y-7juh",
+    "url": "https://data.cityofnewyork.us/api/views/yg3y-7juh.json",
+    "utc": "2026-12-27T04:15:43.166156+00:00",
+    "sha256": "c73194f01c7627ae9205a1bf665e34c1a5995ba00d88b5cdb66d6a775c9768fa",
+    "http": 200,
+    "mime": "application/json; charset=utf-8",
+    "bytes": 34802,
+    "public_export": false
+  },
+  {
+    "key": "parks",
+    "url": "https://data.cityofnewyork.us/resource/kcqe-vnci.json?%24where=gispropnum%3D%27M089%27&%24limit=500",
+    "utc": "2026-12-27T04:13:55.891544+00:00",
+    "sha256": "8e9616b7eaba00c7b21b87fea24bcc0eaf08fd7aa6a85fe9337edc9eb6332b40",
+    "http": 200,
+    "mime": "application/json;charset=utf-8",
+    "bytes": 35268,
+    "public_export": false
+  },
+  {
+    "key": "past",
+    "url": "https://www.nyc.gov/site/designcommission/design-review/meetings/past-agendas-and-meeting-minutes.page",
+    "utc": "2026-12-27T04:16:59.288916+00:00",
+    "sha256": "43711bfdcf65458994f2a6e6708f1d37c089940c9dff9aaef137a859e206131d",
+    "http": 200,
+    "mime": "text/html;charset=UTF-8",
+    "bytes": 92060,
+    "public_export": false
+  },
+  {
+    "key": "pdc0",
+    "url": "https://www.nyc.gov/site/designcommission/review/meetings.page",
+    "utc": "2026-12-27T04:16:39.381558+00:00",
+    "sha256": null,
+    "http": 404,
+    "mime": "text/html; charset=utf-8",
+    "public_export": false
+  },
+  {
+    "key": "pdc1",
+    "url": "https://www.nyc.gov/site/designcommission/review/meetings/public-meetings.page",
+    "utc": "2026-12-27T04:16:39.381955+00:00",
+    "sha256": null,
+    "http": 404,
+    "mime": "text/html; charset=utf-8",
+    "public_export": false
+  },
+  {
+    "key": "pdc2",
+    "url": "https://www.nyc.gov/site/designcommission/review/public-meetings.page",
+    "utc": "2026-12-27T04:16:39.382828+00:00",
+    "sha256": null,
+    "http": 404,
+    "mime": "text/html; charset=utf-8",
+    "public_export": false
+  },
+  {
+    "key": "pdc3",
+    "url": "https://www.nyc.gov/site/designcommission/index.page",
+    "utc": "2026-12-27T04:16:39.385719+00:00",
+    "sha256": "636729a4abfecb9616294bf05e3220eee33ee540b22e5991cced00ab335af5a7",
+    "http": 200,
+    "mime": "text/html;charset=UTF-8",
+    "bytes": 31411,
+    "public_export": false
+  },
+  {
+    "key": "pdc4",
+    "url": "https://www.nyc.gov/site/designcommission/review/meetings/2026.page",
+    "utc": "2026-12-27T04:16:39.386541+00:00",
+    "sha256": null,
+    "http": 404,
+    "mime": "text/html; charset=utf-8",
+    "public_export": false
+  },
+  {
+    "key": "pdc5",
+    "url": "https://www.nyc.gov/site/designcommission/review/meetings/meetings.page",
+    "utc": "2026-12-27T04:16:39.825805+00:00",
+    "sha256": null,
+    "http": 404,
+    "mime": "text/html; charset=utf-8",
+    "public_export": false
+  },
+  {
+    "key": "permit",
+    "url": "https://data.cityofnewyork.us/resource/c5vm-g2dk.json?%24where=gispropnum%3D%27M089%27&%24limit=500",
+    "utc": "2026-12-27T04:16:15.593097+00:00",
+    "sha256": "15b7abbf2ea99177763a564c78682bcf2218bea43005ac812e9b64404984de45",
+    "http": 200,
+    "mime": "application/json;charset=utf-8",
+    "bytes": 38751,
+    "public_export": false
+  },
+  {
+    "key": "permit01",
+    "url": "https://data.cityofnewyork.us/resource/bkfu-528j.json?%24where=start_date_time%3C%3D%272026-01-15T23%3A59%3A59%27+AND+end_date_time%3E%3D%272026-01-15T00%3A00%3A00%27+AND+%28upper%28event_location%29+like+%27%25UNION+SQ%25%27+OR+upper%28event_location%29+like+%27%25GRAND+ARMY%25%27+OR+upper%28event_location%29+like+%27%2517+STREET%25%27+OR+upper%28event_location%29+like+%27%25PLAZA+WEST%25%27%29&%24limit=500",
+    "utc": "2026-12-27T04:15:59.305223+00:00",
+    "sha256": "703d6caa04e6519d723ae3ce8f10ef78a0ffd2ac6bf475c01a344495c4c15add",
+    "http": 200,
+    "mime": "application/json;charset=utf-8",
+    "bytes": 416,
+    "public_export": false
+  },
+  {
+    "key": "permit07",
+    "url": "https://data.cityofnewyork.us/resource/bkfu-528j.json?%24where=start_date_time%3C%3D%272026-07-15T23%3A59%3A59%27+AND+end_date_time%3E%3D%272026-07-15T00%3A00%3A00%27+AND+%28upper%28event_location%29+like+%27%25UNION+SQ%25%27+OR+upper%28event_location%29+like+%27%25GRAND+ARMY%25%27+OR+upper%28event_location%29+like+%27%2517+STREET%25%27+OR+upper%28event_location%29+like+%27%25PLAZA+WEST%25%27%29&%24limit=500",
+    "utc": "2026-12-27T04:15:59.805315+00:00",
+    "sha256": "c32e71c6796e772479cea7d0eddb1605f7dfb399599fc2a2043c0ef079b78137",
+    "http": 200,
+    "mime": "application/json;charset=utf-8",
+    "bytes": 456,
+    "public_export": false
+  },
+  {
+    "key": "play",
+    "url": "https://data.cityofnewyork.us/resource/j55h-3upk.json?%24where=gispropnum%3D%27M089%27&%24limit=500",
+    "utc": "2026-12-27T04:13:55.889377+00:00",
+    "sha256": "c251b236b7627eb4ea247fbd7435d663bbe4ae86a47c466ef32b91270e5f5789",
+    "http": 200,
+    "mime": "application/json;charset=utf-8",
+    "bytes": 667,
+    "public_export": false
+  },
+  {
+    "key": "playMN",
+    "url": "https://www.nycgovparks.org/parks/union-square-park/facilities/playgrounds",
+    "utc": "2026-12-27T04:13:57.693275+00:00",
+    "sha256": null,
+    "http": 403,
+    "mime": "text/html",
+    "public_export": false
+  },
+  {
+    "key": "playrule",
+    "url": "https://www.nycgovparks.org/facilities/playgrounds",
+    "utc": "2026-12-27T04:13:57.634014+00:00",
+    "sha256": null,
+    "http": 403,
+    "mime": "text/html",
+    "public_export": false
+  },
+  {
+    "key": "rule",
+    "url": "https://www.nycgovparks.org/rules/section-1-05",
+    "utc": "2026-12-27T04:13:57.630813+00:00",
+    "sha256": null,
+    "http": 403,
+    "mime": "text/html",
+    "public_export": false
+  },
+  {
+    "key": "sign",
+    "url": "https://data.cityofnewyork.us/resource/hv9n-xgy4.json?%24where=gispropnum%3D%27M089%27&%24limit=500",
+    "utc": "2026-12-27T04:13:55.889970+00:00",
+    "sha256": "f8ee271cb8cd6f859d75aca57ca29f4068c0f017f819e0708217246ff5042c8c",
+    "http": 200,
+    "mime": "application/json;charset=utf-8",
+    "bytes": 4611,
+    "public_export": false
+  }
+]

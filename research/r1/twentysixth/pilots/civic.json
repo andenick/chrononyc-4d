@@ -1,0 +1,119 @@
+[
+  {
+    "id": "job",
+    "url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24select=bin__%2Cjob__%2Cjob_type%2Cblock%2Clot%2Cjob_status_descrp%2Clatest_action_date%2Chouse__%2Cstreet_name%2Cpre__filing_date%2Capproved%2Cfully_permitted%2Csignoff_date%2Cbuilding_type%2Cexisting_height%2Cexistingno_of_stories%2Cexisting_occupancy%2Cjob_description&%24where=bin__%3D%272117970%27+OR+%28bin__%3D%272010273%27+AND+job_type%3D%27DM%27%29&%24limit=120",
+    "http": 200,
+    "bytes": 3514,
+    "sha256": "7c6cf75814612aeebd2d1fea7830677ee29518f53e0c8e9e70632503c936e6d9",
+    "utc": "2026-12-27T11:19:18.231348+00:00",
+    "public": false
+  },
+  {
+    "id": "sca",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=School+Construction+Authority&limit=10",
+    "http": 200,
+    "bytes": 49368,
+    "sha256": "78f82d058b2f7389cfda28e07c527ce90e5c1b51a19220bdf0a0d4f4b70d19eb",
+    "utc": "2026-12-27T11:19:18.844420+00:00",
+    "public": false
+  },
+  {
+    "id": "parks",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=Parks+Capital+Project&limit=10",
+    "http": 200,
+    "bytes": 64630,
+    "sha256": "44a34e7eff6ab3dd6a807c8a2751382aa7e9b71e3c5e8353069bad461fba3c9c",
+    "utc": "2026-12-27T11:19:19.515899+00:00",
+    "public": false
+  },
+  {
+    "id": "landmark",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=LPC+Scenic+Landmarks&limit=10",
+    "http": 200,
+    "bytes": 67648,
+    "sha256": "7e3024642a0d1e9d9ccbe8fc82c36fa59bdcbea9ba7004849df49d3771119641",
+    "utc": "2026-12-27T11:19:19.868950+00:00",
+    "public": false
+  },
+  {
+    "id": "survey",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=Planimetric+Structures&limit=10",
+    "http": 200,
+    "bytes": 40893,
+    "sha256": "0bfd255abb2d06c99b9fa8dffefbe0aa5fe380238646d9cead2ff994fa01b01d",
+    "utc": "2026-12-27T11:19:20.145125+00:00",
+    "public": false
+  },
+  {
+    "id": "X134",
+    "url": "https://data.cityofnewyork.us/resource/2xh6-psuq.json?%24select=project_building_identifier%2Cproject_description%2Cproject_phase_name%2Cproject_status_name%2Cproject_phase_actual_start_date%2Cproject_phase_actual_end_date%2Cproject_school_name&%24where=project_building_identifier%3D%27X134%27+OR+upper%28project_school_name%29+LIKE+%27%25134%25%27&%24limit=120",
+    "http": 200,
+    "bytes": 18334,
+    "sha256": "19531e654c119d2968c393faffaf18213ab5854199223f0ac4db48432118aaf6",
+    "utc": "2026-12-27T11:21:29.713984+00:00",
+    "public": false
+  },
+  {
+    "id": "scenic",
+    "url": "https://data.cityofnewyork.us/resource/qexa-qpj6.json?%24select=lp_number%2Cscen_lm_na%2Cdesdate%2Cstatus%2Cthe_geom&%24where=upper%28scen_lm_na%29+LIKE+%27%25PROSPECT%25%27&%24limit=120",
+    "http": 200,
+    "bytes": 39133,
+    "sha256": "2e6df4d39e47eb7a12df1de5365583f08aed3007eb7e95cb69f126c2de2cdfde",
+    "utc": "2026-12-27T11:21:30.340694+00:00",
+    "public": false
+  },
+  {
+    "id": "hydro",
+    "url": "https://data.cityofnewyork.us/resource/6hbv-tek4.json?%24select=the_geom%2Cfeat_code%2Csource_id%2Cstatus&%24where=within_box%28the_geom%2C40.6745%2C-73.9708%2C40.6718%2C-73.9691%29&%24limit=120",
+    "http": 200,
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "utc": "2026-12-27T11:21:30.901596+00:00",
+    "public": false
+  },
+  {
+    "id": "transport",
+    "url": "https://data.cityofnewyork.us/resource/r9cu-9r7b.json?%24select=the_geom%2Cfeat_code%2Csource_id%2Cstatus&%24where=within_box%28the_geom%2C40.6745%2C-73.9708%2C40.6718%2C-73.9691%29&%24limit=120",
+    "http": 200,
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "utc": "2026-12-27T11:21:31.203548+00:00",
+    "public": false
+  },
+  {
+    "id": "structures",
+    "url": "https://data.cityofnewyork.us/resource/92m5-3pwp.json?%24select=the_geom%2Cfeat_code%2Csub_code%2Csource_id%2Cstatus%2Cdescriptio&%24where=within_box%28the_geom%2C40.6745%2C-73.9708%2C40.6718%2C-73.9691%29&%24limit=120",
+    "http": 200,
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "utc": "2026-12-27T11:21:59.234567+00:00",
+    "public": false
+  },
+  {
+    "id": "misc",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=Planimetric+Miscellaneous&limit=5",
+    "http": 200,
+    "bytes": 8288,
+    "sha256": "827ad0c8bf69c5e14c7569094e5f92ed4cb5832448bfcf4020076db19824a6e1",
+    "utc": "2026-12-27T11:21:31.718906+00:00",
+    "public": false
+  },
+  {
+    "id": "curb",
+    "url": "https://data.cityofnewyork.us/resource/5xvt-8cbk.json?%24select=the_geom&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.9711+40.6716%2C-73.9711+40.6745%2C-73.9690+40.6745%2C-73.9690+40.6716%2C-73.9711+40.6716%29%29%27%29&%24limit=120",
+    "http": 200,
+    "bytes": 123919,
+    "sha256": "078ff98cc1f05a4a83109b72892e4d436a92d5b724067b759d9148160958e302",
+    "utc": "2026-12-27T11:23:13.197813+00:00",
+    "public": false
+  },
+  {
+    "id": "roadbed",
+    "url": "https://data.cityofnewyork.us/resource/i36f-5ih7.json?%24select=the_geom&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.9711+40.6716%2C-73.9711+40.6745%2C-73.9690+40.6745%2C-73.9690+40.6716%2C-73.9711+40.6716%29%29%27%29&%24limit=120",
+    "http": 200,
+    "bytes": 210979,
+    "sha256": "e78d109c102c110a4081016d34b3e7a43d4fe74eb43dedc9218da52a5295cf7a",
+    "utc": "2026-12-27T11:23:13.849643+00:00",
+    "public": false
+  }
+]

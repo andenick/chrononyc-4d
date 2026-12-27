@@ -18,6 +18,10 @@
           </div>
         </div>
 
+        <div id="mesh-issue" hidden>
+          <span role="alert" id="mesh-message"></span>
+          <button type="button" class="btn" id="retry-mesh">Retry</button>
+        </div>
         <nav class="pilot-switcher" aria-label="Pilot Zone Switcher">
           <button type="button" class="btn active" id="btn-pilot-a" data-pilot="charlotte_st">
             Pilot A: South Bronx (Charlotte St)
@@ -38,21 +42,31 @@
         <section class="viewport-wrap" aria-label="3D Geospatial Viewport">
           <canvas id="viewport-canvas"></canvas>
 
+          <div id="source-divider" hidden>
+            <div id="source-grip" role="slider" aria-label="Aerial share" tabindex="0"
+                 aria-valuemin="15" aria-valuemax="85" aria-valuenow="50" aria-describedby="source-help">
+              <span aria-hidden="true">‹ ›</span>
+            </div>
+          </div>
           <div class="hud-top">
             <div class="hud-chip">
               <div class="hud-year mono" id="hud-year">1977</div>
+              <div id="aerial-status" role="status" data-state="loading">Loading aerial…</div>
               <div class="hud-sub" id="hud-pilot-label">Loading pilot manifest…</div>
-              <div class="hud-sub mono" id="hud-weather" style="margin-top:0.2rem;color:#7dd3fc;">Loading NOAA USW00094728…</div>
+              <div class="hud-sub mono" id="hud-weather" aria-describedby="weather-details weather-method" style="margin-top:0.2rem;color:#7dd3fc;max-width:29rem;">Loading NOAA USW00094728…</div>
             </div>
             <div class="hud-chip mono" style="text-align: right;">
               <div class="hud-sub" id="hud-tiles-stats">Tiles: 0 loaded / 0 visible</div>
+              <div class="hud-sub" id="shadow-status" role="status" hidden style="color:#89e5ff;max-width:300px"></div>
+              <div class="hud-sub" id="rail-status" role="status" hidden style="color:#ffc47b;max-width:300px"></div>
+              <div class="hud-sub" id="coverage-note" style="max-width:300px;color:#fcd798"></div>
               <div class="hud-sub" id="hud-crs">CRS: EPSG:4978 (GEOID18 + 2017 LiDAR)</div>
             </div>
           </div>
 
           <div class="hud-chip" id="context-banner" style="position:absolute;left:1rem;bottom:3.1rem;max-width:480px;font-size:0.72rem;border-color:rgba(245,158,11,0.45);background:rgba(15,23,42,0.88);">
-            <strong style="color:#fbbf24;">Historical Context (1970s–1980s South Bronx):</strong>
-            Reflects structural vacancy, municipal disinvestment, federal redlining (NARA RG 195), FDNY company closures, and community-led rebuilding (MBD / HUD-3954 Charlotte Gardens). Official records only; zero unattributed causal labels.
+            <strong style="color:#fbbf24;">South Bronx, 1970s–1980s.</strong>
+            Residents and the Mid-Bronx Desperadoes helped rebuild Charlotte Street after years of disinvestment, redlining and fire company closures. The model uses a single dimming estimate for 1974–1983. Window lights cannot establish who lived at an address.
           </div>
 
           <div class="hud-chip hud-legend">
@@ -85,21 +99,62 @@
             </div>
             <div class="control-row">
               <label for="hour-slider" class="control-label">
-                <span>Solar Hour (NOAA Ephemeris)</span>
+                <span>Local solar time</span>
                 <span class="mono" id="hour-readout">11:30</span>
               </label>
-              <input id="hour-slider" type="range" min="0" max="23.75" step="0.25" value="11.5" aria-valuetext="11:30" />
+              <input id="hour-slider" type="range" min="0" max="23.983333333333334" step="0.016666666666666666" value="11.5" aria-valuetext="11:30" />
+              <div class="hud-sub" id="sun-reading"></div>
+              <label class="checkbox-line" style="margin-top:.45rem"><input type="checkbox" id="shadow-study" aria-describedby="shadow-note" disabled /> Study simulated ground shadows</label>
+              <div class="hud-sub" id="shadow-note">Shadows in aerials are fixed. The scene clock does not identify the flight time.</div>
+              <div class="hud-sub">Event presets convert clock time to local solar time. Blackout illustration ends at civil midnight.</div>
             </div>
             <div class="preset-grid" id="era-presets" style="margin-bottom:0.45rem;"></div>
-            <div class="hud-sub" style="margin-bottom:0.25rem;color:#7dd3fc;">Verified Historical Moments (NOAA USW00094728)</div>
+            <div class="hud-sub" style="margin-bottom:0.25rem;color:#7dd3fc;">Historical moments</div>
             <div class="preset-grid" id="moment-presets"></div>
+            <div class="hud-sub" id="weather-details" style="margin-top:0.45rem;color:#7dd3fc;">Loading station record…</div>
+            <div class="hud-sub" id="weather-method">Central Park daily lows, highs and totals can differ from conditions here at this hour. Only positive totals and depths are shown. Blank values may be zero, trace or missing. Seasonal foliage, snow cover, wetness, ice and steam are estimates.</div>
           </section>
 
           <section class="panel">
             <h2 class="panel-title">
-              <span>MapLayerEngine (Terrain &amp; Orthos)</span>
-              <span class="badge-green">KTX2</span>
+              <span>Aerial imagery &amp; terrain</span>
+              <span class="badge-green">NYC OTI</span>
             </h2>
+            <p class="hud-sub">The scene clock and the aerial are independent. Mosaic years can span multiple flights. Color added to early imagery is illustrative. The ground uses 2017 terrain with estimated changes.</p>
+            <div class="inspection" id="subject-tools" hidden>
+              <strong>Frame a building</strong>
+              <div class="ground-tools" id="subject-list"></div>
+              <div class="ground-tools">
+                <button type="button" class="btn" id="subject-reverse" disabled>Other side</button>
+                <button type="button" class="btn" id="subject-back" disabled>Previous view</button>
+              </div>
+              <div id="subject-selection" hidden>
+                <div id="subject-selected" class="hud-sub" role="status" style="overflow-wrap:anywhere"></div>
+                <button type="button" class="btn" id="subject-clear" aria-describedby="subject-selected">Clear selection</button>
+              </div>
+              <div class="hud-sub" id="subject-status" role="status"></div>
+            </div>
+            <details id="mesh-panel" class="inspection hud-sub">
+              <summary>Building coverage</summary>
+              <p id="mesh-counts"></p>
+              <p>Requests count unique models since entering this area. A queued retry may wait until you return to the affected view. Loaded models can leave the cache. Only date-eligible models attached to the scene can be drawn. Draws count submissions, including hidden surfaces. Gaps cannot establish vacancy.</p>
+              <button type="button" class="btn" id="refresh-mesh">Refresh cached models</button>
+            </details>
+            <div class="inspection">
+              <label class="checkbox-line"><input type="checkbox" id="compare-source" disabled aria-describedby="source-help" /> Compare aerial and scene</label>
+              <div id="model-option" hidden>
+                <label class="checkbox-line"><input type="checkbox" id="models-on-aerial" aria-describedby="source-help" /> Keep aerial under models</label>
+              </div>
+              <div class="hud-sub" id="source-help">Select an available aerial first.</div>
+              <label class="checkbox-line"><input type="checkbox" id="inspect-aerial" aria-describedby="inspection-help" /> Inspect aerial only</label>
+              <div class="ground-tools">
+                <button type="button" class="btn" id="check-ground" aria-describedby="ground-help" disabled>Check visibility</button>
+                <button type="button" class="btn" id="above-ground" disabled>View from above</button>
+              </div>
+              <div class="hud-sub" id="ground-help">Check how much of the ground on screen is visible around models. Use the full scene for this check.</div>
+              <div id="ground-reading" role="status"></div>
+              <div class="hud-sub" id="inspection-help">Hide the model and simulation. View the mosaic on estimated terrain at full opacity. Keep the camera, split and loupe. Uncheck to restore the scene.</div>
+            </div>
             <div class="ortho-row" id="ortho-buttons">
               <button type="button" class="btn" data-ortho="1924">1924</button>
               <button type="button" class="btn active" data-ortho="1951">1951</button>
@@ -137,7 +192,20 @@
             </div>
             <div style="display:flex;gap:0.8rem;flex-wrap:wrap;margin-top:0.25rem;">
               <label class="checkbox-line"><input id="toggle-loupe" type="checkbox" /> Circular loupe</label>
-              <label class="checkbox-line"><input id="toggle-policy" type="checkbox" /> NARA RG 195 PD overlay</label>
+              <label class="checkbox-line"><input id="toggle-rails" type="checkbox" disabled /> Class C rail illustration</label>
+              <label class="checkbox-line"><input id="toggle-policy" type="checkbox" /> Study area guide</label>
+              <div class="hud-sub" id="rail-note"></div>
+              <details id="transit-notes" class="hud-sub">
+                <summary style="cursor:pointer;color:#7dd3fc">Transit evidence</summary>
+                <p>1900–1950 limits this experiment. Service dates, track removal, spacing and position need separate evidence.</p>
+                <p>Bronx · The Public Service Commission described Boston Road cars in 1916, case 2121. The 1924–25 New Red Book lists Morris Park cars via Boston Road.</p>
+                <p>Brooklyn · A 1907 complaint concerns Flatbush Avenue. The 1916 Eastern Parkway plans describe a subway. IRT reported two tracks operating on the extension from August 23, 1920. None of these sources establishes an eastbound surface pair here.</p>
+              </details>
+              <label class="checkbox-line"><input id="toggle-census" type="checkbox" /> 2015 tree census overlay</label>
+              <label class="checkbox-line"><input id="toggle-illustrations" type="checkbox" /> Illustrative trees and lamps</label>
+              <div class="hud-sub">In Brooklyn, turning on these trees and lamps clears the rail illustration.</div>
+              <div class="hud-sub" id="street-counts"></div>
+              <div class="hud-sub">Tree shapes and seasonal colors are estimates. Census trees appear from observation onward. Later survival is unknown.</div>
             </div>
           </section>
 
@@ -162,7 +230,7 @@
             </div>
             <div class="control-row">
               <label for="proj-slider" class="control-label">
-                <span>Historical Frustum Projection Blend</span>
+                <span>Synthetic calibration image blend</span>
                 <span class="mono" id="proj-val">25%</span>
               </label>
               <input id="proj-slider" type="range" min="0" max="100" step="1" value="25" />
@@ -175,7 +243,7 @@
               <input id="cx-shift" type="range" min="-20" max="20" step="1" value="4" />
             </div>
             <label class="checkbox-line">
-              <input id="toggle-frustum" type="checkbox" checked />
+              <input id="toggle-frustum" type="checkbox" />
               Show oriented 6-DoF camera frustum
             </label>
             <div style="display:flex;align-items:center;gap:0.5rem;margin-top:0.5rem;flex-wrap:wrap;">
@@ -208,9 +276,17 @@
           <section class="panel">
             <h2 class="panel-title">
               <span>MapLibre 2D Footprint Minimap</span>
-              <span class="mono" style="font-size:0.65rem;">SYNCED</span>
+              <span class="mono" id="map-status" role="status" style="font-size:0.7rem;">Loading</span>
             </h2>
-            <div id="minimap" aria-label="2D Building Footprint Minimap"></div>
+            <div id="minimap" aria-label="2D Building Footprint Minimap" data-state="loading"></div>
+            <div id="map-problem" hidden>
+              <p>The footprint map could not load. You can still inspect the 3D scene.</p>
+              <button id="map-retry" type="button" class="btn">Retry map</button>
+            </div>
+            <div id="map-picked" hidden>
+              <span id="map-selection" class="mono" aria-live="polite"></span>
+              <button id="map-clear" type="button" class="btn" aria-describedby="map-selection">Clear selection</button>
+            </div>
           </section>
 
           <section class="panel">

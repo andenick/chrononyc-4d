@@ -1,0 +1,556 @@
+{
+  "public": false,
+  "accepted": false,
+  "full": "0d61f9fdbe4c0a86cb04ebd80195d710f58262d3386d2823652082d6e2f8112a",
+  "areas": {
+    "charlotte_st": {
+      "full": {
+        "files": 19,
+        "bytes": 13174981,
+        "gzip": 11266452,
+        "best": 11187272,
+        "excess_vs_25MiB": {
+          "bytes": -13039419,
+          "gzip": -14947948,
+          "best": -15027128
+        }
+      },
+      "compact": {
+        "files": 15,
+        "bytes": 11833635,
+        "gzip": 10902927
+      },
+      "full_scene_and_1924": {
+        "files": 7,
+        "bytes": 3461717,
+        "gzip": 1619957,
+        "best": 1542086,
+        "excess_vs_25MiB": {
+          "bytes": -22752683,
+          "gzip": -24594443,
+          "best": -24672314
+        }
+      },
+      "compact_scene_and_1924": {
+        "files": 3,
+        "bytes": 2120371,
+        "gzip": 1256432
+      },
+      "full_five_rasters": {
+        "files": 11,
+        "bytes": 10370361,
+        "gzip": 8527510,
+        "best": 8449639,
+        "excess_vs_25MiB": {
+          "bytes": -15844039,
+          "gzip": -17686890,
+          "best": -17764761
+        }
+      },
+      "compact_five_rasters": {
+        "files": 7,
+        "bytes": 9029015,
+        "gzip": 8163985
+      }
+    },
+    "eastern_pkwy": {
+      "full": {
+        "files": 26,
+        "bytes": 14474387,
+        "gzip": 11301482,
+        "best": 11158559,
+        "excess_vs_25MiB": {
+          "bytes": -11740013,
+          "gzip": -14912918,
+          "best": -15055841
+        }
+      },
+      "compact": {
+        "files": 22,
+        "bytes": 13133021,
+        "gzip": 10937955
+      },
+      "full_scene_and_1924": {
+        "files": 7,
+        "bytes": 3879111,
+        "gzip": 2014988,
+        "best": 1933575,
+        "excess_vs_25MiB": {
+          "bytes": -22335289,
+          "gzip": -24199412,
+          "best": -24280825
+        }
+      },
+      "compact_scene_and_1924": {
+        "files": 3,
+        "bytes": 2537745,
+        "gzip": 1651461
+      },
+      "full_five_rasters": {
+        "files": 11,
+        "bytes": 11199082,
+        "gzip": 9334959,
+        "best": 9253546,
+        "excess_vs_25MiB": {
+          "bytes": -15015318,
+          "gzip": -16879441,
+          "best": -16960854
+        }
+      },
+      "compact_five_rasters": {
+        "files": 7,
+        "bytes": 9857716,
+        "gzip": 8971432
+      }
+    },
+    "union_square": {
+      "full": {
+        "files": 17,
+        "bytes": 15512243,
+        "gzip": 13727154,
+        "best": 13648211,
+        "excess_vs_25MiB": {
+          "bytes": -10702157,
+          "gzip": -12487246,
+          "best": -12566189
+        }
+      },
+      "compact": {
+        "files": 13,
+        "bytes": 14170915,
+        "gzip": 13363630
+      },
+      "full_scene_and_1924": {
+        "files": 7,
+        "bytes": 3424164,
+        "gzip": 1649182,
+        "best": 1572237,
+        "excess_vs_25MiB": {
+          "bytes": -22790236,
+          "gzip": -24565218,
+          "best": -24642163
+        }
+      },
+      "compact_scene_and_1924": {
+        "files": 3,
+        "bytes": 2082836,
+        "gzip": 1285658
+      },
+      "full_five_rasters": {
+        "files": 11,
+        "bytes": 11050154,
+        "gzip": 9275126,
+        "best": 9198181,
+        "excess_vs_25MiB": {
+          "bytes": -15164246,
+          "gzip": -16939274,
+          "best": -17016219
+        }
+      },
+      "compact_five_rasters": {
+        "files": 7,
+        "bytes": 9708826,
+        "gzip": 8911602
+      }
+    },
+    "astoria_33_31": {
+      "full": {
+        "files": 13,
+        "bytes": 10489273,
+        "gzip": 8602885,
+        "best": 8517073,
+        "excess_vs_25MiB": {
+          "bytes": -15725127,
+          "gzip": -17611515,
+          "best": -17697327
+        }
+      },
+      "compact": {
+        "files": 9,
+        "bytes": 9147945,
+        "gzip": 8239362
+      },
+      "full_scene_and_1924": {
+        "files": 7,
+        "bytes": 3483191,
+        "gzip": 1597127,
+        "best": 1511315,
+        "excess_vs_25MiB": {
+          "bytes": -22731209,
+          "gzip": -24617273,
+          "best": -24703085
+        }
+      },
+      "compact_scene_and_1924": {
+        "files": 3,
+        "bytes": 2141863,
+        "gzip": 1233604
+      },
+      "full_five_rasters": {
+        "files": 11,
+        "bytes": 9791507,
+        "gzip": 7905119,
+        "best": 7819307,
+        "excess_vs_25MiB": {
+          "bytes": -16422893,
+          "gzip": -18309281,
+          "best": -18395093
+        }
+      },
+      "compact_five_rasters": {
+        "files": 7,
+        "bytes": 8450179,
+        "gzip": 7541596
+      }
+    },
+    "separate_3029669": {
+      "full": {
+        "files": 11,
+        "bytes": 2520684,
+        "gzip": 929685,
+        "best": 860718,
+        "excess_vs_25MiB": {
+          "bytes": -23693716,
+          "gzip": -25284715,
+          "best": -25353682
+        }
+      },
+      "compact": {
+        "files": 7,
+        "bytes": 1179350,
+        "gzip": 566164
+      },
+      "full_scene_and_1924": {
+        "files": 7,
+        "bytes": 2182461,
+        "gzip": 591746,
+        "best": 522806,
+        "excess_vs_25MiB": {
+          "bytes": -24031939,
+          "gzip": -25622654,
+          "best": -25691594
+        }
+      },
+      "compact_scene_and_1924": {
+        "files": 3,
+        "bytes": 841127,
+        "gzip": 228225
+      },
+      "full_five_rasters": {
+        "files": 11,
+        "bytes": 2520684,
+        "gzip": 929685,
+        "best": 860718,
+        "excess_vs_25MiB": {
+          "bytes": -23693716,
+          "gzip": -25284715,
+          "best": -25353682
+        }
+      },
+      "compact_five_rasters": {
+        "files": 7,
+        "bytes": 1179350,
+        "gzip": 566164
+      }
+    }
+  },
+  "pilot": {
+    "charlotte_st": {
+      "advertised_glb": 2297712,
+      "actual_glb": 2479564,
+      "leaves": 183,
+      "pilot": {
+        "files": 258,
+        "bytes": 16680461,
+        "gzip": 11630556,
+        "best": 11462073,
+        "excess_vs_25MiB": {
+          "bytes": -9533939,
+          "gzip": -14583844,
+          "best": -14752327
+        }
+      },
+      "including_fallback": {
+        "files": 263,
+        "bytes": 20482091,
+        "gzip": 15421615,
+        "best": 15253132,
+        "excess_vs_25MiB": {
+          "bytes": -5732309,
+          "gzip": -10792785,
+          "best": -10961268
+        }
+      },
+      "all_optional": {
+        "files": 266,
+        "bytes": 23904560,
+        "gzip": 16681737,
+        "best": 16295652,
+        "excess_vs_25MiB": {
+          "bytes": -2309840,
+          "gzip": -9532663,
+          "best": -9918748
+        }
+      },
+      "pilot_and_review": {
+        "files": 270,
+        "bytes": 27746108,
+        "gzip": 22350823,
+        "best": 22170285,
+        "excess_vs_25MiB": {
+          "bytes": 1531708,
+          "gzip": -3863577,
+          "best": -4044115
+        }
+      },
+      "all_modes": {
+        "files": 278,
+        "bytes": 34970207,
+        "gzip": 27402004,
+        "best": 27003864,
+        "excess_vs_25MiB": {
+          "bytes": 8755807,
+          "gzip": 1187604,
+          "best": 789464
+        }
+      }
+    },
+    "eastern_pkwy": {
+      "advertised_glb": 5008256,
+      "actual_glb": 5008256,
+      "leaves": 96,
+      "pilot": {
+        "files": 170,
+        "bytes": 18978547,
+        "gzip": 11901819,
+        "best": 11606370,
+        "excess_vs_25MiB": {
+          "bytes": -7235853,
+          "gzip": -14312581,
+          "best": -14608030
+        }
+      },
+      "including_fallback": {
+        "files": 175,
+        "bytes": 22955681,
+        "gzip": 15858716,
+        "best": 15563267,
+        "excess_vs_25MiB": {
+          "bytes": -3258719,
+          "gzip": -10355684,
+          "best": -10651133
+        }
+      },
+      "all_optional": {
+        "files": 178,
+        "bytes": 26378150,
+        "gzip": 17118838,
+        "best": 16605787,
+        "excess_vs_25MiB": {
+          "bytes": 163750,
+          "gzip": -9095562,
+          "best": -9608613
+        }
+      },
+      "pilot_and_review": {
+        "files": 188,
+        "bytes": 31014556,
+        "gzip": 22617312,
+        "best": 22259897,
+        "excess_vs_25MiB": {
+          "bytes": 4800156,
+          "gzip": -3597088,
+          "best": -3954503
+        }
+      },
+      "all_modes": {
+        "files": 196,
+        "bytes": 38414159,
+        "gzip": 27834331,
+        "best": 27259314,
+        "excess_vs_25MiB": {
+          "bytes": 12199759,
+          "gzip": 1619931,
+          "best": 1044914
+        }
+      }
+    }
+  },
+  "all_review": {
+    "files": 66,
+    "bytes": 47487596,
+    "gzip": 43501690,
+    "best": 43321169,
+    "excess_vs_25MiB": {
+      "bytes": 21273196,
+      "gzip": 17287290,
+      "best": 17106769
+    }
+  },
+  "all_compact": {
+    "files": 62,
+    "bytes": 46146198,
+    "gzip": 43138154
+  },
+  "materials": {
+    "manifest": 8393332,
+    "true": 8393332
+  },
+  "both_pilots": {
+    "files": 370,
+    "bytes": 23643439,
+    "gzip": 13761938,
+    "best": 13402250,
+    "excess_vs_25MiB": {
+      "bytes": -2570961,
+      "gzip": -12452462,
+      "best": -12812150
+    }
+  },
+  "unassigned": {
+    "data/iiif_mirrors_resolved.json": 5343,
+    "review/bounds.json": 182,
+    "review/coverage.json": 20479,
+    "review/ranches.json": 29778,
+    "tilesets/pilot_zone_a_charlotte_st/detail_readiness_summary.json": 331,
+    "tilesets/pilot_zone_a_charlotte_st/leaf_hashes.json": 17426,
+    "tilesets/pilot_zone_a_charlotte_st/manifest.json": 5095,
+    "tilesets/pilot_zone_b_eastern_pkwy/detail_readiness_summary.json": 328,
+    "tilesets/pilot_zone_b_eastern_pkwy/leaf_hashes.json": 9163,
+    "tilesets/pilot_zone_b_eastern_pkwy/manifest.json": 5138
+  },
+  "labs": {
+    "files": 3,
+    "bytes": 210146,
+    "gzip": 56386,
+    "best": 52280,
+    "excess_vs_25MiB": {
+      "bytes": -26004254,
+      "gzip": -26158014,
+      "best": -26162120
+    }
+  },
+  "partition": {
+    "charlotte_st": {
+      "files": 215,
+      "bytes": 19395466,
+      "gzip": 16325090,
+      "best": 16251806,
+      "excess_vs_25MiB": {
+        "bytes": -6818934,
+        "gzip": -9889310,
+        "best": -9962594
+      }
+    },
+    "eastern_pkwy": {
+      "files": 139,
+      "bytes": 23189109,
+      "gzip": 17105610,
+      "best": 16855308,
+      "excess_vs_25MiB": {
+        "bytes": -3025291,
+        "gzip": -9108790,
+        "best": -9359092
+      }
+    },
+    "union_square": {
+      "files": 12,
+      "bytes": 13341250,
+      "gzip": 13145662,
+      "best": 13135545,
+      "excess_vs_25MiB": {
+        "bytes": -12873150,
+        "gzip": -13068738,
+        "best": -13078855
+      }
+    },
+    "astoria_33_31": {
+      "files": 8,
+      "bytes": 8318280,
+      "gzip": 8021393,
+      "best": 8004407,
+      "excess_vs_25MiB": {
+        "bytes": -17896120,
+        "gzip": -18193007,
+        "best": -18209993
+      }
+    },
+    "shared": {
+      "files": 76,
+      "bytes": 15878150,
+      "gzip": 11162201,
+      "best": 10829501,
+      "excess_vs_25MiB": {
+        "bytes": -10336250,
+        "gzip": -15052199,
+        "best": -15384899
+      }
+    }
+  },
+  "with_shared": {
+    "charlotte_st": {
+      "files": 291,
+      "bytes": 35273616,
+      "gzip": 27487291,
+      "best": 27081307,
+      "excess_vs_25MiB": {
+        "bytes": 9059216,
+        "gzip": 1272891,
+        "best": 866907
+      }
+    },
+    "eastern_pkwy": {
+      "files": 215,
+      "bytes": 39067259,
+      "gzip": 28267811,
+      "best": 27684809,
+      "excess_vs_25MiB": {
+        "bytes": 12852859,
+        "gzip": 2053411,
+        "best": 1470409
+      }
+    },
+    "union_square": {
+      "files": 88,
+      "bytes": 29219400,
+      "gzip": 24307863,
+      "best": 23965046,
+      "excess_vs_25MiB": {
+        "bytes": 3005000,
+        "gzip": -1906537,
+        "best": -2249354
+      }
+    },
+    "astoria_33_31": {
+      "files": 84,
+      "bytes": 24196430,
+      "gzip": 19183594,
+      "best": 18833908,
+      "excess_vs_25MiB": {
+        "bytes": -2017970,
+        "gzip": -7030806,
+        "best": -7380492
+      }
+    }
+  },
+  "site_archive": {
+    "pin": "d63ca44bd185913a359f75446af11c59344db64aa5e6dfdf15faa957e9d3b16d",
+    "index": 116183,
+    "paths": 450,
+    "blobs": 448,
+    "raw": 80122255,
+    "bodies": 65759956,
+    "bytes": 65616523,
+    "deficit": 18430603
+  },
+  "pack_archive": {
+    "pin": "5434710a2c7113df0e3fdaf6f44ded06baf10ba15697be7238decff4d5a09e83",
+    "index": 15121,
+    "paths": 62,
+    "blobs": 62,
+    "raw": 46146198,
+    "bodies": 43138154,
+    "bytes": 43153275,
+    "deficit": -4032645
+  }
+}

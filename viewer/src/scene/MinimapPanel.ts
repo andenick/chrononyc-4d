@@ -1,3 +1,5 @@
+import { pickFootprint } from "./FootprintData";
+import { pilotHolds } from "./PilotHolds";
 import * as maplibregl from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 import type { PilotManifest } from "../types";
@@ -21,10 +23,14 @@ const DARK_STYLE: maplibregl.StyleSpecification = {
 export class MinimapPanel {
   private map: maplibregl.Map;
   private ready = false;
+  private selected: string | null = null;
+  private currentFilter?: maplibregl.ExpressionSpecification;
+  private generation = 0;
   private pendingPilot: { manifest: PilotManifest; geojson: GeoJSON.FeatureCollection; iso: string } | null = null;
   private onSelect: MinimapSelectionHandler;
 
-  constructor(container: HTMLElement, onSelect: MinimapSelectionHandler) {
+  constructor(private container: HTMLElement, onSelect: MinimapSelectionHandler,
+              private onReady: () => void) {
     this.onSelect = onSelect;
     maplibregl.setWorkerUrl("./assets/maplibre-gl-worker.mjs");
     this.map = new maplibregl.Map({
@@ -36,11 +42,13 @@ export class MinimapPanel {
       interactive: true,
     });
 
-    this.map.on("click", "footprints-fill", (e: maplibregl.MapLayerMouseEvent) => {
-      const uid = e.features?.[0]?.properties?.building_uid;
-      if (typeof uid === "string") {
-        this.onSelect(uid);
-      }
+    this.map.on("click", e => {
+      if (this.container.dataset.state !== "ready") return;
+      const options = {layers:["footprints-fill"]};
+      const {x,y}=e.point;
+      const uid=pickFootprint(this.map.queryRenderedFeatures(e.point,options),()=>
+        this.map.queryRenderedFeatures([[x-2,y-2],[x+2,y+2]],options));
+      if (uid) this.onSelect(uid);
     });
     this.map.on("mouseenter", "footprints-fill", () => {
       this.map.getCanvas().style.cursor = "pointer";
@@ -59,6 +67,28 @@ export class MinimapPanel {
     });
   }
 
+  public reset(): void {
+    this.generation++;
+    this.pendingPilot = null;
+    this.currentFilter = undefined;
+    this.selected = null;
+    if (!this.ready) return;
+    for (const name of ["picked-edge","picked-halo","footprints-line","footprints-fill"]) {
+      if (this.map.getLayer(name)) this.map.removeLayer(name);
+    }
+    if (this.map.getSource("footprints")) this.map.removeSource("footprints");
+  }
+
+  public select(uid: string | null): void {
+    this.selected = uid;
+    if (!this.ready || !this.currentFilter) return;
+    const chosen: maplibregl.FilterSpecification = [
+      "all", this.currentFilter, ["==", ["get","building_uid"], uid ?? ""]
+    ];
+    this.map.setFilter("picked-halo", chosen);
+    this.map.setFilter("picked-edge", chosen);
+  }
+
   public setPilot(manifest: PilotManifest, geojson: GeoJSON.FeatureCollection, iso: string): void {
     if (!this.ready) {
       this.pendingPilot = { manifest, geojson, iso };
@@ -68,9 +98,7 @@ export class MinimapPanel {
   }
 
   private applyPilot(manifest: PilotManifest, geojson: GeoJSON.FeatureCollection, iso: string): void {
-    if (this.map.getLayer("footprints-fill")) this.map.removeLayer("footprints-fill");
-    if (this.map.getLayer("footprints-line")) this.map.removeLayer("footprints-line");
-    if (this.map.getSource("footprints")) this.map.removeSource("footprints");
+    const generation = ++this.generation;
 
     this.map.addSource("footprints", {
       type: "geojson",
@@ -109,22 +137,34 @@ export class MinimapPanel {
       },
     });
 
+    for (const [id,color,width] of [["picked-halo","#090f1c",6],["picked-edge","#ffffff",3]] as const) {
+      this.map.addLayer({
+        id, type:"line", source:"footprints",
+        filter:["==",["get","building_uid"],""],
+        layout:{"line-join":"round"},
+        paint:{"line-color":color,"line-width":width}
+      });
+    }
     this.map.jumpTo({
       // Center the Brooklyn map between the fountain and southern reservoir edge.
       center: manifest.pilot_slug === "eastern_pkwy" ? [-73.9689, 40.6728] : manifest.center_wgs84,
-      zoom: manifest.pilot_slug === "charlotte_st" ? 16.0 : 15.05,
+      zoom: manifest.pilot_slug === "charlotte_st" ? 15.66 : 15.05,
     });
     this.setDate(iso);
+    this.map.once("idle", () => { if (generation === this.generation) this.onReady(); });
   }
 
   public setDate(iso: string): void {
     if (this.pendingPilot) this.pendingPilot.iso = iso;
     if (!this.ready || !this.map.getLayer("footprints-fill")) return;
-    const filter: maplibregl.FilterSpecification = [
-      "all", ["<=", ["get", "valid_from_iso"], iso], [">=", ["get", "valid_to_iso"], iso],
+    const filter: maplibregl.ExpressionSpecification = [
+      "all", ["!", ["in", ["get", "building_uid"], ["literal", pilotHolds(Number(iso.slice(0,4)))]]],
+      ["<=", ["get", "valid_from_iso"], iso], [">=", ["get", "valid_to_iso"], iso],
     ];
     this.map.setFilter("footprints-fill", filter);
     this.map.setFilter("footprints-line", filter);
+    this.currentFilter = filter;
+    this.select(this.selected);
   }
 
   public resize(): void {

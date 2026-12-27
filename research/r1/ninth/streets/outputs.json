@@ -1,0 +1,223 @@
+{
+  "charlotte_st": {
+    "wgs84": [
+      -73.8927855139308,
+      40.8363674194182
+    ],
+    "stats": {
+      "curb": {
+        "rows": 29,
+        "rejected": [],
+        "parts": 30,
+        "repeated_ids": {},
+        "inside": 29
+      },
+      "sidewalk": {
+        "rows": 11,
+        "rejected": [],
+        "parts": 13,
+        "repeated_ids": {},
+        "inside": 11
+      },
+      "roadbed": {
+        "rows": 10,
+        "rejected": [],
+        "parts": 10,
+        "repeated_ids": {},
+        "inside": 10
+      },
+      "elevation": {
+        "rows": 119,
+        "rejected": [],
+        "parts": 77,
+        "repeated_ids": {},
+        "inside": 77,
+        "other_subtype": 40,
+        "outside": 2
+      },
+      "ramp": {
+        "rows": 28,
+        "rejected": [],
+        "parts": 28,
+        "repeated_ids": {},
+        "inside": 28
+      }
+    },
+    "hashes": {
+      "charlotte_st.geojson": "06814b631cc8b86705efe290c6534459dcf59494a15d1d4f973fb41d94bf3aa2",
+      "charlotte_st-ramps.geojson": "a735b38e221c7e275a7ab312f9e7626ce254d28b812f83982fa2edc7017b0acc",
+      "charlotte_st-spots.geojson": "7bb1c9f3fe2ee78ac3c9dc504096a1309fb5a4b6039ca233bd41daed78407f5a"
+    }
+  },
+  "eastern_pkwy": {
+    "wgs84": [
+      -73.96811083443933,
+      40.67224687991936
+    ],
+    "stats": {
+      "curb": {
+        "rows": 42,
+        "rejected": [],
+        "parts": 42,
+        "repeated_ids": {
+          "0": 2
+        },
+        "inside": 41,
+        "outside": 1
+      },
+      "sidewalk": {
+        "rows": 14,
+        "rejected": [
+          {
+            "id": "19380004262",
+            "reason": "Ring Self-intersection[-73.9680079876419 40.66523017103]"
+          }
+        ],
+        "parts": 14,
+        "repeated_ids": {
+          "0": 2
+        },
+        "inside": 13
+      },
+      "roadbed": {
+        "rows": 17,
+        "rejected": [],
+        "parts": 17,
+        "repeated_ids": {},
+        "inside": 17
+      },
+      "elevation": {
+        "rows": 76,
+        "rejected": [],
+        "parts": 66,
+        "repeated_ids": {
+          "0": 10
+        },
+        "outside": 2,
+        "inside": 66,
+        "other_subtype": 8
+      },
+      "ramp": {
+        "rows": 45,
+        "rejected": [],
+        "parts": 45,
+        "repeated_ids": {},
+        "inside": 45
+      }
+    },
+    "hashes": {
+      "eastern_pkwy.geojson": "96ef7da1855f83aab9b837a92c38662c55d7e2e2fd48746424d6ebf27eba9136",
+      "eastern_pkwy-ramps.geojson": "435f0c9aa9dafa46131892606ab5aa0d477ef0a327eceb6328bbb3caf22458a7",
+      "eastern_pkwy-spots.geojson": "91a8797352a04a8f88c1d1748120607c17f0cd26932da6696099767384019c0e"
+    }
+  },
+  "union_square": {
+    "wgs84": [
+      -73.98991958799344,
+      40.736447153724995
+    ],
+    "stats": {
+      "curb": {
+        "rows": 69,
+        "rejected": [],
+        "parts": 71,
+        "repeated_ids": {
+          "0": 3
+        },
+        "inside": 69
+      },
+      "sidewalk": {
+        "rows": 21,
+        "rejected": [],
+        "parts": 21,
+        "repeated_ids": {},
+        "inside": 21
+      },
+      "roadbed": {
+        "rows": 21,
+        "rejected": [],
+        "parts": 19,
+        "repeated_ids": {},
+        "inside": 19,
+        "outside": 2
+      },
+      "elevation": {
+        "rows": 131,
+        "rejected": [],
+        "parts": 69,
+        "repeated_ids": {
+          "0": 4
+        },
+        "inside": 69,
+        "other_subtype": 62
+      },
+      "ramp": {
+        "rows": 47,
+        "rejected": [],
+        "parts": 47,
+        "repeated_ids": {},
+        "inside": 47
+      }
+    },
+    "hashes": {
+      "union_square.geojson": "e11a17266e391253e50d931eeb27d3fe6518c871b1fb56117acc2365e6b1de53",
+      "union_square-ramps.geojson": "6f6d369aaf9159f58f56a95d481ce45a62ecf3b26809e551fc351b03437a535c",
+      "union_square-spots.geojson": "cdbff92ce89146db3a4c8ec899743a53b9a26591defab891ef9584a5ca2ee988"
+    }
+  },
+  "astoria_33_31": {
+    "wgs84": [
+      -73.921881438,
+      40.763582639
+    ],
+    "stats": {
+      "curb": {
+        "rows": 42,
+        "rejected": [],
+        "parts": 42,
+        "repeated_ids": {},
+        "inside": 42
+      },
+      "sidewalk": {
+        "rows": 10,
+        "rejected": [],
+        "parts": 10,
+        "repeated_ids": {},
+        "inside": 10
+      },
+      "roadbed": {
+        "rows": 26,
+        "rejected": [],
+        "parts": 26,
+        "repeated_ids": {
+          "10350000662": 3,
+          "10350002788": 3,
+          "10350002545": 2
+        },
+        "inside": 26
+      },
+      "elevation": {
+        "rows": 248,
+        "rejected": [],
+        "parts": 24,
+        "repeated_ids": {
+          "0": 8
+        },
+        "other_subtype": 224,
+        "inside": 24
+      },
+      "ramp": {
+        "rows": 36,
+        "rejected": [],
+        "parts": 36,
+        "repeated_ids": {},
+        "inside": 36
+      }
+    },
+    "hashes": {
+      "astoria_33_31.geojson": "2efe1c093aaafd873a4d48381374bef509fa8c4dc81741148be7e3e935aeb808",
+      "astoria_33_31-ramps.geojson": "11591b754395f521fb3fb0f60b3551371d7a7113bc61fb3ddad89654b4cfb1c9",
+      "astoria_33_31-spots.geojson": "4b508aabe8b3d378f7c2380369618b536c58d2bdb2bc32c6a0feed2ec7a913e6"
+    }
+  }
+}

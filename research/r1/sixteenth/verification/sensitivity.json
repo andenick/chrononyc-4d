@@ -1,0 +1,8 @@
+{
+  "stage":"Secondary diagnostic defined after the first A measurements. Preserve primary metrics. Apply to the original controls plus any B wider witnesses.",
+  "local":"For each >50 mm and >1 m discrepancy at a common positive ID, test the nearest value among predicted pixel centers in a 3x3 same-ID neighborhood. Flag those without any match within 50 mm. This never reassigns any pixel.",
+  "precision":"For BX and BK active perspective orbits with every vertex in front of the near plane, snap the projected vertices to test grids of 1/16 px and 1/256 px. Keep camera-space forward depths and re-evaluate ray hits. Use only to assess sensitivity to raster precision. Never substitute for the original score or claim a hardware subpixel specification.",
+  "visibility":"Measure all added multi-view recipe pairs against name, eye, aim, radius, bearing, width, visibility and border counts. Report new failures without suppressing retained negatives.",
+  "public":false,
+  "accepted":false
+}

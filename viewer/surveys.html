@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'">
+<link rel="icon" href="data:,">
+<title>Four neighborhoods in 1888–89 • ChronoNYC 4D</title>
+<style>
+*{box-sizing:border-box}
+body{background:#10252a;color:#faf2da;margin:0;font:16px/1.5 system-ui,sans-serif}
+header,main,footer{width:min(1296px,92vw);margin:auto}
+header,.line,nav,.timeline{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+header,.line{justify-content:space-between}
+header{border-bottom:1px solid #486064;padding:18px 0 15px}
+header b{font-size:17px}
+header span,h2,.line,summary{font:600 12px/1.4 ui-monospace,monospace;letter-spacing:1.3px;text-transform:uppercase;color:#9cd7c8}
+h1,h3{font:normal clamp(33px,4.5vw,62px)/1.03 Georgia,serif;letter-spacing:-.025em;margin:24px 0 15px;text-wrap:balance}
+h1 em{color:#f3ba78;font-style:normal}
+h3{font-size:26px;margin:15px 0 10px}
+h2{margin:0 0 12px}
+p{margin:10px 0;color:#c9d7d6}
+button,a,summary,input{cursor:pointer}
+button,a{border:1px solid #577174;border-radius:6px;background:#173238;color:inherit;padding:10px 14px;min-height:44px;font:600 14px/1.35 system-ui,sans-serif}
+button:hover,a:hover{background:#295457}
+button[aria-pressed=true]{color:#09272a;background:#b4e6d6;border-color:transparent}
+:focus-visible{outline:3px solid #f6b970;outline-offset:3px}
+[hidden]{display:none!important}
+nav{margin:20px 0 24px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,35%);gap:4vw;border-top:1px solid #486064;padding-top:20px}
+.timeline button{flex:auto;padding-inline:8px}
+.line{margin:13px 0}
+.line span:first-child{color:#fdc288}
+#frame,#surround{position:relative;overflow:hidden;background:#1b363a;max-width:100%;margin:auto;aspect-ratio:var(--ratio)}
+#frame{width:min(100%,calc(62vh * var(--ratio)));touch-action:pan-y;cursor:ew-resize}
+#surround{width:min(100%,calc(32vh * var(--ratio)))}
+#frame img,#surround img{position:absolute;width:100%;height:100%;inset:0;display:block}
+#mark{position:absolute;inset:27.77777778%;border:2px solid #ffb539;box-shadow:0 0 0 2px #122d33,0 0 0 500px #07242d61}
+#seam{position:absolute;top:0;bottom:0;width:2px;background:#ffbb5f;box-shadow:0 0 0 1px #101514}
+input{width:100%;margin:0;accent-color:#f8bb6f;height:34px}
+.caption,footer{font-size:14px;color:#a9c2c3}
+#warning{border-left:3px solid #f6ba79;background:#332f25;color:#ffe0b7;padding:10px 13px;font-size:14px}
+details{border-top:1px solid #486064;padding-top:12px;margin-top:16px}
+summary{padding:7px 0 10px}
+#plate{display:block;width:100%;max-height:600px;object-fit:contain}
+footer{padding:22px 0 30px;border-top:1px solid #486064;margin-top:24px;overflow-wrap:anywhere}
+footer p{max-width:100ch}
+@media(max-width:800px){.layout{grid-template-columns:1fr;gap:16px}nav{display:grid;grid-template-columns:1fr 1fr}nav button{height:100%;padding-inline:5px}
+.line{font-size:11px;letter-spacing:.5px}header span{letter-spacing:.6px}.timeline{gap:4px}.timeline button{font-size:13px;padding-inline:4px}
+header{padding-block:10px}#surround{width:min(100%,410px)}h1{margin:16px 0 10px}body{font-size:15px}}
+</style></head>
+<body>
+<header><b>ChronoNYC 4D</b><span>Private research &nbsp; / &nbsp; R1 open</span><a id="viewer" hidden>Return to 3D</a></header>
+<main>
+<h1>New York in <em>1888–89</em></h1>
+<p>Choose a neighborhood and a later map or aerial. Drag the divider to compare the same stretch of ground.</p>
+<nav aria-label="Neighborhood">
+<button value="charlotte_st">Charlotte Street</button>
+<button value="eastern_pkwy">Eastern Parkway</button>
+<button value="union_square">Union Square</button>
+<button value="astoria_33_31">Astoria · 33rd &amp; 31st</button>
+</nav>
+<div class="layout">
+<section>
+<h2>Compare with a later view</h2>
+<div role="group" aria-label="Later view" class="timeline">
+<button>1924</button><button>1947</button><button>1951</button><button>1996</button><button>2024</button></div>
+<div class="line"><span>1888–89 · Survey</span><span id="year"></span></div>
+<div id="frame">
+<img id="late" alt=""><img id="early" alt=""><div id="seam"></div>
+</div>
+<input type="range" id="cut" min="0" max="100" value="50" aria-label="Share of the 1888–89 map">
+<div class="line"><span id="size"></span><button id="reset">Center divider</button></div>
+<p id="warning" role="status"></p>
+</section>
+<aside>
+<h2>Wider survey • North up</h2>
+<div id="surround"><img id="wide" alt=""><div id="mark"></div></div>
+<p class="caption">The gold frame outlines the comparison window.</p>
+<h3 id="heading"></h3>
+<p id="reading"></p><p id="period" class="caption"></p>
+<details id="archive"><summary id="printTitle"></summary><img id="plate" alt=""><p id="credit" class="caption"></p></details>
+</aside>
+</div>
+</main>
+<footer>
+<h2>Sources and limits</h2>
+<p id="source"></p>
+<p>The printed survey interval is 1888–89 on both USGS sheets. Street lines, block shading and water symbols are generalized. Unmarked ground can include settlements and uses the cartographers left out.</p>
+<p>NYC Office of Technology and Innovation aerial mosaics, cropped and reprojected under CC BY 4.0 (creativecommons.org/licenses/by/4.0/). NYC terms at nyc.gov/home/terms-of-use.page. <span id="quality"></span></p>
+</footer>
+<script>
+const book=/*DATA*/null,light=/*LIGHT*/false;
+const noaa=' Image from NOAA’s Office of Coast Survey Historical Map & Chart Collection, https://historicalcharts.noaa.gov. Cropped and compressed for comparison. Never use for navigation.';
+const notes={
+charlotte_st:["Across Morrisania","Follow the blue lines through the lettering. A diagonal road crosses an area with few mapped blocks. The survey cannot locate a Charlotte Street doorway.",
+"1884 · A Crotona Park entrance","Crotona Park — Entrance — South View. New York State commission report, p. 145, Columbia University Libraries via Internet Archive, ldpd_9130379_000, n147. The caption does not locate this scene on Charlotte Street."],
+eastern_pkwy:["Two blue symbols","The mark inside the oval and the divided shape southeast of it occupy different sites. Compare the reservoir area with 1924 and 1951. The Arch was dedicated in 1892, after this survey."],
+union_square:["The oval and the avenues","Find the rounded open space and the diagonal approach. Nearby light rectangles can be mistaken for the square. The bank façade at 20 Union Square belongs to a later period.",
+"1855 catalog · Coast Survey","Manhattan detail, T00475A-00-1855. Find the oval near the lower center. Unregistered context only."+noaa],
+astoria_33_31:["Where the grid thins","The drawn blocks flank a much less detailed center. Compare the modern 33rd Street crossing at 31st Avenue with the early contours. This sheet cannot establish either frontage.",
+"1851 catalog · Astoria shoreline","Hell Gate and its Approaches, 369_5-0-1851. The shore and ferry are visible. The sheet ends before the modern intersection."+noaa]
+};
+const el=id=>document.getElementById(id);
+const places=[...document.querySelectorAll('nav button')],dates=[...document.querySelectorAll('.timeline button')];
+let slug,year='1924';
+function split(v){
+ el('cut').value=v;
+ const n=+el('cut').value;
+ el('early').style.clipPath='inset(-2px '+(100-n)+'% -2px -2px)';
+ el('late').style.clipPath='inset(-2px -2px -2px '+n+'%)';
+ el('late').style.visibility=n===100?'hidden':'visible';
+ el('early').style.visibility=n===0?'hidden':'visible';
+ el('seam').style.left=n+'%';
+ el('seam').hidden=n===0||n===100;
+}
+function compare(y){
+ year=y;
+ const data=book[slug],n=data.masks[y];
+ dates.forEach(b=>b.setAttribute('aria-pressed',String(b.textContent===y)));
+ el('year').textContent=y+(y==='1947'?' · USGS map':' · Aerial');
+ el('late').src=data[y];
+ el('late').alt=el('year').textContent+' of '+places.find(b=>b.value===slug).textContent;
+ el('period').textContent=y==='1947'?(data.north?'The 1947 Central Park sheet uses 1941 photography and 1943 roads.':'The 1947 Brooklyn sheet uses 1940 photography and 1942 roads.'):'The aerial year identifies the mosaic. Individual features can have different dates.';
+ el('warning').textContent='Compare at neighborhood scale. Street and parcel alignment is unverified.'+(n?' The '+y+' scan has known defects affecting '+n+(n===1?' record.':' records.'):'');
+}
+function select(key){
+ slug=Object.hasOwn(book,key)?key:'charlotte_st';
+ const data=book[slug], [heading,reading,title,credit]=notes[slug];
+ places.forEach(b=>b.setAttribute('aria-pressed',String(b.value===slug)));
+ document.body.style.setProperty('--ratio',data.ratio);
+ el('early').src=data.early;
+ el('wide').src=data.context;
+ el('early').alt=heading+' • '+reading;
+ el('wide').alt='Surrounding survey area at 2.25 times the width';
+ el('size').textContent='Approx. '+data.width+' × '+data.height+' m';
+ el('heading').textContent=heading;
+ el('reading').textContent=reading;
+ el('source').textContent='USGS Historical Topographic Map Collection. '+(data.north?'Harlem 472515, October 1891 edition. Central Park 122894, 1947 edition.':'Brooklyn 8033200, catalog year 1889. Brooklyn 123124, 1947 edition.')+' Original scales 1:62,500 and 1:24,000. Reprojected and cropped.';
+ el('archive').open=false;
+ el('archive').hidden=!data.print;
+ if(data.print) el('plate').src=data.print;
+ else el('plate').removeAttribute('src');
+ el('plate').alt=el('printTitle').textContent=title||'';
+ el('credit').textContent=credit||'';
+ el('viewer').href='./Explore.html#'+slug;
+ compare(year);
+ split(50);
+}
+el('quality').textContent=light?'This smaller edition resizes and compresses the images.':'The later layers use the viewer’s original image files.';
+el('viewer').hidden=light||new URLSearchParams(location.search).get('paired')!=='1';
+el('cut').oninput=e=>split(e.target.value);
+el('reset').onclick=()=>split(50);
+function move(e){
+ const r=el('frame').getBoundingClientRect();
+ split(Math.round((e.clientX-r.left)*100/r.width));
+}
+el('frame').onpointerdown=e=>{el('frame').setPointerCapture(e.pointerId);move(e)};
+el('frame').onpointermove=e=>{if(el('frame').hasPointerCapture(e.pointerId))move(e)};
+el('frame').ondragstart=()=>false;
+dates.forEach(b=>b.onclick=()=>compare(b.textContent));
+places.forEach(b=>b.onclick=()=>{if(location.hash==='#'+b.value)select(b.value);else location.hash=b.value});
+window.onhashchange=()=>select(location.hash.slice(1));
+select(location.hash.slice(1));
+</script></body></html>

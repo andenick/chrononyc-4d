@@ -1,0 +1,642 @@
+{
+  "015_00000276": {
+    "file": "r1af-queens/ldpd_7031148_015_00000276",
+    "sha256": "06897f87a39d65ad1c57a7638fd7937379565c9687ddeec6bed388dd69f91468",
+    "size": 282566,
+    "status": 200,
+    "url": "https://www1.columbia.edu/sec/cu/lweb/digital/collections/cul/texts/ldpd_7031148_015/gallery/images/ldpd_7031148_015_00000276.jpg",
+    "utc": "2026-12-27T14:02:58.792836+00:00"
+  },
+  "017_00000730": {
+    "file": "r1af-queens/ldpd_7031148_017_00000730",
+    "sha256": "e29e298c6271d2f2d23c82de40853bb5af0b4dc2176ebe503bec09ed298623c8",
+    "size": 203177,
+    "status": 200,
+    "url": "https://www1.columbia.edu/sec/cu/lweb/digital/collections/cul/texts/ldpd_7031148_017/gallery/images/ldpd_7031148_017_00000730.jpg",
+    "utc": "2026-12-27T14:02:58.798024+00:00"
+  },
+  "021_00000722": {
+    "file": "r1af-queens/ldpd_7031148_021_00000722",
+    "sha256": "6209984ff5aab903af9634bada7b034902e00ab9c81767ad85115b9792ce21ff",
+    "size": 233706,
+    "status": 200,
+    "url": "https://www1.columbia.edu/sec/cu/lweb/digital/collections/cul/texts/ldpd_7031148_021/gallery/images/ldpd_7031148_021_00000722.jpg",
+    "utc": "2026-12-27T14:03:52.261421+00:00"
+  },
+  "045_00000074": {
+    "file": "r1af-queens/ldpd_7031148_045_00000074",
+    "sha256": "60326ae0198926ae1791ffa382d538bf78d998bf1b52dff1dfe15b9e1e2b2b09",
+    "size": 268186,
+    "status": 200,
+    "url": "https://www1.columbia.edu/sec/cu/lweb/digital/collections/cul/texts/ldpd_7031148_045/gallery/images/ldpd_7031148_045_00000074.jpg",
+    "utc": "2026-12-27T14:02:59.870956+00:00"
+  },
+  "051_00001469": {
+    "file": "r1af-queens/ldpd_7031148_051_00001469",
+    "sha256": "d5804728bfb1c1a14f298d04f112efafcce2c644bdbbe8512ac7f0c1d61054dc",
+    "size": 160233,
+    "status": 200,
+    "url": "https://www1.columbia.edu/sec/cu/lweb/digital/collections/cul/texts/ldpd_7031148_051/gallery/images/ldpd_7031148_051_00001469.jpg",
+    "utc": "2026-12-27T14:02:59.979365+00:00"
+  },
+  "BIS": {
+    "bytes": 26137,
+    "file": "r1aa-queens/BIS",
+    "sha256": "3574c6035fda2cac9262ad28bb976e9c6a32b3c9add0241c2da22803bf20ca02",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/ipu4-2q9a.json?%24select=bin__%2Cjob__%2Cjob_type%2Chouse__%2Cstreet_name%2Cblock%2Clot%2Cfiling_status%2Cpermit_type%2Cpermit_sequence__%2Cpermit_subtype%2Cissuance_date%2Cexpiration_date%2Cpermit_si_no&%24where=bin__+in+%28%274538648%27%2C%274538649%27%2C%274538650%27%2C%274007600%27%2C%274009867%27%2C%274009868%27%29&%24limit=500",
+    "utc": "2026-12-27T11:49:27.315060+00:00"
+  },
+  "EVENT": {
+    "bytes": 2371,
+    "file": "r1ab-queens/EVENT",
+    "sha256": "275c7f292caf7012a31bfe0efa5b718de484dd7d7743a2777040ba9d96438183",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/bkfu-528j.json?%24select=event_id%2Cevent_agency%2Cevent_type%2Cstart_date_time%2Cend_date_time%2Cevent_location%2Cevent_street_side%2Cstreet_closure_type&%24where=event_borough%3D%27Queens%27+and+upper%28event_location%29+like+%27%2531+AVENUE%25%27+and+upper%28event_location%29+like+%27%2533+STREET%25%27+and+start_date_time%3C%272021-01-01T00%3A00%3A00%27&%24limit=500",
+    "utc": "2026-12-27T12:15:33.907604+00:00"
+  },
+  "HGA-12-0_0": {
+    "access": "NOAA public domain except navigation",
+    "bytes": 232330,
+    "file": "r1u-atlas/HGA-12-0_0",
+    "http": 200,
+    "key": "HGA-12-0_0",
+    "mime": "image/jpeg",
+    "public_export": false,
+    "sha256": "2a33b0db9d6c1f9b8687c5949a1f48cf8593a7b89ebad6f8a99efe6eb0593ffb",
+    "url": "https://historicalcharts.noaa.gov/preview/369_5-0-1851_files/12/0_0.jpeg",
+    "utc": "2026-12-27T09:27:58.805513+00:00"
+  },
+  "HGA-12-0_1": {
+    "access": "NOAA public domain except navigation",
+    "bytes": 103906,
+    "file": "r1u-atlas/HGA-12-0_1",
+    "http": 200,
+    "key": "HGA-12-0_1",
+    "mime": "image/jpeg",
+    "public_export": false,
+    "sha256": "4d425cfbcb4fa02edcdf1512da9c2d885692fd171fb804a23038f4bff57cc224",
+    "url": "https://historicalcharts.noaa.gov/preview/369_5-0-1851_files/12/0_1.jpeg",
+    "utc": "2026-12-27T09:27:58.806286+00:00"
+  },
+  "HISTORY": {
+    "bytes": 549,
+    "file": "r1ab-queens/HISTORY",
+    "sha256": "8296c217e0863b720dc0c701479939b1ebfc9cfa61a4bbe33a54d2b88356c187",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/tesw-yqqr.json?%24select=buildingid%2Cbin%2Chousenumber%2Cstreetname%2Clastregistrationdate&%24where=bin+in+%28%274008898%27%2C%274009053%27%2C%274008438%27%2C%274430931%27%2C%274430932%27%2C%274008581%27%2C%274008899%27%2C%274009054%27%29&%24limit=500",
+    "utc": "2026-12-27T12:14:26.724377+00:00"
+  },
+  "KU3930": {
+    "file": "r1ae-queens/KU3930",
+    "sha256": "a2862d6e6e00a5ff04e766d8d9f28dcf4b8e7d1195546c47c348309749dbf11e",
+    "size": 6666,
+    "status": 200,
+    "url": "https://www.ngs.noaa.gov/cgi-bin/ds_mark.prl?PidBox=KU3930",
+    "utc": "2026-12-27T13:32:22.412301+00:00"
+  },
+  "MH305": {
+    "access": "US 1882 printed edition private evidence",
+    "bytes": 1015789,
+    "file": "r1u-atlas/MH305",
+    "http": 200,
+    "key": "MH305",
+    "mime": "image/jpeg",
+    "public_export": false,
+    "sha256": "0f49ab1b71b56c3bf16e46a65995375a72953f58360761880d730d459f25e92f",
+    "url": "https://archive.org/download/historyofqueensc00unse/page/n305.jpg",
+    "utc": "2026-12-27T09:27:08.606116+00:00"
+  },
+  "POSTQ": {
+    "bytes": 185482,
+    "file": "r1ab-queens/POSTQ",
+    "sha256": "b0c591349ad4a1311b9127d006e8f46e4b0279f4e4157176d7e51e3be280ce83",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/qt6m-xctn.json?%24select=order_number%2Crecord_type%2Cborough%2Con_street%2Cfrom_street%2Cto_street%2Cside_of_street%2Corder_completed_on_date%2Csign_code%2Csign_description%2Cdistance_from_intersection%2Cfacing_direction%2Csign_x_coord%2Csign_y_coord&%24where=borough%3D%27Queens%27+and+on_street+in+%28%2731+AVENUE%27%2C%2733+STREET%27%29+and+%28from_street+in+%28%2731+AVENUE%27%2C%2733+STREET%27%29+or+to_street+in+%28%2731+AVENUE%27%2C%2733+STREET%27%29%29&%24limit=500&%24order=order_completed_on_date+asc",
+    "utc": "2026-12-27T12:16:27.333536+00:00"
+  },
+  "RAMP": {
+    "bytes": 3147,
+    "file": "r1ab-queens/RAMP",
+    "sha256": "b5c23f1cea0151b22c21c7d9078cc6db9e2b7cff297542bc2236f39ffdf49713",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/ufzp-rrqu.json?%24select=the_geom%2Ccornerid%2Crampid%2Cramp_onstr%2Cgeocyclora%2Cborough%2Cstname1%2Cstname2%2Ccurb_reveal%2Cramp_running_slope_total%2Cdws_conditions%2Cramp_width%2Cramp_length%2Cramp_cross_slope&%24where=within_circle%28the_geom%2C40.76358%2C-73.9219%2C65%29&%24limit=500",
+    "utc": "2026-12-27T12:14:59.176784+00:00"
+  },
+  "REGISTER": {
+    "bytes": 637,
+    "file": "r1aa-queens/REGISTER",
+    "sha256": "78b4cd9889976668d3aae5fe32b67e770c08baee62744e2750509ef03e32438f",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/tesw-yqqr.json?%24select=buildingid%2Cbin%2Cblock%2Clot%2Chousenumber%2Cstreetname%2Clastregistrationdate%2Cregistrationenddate&%24where=bin+in+%28%274538648%27%2C%274538649%27%2C%274538650%27%2C%274007600%27%2C%274009867%27%2C%274009868%27%29&%24limit=500",
+    "utc": "2026-12-27T11:50:26.091023+00:00"
+  },
+  "T95": {
+    "bytes": 534,
+    "file": "r1aa-queens/T95",
+    "sha256": "a5203f4235bc24e4a49a04aaa5b691555a7f16941e7129c8c353718a3700280f",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/kyad-zm4j.json?%24select=recordid%2Caddress%2Clatitude%2Clongitude%2Ccondition%2Csidewalk_condition%2Cspc_common&%24where=%28latitude+between+40.76089+and+40.76152+and+longitude+between+-73.91997+and+-73.919%29+or+%28latitude+between+40.76499+and+40.76548+and+longitude+between+-73.92364+and+-73.92279%29&%24limit=500",
+    "utc": "2026-12-27T11:51:06.501385+00:00"
+  },
+  "cp": {
+    "access": "DCP scan",
+    "bytes": 3194316,
+    "file": "r1d-mn/cp417.pdf",
+    "http": 200,
+    "key": "cp417.pdf",
+    "mime": "application/pdf",
+    "public_export": false,
+    "sha256": "f2df92366ddc25f5910a2a6b070c44a29177da98b68f767f9b7531ea084c3c0e",
+    "url": "https://nycdcp-dcm-alteration-maps.nyc3.digitaloceanspaces.com/cp417.pdf",
+    "utc": "2026-12-27T02:02:02.032893+00:00"
+  },
+  "cu0": {
+    "file": "ai-qn/cu0",
+    "sha256": "07f30fd2fa69cc1b723a1ffd6a3aeff6ffeedaa6a038bbd4ad0bbc2d20545878",
+    "size": 7895,
+    "status": 200,
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22Briell%22+AND+%22Jamaica%22+AND+%22150%22+AND+%22Astoria%22&rows=18",
+    "utc": "2026-12-27T15:27:44.212421+00:00"
+  },
+  "cu1": {
+    "file": "ai-qn/cu1",
+    "sha256": "86dca03925406b118e93f290fb27e57edf3de0b0353881fb7dc90dd38d5be532",
+    "size": 7853,
+    "status": 200,
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22Fifth+avenue%22+AND+%22Jamaica%22+AND+%22Briell%22&rows=18",
+    "utc": "2026-12-27T15:27:44.344783+00:00"
+  },
+  "cu2": {
+    "file": "ai-qn/cu2",
+    "sha256": "58d449bccd5943f70319021c8602ed40a1af735cf6a0a053aeb422e817feb6c7",
+    "size": 7819,
+    "status": 200,
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22Briell%22+AND+%22Queens%22+AND+%22mortgage%22&rows=18",
+    "utc": "2026-12-27T15:27:44.628354+00:00"
+  },
+  "cu3": {
+    "file": "ai-qn/cu3",
+    "sha256": "5a06bf82078bd92bd9e112d7b9c1032508adccd6e9c4d7c4429340b389a50e8a",
+    "size": 7905,
+    "status": 200,
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22Jamaica+avenue%22+AND+%22Fifth+avenue%22+AND+%22Astoria%22&rows=18",
+    "utc": "2026-12-27T15:27:44.693537+00:00"
+  },
+  "cu4": {
+    "file": "ai-qn/cu4",
+    "sha256": "e99f70ab1cb64ed0feaf4b3a6bb00cb72d24eff4a7fcfd60ef7d85efa58c8a80",
+    "size": 10951,
+    "status": 200,
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22Armac%22+AND+%22Long+Island+City%22&rows=18",
+    "utc": "2026-12-27T15:27:44.883102+00:00"
+  },
+  "cu5": {
+    "file": "ai-qn/cu5",
+    "sha256": "4c4ebbd1e051c124c2b9e41062f9053bf9fedd6d97a2383c8eea7f637070ca39",
+    "size": 7723,
+    "status": 200,
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22Map+696%22+AND+%22Queens%22&rows=18",
+    "utc": "2026-12-27T15:27:45.016899+00:00"
+  },
+  "cu6": {
+    "file": "ai-qn/cu6",
+    "sha256": "a3c989d87eee4f1694a96f214f9746df5b0f84eac1e3e9bc1e02e94f53467adc",
+    "size": 7857,
+    "status": 200,
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22Briell%22+AND+%22Long+Island+City%22+AND+%22150%22&rows=18",
+    "utc": "2026-12-27T15:27:45.131373+00:00"
+  },
+  "cu7": {
+    "file": "ai-qn/cu7",
+    "sha256": "586d4514ce0cac2d7d23322e3596a692352fcfb26111277fadf3877624bb7cb6",
+    "size": 7825,
+    "status": 200,
+    "url": "https://rerecord.library.columbia.edu/results.php?ocr_text=%22assessment%22+AND+%22Rapelje%22+AND+%221257%22&rows=18",
+    "utc": "2026-12-27T15:27:45.302396+00:00"
+  },
+  "early": {
+    "bytes": 3457,
+    "file": "r1ad-queens/early",
+    "sha256": "d3b9dbeec611a9e5407e575bd8cfba3d6efdd83e1d84866d7a188e455f9d4b5e",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/f72e-3i4c.json?%24select=calendarnumber%2Cpremiseaddressnumber%2Cpremiseaddressstreet%2Cblock%2Clot%2Cc1%2Cc2%2Cc3%2Cbin%2Cbbl%2Clatitude%2Clongitude&%24where=borough%3D%27Queens%27+and+c2%3C%3D1924+and+%28upper%28premiseaddressstreet%29+like+%27%25JAMAICA%25%27+or+upper%28premiseaddressstreet%29+like+%27%25PATTERSON%25%27+or+upper%28premiseaddressstreet%29+like+%2731%25%27+or+upper%28premiseaddressstreet%29+like+%2733%25%27%29&%24limit=400",
+    "utc": "2026-12-27T13:05:21.487540+00:00"
+  },
+  "h306": {
+    "file": "ai-qn/h306",
+    "sha256": "eb282b7cb507b474d959c76b9ed1723e8e99bbb57e6dd4b57ef31289db454364",
+    "size": 367187,
+    "status": 200,
+    "url": "https://archive.org/download/historyofqueensc00unse/page/n306_w1100.jpg",
+    "utc": "2026-12-27T15:27:45.469718+00:00"
+  },
+  "h307": {
+    "file": "ai-qn/h307",
+    "sha256": "7e3da7a1fc4b9fffb11a097db8f97d399412b509e97d90e37dc83beb5a0ced69",
+    "size": 427713,
+    "status": 200,
+    "url": "https://archive.org/download/historyofqueensc00unse/page/n307_w1100.jpg",
+    "utc": "2026-12-27T15:27:45.564323+00:00"
+  },
+  "h308": {
+    "file": "ai-qn/h308",
+    "sha256": "39900cfcabd34aa8794e7f9f3366c9c54d5caa19256a4fb9b2d3249faaa6e60b",
+    "size": 376814,
+    "status": 200,
+    "url": "https://archive.org/download/historyofqueensc00unse/page/n308_w1100.jpg",
+    "utc": "2026-12-27T15:27:45.817205+00:00"
+  },
+  "h309": {
+    "file": "ai-qn/h309",
+    "sha256": "b472a8b3519420c424f366d6e5e56627d84b4d9d27677434eb01ace3abf43a13",
+    "size": 428905,
+    "status": 200,
+    "url": "https://archive.org/download/historyofqueensc00unse/page/n309_w1100.jpg",
+    "utc": "2026-12-27T15:27:47.544188+00:00"
+  },
+  "h310": {
+    "file": "ai-qn/h310",
+    "sha256": "5154c95ddd5f7c83c81affd70cfd68d6b99e08dd26a1e6973d7663ab4dd5c65b",
+    "size": 397814,
+    "status": 200,
+    "url": "https://archive.org/download/historyofqueensc00unse/page/n310_w1100.jpg",
+    "utc": "2026-12-27T15:27:47.684860+00:00"
+  },
+  "h311": {
+    "file": "ai-qn/h311",
+    "sha256": "17ce29f45c69ec0c78472dce741041d08c6ebb0b946cc7cb0ba52da3edf4048c",
+    "size": 443894,
+    "status": 200,
+    "url": "https://archive.org/download/historyofqueensc00unse/page/n311_w1100.jpg",
+    "utc": "2026-12-27T15:27:47.900299+00:00"
+  },
+  "h312": {
+    "file": "ai-qn/h312",
+    "sha256": "8f7bd35ad7fee5c9a407a83952c652c37200be343a2fead28c122a752b3728d5",
+    "size": 378013,
+    "status": 200,
+    "url": "https://archive.org/download/historyofqueensc00unse/page/n312_w1100.jpg",
+    "utc": "2026-12-27T15:27:48.864155+00:00"
+  },
+  "h313": {
+    "file": "ai-qn/h313",
+    "sha256": "a30d4999b6faa3cd394c7c5ee73f734d16ae045719a2a61f392a38af63209773",
+    "size": 400131,
+    "status": 200,
+    "url": "https://archive.org/download/historyofqueensc00unse/page/n313_w1100.jpg",
+    "utc": "2026-12-27T15:27:49.147887+00:00"
+  },
+  "h314": {
+    "file": "ai-qn/h314",
+    "sha256": "f6eda1d4f023d106d6b2a4abbf50641e09532f1ee910f295823f28ead55bcdbe",
+    "size": 375065,
+    "status": 200,
+    "url": "https://archive.org/download/historyofqueensc00unse/page/n314_w1100.jpg",
+    "utc": "2026-12-27T15:27:49.410737+00:00"
+  },
+  "h315": {
+    "file": "ai-qn/h315",
+    "sha256": "8272654a24137f5040af17035e7a0f75ab3df1847c311ad3a7606e0b2d6491b6",
+    "size": 414808,
+    "status": 200,
+    "url": "https://archive.org/download/historyofqueensc00unse/page/n315_w1100.jpg",
+    "utc": "2026-12-27T15:27:50.393280+00:00"
+  },
+  "h316": {
+    "file": "ai-qn/h316",
+    "sha256": "6b835c7cf9473e03459b26e26773cd40cdb973083f5719b23aafbba93d7d8d72",
+    "size": 385417,
+    "status": 200,
+    "url": "https://archive.org/download/historyofqueensc00unse/page/n316_w1100.jpg",
+    "utc": "2026-12-27T15:27:51.104151+00:00"
+  },
+  "h317": {
+    "file": "ai-qn/h317",
+    "sha256": "3022238d39787ae2d883f2a18849a3c5b92bda28a760a6a85554195f1c743a93",
+    "size": 424795,
+    "status": 200,
+    "url": "https://archive.org/download/historyofqueensc00unse/page/n317_w1100.jpg",
+    "utc": "2026-12-27T15:27:51.436096+00:00"
+  },
+  "h318": {
+    "file": "ai-qn/h318",
+    "sha256": "1b836e39cd8a7f5c4ca2f37fc7bcee06cf5e0485e99816c375f6ec86351b65fa",
+    "size": 407237,
+    "status": 200,
+    "url": "https://archive.org/download/historyofqueensc00unse/page/n318_w1100.jpg",
+    "utc": "2026-12-27T15:27:52.571467+00:00"
+  },
+  "h319": {
+    "file": "ai-qn/h319",
+    "sha256": "41e16a09b38059c749f21e3bc858764104c2605df6c00409e066e9810464a12a",
+    "size": 441426,
+    "status": 200,
+    "url": "https://archive.org/download/historyofqueensc00unse/page/n319_w1100.jpg",
+    "utc": "2026-12-27T15:27:52.631454+00:00"
+  },
+  "h320": {
+    "file": "ai-qn/h320",
+    "sha256": "da296f8083dc518463dd63bb54d8c825fe1c93ac40d91bbc6e9ecba5666a4396",
+    "size": 361396,
+    "status": 200,
+    "url": "https://archive.org/download/historyofqueensc00unse/page/n320_w1100.jpg",
+    "utc": "2026-12-27T15:27:53.995207+00:00"
+  },
+  "h321": {
+    "file": "ai-qn/h321",
+    "sha256": "44f7bc4b52b3ecfeb931cb8e713800f698777a7e065f0175facfab12f54d67af",
+    "size": 421414,
+    "status": 200,
+    "url": "https://archive.org/download/historyofqueensc00unse/page/n321_w1100.jpg",
+    "utc": "2026-12-27T15:27:55.307804+00:00"
+  },
+  "h322": {
+    "file": "ai-qn/h322",
+    "sha256": "8f6b4b10b5d60dd29eaa33b28b58f45aa0030543d5161bf6db89289ac2d6e1b9",
+    "size": 407323,
+    "status": 200,
+    "url": "https://archive.org/download/historyofqueensc00unse/page/n322_w1100.jpg",
+    "utc": "2026-12-27T15:27:55.797481+00:00"
+  },
+  "h323": {
+    "file": "ai-qn/h323",
+    "sha256": "96aa3a9eb44482d17edb7f97d3080be20d9c37f690b46e012d871af5aaefc4e7",
+    "size": 446327,
+    "status": 200,
+    "url": "https://archive.org/download/historyofqueensc00unse/page/n323_w1100.jpg",
+    "utc": "2026-12-27T15:27:57.064236+00:00"
+  },
+  "h324": {
+    "file": "ai-qn/h324",
+    "sha256": "53422b1d5383ac44d4cfbd4b3fc25557f14419defec592d31c3629997b606993",
+    "size": 384424,
+    "status": 200,
+    "url": "https://archive.org/download/historyofqueensc00unse/page/n324_w1100.jpg",
+    "utc": "2026-12-27T15:27:57.196258+00:00"
+  },
+  "h325": {
+    "file": "ai-qn/h325",
+    "sha256": "77391d6845a4d5af199d255a8987b7a66fbba85ff066ce25a644f42af644bb26",
+    "size": 431841,
+    "status": 200,
+    "url": "https://archive.org/download/historyofqueensc00unse/page/n325_w1100.jpg",
+    "utc": "2026-12-27T15:27:58.326530+00:00"
+  },
+  "ia0": {
+    "file": "ai-qn/ia0",
+    "sha256": "231de27e4b5e7aa3762f99649cec3e40a1ae2a5d88105270c4575190345a6d50",
+    "size": 375,
+    "status": 200,
+    "url": "https://archive.org/advancedsearch.php?q=%22LP+1257%22+AND+%22Queens%22&output=json&rows=40&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date",
+    "utc": "2026-12-27T15:27:43.338404+00:00"
+  },
+  "ia1": {
+    "file": "ai-qn/ia1",
+    "sha256": "1ac25c934da7a163514ee377a7ce1c0aba7dcdc75187c58c033c824b772e55cb",
+    "size": 471,
+    "status": 200,
+    "url": "https://archive.org/advancedsearch.php?q=%22Queens%22+AND+%22assessment%22+AND+%22map+696%22&output=json&rows=40&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date",
+    "utc": "2026-12-27T15:27:43.338996+00:00"
+  },
+  "ia2": {
+    "file": "ai-qn/ia2",
+    "sha256": "67b1eccd41a1390ae62606ce573d43f74fc7ef9f90babab8c01e4f4e80831ef5",
+    "size": 2920,
+    "status": 200,
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22Long+Island+City%22%29+AND+date%3A%5B1830+TO+1897%5D&output=json&rows=40&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date",
+    "utc": "2026-12-27T15:27:43.339469+00:00"
+  },
+  "ia3": {
+    "file": "ai-qn/ia3",
+    "sha256": "ec308856c3799f888eef38df56095e81ffdf59d8cba1b3500be0a6f75d970ada",
+    "size": 7229,
+    "status": 200,
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22Astoria%22%29+AND+title%3A%28%22street%22%29+AND+subject%3A%28%22Queens%22%29&output=json&rows=40&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date",
+    "utc": "2026-12-27T15:27:43.705780+00:00"
+  },
+  "ia4": {
+    "file": "ai-qn/ia4",
+    "sha256": "23209fc210c6c4c8eab8c4f086948329f43577f2a58adb2801670d56a38a75d6",
+    "size": 300,
+    "status": 200,
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22Queens%22%29+AND+title%3A%28%22assessors%22%29&output=json&rows=40&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date",
+    "utc": "2026-12-27T15:27:43.842547+00:00"
+  },
+  "ia5": {
+    "file": "ai-qn/ia5",
+    "sha256": "292808de7198114a6c4239ed65b34df9c5f8f3726d08389441ee3b1be5e9e229",
+    "size": 817,
+    "status": 200,
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22Astoria%22%29+AND+title%3A%28%22New+York%22%29+AND+date%3A%5B1811+TO+1900%5D&output=json&rows=40&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date",
+    "utc": "2026-12-27T15:27:43.880870+00:00"
+  },
+  "k103": {
+    "file": "ai-qn/k103",
+    "sha256": "b7f5b26adcf5818d408ed6893eb15141b385451374423cb41ae6dd57358ac6aa",
+    "size": 221187,
+    "status": 200,
+    "url": "https://archive.org/download/historyoflongisl00kels/page/n103_w1090.jpg",
+    "utc": "2026-12-27T15:29:52.613515+00:00"
+  },
+  "k104": {
+    "file": "ai-qn/k104",
+    "sha256": "01e6b3de4c1efd71760a4aadc74c56f0f8f047f8d8b3d883e5a421d208e6ad26",
+    "size": 192448,
+    "status": 200,
+    "url": "https://archive.org/download/historyoflongisl00kels/page/n104_w1090.jpg",
+    "utc": "2026-12-27T15:29:52.897123+00:00"
+  },
+  "k106": {
+    "file": "ai-qn/k106",
+    "sha256": "9898b88e3dd8f1c29a2252986d06bf2ca86619b45724ccdcf100ebda26104072",
+    "size": 630897,
+    "status": 200,
+    "url": "https://archive.org/download/historyoflongisl00kels/page/n106_w1240.jpg",
+    "utc": "2026-12-27T15:29:09.095665+00:00"
+  },
+  "k107": {
+    "file": "ai-qn/k107",
+    "sha256": "e644a11b91cb937ec5ba2cd6c5946d9a2d292f7488be720ade8c262a51dfab41",
+    "size": 612160,
+    "status": 200,
+    "url": "https://archive.org/download/historyoflongisl00kels/page/n107_w1240.jpg",
+    "utc": "2026-12-27T15:29:09.171283+00:00"
+  },
+  "k110": {
+    "file": "ai-qn/k110",
+    "sha256": "216c33d357c954ecd7f9ce1c3e45599d60b3b911ce1da49591fa75b7a14507c7",
+    "size": 531355,
+    "status": 200,
+    "url": "https://archive.org/download/historyoflongisl00kels/page/n110_w1240.jpg",
+    "utc": "2026-12-27T15:29:09.195492+00:00"
+  },
+  "k111": {
+    "file": "ai-qn/k111",
+    "sha256": "d345d04e0c04a6dad1a99dbc6212b545eba6dbe1687b8539f78e9349c654b95f",
+    "size": 548576,
+    "status": 200,
+    "url": "https://archive.org/download/historyoflongisl00kels/page/n111_w1240.jpg",
+    "utc": "2026-12-27T15:29:10.807698+00:00"
+  },
+  "k169": {
+    "file": "ai-qn/k169",
+    "sha256": "275681290f436a245c8538f3a9d8986c0c9aa07380ca0d4e1c0331adb906c879",
+    "size": 39912,
+    "status": 200,
+    "url": "https://archive.org/download/historyoflongisl00kels/page/n169_w1090.jpg",
+    "utc": "2026-12-27T15:29:53.310328+00:00"
+  },
+  "k172": {
+    "file": "ai-qn/k172",
+    "sha256": "7c36216df398823f07376b4f38d5385b85ecb996c32dcd62ce05c98d5ec95779",
+    "size": 254987,
+    "status": 200,
+    "url": "https://archive.org/download/historyoflongisl00kels/page/n172_w1240.jpg",
+    "utc": "2026-12-27T15:29:11.900830+00:00"
+  },
+  "k173": {
+    "file": "ai-qn/k173",
+    "sha256": "03fa6719acfea3880f416f283d16bb46eedb84d842864e628fe9fd3b69f38b76",
+    "size": 142752,
+    "status": 200,
+    "url": "https://archive.org/download/historyoflongisl00kels/page/n173_w1240.jpg",
+    "utc": "2026-12-27T15:29:13.369435+00:00"
+  },
+  "k174": {
+    "file": "ai-qn/k174",
+    "sha256": "17fb05b5e9020da851c39ca522c36b9e625a84e73743959ce2076bfd135ac788",
+    "size": 674818,
+    "status": 200,
+    "url": "https://archive.org/download/historyoflongisl00kels/page/n174_w1240.jpg",
+    "utc": "2026-12-27T15:29:13.708169+00:00"
+  },
+  "k35": {
+    "file": "ai-qn/k35",
+    "sha256": "6f0571fc91f7001cdd6f7b79f944093f1a49874de525ef86590cd716702abffb",
+    "size": 658213,
+    "status": 200,
+    "url": "https://archive.org/download/historyoflongisl00kels/page/n35_w1240.jpg",
+    "utc": "2026-12-27T15:28:59.855584+00:00"
+  },
+  "k36": {
+    "file": "ai-qn/k36",
+    "sha256": "8fdbb48e25f3ddb30a9084807cb8dc79c5c450db957527ce8785ff7bb36583a9",
+    "size": 569889,
+    "status": 200,
+    "url": "https://archive.org/download/historyoflongisl00kels/page/n36_w1240.jpg",
+    "utc": "2026-12-27T15:28:59.855388+00:00"
+  },
+  "k37": {
+    "file": "ai-qn/k37",
+    "sha256": "592837c60620c37156cc8bfa1b4d8a7730095f5e56cc6cf3c592bc5cf6e1741d",
+    "size": 537273,
+    "status": 200,
+    "url": "https://archive.org/download/historyoflongisl00kels/page/n37_w1240.jpg",
+    "utc": "2026-12-27T15:28:59.859408+00:00"
+  },
+  "k86": {
+    "file": "ai-qn/k86",
+    "sha256": "4ccb2bb64710e2cfe05bfb805fb42d15e38d854bbb81dc053af6da2f3b2a0214",
+    "size": 226959,
+    "status": 200,
+    "url": "https://archive.org/download/historyoflongisl00kels/page/n86_w1090.jpg",
+    "utc": "2026-12-27T15:29:51.018552+00:00"
+  },
+  "k89": {
+    "file": "ai-qn/k89",
+    "sha256": "d616efddf59d6b8e0642e3b31c3c452c2c4459c3067a93e164141e1d609596ee",
+    "size": 606528,
+    "status": 200,
+    "url": "https://archive.org/download/historyoflongisl00kels/page/n89_w1240.jpg",
+    "utc": "2026-12-27T15:29:04.508667+00:00"
+  },
+  "k90": {
+    "file": "ai-qn/k90",
+    "sha256": "004a4fdee85b93d6f4c306ebdc3f6e8dd1c80e3eca255ad17f7898bc826092ed",
+    "size": 629738,
+    "status": 200,
+    "url": "https://archive.org/download/historyoflongisl00kels/page/n90_w1240.jpg",
+    "utc": "2026-12-27T15:29:05.005213+00:00"
+  },
+  "k92": {
+    "file": "ai-qn/k92",
+    "sha256": "f98fac066108eddd202f8c9fd5da0bda5ffcbeee71c56d9302dc0022ff42af43",
+    "size": 647686,
+    "status": 200,
+    "url": "https://archive.org/download/historyoflongisl00kels/page/n92_w1240.jpg",
+    "utc": "2026-12-27T15:29:06.331184+00:00"
+  },
+  "k93": {
+    "file": "ai-qn/k93",
+    "sha256": "0d01c49f5431abe35b7c3e247bfd64723b4378ef37a5678c72d3cb58067e526f",
+    "size": 259056,
+    "status": 200,
+    "url": "https://archive.org/download/historyoflongisl00kels/page/n93_w1090.jpg",
+    "utc": "2026-12-27T15:29:51.018334+00:00"
+  },
+  "k94": {
+    "file": "ai-qn/k94",
+    "sha256": "90c1d4b38479a80f6ceb606588f0481ba6df01d49bcd1c6af7a13d8043eb4aff",
+    "size": 245926,
+    "status": 200,
+    "url": "https://archive.org/download/historyoflongisl00kels/page/n94_w1090.jpg",
+    "utc": "2026-12-27T15:29:51.018895+00:00"
+  },
+  "k96": {
+    "file": "ai-qn/k96",
+    "sha256": "2568039eb38ff3176dfd2639bbece93c517514a5d238cbb5ed232b33569d3270",
+    "size": 665474,
+    "status": 200,
+    "url": "https://archive.org/download/historyoflongisl00kels/page/n96_w1240.jpg",
+    "utc": "2026-12-27T15:29:06.492485+00:00"
+  },
+  "k97": {
+    "file": "ai-qn/k97",
+    "sha256": "54d26c73eee7958c61914de4d8023dc085557b3637d7fb51264ede0409f237f6",
+    "size": 678501,
+    "status": 200,
+    "url": "https://archive.org/download/historyoflongisl00kels/page/n97_w1240.jpg",
+    "utc": "2026-12-27T15:29:07.703899+00:00"
+  },
+  "kel_djvu.txt": {
+    "file": "ai-qn/kel_djvu.txt",
+    "sha256": "fb26f3ed86602d9e471091a71fd91e359012d707dc7f7a3f82ebc0de9b0948b2",
+    "size": 807823,
+    "status": 200,
+    "url": "https://archive.org/download/historyoflongisl00kels/historyoflongisl00kels_djvu.txt",
+    "utc": "2026-12-27T15:28:13.323314+00:00"
+  },
+  "kel_scandata.xml": {
+    "file": "ai-qn/kel_scandata.xml",
+    "sha256": "59ffccf7e194deb61215e2a72fd519944e656e9805ac1aa7e8ba742b443fd789",
+    "size": 126584,
+    "status": 200,
+    "url": "https://archive.org/download/historyoflongisl00kels/historyoflongisl00kels_scandata.xml",
+    "utc": "2026-12-27T15:28:13.325921+00:00"
+  },
+  "legacy": {
+    "file": "r1ac-queens/legacy",
+    "sha256": "4352734191a07723317cd1a2c69fe8acb7830c7359a7da37447db1899c9c8a51",
+    "source": "bnx9-e6tj",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/bnx9-e6tj.json?%24select=document_id%2Cdoc_type%2Cdocument_date%2Crecorded_datetime&%24where=document_id+in+%28%27BK_6640014200456%27%2C%27BK_7440077800721%27%2C%27BK_7440077800723%27%2C%27BK_8040125700600%27%2C%27BK_8040125700602%27%2C%27BK_8040125700606%27%2C%27FT_4020008019102%27%2C%27FT_4030007478003%27%2C%27FT_4180002626218%27%2C%27FT_4520001947352%27%2C%27FT_4580002071258%27%2C%27FT_4620002134162%27%2C%27FT_4850008019085%27%2C%27FT_4910007477991%27%2C%27FT_4910008019091%27%2C%27FT_4970002009697%27%2C%27FT_4990008019099%27%29&%24limit=500",
+    "utc": "2026-12-27T12:39:43.468131+00:00"
+  },
+  "meta": {
+    "file": "ai-qn/meta",
+    "sha256": "02c3fe23ec603f069a5c99c3e67cf0bb4973d48d4caa7afaa2f4df205840657a",
+    "size": 50279,
+    "status": 200,
+    "url": "https://archive.org/metadata/historyoflongisl00kels",
+    "utc": "2026-12-27T15:28:13.324686+00:00"
+  },
+  "scope": {
+    "file": "r1ac-queens/scope",
+    "sha256": "330e8bf68aa9f4b59ee5ed3715165b4459c312791bd119c76636bf251a9aa8ca",
+    "source": "8h5j-fqxa",
+    "status": 200,
+    "url": "https://data.cityofnewyork.us/resource/8h5j-fqxa.json?%24select=document_id%2Cborough%2Cblock%2Clot%2Cstreet_number%2Cstreet_name%2Cpartial_lot%2Cproperty_type%2Ceasement&%24where=document_id+in+%28%27FT_4970002009697%27%2C%27FT_4580002071258%27%2C%27BK_6640014200456%27%2C%27BK_7440077800721%27%2C%27BK_8040125700600%27%2C%27FT_4620002134162%27%2C%27FT_4520001947352%27%2C%272003120102364001%27%29&%24limit=500",
+    "utc": "2026-12-27T12:40:03.394851+00:00"
+  }
+}

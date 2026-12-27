@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<title>ChronoNYC · Reading the records</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#152f31;background:#f5f2ea;font:16px/1.45 system-ui,sans-serif}
+header{background:#0a3333;color:#f5f2ea;padding:16px 4vw 0}h1,h2{font:normal 2rem/1.12 Georgia,serif;margin:.45rem 0 1rem}
+h2{font-size:clamp(1.25rem,2vw,1.62rem)}nav,.tools{display:flex;flex-wrap:wrap;gap:6px}
+small,label{font-size:.78rem;letter-spacing:.075em;font-weight:650;text-transform:uppercase}
+header small{color:#c3dbc9}button,select{background:transparent;font:inherit;color:inherit;border:1px solid #688482;padding:7px 12px;min-height:42px;cursor:pointer;max-width:100%}
+button:disabled{opacity:.6;cursor:default}button:hover:not(:disabled),[aria-pressed=true]{background:#f3c46f;color:#142b2a}
+nav button{border-bottom:0}button:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:3px solid #bd512c;outline-offset:2px}
+main{display:grid;grid-template-columns: minmax(290px,36%) minmax(0,1fr);gap:3vw;padding:22px 4vw;max-width:1550px;margin:auto}
+article,section,details{min-width:0}p{margin:.6rem 0}.tools{align-items:center;margin:.5rem 0}
+#flag{color:#824321;font-weight:650;font-size:.9rem}#extent{font-size:.95rem}
+#why{border-left:3px solid #b7723d;padding-left:.8rem}#map{width:100%;display:block;margin-top:.7rem}
+#open{width:100%;padding:0 0 5px;font-size:.85rem;border:0;border-bottom:1px solid #92aaa3}#open:hover{color:#142b2a}
+dialog{width:min(97vw,1450px);border:0;padding:14px;color:inherit;background:#f5f2ea}
+dialog::backdrop{background:#061919da}#pan{overflow:auto;max-height:60vh}#large-map{display:block}
+#related{background:#e4eadf;color:#163333;padding:.65rem;border-left:3px solid #15695e}#locator{font:1.13rem/1.3 Georgia,serif;min-height:2.6em}#well{background:#17393a;overflow:auto;max-height:70vh;color:#fff}
+#sheet{display:block;width:100%;max-width:100%;object-fit:contain;max-height:70vh}#sheet.large{width:auto;min-width:1200px;max-width:none;max-height:none}
+#sheet[hidden],#text[hidden]{display:none}#text{padding:20px}code,footer{overflow-wrap:anywhere;font-size:.84rem}
+summary{cursor:pointer;margin:.6rem 0}footer{padding:15px 4vw;border-top:1px solid #c5ccbe}#note{flex:1;min-width:100px}
+@media(max-width:740px){main{display:block}h1{font-size:1.6rem}nav button{flex:1 1 42%;font-size:.86rem;border:1px solid #688482;padding:5px}header{padding-bottom:12px}
+section{margin-top:20px;padding-top:16px;border-top:1px solid #9cb1a4}#map{max-height:250px;object-fit:contain;background:#17393a}#well,#sheet{max-height:78vh}}
+</style>
+<header><small>ChronoNYC 4D &nbsp; / &nbsp; Private study &nbsp; / &nbsp; 37 open readings</small>
+<h1>Reading the records</h1><nav aria-label="Study area"></nav></header>
+<main>
+<article>
+<label for="note">Observation</label>
+<div class="tools"><button id="prev" aria-label="Previous observation">←</button>
+<select id="note"></select><button id="next" aria-label="Next observation">→</button></div>
+<div aria-live="polite"><p id="flag"></p><h2 id="claim"></h2></div>
+<p id="why"></p><p id="extent"></p><details><summary>Next check</summary><p id="check"></p></details>
+<small>Viewer capture · 1924 imagery and records</small>
+<button id="open" aria-label="Enlarge 1924 viewer capture"><img id="map" alt="">Enlarge map</button>
+<dialog aria-labelledby="detail-title"><h2 id="detail-title">Viewer capture · 1924</h2>
+<button id="close" autofocus>Return to source</button><p>Scroll to inspect the whole view. Use this capture for area context only.</p>
+<div id="pan" tabindex="0" aria-label="Pan viewer capture"><img id="large-map" alt=""></div></dialog>
+<p>The 1924 map shows the study area. It cannot locate or date the event or feature in this record.</p>
+</article>
+<section aria-label="Source">
+<small id="ordinal"></small><div class="tools" id="sources"></div>
+<p id="related" hidden></p>
+<p id="locator"></p>
+<div id="well" tabindex="0" aria-label="Source image. Scroll to pan when enlarged.">
+<img id="sheet" alt=""><p id="text" hidden>Text locator only. No facsimile here. Check the original record before using this observation.</p></div>
+<details id="address"><summary>Source address and SHA-256</summary><code id="url"></code><br><code id="digest"></code></details>
+</section></main>
+<footer>Private research only. Scans of US public domain editions via Internet Archive. Catalog and transcription details in R1AL_PILOTS, R1AL_MANHATTAN and R1AL_QUEENS. The 1924 views use NYC OTI aerial mosaics, cropped and projected under CC BY 4.0 (creativecommons.org/licenses/by/4.0/). No placements or rights clearance follow from these comparisons.</footer>
+<script>
+const {areas,images}=/*RECORDS*/;
+const $=id=>document.getElementById(id), note=$("note"), sheet=$("sheet"), tabs=document.querySelector("nav");
+const label=(id,value)=>$(id).textContent=value;
+const create=(parent,title,action)=>{
+ const b=document.createElement("button");
+ b.textContent=title;b.onclick=action;parent.append(b);return b;
+};
+let current;
+function source(n,i){
+ const item=n.trace[i];
+ $("sources").replaceChildren();
+ for(const [j,t] of n.trace.entries()){
+   const name=(images[t.sha256]?"Scan ":"Text ")+(j+1);
+   const b=create($("sources"),name,()=>{source(n,j);$("sources").children[j].focus()});
+   b.setAttribute("aria-pressed",String(j===i));
+ }
+ label("ordinal","Citation "+(i+1)+" of "+n.trace.length+" · "+n.report.replace(".md",""));
+ const pages=n.trace.flatMap((t,j)=>t.previous===item.sha256?[j+1]:[]);
+ const earlier=n.trace.findIndex(t=>t.sha256===item.previous);
+ $("related").hidden=!pages.length && earlier<0;
+ label("related",pages.length?"Check the printed text in "+(pages.length===1?"scan ":"scans ")+pages.join(", ")+".":earlier>=0?"Printed page for text "+(earlier+1)+". Both cite the same edition.":"");
+ if(!images[item.sha256]){
+   label("text",pages.length?"This locator refers to machine-read text. Check the linked scan numbers above before using it.":"Text locator only. No facsimile here. Check the original record before using this observation.");
+ }
+ label("locator",item.locator);label("url",item.url);label("digest",item.sha256);
+ sheet.hidden=!images[item.sha256];$("text").hidden=!sheet.hidden;
+ sheet.className="";sheet.removeAttribute("src");sheet.alt="";
+ if(!sheet.hidden){
+   sheet.alt=item.locator;sheet.src=images[item.sha256];
+   const zoom=create($("sources"),"Enlarge",()=>{
+     zoom.textContent=sheet.classList.toggle("large")?"Fit page":"Enlarge";
+     $("well").scrollTo(0,0);
+   });
+   zoom.id="zoom";
+ }
+ $("well").scrollTo(0,0);
+}
+function show(i){
+ note.selectedIndex=i;
+ const n=current.notes[i];
+ $("prev").disabled=i===0;$("next").disabled=i===current.notes.length-1;
+ label("flag",n.id+" · "+n.period+" · "+n.category);
+ label("claim",n.observation);label("why",n.limit);$("extent").hidden=n.limit.includes(n.reason.replace(/\.$/,""));label("extent",n.reason);label("check",n.next_check);
+ source(n,0);
+}
+function enter(key){
+ current=areas[key];
+ for(const b of tabs.children)b.setAttribute("aria-pressed",String(b.dataset.area===key));
+ note.replaceChildren();
+ current.notes.forEach((n,i)=>note.add(new Option((i+1)+" / "+current.notes.length+" · "+n.id)));
+ $("map").src=current.shot;$("map").alt="1924 viewer state for "+current.name;
+ show(0);
+}
+$("open").onclick=()=>{
+ $("large-map").src=$("map").src;
+ $("large-map").alt=$("map").alt;
+ document.querySelector("dialog").showModal();
+ $("pan").scrollTo(0,0);
+};
+$("close").onclick=()=>document.querySelector("dialog").close();
+note.onchange=()=>show(note.selectedIndex);
+$("prev").onclick=()=>show(note.selectedIndex-1);
+$("next").onclick=()=>show(note.selectedIndex+1);
+for(const [key,a] of Object.entries(areas))create(tabs,a.name,()=>enter(key)).dataset.area=key;
+enter(Object.keys(areas)[0]);
+</script></html>

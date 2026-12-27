@@ -1,0 +1,1655 @@
+{
+  "BK": {
+    "basin": {
+      "delta_sha256": "697f4b1022f12c21047b13db8a8196a391ca0d5827e11ce8001fbcd0a8156d89",
+      "image_sha256": "2aadb4adbac4add9578dd636682820f2a91851cbcaef88ef49a357375eb83376",
+      "samples": [
+        {
+          "pixels": 16285,
+          "proxy_m": 67.83,
+          "px": [
+            655.6,
+            606.64
+          ],
+          "terrain_m": 96.19,
+          "threshold": 85
+        },
+        {
+          "pixels": 16618,
+          "proxy_m": 67.79,
+          "px": [
+            655.16,
+            607.06
+          ],
+          "terrain_m": 96.62,
+          "threshold": 95
+        },
+        {
+          "pixels": 16746,
+          "proxy_m": 67.77,
+          "px": [
+            655.09,
+            607.1
+          ],
+          "terrain_m": 96.67,
+          "threshold": 105
+        },
+        {
+          "pixels": 16879,
+          "proxy_m": 67.78,
+          "px": [
+            654.96,
+            607.24
+          ],
+          "terrain_m": 96.81,
+          "threshold": 115
+        }
+      ],
+      "terrain_to_proxy_m": 79.32
+    },
+    "bounds_exceed_1cm": 95,
+    "column_bases": [
+      {
+        "area_m2": 51.81,
+        "curbs": {},
+        "outside_m2": 13.24
+      },
+      {
+        "area_m2": 7.84,
+        "curbs": {},
+        "outside_m2": 0.0
+      },
+      {
+        "area_m2": 7.84,
+        "curbs": {},
+        "outside_m2": 0.0
+      },
+      {
+        "area_m2": 7.84,
+        "curbs": {},
+        "outside_m2": 0.0
+      },
+      {
+        "area_m2": 7.84,
+        "curbs": {
+          "19225019084": 3.01
+        },
+        "outside_m2": 0.0
+      },
+      {
+        "area_m2": 51.81,
+        "curbs": {},
+        "outside_m2": 13.24
+      }
+    ],
+    "column_holdout": {
+      "1924": {
+        "errors_m": [
+          2.81,
+          0.06,
+          1.09
+        ],
+        "max_m": 2.81,
+        "median_m": 1.09,
+        "target_px": [
+          473.6,
+          676.5
+        ]
+      },
+      "1951": {
+        "errors_m": [
+          1.24,
+          1.84,
+          0.61
+        ],
+        "max_m": 1.84,
+        "median_m": 1.24,
+        "target_px": [
+          474.0,
+          677.9
+        ]
+      },
+      "controls": 16,
+      "held_ids": [
+        19225019394,
+        19225003442,
+        19225004394
+      ],
+      "held_rows": [
+        10,
+        12,
+        13
+      ]
+    },
+    "curb_crossings": {
+      "bldg_bk_central_library_1941": {},
+      "bldg_bk_gap_arch_1892": {},
+      "bldg_bk_gap_bailey_fountain_1932": {},
+      "bldg_bk_gap_mckim_columns_1901": {
+        "19225019067": 11.57,
+        "19225019069": 7.68,
+        "19225019070": 37.51,
+        "19225019084": 17.28
+      },
+      "bldg_bk_mt_prospect_reservoir_1856": {}
+    },
+    "dates": {
+      "curated": 5,
+      "joined": 191,
+      "override": 1
+    },
+    "defaulted_selected": [],
+    "dossier_lp": "LP-00902",
+    "fountain_check": {
+      "1951_dark_centers": [
+        {
+          "parks_distance_m": 2.46,
+          "proxy_distance_m": 21.4,
+          "px": [
+            334.68,
+            321.6
+          ],
+          "threshold": 90
+        },
+        {
+          "parks_distance_m": 2.71,
+          "proxy_distance_m": 21.4,
+          "px": [
+            334.68,
+            321.93
+          ],
+          "threshold": 105
+        },
+        {
+          "parks_distance_m": 2.92,
+          "proxy_distance_m": 21.69,
+          "px": [
+            334.36,
+            322.0
+          ],
+          "threshold": 120
+        },
+        {
+          "parks_distance_m": 2.5,
+          "proxy_distance_m": 21.49,
+          "px": [
+            334.58,
+            321.58
+          ],
+          "threshold": 135
+        }
+      ],
+      "1951_parks_z18": {
+        "errors_m": [
+          0.69,
+          1.04,
+          1.29,
+          1.26
+        ],
+        "max_m": 1.29,
+        "median_m": 1.15,
+        "target_px": [
+          444.7,
+          431.2
+        ]
+      },
+      "1951_proxy_z18": {
+        "errors_m": [
+          0.69,
+          1.04,
+          1.29,
+          1.26
+        ],
+        "max_m": 1.29,
+        "median_m": 1.15,
+        "target_px": [
+          474.1,
+          435.2
+        ]
+      },
+      "1951_sha256": "fcde0e97ecf6568cb633662930c22793ed8285e820e77344046d600d7ae335ee",
+      "2024_manual_center": {
+        "parks_distance_m": 0.39,
+        "proxy_distance_m": 20.41,
+        "px": [
+          336.0,
+          319.0
+        ]
+      },
+      "2024_sha256": "e45ae002a90a13237e10c32149ff17bac929d5ea9c8d584c4807376379199502"
+    },
+    "holdout": {
+      "1924": {
+        "errors_m": [
+          2.81,
+          0.06,
+          1.09
+        ],
+        "max_m": 2.81,
+        "median_m": 1.09,
+        "target_px": [
+          468.7,
+          574.1
+        ]
+      },
+      "1951": {
+        "errors_m": [
+          1.24,
+          1.84,
+          0.61
+        ],
+        "max_m": 1.84,
+        "median_m": 1.24,
+        "target_px": [
+          467.4,
+          576.2
+        ]
+      },
+      "controls": 16,
+      "held_ids": [
+        19225019394,
+        19225004394,
+        19225003442
+      ],
+      "held_rows": [
+        10,
+        12,
+        13
+      ]
+    },
+    "inputs_sha256": {
+      "aerial_gcps.json": "6df036d059c82e6b5c6e99e91b7306455e727cfa16f82c3b9d15585669b7fded",
+      "eastern_pkwy_buildings.geojson": "236cf074d02f1a7111ea35fe1a0426cbf89efa889860f3fa950824896cdc0116",
+      "eastern_pkwy_curbs.json": "09f70d0dbc36c36bfb3f68ae16b2c2ba1a99983210d81057b438fbb1b11ef2bf",
+      "eastern_pkwy_dossiers.json": "1fb410cba7830d3a84c57c9aecffe09097f78c5c759e3e2e317d8f2c41ce415a",
+      "nyc.json": "e0382299636c63bc39b5bb7409b70bf4f8578075f1d601b341cd22df56ed6499",
+      "tileset.json": "1fc4b6c5ad5d1dbdaa5516adc10da2e17ee03a980ad4e5be28ec9da46876780c"
+    },
+    "instances": {
+      "modeled_tree": 52,
+      "procedural_lamp": 28,
+      "procedural_ornament": 880,
+      "uvpi-gqnh": 220
+    },
+    "neighbors": {
+      "bldg_bk_central_library_1941": [
+        {
+          "edge_m": 56.04,
+          "overlap_m2": 0.0,
+          "selected": true,
+          "uid": "bldg_bk_b1179_3029636",
+          "year": 1926
+        }
+      ],
+      "bldg_bk_gap_arch_1892": [
+        {
+          "edge_m": 79.35,
+          "overlap_m2": 0.0,
+          "selected": true,
+          "uid": "bldg_bk_b1066_3024704",
+          "year": 1931
+        }
+      ],
+      "bldg_bk_gap_bailey_fountain_1932": [
+        {
+          "edge_m": 97.19,
+          "overlap_m2": 0.0,
+          "selected": true,
+          "uid": "bldg_bk_b1171_3029333",
+          "year": 1940
+        }
+      ],
+      "bldg_bk_gap_mckim_columns_1901": [
+        {
+          "edge_m": 41.19,
+          "overlap_m2": 0.0,
+          "selected": true,
+          "uid": "bldg_bk_b1066_3024704",
+          "year": 1931
+        }
+      ],
+      "bldg_bk_mt_prospect_reservoir_1856": [
+        {
+          "edge_m": 69.2,
+          "overlap_m2": 0.0,
+          "selected": true,
+          "uid": "bldg_bk_b1183_3029666",
+          "year": 1930
+        }
+      ]
+    },
+    "parents": {
+      "exact": 880
+    },
+    "parks_offsets": {
+      "1463": {
+        "east_m": 3.11,
+        "edge_m": 1.17,
+        "north_m": -3.31,
+        "overlap_m2": 0.0,
+        "radius_m": 4.54
+      },
+      "289": {
+        "east_m": -4.03,
+        "edge_m": 4.02,
+        "north_m": -13.11,
+        "overlap_m2": 0.0,
+        "radius_m": 13.71
+      },
+      "70": {
+        "east_m": -20.02,
+        "edge_m": 8.98,
+        "north_m": 2.37,
+        "overlap_m2": 0.0,
+        "radius_m": 20.16
+      }
+    },
+    "replaced_live": [
+      "bldg_bk_b1183_3029665"
+    ],
+    "routes": {
+      "curated": 5,
+      "live": 91,
+      "rim": 85,
+      "south": 16
+    },
+    "scenic_lp": "LP-00901",
+    "species": {
+      "different_taxon": 91,
+      "possible_alias": 49,
+      "same_label": 72,
+      "unknown": 60
+    },
+    "species_differences": 140,
+    "terrain_conflicts": [],
+    "tile_counts": {
+      "1924-07-01": 57,
+      "1940-07-01": 85,
+      "1977-10-05": 90,
+      "1986-07-01": 90,
+      "2026-07-01": 95
+    }
+  },
+  "BX": {
+    "address": {
+      "address_to_footprint_m": 0.0,
+      "bbl": "2029660032",
+      "bin": "2010282",
+      "footprint_m2": 118.17,
+      "historic_query_rows": 0,
+      "holdout": {
+        "1924": {
+          "errors_m": [
+            5.06,
+            4.29,
+            2.17
+          ],
+          "max_m": 5.06,
+          "median_m": 4.29,
+          "target_px": [
+            483.5,
+            635.0
+          ]
+        },
+        "1951": {
+          "errors_m": [
+            3.11,
+            4.31,
+            2.87
+          ],
+          "max_m": 4.31,
+          "median_m": 3.11,
+          "target_px": [
+            481.5,
+            640.4
+          ]
+        },
+        "controls": 16,
+        "held_ids": [
+          14225002570,
+          14225005142,
+          14225006107
+        ],
+        "held_rows": [
+          6,
+          14,
+          15
+        ]
+      },
+      "proxy_offsets": {
+        "bldg_bx_charlotte_1565_ranch_1985": {
+          "east_m": -49.76,
+          "edge_m": 87.14,
+          "north_m": 90.67,
+          "overlap_m2": 0.0,
+          "radius_m": 103.43
+        },
+        "bldg_bx_charlotte_1565_ruin_1977": {
+          "east_m": -48.06,
+          "edge_m": 81.64,
+          "north_m": 89.58,
+          "overlap_m2": 0.0,
+          "radius_m": 101.66
+        },
+        "bldg_bx_charlotte_1565_tenement_1924": {
+          "east_m": -48.06,
+          "edge_m": 81.64,
+          "north_m": 89.58,
+          "overlap_m2": 0.0,
+          "radius_m": 101.66
+        }
+      },
+      "wave6_bbl": "2029770020",
+      "wave6_intervals": [
+        [
+          "1912",
+          "1973"
+        ],
+        [
+          "1974",
+          "1979"
+        ],
+        [
+          "1985",
+          "2026-12"
+        ]
+      ],
+      "year": "1985"
+    },
+    "bounds_exceed_1cm": 182,
+    "curb_crossings": {
+      "bldg_bx_charlotte_1565_ranch_1985": {
+        "14225005601": 1.13
+      },
+      "bldg_bx_charlotte_1565_ruin_1977": {
+        "14225005601": 13.25
+      },
+      "bldg_bx_charlotte_1565_tenement_1924": {
+        "14225005601": 13.25
+      }
+    },
+    "dates": {
+      "curated": 3,
+      "default": 2,
+      "joined": 592
+    },
+    "defaulted_selected": [
+      "bldg_bx_b2965_2127567"
+    ],
+    "holdout": {
+      "1924": {
+        "errors_m": [
+          5.06,
+          4.29,
+          2.17
+        ],
+        "max_m": 5.06,
+        "median_m": 4.29,
+        "target_px": [
+          417.1,
+          499.6
+        ]
+      },
+      "1951": {
+        "errors_m": [
+          3.11,
+          4.31,
+          2.87
+        ],
+        "max_m": 4.31,
+        "median_m": 3.11,
+        "target_px": [
+          413.0,
+          504.9
+        ]
+      },
+      "controls": 16,
+      "held_ids": [
+        14225006107,
+        14225005142,
+        14225002570
+      ],
+      "held_rows": [
+        6,
+        14,
+        15
+      ]
+    },
+    "inputs_sha256": {
+      "aerial_gcps.json": "6df036d059c82e6b5c6e99e91b7306455e727cfa16f82c3b9d15585669b7fded",
+      "charlotte_st_buildings.geojson": "2092a48a374e9a83db27b802fcd872d3d629a314c60272efb704b44f27945745",
+      "charlotte_st_curbs.json": "f90b8c446c42698ef5c9be335d2c261cc466f8789f07b36fff0aad826e4b8daf",
+      "charlotte_st_dossiers.json": "9c5a0d5592bb960c4917a6bf3e1e4e323144458072f4985ffe9242ab8dc40403",
+      "nyc.json": "e0382299636c63bc39b5bb7409b70bf4f8578075f1d601b341cd22df56ed6499",
+      "tileset.json": "e95b480f5381f601ccc8d8a8663a6798ffc527ff59a1be9444410c45b7c85c4e"
+    },
+    "instances": {
+      "modeled_tree": 22,
+      "procedural_lamp": 29,
+      "procedural_ornament": 917,
+      "uvpi-gqnh": 220
+    },
+    "neighbors": {
+      "bldg_bx_charlotte_1565_ranch_1985": [
+        {
+          "edge_m": 28.58,
+          "overlap_m2": 0.0,
+          "selected": true,
+          "uid": "bldg_bx_b2966_2010279",
+          "year": 1985
+        }
+      ],
+      "bldg_bx_charlotte_1565_ruin_1977": [
+        {
+          "edge_m": 23.09,
+          "overlap_m2": 0.0,
+          "selected": true,
+          "uid": "bldg_bx_b2966_2010279",
+          "year": 1985
+        }
+      ],
+      "bldg_bx_charlotte_1565_tenement_1924": [
+        {
+          "edge_m": 23.09,
+          "overlap_m2": 0.0,
+          "selected": true,
+          "uid": "bldg_bx_b2966_2010279",
+          "year": 1985
+        }
+      ]
+    },
+    "parents": {
+      "exact": 917
+    },
+    "proxy_gap": [
+      "1980-09-01",
+      "1984-03-01"
+    ],
+    "ranch_audit": {
+      "base_checks": {
+        "bldg_bx_b2965_2010271": {
+          "base_m2": 2013.12,
+          "iou": 0.6793,
+          "source_m2": 1367.61
+        },
+        "bldg_bx_b2965_2010272": {
+          "base_m2": 634.64,
+          "iou": 0.6005,
+          "source_m2": 381.13
+        },
+        "bldg_bx_b2965_2086711": {
+          "base_m2": 206.42,
+          "iou": 0.5803,
+          "source_m2": 119.78
+        },
+        "bldg_bx_b2965_2086712": {
+          "base_m2": 209.98,
+          "iou": 0.5848,
+          "source_m2": 122.79
+        },
+        "bldg_bx_b2965_2086713": {
+          "base_m2": 201.83,
+          "iou": 0.5682,
+          "source_m2": 114.67
+        },
+        "bldg_bx_b2965_2086714": {
+          "base_m2": 157.12,
+          "iou": 0.756,
+          "source_m2": 118.78
+        },
+        "bldg_bx_b2965_2086715": {
+          "base_m2": 128.99,
+          "iou": 0.7707,
+          "source_m2": 99.41
+        },
+        "bldg_bx_b2965_2087756": {
+          "base_m2": 74.61,
+          "iou": 0.6678,
+          "source_m2": 49.83
+        },
+        "bldg_bx_b2965_2087757": {
+          "base_m2": 78.67,
+          "iou": 0.6651,
+          "source_m2": 52.32
+        },
+        "bldg_bx_b2965_2087758": {
+          "base_m2": 77.65,
+          "iou": 0.6633,
+          "source_m2": 51.5
+        },
+        "bldg_bx_b2965_2087759": {
+          "base_m2": 77.92,
+          "iou": 0.6675,
+          "source_m2": 52.01
+        },
+        "bldg_bx_b2965_2087760": {
+          "base_m2": 78.09,
+          "iou": 0.6677,
+          "source_m2": 52.15
+        },
+        "bldg_bx_b2965_2087761": {
+          "base_m2": 75.72,
+          "iou": 0.6662,
+          "source_m2": 50.44
+        },
+        "bldg_bx_b2965_2087976": {
+          "base_m2": 204.15,
+          "iou": 0.6002,
+          "source_m2": 122.52
+        },
+        "bldg_bx_b2965_2087977": {
+          "base_m2": 201.53,
+          "iou": 0.5955,
+          "source_m2": 120.02
+        },
+        "bldg_bx_b2965_2087978": {
+          "base_m2": 206.83,
+          "iou": 0.5865,
+          "source_m2": 121.31
+        },
+        "bldg_bx_b2965_2088305": {
+          "base_m2": 74.46,
+          "iou": 0.6676,
+          "source_m2": 49.71
+        },
+        "bldg_bx_b2965_2100173": {
+          "base_m2": 132.03,
+          "iou": 0.7735,
+          "source_m2": 102.12
+        },
+        "bldg_bx_b2965_2101905": {
+          "base_m2": 141.67,
+          "iou": 0.7813,
+          "source_m2": 110.68
+        },
+        "bldg_bx_b2965_2101906": {
+          "base_m2": 138.2,
+          "iou": 0.7787,
+          "source_m2": 107.62
+        },
+        "bldg_bx_b2965_2101939": {
+          "base_m2": 148.29,
+          "iou": 0.7706,
+          "source_m2": 114.27
+        },
+        "bldg_bx_b2965_2117968": {
+          "base_m2": 39.81,
+          "iou": 0.6902,
+          "source_m2": 27.47
+        },
+        "bldg_bx_b2965_2126589": {
+          "base_m2": 25.3,
+          "iou": 0.9262,
+          "source_m2": 23.43
+        },
+        "bldg_bx_b2965_2126638": {
+          "base_m2": 1479.91,
+          "iou": 0.6812,
+          "source_m2": 1008.09
+        },
+        "bldg_bx_b2966_2010279": {
+          "base_m2": 233.39,
+          "iou": 0.5136,
+          "source_m2": 119.87
+        },
+        "bldg_bx_b2966_2010280": {
+          "base_m2": 205.34,
+          "iou": 0.5822,
+          "source_m2": 119.55
+        },
+        "bldg_bx_b2966_2010281": {
+          "base_m2": 197.89,
+          "iou": 0.5884,
+          "source_m2": 116.44
+        },
+        "bldg_bx_b2966_2010282": {
+          "base_m2": 202.59,
+          "iou": 0.5833,
+          "source_m2": 118.17
+        },
+        "bldg_bx_b2966_2010283": {
+          "base_m2": 228.91,
+          "iou": 0.5174,
+          "source_m2": 118.44
+        },
+        "bldg_bx_b2966_2010284": {
+          "base_m2": 201.79,
+          "iou": 0.5717,
+          "source_m2": 115.36
+        },
+        "bldg_bx_b2966_2010285": {
+          "base_m2": 207.95,
+          "iou": 0.5776,
+          "source_m2": 120.12
+        },
+        "bldg_bx_b2966_2010286": {
+          "base_m2": 260.4,
+          "iou": 0.5428,
+          "source_m2": 141.35
+        },
+        "bldg_bx_b2966_2010287": {
+          "base_m2": 208.02,
+          "iou": 0.5841,
+          "source_m2": 121.51
+        },
+        "bldg_bx_b2966_2010288": {
+          "base_m2": 206.39,
+          "iou": 0.5775,
+          "source_m2": 119.19
+        },
+        "bldg_bx_b2966_2010289": {
+          "base_m2": 182.99,
+          "iou": 0.7531,
+          "source_m2": 137.81
+        },
+        "bldg_bx_b2966_2010290": {
+          "base_m2": 140.9,
+          "iou": 0.8534,
+          "source_m2": 120.24
+        },
+        "bldg_bx_b2966_2010291": {
+          "base_m2": 252.49,
+          "iou": 0.5893,
+          "source_m2": 148.8
+        },
+        "bldg_bx_b2966_2010292": {
+          "base_m2": 241.37,
+          "iou": 0.6027,
+          "source_m2": 145.49
+        },
+        "bldg_bx_b2966_2010293": {
+          "base_m2": 247.18,
+          "iou": 0.5848,
+          "source_m2": 144.56
+        },
+        "bldg_bx_b2966_2010294": {
+          "base_m2": 205.38,
+          "iou": 0.5941,
+          "source_m2": 122.01
+        },
+        "bldg_bx_b2966_2010295": {
+          "base_m2": 207.01,
+          "iou": 0.5786,
+          "source_m2": 119.77
+        },
+        "bldg_bx_b2966_2010296": {
+          "base_m2": 248.87,
+          "iou": 0.5971,
+          "source_m2": 148.6
+        },
+        "bldg_bx_b2966_2010297": {
+          "base_m2": 201.86,
+          "iou": 0.5784,
+          "source_m2": 116.76
+        },
+        "bldg_bx_b2966_2010298": {
+          "base_m2": 196.38,
+          "iou": 0.5961,
+          "source_m2": 117.07
+        },
+        "bldg_bx_b2966_2086717": {
+          "base_m2": 284.16,
+          "iou": 0.5506,
+          "source_m2": 156.45
+        },
+        "bldg_bx_b2966_2086718": {
+          "base_m2": 202.63,
+          "iou": 0.5906,
+          "source_m2": 119.67
+        },
+        "bldg_bx_b2966_2086719": {
+          "base_m2": 204.7,
+          "iou": 0.5845,
+          "source_m2": 119.65
+        },
+        "bldg_bx_b2966_2086720": {
+          "base_m2": 206.45,
+          "iou": 0.5827,
+          "source_m2": 120.29
+        },
+        "bldg_bx_b2966_2086721": {
+          "base_m2": 204.79,
+          "iou": 0.5817,
+          "source_m2": 119.12
+        },
+        "bldg_bx_b2966_2086722": {
+          "base_m2": 203.56,
+          "iou": 0.5835,
+          "source_m2": 118.78
+        },
+        "bldg_bx_b2966_2086723": {
+          "base_m2": 197.22,
+          "iou": 0.5942,
+          "source_m2": 117.2
+        },
+        "bldg_bx_b2966_2086724": {
+          "base_m2": 269.91,
+          "iou": 0.5306,
+          "source_m2": 143.21
+        },
+        "bldg_bx_b2966_2086725": {
+          "base_m2": 222.42,
+          "iou": 0.6202,
+          "source_m2": 137.94
+        },
+        "bldg_bx_b2966_2086726": {
+          "base_m2": 195.14,
+          "iou": 0.5939,
+          "source_m2": 115.9
+        },
+        "bldg_bx_b2966_2086727": {
+          "base_m2": 195.16,
+          "iou": 0.5841,
+          "source_m2": 113.99
+        },
+        "bldg_bx_b2966_2092160": {
+          "base_m2": 229.19,
+          "iou": 0.5237,
+          "source_m2": 120.03
+        },
+        "bldg_bx_b2966_2109857": {
+          "base_m2": 57.53,
+          "iou": 0.5747,
+          "source_m2": 33.06
+        },
+        "bldg_bx_b2966_2109858": {
+          "base_m2": 29.71,
+          "iou": 0.6211,
+          "source_m2": 18.45
+        },
+        "bldg_bx_b2966_2109859": {
+          "base_m2": 51.11,
+          "iou": 0.6641,
+          "source_m2": 33.95
+        },
+        "bldg_bx_b2966_2109860": {
+          "base_m2": 63.11,
+          "iou": 0.5956,
+          "source_m2": 37.59
+        },
+        "bldg_bx_b2966_2109861": {
+          "base_m2": 77.61,
+          "iou": 0.6213,
+          "source_m2": 48.21
+        },
+        "bldg_bx_b2966_2109862": {
+          "base_m2": 94.39,
+          "iou": 0.6446,
+          "source_m2": 60.84
+        },
+        "bldg_bx_b2966_2117971": {
+          "base_m2": 36.47,
+          "iou": 0.6349,
+          "source_m2": 23.16
+        },
+        "bldg_bx_b2966_2126548": {
+          "base_m2": 35.53,
+          "iou": 0.6085,
+          "source_m2": 21.62
+        },
+        "bldg_bx_b2966_2126602": {
+          "base_m2": 122.86,
+          "iou": 0.5338,
+          "source_m2": 65.58
+        },
+        "bldg_bx_b2966_2126610": {
+          "base_m2": 80.3,
+          "iou": 0.6387,
+          "source_m2": 51.29
+        },
+        "bldg_bx_b2966_2126633": {
+          "base_m2": 41.72,
+          "iou": 0.6108,
+          "source_m2": 25.49
+        },
+        "bldg_bx_b2966_2126639": {
+          "base_m2": 27.76,
+          "iou": 0.6039,
+          "source_m2": 16.77
+        },
+        "bldg_bx_b2966_2127569": {
+          "base_m2": 24.93,
+          "iou": 0.6108,
+          "source_m2": 15.23
+        },
+        "bldg_bx_b2966_2127570": {
+          "base_m2": 27.51,
+          "iou": 0.6414,
+          "source_m2": 17.65
+        },
+        "bldg_bx_b2967_2010302": {
+          "base_m2": 505.72,
+          "iou": 0.5293,
+          "source_m2": 267.68
+        },
+        "bldg_bx_b2967_2086728": {
+          "base_m2": 227.06,
+          "iou": 0.5243,
+          "source_m2": 119.05
+        },
+        "bldg_bx_b2967_2086729": {
+          "base_m2": 226.3,
+          "iou": 0.521,
+          "source_m2": 117.89
+        },
+        "bldg_bx_b2967_2086730": {
+          "base_m2": 228.91,
+          "iou": 0.5166,
+          "source_m2": 118.25
+        },
+        "bldg_bx_b2967_2086731": {
+          "base_m2": 228.97,
+          "iou": 0.5243,
+          "source_m2": 120.06
+        },
+        "bldg_bx_b2967_2086732": {
+          "base_m2": 233.82,
+          "iou": 0.5331,
+          "source_m2": 124.64
+        },
+        "bldg_bx_b2967_2086733": {
+          "base_m2": 234.04,
+          "iou": 0.5269,
+          "source_m2": 123.31
+        },
+        "bldg_bx_b2967_2086734": {
+          "base_m2": 257.82,
+          "iou": 0.5519,
+          "source_m2": 142.3
+        },
+        "bldg_bx_b2967_2086735": {
+          "base_m2": 237.19,
+          "iou": 0.5218,
+          "source_m2": 123.76
+        },
+        "bldg_bx_b2967_2086736": {
+          "base_m2": 228.28,
+          "iou": 0.526,
+          "source_m2": 120.07
+        },
+        "bldg_bx_b2967_2086737": {
+          "base_m2": 228.84,
+          "iou": 0.5123,
+          "source_m2": 117.24
+        },
+        "bldg_bx_b2967_2087979": {
+          "base_m2": 227.04,
+          "iou": 0.7291,
+          "source_m2": 165.54
+        },
+        "bldg_bx_b2967_2087980": {
+          "base_m2": 275.52,
+          "iou": 0.6284,
+          "source_m2": 173.14
+        },
+        "bldg_bx_b2967_2087981": {
+          "base_m2": 263.26,
+          "iou": 0.5325,
+          "source_m2": 140.18
+        },
+        "bldg_bx_b2967_2117972": {
+          "base_m2": 37.6,
+          "iou": 0.5732,
+          "source_m2": 21.55
+        },
+        "bldg_bx_b2967_2126578": {
+          "base_m2": 34.81,
+          "iou": 0.5556,
+          "source_m2": 19.34
+        },
+        "bldg_bx_b2967_2127571": {
+          "base_m2": 45.98,
+          "iou": 0.5024,
+          "source_m2": 23.1
+        },
+        "bldg_bx_b2976_2088309": {
+          "base_m2": 1352.84,
+          "iou": 0.7159,
+          "source_m2": 968.53
+        },
+        "bldg_bx_b2976_2118406": {
+          "base_m2": 2367.17,
+          "iou": 0.5199,
+          "source_m2": 1230.68
+        },
+        "bldg_bx_b2977_2010516": {
+          "base_m2": 1625.15,
+          "iou": 0.544,
+          "source_m2": 884.08
+        },
+        "bldg_bx_b2977_2087669": {
+          "base_m2": 200.59,
+          "iou": 0.5784,
+          "source_m2": 116.01
+        },
+        "bldg_bx_b2977_2087670": {
+          "base_m2": 232.63,
+          "iou": 0.5227,
+          "source_m2": 121.6
+        },
+        "bldg_bx_b2977_2087671": {
+          "base_m2": 226.58,
+          "iou": 0.5203,
+          "source_m2": 117.9
+        },
+        "bldg_bx_b2977_2087672": {
+          "base_m2": 228.23,
+          "iou": 0.5242,
+          "source_m2": 119.64
+        },
+        "bldg_bx_b2977_2087673": {
+          "base_m2": 255.19,
+          "iou": 0.5044,
+          "source_m2": 128.71
+        },
+        "bldg_bx_b2977_2087674": {
+          "base_m2": 236.12,
+          "iou": 0.5209,
+          "source_m2": 122.99
+        },
+        "bldg_bx_b2977_2087675": {
+          "base_m2": 227.61,
+          "iou": 0.517,
+          "source_m2": 117.67
+        },
+        "bldg_bx_b2977_2087676": {
+          "base_m2": 232.69,
+          "iou": 0.5287,
+          "source_m2": 123.02
+        },
+        "bldg_bx_b2977_2087677": {
+          "base_m2": 228.75,
+          "iou": 0.5235,
+          "source_m2": 119.74
+        },
+        "bldg_bx_b2977_2087678": {
+          "base_m2": 235.71,
+          "iou": 0.5232,
+          "source_m2": 123.33
+        },
+        "bldg_bx_b2977_2087679": {
+          "base_m2": 271.41,
+          "iou": 0.503,
+          "source_m2": 136.52
+        },
+        "bldg_bx_b2977_2087680": {
+          "base_m2": 206.61,
+          "iou": 0.5923,
+          "source_m2": 122.37
+        },
+        "bldg_bx_b2977_2088006": {
+          "base_m2": 212.7,
+          "iou": 0.5469,
+          "source_m2": 116.33
+        },
+        "bldg_bx_b2977_2088007": {
+          "base_m2": 201.71,
+          "iou": 0.5802,
+          "source_m2": 117.04
+        },
+        "bldg_bx_b2977_2088009": {
+          "base_m2": 186.0,
+          "iou": 0.5915,
+          "source_m2": 110.01
+        },
+        "bldg_bx_b2977_2088010": {
+          "base_m2": 207.63,
+          "iou": 0.5871,
+          "source_m2": 121.91
+        },
+        "bldg_bx_b2977_2088011": {
+          "base_m2": 189.4,
+          "iou": 0.5962,
+          "source_m2": 112.92
+        },
+        "bldg_bx_b2977_2088012": {
+          "base_m2": 197.09,
+          "iou": 0.5824,
+          "source_m2": 114.77
+        },
+        "bldg_bx_b2977_2088013": {
+          "base_m2": 211.88,
+          "iou": 0.5481,
+          "source_m2": 116.14
+        },
+        "bldg_bx_b2977_2103840": {
+          "base_m2": 715.01,
+          "iou": 0.5671,
+          "source_m2": 405.46
+        },
+        "bldg_bx_b2977_2109600": {
+          "base_m2": 1578.6,
+          "iou": 0.4996,
+          "source_m2": 788.6
+        },
+        "bldg_bx_b2977_2109867": {
+          "base_m2": 59.89,
+          "iou": 0.5235,
+          "source_m2": 31.35
+        },
+        "bldg_bx_b2977_2113511": {
+          "base_m2": 4429.8,
+          "iou": 0.3526,
+          "source_m2": 1561.91
+        },
+        "bldg_bx_b2977_2115413": {
+          "base_m2": 192.88,
+          "iou": 0.5157,
+          "source_m2": 99.47
+        },
+        "bldg_bx_b2977_2115418": {
+          "base_m2": 206.53,
+          "iou": 0.5091,
+          "source_m2": 105.13
+        },
+        "bldg_bx_b2977_2115498": {
+          "base_m2": 176.02,
+          "iou": 0.5901,
+          "source_m2": 103.87
+        },
+        "bldg_bx_b2977_2115512": {
+          "base_m2": 195.82,
+          "iou": 0.5024,
+          "source_m2": 98.38
+        },
+        "bldg_bx_b2977_2115519": {
+          "base_m2": 334.08,
+          "iou": 0.4516,
+          "source_m2": 150.88
+        },
+        "bldg_bx_b2977_2115571": {
+          "base_m2": 215.34,
+          "iou": 0.5234,
+          "source_m2": 112.7
+        },
+        "bldg_bx_b2977_2115580": {
+          "base_m2": 131.02,
+          "iou": 0.6161,
+          "source_m2": 80.72
+        },
+        "bldg_bx_b2977_2115925": {
+          "base_m2": 211.81,
+          "iou": 0.5087,
+          "source_m2": 107.75
+        },
+        "bldg_bx_b2977_2115926": {
+          "base_m2": 211.21,
+          "iou": 0.5067,
+          "source_m2": 107.01
+        },
+        "bldg_bx_b2977_2115927": {
+          "base_m2": 193.06,
+          "iou": 0.5159,
+          "source_m2": 99.61
+        },
+        "bldg_bx_b2977_2115928": {
+          "base_m2": 189.37,
+          "iou": 0.5117,
+          "source_m2": 96.9
+        },
+        "bldg_bx_b2977_2115929": {
+          "base_m2": 190.46,
+          "iou": 0.4954,
+          "source_m2": 94.36
+        },
+        "bldg_bx_b2977_2115930": {
+          "base_m2": 200.46,
+          "iou": 0.508,
+          "source_m2": 101.83
+        },
+        "bldg_bx_b2977_2115931": {
+          "base_m2": 203.05,
+          "iou": 0.5109,
+          "source_m2": 103.74
+        },
+        "bldg_bx_b2977_2115932": {
+          "base_m2": 211.71,
+          "iou": 0.5146,
+          "source_m2": 108.95
+        },
+        "bldg_bx_b2977_2115933": {
+          "base_m2": 251.2,
+          "iou": 0.4671,
+          "source_m2": 117.33
+        },
+        "bldg_bx_b2977_2115934": {
+          "base_m2": 141.59,
+          "iou": 0.65,
+          "source_m2": 92.04
+        },
+        "bldg_bx_b2977_2117977": {
+          "base_m2": 39.03,
+          "iou": 0.5974,
+          "source_m2": 23.31
+        },
+        "bldg_bx_b2977_2117978": {
+          "base_m2": 85.81,
+          "iou": 0.6293,
+          "source_m2": 54.0
+        },
+        "bldg_bx_b2977_2117979": {
+          "base_m2": 48.49,
+          "iou": 0.5108,
+          "source_m2": 24.77
+        },
+        "bldg_bx_b2977_2117980": {
+          "base_m2": 31.7,
+          "iou": 0.6014,
+          "source_m2": 19.07
+        },
+        "bldg_bx_b2977_2120528": {
+          "base_m2": 207.65,
+          "iou": 0.5103,
+          "source_m2": 105.96
+        },
+        "bldg_bx_b2977_2124436": {
+          "base_m2": 844.1,
+          "iou": 0.5019,
+          "source_m2": 423.64
+        },
+        "bldg_bx_b2977_2124572": {
+          "base_m2": 895.1,
+          "iou": 0.5151,
+          "source_m2": 461.11
+        },
+        "bldg_bx_b2977_2126556": {
+          "base_m2": 22.43,
+          "iou": 0.6326,
+          "source_m2": 14.19
+        },
+        "bldg_bx_b2977_2126581": {
+          "base_m2": 120.03,
+          "iou": 0.5628,
+          "source_m2": 67.56
+        },
+        "bldg_bx_b2977_2126609": {
+          "base_m2": 96.78,
+          "iou": 0.5081,
+          "source_m2": 49.18
+        },
+        "bldg_bx_b2977_2126617": {
+          "base_m2": 57.43,
+          "iou": 0.5425,
+          "source_m2": 31.16
+        },
+        "bldg_bx_b2977_2126630": {
+          "base_m2": 25.94,
+          "iou": 0.5817,
+          "source_m2": 15.09
+        },
+        "bldg_bx_b2977_2127573": {
+          "base_m2": 38.98,
+          "iou": 0.4716,
+          "source_m2": 18.38
+        },
+        "bldg_bx_b2978_2126608": {
+          "base_m2": 680.69,
+          "iou": 0.4671,
+          "source_m2": 317.94
+        }
+      },
+      "introduced_overlaps": [
+        {
+          "base_m2": 33.76,
+          "pair": [
+            "bldg_bx_b2966_2010279",
+            "bldg_bx_b2966_2126602"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 5.31,
+          "pair": [
+            "bldg_bx_b2966_2010280",
+            "bldg_bx_b2966_2126602"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 1.23,
+          "pair": [
+            "bldg_bx_b2966_2086724",
+            "bldg_bx_b2966_2109858"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 7.25,
+          "pair": [
+            "bldg_bx_b2966_2109862",
+            "bldg_bx_b2966_2126639"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 4.11,
+          "pair": [
+            "bldg_bx_b2966_2092160",
+            "bldg_bx_b2966_2126548"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 1.76,
+          "pair": [
+            "bldg_bx_b2977_2109867",
+            "bldg_bx_b2977_2126630"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 14.17,
+          "pair": [
+            "bldg_bx_b2977_2087676",
+            "bldg_bx_b2977_2127573"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 21.76,
+          "pair": [
+            "bldg_bx_b2977_2126581",
+            "bldg_bx_b2977_2126609"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 98.7,
+          "pair": [
+            "bldg_bx_b2977_2115932",
+            "bldg_bx_b2977_2115933"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 6.2,
+          "pair": [
+            "bldg_bx_b2977_2115418",
+            "bldg_bx_b2977_2115933"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 82.85,
+          "pair": [
+            "bldg_bx_b2977_2115418",
+            "bldg_bx_b2977_2115932"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 82.85,
+          "pair": [
+            "bldg_bx_b2977_2115418",
+            "bldg_bx_b2977_2120528"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 80.78,
+          "pair": [
+            "bldg_bx_b2977_2115930",
+            "bldg_bx_b2977_2115931"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 81.81,
+          "pair": [
+            "bldg_bx_b2977_2115931",
+            "bldg_bx_b2977_2120528"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 80.78,
+          "pair": [
+            "bldg_bx_b2977_2115571",
+            "bldg_bx_b2977_2115930"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 80.78,
+          "pair": [
+            "bldg_bx_b2977_2115571",
+            "bldg_bx_b2977_2115929"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 1.74,
+          "pair": [
+            "bldg_bx_b2977_2115512",
+            "bldg_bx_b2977_2115571"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 80.78,
+          "pair": [
+            "bldg_bx_b2977_2115512",
+            "bldg_bx_b2977_2115929"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 77.88,
+          "pair": [
+            "bldg_bx_b2977_2115512",
+            "bldg_bx_b2977_2115928"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 347.75,
+          "pair": [
+            "bldg_bx_b2977_2124436",
+            "bldg_bx_b2977_2124572"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 21.86,
+          "pair": [
+            "bldg_bx_b2977_2115519",
+            "bldg_bx_b2977_2115927"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 75.09,
+          "pair": [
+            "bldg_bx_b2977_2115927",
+            "bldg_bx_b2977_2115928"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 110.94,
+          "pair": [
+            "bldg_bx_b2977_2115413",
+            "bldg_bx_b2977_2115519"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 75.09,
+          "pair": [
+            "bldg_bx_b2977_2115413",
+            "bldg_bx_b2977_2115927"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 86.76,
+          "pair": [
+            "bldg_bx_b2977_2010516",
+            "bldg_bx_b2977_2124572"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 99.99,
+          "pair": [
+            "bldg_bx_b2977_2010516",
+            "bldg_bx_b2977_2124436"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 237.43,
+          "pair": [
+            "bldg_bx_b2977_2113511",
+            "bldg_bx_b2977_2115519"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 44.59,
+          "pair": [
+            "bldg_bx_b2977_2113511",
+            "bldg_bx_b2977_2115927"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 145.78,
+          "pair": [
+            "bldg_bx_b2977_2113511",
+            "bldg_bx_b2977_2115413"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 117.94,
+          "pair": [
+            "bldg_bx_b2977_2113511",
+            "bldg_bx_b2977_2115926"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 35.78,
+          "pair": [
+            "bldg_bx_b2977_2113511",
+            "bldg_bx_b2977_2115925"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 105.12,
+          "pair": [
+            "bldg_bx_b2965_2010271",
+            "bldg_bx_b2965_2010272"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 70.31,
+          "pair": [
+            "bldg_bx_b2965_2010271",
+            "bldg_bx_b2965_2126638"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 23.73,
+          "pair": [
+            "bldg_bx_b2965_2086715",
+            "bldg_bx_b2965_2101905"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 23.73,
+          "pair": [
+            "bldg_bx_b2965_2101905",
+            "bldg_bx_b2965_2101906"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 23.73,
+          "pair": [
+            "bldg_bx_b2965_2100173",
+            "bldg_bx_b2965_2101906"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 18.23,
+          "pair": [
+            "bldg_bx_b2965_2087756",
+            "bldg_bx_b2965_2088305"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 18.59,
+          "pair": [
+            "bldg_bx_b2965_2087756",
+            "bldg_bx_b2965_2087757"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 19.64,
+          "pair": [
+            "bldg_bx_b2965_2087757",
+            "bldg_bx_b2965_2087758"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 18.89,
+          "pair": [
+            "bldg_bx_b2965_2087758",
+            "bldg_bx_b2965_2087759"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 19.09,
+          "pair": [
+            "bldg_bx_b2965_2087759",
+            "bldg_bx_b2965_2087760"
+          ],
+          "source_m2": 0.0
+        },
+        {
+          "base_m2": 18.6,
+          "pair": [
+            "bldg_bx_b2965_2087760",
+            "bldg_bx_b2965_2087761"
+          ],
+          "source_m2": 0.0
+        }
+      ],
+      "median_iou": 0.5802
+    },
+    "replaced_live": [],
+    "routes": {
+      "cap": 414,
+      "curated": 3,
+      "live": 180
+    },
+    "species": {
+      "different_taxon": 118,
+      "possible_alias": 62,
+      "same_label": 31,
+      "unknown": 31
+    },
+    "species_differences": 180,
+    "terrain_conflicts": [
+      1984
+    ],
+    "tile_counts": {
+      "1924-07-01": 21,
+      "1940-07-01": 35,
+      "1977-10-05": 37,
+      "1986-07-01": 108,
+      "2026-07-01": 181
+    }
+  }
+}

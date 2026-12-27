@@ -1,0 +1,696 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<title>ChronoNYC 4D · Field atlas</title>
+<style>
+:root{--ink:#102f38;--teal:#126765;--muted:#516466;--paper:#fffdf6;--line:#cfd8d1;--orange:#d64d22;--mono:ui-monospace,'Courier New',monospace}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.45 system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+button,input,select{color:inherit;font:inherit;border:1px solid var(--line);border-radius:6px;background:var(--paper);padding:8px 12px;min-width:0}
+button,select{cursor:pointer}
+button{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-size:14px;min-height:41px;font-weight:600}
+button:hover{background:#e4eee8}
+button:active{transform:translateY(1px)}
+button:disabled{opacity:.55;cursor:default}
+button[aria-pressed=true]{color:white;background:var(--ink);border-color:var(--ink)}
+:focus-visible{outline:3px solid #ea652b;outline-offset:2px}
+a{color:var(--teal);text-underline-offset:3px}
+p,h1,h2,h3,dl,dd{margin:0}
+[hidden]{display:none!important}
+svg{height:18px;width:18px;fill:none;stroke-width:1.7;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;flex:none}
+header,.row,.tools,.legend,.filters{display:flex;align-items:center;gap:10px}
+header,.row{justify-content:space-between}
+header{color:var(--paper);background:var(--ink);padding:12px 24px;gap:20px}
+header button{border-color:transparent;color:#effbf6;background:transparent}
+header button:hover{background:#274952}
+header button[aria-pressed=true]{color:var(--ink);background:#fbfbef;border-color:#fbfbef}
+.brand,.districts,.iconset,.control{display:flex;align-items:center}
+.brand{font-size:18px;letter-spacing:-.7px;font-weight:700;gap:10px}
+.brand svg{width:30px;height:32px;color:#ff9661}
+.brand small{font:12px var(--mono);letter-spacing:1.5px;border-left:1px solid #ffffff40;padding-left:12px;margin-left:5px;color:#bfdbd4;text-transform:uppercase}
+.districts{gap:4px;padding:3px;background:#07232b;border-radius:9px}
+#sources{border-color:#ffffff4d}
+#total{font:13px var(--mono);color:#b0ded1}
+body{display:grid;grid-template-rows:auto minmax(0,1fr);height:100vh;height:100dvh}
+main{min-height:0;display:grid;grid-template-columns:clamp(332px,29vw,410px) minmax(0,1fr)}
+aside{grid-column:1;grid-row:1;overflow:auto;scrollbar-width:thin;border-right:1px solid var(--line);padding:clamp(18px,2.2vw,32px);display:flex;flex-direction:column;gap:22px}
+aside>*{flex:none}
+.kicker,.meta,dt{font:600 11px/1.35 var(--mono);letter-spacing:1.25px;text-transform:uppercase;color:var(--teal)}
+.kicker{display:flex;align-items:center;gap:8px}
+.kicker::before{content:"";display:inline-block;width:19px;height:3px;background:var(--orange)}
+h1,h2{font:normal clamp(38px,3.3vw,50px)/1.05 Georgia,serif;letter-spacing:-1.8px;margin:10px 0}
+h2{font-size:36px;letter-spacing:-1.2px}
+#intro{font-size:15px}
+.subtle,.meta{color:var(--muted)}
+.meta{font-weight:400;letter-spacing:.3px;text-transform:none;font-size:12px}
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-block:1px solid var(--line);padding:14px 0}
+.metrics div{display:flex;flex-direction:column-reverse}
+.metrics dd{font:normal 28px Georgia,serif;font-variant-numeric:tabular-nums}
+.metrics dt{font:12px system-ui;letter-spacing:0;text-transform:none;color:var(--muted);padding-top:3px}
+#lookup{width:100%;font-size:16px;padding-left:34px}
+.search{display:block;position:relative;margin-top:9px}
+.search svg{position:absolute;left:10px;top:13px;color:var(--muted)}
+#matches{display:flex;flex-direction:column;gap:4px;margin-top:4px;max-height:164px;overflow:auto}
+#matches button{justify-content:flex-start;text-align:left}
+#matches:empty{display:none}
+h3{font-size:17px;letter-spacing:-.3px;font-weight:650}
+.iconset{gap:4px}
+.iconset button,.control button,.square{width:41px;height:41px;padding:0}
+#feature{font-size:14px}
+#feature h3{margin:14px 0 2px;font:normal 24px/1.2 Georgia,serif}
+#feature dl{margin:12px 0}
+#feature dl div{display:flex;justify-content:space-between;align-items:baseline;gap:15px;padding:4px 0;border-bottom:1px dotted var(--line)}
+#feature dt{font:13px system-ui;letter-spacing:0;text-transform:none;color:var(--muted)}
+#feature dd{font:14px var(--mono);text-align:right;overflow-wrap:anywhere}
+#feature button{margin-right:4px;margin-top:4px}
+#locate{background:var(--ink);color:var(--paper)}
+#locate:hover{background:var(--teal)}
+.note{font-size:13px;padding:12px 14px;background:#eff2e9;border-radius:6px}
+#history-note{background:#fdf0dc;border-left:3px solid #d27436}
+.fine{font-size:12px;color:var(--muted);line-height:1.5}
+#leads{border-top:1px solid var(--line);padding-top:12px}
+#leads h3{margin-bottom:6px}
+#leads button{width:100%;justify-content:flex-start;padding:6px 0;border:0;background:transparent;text-align:left;font-size:14px}
+#leads button:hover{text-decoration:underline;text-underline-offset:3px}
+#leads button span{color:var(--teal);font:600 13px var(--mono)}
+#leads button::after{content:"›";margin-left:auto;color:var(--teal);font-size:20px}
+#stamp{margin-top:auto;border-top:1px solid var(--line);padding-top:12px}
+.mapWrap{grid-column:2;position:relative;min-height:0;overflow:hidden;display:grid;grid-template-rows:minmax(0,1fr) auto}
+.sheet{position:relative;min-height:0;overflow:hidden;background:#dce6df}
+#map{display:block;position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:none}
+#map:focus-visible{outline-offset:-4px}
+#map.drag{cursor:grabbing}
+.tools{position:absolute;top:18px;left:18px;right:18px;justify-content:space-between;align-items:flex-start;pointer-events:none}
+.tools button,.control button{border-radius:4px;border:0}
+.tools button,.control{pointer-events:auto}
+.control,.layers{background:var(--paper);box-shadow:0 3px 9px #0b35331f;border:1px solid #13373430;border-radius:8px;padding:3px;display:flex;gap:2px}
+.control{flex-direction:column}
+#history[aria-pressed=true]{background:#9b421c}
+.north{position:absolute;left:24px;bottom:22px;display:grid;place-items:center;gap:2px;font:600 13px var(--mono);pointer-events:none}
+.north svg{height:30px;width:22px}
+#scale{position:absolute;bottom:22px;right:20px;text-align:center;font:600 12px var(--mono);padding-bottom:3px;border:solid currentColor;border-width:0 2px 2px;pointer-events:none}
+#scale span,.north{background:#fffff0d1;padding:4px 6px;border-radius:4px}
+.legend{flex-wrap:wrap;gap:8px 16px;padding:11px 18px;font-size:12px;background:#f6f7ef;border-top:1px solid var(--line)}
+.legend span{display:inline-flex;align-items:center;gap:5px}
+.legend i{width:11px;height:11px;border-radius:2px;background:var(--swatch);border:1px solid #14393638}
+.legend .history-key{background:#f7c888;border:1.5px solid #ae471a}
+.legend .monument{background:#f99b52;border-radius:50%;border:1px solid var(--ink)}
+.legend .open{height:4px;background:#a04780}
+#history-key{font-weight:600;color:#93451f}
+dialog{padding:0;border:none;border-radius:13px;width:min(820px,95vw);max-height:90dvh;color:var(--ink);background:var(--paper);overflow:auto}
+dialog::backdrop{background:#0e283c99}
+#catalog{position:sticky;top:0;padding:18px 24px 10px;background:var(--paper);border-bottom:1px solid var(--line)}
+#catalog h2{margin:0}
+#catalog p{margin:8px 0}
+.filters{flex-wrap:wrap;gap:6px;margin:14px 0 10px}
+.filters input{flex:1 1 220px;font-size:16px}
+@media(min-width:761px){.filters select{min-width:114px}}
+.filters select{flex:1;font-size:15px}
+#results{padding:0 24px 20px}
+article{padding:16px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+article p{font-size:14px;margin-top:5px}
+article .meta{line-height:1.6}
+article h3{margin:4px 0}
+article .status{font:600 12px var(--mono);color:var(--teal)}
+article .counts{font-variant-numeric:tabular-nums;color:#0b5b62;font-size:13px}
+@media(max-width:910px){
+ .brand small{display:none}
+ main{grid-template-columns:306px minmax(0,1fr)}
+ .legend{gap:6px 10px;padding:10px}
+}
+@media(max-width:760px){
+ body{display:block;height:auto}
+ header{position:sticky;top:0;display:grid;grid-template-columns:1fr auto;gap:8px;padding:8px 12px}
+ .brand{font-size:17px;gap:6px}
+ .brand svg{height:24px;width:23px}
+ .districts{grid-column:1/-1;grid-row:2}
+ .districts button{flex:1;min-height:38px}
+ #sources{padding:6px 10px;min-height:37px;font-size:13px}
+ #total{display:none}
+ main{display:flex;flex-direction:column}
+ .sheet{scroll-margin-top:105px;height:clamp(330px,49vh,570px);height:clamp(330px,49svh,570px)}
+ .tools{left:8px;right:8px;top:8px}
+ .tools button{font-size:13px}
+ .layers button{padding:7px 10px;gap:5px}
+ .control{position:absolute;top:50px;right:0}
+ .north{left:10px;bottom:10px}
+ #scale{right:12px;bottom:12px}
+ .legend{font-size:11.5px;padding:8px 12px;justify-content:flex-start;border-block:1px solid var(--line)}
+ .legend span{gap:4px}
+ aside{padding:19px 18px;gap:16px;border:0}
+ aside:has(#feature h3) .areaSummary{order:2}
+ aside:has(#feature h3) .metrics{order:3}
+ #leads{order:4}
+ #stamp,.note,.fine{order:5}
+ .areaSummary h1{font-size:38px;margin:6px 0}
+ #catalog{padding:14px}
+ #catalog h2{font-size:30px}
+ #catalog p{font-size:12px}
+ #results{padding:0 14px 20px}
+ .filters{margin-top:7px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+ .filters input{grid-column:1/-1;width:100%}
+ .filters select{padding:8px 2px;width:100%;font-size:13px}
+ .search{margin-top:8px}
+ .inspection:has(#feature h3){display:flex;flex-direction:column}
+ .inspection:has(#feature h3) .search,.inspection:has(#feature h3) #matches{order:1}
+ .inspection:has(#feature h3) #feature h3{margin-top:4px}
+}
+@media(max-width:350px){.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.filters select:last-child{grid-column:1/-1}}
+@media(max-height:500px){#catalog{position:static}}
+button {touch-action:manipulation}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand"><svg viewBox="0 0 30 32" aria-hidden="true"><path d="M2 10 15 3 28 10 15 17Z M2 16 15 23 28 16 M2 22 15 29 28 22 M15 17V3 M8.5 6.5l13 7"/></svg>ChronoNYC 4D<small>Field atlas</small></div>
+ <nav class="districts" aria-label="Study areas">
+  <button id="union" data-area="union_square">Union Square</button>
+  <button id="astoria" data-area="astoria_33_31">Astoria</button>
+ </nav>
+ <button id="sources" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 4v16m4-11h5m-5 5h5"/></svg>Sources <span id="total"></span></button>
+</header>
+<main>
+ <section class="mapWrap" aria-label="Interactive footprint map">
+  <div class="sheet">
+   <canvas id="map" tabindex="0" aria-label="Pan with arrow keys, zoom with plus and minus, reset with Home. Use record search or previous and next to inspect buildings."></canvas>
+   <div class="tools">
+    <div class="layers">
+     <button id="massing" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 22 7.5V17L12 22 2 17V7.5ZM2 7.5 12 13 22 7.5M12 13v9"/></svg>Heights</button>
+     <button id="history" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11a9 9 0 1 1 2.5 7M3 4v7h7m2-4v5l4 2"/></svg>Past records</button>
+    </div>
+    <div class="control">
+     <button id="plus" title="Zoom in" aria-label="Zoom in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button>
+     <button id="minus" title="Zoom out" aria-label="Zoom out"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+     <button id="reset" title="Reset map" aria-label="Reset map"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V4h5m8 0h5v5M3 15v5h5m8 0h5v-5"/><circle cx="12" cy="12" r="3"/></svg></button>
+    </div>
+   </div>
+   <div class="north" aria-hidden="true">N<svg viewBox="0 0 22 30"><path d="M2 27 11 2 20 27 11 21Z"/><path fill="currentColor" d="M11 2v19l-9 6Z"/></svg></div>
+   <div id="scale"><span></span></div>
+  </div>
+  <div class="legend" aria-label="Map legend">
+   <span><i id="building-chip" style="--swatch:#508581"></i>Building</span>
+   <span id="unknown-key"><i style="--swatch:#e3ece7"></i>Height unknown</span>
+   <span id="park-key"><i style="--swatch:#9dcc9a"></i>Park</span>
+   <span id="rail-key"><i style="--swatch:#778993"></i>Rail structure</span>
+   <span id="monument-key"><i class="monument"></i>Monument</span>
+   <span id="entrance-key"><i style="--swatch:#212e47"></i>Entrance</span>
+   <span id="openstreet-key"><i class="open"></i>Open Street record</span>
+   <span hidden id="history-key"><i class="history-key"></i>Past footprint</span>
+  </div>
+ </section>
+ <aside aria-label="Study notes and inspection">
+  <div class="areaSummary">
+   <div id="borough" class="kicker"></div>
+   <h1></h1>
+   <p id="intro" class="subtle"></p>
+  </div>
+  <dl class="metrics">
+   <div><dt>Footprints</dt><dd id="buildings"></dd></div>
+   <div><dt>With height</dt><dd id="heights"></dd></div>
+   <div><dt>Past records</dt><dd id="historic"></dd></div>
+  </dl>
+  <div class="inspection">
+   <div class="row"><h3>Inspect a record</h3>
+    <div class="iconset">
+     <button id="prev" aria-label="Previous building"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button>
+     <button id="next" aria-label="Next building"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+    </div>
+   </div>
+   <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg><input id="lookup" type="search" placeholder="Address, BIN, BBL or name" aria-label="Search map records" autocomplete="off"></label>
+   <div id="matches"></div>
+   <div id="feature" aria-live="polite"></div>
+  </div>
+  <section id="leads" aria-label="Related records"></section>
+  <p class="note" id="history-note" hidden>Orange outlines show selected historical records from multiple years. Coverage is incomplete. No single date is reconstructed. The base map uses current streets.</p>
+  <p class="note" id="method"></p>
+  <p class="fine">Addresses use PLUTO tax lots (64uk-42ks). One lot can hold several buildings. Styles use LPC records (gpmc-yuvp) matched by BIN. Older construction years may be approximate.</p>
+  <p class="fine" id="open-note">Open Street records describe particular dates, days and hours. Current traffic restrictions may differ.</p>
+  <p class="fine" id="stamp"></p>
+ </aside>
+</main>
+<dialog aria-labelledby="source-title">
+ <div id="catalog">
+  <div class="row"><h2 id="source-title">Source index</h2><button id="close" class="square" aria-label="Close source index"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button></div>
+  <p class="subtle">Measured counts refer to source rows within each study window. Access and reuse rights are separate. Links open online.</p>
+  <div class="filters">
+   <input id="query" type="search" aria-label="Search sources" placeholder="Search title, ID or provider…">
+   <select id="status" aria-label="Verification status"><option value="">All statuses</option></select>
+   <select id="tier" aria-label="Rights tier"><option value="">All rights</option></select>
+   <select id="area" aria-label="Study area"><option value="">Both areas</option><option value="union_square">Union Square</option><option value="astoria_33_31">Astoria</option></select>
+  </div>
+  <div id="shown" class="meta" aria-live="polite"></div>
+ </div>
+ <div id="results"></div>
+</dialog>
+<script>
+'use strict';
+const data = __ATLAS_JSON__;
+const $ = s => document.querySelector(s);
+const el = (tag, text, cls) => {
+ const node = document.createElement(tag);
+ if (text != null) node.textContent = text;
+ if (cls) node.className = cls;
+ return node;
+};
+const titles = {union_square:"Union Square",astoria_33_31:"Astoria"};
+const kinds = {building:"Building footprint",historic:"Historical footprint",park:"Park",monument:"Monument",entrance:"Transit entrance",street:"Centerline",rail:"Rail structure",openstreet:"Open Street"};
+const palette = {ink:"#102f38", selected:"#eb5729", paper:"#fffdf6"};
+const canvas = $("#map"), ctx = canvas.getContext("2d");
+const hits = document.createElement("canvas"), pick = hits.getContext("2d",{willReadFrequently:true});
+let area, layers, nearby, inspected, grouped, px, width, height, k, cx, cy, frame, zoom=1, mx=0, my=0;
+let massing=true, historical=false;
+const point = ([x,y]) => [cx+x*k,cy-y*k];
+const projecting = f => f.kind==="building" && massing && !historical && f.height>0;
+const lift = f => projecting(f) ? f.height * k * .40 : 0;
+const colorID = i => "rgb("+(i&255)+","+((i>>8)&255)+","+((i>>16)&255)+")";
+const norm = s => String(s).trim().toLowerCase();
+function midpoint(f) {
+ if(["monument","entrance"].includes(f.kind)) return f.geom;
+ const ring = Array.isArray(f.geom[0][0]) ? f.geom[0] : f.geom;
+ const xs=ring.map(p=>p[0]), ys=ring.map(p=>p[1]);
+ return [(Math.max(...xs)+Math.min(...xs))/2,(Math.max(...ys)+Math.min(...ys))/2];
+}
+function enqueue(){
+ if(!frame) frame=requestAnimationFrame(()=>{frame=null;draw()});
+}
+function resize(){
+ const rect=canvas.getBoundingClientRect();
+ width=rect.width; height=rect.height; px=Math.min(2,window.devicePixelRatio||1);
+ for(const c of [canvas,hits]){
+  c.width=Math.round(width*px); c.height=Math.round(height*px);
+  c.getContext("2d").setTransform(px,0,0,px,0,0);
+ }
+ draw();
+}
+function stroke(path,color,weight){
+ ctx.lineJoin="round"; ctx.lineCap="round";
+ ctx.strokeStyle=color; ctx.lineWidth=weight; ctx.stroke(path);
+}
+function fill(path,color){
+ ctx.fillStyle=color; ctx.fill(path,"evenodd");
+}
+function line(coords){
+ const p=new Path2D();
+ for(const coord of coords)p.lineTo(...point(coord));
+ return p;
+}
+function polygon(f,rise=0){
+ const p=new Path2D();
+ for(const ring of f.geom){
+  ring.forEach((pt,i)=>{
+   const [x,y]=point(pt);
+   if(i)p.lineTo(x,y-rise);else p.moveTo(x,y-rise);
+  });
+  p.closePath();
+ }
+ return p;
+}
+function mark(f,path){
+ pick.fillStyle=colorID(f.index);
+ pick.fill(path,"evenodd");
+}
+function block(f){
+ const active=f===inspected, rise=lift(f);
+ const roof=polygon(f,rise);
+ if(rise>0){
+  for(const ring of f.geom){
+   const pts=ring.map(point);
+   // Draw all the walls before the roof to avoid depending on input winding.
+   for(let j=1;j<pts.length;j++){
+    const [x,y]=pts[j-1], [a,b]=pts[j];
+    if(Math.abs(a-x)<.15)continue;
+    const wall=new Path2D();
+    wall.moveTo(x,y);wall.lineTo(a,b);wall.lineTo(a,b-rise);wall.lineTo(x,y-rise);wall.closePath();
+    const dark=(b-y)/(a-x)>0;
+    fill(wall,active?"#a73817":dark?"#21494e":"#34635f");
+    mark(f,wall);
+   }
+  }
+ }
+ const tone=f.height>0?(f.height>35?"#508581":f.height>15?"#77a39d":"#92bab0"):"#e3ece7";
+ fill(roof,active?palette.selected:historical?"#d3ded8":tone);
+ stroke(roof,active?"#8e3219":historical?"#95aea5":rise>0?"#c5e3d9":"#486f6d",active?2:.75);
+ mark(f,roof);
+}
+function draw(){
+ if(!area||!width||!height)return;
+ const [x0,y0,x1,y1]=area.box;
+ k=Math.min((width-18)/(x1-x0),(height-34)/(y1-y0))*zoom;
+ cx=width/2-mx*k; cy=height/2+my*k+6;
+ // Reset every backing pixel, including any rounded fractional CSS edge.
+ for(const c of [ctx,pick]){
+  c.save();c.resetTransform();c.clearRect(0,0,c.canvas.width,c.canvas.height);c.restore();
+ }
+ ctx.fillStyle="#c0d2ca";
+ const tick=zoom>4?20:50, grid=tick*k;
+ for(let x=cx%grid;x<width;x+=grid)
+  for(let y=cy%grid;y<height;y+=grid){
+   ctx.fillRect(x-2.5,y,5,1);ctx.fillRect(x,y-2.5,1,5);
+  }
+ const [left,top]=point([x0,y1]);
+ const w=(x1-x0)*k,h=(y1-y0)*k;
+ ctx.fillStyle="#edf0e4";ctx.fillRect(left,top,w,h);
+ for(const c of [ctx,pick]){c.save();c.beginPath();c.rect(left,top,w,h);c.clip()}
+ for(const f of layers.park){
+  const shape=polygon(f);fill(shape,f===inspected?"#f6b982":"#b4d8ac");stroke(shape,"#70a285",1.25);mark(f,shape);
+ }
+ const roads=layers.street.map(f=>[f,line(f.geom)]);
+ for(const [,path] of roads)stroke(path,"#c8d3c5",13*k+1.5);
+ for(const [f,path] of roads){
+  stroke(path,palette.paper,13*k);
+  pick.strokeStyle=colorID(f.index);pick.lineWidth=Math.max(6,13*k);pick.stroke(path);
+ }
+ for(const f of layers.rail){
+  const path=polygon(f);fill(path,f===inspected?palette.selected:"#879aa2");stroke(path,"#667682",1);mark(f,path);
+ }
+ for(const f of layers.openstreet){
+  const path=line(f.geom);
+  stroke(path,f===inspected?palette.selected:"#aa507d",3*k+1);
+  pick.strokeStyle=colorID(f.index);pick.lineWidth=Math.max(8,6*k);pick.stroke(path);
+ }
+ if(inspected?.kind==="street")stroke(line(inspected.geom),palette.selected,3);
+ for(const f of layers.building)block(f);
+ if(historical)for(const f of layers.historic){
+  const path=polygon(f);
+  fill(path,f===inspected?"#e6552c":"#f5bf70ca");stroke(path,"#9e4418",1.6);
+  mark(f,path);
+ }
+ for(const kind of ["entrance","monument"])for(const f of layers[kind]){
+  const path=new Path2D(), [x,y]=point(f.geom);
+  if(kind==="entrance")path.rect(x-4,y-4,8,8);
+  else path.arc(x,y,5,0,Math.PI*2);
+  fill(path,f===inspected?palette.selected:kind==="entrance"?"#212e47":"#f99b52");
+  stroke(path,f===inspected?palette.ink:palette.paper,1.6);
+  const hit=new Path2D();hit.arc(x,y,8,0,Math.PI*2);mark(f,hit);
+ }
+ ctx.restore();pick.restore();
+ ctx.strokeStyle="#527e78";ctx.lineWidth=1;ctx.strokeRect(left,top,w,h);
+ names();
+ const bar=[1,2,5,10,20,25,50,100,200,500].filter(n=>n*k<=97).pop()||1;
+ $("#scale").style.width=bar*k+"px";$("#scale span").textContent=bar+" m";
+}
+// Use the longest visible street segments. Reserve the locator first so street
+// names never obscure the chosen reference point or the main control group.
+function names(){
+ const placed=[[0,0,240,65],[width-57,0,width,width<=760?196:158],[0,height-75,55,height],[width-120,height-46,width,height]];
+ const anchor=point([0,0]);
+ const title=area.slug==="union_square"?"Union Square Park":"33 St × 31 Ave";
+ if(!inspected&&anchor[0]>40&&anchor[0]<width-40&&anchor[1]>60&&anchor[1]<height-40){
+  const [x,y]=anchor;
+  ctx.fillStyle=palette.ink;ctx.beginPath();ctx.moveTo(x,y-6);ctx.lineTo(x+6,y);ctx.lineTo(x,y+6);ctx.lineTo(x-6,y);ctx.closePath();
+  ctx.fill();ctx.strokeStyle="white";ctx.lineWidth=1.7;ctx.stroke();
+  ctx.font="600 12px system-ui";ctx.textAlign="center";ctx.textBaseline="middle";
+  const w=ctx.measureText(title).width+18;
+  const left=Math.min(width-w-6,Math.max(6,x-w/2));
+  ctx.fillStyle=palette.ink;ctx.beginPath();ctx.roundRect(left,y+10,w,25,4);ctx.fill();
+  ctx.fillStyle="white";ctx.fillText(title,left+w/2,y+22.5);
+  placed.push([left-2,y-9,left+w+2,y+38]);
+ }
+ const [west,south,east,north]=area.box;
+ const [l,t]=point([west,north]),[r,d]=point([east,south]);
+ const seen=new Set();
+ for(const s of grouped){
+  if(seen.has(s.name)||s.length*k<50)continue;
+  const [x,y]=point(s.mid);
+  ctx.font="600 "+(width<600?10:11)+"px system-ui";
+  const len=ctx.measureText(s.name).width+6;
+  if(s.length*k<len*.82)continue;
+  const a=Math.abs(Math.cos(s.angle))*len/2+8,b=Math.abs(Math.sin(s.angle))*len/2+8;
+  if(x-a<Math.max(2,l)||x+a>Math.min(width,r)||y-b<Math.max(2,t)||y+b>Math.min(height,d))continue;
+  if(placed.some(box=>x+a>=box[0]&&y+b>=box[1]&&x-a<=box[2]&&y-b<=box[3]))continue;
+  placed.push([x-a,y-b,x+a,y+b]);seen.add(s.name);
+  ctx.save();ctx.translate(x,y);ctx.rotate(s.angle);
+  ctx.textAlign="center";ctx.textBaseline="middle";
+  ctx.lineWidth=3;ctx.strokeStyle=palette.paper;ctx.strokeText(s.name,0,0);
+  ctx.fillStyle="#324e50";ctx.fillText(s.name,0,0);ctx.restore();
+  if(seen.size>Math.max(5,width*height/42000))break;
+ }
+}
+function labelSegments(){
+ const result=[];
+ for(const f of layers.street){
+  if(!f.name||f.name.length>34)continue;
+  for(let i=1;i<f.geom.length;i++){
+   const [x,y]=f.geom[i-1],[a,b]=f.geom[i];
+   let angle=Math.atan2(y-b,a-x);
+   if(angle>Math.PI/2)angle-=Math.PI;
+   if(angle< -Math.PI/2)angle+=Math.PI;
+   result.push({name:f.name,angle,length:Math.hypot(x-a,y-b),mid:[(x+a)/2,(y+b)/2]});
+  }
+ }
+ return result.sort((a,b)=>b.length-a.length);
+}
+function changeArea(slug){
+ area=data.areas.find(a=>a.slug===slug);
+ layers=Object.fromEntries(Object.keys(kinds).map(kind=>[kind,[]]));
+ area.features.forEach((f,i)=>{
+  f.index=i+1; f.mid=midpoint(f);
+  layers[f.kind].push(f);
+ });
+ layers.building.sort((a,b)=>b.mid[1]-a.mid[1]);
+ nearby=layers.building.slice().sort((a,b)=>Math.hypot(...a.mid)-Math.hypot(...b.mid));
+ grouped=labelSegments();
+ for(const b of document.querySelectorAll("[data-area]"))b.setAttribute("aria-pressed",String(b.dataset.area===slug));
+ const union=slug==="union_square";
+ const leads=union?[
+  ["hist-abbott","1936","Berenice Abbott’s Union Square"],
+  ["hist-market","1976","Greenmarket origins"],
+  ["hist-nps","1997","National Register nomination"]
+ ]:[
+  ["hist-crossing","1927","33rd St & 31st Ave · NYPL"],
+  ["hist-dotbuilt","2025","Bike boulevard, phase one"],
+  ["hist-collective","2026","Open Street program"]
+ ];
+ const slot=$("#leads");
+ slot.replaceChildren(el("h3","Explore the records"));
+ for(const [id,year,label] of leads){
+  if(!data.sources.some(s=>s.id===id))continue;
+  const link=el("button");
+  link.append(el("span",year),label);
+  link.dataset.lead=id;
+  link.onclick=()=>openCatalog(id);
+  slot.append(link);
+ }
+ slot.hidden=slot.childElementCount===1;
+ $("h1").textContent=titles[slug];
+ $("#borough").textContent=union?"Manhattan  /  01":"Queens  /  02";
+ $("#intro").textContent=union?"Explore the streets around Union Square Park, from the monuments inside the park to the buildings along its edge.":"Explore 33rd Street at 31st Avenue. Follow the block fronts east and west and compare the city’s Open Street records.";
+ $("#stamp").textContent="Private study · "+data.asOf+" · NYC Open Data and NY State Open Data. Center "+area.center[1].toFixed(5)+"° N, "+Math.abs(area.center[0]).toFixed(5)+"° W.";
+ $("#buildings").textContent=layers.building.length;
+ $("#heights").textContent=layers.building.filter(f=>f.height>0).length;
+ $("#historic").textContent=layers.historic.length;
+ for(const kind of ["park","monument","rail","entrance","openstreet"])$("#"+kind+"-key").hidden=!layers[kind].length;
+ historical=false; massing=true;
+ $("#lookup").value=""; searchFeatures();
+ inspected=null;
+ toggleLayers(); reset(); inspect(null);
+ $("aside").scrollTop=0;window.scrollTo(0,0);
+}
+function toggleLayers(){
+ $("#massing").setAttribute("aria-pressed", String(massing&&!historical));
+ $("#history").setAttribute("aria-pressed", String(historical));
+ $("#unknown-key").hidden=historical||layers.building.every(f=>f.height>0);
+ $("#building-chip").style.backgroundColor=historical?"#d3ded8":"#508581";
+ $("#open-note").hidden=!layers.openstreet.length;
+ if(layers.openstreet.length){
+  const dates=[...new Set(layers.openstreet.map(f=>f.name))].join(" / ");
+  $("#open-note").textContent="Open Street records · "+dates+". Scheduled days and hours vary. Current restrictions may differ.";
+ }
+ $("#history-note").hidden=$("#history-key").hidden=!historical;
+ $("#method").textContent=(historical?"Past footprints are a partial historical inventory.":massing?
+ "Heights use city roof records with 40% vertical scale. Simple volumes omit windows and roof detail.":
+ "Darker teal indicates taller buildings. Pale footprints lack a positive recorded height.")+
+ " Street widths are schematic. The map shows a study window. Counts refer to polygon parts, which may share an identifier.";
+ if(!historical&&inspected?.kind==="historic")inspect(null);
+ enqueue();
+}
+function reset(){
+ const [w,s,e,n]=area.box;
+ mx=(w+e)/2;my=(s+n)/2;zoom=1;enqueue();
+}
+function clampPan(){
+ const [w,s,e,n]=area.box;
+ mx=Math.max(w,Math.min(e,mx));my=Math.max(s,Math.min(n,my));
+}
+function magnify(ratio,x=width/2,y=height/2){
+ const next=Math.max(.65,Math.min(12,zoom*ratio));
+ // Anchor zoom to the point under the cursor or the midpoint between fingers.
+ mx+=(x-width/2)*(1-zoom/next)/k;
+ my-=(y-height/2-6)*(1-zoom/next)/k;
+ zoom=next;clampPan();enqueue();
+}
+function move(dx,dy){mx-=dx/k;my+=dy/k;clampPan();enqueue()}
+function locate(){
+ if(!inspected)return;
+ zoom=3.5;
+ [mx,my]=inspected.mid;
+ if(projecting(inspected))my+=inspected.height*.2;
+ clampPan();enqueue();
+ $(".sheet").scrollIntoView({block:"nearest"});
+}
+function title(f){
+ const generic=["Former footprint","Footprint"].includes(f.name);
+ return f.address||(!generic&&f.name)||(f.bin?"BIN "+f.bin:"Record "+f.id);
+}
+function inspect(f){
+ inspected=f;enqueue();
+ const slot=$("#feature");
+ slot.replaceChildren();
+ if(!f){
+  const tip=el("p","Tap a shape or use the arrows to inspect a building. Drag to pan and pinch or scroll to zoom.","subtle");
+  tip.style.marginTop="10px";slot.append(tip);return;
+ }
+ const summary=el("h3",title(f));
+ const details=el("dl");
+ function field(label,value){
+  const pair=el("div");
+  pair.append(el("dt",label),el("dd",value||"Unknown"));
+  details.append(pair);
+ }
+ if(f.kind==="building"||f.kind==="historic"){
+  field("BIN",f.bin);field("BBL",f.bbl);
+  field("Year recorded as built",f.built);
+  if(f.kind==="historic")field("Demolition year",f.end);
+  field("Roof height",f.height>0?Number(f.height).toFixed(1)+" m":null);
+  if(f.floors)field("Floors",f.floors);
+  if(f.style)field("Style",f.style);
+ }
+ field("Record ID",f.id);
+ field("Source",f.source);
+ const locateButton=el("button","Locate");
+ locateButton.id="locate";locateButton.onclick=locate;
+ const sourceButton=el("button","View source");
+ sourceButton.id="view-source";sourceButton.onclick=()=>openCatalog(f.source);
+ slot.append(summary,el("p",kinds[f.kind],"subtle"),details,locateButton,sourceButton);
+ if(f.kind==="openstreet")slot.append(el("p","Scheduled days and hours vary. Check the source before inferring any traffic restriction.","fine"));
+ if(f.kind==="historic")slot.append(el("p","This historical record may have incomplete or approximate dates. No single era is reconstructed.","fine"));
+}
+function step(direction){
+ const rows=nearby;
+ const i=rows.indexOf(inspected);
+ if(rows.length)inspect(rows[i===-1?(direction>0?0:rows.length-1):(i+direction+rows.length)%rows.length]);
+}
+function searchFeatures(){
+ const q=norm($("#lookup").value);
+ const list=$("#matches");list.replaceChildren();
+ if(!q)return;
+ const items=area.features.filter(f=>norm([f.address,f.name,f.bbl,f.bin,f.id].join(" ")).includes(q));
+ for(const f of items.slice(0,30)){
+  const result=el("button",title(f)+" · "+kinds[f.kind]);
+  result.onclick=()=>{
+   $("#lookup").value="";list.replaceChildren();
+   historical=f.kind==="historic";toggleLayers();inspect(f);locate();
+  };
+  list.append(result);
+ }
+ if(!items.length)list.append(el("span","No matching record","subtle"));
+ if(items.length>30)list.append(el("span","First 30 matches. Type more to narrow the list.","subtle"));
+}
+const pointerPositions=new Map();
+let lastSpan=0,tap=false,start;
+function center(){
+ const [[a,b],[c,d]=[a,b]]=pointerPositions.values();
+ return [(a+c)/2,(b+d)/2,Math.hypot(a-c,b-d)];
+}
+function inspectPixel(x,y){
+ const [r,g,b,a]=pick.getImageData(Math.floor(x*px),Math.floor(y*px),1,1).data;
+ const index=r+256*g+65536*b;
+ inspect(a===255?area.features[index-1]||null:null);
+}
+canvas.onpointerdown=e=>{
+ if(e.button!==0)return;
+ canvas.setPointerCapture(e.pointerId);
+ pointerPositions.set(e.pointerId,[e.offsetX,e.offsetY]);
+ start=center();lastSpan=start[2];tap=pointerPositions.size===1;
+};
+canvas.onpointermove=e=>{
+ if(!pointerPositions.has(e.pointerId))return;
+ const [ax,ay]=center();
+ pointerPositions.set(e.pointerId,[e.offsetX,e.offsetY]);
+ const [x,y,span]=center();
+ if(tap&&Math.hypot(x-start[0],y-start[1])<4)return;
+ canvas.classList.add("drag");tap=false;
+ move(x-ax,y-ay);if(lastSpan&&span)magnify(span/lastSpan,x,y);
+ lastSpan=span;
+};
+canvas.onpointerup=canvas.onpointercancel=e=>{
+ if(!pointerPositions.has(e.pointerId))return;
+ if(e.type==="pointerup"&&tap)inspectPixel(e.offsetX,e.offsetY);
+ pointerPositions.delete(e.pointerId);tap=false;
+ if(!pointerPositions.size)canvas.classList.remove("drag");
+ else lastSpan=center()[2];
+};
+canvas.onwheel=e=>{
+ e.preventDefault();
+ magnify(Math.exp(-Math.sign(e.deltaY)*.19),e.offsetX,e.offsetY);
+};
+canvas.onkeydown=e=>{
+ const command={ArrowUp:()=>move(0,55),ArrowDown:()=>move(0,-55),ArrowLeft:()=>move(55,0),ArrowRight:()=>move(-55,0),
+  "+":()=>magnify(1.4),"=":()=>magnify(1.4),"-":()=>magnify(1/1.4),Home:reset,Escape:()=>inspect(null)}[e.key];
+ if(command){e.preventDefault();command()}
+};
+for(const b of document.querySelectorAll("[data-area]"))b.onclick=()=>changeArea(b.dataset.area);
+$("#plus").onclick=()=>magnify(1.4);
+$("#minus").onclick=()=>magnify(1/1.4);
+$("#reset").onclick=reset;
+$("#history").onclick=()=>{historical=!historical;toggleLayers()};
+$("#massing").onclick=()=>{massing=historical||!massing;historical=false;toggleLayers()};
+$("#prev").onclick=()=>step(-1);
+$("#next").onclick=()=>step(1);
+$("#lookup").oninput=searchFeatures;
+
+const dialog=$("dialog");
+const statuses={measured:"Measured",metadata:"Metadata",item:"Item",collection:"Collection",lead:"Lead"};
+const tiers={green:"Green",review:"Review",amber:"Amber",red:"Red"};
+for(const [id,dictionary] of [["status",statuses],["tier",tiers]]){
+ for(const [value,name] of Object.entries(dictionary))if(data.sources.some(s=>s[id]===value))$("#"+id).add(new Option(name,value));
+}
+function listSources(){
+ const q=norm($("#query").value), category=$("#status").value, tier=$("#tier").value, region=$("#area").value;
+ const records=data.sources.filter(s=>
+  (!category||s.status===category)&&(!tier||s.tier===tier)&&
+  (!region||s.area==="both"||s.area===region)&&
+  norm([s.name,s.id,s.provider,s.url,s.use,s.period,s.caveat,s.group].join(" ")).includes(q));
+ $("#shown").textContent=records.length+" of "+data.sources.length+" sources";
+ const results=$("#results");results.replaceChildren();
+ for(const s of records){
+  const card=el("article");
+  const heading=el("h3");
+  if(/^https:\/\//i.test(s.url)){
+   const link=el("a",s.name);
+   link.href=/^https:\/\//i.test(s.catalog)?s.catalog:s.url;link.target="_blank";link.rel="noopener noreferrer";
+   heading.append(link);
+  }else heading.textContent=s.name;
+  card.append(el("div",[statuses[s.status],tiers[s.tier],titles[s.area]||"Both areas"].join(" · "),"status"),
+   heading,el("div",[s.provider,s.id,s.period].join(" · "),"meta"),el("p",s.use),el("p",s.caveat,"subtle"));
+  if(s.catalog&&/^https:\/\//i.test(s.url)){
+   const more=el("a","IIIF manifest","fine");
+   more.href=s.url;more.target="_blank";more.rel="noopener noreferrer";card.append(more);
+  }
+  if(s.counts){
+   const totals=Object.entries(s.counts).filter(([slug])=>titles[slug]).map(([slug,n])=>titles[slug]+" "+n);
+   if(totals.length)card.append(el("p",totals.join("   /   ")+" rows","counts"));
+  }
+  results.append(card);
+ }
+ if(!records.length)results.append(el("p","No matches. Clear the search or change filters."));
+ dialog.scrollTop=0;
+}
+function openCatalog(q=""){
+ $("#query").value=q;
+ for(const id of ["#status","#tier","#area"])$(id).value="";
+ listSources();dialog.showModal();$("#query").focus();
+}
+$("#sources").onclick=()=>openCatalog();
+$("#close").onclick=()=>dialog.close();
+$("#total").textContent=data.sources.length;
+for(const control of document.querySelectorAll(".filters > *"))control.oninput=listSources;
+changeArea("union_square");
+new ResizeObserver(resize).observe(canvas);
+</script>
+</body>
+</html>

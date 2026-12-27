@@ -1,0 +1,79 @@
+{
+  "source": "viewer/public/tilesets/pilot_zone_b_eastern_pkwy/meshes/bldg_bk_gap_mckim_columns_1901.glb",
+  "sha256": "b333dee23fd1a91f9137ed6bdeac5c0b04d74a771e86a86a58ae1d20ded93030",
+  "source_polygon_key": "SCENIC",
+  "source_crs_inferred": "EPSG:2263",
+  "working_crs": "EPSG:32618",
+  "method": "Use decoded ground boxes in scripts/r1_pilots.py order. Treat qexa-qpj6 as a geometry claim only. Designation number disputed.",
+  "bases": [
+    {
+      "index": 0,
+      "centroid_wgs84": [
+        -73.97016097342028,
+        40.67235024045246
+      ],
+      "area_m2": 51.81,
+      "intersection_m2": 51.81,
+      "nearest_boundary_m": 14.199,
+      "inside": true
+    },
+    {
+      "index": 1,
+      "centroid_wgs84": [
+        -73.97006122645847,
+        40.67235978488917
+      ],
+      "area_m2": 7.84,
+      "intersection_m2": 7.84,
+      "nearest_boundary_m": 24.953,
+      "inside": true
+    },
+    {
+      "index": 2,
+      "centroid_wgs84": [
+        -73.96993800958161,
+        40.67237157500476
+      ],
+      "area_m2": 7.84,
+      "intersection_m2": 7.84,
+      "nearest_boundary_m": 35.433,
+      "inside": true
+    },
+    {
+      "index": 3,
+      "centroid_wgs84": [
+        -73.96976198540689,
+        40.672388417723226
+      ],
+      "area_m2": 7.84,
+      "intersection_m2": 7.84,
+      "nearest_boundary_m": 47.254,
+      "inside": true
+    },
+    {
+      "index": 4,
+      "centroid_wgs84": [
+        -73.96963876842459,
+        40.67240020751942
+      ],
+      "area_m2": 7.84,
+      "intersection_m2": 7.84,
+      "nearest_boundary_m": 36.76,
+      "inside": true
+    },
+    {
+      "index": 5,
+      "centroid_wgs84": [
+        -73.96953902130993,
+        40.67240975152816
+      ],
+      "area_m2": 51.81,
+      "intersection_m2": 51.81,
+      "nearest_boundary_m": 26.053,
+      "inside": true
+    }
+  ],
+  "parks_crosscheck": "PARK2 multipolygon EPSG:4326 to EPSG:32618. B040 covers all six boxes, B073 and B159 cover none. No historical survey accepted.",
+  "accepted_for_geometry": false,
+  "export_allowed_public_tiles": false
+}

@@ -1,0 +1,7 @@
+{
+  "scope": "Before final app mask or pose collection. Independently reproduce all 58 target/date/eye combinations at prescribed 3:2 resolution, plus 16 rejected contemporary recipe combinations. Test context and isolated masks on each. Fixed matrices as in street/design. No correction by fitting.",
+  "identity": "Require exact BIN, date and view. Compare returned world and projection against independent basis. Use near .10 m, far 2000 m, horizontal 55 degrees, local Z up. Evaluate 9 known camera-space controls at target range. Maximum reprojection error 1 backing pixel. Use a deliberately wrong pose and a 4-pixel shifted mask as negative controls.",
+  "silhouette": "Use actual dated GLB position and index data, footprint extrusions and double-sided inverse-depth rasterization. Flat base zero. No OTI points or fences. Foreground tests retain neighbors, including open arch passage. Require exact empty agreement on absence, intersection / union >= .99 on nonempty cases. Report interior disagreement farther than one 8-connected pixel from a boundary. Diagnose independently where expected and rendered geometry differ. The matrix 1 px rule is separate from silhouette area.",
+  "limits": "House polygons are inventory masses. No camera fitting, register updates, or human verification implied. The school original and the Arch and Library study meshes use existing private evidence, not external truth.",
+  "accepted": false
+}

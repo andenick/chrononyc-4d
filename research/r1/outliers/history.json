@@ -1,0 +1,40 @@
+{
+  "url": "https://data.cityofnewyork.us/resource/ipkp-snf6.json?%24select=bin%2Cconstruction_year%2Cdemolition_year%2Cbase_bbl%2Cmappluto_bbl%2Cgeom_source%2Clast_status_type&%24where=bin+in+%28%273029639%27%2C%273029669%27%2C%273029667%27%2C%273423681%27%2C%272088309%27%29+or+base_bbl+in+%28%273011790105%27%2C%273011797501%27%2C%273011830051%27%2C%273011830026%27%2C%273011830030%27%2C%272029760079%27%29&%24limit=100",
+  "retrieved_at": "2026-12-27T00:56:00.316366+00:00",
+  "sha256": "23e5ae7451dd762179567d7c16f0d8d2d7b302e1e50c66c58ab63a9fc74dae48",
+  "rows": [
+    {
+      "bin": "3029667",
+      "construction_year": "1900",
+      "demolition_year": "2001",
+      "base_bbl": "3011830026",
+      "geom_source": "Other (Manual)",
+      "last_status_type": "Demolition"
+    },
+    {
+      "bin": "3423631",
+      "construction_year": "1900",
+      "demolition_year": "2016",
+      "base_bbl": "3011830026",
+      "geom_source": "Other (Manual)",
+      "last_status_type": "Demolition"
+    },
+    {
+      "bin": "3000000",
+      "construction_year": "1900",
+      "demolition_year": "2013",
+      "base_bbl": "3011830026",
+      "geom_source": "Photogrammetric",
+      "last_status_type": "Demolition"
+    },
+    {
+      "bin": "3029667",
+      "construction_year": "1900",
+      "demolition_year": "2001",
+      "base_bbl": "3011830026",
+      "geom_source": "Other (Manual)",
+      "last_status_type": "Demolition"
+    }
+  ],
+  "public": false
+}

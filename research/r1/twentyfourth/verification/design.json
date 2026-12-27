@@ -1,0 +1,10 @@
+{
+ "base":"3a43dfa","accepted":false,"public":false,
+ "scope":"Independent C02 and C03 date and identity tests. Use archived R1W output and source definitions. No browser. Do not use the proposed viewer audit as input.",
+ "expectations":[
+ "Exact one-to-one (area,UID) crosswalk 597+197 dossiers and 467+840 expansion observations. One ordinary primary or annex, inventory modern or record-only, or rights hold per source. Counts 1391+306+392+12. Compare immutable scene pairs, stage route, raw BIN and BBL shape, repeated IDs, join cardinalities, sidecar counts. No protected entrance data in results.",
+ "Same dated semantics for equivalent pilot tiles and comparison records assumed until contradicted. Check all calendar transition boundaries from first supported year to last, both sides of partial years, annual and explicit holds. Compare raw ranges, actual TypeScript predicates and count intersections. Separate present-day inventory from historical evidence. No inference from absence.",
+ "C02 negatives duplicate key, lost row, join by BIN, join by BBL, foreign key orphan. C03 negatives shift interval end and invert closed/open endpoint, unresolved survey year, contested or reserved model, anniversary backfill. Check UID-to-name, fallback and misleading counts by source inspection. Distinguish loaded records, temporal eligibility, geometry and pixels."
+ ],
+ "non_claims":"No hypothesis approval, no new building count or coverage claim. A viewer discrepancy alone cannot date a source."
+}

@@ -1,0 +1,6 @@
+{
+  "target":"4430932 NW corner. New test motivated by B side1 projection of 9306 points, before computing any XY pitch residuals. 4920 street bands and summary statistics also seen. Exploratory only.",
+  "candidates":"Keep inventory 11.6 m and centered flat 10.63 m as controls. Compare a centered 11.4 m ridge parallel to 31 Ave falling 0.50 per metre to both edges along 33 St. Compare added hip at 33 St only with same slope and 9.1 m eave, both ends hipped and 90-degree rotation. No parameter fitting.",
+  "metric":"All valid points under design.json without altitude trimming. Absolute error mean and median at 0, 0.75 and 1.5 m perimeter inset. Reject hypothesis of simple flat surface if either ridge treatment beats both flat controls in 0.75 and 1.5 m inset mean and median by at least 20% on each flight with n>=30. Do not choose a specific end treatment if under 5 cm inset MAE separation from another pitch model.",
+  "accepted":false,"public":false
+}

@@ -1,0 +1,215 @@
+{
+  "failed": 11,
+  "cases": [
+    {
+      "test": "Library opening \u00b7 measured depth",
+      "passed": false,
+      "evidence": {
+        "iso": "1941-02-01",
+        "tminC": -6.1,
+        "tmaxC": 2.2,
+        "prcpMm": 0,
+        "snowMm": 0,
+        "snwdEffMm": 51,
+        "gdd10Cum": 0,
+        "snowCover": 0.425,
+        "rainWetness": 0,
+        "isBlackout": false,
+        "steam": 1,
+        "ice": true,
+        "badge": "1941-02-01 \u00b7 -6/2\u00b0C \u00b7 Snow 51mm"
+      }
+    },
+    {
+      "test": "After cutoff \u00b7 no residual ice or steam",
+      "passed": false,
+      "evidence": {
+        "iso": "2026-12-17",
+        "tminC": -4,
+        "tmaxC": 3.5,
+        "prcpMm": 0,
+        "snowMm": 0,
+        "snwdEffMm": 0,
+        "gdd10Cum": 2432,
+        "snowCover": 0,
+        "rainWetness": 0,
+        "isBlackout": false,
+        "steam": 1,
+        "ice": true,
+        "badge": "2026-12-17 \u00b7 -4/4\u00b0C"
+      }
+    },
+    {
+      "test": "Synthesized depth distinguished",
+      "passed": false,
+      "evidence": {
+        "iso": "1888-03-13",
+        "tminC": -14.4,
+        "tmaxC": -11.1,
+        "prcpMm": 0,
+        "snowMm": 76,
+        "snwdEffMm": 330,
+        "gdd10Cum": 0,
+        "snowCover": 1,
+        "rainWetness": 0,
+        "isBlackout": false,
+        "steam": 1,
+        "ice": true,
+        "badge": "1888-03-13 \u00b7 -14/-11\u00b0C \u00b7 Snow 330mm [synth]"
+      }
+    },
+    {
+      "test": "Warm \u00b7 precip is a daily total",
+      "passed": false,
+      "evidence": {
+        "iso": "1996-10-20",
+        "tminC": 8.3,
+        "tmaxC": 15,
+        "prcpMm": 3.8,
+        "snowMm": 0,
+        "snwdEffMm": 0,
+        "gdd10Cum": 1830.5,
+        "snowCover": 0,
+        "rainWetness": 0.8540000000000001,
+        "isBlackout": false,
+        "steam": 0,
+        "ice": false,
+        "badge": "1996-10-20 \u00b7 8/15\u00b0C \u00b7 Rain 3.8mm"
+      }
+    },
+    {
+      "test": "Before coverage \u00b7 no lingering wetness",
+      "passed": false,
+      "evidence": {
+        "iso": "1856-01-01",
+        "tminC": -4,
+        "tmaxC": 3.5,
+        "prcpMm": 0,
+        "snowMm": 0,
+        "snwdEffMm": 0,
+        "gdd10Cum": 0,
+        "snowCover": 0,
+        "rainWetness": 0,
+        "isBlackout": false,
+        "steam": 1,
+        "ice": true,
+        "badge": "1856-01-01 \u00b7 -4/4\u00b0C"
+      }
+    },
+    {
+      "test": "Missing temperature with independent PRCP",
+      "passed": false,
+      "evidence": {
+        "iso": "1869-05-02",
+        "tminC": 8.5,
+        "tmaxC": 16,
+        "prcpMm": 17.8,
+        "snowMm": 0,
+        "snwdEffMm": 0,
+        "gdd10Cum": 74.8,
+        "snowCover": 0,
+        "rainWetness": 1,
+        "isBlackout": false,
+        "steam": 0,
+        "ice": false,
+        "badge": "1869-05-02 \u00b7 9/16\u00b0C \u00b7 Rain 17.8mm"
+      }
+    },
+    {
+      "test": "Flagged daily range withheld",
+      "passed": false,
+      "evidence": {
+        "iso": "1897-02-07",
+        "tminC": 6.1,
+        "tmaxC": 3.9,
+        "prcpMm": 4.3,
+        "snowMm": 0,
+        "snwdEffMm": 151.1,
+        "gdd10Cum": 0,
+        "snowCover": 1,
+        "rainWetness": 0.894,
+        "isBlackout": false,
+        "steam": 0,
+        "ice": false,
+        "badge": "1897-02-07 \u00b7 6/4\u00b0C \u00b7 Rain 4.3mm \u00b7 Snow 151mm [synth]"
+      }
+    },
+    {
+      "test": "Flagged positive snow depth withheld",
+      "passed": false,
+      "evidence": {
+        "iso": "2001-01-23",
+        "tminC": -3.3,
+        "tmaxC": 2.8,
+        "prcpMm": 0,
+        "snowMm": 0,
+        "snwdEffMm": 127,
+        "gdd10Cum": 0,
+        "snowCover": 1,
+        "rainWetness": 0,
+        "isBlackout": false,
+        "steam": 1,
+        "ice": true,
+        "badge": "2001-01-23 \u00b7 -3/3\u00b0C \u00b7 Snow 127mm"
+      }
+    },
+    {
+      "test": "Blackout lighting separate from weather",
+      "passed": true,
+      "evidence": {
+        "iso": "1977-07-13",
+        "tminC": 22.8,
+        "tmaxC": 33.9,
+        "prcpMm": 0,
+        "snowMm": 0,
+        "snwdEffMm": 0,
+        "gdd10Cum": 948.6,
+        "snowCover": 0,
+        "rainWetness": 0,
+        "isBlackout": true,
+        "steam": 0,
+        "ice": false,
+        "badge": "1977-07-13 \u00b7 23/34\u00b0C \u00b7 BLACKOUT 21:36 EDT"
+      }
+    },
+    {
+      "test": "Coverage includes final daily row",
+      "passed": false,
+      "evidence": {
+        "iso": "2026-12-16",
+        "tminC": 2.8,
+        "tmaxC": 13.9,
+        "prcpMm": 2.8,
+        "snowMm": 0,
+        "snwdEffMm": 0,
+        "gdd10Cum": 2242.1,
+        "snowCover": 0,
+        "rainWetness": 0.774,
+        "isBlackout": false,
+        "steam": 1,
+        "ice": false,
+        "badge": "2026-12-16 \u00b7 3/14\u00b0C \u00b7 Rain 2.8mm"
+      }
+    },
+    {
+      "test": "Year end has no data",
+      "passed": false,
+      "evidence": {
+        "iso": "2026-12-31",
+        "tminC": -4,
+        "tmaxC": 3.5,
+        "prcpMm": 0,
+        "snowMm": 0,
+        "snwdEffMm": 0,
+        "gdd10Cum": 2565,
+        "snowCover": 0,
+        "rainWetness": 0,
+        "isBlackout": false,
+        "steam": 1,
+        "ice": true,
+        "badge": "2026-12-31 \u00b7 -4/4\u00b0C"
+      }
+    }
+  ],
+  "note": "The pre-change harness failed 10 of the first 11 checks and then threw Weather rollup HTTP 503. The original blackout sample ran at 23:00. The expanded final harness samples the converted event at 20:35 solar time."
+}

@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<title>Shared ground · ChronoNYC 4D</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;padding:18px clamp(14px,3vw,54px);max-width:1440px;color:#e4eff0;background:#091e2b;font:16px/1.5 system-ui,sans-serif}
+header,nav,.bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:9px}
+header{border-bottom:1px solid #52616b;padding-bottom:12px}
+small,.label{color:#9fe7d5;font:bold 13px/1.5 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase}
+h1{font:normal clamp(36px,5vw,62px)/1.1 Georgia,serif;letter-spacing:-.035em;margin:16px 0 6px}
+nav{justify-content:start;margin:18px 0}
+select,button,summary{min-height:44px;max-width:100%;background:#132f3d;color:inherit;border:1px solid #54717c;border-radius:7px;font:inherit;cursor:pointer;padding:8px 11px}
+button[aria-pressed=true],button:hover{background:#a9ebdb;color:#071e2d}
+:focus-visible{outline:3px solid #ffba56}
+main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+section{min-width:0}
+.bar{min-height:48px;margin-bottom:8px}
+figure{position:relative;margin:0;overflow:hidden;border-radius:8px;background:#0c1820}
+img{display:block;width:100%;aspect-ratio:1.5;object-fit:contain}
+#front{position:absolute;inset:0}
+#seam{position:absolute;top:0;bottom:0;border-left:2px solid #f4b758;pointer-events:none}
+input{display:block;width:100%;margin:0;min-height:44px;accent-color:#ffc367;cursor:ew-resize}
+p{color:#c6d4d9;margin:4px 0 12px}
+aside{padding:14px 16px;color:#ffe1a9;background:#392f27;border-left:3px solid #f7ae50;margin:14px 0}
+#label{margin-top:10px}
+#label span:last-child{color:#ffc367}
+summary{margin-bottom:10px}
+table{border-collapse:collapse;text-align:right;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+td,th{padding:5px 3px;border-bottom:1px solid #395363}
+footer{margin:24px 0;color:#b8c6cb;font-size:14px}
+@media(max-width:830px){main{grid-template-columns:minmax(0,1fr);gap:10px}body{font-size:15px}nav select{width:100%}nav button{flex:auto}th{font-size:12px}}
+</style>
+<header><b>ChronoNYC 4D</b><small>Private · R1 open · 0/6</small></header>
+<h1>Shared ground</h1>
+<p>Slide between the original street view and a shared grid of surveyed ground. Both use the same camera height. The grid tests 2017 elevations in a 2024 scene. Select a viewpoint and compare coverage below.</p>
+<nav id="areas" aria-label="Choose district"></nav>
+<main><section>
+<div class="bar"><small>01 / 2024 scene</small><button id="alt"></button></div>
+<figure id="pair"><img id="back" alt="With survey ground"><img id="front" alt="Without ground">
+<div id="seam"></div></figure>
+<div id="label" class="label bar"><span>Without terrain</span><span id="height"></span></div>
+<input id="cut" type="range" aria-label="Share of frame without terrain" value="33">
+<p id="stats"></p></section>
+<section>
+<div class="bar"><small>02 / Reference</small><select id="source" aria-label="Reference image"></select></div>
+<figure><img id="map" alt=""></figure><p id="caption" style="margin-top:10px"></p>
+<aside id="note"></aside>
+</section></main>
+<div class="bar"><small>03 / Ground coverage</small>
+<select id="method" aria-label="Terrain method"><option value="c">Wider survey</option><option value="b">Complete cells only</option><option value="a">Partial cells included</option></select>
+<select id="cell" aria-label="Survey square"></select></div>
+<svg id="grid" style="width:100%;height:360px;background:#061722;border-radius:8px" role="img" aria-label="North-up survey grid. White line from camera to target."></svg>
+<p>Grid north up · Blue to mint shows lower to higher terrain. Each square spans 2 m. Gray squares were excluded. The white line starts at the observer. Coordinates are local to this area.</p><p id="pick" role="status"></p><p id="score"></p>
+<details><summary>Earlier survey and full 2017 measurements</summary>
+<p id="eyedata"></p>
+<table><thead><tr><th>From eye</th><th>2013–14</th><th>2017</th><th>2017 count</th></tr></thead><tbody id="rows"></tbody></table>
+<p>These center readings use all available returns before withholding. Each row covers a 2 m square. Dashes indicate weak or missing support. Excluded squares reach or pass the footprint. Elevations are NAVD88 metres. Registration may shift by metres near steps or curbs.</p>
+</details>
+<footer>Private research · No verified historical sightlines or safe routes. Virtual cameras only. Heights from NOAA OCM 4920 and 9306. NYC OTI aerials cropped, projected and compressed under CC BY 4.0 (creativecommons.org/licenses/by/4.0). NYC terms at nyc.gov/home/terms-of-use.page. Wurts Bros., Architecture, May 1907, plate XLI via Internet Archive, US public domain. Scene years and source dates are independent. Each area uses one mesh across its views. 1950 block facts from the US Census, Queens sheet 4 via NARA. The 2017 ground cannot establish earlier elevations or routes.</footer>
+<script>
+const {views,images,data,surveys,accuracy,flags,omitted}=/*BOOK*/;
+const $=id=>document.getElementById(id);
+const select=document.createElement('select');
+select.id='view';
+select.setAttribute('aria-label','Viewpoint');
+const cut=$('cut'),src=$('source'),alt=$('alt');
+const areas={bx:'Charlotte Street',bk:'Eastern Parkway',mn:'Union Square',qn:'Astoria'};
+const notes={
+bxFront:"Virtual camera inside a dedicated children’s area. The school study has a recessed roof and no modeled north entrance.",
+bxCorner:"Watch the gap under the school. The square at 29 m clips its footprint and is excluded.",
+bxWalk:"This virtual camera sits outside the mapped children’s area but within park land. The close view cannot establish the door position.",
+bkFront:"Watch the gap below the library steps. At 43 m, the surveys differ by 31.5 cm. Neither dates the threshold.",
+bkWing:"No earlier support at the camera. The projected wing extends beyond the frame and the view cannot establish the roofline.",
+bankfront:"The four-column study is schematic. The earlier survey has too few returns at the camera.",
+bankcorner:"Compare both faces with the 1907 plate. The present footprint includes a later addition. Its rear height remains disputed.",
+north31:"The 1950 census locates this northeast block in district 41-66. 33-03 hides part of 33-01. Removing neighbors reveals the side wall. The historical frontage date is unresolved.",
+south31:"The 1950 census locates this southeast block in district 41-103. The neighbor hides almost none of 33-02 here. The virtual station lies close to the mapped curb. Alignment remains provisional."
+};
+let study=true;
+function slide(){
+ $('front').style.clipPath=`inset(0 ${100-cut.value}% 0 0)`;
+ $('seam').style.left=cut.value+'%';
+ cut.setAttribute('aria-valuetext',cut.value+'% without, '+(100-cut.value)+'% with terrain');
+}
+function reference(){
+ const k=select.value,v=views[k],t=src.value;
+ $('map').src=images[v.maps[t]];
+ $('caption').textContent=t==='Wurts'?'Wurts Bros. · Published May 1907. Camera position unknown. Compare proportions only.':
+   t==='Sightline'?`2024 aerial · ${v.width} m across. The white dot marks the observer. The orange dot marks one sample. Outlines follow the 2024 inventory. Teal shows the wider survey fit. The aerial stays fixed across fits.`:
+   t+' aerial · '+(k==='bxWalk'&&t!=='2024'?'Wider school context from the front station.':'Same map window. ')+'The model stays in 2024.';
+ $('map').alt=$('caption').textContent;
+}
+function render(){
+ const key=select.value,v=views[key],r=data[key],s=study?'-study':'';
+ $('front').src=images[v.frames['survey'+s]];
+ $('back').src=images[v.frames[$('method').value+'survey'+s]];
+ alt.setAttribute('aria-pressed',String(study));
+ alt.textContent={bx:'School study',bk:'Library study',mn:'Colonnade study',qn:'Hide neighbors'}[v.tag]+(study?' · On':' · Off');
+ $('height').textContent='With terrain · '+(r.relative>0?'+':'')+r.relative.toFixed(2)+' m';
+ const info=v.metrics[$('method').value+'survey'+s];
+ $('stats').textContent=(study?(v.tag==='qn'?'Isolation test. Neighbors removed. ':'Schematic building. '):'Extruded footprint. ')+
+    `${info.px.toLocaleString('en-US')} terrain pixels cover ${info.covered_target} target and ${info.covered_other} neighboring pixels in this 720 × 480 view.`;
+ $('note').textContent=notes[key]+(r.relative<0?' The camera is below the model base. Ground stops before the building. Undersides can show through.':'');
+ $('eyedata').textContent=`Ground at camera · 2017 ${r.eye.mid.toFixed(2)} m · 2013–14 ${v.prior.eye==null?'unsupported':v.prior.eye.toFixed(2)+' m'} · Model zero ${r.base.toFixed(2)} m`;
+ $('rows').innerHTML=r.sections.map((w,i)=>`<tr><td>${w.s} m</td><td>${v.prior.grade[i]?.toFixed(3)??'—'}</td><td>${!w.before?'Excluded':w.valid?w.mid.toFixed(3):'—'}</td><td>${w.n}</td></tr>`).join('');
+ coverage();slide();
+}
+function choose(){
+ const v=views[select.value];
+ src.replaceChildren(new Option('2024 · Sightline','Sightline'));
+ for(const t of ['2024','1996','1951','1924','Wurts'])if(v.maps[t])src.add(new Option(t==='Wurts'?'1907 · Wurts':t+' · Aerial',t));
+ cut.value=33;render();reference();
+}
+function area(tag){
+ for(const b of $('areas').querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.id===tag));
+ select.replaceChildren();
+ for(const [k,v] of Object.entries(views))if(v.tag===tag)select.add(new Option(v.station.name,k));
+ study=tag!=='qn';choose();
+}
+for(const [tag,name] of Object.entries(areas)){
+ const b=document.createElement('button');b.id=tag;b.textContent=name;b.onclick=()=>area(tag);$('areas').append(b);
+}
+$('areas').append(select);
+const method=$('method'),cell=$('cell');
+const side=t=>t===0?'center':t<0?'right':'left';
+function coverage(){
+ const view=views[select.value],k=view.station.area,variant=method.value,rows=surveys[variant][k];
+ const q=accuracy[variant][k],missing=omitted[variant][k];
+ const [x,y]=view.station.eye,[u,v]=view.station.target;
+ const checked=variant==='c'?flags[k]:[];
+ const isFlag=(x,y)=>checked.some(([a,b])=>a===x&&b===y);
+ const last=cell.dataset.view===k?cell.selectedOptions[0]?.text:'';
+ const labels=rows.map(([a,b])=>'E '+a+' · N '+b+' m');
+ const first=rows.findIndex(([a,b])=>isFlag(a,b));
+ const chosen=labels.includes(last)?labels.indexOf(last):Math.max(first,0);
+ cell.replaceChildren(...labels.map((label,i)=>new Option(label,String(i))));
+ cell.selectedIndex=chosen;
+ cell.dataset.view=k;
+ const all=rows.concat(missing),xs=all.map(c=>c[0]),ys=all.map(c=>c[1]);
+ const x0=Math.min(...xs,x,u)-3,y0=Math.min(...ys,y,v)-3;
+ const top=Math.max(...ys,y,v)+3,right=Math.max(...xs,x,u)+3;
+ const grid=$('grid');
+ grid.setAttribute('viewBox',[x0,-top,right-x0,top-y0].join(' '));
+ const heights=rows.flatMap(row=>row.slice(2,6));
+ const lo=Math.min(...heights),hi=Math.max(...heights);
+ function rect(a,b,fill,i){
+   return `<rect x="${a-1}" y="${-b-1}" width="2" height="2" fill="${fill}" stroke="#0b1d2c" stroke-width=".1" ${i!=null?'data-i="'+i+'" style="cursor:pointer"':''}/>`
+ }
+ grid.innerHTML=missing.map(([a,b])=>rect(a,b,'#425b68')).join('')+
+   rows.map(([a,b,...z],i)=>{
+     const t=(z.slice(0,4).reduce((a,b)=>a+b)/4-lo)/(hi-lo);
+     return rect(a,b,i===chosen?'#ffc354':isFlag(a,b)?'#ff8179':`hsl(${208-t*62} 57% ${37+39*t}%)`,i)
+   }).join('')+`<g pointer-events="none" stroke="white" stroke-width=".23"><path d="M${x} ${-y}L${u} ${-v}"/><circle cx="${x}" cy="${-y}" r="1" fill="#0a2230"/><circle cx="${u}" cy="${-v}" r=".6" fill="#fff"/></g>`;
+ const [a,b,...z]=rows[chosen],n=z.pop(),errors=checked.filter(r=>r[0]===a&&r[1]===b);
+ $('pick').textContent=`Yellow · E ${a}, N ${b} m · ${(Math.min(...z)/1000).toFixed(3)}–${(Math.max(...z)/1000).toFixed(3)} m NAVD88 · ${n} training returns.`+
+ (errors.length?' Additional errors at this square in cm · '+errors.map(r=>(100*r[2]).toFixed(1)).join(', '):'');
+ $('score').textContent=`${rows.length} fitted squares. Of ${q.X.n} east-strip checks, ${q.X.matched} have ground and ${q.X.flags} miss by over 20 cm. Of ${q.Y.n} north-strip checks, ${q.Y.matched} have ground and ${q.Y.flags} miss by over 20 cm.`+
+ (variant==='c'?` The wider extraction adds ${checked.length} further errors over 20 cm, highlighted in coral where unselected.`:
+ variant==='a'?' Some squares extend outside the survey cutout. Keep this version for diagnosis only.':' Incomplete squares are excluded.');
+}
+$('grid').onclick=e=>{if(e.target.dataset.i!==undefined){cell.value=e.target.dataset.i;coverage()}};
+cell.onchange=coverage;method.onchange=render;
+select.onchange=choose;src.onchange=reference;alt.onclick=()=>{study=!study;render()};
+cut.oninput=slide;
+area('bk');
+</script></html>

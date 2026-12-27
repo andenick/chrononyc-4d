@@ -1,0 +1,6 @@
+{
+ "test":"Compare B, C, D at native 720x480 for all Manhattan elevation variants and sensitivity. Keep previously published image-plane observations and rows 290,300,310. Flag rows that miss an opening rather than counting trim. Distinguish a fully absent aperture from clipping.",
+ "depth":"Keep original ±15 mm tolerance around the possible fluted shell, allowing a radius from 96% to 100% of taper at decoded Z in C and D. Independently reproject visible pixel centers into local geometry. Segment recessed 15 Street panes and grilles at -0.33 to 0.17 m from local datum, within the five known bays, using depth and silhouette. Record extreme elevations independent of stated window heights. Compute common-row appearance intervals if available.",
+ "visual":"Compare observed local opening height divided by its approximate projected floor-to-parapet span on the Wurts plate and three revisions. Compare façade and aperture spacing, projection, occlusion, seam and grille. Nonmatched pose, uncalibrated dimensions. No approval.",
+ "acceptance":false
+}

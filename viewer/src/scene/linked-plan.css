@@ -1,0 +1,63 @@
+.review #open-pair{width:100%;margin:12px 0 0;border-color:#71e1cd;color:#a1efdf;background:#183b40}
+.review.linked .work{grid-template-columns:minmax(0,1fr) clamp(362px,32vw,465px)}
+.review.linked aside{padding:12px 16px 25px}
+.review.linked h1{font-size:21px;margin:2px 0 9px}
+.review.linked #model-year #held-row,.review.linked #studies{display:none}
+.review #paired-panel{margin-top:10px;font-size:13px}
+.review #locator{position:static;display:block;width:100%;height:auto;touch-action:manipulation;cursor:crosshair;outline:1px solid #516472}
+.review #paired-panel :is(button,select){min-height:39px;padding:6px 9px}
+.review :is(.link-title,.link-row,.link-meta,#pair-steps,#pair-subjects){display:flex;align-items:center;gap:5px}
+.review .link-title strong{flex:auto;font-size:16px;color:white}
+.review :is(.link-meta,.link-row){justify-content:space-between;color:#b9ced3}
+.review .link-row label{margin:0}
+.review .link-meta{margin:5px 0;color:#a9d5cf;font-size:12px}
+.review #pair-subjects{flex-wrap:wrap}
+.review #pair-subjects button{flex:auto}
+.review #pair-steps{margin:6px 0}
+.review #pair-steps button{min-width:43px;font-size:18px}
+.review #pair-steps select{text-align:center;font-weight:bold;font-size:16px}
+.review #pair-steps button:disabled{opacity:.45}
+.review #base-only{display:inline;width:18px;height:18px;min-height:0;vertical-align:middle;accent-color:var(--teal)}
+.review #pair-pick{padding:8px 9px;margin:6px 0;background:#302e2c;color:#ffce9d;border-inline-start:3px solid #ff9756;overflow-wrap:anywhere}
+.review #pair-pick[data-present=true]{background:#163337;color:#b1f3e6;border-color:#61e3c7}
+.review #pair-context{color:#e1ebeb}
+.review #pair-key{font-size:12px}
+@media(max-width:830px){
+ .review #paired-panel :is(button,select){min-height:44px}
+ .review.linked #stage{height:40dvh;min-height:217px}
+ .review.linked #stage .caption strong{font-size:16px}
+ .review.linked #stage .caption{font-size:12px;padding:4px 8px}
+ .review.linked .tools{bottom:5px}
+ .review.linked .work{display:block}
+ .review #paired-panel{max-width:480px;margin-inline:auto}
+}
+@media(max-height:520px) and (max-width:830px){
+ .review.linked #stage{position:relative;height:76dvh}
+ .review.linked #dates{position:static}
+}
+.review .print-list{display:flex;gap:6px}
+.review .print-list button{flex:1;border-color:#7ccec1}
+.review #print-sheet{color:#e7faf6;background:#122634;border:1px solid #5a8289;border-radius:10px;width:min(1050px,96vw);max-height:95dvh;padding:15px}
+.review #print-sheet::backdrop{background:#08141bec}
+.review #print-sheet img{display:block;margin:auto;max-width:100%;max-height:65dvh}
+.review #print-sheet h2{font-size:17px}
+.review #print-sheet p{font-size:14px}
+.review #print-sheet .limit{color:#f5c587}
+.review #print-sheet img[hidden]{display:none}
+@media(min-width:831px) and (max-height:520px){
+ .review.linked #stage .caption{padding:6px 9px;top:5px}
+ .review.linked #stage .caption strong{font-size:16px;display:inline;margin-right:5px}
+ .review.linked #stage .tools{bottom:5px}
+}
+/* A floating photo strip can cover the locator when a date step gets focus.
+   Keep it in flow. Reserve a separate toolbar row above the locator. */
+@media(max-width:830px){
+ .review.linked #dates{position:static;top:auto}
+ .review.linked #stage{display:grid;grid-template-rows:auto minmax(0,1fr) auto;grid-template-columns:100%}
+ .review.linked #stage canvas{position:static;grid-row:2;min-height:0}
+ .review.linked #stage .caption{position:static;grid-row:1;margin:3px 0 3px 5px;max-width:calc(100% - 66px);line-height:1.1}
+ .review.linked #stage .caption strong{display:inline;margin-right:5px}
+ .review.linked #stage .tools{position:static;transform:none;grid-row:3;justify-self:center;margin:2px 0;padding:2px}
+ .review.linked #stage .compass{top:5px;right:6px;padding:5px}
+ .review.linked #locator{scroll-margin-top:calc(max(217px,40dvh) + 5px)}
+}

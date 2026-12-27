@@ -1,0 +1,11 @@
+{
+  "status":"private development observations only",
+  "fit":[],"acceptance":[],"registration":false,
+  "family":"OTI; same street corridors and overlapping prior imagery, never a sealed test",
+  "reading":"Visual center of pavement at junction inferred from opposite open carriageway approaches, ignoring painted lanes and parking. Search seeds from current streets or 2024 inspection are crop centers only. Mark years separately on full R1J scene WebPs. Continuous column and row from outer upper left. Use 1924, 1951, 1996, 2024, no shift, fitting, correlation optimization or correction. Reject masked vicinity, missing approach edges, unresolved occlusion and remapped intersections. Preserve nulls.",
+  "uncertainty":"One conservative reading radius in metres per record reflecting the least legible retained epoch, not an accuracy bound. 2.5 to 3.5 clear, 4 to 5.5 moderate, 6 or more poor.",
+  "avoid":"No curb bends used by R1, R1B edges or polygons, R1F midblock sections, elevated rail, shifted Union Square monuments, roofs, parked objects, path furniture or shadows as ground points.",
+  "limits":"No watchlist features sufficient for G. Compare the unadjusted differential to context 4/7 m and parcel 1/2 m thresholds descriptively only.",
+  "MN":[[420,140,"Fifth Ave at E 18 St"],[341,283,"Fifth Ave at E 17 St"],[176,583,"Fifth Ave at E 15 St"],[84,752,"Fifth Ave at E 14 St"],[767,142,"Broadway at E 19 St"],[738,308,"Broadway at E 18 St"],[1184,177,"Park Ave S at E 20 St"],[1104,320,"Park Ave S at E 19 St"],[950,606,"Union Sq E at E 17 St"],[1259,769,"Irving Pl at E 17 St"],[1180,912,"Irving Pl at E 16 St"],[445,939,"University Pl at E 14 St"],[245,1256,"University Pl at E 12 St"],[147,1408,"University Pl at E 11 St"],[594,1239,"Broadway at E 13 St"],[564,1425,"Broadway at E 12 St"],[798,1346,"Fourth Ave at E 13 St"],[1300,1410,"Third Ave at E 14 St"]],
+  "QN":[[191,88,"29 St at 30 Dr"],[1051,36,"33 St at 30 Ave"],[1202,127,"34 St at 30 Ave"],[57,304,"29 St at 31 Ave"],[211,394,"30 St at 31 Ave"],[513,574,"32 St at 31 Ave"],[814,757,"34 St at 31 Ave"],[1118,936,"36 St at 31 Ave"],[1270,1025,"37 St at 31 Ave"],[309,1243,"33 St at Broadway"]]
+}

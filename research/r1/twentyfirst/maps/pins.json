@@ -1,0 +1,33 @@
+{
+  "sources": {
+    "472515.pdf": {
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/NJ/62500/NJ_Harlem_472515_1891_62500_geo.pdf",
+      "utc": "2026-12-27T09:23:08.902670+00:00",
+      "advertised_bytes": 8958080,
+      "index": "research/r1/archives/receipts.json BXTOPO",
+      "edition": "October 1891",
+      "sheet": "Harlem",
+      "sha256": "971df71041801428f6e5f1630d6a54db1b0e051098b3f961c0adbcc8251d7d5d",
+      "bytes": 8958256,
+      "source": "USGS Historical Topographic Map Collection. Federal historical survey in the US public domain. Private comparison only.",
+      "export_allowed_public_tiles": false
+    },
+    "8033200.tif": {
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Brooklyn_8033200_1889_62500_geo.tif",
+      "utc": "2026-12-27T01:38:21.931352+00:00",
+      "index": "research/r1/third/mn/receipts.json MN3-BK1889",
+      "edition": "1889 (catalog)",
+      "sheet": "Brooklyn",
+      "sha256": "5d26065f80148708a474f7776ef8fa09d3a71386ec5f88ceab3d605e83414b87",
+      "bytes": 5041124,
+      "source": "USGS Historical Topographic Map Collection. Federal historical survey in the US public domain. Private comparison only.",
+      "export_allowed_public_tiles": false
+    }
+  },
+  "scenes": {
+    "union_square": "d610fe12ee8f3b918a40e7e819e56b1fc65b4b141caea4fd71cb2d33c6754086",
+    "charlotte_st": "b58bc53d1ff5f33e3828b396b47b085d756f335bb608b1b075fefefcf5ec0945",
+    "astoria_33_31": "023f32154577624e40954d51e8458c3dc6a9ec6d061e51de895a3481c62e76a8",
+    "eastern_pkwy": "4bb86232a3da3dd6cc40150ca3c1230db96a51ea98ef00c3f9f391080bc9e686"
+  }
+}

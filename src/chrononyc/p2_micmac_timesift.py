@@ -8,7 +8,6 @@ datum verification, plus CPU-runnable per-parcel DSM elevation clearance deltas.
 from __future__ import annotations
 
 import json
-import os
 import shutil
 import subprocess
 from pathlib import Path
@@ -18,33 +17,10 @@ import numpy as np
 from PIL import Image, ImageDraw
 
 from chrononyc.license_firewall import evaluate_asset_export
-from chrononyc.p2_vault_pipeline import validate_usgs_fiducial_margins
+from chrononyc.p2_vault_pipeline import validate_usgs_fiducial_margins, verify_geoid18_available
 
 DEFAULT_EPOCHS: tuple[int, ...] = (1954, 1966, 1974, 1980)
 MICMAC_LICENSE = "CeCILL-B"
-
-
-def verify_geoid18_available(search_dirs: list[Path] | None = None) -> Path:
-    """Ensure NOAA GEOID18 vertical datum grid (us_noaa_g2018u0.tif) is present locally."""
-    dirs: list[Path] = []
-    if search_dirs is not None:
-        dirs.extend(Path(d) for d in search_dirs)
-    else:
-        for env_key in ("PROJ_DATA", "PROJ_LIB"):
-            val = os.environ.get(env_key)
-            if val:
-                dirs.append(Path(val))
-        dirs.append(Path.home() / ".local" / "share" / "proj")
-        dirs.append(Path("/usr/share/proj"))
-
-    for d in dirs:
-        candidate = d / "us_noaa_g2018u0.tif"
-        if candidate.is_file() and candidate.stat().st_size > 0:
-            return candidate
-    raise FileNotFoundError(
-        "NOAA GEOID18 vertical datum grid (us_noaa_g2018u0.tif) missing; "
-        "aborting to avoid ~31.4-31.9 m EPSG:2263+6360 -> EPSG:4978 elevation error."
-    )
 
 
 def build_micmac_timesift_dag(
@@ -65,8 +41,10 @@ def build_micmac_timesift_dag(
     if len(use_epochs) < 2:
         raise ValueError("Time-SIFT requires at least 2 epochs")
 
-    vault_dir = Path(vault_usgs_dir)
-    wdir = Path(work_dir)
+    vault_dir = Path(vault_usgs_dir).resolve()
+    wdir = Path(work_dir).resolve()
+    gcp_path = Path(gcp_path).resolve()
+    measures = gcp_path.with_name("SaisieAppuis.xml")
     pattern = "|".join(f"epoch_{yr}_.*\\.tif" for yr in use_epochs)
     commands: list[dict[str, Any]] = []
 
@@ -98,13 +76,13 @@ def build_micmac_timesift_dag(
             {
                 "stage": "gcp_bascule",
                 "gcp_path": str(gcp_path),
-                "cmd": ["mm3d", "GCPBascule", f".*({pattern})", "Rel", "TerrainInit", str(gcp_path), "SaisieAppuis.xml"],
+                "cmd": ["mm3d", "GCPBascule", f".*({pattern})", "Rel", "TerrainInit", str(gcp_path), str(measures)],
             },
             {
                 "stage": "campari_joint_bundle",
                 "cmd": [
                     "mm3d", "Campari", f".*({pattern})", "TerrainInit", "TimeSIFT",
-                    f"GCP=[{gcp_path},0.5,SaisieAppuis.xml,1.5]",
+                    f"GCP=[{gcp_path},0.5,{measures},1.5]",
                 ],
             },
             {
@@ -125,6 +103,7 @@ def build_micmac_timesift_dag(
                     "pdal", "translate",
                     str(wdir / "timesift_dsm.ply"),
                     str(wdir / "timesift_dsm_epsg4978.laz"),
+                    "reprojection",
                     "--filters.reprojection.in_srs=EPSG:2263+6360",
                     "--filters.reprojection.out_srs=EPSG:4978",
                 ],
@@ -139,6 +118,8 @@ def build_micmac_timesift_dag(
         "epochs": use_epochs,
         "vault_usgs_dir": str(vault_dir),
         "work_dir": str(wdir),
+        "ground_control": str(gcp_path),
+        "image_measurements": str(measures),
         "geoid18_grid": str(geoid_grid),
         "mm3d_available": shutil.which("mm3d") is not None,
         "commands": commands,
@@ -149,13 +130,22 @@ def execute_micmac_dag(dag: dict[str, Any], min_fiducial_dim_px: int = 1000) -> 
     """Execute a built MicMac DAG on a workstation with mm3d installed and uncropped USGS frames."""
     if shutil.which("mm3d") is None:
         raise RuntimeError("mm3d (MicMac v1.2.0) is not installed on PATH; run on hamtaro WSL2.")
+    if not shutil.which("pdal"):
+        raise RuntimeError("PDAL is required for the compound CRS transform")
+    for key in ("ground_control", "image_measurements"):
+        control = Path(dag[key])
+        if control.suffix.lower() != ".xml" or not control.is_file():
+            raise FileNotFoundError(f"Missing MicMac {key} XML: {control}")
     vault_dir = Path(dag["vault_usgs_dir"])
     checked_frames = 0
     for yr in dag["epochs"]:
         ep_dir = vault_dir / str(yr)
         if not ep_dir.is_dir():
             raise FileNotFoundError(f"Missing USGS epoch directory: {ep_dir}")
-        for img in sorted(ep_dir.glob("*.tif*")):
+        frames = sorted(p for p in ep_dir.glob("*.tif") if p.is_file())
+        if len(frames) < 2:
+            raise FileNotFoundError(f"Stereo processing requires two or more USGS TIFFs for {yr}")
+        for img in frames:
             validate_usgs_fiducial_margins(img, min_dim_px=min_fiducial_dim_px)
             checked_frames += 1
     if checked_frames == 0:

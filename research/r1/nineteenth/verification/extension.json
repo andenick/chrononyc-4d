@@ -1,0 +1,6 @@
+{
+ "purpose":"Secondary diagnostic after inspecting candidate A. Investigate multiple terrain predictions at 101 shared held-out Bronx returns. Preserve primary pair-level metrics.",
+ "method":"Group predictions by area and source cloud row within withheld swaths. For every return covered by at least two distinct observer patches report within-candidate maximum minus minimum predicted height. Report range above 0.20 m. Count projected shared edges by each pair of distinct squares within the same patch. Compare maximum endpoint gaps without interpolation across absent cells.",
+ "limits":"A given return can contribute multiple observations in the primary summary. No claim that patches represent a single continuous terrain or that every location has a model.",
+ "approved":false,"public":false
+}

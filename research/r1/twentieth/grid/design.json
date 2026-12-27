@@ -1,0 +1,11 @@
+{
+ "base":"8339132",
+ "status":"Private 2017 diagnostic only. No approval. R1 open at 0/6.",
+ "failure":"R1S fits each station separately. The same 101 school observations produce disagreements up to 0.101636 m. The portal still has localized errors over 20 cm. No physical-device or historical ground control.",
+ "source":"R1R verified NOAA 9306 GEOID18 cutouts, unchanged local XY and NAVD88 metres. R1S active 2024 index. No new historic claims. Exclude non-ground.",
+ "withhold":"Keep every fifth 0.5 m easting strip out of training (floor(2*x) mod 5 = 0). Additionally withhold floor(2*y) mod 5 = 2 outside every R1S nominal corridor (forward [0,2*window count), left [-3,3)). Only terrain fit is held out. The fixed R1R camera, earlier rings and profile used other samples.",
+ "geometry":"One 2 m grid per area with even local coordinates at corners and odd centers. Consider full cells covered by union of corridors to twice each station count, left/right 6 m. Exclude touching 2024 building polygons. Half-open cell ownership. Minimum four training points, p90 minus p10 <= 0.30 m. Same triangles for all observer views in an area. Keep independent target datums, display absolute height.",
+ "A":"R1S corner-sharing rule over supported cell medians. No knowledge of source boundary other than admitted samples. Quantify any cell outside the original sampling footprint.",
+ "B":"Require full containment in original R1R ROI. Only smooth continuous connected groups at lattice vertices. Limit group span to 0.15 m. Weighted mean of each member cell median and its training points near the vertex within 1 m, equal weight per cell, clamp change from existing group mean to ±0.05 m. Keep isolated cells level and preserve discontinuities. No fill or hiding missing controls.",
+ "test":"Compare held points at identical XY. Measure available, missing, newly lost and changed, absolute errors and >20 cm failures. Retain A even if worse. Each observer within a site must use identical absolute mesh heights including overlaps. Do not accept a seam as multiple heights at a shared edge. Test negative exposures, spatial support, ID, depth, aperture and image changes, all nine positions and two volume contexts. No deployment."
+}

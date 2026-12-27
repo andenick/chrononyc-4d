@@ -1,0 +1,634 @@
+{
+  "public": false,
+  "registration_accepted": false,
+  "rights": "Metadata, measurements and references only. NYC open data terms apply. IA scans of 1911 and 1919 printed pages reviewed in private, no image carried forward.",
+  "records": [
+    {
+      "key": "FP",
+      "access": "open_data",
+      "utc": "2026-12-27T00:28:28+00:00",
+      "url": "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=bin%2Cdoitt_id%2Cbase_bbl%2Cmappluto_bbl%2Cconstruction_year%2Cheight_roof%2Cground_elevation%2Cthe_geom&%24limit=1000&%24where=bin+in+%284009053%2C4008438%2C4008898%2C4430932%2C2010278%2C2009865%2C3347227%2C3029665%2C3029628%2C3029351%2C1016130%2C1017788%2C1017839%29+or+mappluto_bbl+in+%28%271008440017%27%2C%272029660032%27%2C%272029770020%27%29&%24order=doitt_id",
+      "export_allowed_public_tiles": false,
+      "http": 200,
+      "sha256": "1c426980245add9ca926c42e671dd0827f6b2da9b590f19cb8efd5184d87f7ac",
+      "size_bytes": 17868,
+      "format": "application/json",
+      "rows": 16
+    },
+    {
+      "key": "BKAP",
+      "access": "open_data",
+      "utc": "2026-12-27T00:37:54+00:00",
+      "url": "https://data.cityofnewyork.us/resource/uf93-f8nk.json?%24select=bin%2Caddresspointid%2Chouse_number%2Cstreet_name%2Cpost_type%2Caddress_status%2Cthe_geom&%24limit=1000&%24where=bin+in+%283259310%2C3029352%2C3395389%2C3029628%2C3029351%2C3029629%2C3029665%2C2009865%2C2010278%29&%24order=bin%2Caddresspointid",
+      "export_allowed_public_tiles": false,
+      "http": 200,
+      "sha256": "4bc5e09342f5fde0e28b0d36b736cc2cc962044764163b87d06b14c24cf2ce04",
+      "size_bytes": 2241,
+      "format": "application/json",
+      "rows": 12
+    },
+    {
+      "id": "TAX",
+      "url": "https://data.cityofnewyork.us/resource/i38t-6if2.json?%24select=bbl%2Cblock%2Clot%2Cthe_geom&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.895+40.8335%2C-73.895+40.838%2C-73.891+40.838%2C-73.891+40.8335%2C-73.895+40.8335%29%29%27%29&%24limit=1000",
+      "utc": "2026-12-27T01:39:16+00:00",
+      "sha256": "70d87d780a8cdfc10b3b62a8e1c74f048c58e277c455a3b772ddaf4dd4b29bf1",
+      "http": 200,
+      "bytes": 46020
+    },
+    {
+      "id": "MON2",
+      "url": "https://data.cityofnewyork.us/resource/6rrm-vxj9.json?%24select=%2A&%24limit=1000&%24where=number+in+%28%271463%27%2C%271632%27%2C%2752%27%2C%271090%27%2C%2770%27%2C%27289%27%29&%24order=number",
+      "sha256": "75608ad336daa6e22665cc6a1a8e063b3d1fb674d5d9e84dbf238d2ef989233e",
+      "accessed": "2026-12-27T01:38:28.895535+00:00",
+      "rows": 6
+    },
+    {
+      "id": "n29.jpg",
+      "url": "https://archive.org/download/ldpd_10827094_000/page/n29.jpg",
+      "sha256": "0c07aea72f6ea82759c2accc12220bc7dff1f144db96021fdfb6b193de0b86ee",
+      "accessed": "2026-12-27T01:46:19.529629+00:00"
+    },
+    {
+      "id": "v310",
+      "url": "https://archive.org/download/realestaterecord104newy/page/n309.jpg",
+      "utc": "2026-12-27T02:01:48+00:00",
+      "sha256": "2fecf9404845349551ec77d8918e650aa6cec9ff0fe0df207d5b3395c850d9f4",
+      "http": 200,
+      "bytes": 1442021
+    },
+    {
+      "id": "Commission",
+      "url": "https://data.cityofnewyork.us/resource/2pg3-gcaa.json?%24select=title%2Clocation_name%2Clatitude%2Clongitude%2Cblock%2Clot%2Cdate_created%2Cdate_dedicated&%24where=upper%28location_name%29+like+%27%25GRAND+ARMY%25%27&%24limit=1000",
+      "utc": "2026-12-27T02:03:30+00:00",
+      "sha256": "d097621ea4bcb590a58f180cf22cd75d7051b0d6acd09246f3b3a6a493d11b13",
+      "http": 200,
+      "bytes": 2192
+    },
+    {
+      "id": "BKlot",
+      "url": "https://data.cityofnewyork.us/resource/i38t-6if2.json?%24select=bbl%2Cblock%2Clot%2Cthe_geom&%24where=boro%3D%273%27+and+block+in+%28%271058%27%2C%271059%27%2C%271061%27%2C%271062%27%2C%271063%27%2C%271064%27%2C%271172%27%2C%271179%27%2C%271065%27%2C%271066%27%2C%271067%27%29&%24limit=1000",
+      "utc": "2026-12-27T02:04:33+00:00",
+      "sha256": "38c0a50edaa5943c6bc6d5905609837ee331dd7da913b3ffdef93685f4178822",
+      "http": 200,
+      "bytes": 145914
+    },
+    {
+      "id": "BKelev",
+      "url": "https://data.cityofnewyork.us/resource/9uxf-ng6q.json?%24select=the_geom%2Celevation%2Cfeat_code%2Csource_id%2Csub_code%2Cstatus&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.9711+40.6717%2C-73.9711+40.6738%2C-73.9681+40.6738%2C-73.9681+40.6717%2C-73.9711+40.6717%29%29%27%29&%24limit=1000",
+      "utc": "2026-12-27T02:02:20+00:00",
+      "sha256": "0c7c17d13ac39e6d28fe4b44dcfc17285f8a42ff03f69daef085ab78c36da8e0",
+      "http": 200,
+      "bytes": 11650
+    },
+    {
+      "id": "codes",
+      "url": "https://raw.githubusercontent.com/CityOfNewYork/nyc-planimetrics/master/Capture_Rules.md",
+      "utc": "2026-12-27T02:03:30+00:00",
+      "sha256": "fc222e0be74ccc5364d5b434acb24961a2c36196c8b17a484967f3583346ae3c",
+      "http": 200,
+      "bytes": 86947
+    },
+    {
+      "id": "BKmon",
+      "url": "https://data.cityofnewyork.us/resource/2pg3-gcaa.json?%24select=title%2Clocation_name%2Clatitude%2Clongitude%2Cblock%2Clot%2Cdate_created%2Cdate_dedicated&%24where=latitude+between+40.6717+and+40.6738+and+longitude+between+-73.9711+and+-73.9681&%24limit=1000",
+      "utc": "2026-12-27T02:02:20+00:00",
+      "sha256": null,
+      "http": 400,
+      "failure": "HTTPError"
+    },
+    {
+      "id": "BXmon",
+      "url": "https://data.cityofnewyork.us/resource/2pg3-gcaa.json?%24select=title%2Clocation_name%2Clatitude%2Clongitude%2Cblock%2Clot%2Cdate_created%2Cdate_dedicated&%24where=latitude+between+40.8356+and+40.8369+and+longitude+between+-73.8935+and+-73.892&%24limit=1000",
+      "utc": "2026-12-27T02:02:20+00:00",
+      "sha256": null,
+      "http": 400,
+      "failure": "HTTPError"
+    }
+  ],
+  "tiles": [
+    {
+      "year": 1924,
+      "x": 77208,
+      "y": 98599,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98599/77208",
+      "path": "1924/77208_98599.tile",
+      "sha256": "3f1adf791c4bb94abe77fa5425476562964edf55571ddea21731c10931e35c1a",
+      "bytes": 8653,
+      "luma": [
+        33,
+        242
+      ]
+    },
+    {
+      "year": 1924,
+      "x": 77209,
+      "y": 98599,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98599/77209",
+      "path": "1924/77209_98599.tile",
+      "sha256": "02c5dcbf01ef515c3150d21d53dc581d22b3eb34e90d0905272c109d92693719",
+      "bytes": 9510,
+      "luma": [
+        52,
+        247
+      ]
+    },
+    {
+      "year": 1924,
+      "x": 77208,
+      "y": 98600,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98600/77208",
+      "path": "1924/77208_98600.tile",
+      "sha256": "566eaad65c48a1251eeea709b6a0bfc5c663edcbeb5085031ac4b91b88e3a153",
+      "bytes": 10896,
+      "luma": [
+        40,
+        244
+      ]
+    },
+    {
+      "year": 1924,
+      "x": 77209,
+      "y": 98600,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98600/77209",
+      "path": "1924/77209_98600.tile",
+      "sha256": "3c67b82f5505b76d718315e78636879226714c70664ebcd77150c4f7e0c7b537",
+      "bytes": 11996,
+      "luma": [
+        26,
+        250
+      ]
+    },
+    {
+      "year": 1951,
+      "x": 77208,
+      "y": 98599,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98599/77208",
+      "path": "1951/77208_98599.tile",
+      "sha256": "a69d1be49cca1db67babf03d9cd6b56e8a4218a885a2600bb4bf36e3277803d4",
+      "bytes": 53551,
+      "luma": [
+        42,
+        220
+      ]
+    },
+    {
+      "year": 1951,
+      "x": 77209,
+      "y": 98599,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98599/77209",
+      "path": "1951/77209_98599.tile",
+      "sha256": "342bfd85f0c322acebdef7233ff9d44565ec9c91ebcd2952f371ab1375e8c752",
+      "bytes": 54232,
+      "luma": [
+        40,
+        223
+      ]
+    },
+    {
+      "year": 1951,
+      "x": 77208,
+      "y": 98600,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98600/77208",
+      "path": "1951/77208_98600.tile",
+      "sha256": "98bfb663e7cf2333feeead9f48c7df57187c4f886708cc49d58d4050049a1fd9",
+      "bytes": 54278,
+      "luma": [
+        41,
+        221
+      ]
+    },
+    {
+      "year": 1951,
+      "x": 77209,
+      "y": 98600,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98600/77209",
+      "path": "1951/77209_98600.tile",
+      "sha256": "f71a2f85f5796a24d806f6e598d25170c32ba635e4238ac46411a853d0fb26d0",
+      "bytes": 55547,
+      "luma": [
+        44,
+        225
+      ]
+    },
+    {
+      "year": 1996,
+      "x": 77208,
+      "y": 98599,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98599/77208",
+      "path": "1996/77208_98599.tile",
+      "sha256": "f2aaf3cb3d4a6c3c83d01ce52d1bca316f7e698a2b933f3c78526a82b4705f50",
+      "bytes": 15293,
+      "luma": [
+        6,
+        252
+      ]
+    },
+    {
+      "year": 1996,
+      "x": 77209,
+      "y": 98599,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98599/77209",
+      "path": "1996/77209_98599.tile",
+      "sha256": "c8253da7d05d603a1b71ed02559ab8322cee53f174d1f088fc904c56c7ba8a84",
+      "bytes": 15827,
+      "luma": [
+        14,
+        254
+      ]
+    },
+    {
+      "year": 1996,
+      "x": 77208,
+      "y": 98600,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98600/77208",
+      "path": "1996/77208_98600.tile",
+      "sha256": "c6fe3ea81372d056e97da4928a9631172aeff640f6734e539c1a6c4b39f0b776",
+      "bytes": 15534,
+      "luma": [
+        26,
+        245
+      ]
+    },
+    {
+      "year": 1996,
+      "x": 77209,
+      "y": 98600,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98600/77209",
+      "path": "1996/77209_98600.tile",
+      "sha256": "733d0074eea9d667520d116ed374d9551095dea7aa79bb5d2bc8a42dd021d7e7",
+      "bytes": 16613,
+      "luma": [
+        23,
+        254
+      ]
+    },
+    {
+      "year": 2024,
+      "x": 77208,
+      "y": 98599,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/18/98599/77208",
+      "path": "2024/77208_98599.tile",
+      "sha256": "004d323647a9183333f7a33ee8ceb26bb848012b4024acea4ae3d8db65084767",
+      "bytes": 14426,
+      "luma": [
+        20,
+        255
+      ]
+    },
+    {
+      "year": 2024,
+      "x": 77209,
+      "y": 98599,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/18/98599/77209",
+      "path": "2024/77209_98599.tile",
+      "sha256": "4bd6c2e68cddbd3d578a222fe4bbb43f5cb66549ff5a203834aaf5c2196d3e35",
+      "bytes": 15761,
+      "luma": [
+        29,
+        253
+      ]
+    },
+    {
+      "year": 2024,
+      "x": 77208,
+      "y": 98600,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/18/98600/77208",
+      "path": "2024/77208_98600.tile",
+      "sha256": "2fa4af69c12174722393979d66f676ed30e0809a9d358de2db66767b32fc4bc6",
+      "bytes": 12663,
+      "luma": [
+        30,
+        255
+      ]
+    },
+    {
+      "year": 2024,
+      "x": 77209,
+      "y": 98600,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/18/98600/77209",
+      "path": "2024/77209_98600.tile",
+      "sha256": "8d74b7f6bb5979cc9f42dbfe1af77fa6cdb81d06bf8ddf0e82fc8641c1165be6",
+      "bytes": 12569,
+      "luma": [
+        26,
+        255
+      ]
+    },
+    {
+      "year": 1924,
+      "x": 77264,
+      "y": 98441,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98441/77264",
+      "path": "1924/77264_98441.tile",
+      "sha256": "187c45116f1b47972556af0b872602fa2ddf5297f2d122144ee34694102f3bcf",
+      "bytes": 7418,
+      "luma": [
+        58,
+        219
+      ]
+    },
+    {
+      "year": 1924,
+      "x": 77265,
+      "y": 98441,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98441/77265",
+      "path": "1924/77265_98441.tile",
+      "sha256": "51046648f18d3fbaad767b5e166ce6142d8bd976d0286dd2d476c8d9704aeeb0",
+      "bytes": 8649,
+      "luma": [
+        47,
+        234
+      ]
+    },
+    {
+      "year": 1924,
+      "x": 77264,
+      "y": 98442,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98442/77264",
+      "path": "1924/77264_98442.tile",
+      "sha256": "70d527276e5ab346096a308f42d86841bae66a4cf37569eb26ad40283b15f980",
+      "bytes": 7963,
+      "luma": [
+        50,
+        244
+      ]
+    },
+    {
+      "year": 1924,
+      "x": 77265,
+      "y": 98442,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98442/77265",
+      "path": "1924/77265_98442.tile",
+      "sha256": "91197aaf808a75af3fd37b4cec2a688019dad72a43e87c0c36699fa3b509d3bd",
+      "bytes": 10020,
+      "luma": [
+        35,
+        244
+      ]
+    },
+    {
+      "year": 1951,
+      "x": 77264,
+      "y": 98441,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98441/77264",
+      "path": "1951/77264_98441.tile",
+      "sha256": "4d81e2f37bc99a4cef6c497a13ce42cd65b846caf6430dd80607fdc8cc79230e",
+      "bytes": 58614,
+      "luma": [
+        42,
+        241
+      ]
+    },
+    {
+      "year": 1951,
+      "x": 77265,
+      "y": 98441,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98441/77265",
+      "path": "1951/77265_98441.tile",
+      "sha256": "a572adc5527a1bf1ca5d73a0c6811e0c9cbdc1a1f0eab50b2b3ca774e8d67d09",
+      "bytes": 58570,
+      "luma": [
+        47,
+        244
+      ]
+    },
+    {
+      "year": 1951,
+      "x": 77264,
+      "y": 98442,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98442/77264",
+      "path": "1951/77264_98442.tile",
+      "sha256": "37ba6667d35a0c7529700241074452be0a480498739f0df0f51341b54a285f32",
+      "bytes": 57116,
+      "luma": [
+        33,
+        248
+      ]
+    },
+    {
+      "year": 1951,
+      "x": 77265,
+      "y": 98442,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98442/77265",
+      "path": "1951/77265_98442.tile",
+      "sha256": "bc1b12c53b4e82b58e2f55a41e288a0275276bb5172f73f5850c50d7c74566fd",
+      "bytes": 58381,
+      "luma": [
+        36,
+        249
+      ]
+    },
+    {
+      "year": 1996,
+      "x": 77264,
+      "y": 98441,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98441/77264",
+      "path": "1996/77264_98441.tile",
+      "sha256": "5572a778d42736065c97511c36a0ea95ffa2892e0a7b6b7afd0b8fe4b39d7c21",
+      "bytes": 14436,
+      "luma": [
+        40,
+        245
+      ]
+    },
+    {
+      "year": 1996,
+      "x": 77265,
+      "y": 98441,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98441/77265",
+      "path": "1996/77265_98441.tile",
+      "sha256": "dd3e55c2d93fa2674d8b01662de655124e5cb0440cfd4f44a5685016afbe0047",
+      "bytes": 13979,
+      "luma": [
+        51,
+        247
+      ]
+    },
+    {
+      "year": 1996,
+      "x": 77264,
+      "y": 98442,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98442/77264",
+      "path": "1996/77264_98442.tile",
+      "sha256": "55c445437399a60160d8d6108e6f5256e3201766fd2aed7518fc19ef49979b56",
+      "bytes": 17553,
+      "luma": [
+        19,
+        254
+      ]
+    },
+    {
+      "year": 1996,
+      "x": 77265,
+      "y": 98442,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98442/77265",
+      "path": "1996/77265_98442.tile",
+      "sha256": "53062cc4234f94022d0f242b2ba69e268e7471cab55263ba56d8e1c218d06e1d",
+      "bytes": 17211,
+      "luma": [
+        24,
+        254
+      ]
+    },
+    {
+      "year": 2024,
+      "x": 77264,
+      "y": 98441,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/18/98441/77264",
+      "path": "2024/77264_98441.tile",
+      "sha256": "d9e238f4882491bb0c647c4a5ea153df4d298f44b3d3abd78031b173ca2cffd0",
+      "bytes": 11333,
+      "luma": [
+        41,
+        198
+      ]
+    },
+    {
+      "year": 2024,
+      "x": 77265,
+      "y": 98441,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/18/98441/77265",
+      "path": "2024/77265_98441.tile",
+      "sha256": "b5db5cea0aa67f3877bbecbdd0acd39c719977733c977329f65594b5ccc433f7",
+      "bytes": 10630,
+      "luma": [
+        43,
+        245
+      ]
+    },
+    {
+      "year": 2024,
+      "x": 77264,
+      "y": 98442,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/18/98442/77264",
+      "path": "2024/77264_98442.tile",
+      "sha256": "371ee2bb083f4337bb1b3920ff86784b1a697978a76cf60333aa8c81e723498f",
+      "bytes": 14601,
+      "luma": [
+        30,
+        255
+      ]
+    },
+    {
+      "year": 2024,
+      "x": 77265,
+      "y": 98442,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/18/98442/77265",
+      "path": "2024/77265_98442.tile",
+      "sha256": "1c3116ed981c10dfbb9c24a151545a0ea1c5a02fa51e108b308bd41edb3ecf8f",
+      "bytes": 14701,
+      "luma": [
+        32,
+        255
+      ]
+    },
+    {
+      "year": 1924,
+      "x": 77208,
+      "y": 98598,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98598/77208",
+      "path": "1924/77208_98598.tile",
+      "sha256": "bfbdde512988f2e12ff6fe36fc188929d9ef8017f954146a90b0a28178ba5bf4",
+      "bytes": 8675,
+      "luma": [
+        36,
+        246
+      ]
+    },
+    {
+      "year": 1924,
+      "x": 77209,
+      "y": 98598,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98598/77209",
+      "path": "1924/77209_98598.tile",
+      "sha256": "62880f7b194d0736f0d451feeeb46a68caaf3612658d3b07af4405c68d4f1e01",
+      "bytes": 10596,
+      "luma": [
+        33,
+        251
+      ]
+    },
+    {
+      "year": 1951,
+      "x": 77208,
+      "y": 98598,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98598/77208",
+      "path": "1951/77208_98598.tile",
+      "sha256": "252271eb7559330defced5ecd37b4a710941b616d433451742d5467d65b53c90",
+      "bytes": 55007,
+      "luma": [
+        38,
+        208
+      ]
+    },
+    {
+      "year": 1951,
+      "x": 77209,
+      "y": 98598,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98598/77209",
+      "path": "1951/77209_98598.tile",
+      "sha256": "30769a86519fe02a313be0cbb47bf90e3eb1f60c77f2758f0b08608cf2c515bd",
+      "bytes": 56868,
+      "luma": [
+        34,
+        227
+      ]
+    },
+    {
+      "year": 1996,
+      "x": 77208,
+      "y": 98598,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98598/77208",
+      "path": "1996/77208_98598.tile",
+      "sha256": "a5723acc748a55ebdc234f5afd5e164fc71be8a15585e85897bdbebd38eaffa2",
+      "bytes": 15507,
+      "luma": [
+        40,
+        251
+      ]
+    },
+    {
+      "year": 1996,
+      "x": 77209,
+      "y": 98598,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98598/77209",
+      "path": "1996/77209_98598.tile",
+      "sha256": "b6061f1d42fa8dc83b5136be17fbfd15f9b2fdb4a3b3dfcbe0b71d24ebab2c8b",
+      "bytes": 15992,
+      "luma": [
+        18,
+        253
+      ]
+    },
+    {
+      "year": 2024,
+      "x": 77208,
+      "y": 98598,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/18/98598/77208",
+      "path": "2024/77208_98598.tile",
+      "sha256": "2c6c54c87c7d13d540d9ab8d26fb418c57ab802022d81c6d2021cad13198f4f4",
+      "bytes": 12871,
+      "luma": [
+        33,
+        255
+      ]
+    },
+    {
+      "year": 2024,
+      "x": 77209,
+      "y": 98598,
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2024/MapServer/tile/18/98598/77209",
+      "path": "2024/77209_98598.tile",
+      "sha256": "0083f73ec47cd688cb5ddb07d894b18e01c03cb384bc9674520cbfc77ef7bd27",
+      "bytes": 13860,
+      "luma": [
+        25,
+        254
+      ]
+    }
+  ],
+  "attribution": "NYC Office of Technology and Innovation, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "protocol": "423b1164d2346e882f760a88676a1b50329a2bf87fcc4ebfad20b95cba5412a9",
+  "modelSource": "research/r1/second/bx_bk/bases.json",
+  "modelSha256": "9f4b85f2040f7e33b329f6a0ad27e40454ebd8b27f36209976b769183ef1486d"
+}

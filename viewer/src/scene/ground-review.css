@@ -1,0 +1,64 @@
+.review #open-ground{width:100%;margin:7px 0 0}
+#ground{color:#f0f6f6;border:1px solid #375163;background:#101f2a;padding:20px 24px;width:min(1180px,96vw);max-width:none;max-height:96dvh;overscroll-behavior:contain;border-radius:16px;font:15px/1.45 system-ui;margin:auto}
+#ground::backdrop{background:#040a11dc}
+#ground h2{margin:2px 0 0;letter-spacing:-.6px;font-size:clamp(19px,3vw,26px)}
+#ground h3{margin:8px 0 4px;font-size:17px}
+#ground .g-row,#ground #g-years,#ground .g-choose{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0}
+#ground .g-controls,#ground .g-sources,#ground .g-bottom{display:grid;gap:16px}
+#ground .g-controls{grid-template-columns:auto minmax(0,1fr);margin:14px 0}
+#ground .g-sources{grid-template-columns:repeat(2,minmax(0,1fr));margin:8px 0 12px}
+#ground .g-sources .g-row{font-size:13px;color:#bccecf;margin-bottom:5px}
+#ground .g-sources strong{font-size:17px;color:var(--teal)}
+#ground #g-earlier{color:#ffbe62}
+#ground :is(button,select){min-height:44px}
+#ground #g-years button{flex:1;min-width:65px}
+#ground .g-choose button{min-width:44px}
+#ground .g-pane{position:relative;background:#06121b;aspect-ratio:1.6;overflow:hidden;border-radius:7px}
+#ground canvas{display:block;touch-action:pan-y}
+#ground .g-actions{justify-content:flex-start;flex-wrap:wrap}
+#ground #g-scale{margin-left:auto;font-size:13px;color:#d4e2e5}
+#ground #g-jump{background:#224c4b;color:#abf5e7;border-color:#44998b}
+#ground .g-bottom{grid-template-columns:minmax(0,1fr) 250px;margin:15px 0;padding:14px 0;border-block:1px solid #334856}
+#ground #g-delta{font-size:17px;font-weight:600;color:#ffce8d;font-variant-numeric:tabular-nums}
+#ground #g-overview{height:auto;position:static;cursor:crosshair;border-radius:7px}
+#ground p{margin:5px 0}
+#ground #g-count{color:#e5ecee}
+#ground .g-legend{font-size:12px;color:#b7ccd4;margin-top:4px}
+#ground #g-error{background:#451f23;padding:8px}
+@media(max-width:750px){
+ #ground{width:100vw;max-height:100dvh;border:0;border-radius:0;padding:12px;font-size:14px}
+ #ground .g-controls,#ground .g-bottom{grid-template-columns:100%;margin:9px 0;gap:6px}
+ #ground #g-mark{font-size:16px}
+ #ground .g-sources{gap:7px}
+ #ground .g-actions button{padding:7px;font-size:13px}
+ #ground .g-bottom>div:last-child{max-width:320px}
+ #ground #g-delta{font-size:15px}
+}
+@media(max-width:560px){
+ #ground .g-sources{grid-template-columns:100%;margin-bottom:7px}
+ #ground .g-sources .g-row{margin:0 0 2px}
+ #ground h2{font-size:18px}
+ #ground small{font-size:10px;letter-spacing:1px}
+}
+#ground #g-area{color:#95ebdd;font-weight:600}
+#ground .g-actions button{flex-shrink:0}
+@media(min-width:751px) and (max-height:890px){
+ #ground{padding:12px 18px}
+ #ground .g-bottom{margin:9px 0;padding:8px 0;grid-template-columns:minmax(0,1fr) 210px}
+ #ground .g-controls{margin:8px 0}
+ #ground h3{margin:4px 0}
+}
+@media(max-width:620px){
+ #ground>.g-row:first-child>div:first-child{min-width:0}
+ #ground small{display:none}
+ #ground #g-area{padding:5px;max-width:37vw;font-size:14px}
+ #ground #g-close{padding:6px 9px}
+ #ground h2{line-height:1.12}
+ #ground .g-actions button{padding:6px;font-size:13px}
+ #ground .g-actions #g-hide{width:95px}
+}
+@media(max-width:360px){
+ #ground .g-actions button{font-size:12px}
+ #ground .g-actions #g-hide{width:89px}
+ #ground .g-controls{margin:6px 0}
+}

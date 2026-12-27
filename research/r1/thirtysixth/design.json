@@ -1,0 +1,37 @@
+{
+  "base": "6591a820a3c15bf6e250e1605e8c0f7bc6f8bae5",
+  "prior": {
+    "verification.json": "6f5dc155a87ed301a7ffa8c1111ee812b3a0ef854e793c744c76ab8fcb7107c9",
+    "scores.csv": "ada570472afbb60485bbf5b579d965233ddde00244891d0c2428d7c384b72ecc",
+    "facade-results.json": "c7df2c7cd517961edd5a957b482bff1a5e1b3eaa14fa1b858836cc809f77d5a0",
+    "replan.json": "4306c58b8978d01ddb7d8bef102d321a2a641e339a221240cdac28d58f017415"
+  },
+  "pilot": "41d90933f282ceccd2512b254f5d1d06425ab48540d34a65b40f7886d72388e0",
+  "negative": "Both pilots, 1996 button, substitute valid 2024 KTX2 and PNG as a test. On vulnerable build expect ready 1996 with identical isolated pixels to 2024. Corrected build must refuse both, retry clean without reloading, then 1996 differs from 2024. With KTX2 alone swapped use only pinned fallback. Also challenge altered manifest and swapped historic channel. Preserve error states.",
+  "area": "eastern_pkwy",
+  "drag": [
+    327,
+    373
+  ],
+  "day": 188,
+  "time": "12:00",
+  "simulation": 2026,
+  "years": [
+    1996,
+    1951,
+    2024,
+    1924
+  ],
+  "modes": [
+    "all",
+    "tag",
+    "terrain",
+    "photoWithModels",
+    "repeat",
+    "image"
+  ],
+  "test": "Use the fourth pose on an independent summer date, unchanged camera and inventory, source-only and tagged model suppression, ordinary repeat. Four aerials. Whole region and 3x3 interior ground with same tags. Require strict lead against vertical flip, four 20-unit shifts and other three years, n>100 and at least 25% retained. Also declare each of the three wrong years for every isolated image and expect rejection. Preserve all outcomes. No fitting.",
+  "coverage": "Join every note exactly once to an evidence scope with rationale. Exercise negative fixtures and test every filter by area, topic, period and scope in the built register. No shape changes or historical approvals.",
+  "public": false,
+  "rounds": 0
+}

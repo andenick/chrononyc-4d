@@ -1,0 +1,137 @@
+[
+  {
+    "id": "usage",
+    "url": "https://data.cityofnewyork.us/resource/wavz-fkw8.json?%24select=bldg_id%2Corg_code%2Cdata_as_of%2Croom_function%2Ccount%28%2A%29+as+n&%24where=bldg_id%3D%27X134%27+or+org_code%3D%27X134%27&%24limit=120&%24group=bldg_id%2Corg_code%2Cdata_as_of%2Croom_function",
+    "http": 200,
+    "bytes": 14223,
+    "sha256": "8bf37cfeeee038a96794eb9ab2de3e68931c11467d184d36e1af6a40fe533c60",
+    "utc": "2026-12-27T11:49:26.215565+00:00",
+    "public": false
+  },
+  {
+    "id": "jobs",
+    "url": "https://data.cityofnewyork.us/resource/ic3t-wcy2.json?%24select=bin__%2Cjob__%2Cblock%2Clot%2Chouse__%2Cstreet_name%2Cjob_type%2Cpre__filing_date%2Csignoff_date%2Cexisting_height%2Cexisting_occupancy%2Cjob_description&%24where=%28bin__%3D%272010273%27+OR+bin__%3D%272010282%27+OR+%28house__%3D%271565%27+AND+upper%28street_name%29+LIKE+%27%25CHARLOTTE%25%27%29%29&%24limit=120",
+    "http": 200,
+    "bytes": 14239,
+    "sha256": "783d3a66464e9e24508844f76104c9165fe37883c780888dd61cee92be535028",
+    "utc": "2026-12-27T11:49:26.903519+00:00",
+    "public": false
+  },
+  {
+    "id": "blue",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=Enrollment+Capacity&limit=9",
+    "http": 200,
+    "bytes": 52532,
+    "sha256": "1777d5e338b5c86252d46e2c2132e785ec8578d915b7853c9c6f87c06eb83fa8",
+    "utc": "2026-12-27T11:49:27.510224+00:00",
+    "public": false
+  },
+  {
+    "id": "school",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=School+Buildings&limit=9",
+    "http": 200,
+    "bytes": 68579,
+    "sha256": "d7bdf42c8abc3cf0d73846f6795db432227eb297fe0e40b190c5b93d6297883b",
+    "utc": "2026-12-27T11:49:27.989402+00:00",
+    "public": false
+  },
+  {
+    "id": "grounds",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=Schoolyards&limit=9",
+    "http": 200,
+    "bytes": 30071,
+    "sha256": "abadafb6a072f1540694b26678abab6c790488501267419306bdaba0c0a18890",
+    "utc": "2026-12-27T11:49:28.318961+00:00",
+    "public": false
+  },
+  {
+    "id": "parks",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=Parks+Monuments&limit=9",
+    "http": 200,
+    "bytes": 12724,
+    "sha256": "e67728c1a6ea9322f13fa207cfee3f36900145d70e6b4543df0126b64ee03d16",
+    "utc": "2026-12-27T11:49:28.570682+00:00",
+    "public": false
+  },
+  {
+    "id": "gardens",
+    "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.cityofnewyork.us&q=Community+Gardens&limit=9",
+    "http": 200,
+    "bytes": 55440,
+    "sha256": "88401ad5fdbee7fcd78b959f633efe142bd4fbb6941d4f89ef65eb46dcec8825",
+    "utc": "2026-12-27T11:49:28.791028+00:00",
+    "public": false
+  },
+  {
+    "id": "capacity",
+    "url": "https://data.cityofnewyork.us/resource/gkd7-3vk7.json?%24select=bldg_id%2Corg_id%2Cbldg_name%2Cdata_as_of&%24where=bldg_id%3D%27X134%27+or+org_id%3D%27X134%27&%24limit=120",
+    "http": 200,
+    "bytes": 715,
+    "sha256": "401fe679be5b731b24968634b38bb120aa91769ea3a359c05698a2c24b996375",
+    "utc": "2026-12-27T11:50:26.138553+00:00",
+    "public": false
+  },
+  {
+    "id": "pe",
+    "url": "https://data.cityofnewyork.us/resource/xqmg-7z3j.json?%24select=building_name%2Cats_code%2Cinside_v_outside%2Caddress%2Cfunction%2Clocation_name%2Cbuilding_code&%24where=building_code%3D%27X134%27+or+ats_code%3D%27X134%27&%24limit=120",
+    "http": 200,
+    "bytes": 423,
+    "sha256": "9b9a3b4328cd024885669d15f87306fbc2ba1644e0a34a2c6891d75fa7f7d9fc",
+    "utc": "2026-12-27T11:50:26.653192+00:00",
+    "public": false
+  },
+  {
+    "id": "rooms",
+    "url": "https://data.cityofnewyork.us/resource/wavz-fkw8.json?%24select=bldg_id%2Corg_code%2Cdata_as_of%2Ccount%28%2A%29+as+n&%24where=bldg_id%3D%27X134%27+or+org_code%3D%27X134%27&%24limit=120&%24group=bldg_id%2Corg_code%2Cdata_as_of",
+    "http": 200,
+    "bytes": 775,
+    "sha256": "22c3c35252c4e252b8321a80af0f086021412e75de4b7d1003a741de95cda2e2",
+    "utc": "2026-12-27T11:50:27.048264+00:00",
+    "public": false
+  },
+  {
+    "id": "yards",
+    "url": "https://data.cityofnewyork.us/resource/bbtf-6p3c.json?%24select=location%2Caddress%2Cdsfbldgcode%2Cacres&%24where=dsfbldgcode%3D%27X134%27&%24limit=120",
+    "http": 200,
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "utc": "2026-12-27T11:50:27.364548+00:00",
+    "public": false
+  },
+  {
+    "id": "permit",
+    "url": "https://data.cityofnewyork.us/resource/ipu4-2q9a.json?%24select=bin__%2Cblock%2Clot%2Chouse__%2Cstreet_name%2Cjob_type%2Cissuance_date%2Cjob__&%24where=bin__%3D%272010282%27+OR+%28borough%3D%27BRONX%27+AND+block%3D%2702966%27+AND+lot%3D%2700032%27%29&%24limit=120",
+    "http": 200,
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "utc": "2026-12-27T11:50:27.633455+00:00",
+    "public": false
+  },
+  {
+    "id": "tax",
+    "url": "https://data.cityofnewyork.us/resource/64uk-42ks.json?%24select=bbl%2Cblock%2Clot%2Caddress%2Cyearbuilt%2Cnumfloors&%24where=bbl%3D2029660032+OR+bbl%3D2029650082&%24limit=120",
+    "http": 200,
+    "bytes": 267,
+    "sha256": "22cd82bb26b384719e2b83fb5513f9483abb8bee4da85df26616d9f830b4dac0",
+    "utc": "2026-12-27T11:50:27.857046+00:00",
+    "public": false
+  },
+  {
+    "id": "lots",
+    "url": "https://data.cityofnewyork.us/resource/i38t-6if2.json?%24select=bbl%2Cthe_geom&%24where=bbl+in+%28%272029650082%27%2C%272029660032%27%29&%24limit=120",
+    "http": 200,
+    "bytes": 816,
+    "sha256": "4571a1be8700aa9bc64f9be9294c0ec66f7735c070863627a78bed90ddedfcbd",
+    "utc": "2026-12-27T11:54:07.745784+00:00",
+    "public": false
+  },
+  {
+    "id": "aps",
+    "url": "https://data.cityofnewyork.us/resource/uf93-f8nk.json?%24select=bin%2Chouse_number%2Cstreet_name%2Cthe_geom&%24where=bin+in+%28%272010273%27%2C%272117970%27%2C%272010282%27%29&%24limit=120",
+    "http": 200,
+    "bytes": 287,
+    "sha256": "dddb699bd317577ca89f09856bf2fa9ed764d7d65f9a72dd4e4e1661a751d378",
+    "utc": "2026-12-27T11:54:08.522732+00:00",
+    "public": false
+  }
+]

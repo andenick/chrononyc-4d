@@ -1,0 +1,842 @@
+{
+  "builds": {
+    "a": {
+      "app": "b4750c75abf4d775be21182df6d31e77c1233175c640870dbf549f196a4d1c39",
+      "changed": {},
+      "new": [
+        "frames/bk-1924-07-01-bkFront",
+        "frames/bk-1924-07-01-bkWing",
+        "frames/bk-1924-07-01-eye",
+        "frames/bk-1951-07-01-bkFront",
+        "frames/bk-1951-07-01-bkWing",
+        "frames/bk-1951-07-01-eye",
+        "frames/bk-1996-07-01-bkFront",
+        "frames/bk-1996-07-01-bkWing",
+        "frames/bk-1996-07-01-eye",
+        "frames/bk-2024-07-01-bkFront",
+        "frames/bk-2024-07-01-bkWing",
+        "frames/bk-2024-07-01-eye",
+        "frames/bx-1924-07-01-bxCorner",
+        "frames/bx-1924-07-01-bxFront",
+        "frames/bx-1924-07-01-eye",
+        "frames/bx-1951-07-01-bxCorner",
+        "frames/bx-1951-07-01-bxFront",
+        "frames/bx-1951-07-01-eye",
+        "frames/bx-1996-07-01-bxCorner",
+        "frames/bx-1996-07-01-bxFront",
+        "frames/bx-1996-07-01-eye",
+        "frames/bx-2024-07-01-bxCorner",
+        "frames/bx-2024-07-01-bxFront",
+        "frames/bx-2024-07-01-eye",
+        "frames/mn-1924-07-01-bankcorner",
+        "frames/mn-1924-07-01-bankfront",
+        "frames/mn-1924-07-01-eye",
+        "frames/mn-1951-07-01-bankcorner",
+        "frames/mn-1951-07-01-bankfront",
+        "frames/mn-1951-07-01-eye",
+        "frames/mn-1996-07-01-bankcorner",
+        "frames/mn-1996-07-01-bankfront",
+        "frames/mn-1996-07-01-eye",
+        "frames/mn-2024-07-01-bankcorner",
+        "frames/mn-2024-07-01-bankfront",
+        "frames/mn-2024-07-01-eye",
+        "frames/qn-1924-07-01-eye225",
+        "frames/qn-1924-07-01-eye45",
+        "frames/qn-1924-07-01-north31",
+        "frames/qn-1924-07-01-south31",
+        "frames/qn-1951-07-01-eye225",
+        "frames/qn-1951-07-01-eye45",
+        "frames/qn-1951-07-01-north31",
+        "frames/qn-1951-07-01-south31",
+        "frames/qn-1996-07-01-eye225",
+        "frames/qn-1996-07-01-eye45",
+        "frames/qn-1996-07-01-north31",
+        "frames/qn-1996-07-01-south31",
+        "frames/qn-2024-07-01-eye225",
+        "frames/qn-2024-07-01-eye45",
+        "frames/qn-2024-07-01-north31",
+        "frames/qn-2024-07-01-south31"
+      ],
+      "counts": {
+        "frames": 52,
+        "studies": 0
+      }
+    },
+    "b": {
+      "app": "0dc47cf7411a4e8354af59ce4ad417ea9bda144918200a1c2d75cadd1146a0e5",
+      "changed": {
+        "frames/bk-1924-07-01-bkFront": [
+          "trace",
+          "map"
+        ],
+        "frames/bk-1924-07-01-bkWing": [
+          "trace",
+          "map"
+        ],
+        "frames/bk-1924-07-01-eye": [
+          "trace",
+          "map"
+        ],
+        "frames/bk-1951-07-01-bkFront": [
+          "trace",
+          "map"
+        ],
+        "frames/bk-1951-07-01-bkWing": [
+          "trace",
+          "map"
+        ],
+        "frames/bk-1951-07-01-eye": [
+          "trace",
+          "map"
+        ],
+        "frames/bk-1996-07-01-bkFront": [
+          "trace",
+          "map"
+        ],
+        "frames/bk-1996-07-01-bkWing": [
+          "trace",
+          "map"
+        ],
+        "frames/bk-1996-07-01-eye": [
+          "trace",
+          "map"
+        ],
+        "frames/bk-2024-07-01-bkFront": [
+          "trace",
+          "map"
+        ],
+        "frames/bk-2024-07-01-bkWing": [
+          "trace",
+          "map"
+        ],
+        "frames/bk-2024-07-01-eye": [
+          "trace",
+          "map"
+        ],
+        "frames/bx-1924-07-01-eye": [
+          "trace",
+          "map"
+        ],
+        "frames/bx-1951-07-01-eye": [
+          "trace",
+          "map"
+        ],
+        "frames/bx-1996-07-01-eye": [
+          "trace",
+          "map"
+        ],
+        "frames/bx-2024-07-01-eye": [
+          "trace",
+          "map"
+        ],
+        "frames/mn-1924-07-01-bankcorner": [
+          "trace",
+          "map"
+        ],
+        "frames/mn-1924-07-01-bankfront": [
+          "trace",
+          "map"
+        ],
+        "frames/mn-1951-07-01-bankcorner": [
+          "trace",
+          "map"
+        ],
+        "frames/mn-1951-07-01-bankfront": [
+          "trace",
+          "map"
+        ],
+        "frames/mn-1996-07-01-bankcorner": [
+          "trace",
+          "map"
+        ],
+        "frames/mn-1996-07-01-bankfront": [
+          "trace",
+          "map"
+        ],
+        "frames/mn-2024-07-01-bankcorner": [
+          "trace",
+          "map"
+        ],
+        "frames/mn-2024-07-01-bankfront": [
+          "trace",
+          "map"
+        ],
+        "frames/qn-1924-07-01-eye225": [
+          "trace",
+          "map"
+        ],
+        "frames/qn-1924-07-01-eye45": [
+          "trace",
+          "map"
+        ],
+        "frames/qn-1924-07-01-north31": [
+          "trace",
+          "map"
+        ],
+        "frames/qn-1924-07-01-south31": [
+          "trace",
+          "map"
+        ],
+        "frames/qn-1951-07-01-eye225": [
+          "trace",
+          "map"
+        ],
+        "frames/qn-1951-07-01-eye45": [
+          "trace",
+          "map"
+        ],
+        "frames/qn-1951-07-01-north31": [
+          "trace",
+          "map"
+        ],
+        "frames/qn-1951-07-01-south31": [
+          "trace",
+          "map"
+        ],
+        "frames/qn-1996-07-01-eye225": [
+          "trace",
+          "map"
+        ],
+        "frames/qn-1996-07-01-eye45": [
+          "trace",
+          "map"
+        ],
+        "frames/qn-1996-07-01-north31": [
+          "trace",
+          "map"
+        ],
+        "frames/qn-1996-07-01-south31": [
+          "trace",
+          "map"
+        ],
+        "frames/qn-2024-07-01-eye225": [
+          "trace",
+          "map"
+        ],
+        "frames/qn-2024-07-01-eye45": [
+          "trace",
+          "map"
+        ],
+        "frames/qn-2024-07-01-north31": [
+          "trace",
+          "map"
+        ],
+        "frames/qn-2024-07-01-south31": [
+          "trace",
+          "map"
+        ]
+      },
+      "new": [
+        "studies/bk-2024-07-01-bkFront",
+        "studies/bk-2024-07-01-bkWing",
+        "studies/bk-2024-07-01-eye",
+        "studies/bx-2024-07-01-bxCorner",
+        "studies/bx-2024-07-01-bxFront",
+        "studies/bx-2024-07-01-eye",
+        "studies/mn-2024-07-01-bankcorner",
+        "studies/mn-2024-07-01-bankfront",
+        "studies/mn-2024-07-01-eye",
+        "studies/qn-2024-07-01-eye225",
+        "studies/qn-2024-07-01-eye45",
+        "studies/qn-2024-07-01-north31",
+        "studies/qn-2024-07-01-south31"
+      ],
+      "counts": {
+        "frames": 52,
+        "studies": 13
+      }
+    },
+    "c": {
+      "app": "5c281ef3f09e6ecea51ee747081a86a4d33f146637743f491984941e0f4a4866",
+      "changed": {
+        "studies/mn-2024-07-01-bankcorner": [
+          "id",
+          "depth",
+          "color"
+        ],
+        "studies/mn-2024-07-01-bankfront": [
+          "id",
+          "depth",
+          "color"
+        ],
+        "studies/mn-2024-07-01-eye": [
+          "id",
+          "depth",
+          "color"
+        ]
+      },
+      "new": [],
+      "counts": {
+        "frames": 52,
+        "studies": 13
+      }
+    },
+    "d": {
+      "app": "27fc4908fe6c62cc7b814d96bf77c768d383034eefc09a085dc4e0058ecdeadb",
+      "changed": {
+        "frames/bk-1924-07-01-bkFront": [
+          "trace",
+          "map"
+        ],
+        "frames/bk-1924-07-01-bkWing": [
+          "trace",
+          "map"
+        ],
+        "frames/bk-1924-07-01-eye": [
+          "trace",
+          "map"
+        ],
+        "frames/bk-1951-07-01-bkFront": [
+          "trace",
+          "map"
+        ],
+        "frames/bk-1951-07-01-bkWing": [
+          "trace",
+          "map"
+        ],
+        "frames/bk-1951-07-01-eye": [
+          "trace",
+          "map"
+        ],
+        "frames/bk-1996-07-01-bkFront": [
+          "trace",
+          "map"
+        ],
+        "frames/bk-1996-07-01-bkWing": [
+          "trace",
+          "map"
+        ],
+        "frames/bk-1996-07-01-eye": [
+          "trace",
+          "map"
+        ],
+        "frames/bk-2024-07-01-bkFront": [
+          "trace",
+          "map"
+        ],
+        "frames/bk-2024-07-01-bkWing": [
+          "trace",
+          "map"
+        ],
+        "frames/bk-2024-07-01-eye": [
+          "trace",
+          "map"
+        ],
+        "frames/bx-1924-07-01-bxCorner": [
+          "trace",
+          "map"
+        ],
+        "frames/bx-1924-07-01-bxFront": [
+          "trace",
+          "map"
+        ],
+        "frames/bx-1924-07-01-eye": [
+          "trace",
+          "map"
+        ],
+        "frames/bx-1951-07-01-bxCorner": [
+          "trace",
+          "map"
+        ],
+        "frames/bx-1951-07-01-bxFront": [
+          "trace",
+          "map"
+        ],
+        "frames/bx-1951-07-01-eye": [
+          "trace",
+          "map"
+        ],
+        "frames/bx-1996-07-01-bxCorner": [
+          "trace",
+          "map"
+        ],
+        "frames/bx-1996-07-01-bxFront": [
+          "trace",
+          "map"
+        ],
+        "frames/bx-1996-07-01-eye": [
+          "trace",
+          "map"
+        ],
+        "frames/bx-2024-07-01-bxCorner": [
+          "trace",
+          "map"
+        ],
+        "frames/bx-2024-07-01-bxFront": [
+          "trace",
+          "map"
+        ],
+        "frames/bx-2024-07-01-eye": [
+          "trace",
+          "map"
+        ],
+        "frames/mn-1924-07-01-bankcorner": [
+          "trace",
+          "map"
+        ],
+        "frames/mn-1924-07-01-bankfront": [
+          "trace",
+          "map"
+        ],
+        "frames/mn-1924-07-01-eye": [
+          "trace",
+          "map"
+        ],
+        "frames/mn-1951-07-01-bankcorner": [
+          "trace",
+          "map"
+        ],
+        "frames/mn-1951-07-01-bankfront": [
+          "trace",
+          "map"
+        ],
+        "frames/mn-1951-07-01-eye": [
+          "trace",
+          "map"
+        ],
+        "frames/mn-1996-07-01-bankcorner": [
+          "trace",
+          "map"
+        ],
+        "frames/mn-1996-07-01-bankfront": [
+          "trace",
+          "map"
+        ],
+        "frames/mn-1996-07-01-eye": [
+          "trace",
+          "map"
+        ],
+        "frames/mn-2024-07-01-bankcorner": [
+          "trace",
+          "map"
+        ],
+        "frames/mn-2024-07-01-bankfront": [
+          "trace",
+          "map"
+        ],
+        "frames/mn-2024-07-01-eye": [
+          "trace",
+          "map"
+        ],
+        "frames/qn-1924-07-01-eye225": [
+          "trace",
+          "map"
+        ],
+        "frames/qn-1924-07-01-eye45": [
+          "trace",
+          "map"
+        ],
+        "frames/qn-1924-07-01-north31": [
+          "trace",
+          "map"
+        ],
+        "frames/qn-1924-07-01-south31": [
+          "trace",
+          "map"
+        ],
+        "frames/qn-1951-07-01-eye225": [
+          "trace",
+          "map"
+        ],
+        "frames/qn-1951-07-01-eye45": [
+          "trace",
+          "map"
+        ],
+        "frames/qn-1951-07-01-north31": [
+          "trace",
+          "map"
+        ],
+        "frames/qn-1951-07-01-south31": [
+          "trace",
+          "map"
+        ],
+        "frames/qn-1996-07-01-eye225": [
+          "trace",
+          "map"
+        ],
+        "frames/qn-1996-07-01-eye45": [
+          "trace",
+          "map"
+        ],
+        "frames/qn-1996-07-01-north31": [
+          "trace",
+          "map"
+        ],
+        "frames/qn-1996-07-01-south31": [
+          "trace",
+          "map"
+        ],
+        "frames/qn-2024-07-01-eye225": [
+          "trace",
+          "map"
+        ],
+        "frames/qn-2024-07-01-eye45": [
+          "trace",
+          "map"
+        ],
+        "frames/qn-2024-07-01-north31": [
+          "trace",
+          "map"
+        ],
+        "frames/qn-2024-07-01-south31": [
+          "trace",
+          "map"
+        ],
+        "studies/bk-2024-07-01-bkFront": [
+          "trace",
+          "map"
+        ],
+        "studies/bk-2024-07-01-bkWing": [
+          "trace",
+          "map"
+        ],
+        "studies/bk-2024-07-01-eye": [
+          "trace",
+          "map"
+        ],
+        "studies/bx-2024-07-01-bxCorner": [
+          "trace",
+          "map"
+        ],
+        "studies/bx-2024-07-01-bxFront": [
+          "trace",
+          "map"
+        ],
+        "studies/bx-2024-07-01-eye": [
+          "trace",
+          "map"
+        ],
+        "studies/mn-2024-07-01-bankcorner": [
+          "depth",
+          "color",
+          "trace",
+          "map"
+        ],
+        "studies/mn-2024-07-01-bankfront": [
+          "trace",
+          "map"
+        ],
+        "studies/mn-2024-07-01-eye": [
+          "depth",
+          "trace",
+          "map"
+        ],
+        "studies/qn-2024-07-01-eye225": [
+          "trace",
+          "map"
+        ],
+        "studies/qn-2024-07-01-eye45": [
+          "trace",
+          "map"
+        ],
+        "studies/qn-2024-07-01-north31": [
+          "trace",
+          "map"
+        ],
+        "studies/qn-2024-07-01-south31": [
+          "trace",
+          "map"
+        ]
+      },
+      "new": [
+        "frames/mn-2024-07-01-sensitivity",
+        "studies/mn-2024-07-01-sensitivity"
+      ],
+      "counts": {
+        "frames": 53,
+        "studies": 14
+      }
+    }
+  },
+  "map": {
+    "bk-1924-07-01-bkFront": [
+      0.2198,
+      53.5971
+    ],
+    "bk-1924-07-01-bkWing": [
+      0.2183,
+      45.6728
+    ],
+    "bk-1924-07-01-eye": [
+      0.2556,
+      55.1938
+    ],
+    "bk-1951-07-01-bkFront": [
+      0.2077,
+      47.9933
+    ],
+    "bk-1951-07-01-bkWing": [
+      0.2059,
+      44.5762
+    ],
+    "bk-1951-07-01-eye": [
+      0.2153,
+      44.8995
+    ],
+    "bk-1996-07-01-bkFront": [
+      0.2289,
+      37.0031
+    ],
+    "bk-1996-07-01-bkWing": [
+      0.214,
+      35.0827
+    ],
+    "bk-1996-07-01-eye": [
+      0.2619,
+      37.6583
+    ],
+    "bk-2024-07-01-bkFront": [
+      0.2177,
+      46.3822
+    ],
+    "bk-2024-07-01-bkWing": [
+      0.2134,
+      42.401
+    ],
+    "bk-2024-07-01-eye": [
+      0.2429,
+      44.6512
+    ],
+    "bx-1924-07-01-bxCorner": [
+      0.2155,
+      57.3955
+    ],
+    "bx-1924-07-01-bxFront": [
+      0.2136,
+      40.0018
+    ],
+    "bx-1924-07-01-eye": [
+      0.2373,
+      45.4455
+    ],
+    "bx-1951-07-01-bxCorner": [
+      0.244,
+      73.3258
+    ],
+    "bx-1951-07-01-bxFront": [
+      0.2267,
+      50.3379
+    ],
+    "bx-1951-07-01-eye": [
+      0.2348,
+      52.1542
+    ],
+    "bx-1996-07-01-bxCorner": [
+      0.2989,
+      34.8321
+    ],
+    "bx-1996-07-01-bxFront": [
+      0.2488,
+      26.5052
+    ],
+    "bx-1996-07-01-eye": [
+      0.3872,
+      35.9777
+    ],
+    "bx-2024-07-01-bxCorner": [
+      0.2557,
+      47.2158
+    ],
+    "bx-2024-07-01-bxFront": [
+      0.2121,
+      26.1087
+    ],
+    "bx-2024-07-01-eye": [
+      0.3488,
+      32.1524
+    ],
+    "mn-1924-07-01-bankcorner": [
+      0.1911,
+      62.8175
+    ],
+    "mn-1924-07-01-bankfront": [
+      0.2092,
+      56.6251
+    ],
+    "mn-1924-07-01-eye": [
+      0.2259,
+      61.3402
+    ],
+    "mn-1951-07-01-bankcorner": [
+      0.2019,
+      47.3781
+    ],
+    "mn-1951-07-01-bankfront": [
+      0.2057,
+      52.0726
+    ],
+    "mn-1951-07-01-eye": [
+      0.2047,
+      55.1079
+    ],
+    "mn-1996-07-01-bankcorner": [
+      0.4334,
+      81.2138
+    ],
+    "mn-1996-07-01-bankfront": [
+      0.4496,
+      82.0216
+    ],
+    "mn-1996-07-01-eye": [
+      0.4843,
+      73.9722
+    ],
+    "mn-2024-07-01-bankcorner": [
+      0.2251,
+      50.5912
+    ],
+    "mn-2024-07-01-bankfront": [
+      0.2287,
+      48.4404
+    ],
+    "mn-2024-07-01-eye": [
+      0.265,
+      51.9349
+    ],
+    "mn-2024-07-01-sensitivity": [
+      0.2275,
+      51.2658
+    ],
+    "qn-1924-07-01-eye225": [
+      0.2563,
+      64.0998
+    ],
+    "qn-1924-07-01-eye45": [
+      0.2957,
+      60.0104
+    ],
+    "qn-1924-07-01-north31": [
+      0.2744,
+      64.0927
+    ],
+    "qn-1924-07-01-south31": [
+      0.2576,
+      65.9498
+    ],
+    "qn-1951-07-01-eye225": [
+      0.2481,
+      59.921
+    ],
+    "qn-1951-07-01-eye45": [
+      0.2631,
+      60.6674
+    ],
+    "qn-1951-07-01-north31": [
+      0.2607,
+      63.2061
+    ],
+    "qn-1951-07-01-south31": [
+      0.245,
+      63.3695
+    ],
+    "qn-1996-07-01-eye225": [
+      0.433,
+      52.2814
+    ],
+    "qn-1996-07-01-eye45": [
+      0.415,
+      47.3277
+    ],
+    "qn-1996-07-01-north31": [
+      0.3933,
+      49.7118
+    ],
+    "qn-1996-07-01-south31": [
+      0.4023,
+      52.66
+    ],
+    "qn-2024-07-01-eye225": [
+      0.3792,
+      53.3236
+    ],
+    "qn-2024-07-01-eye45": [
+      0.391,
+      54.4789
+    ],
+    "qn-2024-07-01-north31": [
+      0.3845,
+      51.5206
+    ],
+    "qn-2024-07-01-south31": [
+      0.3671,
+      52.8507
+    ]
+  },
+  "near": {
+    "b": [
+      [
+        0.44333,
+        0.13667
+      ],
+      [
+        0.44444,
+        0.13468
+      ],
+      [
+        0.44558,
+        0.13265
+      ]
+    ],
+    "c": [
+      [
+        0.32333,
+        0.17333
+      ],
+      [
+        0.32323,
+        0.17508
+      ],
+      [
+        0.31973,
+        0.17347
+      ]
+    ],
+    "d": [
+      [
+        0.32333,
+        0.17333
+      ],
+      [
+        0.32323,
+        0.17508
+      ],
+      [
+        0.31973,
+        0.17347
+      ]
+    ]
+  },
+  "held": [
+    "bk-1924-07-01-bkFront",
+    "bk-1924-07-01-bkWing",
+    "bk-1924-07-01-eye",
+    "mn-1924-07-01-bankcorner",
+    "mn-1924-07-01-bankfront",
+    "mn-1924-07-01-eye",
+    "mn-1951-07-01-bankcorner",
+    "mn-1951-07-01-bankfront",
+    "mn-1951-07-01-eye",
+    "qn-1924-07-01-eye225",
+    "qn-1924-07-01-south31"
+  ],
+  "plate": {
+    "b": {
+      "source": "28f802e3da29515bd4a954cf203ebd09422cb4ab57f8088b1dda8e1fb15f32f6",
+      "capture": "150227b5098742235ddf3453afa3c1c708998d82dd85a77ae0670ef5d0ed10ab",
+      "mae": 1.1155,
+      "mirrored": 23.3275
+    },
+    "c": {
+      "source": "28f802e3da29515bd4a954cf203ebd09422cb4ab57f8088b1dda8e1fb15f32f6",
+      "capture": "150227b5098742235ddf3453afa3c1c708998d82dd85a77ae0670ef5d0ed10ab",
+      "mae": 1.1155,
+      "mirrored": 23.3275
+    },
+    "d": {
+      "source": "28f802e3da29515bd4a954cf203ebd09422cb4ab57f8088b1dda8e1fb15f32f6",
+      "capture": "725f9f3e50456dc8331c63b3df6c6e75fd2fa5a9536655fad13a74ed67a90675",
+      "mae": 1.4069,
+      "mirrored": 23.3743
+    }
+  }
+}

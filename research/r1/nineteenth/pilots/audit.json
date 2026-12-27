@@ -1,0 +1,524 @@
+{
+  "checks": "c6e356e88bc47e9844dc24e79c6cb088eae3331bcf950bb212184d8a75b57aa5",
+  "sources": "514b5144bf037b0175783d049816a67eb2964c89602c6c3015ee928b3cc0418d",
+  "a": {
+    "app": "76b4441555a6fbbe61e62ef6d40aaec7c07167f974c38c1867f96a5737a7c845",
+    "bxWalk_survey": {
+      "side_sha256": "9e2e2c164482f1336daac2f1d6c7548298062adad2bd1bc5751147d0eaf6f2fc",
+      "color_sha256": "4502581560a61cdf81744ae18240f00ff3d8c33568a63300325b24791db1fc10",
+      "strip_sha256": null,
+      "center_depth_mm": 20431,
+      "target_px": 281500,
+      "below_px": 0,
+      "earlier_below_px": 0,
+      "empty_inside_strip_px": 2963,
+      "total_cells": 27,
+      "visible_cells": 13,
+      "ground_px": 17875,
+      "marks": {
+        "receipt": {
+          "id": "charlotte_st-elevation",
+          "url": "https://data.cityofnewyork.us/resource/9uxf-ng6q.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.89446915+40.83508871%2C-73.89446915+40.83764610%2C-73.89110188+40.83764610%2C-73.89110188+40.83508871%2C-73.89446915+40.83508871%29%29%27%29&%24limit=1000",
+          "sha256": "8db815207fe575481faff3f653c47c9bd525ff3d9b7beb5b53c5639f8ce2da1f",
+          "utc": "2026-12-27T04:14:19.674062+00:00",
+          "status": 200,
+          "size": 23363
+        },
+        "spots": 79,
+        "hits": [],
+        "missed": 79,
+        "nearest_miss_m": [
+          27.058,
+          "14300052033.0"
+        ]
+      }
+    },
+    "bxWalk_survey-study": {
+      "side_sha256": "62b51f1169930ac96e34fef5eb719b592b522ead727a92cead31c381f2590462",
+      "color_sha256": "a0dd849686f27595b68b1390281fd88902188c9f474b3dcfefb796d728edbfe1",
+      "strip_sha256": null,
+      "center_depth_mm": 29354,
+      "target_px": 273832,
+      "below_px": 0,
+      "earlier_below_px": 0,
+      "empty_inside_strip_px": 2963,
+      "total_cells": 27,
+      "visible_cells": 13,
+      "ground_px": 17875
+    },
+    "bxCorner_survey": {
+      "side_sha256": "c91bea1749d93b40eb5dd82711d53e2e57fc55ce35e6bf0a3e12a70ec65a5cb5",
+      "color_sha256": "63883ade05472f2608f5964fd81e83d13201f8357f2bb277c084dcf62d73736b",
+      "strip_sha256": null,
+      "center_depth_mm": 30947,
+      "target_px": 235300,
+      "below_px": 5258,
+      "earlier_below_px": 5258,
+      "empty_inside_strip_px": 2628,
+      "total_cells": 42,
+      "visible_cells": 20,
+      "ground_px": 5737,
+      "marks": {
+        "receipt": {
+          "id": "charlotte_st-elevation",
+          "url": "https://data.cityofnewyork.us/resource/9uxf-ng6q.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.89446915+40.83508871%2C-73.89446915+40.83764610%2C-73.89110188+40.83764610%2C-73.89110188+40.83508871%2C-73.89446915+40.83508871%29%29%27%29&%24limit=1000",
+          "sha256": "8db815207fe575481faff3f653c47c9bd525ff3d9b7beb5b53c5639f8ce2da1f",
+          "utc": "2026-12-27T04:14:19.674062+00:00",
+          "status": 200,
+          "size": 23363
+        },
+        "spots": 79,
+        "hits": [],
+        "missed": 79,
+        "nearest_miss_m": [
+          2.411,
+          "14300052013.0"
+        ]
+      }
+    },
+    "bxCorner_survey-study": {
+      "side_sha256": "7e4e1cb281db6798a1640ebc9423b1c2da4743c838a694310d5b68679c628705",
+      "color_sha256": "1c6d1e265af598577bfc4162a8e3923a68295ca3bc32e6bc377726696be39ec7",
+      "strip_sha256": null,
+      "center_depth_mm": 39057,
+      "target_px": 170948,
+      "below_px": 4431,
+      "earlier_below_px": 4431,
+      "empty_inside_strip_px": 2628,
+      "total_cells": 42,
+      "visible_cells": 20,
+      "ground_px": 5737
+    },
+    "bxFront_survey": {
+      "side_sha256": "42ebe41acdbcff4474251126c40295b4ee7616eac7e18897926c57b189d45214",
+      "color_sha256": "db289dc0ef40f55f5021710a7b6df16f083de4588ff62e357a78217601114327",
+      "strip_sha256": null,
+      "center_depth_mm": 58345,
+      "target_px": 209106,
+      "below_px": 0,
+      "earlier_below_px": 0,
+      "empty_inside_strip_px": 1429,
+      "total_cells": 81,
+      "visible_cells": 54,
+      "ground_px": 23635,
+      "marks": {
+        "receipt": {
+          "id": "charlotte_st-elevation",
+          "url": "https://data.cityofnewyork.us/resource/9uxf-ng6q.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.89446915+40.83508871%2C-73.89446915+40.83764610%2C-73.89110188+40.83764610%2C-73.89110188+40.83508871%2C-73.89446915+40.83508871%29%29%27%29&%24limit=1000",
+          "sha256": "8db815207fe575481faff3f653c47c9bd525ff3d9b7beb5b53c5639f8ce2da1f",
+          "utc": "2026-12-27T04:14:19.674062+00:00",
+          "status": 200,
+          "size": 23363
+        },
+        "spots": 79,
+        "hits": [],
+        "missed": 79,
+        "nearest_miss_m": [
+          26.119,
+          "14300058218.0"
+        ]
+      }
+    },
+    "bxFront_survey-study": {
+      "side_sha256": "2e80782b49abbaa6182f278e190f521c8ceaf8eafca64dfbab082ccc31ebebab",
+      "color_sha256": "224d49045e3e3356f684bd474057fd709e71915030b4c05177fcced7b8398f83",
+      "strip_sha256": null,
+      "center_depth_mm": 67325,
+      "target_px": 132508,
+      "below_px": 0,
+      "earlier_below_px": 0,
+      "empty_inside_strip_px": 1429,
+      "total_cells": 81,
+      "visible_cells": 54,
+      "ground_px": 23635
+    },
+    "bkFront_survey": {
+      "side_sha256": "e24297292d3ec02289343e3b5d5b762b439a573d52927d82e17bfd039d710544",
+      "color_sha256": "177de4fcdc54d62a8898e91f7aed2cdc13fc44df9e2587541ad621f58689e4fb",
+      "strip_sha256": null,
+      "center_depth_mm": 51376,
+      "target_px": 280816,
+      "below_px": 2328,
+      "earlier_below_px": 2328,
+      "empty_inside_strip_px": 7585,
+      "total_cells": 63,
+      "visible_cells": 24,
+      "ground_px": 3728,
+      "marks": {
+        "receipt": {
+          "id": "eastern_pkwy-elevation",
+          "url": "https://data.cityofnewyork.us/resource/9uxf-ng6q.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.96979033+40.67096814%2C-73.96979033+40.67352560%2C-73.96643133+40.67352560%2C-73.96643133+40.67096814%2C-73.96979033+40.67096814%29%29%27%29&%24limit=1000",
+          "sha256": "77bc2ece9919c8c35668e8780ffe695088de697e751529acc05da02aa16f8af6",
+          "utc": "2026-12-27T04:14:19.722248+00:00",
+          "status": 200,
+          "size": 14886
+        },
+        "spots": 68,
+        "hits": [],
+        "missed": 68,
+        "nearest_miss_m": [
+          15.096,
+          "19300059601.0"
+        ]
+      }
+    },
+    "bkFront_survey-study": {
+      "side_sha256": "da02210a0b60d79c803ee69f03c3aad8bdc30a85a6468605f9825e58240e3b64",
+      "color_sha256": "dac932e618f0ef6a64923f1c72dd0f8ede05a750fc2a3e9f6ea1e45b68e5bdf2",
+      "strip_sha256": null,
+      "center_depth_mm": 49662,
+      "target_px": 216692,
+      "below_px": 2328,
+      "earlier_below_px": 2328,
+      "empty_inside_strip_px": 7585,
+      "total_cells": 63,
+      "visible_cells": 20,
+      "ground_px": 3567
+    },
+    "bkWing_survey": {
+      "side_sha256": "49aad2c4f333b11a696a5bea691713fc990074aedaafc91e205302a5b7bcab97",
+      "color_sha256": "781c44c3a956d7378c2e6f2aa49abc9c79e800c045a4538e7bb2dd2ce96b3113",
+      "strip_sha256": null,
+      "center_depth_mm": 56141,
+      "target_px": 250344,
+      "below_px": 0,
+      "earlier_below_px": 0,
+      "empty_inside_strip_px": 4274,
+      "total_cells": 77,
+      "visible_cells": 51,
+      "ground_px": 12604,
+      "marks": {
+        "receipt": {
+          "id": "eastern_pkwy-elevation",
+          "url": "https://data.cityofnewyork.us/resource/9uxf-ng6q.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.96979033+40.67096814%2C-73.96979033+40.67352560%2C-73.96643133+40.67352560%2C-73.96643133+40.67096814%2C-73.96979033+40.67096814%29%29%27%29&%24limit=1000",
+          "sha256": "77bc2ece9919c8c35668e8780ffe695088de697e751529acc05da02aa16f8af6",
+          "utc": "2026-12-27T04:14:19.722248+00:00",
+          "status": 200,
+          "size": 14886
+        },
+        "spots": 68,
+        "hits": [],
+        "missed": 68,
+        "nearest_miss_m": [
+          8.307,
+          "19300136128.0"
+        ]
+      }
+    },
+    "bkWing_survey-study": {
+      "side_sha256": "7d967c56501cf14b9bc54e7e871342af04580ebf92fbdface30db4616f19c34c",
+      "color_sha256": "e629dbc1b620756fb8cae9a35a6070c663ed2914280ffd832f0127a507e6178a",
+      "strip_sha256": null,
+      "center_depth_mm": 56142,
+      "target_px": 181068,
+      "below_px": 0,
+      "earlier_below_px": 0,
+      "empty_inside_strip_px": 4274,
+      "total_cells": 77,
+      "visible_cells": 51,
+      "ground_px": 12604
+    }
+  },
+  "b": {
+    "app": "360a781c9f9399826b79a2fbcd01883a77cc8a361d8391bcf79a235bb1bd4b93",
+    "bxWalk_survey": {
+      "side_sha256": "b7bab11c64113e2c44b988cf1d787144968a2bcc34d4b22f4e23f84a458f25a1",
+      "color_sha256": "65843bf82d25ef92126c99f37ada5ea577529dfd10cd72ffb66e1b602582ff14",
+      "strip_sha256": "b0e580d377d6c13b880c053cc2eddd94b545175e56c5da4154723b92a5221d5d",
+      "center_depth_mm": 20431,
+      "target_px": 281500,
+      "below_px": 0,
+      "earlier_below_px": 0,
+      "empty_inside_strip_px": 0,
+      "total_cells": 27,
+      "visible_cells": 14,
+      "ground_px": 20860,
+      "marks": {
+        "receipt": {
+          "id": "charlotte_st-elevation",
+          "url": "https://data.cityofnewyork.us/resource/9uxf-ng6q.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.89446915+40.83508871%2C-73.89446915+40.83764610%2C-73.89110188+40.83764610%2C-73.89110188+40.83508871%2C-73.89446915+40.83508871%29%29%27%29&%24limit=1000",
+          "sha256": "8db815207fe575481faff3f653c47c9bd525ff3d9b7beb5b53c5639f8ce2da1f",
+          "utc": "2026-12-27T04:14:19.674062+00:00",
+          "status": 200,
+          "size": 23363
+        },
+        "spots": 79,
+        "hits": [],
+        "missed": 79,
+        "nearest_miss_m": [
+          27.058,
+          "14300052033.0"
+        ]
+      }
+    },
+    "bxWalk_survey-study": {
+      "side_sha256": "1fcd3f178f553e1c8ab51a7da454423eca57d0284a4046b995297103275b31ee",
+      "color_sha256": "37b18f0adabc1583d06dca18a61614e6793f656ed1959f9c9acd4af92bba81ea",
+      "strip_sha256": "b0e580d377d6c13b880c053cc2eddd94b545175e56c5da4154723b92a5221d5d",
+      "center_depth_mm": 29354,
+      "target_px": 273832,
+      "below_px": 0,
+      "earlier_below_px": 0,
+      "empty_inside_strip_px": 0,
+      "total_cells": 27,
+      "visible_cells": 14,
+      "ground_px": 20860
+    },
+    "bxCorner_survey": {
+      "side_sha256": "cb43634783f8229e160b5bfbc90eb034e7a73efae7fce8c561fd6b111e56828d",
+      "color_sha256": "0e2c998eb3104d8fd6a9a1cc88874b53ced57832be9fdf040e0aa843e5fafc14",
+      "strip_sha256": "45269e8e1c4627457903d05374a3dc89ccaedea9c71953f8e1b4dfc956d068bf",
+      "center_depth_mm": 30947,
+      "target_px": 235300,
+      "below_px": 5258,
+      "earlier_below_px": 5258,
+      "empty_inside_strip_px": 642,
+      "total_cells": 42,
+      "visible_cells": 20,
+      "ground_px": 7776,
+      "marks": {
+        "receipt": {
+          "id": "charlotte_st-elevation",
+          "url": "https://data.cityofnewyork.us/resource/9uxf-ng6q.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.89446915+40.83508871%2C-73.89446915+40.83764610%2C-73.89110188+40.83764610%2C-73.89110188+40.83508871%2C-73.89446915+40.83508871%29%29%27%29&%24limit=1000",
+          "sha256": "8db815207fe575481faff3f653c47c9bd525ff3d9b7beb5b53c5639f8ce2da1f",
+          "utc": "2026-12-27T04:14:19.674062+00:00",
+          "status": 200,
+          "size": 23363
+        },
+        "spots": 79,
+        "hits": [],
+        "missed": 79,
+        "nearest_miss_m": [
+          2.411,
+          "14300052013.0"
+        ]
+      }
+    },
+    "bxCorner_survey-study": {
+      "side_sha256": "44a54694d24380fcc7edbd71217814fa2e05e20d43c8f2581376d860b6657a1a",
+      "color_sha256": "4cc7071bf14e6bea3a365c128fd7dabf21f7fb00b6f2f20d9ad441a70140f398",
+      "strip_sha256": "fb30fc44ad9d8f65bbdd46aefe3a1ecbfa6c2828c5fb88911ad09c9dcfb545cb",
+      "center_depth_mm": 39057,
+      "target_px": 170948,
+      "below_px": 4431,
+      "earlier_below_px": 4431,
+      "empty_inside_strip_px": 642,
+      "total_cells": 42,
+      "visible_cells": 20,
+      "ground_px": 7776
+    },
+    "bxFront_survey": {
+      "side_sha256": "acbe0e6f1db72733751ec884495d30bd1c00161789c20dd30afa872bba1d93f0",
+      "color_sha256": "a8a87106e3df217c7a737ece0264e7f4fd81c4daea0fe8af2a4daf66092cc5d9",
+      "strip_sha256": "cd2741d91b8a2a89ff528e08d0dc8a263cae911d6d87dcb95abc9a0a39423069",
+      "center_depth_mm": 58345,
+      "target_px": 209106,
+      "below_px": 0,
+      "earlier_below_px": 0,
+      "empty_inside_strip_px": 0,
+      "total_cells": 81,
+      "visible_cells": 58,
+      "ground_px": 25090,
+      "marks": {
+        "receipt": {
+          "id": "charlotte_st-elevation",
+          "url": "https://data.cityofnewyork.us/resource/9uxf-ng6q.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.89446915+40.83508871%2C-73.89446915+40.83764610%2C-73.89110188+40.83764610%2C-73.89110188+40.83508871%2C-73.89446915+40.83508871%29%29%27%29&%24limit=1000",
+          "sha256": "8db815207fe575481faff3f653c47c9bd525ff3d9b7beb5b53c5639f8ce2da1f",
+          "utc": "2026-12-27T04:14:19.674062+00:00",
+          "status": 200,
+          "size": 23363
+        },
+        "spots": 79,
+        "hits": [],
+        "missed": 79,
+        "nearest_miss_m": [
+          26.119,
+          "14300058218.0"
+        ]
+      }
+    },
+    "bxFront_survey-study": {
+      "side_sha256": "8c00ae7091ba8c9502a5194bbb37c072f60815656d47cbad78e91482547814ff",
+      "color_sha256": "363feb873064cedfc87f4600b782f5e02a06ce1cbdbe8e4b2ea7de77cffe980e",
+      "strip_sha256": "cd2741d91b8a2a89ff528e08d0dc8a263cae911d6d87dcb95abc9a0a39423069",
+      "center_depth_mm": 67325,
+      "target_px": 132508,
+      "below_px": 0,
+      "earlier_below_px": 0,
+      "empty_inside_strip_px": 0,
+      "total_cells": 81,
+      "visible_cells": 58,
+      "ground_px": 25090
+    },
+    "bkFront_survey": {
+      "side_sha256": "7f3b6d8e1f04dc1fbf37b2e4addc8240e30fa0994b30175d8aad0991038c83f1",
+      "color_sha256": "7f39c0de730a32da741f1caffcb0b307305782d9cec9adbfb81e21d7556be15c",
+      "strip_sha256": "d9283b11b32952464c18d1cad1372e3dd130c2e9ec1e78b380390f988d2e358f",
+      "center_depth_mm": 51376,
+      "target_px": 280898,
+      "below_px": 2328,
+      "earlier_below_px": 2328,
+      "empty_inside_strip_px": 6014,
+      "total_cells": 63,
+      "visible_cells": 24,
+      "ground_px": 5255,
+      "marks": {
+        "receipt": {
+          "id": "eastern_pkwy-elevation",
+          "url": "https://data.cityofnewyork.us/resource/9uxf-ng6q.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.96979033+40.67096814%2C-73.96979033+40.67352560%2C-73.96643133+40.67352560%2C-73.96643133+40.67096814%2C-73.96979033+40.67096814%29%29%27%29&%24limit=1000",
+          "sha256": "77bc2ece9919c8c35668e8780ffe695088de697e751529acc05da02aa16f8af6",
+          "utc": "2026-12-27T04:14:19.722248+00:00",
+          "status": 200,
+          "size": 14886
+        },
+        "spots": 68,
+        "hits": [],
+        "missed": 68,
+        "nearest_miss_m": [
+          15.096,
+          "19300059601.0"
+        ]
+      }
+    },
+    "bkFront_survey-study": {
+      "side_sha256": "53e4b073c2bf1bb2ba10a7c9db623e85cc4c839a3077b9d6e075eef436d7b83d",
+      "color_sha256": "f0c02cb56f0eac1a296d88293a80a5e3bd6f6aeb0233e282517018ea586e0c3d",
+      "strip_sha256": "d9283b11b32952464c18d1cad1372e3dd130c2e9ec1e78b380390f988d2e358f",
+      "center_depth_mm": 49662,
+      "target_px": 216774,
+      "below_px": 2328,
+      "earlier_below_px": 2328,
+      "empty_inside_strip_px": 6014,
+      "total_cells": 63,
+      "visible_cells": 19,
+      "ground_px": 5094
+    },
+    "bkWing_survey": {
+      "side_sha256": "f6f29fdf074c03a68397fba4d12d0f1f3b0dc6c97fad1f61ccd9c053256a9952",
+      "color_sha256": "813930f6c426f0d7bc43b34e1aef443da46b7a62c13d0fabd3bb275a88d675db",
+      "strip_sha256": "31131414eaa77381a752bbb3f5277660fa254a9a91f312d6e13c9e9ea0b8c146",
+      "center_depth_mm": 56141,
+      "target_px": 250344,
+      "below_px": 0,
+      "earlier_below_px": 0,
+      "empty_inside_strip_px": 1332,
+      "total_cells": 77,
+      "visible_cells": 61,
+      "ground_px": 15781,
+      "marks": {
+        "receipt": {
+          "id": "eastern_pkwy-elevation",
+          "url": "https://data.cityofnewyork.us/resource/9uxf-ng6q.json?%24select=%2A&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.96979033+40.67096814%2C-73.96979033+40.67352560%2C-73.96643133+40.67352560%2C-73.96643133+40.67096814%2C-73.96979033+40.67096814%29%29%27%29&%24limit=1000",
+          "sha256": "77bc2ece9919c8c35668e8780ffe695088de697e751529acc05da02aa16f8af6",
+          "utc": "2026-12-27T04:14:19.722248+00:00",
+          "status": 200,
+          "size": 14886
+        },
+        "spots": 68,
+        "hits": [],
+        "missed": 68,
+        "nearest_miss_m": [
+          8.307,
+          "19300136128.0"
+        ]
+      }
+    },
+    "bkWing_survey-study": {
+      "side_sha256": "ab889842b80aa182c4413531b3b281ef8cf7e89a63da5c4f44aa1ae6fe23c333",
+      "color_sha256": "52b36f2471a2380a72629de837107b7112a09f31a520efe4ee29c5fb15b3007f",
+      "strip_sha256": "31131414eaa77381a752bbb3f5277660fa254a9a91f312d6e13c9e9ea0b8c146",
+      "center_depth_mm": 56142,
+      "target_px": 181068,
+      "below_px": 0,
+      "earlier_below_px": 0,
+      "empty_inside_strip_px": 1332,
+      "total_cells": 77,
+      "visible_cells": 61,
+      "ground_px": 15781
+    }
+  },
+  "target_change": {
+    "bxWalk_survey": {
+      "lost": 0,
+      "gained": 0,
+      "source_ids": [],
+      "bounds": []
+    },
+    "bxWalk_survey-study": {
+      "lost": 0,
+      "gained": 0,
+      "source_ids": [],
+      "bounds": []
+    },
+    "bxCorner_survey": {
+      "lost": 0,
+      "gained": 0,
+      "source_ids": [],
+      "bounds": []
+    },
+    "bxCorner_survey-study": {
+      "lost": 0,
+      "gained": 0,
+      "source_ids": [],
+      "bounds": []
+    },
+    "bxFront_survey": {
+      "lost": 0,
+      "gained": 0,
+      "source_ids": [],
+      "bounds": []
+    },
+    "bxFront_survey-study": {
+      "lost": 0,
+      "gained": 0,
+      "source_ids": [],
+      "bounds": []
+    },
+    "bkFront_survey": {
+      "lost": 0,
+      "gained": 82,
+      "source_ids": [
+        10032,
+        10035,
+        10037,
+        10041,
+        10043
+      ],
+      "bounds": [
+        280,
+        398,
+        443,
+        399
+      ]
+    },
+    "bkFront_survey-study": {
+      "lost": 0,
+      "gained": 82,
+      "source_ids": [
+        10032,
+        10035,
+        10037,
+        10041,
+        10043
+      ],
+      "bounds": [
+        280,
+        398,
+        443,
+        399
+      ]
+    },
+    "bkWing_survey": {
+      "lost": 0,
+      "gained": 0,
+      "source_ids": [],
+      "bounds": []
+    },
+    "bkWing_survey-study": {
+      "lost": 0,
+      "gained": 0,
+      "source_ids": [],
+      "bounds": []
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+ "base":"e28baf425e7149aad1b361bfc5709ed3a3044aaa",
+ "question":"Can an optional rail illustration be mistaken for evidence when it survives year, layer or pilot changes or crosses the comparison mask?",
+ "status":"Private. R1 open. No date, opening, alignment or service promotion.",
+ "program":["V-BX-06","V-BK-09"],
+ "fixtures":"Use the built pilot application to check default, changes, re-entry and cross-pilot state. Also compile the same MapLayerEngine in isolation over the same DEM and KTX2 files. Set all illumination controls equal, streetscape 100%, north up 640x480. Bronx approximate trace crossing at original pixel 467,509, 260 m wide. Brooklyn west end at 610,577, 300 m. These are diagnostic cameras only. Do not infer public sidewalk or historical placement.",
+ "test":"Pair off and requested on at 1899, 1900, 1924, 1940, 1941, 1948, 1950, 1951. Use 1924 primary for dates and also test 1951, 1996, 2024 primary. Compare full 2024 swipe, vertical center, circular center and untouched primary at fixed 1924. Pixel-difference masks must be empty in all forbidden regions and nonempty in positive controls. Test zero detail, year and layer roundtrips without re-enabling. Verify unaffected off passes. Never mask edge failures.",
+ "proposed":"Only the 1924 primary image is within the prior simulator time span. Require a fresh explicit opt-in and a persistent Class C warning, and keep the 2024 comparison clear. Retain 1900 through 1950 as demonstration bounds only. Unverified surface alignments are hypotheses, including the unsupported eastbound one. Compare period records and distinguish modes.",
+ "accepted":false,"public":false
+}

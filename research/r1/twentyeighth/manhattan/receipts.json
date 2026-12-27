@@ -1,0 +1,795 @@
+{
+  "blocked": [
+    {
+      "url": "https://www.loc.gov/resource/sn83030213/1856-07-05/ed-1/?fo=json",
+      "status": 403,
+      "sha256": null,
+      "note": "No usable item. No copy or retry."
+    }
+  ],
+  "archive": [
+    {
+      "id": "br103",
+      "url": "https://archive.org/download/atlasofboroughof00gwbr_3/page/n103.jpg",
+      "utc": "2026-12-27T12:16:58.766274+00:00",
+      "status": 200,
+      "bytes": 1221997,
+      "sha256": "04ff14a7902983fb50af6974577470e3f2231d93ef179fd90b32dd720f9df3cc"
+    },
+    {
+      "id": "br104",
+      "url": "https://archive.org/download/atlasofboroughof00gwbr_3/page/n104.jpg",
+      "utc": "2026-12-27T12:17:05.326897+00:00",
+      "status": 200,
+      "bytes": 1087805,
+      "sha256": "70a8ff70475cc02e307adfc05952e88b6e7fbe6e95c4c311cbf4303736174ead"
+    },
+    {
+      "id": "br107",
+      "url": "https://archive.org/download/atlasofboroughof00gwbr_3/page/n107.jpg",
+      "utc": "2026-12-27T12:16:03.834856+00:00",
+      "status": 200,
+      "bytes": 1187557,
+      "sha256": "c4bef073555dbb6efec76b9fb40b9b26921862c870dadc6b83a2ce4b97353236"
+    },
+    {
+      "id": "br108",
+      "url": "https://archive.org/download/atlasofboroughof00gwbr_3/page/n108.jpg",
+      "utc": "2026-12-27T12:16:10.232181+00:00",
+      "status": 200,
+      "bytes": 980363,
+      "sha256": "1584ce9f7acf90b9f61b11d999545b337b4ad3e6bda65db96c9592653d0f7d4a"
+    },
+    {
+      "id": "brom",
+      "url": "https://archive.org/metadata/atlasofboroughof00gwbr_3",
+      "utc": "2026-12-27T12:14:17.912708+00:00",
+      "status": 200,
+      "bytes": 76722,
+      "sha256": "70f730484312fa51af16d075230f71b9a00bb96975428d2b175d280ce97782d9"
+    },
+    {
+      "id": "brom118",
+      "url": "https://archive.org/download/atlasofboroughof00gwbr_3/page/n118.jpg",
+      "utc": "2026-12-27T12:14:28.593922+00:00",
+      "status": 200,
+      "bytes": 1161910,
+      "sha256": "4ee9de97f01a61ca2c3489ea865507f50d20d42ae46768a93b289ea76628b4c1"
+    },
+    {
+      "id": "bronze",
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28New+AND+York+AND+%28sculpture+OR+monuments+OR+statues+OR+memorials%29%29+AND+year%3A%5B1856+TO+1928%5D+AND+mediatype%3Atexts+AND+year%3A%5B1840+TO+1930%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=75",
+      "utc": "2026-12-27T12:14:44.642190+00:00",
+      "status": 200,
+      "bytes": 16988,
+      "sha256": "a687fd304b44f22ea177419c98b69cca59049cf158af2e8285bc0310da807ded"
+    },
+    {
+      "id": "brown",
+      "url": "https://archive.org/metadata/jstor-25526759",
+      "utc": "2026-12-27T12:14:29.607327+00:00",
+      "status": 200,
+      "bytes": 5946,
+      "sha256": "896f431e58243f555254b44f4b3092af533113c822b13fa621d167cb2f73868c"
+    },
+    {
+      "id": "clarke",
+      "url": "https://archive.org/metadata/clarkestephenson00durs",
+      "utc": "2026-12-27T12:15:43.454722+00:00",
+      "status": 200,
+      "bytes": 16529,
+      "sha256": "0ca35f47976e691385fe1910f310989a6c37c3b59cfe9821e6d390d49ae22ae2"
+    },
+    {
+      "id": "clarke.txt",
+      "url": "https://archive.org/download/clarkestephenson00durs/clarkestephenson00durs_djvu.txt",
+      "utc": "2026-12-27T12:15:49.840947+00:00",
+      "status": 200,
+      "bytes": 58501,
+      "sha256": "f9d108dfb2f1d91f54702e5298551e0fb5bfe6dc4e2b6fa8867e75462bfdee3d"
+    },
+    {
+      "id": "grant",
+      "url": "https://archive.org/metadata/gratitudetogengr00newy",
+      "utc": "2026-12-27T12:14:32.145716+00:00",
+      "status": 200,
+      "bytes": 14802,
+      "sha256": "0363fb4a320ec882f54375587d97ced5438f82be0cc4d88259b54c1b1721c99d"
+    },
+    {
+      "id": "grant.txt",
+      "url": "https://archive.org/download/gratitudetogengr00newy/gratitudetogengr00newy_djvu.txt",
+      "utc": "2026-12-27T12:14:33.215975+00:00",
+      "status": 200,
+      "bytes": 51696,
+      "sha256": "7dc66592eec63a89a30c968769b884cf46d9c5f181d60ada3e6cee76cd1d573f"
+    },
+    {
+      "id": "guide",
+      "url": "https://archive.org/advancedsearch.php?q=%28title%3A%28%22New+York%22+AND+%22guide%22%29+AND+year%3A%5B1856+TO+1865%5D%29+AND+mediatype%3Atexts+AND+year%3A%5B1840+TO+1930%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=75",
+      "utc": "2026-12-27T12:14:44.019594+00:00",
+      "status": 200,
+      "bytes": 4152,
+      "sha256": "e5cfd9a02b6d5ed3429a0d1824e2624798692fe2d8c2463dd0f56c126589ceac"
+    },
+    {
+      "id": "j4",
+      "url": "https://archive.org/metadata/sim_new-york-times_1856-07-04_5_1496",
+      "utc": "2026-12-27T12:14:38.155739+00:00",
+      "status": 200,
+      "bytes": 11495,
+      "sha256": "ccaab23c819338b67c72d22361b1eeef4f2c684b0c855f6dedc0b8ad66503e9a"
+    },
+    {
+      "id": "j4.txt",
+      "url": "https://archive.org/download/sim_new-york-times_1856-07-04_5_1496/sim_new-york-times_1856-07-04_5_1496_djvu.txt",
+      "utc": "2026-12-27T12:14:39.258343+00:00",
+      "status": 200,
+      "bytes": 22125,
+      "sha256": "79115d0f29d1be92e56e7539da9f2ab2a56aa871e1731c56ff5d45b3834ec025"
+    },
+    {
+      "id": "j7",
+      "url": "https://archive.org/metadata/sim_new-york-times_1856-07-07_5_1497",
+      "utc": "2026-12-27T12:14:40.791448+00:00",
+      "status": 200,
+      "bytes": 11680,
+      "sha256": "318c97ccef15198312c4d68e27061b8070ad050e1e8f3b058d4fe8695252f9d7"
+    },
+    {
+      "id": "j7.txt",
+      "url": "https://archive.org/download/sim_new-york-times_1856-07-07_5_1497/sim_new-york-times_1856-07-07_5_1497_djvu.txt",
+      "utc": "2026-12-27T12:14:41.697995+00:00",
+      "status": 200,
+      "bytes": 31105,
+      "sha256": "b327625132761705fcd2b77673b6c529291c587daa558b354b3852cc45c460d4"
+    },
+    {
+      "id": "j8",
+      "url": "https://archive.org/metadata/sim_new-york-times_1856-07-08_5_1498",
+      "utc": "2026-12-27T12:14:42.669747+00:00",
+      "status": 200,
+      "bytes": 11668,
+      "sha256": "0a4fa709cc7c36526e151e81543134e0bb43cac5edd4da295b75260af0c2382e"
+    },
+    {
+      "id": "j8.txt",
+      "url": "https://archive.org/download/sim_new-york-times_1856-07-08_5_1498/sim_new-york-times_1856-07-08_5_1498_djvu.txt",
+      "utc": "2026-12-27T12:14:43.574527+00:00",
+      "status": 200,
+      "bytes": 31045,
+      "sha256": "0be4d615ae5ffe7783f198a6e6ae2a10061640ff045c2609d70a0f256fad9eec"
+    },
+    {
+      "id": "lau",
+      "url": "https://archive.org/advancedsearch.php?q=%28%22Margaret+Louisa+Home%22+OR+title%3A%28%22Christian+Association%22+AND+%22New+York%22+AND+%22Women%22%29%29+AND+mediatype%3Atexts+AND+year%3A%5B1840+TO+1930%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=75",
+      "utc": "2026-12-27T12:13:40.161254+00:00",
+      "status": 200,
+      "bytes": 862,
+      "sha256": "11e2dbcdf0721aed2cf7aa9655b935cc1d4ece4d7453be94a3d1d3b95d6eaa43"
+    },
+    {
+      "id": "lin",
+      "url": "https://archive.org/metadata/statuesblinc",
+      "utc": "2026-12-27T12:14:30.714482+00:00",
+      "status": 200,
+      "bytes": 23405,
+      "sha256": "4f2bd6ad3c656b2dfffec755aeb9f0a9ffe24d3d857dc91687c1bbab3a431ba3"
+    },
+    {
+      "id": "meet",
+      "url": "https://archive.org/metadata/proceedingsatmas00newy",
+      "utc": "2026-12-27T12:14:15.716250+00:00",
+      "status": 200,
+      "bytes": 30825,
+      "sha256": "c1e35dc464718d985315783849f746c8526a40e35f2149ef2f5fd4e73a815d68"
+    },
+    {
+      "id": "meet.txt",
+      "url": "https://archive.org/download/proceedingsatmas00newy/proceedingsatmas00newy_djvu.txt",
+      "utc": "2026-12-27T12:14:17.145268+00:00",
+      "status": 200,
+      "bytes": 385935,
+      "sha256": "b245cfff25658ff26da0d3602e55e68a7a0fb0c8c4936c567529f278b26f5893"
+    },
+    {
+      "id": "miller",
+      "url": "https://archive.org/metadata/millersnewyorkas1864newy",
+      "utc": "2026-12-27T12:15:33.217031+00:00",
+      "status": 200,
+      "bytes": 44866,
+      "sha256": "44d72988ada64a3ba2568fa10b35e10e6f4b06df368fb89d704446d950e50d75"
+    },
+    {
+      "id": "miller.n",
+      "url": "https://archive.org/download/millersnewyorkas1864newy/millersnewyorkas1864newy_page_numbers.json",
+      "utc": "2026-12-27T12:15:55.682201+00:00",
+      "status": 200,
+      "bytes": 35389,
+      "sha256": "fed8e3b78f5312e887fd851a371ef0a76efd394a9287c8c606403808c33e5900"
+    },
+    {
+      "id": "miller.txt",
+      "url": "https://archive.org/download/millersnewyorkas1864newy/millersnewyorkas1864newy_djvu.txt",
+      "utc": "2026-12-27T12:15:34.564489+00:00",
+      "status": 200,
+      "bytes": 254930,
+      "sha256": "c5efd67577eb8a6565e624b7cbcd564aef7954255bb738f5d0ee2e5e4607f5bc"
+    },
+    {
+      "id": "miller10.jpg",
+      "url": "https://archive.org/download/millersnewyorkas1864newy/page/n10.jpg",
+      "utc": "2026-12-27T12:18:07.976474+00:00",
+      "status": 200,
+      "bytes": 909098,
+      "sha256": "e2e0cd8319b7a11dea041ab817ed4f515d0af993a3bdb1cf72ba0414e5f5f0e1"
+    },
+    {
+      "id": "miller188.jpg",
+      "url": "https://archive.org/download/millersnewyorkas1864newy/page/n188.jpg",
+      "utc": "2026-12-27T12:16:47.407941+00:00",
+      "status": 200,
+      "bytes": 985268,
+      "sha256": "44db5438437e7850536ed46b84968be6a0d6004a02459a2b604fae2d83292014"
+    },
+    {
+      "id": "miller38.jpg",
+      "url": "https://archive.org/download/millersnewyorkas1864newy/page/n38.jpg",
+      "utc": "2026-12-27T12:16:48.631352+00:00",
+      "status": 200,
+      "bytes": 1535555,
+      "sha256": "c91569bac55df123bb591cd9216de2736c194b6da0e378d196d8e4245c2cd731"
+    },
+    {
+      "id": "miller39.jpg",
+      "url": "https://archive.org/download/millersnewyorkas1864newy/page/n39.jpg",
+      "utc": "2026-12-27T12:16:49.607888+00:00",
+      "status": 200,
+      "bytes": 437984,
+      "sha256": "7befcdcf05b08110b9acefcd1b201665443bcc2a8c17e85a98f294ee9b602dd7"
+    },
+    {
+      "id": "miller6.jpg",
+      "url": "https://archive.org/download/millersnewyorkas1864newy/page/n6.jpg",
+      "utc": "2026-12-27T12:18:54.557599+00:00",
+      "status": 200,
+      "bytes": 766431,
+      "sha256": "dcd4dff93537fcb41fe5056af462e2d3a366cc59681c76649af8d5cf028cabd4"
+    },
+    {
+      "id": "miller8.jpg",
+      "url": "https://archive.org/download/millersnewyorkas1864newy/page/n8.jpg",
+      "utc": "2026-12-27T12:18:06.830555+00:00",
+      "status": 200,
+      "bytes": 857600,
+      "sha256": "6871d557f9e5a735a65aef238d3bdd84752915bb8d9bc157fa6ec1f22124aee7"
+    },
+    {
+      "id": "mon",
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22statues%22+AND+%22New+York%22%29+AND+mediatype%3Atexts+AND+year%3A%5B1840+TO+1930%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=75",
+      "utc": "2026-12-27T12:13:40.446203+00:00",
+      "status": 200,
+      "bytes": 1087,
+      "sha256": "0b736598a85e4fda948cc2550f21b2f7fcce4020be86c915d3658f30b069f2db"
+    },
+    {
+      "id": "n2",
+      "url": "https://archive.org/metadata/nelsonsguidetoci00newy",
+      "utc": "2026-12-27T12:16:36.737683+00:00",
+      "status": 200,
+      "bytes": 24538,
+      "sha256": "7a26f99ff51644553aec8127d5d436db328e2297e579731cd6f8c68f55939652"
+    },
+    {
+      "id": "n2.n",
+      "url": "https://archive.org/download/nelsonsguidetoci00newy/nelsonsguidetoci00newy_page_numbers.json",
+      "utc": "2026-12-27T12:16:40.346060+00:00",
+      "status": 200,
+      "bytes": 15719,
+      "sha256": "0e7853e71c7f653ce01befe1b6a5a5c13c2f84ed72a603009c708c92d798f981"
+    },
+    {
+      "id": "n3",
+      "url": "https://archive.org/metadata/bub_gb_G97FGnyYEYEC",
+      "utc": "2026-12-27T12:16:41.352612+00:00",
+      "status": 200,
+      "bytes": 6746,
+      "sha256": "2b19eb7a1407ef8d38a4ed0ddb22b75ab8b8bb388520f3d33c6ed6cba995b9d2"
+    },
+    {
+      "id": "n3.n",
+      "url": "https://archive.org/download/bub_gb_G97FGnyYEYEC/bub_gb_G97FGnyYEYEC_page_numbers.json",
+      "utc": "2026-12-27T12:16:42.467289+00:00",
+      "status": 404,
+      "bytes": 146,
+      "sha256": "55f7d9e99b8e2d4e0e193b2f0275501e6d9c1ebd29cadbea6a0da48a8587e3e0"
+    },
+    {
+      "id": "n4",
+      "url": "https://archive.org/metadata/viaggidiamerigo00canogoog",
+      "utc": "2026-12-27T12:16:48.809886+00:00",
+      "status": 200,
+      "bytes": 5713,
+      "sha256": "b3d1dc43c3bdf950ece2366fe5460e55f62077938b3d1827d55cc7823535e485"
+    },
+    {
+      "id": "n4.n",
+      "url": "https://archive.org/download/viaggidiamerigo00canogoog/viaggidiamerigo00canogoog_page_numbers.json",
+      "utc": "2026-12-27T12:16:50.073515+00:00",
+      "status": 404,
+      "bytes": 146,
+      "sha256": "55f7d9e99b8e2d4e0e193b2f0275501e6d9c1ebd29cadbea6a0da48a8587e3e0"
+    },
+    {
+      "id": "nels",
+      "url": "https://archive.org/metadata/nelsonsguidetoci00thom",
+      "utc": "2026-12-27T12:15:25.867555+00:00",
+      "status": 200,
+      "bytes": 22460,
+      "sha256": "f3765faa29acfa680451a125a72bba8d6a299d271c1e840fb4385e5df7661b46"
+    },
+    {
+      "id": "nels.n",
+      "url": "https://archive.org/download/nelsonsguidetoci00thom/nelsonsguidetoci00thom_page_numbers.json",
+      "utc": "2026-12-27T12:15:52.848624+00:00",
+      "status": 200,
+      "bytes": 11917,
+      "sha256": "d0439f3c694106ce9f7f2546d5771cbb8249be81930a7606725bd1ce1e522fda"
+    },
+    {
+      "id": "nels.txt",
+      "url": "https://archive.org/download/nelsonsguidetoci00thom/nelsonsguidetoci00thom_djvu.txt",
+      "utc": "2026-12-27T12:15:27.947320+00:00",
+      "status": 200,
+      "bytes": 108222,
+      "sha256": "9a8bcc25048f5e7d2bb08c9ec648a95dc16575a9278c4ba13df4a4c239ddc011"
+    },
+    {
+      "id": "nels0.jpg",
+      "url": "https://archive.org/download/nelsonsguidetoci00thom/page/n0.jpg",
+      "utc": "2026-12-27T12:16:52.556762+00:00",
+      "status": 200,
+      "bytes": 219706,
+      "sha256": "a930bfb982f6437dbd9895d2ecbf123b4065a056e2bb37ced3fd68205445a0bb"
+    },
+    {
+      "id": "nels2.jpg",
+      "url": "https://archive.org/download/nelsonsguidetoci00thom/page/n2.jpg",
+      "utc": "2026-12-27T12:18:03.999324+00:00",
+      "status": 200,
+      "bytes": 481953,
+      "sha256": "1d2ab1f377f63aa2f52c15332c785578645c542dcf4f1bc72e56343ce1cae4bc"
+    },
+    {
+      "id": "nels4.jpg",
+      "url": "https://archive.org/download/nelsonsguidetoci00thom/page/n4.jpg",
+      "utc": "2026-12-27T12:18:04.958386+00:00",
+      "status": 200,
+      "bytes": 258025,
+      "sha256": "b90b94e805b2235c99e93f8fdaf7452fe403ad5572a422179c83b1e6264ce0ce"
+    },
+    {
+      "id": "nels42.jpg",
+      "url": "https://archive.org/download/nelsonsguidetoci00thom/page/n42.jpg",
+      "utc": "2026-12-27T12:16:51.530827+00:00",
+      "status": 200,
+      "bytes": 502507,
+      "sha256": "7a40e606e5466c0bd98120251b8f1a4a18be195cd9d9196274a9a97dd04789f1"
+    },
+    {
+      "id": "news",
+      "url": "https://archive.org/metadata/sim_new-york-times_1856-07-05_5_1497",
+      "utc": "2026-12-27T12:14:09.409841+00:00",
+      "status": 200,
+      "bytes": 11491,
+      "sha256": "5c01715be93e8f36edf4c6c3adae29fb1114c04fd1f8e9771cc98e91aa2faffa"
+    },
+    {
+      "id": "news.txt",
+      "url": "https://archive.org/download/sim_new-york-times_1856-07-05_5_1497/sim_new-york-times_1856-07-05_5_1497_djvu.txt",
+      "utc": "2026-12-27T12:14:11.559629+00:00",
+      "status": 200,
+      "bytes": 17344,
+      "sha256": "b99e762a17f14e76cfb341590bcefff1a068a3f9e384024f347fff4a77f74b3b"
+    },
+    {
+      "id": "orb",
+      "url": "https://archive.org/metadata/obsequiesofabrah00citi",
+      "utc": "2026-12-27T12:14:37.174611+00:00",
+      "status": 200,
+      "bytes": 17079,
+      "sha256": "5af4e9f750bedbdcf3fdc3b6a794d2dedba491ee6d60b22fcdf0042f82aa7c76"
+    },
+    {
+      "id": "orb.txt",
+      "url": "https://archive.org/download/obsequiesofabrah00citi/obsequiesofabrah00citi_djvu.txt",
+      "utc": "2026-12-27T12:14:38.449580+00:00",
+      "status": 500,
+      "bytes": 170,
+      "sha256": "9e93ecf12d78a8c4c278708706bd249fe086983fb28f82eb880f5c7795043962"
+    },
+    {
+      "id": "phelp",
+      "url": "https://archive.org/metadata/phelpsstrangersc00phel",
+      "utc": "2026-12-27T12:15:22.785504+00:00",
+      "status": 200,
+      "bytes": 25381,
+      "sha256": "edc15ab9938d4db6caf8eee5f60768ed7edaa8222237342b339ba7b258b42925"
+    },
+    {
+      "id": "phelp.n",
+      "url": "https://archive.org/download/phelpsstrangersc00phel/phelpsstrangersc00phel_page_numbers.json",
+      "utc": "2026-12-27T12:15:55.027784+00:00",
+      "status": 200,
+      "bytes": 15243,
+      "sha256": "01f9df816971d8172a7c59e6c3aa07fddacb42ad2031f53cfc81e8615081c202"
+    },
+    {
+      "id": "phelp.txt",
+      "url": "https://archive.org/download/phelpsstrangersc00phel/phelpsstrangersc00phel_djvu.txt",
+      "utc": "2026-12-27T12:15:24.503270+00:00",
+      "status": 200,
+      "bytes": 153177,
+      "sha256": "b814b9e7436e6bc75e50bd6376aa3c1b7918cef178fd5db2bd5dbd6f20ea8c4f"
+    },
+    {
+      "id": "phelp10.jpg",
+      "url": "https://archive.org/download/phelpsstrangersc00phel/page/n10.jpg",
+      "utc": "2026-12-27T12:18:11.506575+00:00",
+      "status": 200,
+      "bytes": 340795,
+      "sha256": "ba218d947ce1235ee7452027badb60e8533c153d75cb4f2197939886b248122e"
+    },
+    {
+      "id": "phelp12.jpg",
+      "url": "https://archive.org/download/phelpsstrangersc00phel/page/n12.jpg",
+      "utc": "2026-12-27T12:18:59.758554+00:00",
+      "status": 200,
+      "bytes": 478480,
+      "sha256": "e84a73837c76166e11c925c055377932170af0313286ecae28c54dbaa0f6fb9c"
+    },
+    {
+      "id": "phelp13.jpg",
+      "url": "https://archive.org/download/phelpsstrangersc00phel/page/n13.jpg",
+      "utc": "2026-12-27T12:19:04.970814+00:00",
+      "status": 200,
+      "bytes": 582040,
+      "sha256": "e07582d79fa5bab827a07eaa741d0176244acadaf8250abb9eaa59675748cd47"
+    },
+    {
+      "id": "phelp35.jpg",
+      "url": "https://archive.org/download/phelpsstrangersc00phel/page/n35.jpg",
+      "utc": "2026-12-27T12:18:14.166744+00:00",
+      "status": 200,
+      "bytes": 689767,
+      "sha256": "0e0c0f3fdd6b5828db0ca10eaefbfd118c901a7e871a5047de5d6304635f7b1e"
+    },
+    {
+      "id": "phelp36.jpg",
+      "url": "https://archive.org/download/phelpsstrangersc00phel/page/n36.jpg",
+      "utc": "2026-12-27T12:18:15.605057+00:00",
+      "status": 200,
+      "bytes": 809325,
+      "sha256": "6592cce4de038cbe59cb1792ffd55b68df85b1177b7581d474bc65e3ec637598"
+    },
+    {
+      "id": "phelp57.jpg",
+      "url": "https://archive.org/download/phelpsstrangersc00phel/page/n57.jpg",
+      "utc": "2026-12-27T12:16:39.867538+00:00",
+      "status": 200,
+      "bytes": 823534,
+      "sha256": "9f175008414a98a314d2118d1af66411095dd15458ae8113e825231836a23a4e"
+    },
+    {
+      "id": "phelp58.jpg",
+      "url": "https://archive.org/download/phelpsstrangersc00phel/page/n58.jpg",
+      "utc": "2026-12-27T12:16:41.741911+00:00",
+      "status": 200,
+      "bytes": 722802,
+      "sha256": "c22b728a3dc82c8f69ab3d2fc037664f68dfdae002fda11ab3b05ad88b199ad5"
+    },
+    {
+      "id": "phelp8.jpg",
+      "url": "https://archive.org/download/phelpsstrangersc00phel/page/n8.jpg",
+      "utc": "2026-12-27T12:16:45.183820+00:00",
+      "status": 200,
+      "bytes": 329182,
+      "sha256": "816732d63ba7d29341632d569a8813643c4b64b5f96af603c038988000f16da9"
+    },
+    {
+      "id": "st4.jpg",
+      "url": "https://archive.org/download/statuesofnewyork0000salt/page/n4.jpg",
+      "utc": "2026-12-27T12:15:37.912929+00:00",
+      "status": 200,
+      "bytes": 297301,
+      "sha256": "6981f5f71789705d6ccebcd6a38268984fc0eebe2ab3a2da1df546b4d7096caa"
+    },
+    {
+      "id": "st5.jpg",
+      "url": "https://archive.org/download/statuesofnewyork0000salt/page/n5.jpg",
+      "utc": "2026-12-27T12:15:39.009946+00:00",
+      "status": 200,
+      "bytes": 309750,
+      "sha256": "124093b240a9d526f929f86844ed0b962130888c91e453b0113b0c19a8277dc5"
+    },
+    {
+      "id": "st6.jpg",
+      "url": "https://archive.org/download/statuesofnewyork0000salt/page/n6.jpg",
+      "utc": "2026-12-27T12:15:40.460130+00:00",
+      "status": 200,
+      "bytes": 388609,
+      "sha256": "976fcfecb3fd0ac726402e72097a46e280af3b514031954f2165896293f92f00"
+    },
+    {
+      "id": "st7.jpg",
+      "url": "https://archive.org/download/statuesofnewyork0000salt/page/n7.jpg",
+      "utc": "2026-12-27T12:15:41.607244+00:00",
+      "status": 200,
+      "bytes": 286550,
+      "sha256": "89a5fc82967a62825934ef79851e1cb3c1dac19159f96ea398dadb5e9d17b1dd"
+    },
+    {
+      "id": "st80.jpg",
+      "url": "https://archive.org/download/statuesofnewyork0000salt/page/n80.jpg",
+      "utc": "2026-12-27T12:15:22.414733+00:00",
+      "status": 200,
+      "bytes": 325922,
+      "sha256": "db8c9a67f2c03507d7f14443f136068a05b0ad589c0e8822391af5a9ff70566e"
+    },
+    {
+      "id": "st81.jpg",
+      "url": "https://archive.org/download/statuesofnewyork0000salt/page/n81.jpg",
+      "utc": "2026-12-27T12:15:24.188476+00:00",
+      "status": 200,
+      "bytes": 451326,
+      "sha256": "4aee64fbf8f69f245f39e496c0c86235c3916b01f4ad4c40fc7b7af8146f5afe"
+    },
+    {
+      "id": "st82.jpg",
+      "url": "https://archive.org/download/statuesofnewyork0000salt/page/n82.jpg",
+      "utc": "2026-12-27T12:15:26.622600+00:00",
+      "status": 200,
+      "bytes": 586589,
+      "sha256": "4efcfbe7045f3e8674a995323a9895c95ed680efd5eced30793d9454f0dba235"
+    },
+    {
+      "id": "st83.jpg",
+      "url": "https://archive.org/download/statuesofnewyork0000salt/page/n83.jpg",
+      "utc": "2026-12-27T12:15:28.746746+00:00",
+      "status": 200,
+      "bytes": 213913,
+      "sha256": "91626e20211be35dabb33371496122b3017f3789c6e06aa9beed8f0a046687dd"
+    },
+    {
+      "id": "st84.jpg",
+      "url": "https://archive.org/download/statuesofnewyork0000salt/page/n84.jpg",
+      "utc": "2026-12-27T12:15:31.296492+00:00",
+      "status": 200,
+      "bytes": 293757,
+      "sha256": "4b033bbe22769d920fdf340350560042782c67cd18c2f2d9bda1f04d9ea4a445"
+    },
+    {
+      "id": "st85.jpg",
+      "url": "https://archive.org/download/statuesofnewyork0000salt/page/n85.jpg",
+      "utc": "2026-12-27T12:15:32.592815+00:00",
+      "status": 200,
+      "bytes": 436139,
+      "sha256": "a735a7026ab3ddf33b702bc688c97c7c25e1e3a9b1af87deeeaf9d48bad32905"
+    },
+    {
+      "id": "st86.jpg",
+      "url": "https://archive.org/download/statuesofnewyork0000salt/page/n86.jpg",
+      "utc": "2026-12-27T12:15:33.715493+00:00",
+      "status": 200,
+      "bytes": 668926,
+      "sha256": "f910db2332dd3214edc7215e8495b43957861ecf9f2ab47b42fa529b5605367c"
+    },
+    {
+      "id": "st87.jpg",
+      "url": "https://archive.org/download/statuesofnewyork0000salt/page/n87.jpg",
+      "utc": "2026-12-27T12:15:36.799075+00:00",
+      "status": 200,
+      "bytes": 225329,
+      "sha256": "814e0ef4129b77c93ba40325b6b77c907344dcd7f429fa0895b6918c84d8b3b1"
+    },
+    {
+      "id": "stat",
+      "url": "https://archive.org/metadata/statuesofnewyork0000salt",
+      "utc": "2026-12-27T12:14:12.042186+00:00",
+      "status": 200,
+      "bytes": 72742,
+      "sha256": "d21bcc620c222ad34bb228ddc1db29d03d0190ab12191f943a2edcff4ec0d7a0"
+    },
+    {
+      "id": "stat.n",
+      "url": "https://archive.org/download/statuesofnewyork0000salt/statuesofnewyork0000salt_page_numbers.json",
+      "utc": "2026-12-27T12:14:56.842576+00:00",
+      "status": 200,
+      "bytes": 60885,
+      "sha256": "741bb42d39c07580eea21847a670702654e529db5663ff84c0914ccfc6928d10"
+    },
+    {
+      "id": "stat.txt",
+      "url": "https://archive.org/download/statuesofnewyork0000salt/statuesofnewyork0000salt_djvu.txt",
+      "utc": "2026-12-27T12:14:14.642713+00:00",
+      "status": 200,
+      "bytes": 110131,
+      "sha256": "d4eb8ff647a3c5f794d362a492848ba9f7aac0d21949ee3b40aee2f2bc4589da"
+    },
+    {
+      "id": "times",
+      "url": "https://archive.org/advancedsearch.php?q=date%3A%5B1856-07-04+TO+1856-07-08%5D+AND+%28title%3A%28%22New-York%22+OR+%22Tribune%22%29+OR+title%3A%28%22New+York%22%29%29+AND+mediatype%3Atexts+AND+year%3A%5B1840+TO+1930%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=75",
+      "utc": "2026-12-27T12:13:40.771170+00:00",
+      "status": 200,
+      "bytes": 1043,
+      "sha256": "15308397dde9b31345e240dbb93c0f8f448149d3a56e563884a0a681d305bc69"
+    },
+    {
+      "id": "union",
+      "url": "https://archive.org/metadata/unionsketchbookr00gobriala",
+      "utc": "2026-12-27T12:15:40.408557+00:00",
+      "status": 200,
+      "bytes": 43640,
+      "sha256": "cc731094f7d666dbfcc99107a5c0f4f11678f3773a82a0bef8f138cba8141d23"
+    },
+    {
+      "id": "union.txt",
+      "url": "https://archive.org/download/unionsketchbookr00gobriala/unionsketchbookr00gobriala_djvu.txt",
+      "utc": "2026-12-27T12:15:42.548068+00:00",
+      "status": 500,
+      "bytes": 170,
+      "sha256": "9e93ecf12d78a8c4c278708706bd249fe086983fb28f82eb880f5c7795043962"
+    },
+    {
+      "id": "unionsq",
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22Union+Square%22+AND+%22New+York%22%29+AND+mediatype%3Atexts+AND+year%3A%5B1840+TO+1930%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=75",
+      "utc": "2026-12-27T12:13:39.738986+00:00",
+      "status": 200,
+      "bytes": 11799,
+      "sha256": "6a7da2ab21a0f05f4b9d39952b3d99189ddf0b3948228d799c22975f2dbcc413"
+    },
+    {
+      "id": "vose",
+      "url": "https://archive.org/metadata/reubenvosesguide00newy",
+      "utc": "2026-12-27T12:15:50.852134+00:00",
+      "status": 200,
+      "bytes": 32398,
+      "sha256": "f5ebc4244080af4c725484761c29d731798ca2430a9b99c913298935495ce58b"
+    },
+    {
+      "id": "vose.txt",
+      "url": "https://archive.org/download/reubenvosesguide00newy/reubenvosesguide00newy_djvu.txt",
+      "utc": "2026-12-27T12:15:51.683325+00:00",
+      "status": 200,
+      "bytes": 185729,
+      "sha256": "6ff41717d6081ce3519ed184cb4373e20dd99dbef7f989682f736ebc205d0374"
+    },
+    {
+      "id": "wash",
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22equestrian%22+AND+%22Washington%22%29+AND+mediatype%3Atexts+AND+year%3A%5B1840+TO+1930%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=creator&output=json&rows=75",
+      "utc": "2026-12-27T12:13:39.134268+00:00",
+      "status": 200,
+      "bytes": 2454,
+      "sha256": "c10ffd8dd2240c514822120e031d6ab5fc28c490a44baba4fd72e47056beb010"
+    },
+    {
+      "key": "RA120",
+      "access": "pre-1931 published US public domain book page",
+      "public_export": false,
+      "url": "https://archive.org/download/greatnewyorkillu00rand/page/n120.jpg",
+      "utc": "2026-12-27T05:28:07.218180+00:00",
+      "http": 200,
+      "mime": "image/jpeg",
+      "bytes": 433827,
+      "sha256": "3aeff0b5a1fafc038ba83f06ade6c74896df24478e3bad0391ff975668ab4d22"
+    },
+    {
+      "key": "BR3-119",
+      "access": "1912 New York print",
+      "public_export": false,
+      "url": "https://archive.org/download/atlasofboroughof00gwbr_3/page/n119.jpg",
+      "utc": "2026-12-27T06:00:47.558470+00:00",
+      "http": 200,
+      "mime": "image/jpeg",
+      "bytes": 1261483,
+      "sha256": "0ead075ff5be76be8289fb0a2eb7f2d339da5774117ab82c5386e5399c88a310"
+    }
+  ],
+  "sources": {
+    "r1aa/c/pack/index.html": "42603a79acc7160b51b787a21182b20b9b932377217e03f38787ec520f9d787a",
+    "r1aa/c/pack/review/union_square/scene.json": "d610fe12ee8f3b918a40e7e819e56b1fc65b4b141caea4fd71cb2d33c6754086",
+    "r1j/frames/union_square/002-map-1924.jpg": "ddda98b3aee5afe853aeaf384ec030762a20b4f3a6b004da392488e08eacff56",
+    "r1j/frames/union_square/010-map-2024.jpg": "8817225c5e55cc0f68c90adf8974ca7360f33cebd55fee36fb58fb6df7254390",
+    "r1j/frames/union_square/017-time-2026-12-26.jpg": "ddda98b3aee5afe853aeaf384ec030762a20b4f3a6b004da392488e08eacff56",
+    "r1j/frames/union_square/027-art-1942.1471.jpg": "377f5083b7fcc483fcbca077e6bffaed9112cb2b4c50121434f05e026c058994",
+    "r1aa/c/pack/review/union_square/1924.webp": "c014b1a7427c404f5289127979564408788b22dedd63ccfcc46afdf83dbcf2e4",
+    "r1aa/c/pack/review/union_square/1951.webp": "2900d4d4ca11bb49f18d642c26f9931d4a1ac7bc3c98a322f0cb75d357c6b6fc",
+    "r1aa/c/pack/review/union_square/1996.webp": "ab313281312acf4e408f98fa438dc414fbea55ff2ff305d0c4a6f6500ffb037b",
+    "r1aa/c/pack/review/union_square/2024.webp": "9e9f4ebffbd1a53e0748847c56f52512a37852883ebcb517fe3c2e7957269872"
+  },
+  "landmarks": {
+    "1083247": {
+      "address": "10 UNION SQUARE EAST",
+      "bbl": "1008707501",
+      "year": 1988,
+      "near_pixel": [
+        800.1,
+        955.0
+      ],
+      "near_m": 77.51
+    },
+    "1017788": {
+      "address": "20 UNION SQUARE",
+      "bbl": "1008710001",
+      "year": 1907,
+      "near_pixel": [
+        825.4,
+        903.9
+      ],
+      "near_m": 84.99
+    },
+    "1087083": {
+      "address": "842 BROADWAY",
+      "bbl": "1005650021",
+      "year": 2000,
+      "near_pixel": [
+        714.3,
+        1207.2
+      ],
+      "near_m": 143.75
+    },
+    "1080133": {
+      "address": "849 BROADWAY",
+      "bbl": "1005650015",
+      "year": 1900,
+      "near_pixel": [
+        563.8,
+        1046.1
+      ],
+      "near_m": 73.25
+    },
+    "1084936": {
+      "address": "121 EAST 14 STREET",
+      "bbl": "1008700024",
+      "year": 1911,
+      "near_pixel": [
+        1082.1,
+        1138.4
+      ],
+      "near_m": 227.16
+    }
+  },
+  "probe": {
+    "modern_pixel": [
+      635.6,
+      901.8
+    ],
+    "dark_spot": [
+      731,
+      1039
+    ],
+    "nominal_difference_m": [
+      42.71,
+      -62.61
+    ],
+    "field_width_m": 56
+  },
+  "profile": {
+    "head_y": [
+      490,
+      530
+    ],
+    "joint_y": [
+      1460,
+      1530
+    ],
+    "foot_y": [
+      2360,
+      2460
+    ],
+    "ratio": [
+      0.93,
+      1.253
+    ]
+  }
+}
