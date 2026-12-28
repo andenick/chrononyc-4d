@@ -1,5 +1,7 @@
 # ChronoNYC 4D
 
+**[Session closeout and next steps](docs/program/SESSION_CLOSEOUT.md)**
+
 **[Mobile 3D controls, verification and handoff](docs/program/MOBILE_3D_HANDOFF.md)**
 
 Open-source, provenance-tracked **4D historical reconstruction engine for New York City**, verified from **Waves 1–10** research through **Sprints 1–10** and **Reconstruction Policy v2.0** (`sql/001–003`, multi-material LoD2.5/3 KTX2 PBR, hard zero-window monument protection, seasonal NOAA weather/phenology, OGC 3D Tiles 1.1, Vite + Three.js viewer).
