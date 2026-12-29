@@ -1,6 +1,6 @@
 # ChronoNYC 4D · Citywide investigation and build plan
 
-[Seven-date 3D study](CITY_MODEL.md) · [Remaining visual comparisons](#next-work-after-the-seven-date-study)
+[Seven-date 3D study](CITY_MODEL.md) · [Field reader](CITY_FIELD.md) · [Next investigation](#next-investigation-after-the-field-reader)
 
 **Active goal. R1 open. Zero of six rounds accepted.** Continue the [existing program](PROGRAM.md) across five boroughs. Keep the original four areas and their historical tests intact. An archive count, new feature or flawless browser test cannot close a round. Public Cloudflare Pages and R2 deployment remain held pending human and community review.
 
@@ -67,3 +67,21 @@ The [3D study](CITY_MODEL.md) added four island details and the four pilot windo
 * Seek unseen dated evidence for the Astoria tract, Charlotte Street roof rows, Union Square southeast corner and 1 Grand Army Plaza works. Check permit milestones, exposure dates and plan revisions. Use the two island pairs to stress-test shoreline offsets, ambiguous captions and small offshore structures. A gap stays open until a valid independent source resolves it.
 * Continue pre-1924 work in parallel. Retain the ten-period queue and work outward from period-specific place names and coastlines. Keep precontact research under the community authority and sensitive-location rules. Aerials from later years cannot discharge earlier historical questions.
 * Keep the first failing case, document a proposed correction and rerun the relevant captures, controls and all project gates after each build. Maintain the six-round acceptance rules. Neither the private reader nor its PDFs constitute acceptance or permission to deploy.
+
+## Next investigation after the Field reader
+
+The [Field edition](CITY_FIELD.md) completes the first visual reading of all 1,834 planning-area survey combinations, alongside the 56 detailed combinations. A reading can document a blank source. All 1,890 remain open. A single aerial location per 2020 unit is a sampling strategy. It cannot support complete neighborhood histories. Keep the 31,440 area, period and topic questions open until their own evidence gates pass.
+
+The first actionable failure was a present-day pair of science centers with a recorded 1930 date. [City College](CITY_OVAL.md) now has a dated-view exclusion with an independent check and a before/after plate. Preserve that test as the negative control for campus dates. The next pass should also test whether an apparent building is really a deck. Do not apply this correction to entire campuses or all open spaces.
+
+| Parallel assignment | Retained challenge | Required next observation |
+|---|---|---|
+| Brooklyn · building chronology | [Fort Hamilton](CITY_BK1061.md) and [eight other checks](CITY_CROSSCHECK.md) | Match Doubleday Lane outlines to dated housing contracts, completion stages, recorded site plans and a held-back exposure. Resolve what stands on each lot before and after redevelopment. |
+| Bronx · vertical control | [Macombs Dam Park](CITY_BX0491.md) | Tie garage sections to surveyed deck and field elevations. Render the actual upper surface before deciding whether to remove a volume. |
+| Queens · airport phases | [LaGuardia and JFK](CITY_AIRPORTS.md) | Obtain dated terminal plans, gate diagrams and tower coordinates. Match arms and additions separately, then reserve an independent aircraft-free image. |
+| Staten Island and harbor · geodesy | [Hoffmann and Dix](CITY_1898.md) and the ambiguous 1902 caption | Reserve a different survey family and chart edition. Use stable common points. Check shoreline change independently of image registration. |
+| Manhattan · reported dates | Science centers and the [1951 waterfront](CITY_CROSSCHECK.md) | Check the original plans, construction photographs and occupancy records. Test the first visible phase separately from completion. |
+| Original areas · regression | [Bronx and Brooklyn](CITY_PILOT_BX_BK.md) and [Union Square and Astoria](CITY_PILOT_MN_QN.md) | Replay all 28 dates and both registers. Keep historic rail alignment, Arch shadow control, missing predecessors and finer lot splits open. |
+| Earlier eras · research continuity | Regional stewardship, archival maps, harbor surveys, views and written sources | Assign each borough an alias list and an independent collection. Log searched dates and missing coverage, including periods without photography. Keep sensitive places out of public coordinates. |
+
+At each allocation, fill available slots first with independent investigation, then rotate reviewers onto another team's comparisons. For each proposed change preserve the raw record, its reported interval and the contradictory observation. Seek an independent date and a second camera position before editing an interval. Reject the change when the survey can also be explained by missing pixels, grade, overlap, a mistaken caption or a later addition. Run regression at every available date, compare the unchanged controls, publish a private failure ledger and choose the next failed test. The next decision is still inside round one. None of this waives the six acceptance gates.

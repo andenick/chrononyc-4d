@@ -1,5 +1,7 @@
 # ChronoNYC 4D
 
+**[Private field reader](docs/program/CITY_FIELD.md)** · 1,890 comparisons · [The City College track](docs/program/CITY_OVAL.md) · [Recovery and QA](docs/program/CITY_FIELD_REPLAY.md)
+
 **[Seven-date 3D study and visual findings](docs/program/CITY_MODEL.md)** · 270 samples · R1 open
 
 **[Five-borough evidence atlas and reproducible checks](docs/program/CITY_ATLAS.md)** · [Citywide hyperplan](docs/program/CITYWIDE_HYPERPLAN.md)

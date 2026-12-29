@@ -37,6 +37,11 @@ TEST="""async expected=>{
        check(visible,label+' no pixels');
        if(f.coverage<1){check(msg.includes('Partial'),label+' partial');results.partial.push(label)}
      }
+     if(r.readings){
+       check($('evidence').textContent.includes(r.readings[y]),label+' visual reading');
+       check($('replay').hash==='#'+label+'/photo/'+$('scope').value,label+' replay address');
+       check($('evidence').querySelector('button'),label+' comparison shortcut')
+     }
      results.dates++
    }
    select('scope','now');
@@ -55,6 +60,10 @@ TEST="""async expected=>{
    check(Number(s.count)===r.dated,r.code+' dated '+s.count+' v '+r.dated);
    $('orbit').click();
    check(Number(s.volumes)===r.dated3,r.code+' dated volumes');
+   if(r.readings && r.code==='MN0902'){
+     check($('evidence').innerText.includes('3 campus date holds'),'Campus hold explanation');
+     check($('evidence').querySelectorAll('a').length===2,'Campus citations')
+   }
    results.datedVolumes+=Number(s.volumes);
    results.places++
  }
@@ -81,9 +90,20 @@ def main():
     cli.add_argument('html',type=Path)
     cli.add_argument('stage',type=Path)
     cli.add_argument('report',type=Path)
+    cli.add_argument('--field',action='store_true')
     args=cli.parse_args()
     raw=args.html.read_bytes()
     source=expected(args.stage)
+    if args.field:
+        from city_field import observations
+        from city_cases import reviews
+        notes={**observations({p['code']:p for p in source}),**reviews()}
+        for row in source:
+            row['readings']=notes[row['code']]
+            if row['code']=='MN0902':
+                # Independent 1951 expectation from the campus review.
+                assert (row['dated'], row['dated3']) == (91,89)
+                row.update(dated=88,dated3=86)
     http=serve(raw)
     url='http://127.0.0.1:'+str(http.server_port)+'/'
     errors=[]

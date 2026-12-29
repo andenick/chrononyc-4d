@@ -1,0 +1,126 @@
+{
+  "title": "USGS 1:62500-scale Quadrangle for Staten Island, NJ 1898",
+  "author": "U.S. Geological Survey",
+  "edition": "December 1898",
+  "survey_years": "1888-89 and 1897",
+  "scale": 62500,
+  "contour_interval_ft": 20,
+  "vertical_reference": "mean sea level as printed",
+  "subject": "Staten Island quadrangle, New Jersey and New York",
+  "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/NJ/62500/NJ_Staten%20Island_255388_1898_62500_geo.pdf",
+  "catalog": "https://prd-tnm.s3.amazonaws.com/?list-type=2&prefix=StagedProducts/Maps/HistoricalTopo/PDF/NJ/62500/",
+  "http": 200,
+  "utc": "2026-12-29T01:50:24Z",
+  "sha256": "94503180288ff2152bb01394cc7fff965c2f387cb3412c43c3d8c1a95bce8248",
+  "bytes": 9408730,
+  "rights": "USGS federal historical map, published 1898. Public domain in the US. Private study only.",
+  "public_export": false,
+  "approved_geometry": false,
+  "source_crs": "+proj=poly +lat_0=40.50 +lon_0=-74.125 +datum=NAD27 +units=m +type=crs",
+  "origin": "top left PDF points after original GeoPDF CTM",
+  "manifest_sha256": "f12a72fae6151c940352eab6f63c56260d2ea9a145c454f1a3132fc516ba56e9",
+  "controls": {
+    "SI9591-1": {
+      "center": [
+        -74.053918719,
+        40.578853060499995
+      ],
+      "paper_pt": [
+        866.34,
+        945.16
+      ],
+      "clip_pdf_pt": [
+        806.34,
+        902.16,
+        926.34,
+        988.16
+      ],
+      "map_detail_sha256": "f10bb32576de761d84636194c8bb0e8bcc84d808b9a2ac7183280935e7234a9c"
+    },
+    "SI9591-2": {
+      "center": [
+        -74.050067067,
+        40.565911735
+      ],
+      "paper_pt": [
+        881.19,
+        1010.32
+      ],
+      "clip_pdf_pt": [
+        821.19,
+        967.32,
+        941.19,
+        1053.32
+      ],
+      "map_detail_sha256": "cbc62439ffddf199bb49aa9fcb60b3102e76e010d6cd260c4dc1e09ec10245dd"
+    },
+    "MN0191": {
+      "center": [
+        -74.01763916,
+        40.6910515955
+      ],
+      "paper_pt": [
+        1004.97,
+        379.94
+      ],
+      "clip_pdf_pt": [
+        944.97,
+        336.94,
+        1064.97,
+        422.94
+      ],
+      "map_detail_sha256": "0ab88749e0bdbd18ad2b7bd93b8844f9b383cfd6601436f113fe840fd1902fde"
+    },
+    "BK1091": {
+      "center": [
+        -74.01763916,
+        40.6118674105
+      ],
+      "paper_pt": [
+        1005.46,
+        778.74
+      ],
+      "clip_pdf_pt": [
+        945.46,
+        735.74,
+        1065.46,
+        821.74
+      ],
+      "map_detail_sha256": "59a5c24df6db761451e064b0c830b562436031731c05bd4151367a2c46edbede"
+    },
+    "SI0291": {
+      "center": [
+        -74.182434082,
+        40.5784985925
+      ],
+      "paper_pt": [
+        372.84,
+        946.98
+      ],
+      "clip_pdf_pt": [
+        312.84,
+        903.98,
+        432.84,
+        989.98
+      ],
+      "map_detail_sha256": "33cd99dbe230cee120e8209dee07d518af6fff0ef74ee5c47cb40ba0f8fd0976"
+    },
+    "SI0191": {
+      "center": [
+        -74.105529785,
+        40.641051463500006
+      ],
+      "paper_pt": [
+        668.08,
+        632.0
+      ],
+      "clip_pdf_pt": [
+        608.08,
+        589.0,
+        728.08,
+        675.0
+      ],
+      "map_detail_sha256": "da330d1c820419b19278060787c67ad045da88f2fa19bf3e15c5fcc132605332"
+    }
+  }
+}

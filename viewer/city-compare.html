@@ -24,8 +24,52 @@ details,footer{border-top:1px solid var(--line);padding:12px 0}summary{font-weig
 [hidden]{display:none!important}
 @media(max-width:870px){.grid{grid-template-columns:1fr;padding:12px 0;gap:15px}header>div{padding-block:8px}main{padding-top:12px}.word{font-size:21px}.over{font-size:11px}.tools{gap:6px;padding-bottom:9px}#place{flex-basis:100%;order:3}#search{flex:1}#group{flex:1.2}#stage{width:min(100%,72vh)}.bar{gap:6px;margin-bottom:9px}.bar button{font-size:14px;padding:6px 9px}.time{gap:3px;margin-top:8px}.time button{font-size:clamp(11px,3.15vw,15px);padding:5px 2px}#count{display:none}#badge{font-size:12px}#help{padding-top:6px}.small{font-size:13px}h1{font-size:32px}.tools input,.tools select{padding-inline:8px}}
 @media(max-width:370px){.bar button{font-size:13px;padding:6px 7px}.bar{gap:4px}.over{letter-spacing:.5px}}
+
+#fieldOpen {display:flex;gap:7px}
+#fieldOpen button{background:#224d46;border-color:#78968d;color:white;font-size:14px;padding:5px 12px}
+#fieldOpen button:hover{background:#36675c}
+#field{width:min(1060px,96vw);max-width:96vw;max-height:95dvh;border:none;border-radius:13px;background:#f6f4ec;color:var(--ink);padding:0 22px 22px;overscroll-behavior:contain}
+#field::backdrop{background:#062823bb}
+body:has(dialog[open]){overflow:hidden}
+.tabs,.filters{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.tabs{position:sticky;top:0;background:#f6f4ec;z-index:4;border-bottom:1px solid var(--line);margin:0 0 12px;padding:12px 0}
+.filters{flex-wrap:wrap}
+.filters>*{flex:1 1 120px}
+#found{margin:14px 0}
+#mapBody{display:grid;grid-template-columns:minmax(0,1fr) minmax(285px,.7fr);gap:14px}
+#boroughPlot{background:#d7e6e4;width:100%;max-height:59dvh;border-radius:9px}
+#boroughPlot [data-code]{cursor:pointer}
+#boroughPlot [data-code]:hover{fill:#b5512b}
+#placeList{max-height:59dvh;overflow:auto}
+#placeList button{width:100%;display:block;text-align:left;font-weight:600;border:none;border-radius:0;border-top:1px solid var(--line);padding:9px}
+#placeList button[aria-current]{background:#d6e9df}
+#placeList small{display:block;font-size:12px;color:#576460}
+#library{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,282px),1fr));gap:12px;align-items:start}
+#library article{border-top:2px solid #739a89;padding:17px 13px;overflow-wrap:anywhere;max-width:620px}
+#library h3{font:normal 20px/1.18 Georgia,serif;margin:10px 0 13px}
+#library img{display:block;max-width:100%;max-height:370px;margin:0 auto 14px}
+#library .held,#library .limit{background:#ede7d7;padding:10px;font-size:14px}
+#library article button{display:block;margin-top:13px}
+#localSources button{margin-bottom:6px}
+#evidence .over{margin-bottom:7px}
+@media(max-width:650px){
+#field{padding:0 12px 12px}.tabs button{padding:6px 9px;font-size:14px}.tabs .buttons{gap:3px}
+#mapBody{display:block}#boroughPlot{max-height:36dvh}#placeList{max-height:42dvh}
+#needle{flex-basis:100%}#library article{padding-inline:1px}
+}
 </style></head><body>
-<header><div><div class="word">ChronoNYC <span>4D</span></div><div class="over">Five boroughs · Private study</div></div></header>
+<header><div><div class="word" id="wordmark">ChronoNYC <span>4D</span></div><div id="fieldOpen" hidden><button data-tab="map">Map</button><button data-tab="archive">Archive</button></div></div></header>
+<dialog id="field" aria-label="Places and sources">
+<div class="tabs"><div class="buttons"><button data-tab="map">Map</button><button data-tab="archive">Archive</button><button data-tab="landscape">Land</button></div>
+<button id="closeField" aria-label="Return to viewer">Close</button></div>
+<p id="guide" class="small"></p>
+<div class="filters"><input type="search" id="needle" aria-label="Search collection">
+<select id="where" aria-label="Filter borough"></select><select id="subset" aria-label="Filter collection"></select></div>
+<div class="over" id="found" aria-live="polite"></div>
+<p id="noResults" hidden>No results. Try a different name or filter.</p>
+<div id="mapBody"><svg role="group" id="boroughPlot" aria-label="Planning areas. Select by name in the list."></svg>
+<div id="placeList"></div></div><div id="library"></div>
+</dialog>
 <main>
 <div class="tools">
 <select id="group" aria-label="Choose borough or collection"></select>
@@ -51,7 +95,7 @@ details,footer{border-top:1px solid var(--line);padding:12px 0}summary{font-weig
 <div class="small" id="totals"></div>
 <div id="pick" aria-live="polite"></div>
 <p class="small"><span class="key"></span>Current &nbsp; <span class="key old"></span>Retired &nbsp; <span class="key line"></span>Modern boundary</p>
-<div id="info"></div><div id="evidence"></div><div id="source"></div>
+<div id="evidence"></div><div id="localSources"></div><a id="replay" class="small" hidden></a><div id="info"></div><div id="source"></div>
 <details><summary>Read the dates and building heights</summary>
 <p>Survey dates describe the aerial only. Current and retired layers show records from all years. Date candidates require a reported construction year strictly before the mosaic and, for retired records, a demolition year strictly after it. Both 2001 and 2002 must fit the composite. Missing and conflicting dates are excluded.</p>
 <p>Open Data coverage is incomplete. A footprint or roof height can describe a later alteration. Record dates and aerials alone cannot verify a historical building. A blank map does not establish vacancy.</p>
