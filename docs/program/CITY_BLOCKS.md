@@ -1,5 +1,7 @@
 # Block history across five boroughs
 
+Rebuild this edition at `d3990874d3a8e1579fb31b350e22d9dd2373a43b`. Later versions share the stage with the [City atlas](CITY_SHEETS.md).
+
 **Round one is open.** This private comparison follows [New York on the map](CITY_SURVEY.md). The four dates are 1924, 1951, 1996 and 2024. Each of 270 windows samples a limited extent within or around a modern planning area. The 20 close studies include all four pilots. The other 250 retain the earlier imagery and readings. The earlier reader still carries more aerial dates. No official building interval, use, height, attribution or monument has changed.
 
 ## Start with a question

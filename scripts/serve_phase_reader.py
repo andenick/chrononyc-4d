@@ -48,6 +48,9 @@ if __name__=='__main__':
     edition.add_argument('--pilots',action='store_true')
     edition.add_argument('--blocks',action='store_true')
     edition.add_argument('--twenty',action='store_true')
+    edition.add_argument('--atlas',action='store_true')
+    edition.add_argument('--pairs',action='store_true')
+    edition.add_argument('--five',action='store_true')
     parser.add_argument('--receipt',type=Path)
     args=parser.parse_args()
     page,proof=('ChronoNYC-Phases.html','phase-views.json')
@@ -59,6 +62,12 @@ if __name__=='__main__':
         page,proof=('ChronoNYC-Blocks.html','block-views.json')
     elif args.twenty:
         page,proof=('Twenty-blocks.html','block-pocket-ui.json')
+    elif args.atlas:
+        page,proof=('City-atlas.html','sheets-views.json')
+    elif args.pairs:
+        page,proof=('Map-pairs.html','sheets-pocket.json')
+    elif args.five:
+        page,proof=('Five-boroughs.html','sheets-quick.json')
     reader=args.reader or Path(page)
     receipt=args.receipt or Path('research/citywide')/proof
     with serve(reader,receipt) as http:

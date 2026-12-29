@@ -1,0 +1,167 @@
+body{--paper:#faf7ee;--rule:#b7c7bc;background:var(--paper)}
+body.shelf header,body.shelf main,body:not(.shelf) #folio,body:not(.shelf) #wordmark{display:none}
+body:not(.shelf) header>div{padding-block:5px;justify-content:end}
+#mast{background:#0b302e;color:#fff}
+#mast nav,#folio{width:min(100%,1300px);margin:0 auto;padding-inline:clamp(14px,4vw,52px)}
+#mast nav,.spreadRow,.modeStrip,.studyTitle,.turn,.edBar,.refRow{display:flex;gap:10px;align-items:center;justify-content:space-between;min-width:0}
+#mast nav{padding-block:11px;flex-wrap:wrap}
+#mast .word{margin-right:auto}
+#mast button{padding:6px 13px;color:#eff5ee;border-color:#557873;font-size:15px}
+#mast button:hover{background:#245650}
+#mast button[aria-pressed=true]{background:#f5f1df;color:#123b37;border-color:#f5f1df}
+#folio{padding-block:20px 32px}
+#folio section{margin:auto}
+#folio button{white-space:nowrap}
+#folio select,#folio input{font-size:16px}
+#folio .over,.slabel{font:700 12px/1.35 ui-monospace,monospace;color:var(--rust);letter-spacing:.07em;text-transform:uppercase}
+#folio .spreadRow{border-block:1px solid var(--rule);padding-block:9px;gap:12px}
+#mapGroup{flex:0 1 29%}
+#mapPick{flex:1}
+.turn{gap:6px}
+.turn button{font-size:20px;line-height:1}
+.turn span{font:600 13px/1.2 ui-monospace,monospace}
+.studyTitle{padding:19px 0 14px;gap:6px;align-items:end}
+#folio h1{font:normal clamp(32px,3vw,48px)/1 Georgia,serif;letter-spacing:-.03em;margin:7px 0 0}
+#folio .primary{background:#a23f23;color:white;font-weight:650;border-color:#a23f23}
+#folio .primary:hover{background:#7d2d17}
+#folio .modeStrip{margin:8px 0;gap:6px}
+#folio .modeStrip button{padding:6px 12px;font-size:14px}
+#pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,2.4vw,32px);align-items:start}
+#pair>section{width:100%;margin:0}
+#folio #stage,#printFace{position:relative;aspect-ratio:1;width:100%;height:auto;max-width:100%;border-radius:4px;margin:0}
+#printFace{background:#e7e3d9;display:flex;align-items:center;justify-content:center}
+#atlasCrop,#wholeFrame img,#bigPicture img{display:block;max-width:100%;max-height:100%}
+#atlasCrop{width:100%;height:100%;object-fit:contain;cursor:zoom-in}
+#wholeFrame,#bigPicture{position:relative}
+#wholeFrame{width:100%;margin:auto}
+#cropBox{position:absolute;border:3px solid #fff;box-shadow:inset 0 0 0 2px #7e2b0d,0 0 0 2px #7e2b0d;pointer-events:none}
+.mapNote{line-height:1.5;margin:12px 0;font-size:16px}
+#folio .imprint{line-height:1.5;color:#46655e;font-size:14px;overflow-wrap:anywhere;margin-top:7px}
+#folio footer{margin-top:22px}
+#folio #spreadDates button{flex:1;font-size:15px}
+#folio #spreadDates{margin-top:8px}
+#sheetRight .small{margin:8px 0;overflow-wrap:anywhere}
+#folio #mapHint{background:#e9ecdf;padding:12px 16px;line-height:1.5;border-left:3px solid #467a6b}
+#folio input{background:white}
+#records,#research{max-width:1040px;padding-top:11px}
+#records h1,#research h1{margin-bottom:14px}
+#folio .edBar{padding-bottom:12px;flex-wrap:wrap;gap:7px}
+.edBar input,.edBar select{min-width:93px;flex:1}
+#districtQuery{flex:2 1 250px}
+#edCount{font-weight:600}
+#edList,#eraList{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 25px;margin-block:14px 24px}
+#edList article,#eraList article{padding:14px 0 3px;border-top:1px solid var(--rule)}
+#folio h3{font:normal 23px/1.2 Georgia,serif;margin:4px 0 7px}
+#folio article p{margin:5px 0;overflow-wrap:anywhere}
+#folio .refRow{margin-bottom:18px}
+#folio .unverified{font-size:14px;color:#84412c}
+#folio #bookLane{display:flex;overflow-x:auto;gap:6px;margin:10px 0 16px;padding:3px}
+#folio #bookLane button{padding:4px 12px;flex:none;min-width:max-content}
+#folio #topic,#folio #eraArea{width:100%;margin:5px 0 10px}
+#folio #question{padding:17px 20px;background:#e7eddf;border-left:3px solid #30675b}
+#folio .lead{margin:8px 0 14px;color:#37594e}
+#folio #eraActions{margin-top:10px}
+#folio #eraActions button,#folio #edList button{white-space:normal;overflow-wrap:anywhere;max-width:100%}
+#folio #eraList img{max-width:100%;height:210px;display:block;object-fit:contain;margin:12px auto}
+#folio .refRow button{padding-inline:10px}
+#plateZoom{border:0;background:#fbf7eb;border-radius:6px;width:min(95vw,850px);max-height:96dvh;color:#123934;padding:14px}
+#plateZoom::backdrop{background:#0c242ee0}
+#plateZoom .bar{position:sticky;z-index:2;top:-14px;background:#fbf7eb;padding:6px 0}
+#bigPicture{max-height:69dvh;overflow:auto}
+#bigPicture img{width:100%}
+#bigPicture[data-scale="2"] img{max-width:none;width:200%}
+#plateZoom p{margin-top:10px}
+@media(max-width:860px){
+ #mast nav{gap:6px}
+ #mast .word{font-size:20px;flex:1}
+ #mast button{font-size:14px;padding:4px 8px}
+ #folio .modeStrip button{padding:4px 7px}
+ #folio .modeStrip .slabel{font-size:10px}
+}
+@media(max-width:705px){
+ #mast nav{padding-block:8px;gap:5px}
+ #mast .word{flex-basis:100%;font-size:20px}
+ #mast button{flex:auto;min-height:42px}
+ #folio{padding-top:8px}
+ #folio .spreadRow{border-top:0;gap:6px;flex-wrap:wrap;padding-top:0}
+ #mapGroup{flex:1}
+ #mapPick{order:3;flex:1 1 100%}
+ #folio .turn span{min-width:48px;text-align:center}
+ #folio h1{font-size:29px}
+ .studyTitle{align-items:start;flex-wrap:wrap;padding:12px 0 4px}
+ #folio .studyTitle .primary{padding:5px 10px;align-self:center}
+ #pair{grid-template-columns:1fr;gap:10px}
+ #folio .modeStrip{margin:5px 0}
+ #folio .modeStrip .slabel{font-size:11px}
+ #pair .mapNote{font-size:15px;margin:9px 0}
+ #folio .slabel{font-size:11px}
+ #folio #stage,#printFace{max-width:min(100%,53dvh);margin:auto}
+ #edList,#eraList{grid-template-columns:1fr;gap:9px}
+ #folio .edBar{flex-wrap:wrap}
+ .edBar input{order:-1}
+ #folio .edBar select{flex-basis:10.5em;padding-inline:8px}
+ #records,#research{padding-top:6px}
+ #folio .refRow{flex-wrap:wrap}
+ #folio .primary{font-size:14px}
+}
+@media(max-width:365px){
+ #mast button{font-size:13px;padding-inline:5px}
+ #folio #stage,#printFace{max-width:100%}
+}
+<!-- atlas -->
+<div id="mast"><nav aria-label="City atlas"><div class="word">ChronoNYC <span>4D</span></div>
+<button id="sheetsTab">Map pairs</button><button id="edTab">1950 index</button><button id="eraTab">Timeline</button><button id="worldTab">Explorer</button></nav></div>
+<div id="folio">
+<section id="sheets" aria-label="Historic map pairs">
+<div class="spreadRow"><select id="mapGroup" aria-label="Map collection or borough"></select>
+<select id="mapPick" aria-label="Choose a map comparison"></select>
+<div class="turn"><button id="mapBack" aria-label="Previous comparison">←</button><span id="mapNumber"></span><button id="mapForward" aria-label="Next comparison">→</button></div></div>
+<div class="studyTitle"><div><div id="caseLocation" class="over"></div><h1 id="caseTitle"></h1></div>
+<button class="primary" id="jump3d">View in 3D</button></div>
+<div id="pair">
+<section id="sheetLeft">
+<div class="modeStrip"><div class="slabel" id="sheetDate"></div>
+<div class="buttons"><button id="cropButton">Detail</button><button id="sheetButton">Sheet</button><button id="zoomPrint">Zoom</button></div></div>
+<div id="printFace"><img id="atlasCrop" alt=""><div id="wholeFrame" hidden><img id="wholePrint" alt=""><div id="cropBox"></div></div></div>
+<p class="mapNote" id="printReading"></p>
+<div class="imprint" id="printCredit"></div>
+</section>
+<section id="sheetRight">
+<div class="modeStrip"><div class="slabel" id="sceneLabel"></div>
+<div class="buttons"><button id="scenePhoto">Aerial</button><button id="scenePlan">Outlines</button><button id="sceneOrbit">3D</button><button id="resetPair">Fit</button></div></div>
+<div id="sceneHolder"></div>
+<div class="time" id="spreadDates" aria-label="Comparison year"></div>
+<div class="small" id="caseTotals" role="status"></div>
+<div id="atlasPicked"></div>
+<div class="buttons"><button id="browseBuilding">Open in Explorer</button><button id="caseEra">See timeline</button></div>
+<div id="photoCredit" class="imprint"></div>
+</section></div>
+<p id="mapHint"></p>
+<div class="refRow"><a id="caseLink">Reopen pair</a><button id="countySearch">Search 1950 districts</button><button id="nextStudy">Next comparison →</button></div>
+</section>
+<section id="records" hidden>
+<div class="over">National Archives · 1950 census</div><h1>Find a district</h1>
+<p class="lead">Search district numbers or words in historical boundary descriptions. County sheets cover several districts. Check the printed description before matching an address.</p>
+<div class="edBar"><input id="districtQuery" type="search" aria-label="Street, landmark or district" placeholder="Try Charlotte or 3-823">
+<select id="districtBoro" aria-label="County or borough"></select>
+<select id="districtStatus" aria-label="Reference status"><option value="">All references</option><option value="open">Unresolved</option><option value="fix">Corrected</option><option value="read">Scan reviewed</option></select></div>
+<div class="refRow"><div id="edCount" role="status"></div><button id="edClear">Clear search</button></div>
+<div id="edList"></div><div class="buttons"><button id="edNext">Show more</button></div>
+<p class="imprint"><a href="https://www.archives.gov/developer/1950-census" target="_blank" rel="noopener noreferrer">US Census Bureau · NARA geographic descriptions</a>. Original wording may reflect outdated terminology. The index contains no individual schedules. A reviewed page can cover several districts.</p>
+</section>
+<section id="research" hidden>
+<div class="over">10 periods · 12 topics · 262 planning areas</div><h1>Follow a place through time</h1>
+<p class="lead">Use a modern place to find earlier sources. Borough references are leads. All research questions remain open.</p>
+<label for="eraArea" class="slabel">Place</label><select id="eraArea"></select>
+<div class="slabel">Period · Scroll for all ten</div><div id="bookLane" role="group" aria-label="Historical period"></div>
+<div id="question"><div class="slabel" id="questionKey"></div>
+<select id="topic" aria-label="Research topic"></select>
+<p id="eraRoute"></p><div id="eraTask" class="small"></div></div>
+<div id="eraActions" class="buttons"></div>
+<h2 id="eraCaption"></h2><div id="eraCount" class="imprint"></div><div id="eraList"></div>
+</section>
+<footer>Private review · Map orientations and scales vary. Each pair compares two separate sources. Reported heights, construction years and historical locations remain provisional. <a href="https://www.nyc.gov/home/terms-of-use.page">NYC terms</a>.</footer>
+</div>
+<dialog id="plateZoom" aria-label="Magnified historical detail">
+<div class="bar"><div class="buttons"><button id="zoomOne">Fit</button><button id="zoomTwo">2×</button></div><button id="zoomClose">Close</button></div>
+<div id="bigPicture"><img id="bigMap" alt=""></div><p id="bigNote"></p></dialog>

@@ -6,7 +6,7 @@ import {OrbitControls} from 'three/examples/jsm/controls/OrbitControls.js';
 import {mergeGeometries} from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 
 const $=id=>document.getElementById(id), txt=(id,text)=>$(id).textContent=text;
-const {index,services,islands,studies,anomalies,reviews,field,phase,early,block}=JSON.parse($('payload').textContent);
+const {index,services,islands,studies,anomalies,reviews,field,phase,early,block,atlas}=JSON.parse($('payload').textContent);
 $('payload').remove();
 const updateField=installField(field,index,code=>{
   $('search').value='';
@@ -476,8 +476,8 @@ for(let y of years){
 }
 // Only accept reader-owned identifiers. Deep links restore a standard comparison,
  // independent of prior zoom, orbit and any previously selected record.
-function navigate(){
- const parts=location.hash.slice(1).split('/');
+function navigate(hash=location.hash){
+ const parts=hash.slice(1).split('/');
  const [code,date,target,scope]=parts;
  if((field||block) && (parts.length===4 || (block&&parts.length===6&&['omit','only'].includes(parts[4])&&/^[0-9]{4}$/.test(parts[5]))) && index.some(r=>r.code===code && r.frames[date]) && years.map(String).includes(date) &&
        (['photo','plan','orbit'].includes(target) || (early && target==='survey')) && (['old','dated','now'].includes(scope) || (phase && scope==='raw'))){
@@ -517,10 +517,11 @@ if(phase){
    paint()
  }
 }
-window.addEventListener('hashchange',navigate);
+window.addEventListener('hashchange',()=>navigate());
 $('replay').onclick=e=>{
  if(location.hash===$('replay').hash){
    e.preventDefault();navigate();
  }
 };
 navigate()
+export {index, field, early, block, atlas, link, navigate}

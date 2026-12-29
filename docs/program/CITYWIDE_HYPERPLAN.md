@@ -133,3 +133,18 @@ Run separate teams for each work stream when available. Rotate each new interpre
 | Viewer and storage | Compare the production viewer and the private reader on actual touch devices. Recheck content digests, renderer budgets, storage isolation, band detection and access control. Split further editions before hitting the size budget. | The user can open and interact with the private preview. No public rollout without explicit release approval. |
 
 These investigations remain in R1. Completion requires the full six-round [program](PROGRAM.md), including independent visual and historical acceptance. Preserve failed checks and release holds at every handoff.
+
+## After the five-borough atlas
+
+[Map pairs](CITY_SHEETS.md) completes initial visual screening of the 41 federal county sheets. Fifty-five comparisons now have a chart or census image, an aerial, a rendered view and a written limitation. A local comparison is still a hypothesis. The timeline exposes all 31,440 open questions, including eras for which only regional sources exist. R1 remains open and all six acceptance decisions remain outstanding.
+
+Keep parallel assignments independent. Rotate source readers, implementation, historical challenges and browser review. On each pass freeze the inputs, capture a baseline, test an alternative against withheld evidence, inspect the actual rendered change, preserve rejected cases, and select the next tests. New work should follow the largest remaining evidence gaps.
+
+1. Seek prints and adjacent pages for the seven [district anomalies](CITY_SHEETS_DISTRICTS.md). Keep the two weaker leads separate. Recheck county and printed numbers before changing any link. Resolve 41-1695 independently.
+2. Use an independent harbor or fort survey at North Brother and Governors Island. Challenge both a local and a wider comparison with controls outside the fitted area. Repeat on the Narrows and the 1924 Wallabout slips. Treat related Hilton drawings as a single source history.
+3. Seek independent dated permits, certification, plans or clear street photographs for QN07 and QN10. Compare the UN waterfront 1951 shadow with contemporary sectional plans. Never drop a whole reported-year cohort based on one ambiguous date.
+4. Revisit each of the five [mobile windows](CITY_SHEETS_QUICK.md). Preserve the Arch opening, Charlotte junction residual, Astoria garage questions and Union Square seam. Test the grounds at Snug Harbor separately from the institutional district. Continue seeking verified rail dates and independent Arch shadow controls.
+5. Preserve the early landscape and community review lanes, including the South Bronx review packet, date uncertainty, consent and restrictions. No outreach, dissemination or sensitive location reconstruction follows automatically from a period search.
+6. Recheck mobile usability on physical devices, especially small targets around Hart Island and Ferry Point. Verify owner access independently of renderer success, retain a portable recovery path and keep development preview files separate from any public release.
+
+Apply the original round gates to the entire geography and period matrix. No area, time, license or device gap is waived by sample counts.
