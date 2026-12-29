@@ -1,0 +1,21 @@
+# Landscape and Lenape histories before 1609
+
+This is a reading list for an open research period. **1609 is an indexing boundary.** The [Delaware Nation’s history](https://www.delawarenation-nsn.gov/history/) describes Lenape homelands extending into parts of present New York and travel beyond today’s borders. The [Lenape Center](https://www.thelenapecenter.com/) describes Lenapehoking and living communities. Read these accounts first. Modern boroughs below help find sources. They do not define historic territories.
+
+## Five geographic checks
+
+| Area | What the source supports | What remains open |
+|---|---|---|
+| Manhattan | The [New York Botanical Garden’s Welikia project](https://welikia.org/whats-welikia) places Mannahatta within a wider landscape of hills, waterways, wetlands and other habitats. Its [method](https://welikia.org/about-this-project) combines mapped, textual and biological evidence with models. | Compare modeled drainage with independently dated sediment evidence. No particular stream course, habitat patch or year follows from the overview. |
+| Bronx | The [Bronx River Alliance](https://bronxriver.org/restoration-access/about-the-river) credits Indigenous stewardship of a river system spanning today’s Westchester and Bronx. | Preserve attribution. Check terminology against Nation-authored sources. The page’s modern reservoir, falls imagery and flow data cannot establish an earlier course or settlement. |
+| Brooklyn | The [USGS](https://www.usgs.gov/centers/new-york-water-science-center/science/long-island-hydrogeologic-units) describes Pleistocene Jameco sand and gravel beneath southern Kings and Queens. [Gateway National Recreation Area](https://www.nps.gov/gate/learn/nature/naturalfeaturesandecosystems.htm) describes later filling of salt marsh at Floyd Bennett Field. | Check dated marsh cores. The age of the substrate gives no date for surface vegetation. The modern woodland cannot be projected back. |
+| Queens | The same [USGS account](https://www.usgs.gov/centers/new-york-water-science-center/science/long-island-hydrogeologic-units) distinguishes outwash and ice-contact material in the upper glacial aquifer from deeper deposits. [Gateway](https://www.nps.gov/gate/learn/nature/naturalfeaturesandecosystems.htm) describes a mobile barrier beach at Breezy Point. | Inspect regional sections in the cited HA-709 atlas at 1∶125,000 and seek independent barrier chronology. A moving coast rules out copying a modern outline. |
+| Staten Island | [Freshkills Park Alliance](https://freshkillspark.org/) acknowledges Lenape stewardship of Staten Island. [Gateway](https://www.nps.gov/gate/learn/nature/naturalfeaturesandecosystems.htm) describes current and storm effects on the island’s sand spits. | Keep the island-wide acknowledgment separate from the coastal example. Seek dated regional shoreline studies before estimating earlier coastal extent. Neither source dates local occupation. |
+
+## Evidence still needed
+
+1. Start with the [NYC Landmarks Preservation Commission report finder](https://www.nyc.gov/site/lpc/about/archaeology-reports.page). It distinguishes documentary potential from field findings. Screen public summaries by borough, recording phase, broad period, dating method, uncertainty and disturbance. Omit sensitive locations, site identifiers and cultural details. A missing report cannot demonstrate absence.
+2. For the [Welikia resources](https://welikia.org/resources), check each layer’s target period, provenance, resolution, transformations and terms before any reuse. Check whether a proposed comparison already supplied the model’s inputs. A shared source cannot independently corroborate a reconstruction.
+3. Keep cultural interpretation pending community review. Do not derive territorial polygons, paths or settlements from ecological suitability. Keep geological time, attributed histories, modeled environments and documented modern change distinct.
+
+The [inspection register](../../research/citywide/landscape.csv) fingerprints the public page responses consulted. Only page text was reviewed. No field reports, downloadable datasets or map layers were inspected. No images, coordinates, geometry or publication rights are supplied. This work does not count toward built-app visual verification.

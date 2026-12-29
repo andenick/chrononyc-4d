@@ -1,5 +1,7 @@
 # ChronoNYC 4D · Six reconstruction rounds
 
+**[Citywide extension](CITYWIDE_HYPERPLAN.md)** · 262 planning areas, ten periods and twelve research tracks. Preserve all four detailed study areas.
+
 **Acceptance ledger · 0 of 6 complete. R1 is open. Public release is held.**
 
 The earlier W1–W6 work built a foundation. Calling it six finished rounds overstated the evidence. No area has a complete source search, a full historical reconstruction and a corresponding visual audit. The [R1 inspection build](R1_EXECUTION.md) now opens all four areas in the same private viewer. Charlotte Street and Eastern Parkway have detailed pilot modes. Union Square and Astoria have comparative survey geometry. The [first 64 archive decisions](R1_ARCHIVES.md) generated [80 follow-up checks](R1_FOLLOWUP.md). All 48 camera families remain open. The original observations below describe the starting build and must be read with the new execution record.

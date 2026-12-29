@@ -1,5 +1,7 @@
 # ChronoNYC 4D · From two pilots to a city atlas
 
+**[Citywide hyperplan and research grid](../program/CITYWIDE_HYPERPLAN.md)** extends the four-area program to every borough. All rounds remain open.
+
 The [four-area program](../program/PROGRAM.md) supersedes this foundation plan for sequencing and acceptance.
 
 **Original study decision**

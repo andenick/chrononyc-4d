@@ -1,5 +1,7 @@
 # ChronoNYC 4D
 
+**[Five-borough evidence atlas and reproducible checks](docs/program/CITY_ATLAS.md)** · [Citywide hyperplan](docs/program/CITYWIDE_HYPERPLAN.md)
+
 **[Session closeout and next steps](docs/program/SESSION_CLOSEOUT.md)**
 
 **[Mobile 3D controls, verification and handoff](docs/program/MOBILE_3D_HANDOFF.md)**

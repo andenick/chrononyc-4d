@@ -1,0 +1,58 @@
+# ChronoNYC 4D · Citywide investigation and build plan
+
+**Active goal. R1 open. Zero of six rounds accepted.** Continue the [existing program](PROGRAM.md) across five boroughs. Keep the original four areas and their historical tests intact. An archive count, new feature or flawless browser test cannot close a round. Public Cloudflare Pages and R2 deployment remain held pending human and community review.
+
+## Denominators and spatial scale
+
+The first citywide index uses the NYC Department of City Planning [2020 Neighborhood Tabulation Areas](https://data.cityofnewyork.us/d/9nt8-h7nd). Preserve the vintage and the boundary payload digest in [the acquisition code](../../scripts/city_sample.py). The snapshot has 197 type 0 areas and 65 other units. Keep parks, islands, industrial land, cemeteries and airports visible. These units are modern search anchors. They are not community endorsements or historical footprints. Rebuild a historical jurisdiction and place-name table separately, including western Queens before Nassau County, the successive Bronx annexations, Richmond County, older Brooklyn towns and shifting harbor edges. Distinguish original source wording from preferred contemporary place names.
+
+| Borough | Planning areas | Local image slots | At least some pixels |
+|---|---:|---:|---:|
+| Bronx | 50 | 200 | 200 |
+| Brooklyn | 69 | 276 | 276 |
+| Manhattan | 38 | 152 | 152 |
+| Queens | 82 | 328 | 324 |
+| Staten Island | 23 | 92 | 89 |
+| **Total** | **262** | **1,048** | **1,041** |
+
+Group by DCP borough name. Rikers Island carries planning code QN0151 and Queens district QN01, but its borough is the Bronx, county FIPS 005. Retain both fields in the study.
+
+One roughly 460 m window per unit is a screening pass. Expand toward complete footprints with clipped tile grids, not extrapolation from a center point. Maintain two other levels of work. The city context grid contains 98 wider cells per mosaic, and address studies need parcel, facade, camera and survey controls. For every study preserve direct area overlap, centroid, frame bounds, boundary version and any disputed names. Add shorelines, water infrastructure, ferry routes and locations outside the modern land mask through distinct historic polygons. A modern mask must never truncate an earlier settlement silently.
+
+The [queue generator](../../scripts/city_queue.py) crosses 262 areas with the program's ten periods and twelve tracks. Queue 31,440 open research cells including pre-1609, 1609–1783, 1784–1810, 1811–1864, 1865–1897, 1898–1923, 1924–1945, 1946–1969, 1970–1999 and 2000 to the actual capture date. Do not collapse geologic time, precontact histories, the contact period or living Indigenous stewardship into a generic historic layer. Subdivide before 1609 by the precision of dated deposits, shoreline reconstructions, published community knowledge and explicit permissions. Keep present-day relationships visible across all subsequent periods.
+
+## Parallel work and the Kaizen loop
+
+Use every available agent slot where the work is independent. Reassign completed lanes to cross-check other work. During a four-worker pass, one integrator owns the app, failure ledger and tests. Three researchers divide early documents, historic photographic material and modern imagery. Then rotate them across spatially disjoint borough groups, followed by independent review, queue generation and browser QA. Add more workers when capacity permits by splitting at source-family and geographic boundaries. Only the integrator changes shared schemas and acceptance status. Record whose work and which files each test examined. Parallelism does not override archive rate limits, access controls, financial authorization or data rights.
+
+Run the [Kaizen procedure](PROGRAM.md#run-the-kaizen-loop-to-a-decision) for every batch. Freeze the baseline, reserve unseen sources, trace evidence forward and backward independently, record a specific disproof test, build the smallest falsifiable revision, capture the app, inspect differences, correct and retest. Keep the first broken case alongside the repair. Reviewers should try to disprove a placement with another edition, angle, date, control point or source family. Move unresolved cases back to the search queue. Prioritize safety and rights defects, falsely certain placements, blank evidence cells, then contradictions and underrepresented streets. Do not reward the number of downloads or repeated derivatives of one negative.
+
+## Six passes, each with the full acceptance gate
+
+1. **Sources and contradictions.** Search each cell, including inaccessible collections and independent alternatives. Cite catalog, edition, scan, frame, rights, date kind, crop, confidence and conflicting interpretations. Record what was searched when evidence is absent. Retain dates at original precision. Make current gaps inspectable in the app.
+2. **Terrain and historical control.** Pair dated maps with independent surveys, shorelines and geodetic control, reserving holdouts. Separate horizontal and vertical error, scene placement and mosaic displacement. Check outliers and seams visually. Reject unsupported warps. Test historic grade changes in each borough.
+3. **Parcels, buildings and chronology.** Resolve block, lot, historical address, building and parcel splits separately. Model demolition, infill and additions only to supported intervals. Test withheld geometries just before, at and after each boundary. Check all four original sites plus new Staten Island controls.
+4. **Streets, structures and materials.** Compare transport, bridge stages, industrial infrastructure, parks, planting, facade openings, monuments and street furniture with independent images from street and elevated viewpoints. No hidden windows on ruins or protected monuments. Separate true color, monochrome and illustrative inference.
+5. **Public life and uncertainty.** Review testimony, representations, visibility, movement, lighting, weather and occupation with rights and community review. Keep sensitive sites and identities private. Test conflicting narratives, absent data and alternate dates. Never infer social causes from imagery.
+6. **Independent replay and readiness.** Reconstruct from pinned inputs, reproduce the build and repeat the blind visual audit, invalidation, hardware, bandwidth, touch and accessibility tests. Reconcile every cell and preserve withheld cases and their limits. A technical pass cannot authorize release.
+
+Each round requires the existing acceptance ledger plus a per-cell decision, independent reviewer, retained original and derivative hashes, actual camera-matched app captures at the tested dates, uncertainty and source-control residuals, visual review of every output, corrected failures, regression results, and a signed next plan. Check desktop and phones, including real hardware. One image cannot certify an entire borough. A blocked source, withheld model or historic gap stays explicit. Never substitute a planned comparison or a screenshot of a source reader for a comparison to the 3D reconstruction.
+
+## Acquisition and review matrix
+
+For each source record the exact query and failures, aliases, item link, file hash, catalog and capture dates separately, creator, license, permitted use, geography, observation, limitations and independent check. Use catalog-only routes where pixel access is restricted. Freeze the source before analysis. Store permitted imagery in a private cache, separate from the Git tree, public tiles and Drive. Keep ADR-019 extraction disabled, Amber quarantined, Red models blocked, Sanborn 1931 raster cutoff at 2027-01-01 with edition review, unsupported arson claims at zero, monument and ruin window alpha at zero. See [rights and source operations](ARCHIVE_OPERATIONS.md) for restrictions.
+
+| Period focus | First investigation | Disproof or follow-up |
+|---|---|---|
+| Before 1609 | [Community and landscape research](CITY_LANDSCAPE.md), published environmental studies and accessible archaeological summaries | Check independent dating, spatial resolution and authority. No invented photographs or publication of sensitive coordinates. |
+| 1609–1783 | [Harbor plans and colonial views](CITY_EARLY.md) | Distinguish surveys from reconstructions, military intent and copied plates. |
+| 1784–1810 | [Early republic images](CITY_FEDERAL.md) | Check publication year, shoreline and street perspectives against plans, town records and title history. |
+| 1811–1864 | Engineering plans, ferry and fort views, coastal surveys and earliest photographs | Compare planned versus opened streets with surviving monuments. |
+| 1865–1897 | Fire atlases under rights review, elevated rail documentation and [illustrated editions](CITY_PHOTOS.md) | Test page date against actual camera date, street names and reused negatives. |
+| 1898–1923 | Transit sections, bridge reports, park albums and street directories | Check montage boundaries, changing borough names and address reuse. |
+| 1924–1945 | 1924 OTI, [newspaper and street photographs](CITY_MIDCENTURY.md), permitted maps and permits | Do not convert halftone marks, pasted revisions or white scan lines into structures. |
+| 1946–1969 | 1951 OTI, public works, postwar street photography and USGS flight catalogs | Check blank margins, flight year, parallax and fiducials. |
+| 1970–1999 | [DOCUMERICA and city views](CITY_MODERN.md), 1996 OTI and housing records | Reconcile photographer, date and identifier, solicit review only with authorization. |
+| 2000–capture date | Recent photos, orthos, LiDAR, footprints, terrain, transit, DOB and PLUTO | Match survey vintage, parcel version, view orientation and the actual date of each claim. |
+
+Next reserve a source that the builders have not seen in every borough. Retest the conflicting Queens labels and the two similarly titled Bronx frames from the [audit](CITY_INDEPENDENT.md). Add gap-specific targets for the Rockaways and Staten Island and secondary windows for small, multipart and coastal units. Keep all four original pilots in regression. The next technical increment should connect an evidence record to a dated 3D camera only after matching geometry, rights, dates, uncertainty and independent control. Do not automatically assign borough-tagged images to every NTA.

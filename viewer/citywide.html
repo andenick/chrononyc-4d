@@ -1,0 +1,269 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';img-src data:;style-src 'unsafe-inline';script-src 'unsafe-inline';base-uri 'none'">
+<title>ChronoNYC 4D · Five boroughs</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f7f5ed;color:#183533;font:16px/1.45 system-ui,sans-serif;--ink:#123d39;--line:#cdd2c8;--red:#ae4121}
+header,main,footer{margin:auto;max-width:1440px;padding:0 clamp(16px,4vw,64px)}
+header,nav,.tools,.transport,.dates{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between;padding-block:18px;border-bottom:1px solid var(--line)}
+.brand{font-size:22px;letter-spacing:-1px;font-weight:800}.brand span{font-weight:450}
+.eyebrow{font:600 12px/1.45 ui-monospace,monospace;letter-spacing:1.45px;text-transform:uppercase;color:var(--red)}
+button,select,input{font:inherit;min-height:44px;color:inherit;border:1px solid #a3b2a8;border-radius:5px;background:transparent;padding:8px 12px;max-width:100%}button,select,input[type=range],summary{cursor:pointer}button{font-size:15px;font-weight:600}button:hover,select:hover{background:#e0e7dd}
+button[aria-pressed=true],button.action{background:var(--ink);color:white;border-color:var(--ink)}
+:focus-visible{outline:3px solid #f57845;outline-offset:3px}a{color:#006558;text-underline-offset:3px}nav{gap:3px}nav button{border:0}
+main{padding-block:24px}.tools{padding-bottom:19px}.tools input{min-width:130px;flex:1}.tools select{min-width:130px;max-width:420px;flex:1.4}select#area{flex:3;min-width:0}
+.layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(315px,1fr);gap:clamp(20px,3.4vw,62px)}
+.page{min-width:0}h1,h2,h3,p{margin:0 0 12px}h1,h2{font-family:Georgia,serif;line-height:1.1;font-weight:400;letter-spacing:-.032em}h1{font-size:clamp(32px,3vw,52px);margin-top:10px}h2{font-size:28px}h3{font-size:17px}
+.notice{margin:20px 0 10px;border-left:3px solid var(--red);padding:4px 0 4px 16px;font-size:17px;line-height:1.55}
+#frame{position:relative;overflow:hidden;aspect-ratio:1.15;background:repeating-linear-gradient(45deg,#132e30 0 6px,#173438 6px 12px);border-radius:7px}
+#frame.local{aspect-ratio:1;max-height:68vh;margin:auto}
+#frame img,#frame svg{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}
+#frame img{user-select:none;pointer-events:none}
+#upper{position:absolute;inset:0;background:inherit;clip-path:inset(0 50% 0 0)}
+.year{position:absolute;top:14px;padding:6px 11px;font:600 19px ui-monospace,monospace;color:#fff;background:#112d2fed;border-radius:3px;pointer-events:none}
+#stampL{left:14px}#stampR{right:14px}#divider{background:white;width:2px;top:0;height:100%;left:50%;position:absolute;pointer-events:none}
+#divider:after{content:"‹ ›";position:absolute;top:50%;left:1px;transform:translate(-50%,-50%);background:white;box-shadow:0 1px 6px #0005;border-radius:50%;width:41px;height:41px;display:grid;place-items:center;color:var(--ink);font:bold 20px system-ui}
+#swipe{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;padding:0;cursor:ew-resize;touch-action:pan-y}
+#frame:focus-within{outline:3px solid #d77546;outline-offset:3px}
+#locator{background:#d9eee2;width:100%;height:216px;border-radius:5px;display:block}
+#locator path{fill:#679e8c;stroke:#f2f4e9;stroke-width:3;cursor:pointer}
+#locator path:hover,#locator path.sel{fill:#b74821}#locator circle,#bounds{pointer-events:none}
+#mask{position:absolute;bottom:10px;left:8px;right:8px;pointer-events:none;color:white;text-align:center}
+#mask:not(:empty){padding:8px;background:#132e30f2;font-size:14px}
+.dates{padding:14px 0;gap:12px}.dates label{display:flex;align-items:center;gap:7px;font-size:14px}.dates select{font-size:16px}
+.small,footer{font-size:14px;line-height:1.5;color:#45605a}.transport{justify-content:space-between;gap:5px}.transport button{font-size:14px;padding:7px 12px}
+hr{height:1px;border:none;background:var(--line);margin:20px 0}
+footer{padding-block:22px;border-top:1px solid var(--line)}details{margin-top:13px}summary{font-weight:600;padding:5px 0;color:var(--ink)}
+#picture{background:#143133;min-height:340px;display:grid;place-items:center;color:white;border-radius:7px;overflow:hidden}
+#picture img{display:block;width:100%;height:min(65vh,720px);object-fit:contain}#picture p{padding:30px;max-width:490px}
+#credit{padding:14px 0;overflow-wrap:anywhere}#strip{display:flex;gap:8px;overflow-x:auto;align-items:stretch;padding:6px 4px}
+#strip button{flex:0 0 100px;line-height:1.25;font-size:12px;text-align:left;padding:5px;overflow-wrap:anywhere}
+#strip img{width:100%;height:66px;object-fit:contain;display:block;margin-bottom:5px}
+#archive .tools select{max-width:235px}#archive .tools input{flex:2}
+#eraGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:25px 0}
+#eraGrid article{border-top:1px solid #92aaa3;padding:14px 0}#eraGrid h2{font-size:24px}
+#eraGrid p{font-size:15px}.badge{display:inline-block;background:#e4eadc;color:#395c48;font-size:13px;border-radius:3px;padding:3px 6px;margin-bottom:9px}
+#intro{max-width:780px}#tip{font-size:14px;margin-top:9px}
+[hidden]{display:none!important}
+@media(max-width:820px){.layout{grid-template-columns:1fr;gap:15px}header{padding-block:10px;gap:6px}nav{width:100%;justify-content:space-between}nav button{padding-inline:9px;font-size:14px}main{padding-top:12px}.tools{gap:8px;padding-bottom:11px}select#area{width:100%;flex-basis:100%;max-width:100%;order:3}.tools select{flex:1}#frame{aspect-ratio:1.01}.dates{gap:6px;justify-content:space-between}.dates label{font-size:0;gap:0}.dates select{padding-inline:7px}#picture{min-height:160px}#picture img{height:38vh}#credit{font-size:13px}#archive .tools input{flex:1 1 100%}#clear{width:100%}#archive .tools select{max-width:100%;flex-basis:43%}#eraGrid{grid-template-columns:1fr}#locator{height:255px}.notice{font-size:16px}.tools button{padding:8px}#tip{margin-top:0}#archive .layout{gap:0}}
+</style></head><body>
+<header><div class="brand">ChronoNYC <span>4D</span></div><div class="eyebrow">Five boroughs · Private study</div><nav aria-label="Views"><button id="compareTab">Aerials</button><button id="archiveTab">Archive</button><button id="indexTab">All periods</button></nav></header>
+<main>
+<section id="compare"><div class="tools">
+<select aria-label="Borough" id="borough"></select><select aria-label="Planning area" id="area"></select>
+<button id="level">City view</button></div>
+<div class="layout">
+<div class="page">
+<div id="frame" class="local">
+<img id="after" alt=""><div id="upper"><img id="before" alt=""></div>
+<svg id="bounds" aria-hidden="true"></svg>
+<span id="stampL" class="year"></span><span id="stampR" class="year"></span>
+<div id="divider"></div><div id="mask"></div>
+<input type="range" id="swipe" min="0" max="100" value="50" aria-label="Percentage showing left selection">
+</div>
+<div class="dates"><label>Left<select id="left" aria-label="Left mosaic"></select></label><label>Right<select id="right" aria-label="Right mosaic"></select></label><button id="swap">Swap</button><button id="reset">Center</button></div>
+<p id="tip">Slide across the photo to compare dates. Hatching marks missing imagery.</p>
+<details id="sources"><summary>Local tile sources and image checks</summary><div id="metadata" class="small"></div></details>
+</div>
+<aside class="page">
+<div class="eyebrow" id="location"></div><h1 id="title"></h1>
+<p class="small" id="sub"></p>
+<h3>Local reading across all four dates</h3><div id="note" class="notice"></div>
+<div class="transport"><button id="prev">Previous</button><span id="counter" class="small"></span><button id="next">Next area</button></div>
+<hr><svg id="locator" role="img" aria-label="NYC planning areas. Use the area selector for keyboard navigation."></svg>
+<p class="small" style="margin-top:8px">Pick an area on the map. The ring locates the sample within the city. Boundaries are modern.</p>
+<button id="goArchive" class="action">Browse borough sources</button>
+</aside></div></section>
+<section id="archive" hidden>
+<div class="tools"><select id="region" aria-label="Archive region"></select><select id="group" aria-label="Source collection"></select><select id="era" aria-label="Catalog date range"></select><input type="search" id="search" placeholder="Search a place, year or subject" aria-label="Search archive"><button id="clear">Clear</button><div class="small" style="width:100%">Filters use catalog locations and dates. A book date marks its edition. A map may depict an earlier place.</div></div>
+<div class="layout"><div class="page"><div id="picture"></div><div id="credit" class="small"></div>
+<div class="transport"><button id="back">Previous</button><span id="pos" class="small"></span><button id="more">Next source</button></div>
+<div id="strip"></div></div>
+<aside class="page"><div class="eyebrow" id="tag"></div><h1 id="headline"></h1>
+<p id="work" class="small"></p><p id="observation" class="notice"></p><h3 id="limitLabel">Limits of this reading</h3><p id="limit"></p><div id="links"></div></aside></div></section>
+<section id="index" hidden><div class="eyebrow">R1 · Historical review open</div><h1>From early landscapes to today</h1>
+<p id="intro"></p><div id="eraGrid"></div><h2>Research tracks</h2><ol id="tracks"></ol></section>
+</main>
+<footer>Private visual study. Screen previews are resized. Aerial mosaics © NYC Office of Technology and Innovation · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://data.cityofnewyork.us/d/9nt8-h7nd">NYC Planning NTA 2020</a>. No historical registration or publication approval.</footer>
+<script id="payload" type="application/json">/*PAYLOAD*/</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), txt=(id,t)=>$(id).textContent=t;
+const data=JSON.parse($('payload').textContent);
+$('payload').remove();
+const {areas,items,eras,tracks,overview,w,h}=data;
+const boroughs={BK:'Brooklyn',BX:'Bronx',MN:'Manhattan',QN:'Queens',SI:'Staten Island'};
+const groups={early:'Maps & prints',photos:'Illustrated editions',federal:'Early republic',midcentury:'Mid-century',modern:'Modern photos'};
+function elem(tag,text){let node=document.createElement(tag);node.textContent=text;return node}
+function anchor(text,url){let a=elem('a',text);a.href=url;a.target='_blank';a.rel='noreferrer noopener';return a}
+function options(id,pairs){$(id).replaceChildren(...Object.entries(pairs).map(([key,val])=>new Option(val,key)))}
+function tab(name){
+ for(let v of ['compare','archive','index']){
+   $(v).hidden=v!==name;
+   $(v+'Tab').setAttribute('aria-pressed',v===name);
+ }
+ if(name==='archive')renderRecord();
+ window.scrollTo(0,0);
+}
+for(let v of ['compare','archive','index'])$(v+'Tab').onclick=()=>tab(v);
+options('borough',{'':'All boroughs',...boroughs});
+options('region',{'':'All locations',...boroughs,NYC:'Regional'});
+options('group',{'':'All sources',...groups});
+$('era').append(new Option('All dates',''),...eras.map((era,i)=>new Option(era,i)));
+function bucket(a){
+ const y=/^\d{4}/.test(a.date)?Number(a.date.slice(0,4)):NaN;
+ return Number.isFinite(y)?[1609,1784,1811,1865,1898,1924,1946,1970,2000,Infinity].findIndex(end=>y<end):-1
+}
+for(const id of ['left','right'])options(id,{1924:1924,1951:1951,1996:1996,2024:2024});
+$('right').value='2024';
+let local=true,subset=areas;
+function drawMap(){
+ for(const id of ['locator','bounds'])$(id).setAttribute('viewBox',[0,0,w,h].join(' '));
+ for(const a of areas){
+   let p=document.createElementNS('http://www.w3.org/2000/svg','path');
+   p.setAttribute('d',a.path);p.id='area'+a.code;
+   let tip=document.createElementNS(p.namespaceURI,'title');tip.textContent=a.name;p.append(tip);
+   p.onclick=()=>{$('borough').value='';choose(a.code);if(innerWidth<820)window.scrollTo(0,0)};
+   $('locator').append(p);
+ }
+}
+function ring(id,a,radius){
+ $(id).querySelector('circle')?.remove();
+ let c=document.createElementNS('http://www.w3.org/2000/svg','circle');
+ for(let [k,v] of Object.entries({cx:a.pos[0],cy:a.pos[1],r:radius,fill:'none',stroke:id==='bounds'?'#ffbc6a':'#a02d01','stroke-width':radius/4}))c.setAttribute(k,v);
+ $(id).append(c);
+}
+function choose(code){
+ subset=areas.filter(a=>!$('borough').value||a.borough===boroughs[$('borough').value]);
+ options('area',Object.fromEntries(subset.map(a=>[a.code,a.name+'  ·  '+a.code])));
+ if(subset.some(a=>a.code===code))$('area').value=code;
+ render();
+}
+function sw(){
+ const x=Number($('swipe').value);
+ $('upper').style.clipPath='inset(0 '+(100-x)+'% 0 0)';
+ $('divider').style.left=x+'%';
+ $('stampL').hidden=x===0;$('stampR').hidden=x===100;
+ $('swipe').setAttribute('aria-valuetext',x+'% '+$('left').value+', '+(100-x)+'% '+$('right').value);
+}
+function render(){
+ let a=subset[$('area').selectedIndex],issues=[];
+ $('frame').classList.toggle('local',local);
+ $('bounds').hidden=local;$('bounds').style.display=local?'none':'block';
+ for(let [side,img,year] of [['left','before','stampL'],['right','after','stampR']]){
+  const y=$(side).value, rec=a.years[y],src=local?rec.src:overview[y];
+  txt(year,y);
+  $(img).hidden=!src;
+  if(src){$(img).src=src;$(img).alt=y+' aerial · '+(local?a.name:'NYC')}
+  else{$(img).removeAttribute('src');$(img).alt=''}
+  if(local&&rec.opaque<1)issues.push(y+(rec.opaque===0?' missing':' partial'));
+ }
+ txt('mask',[...new Set(issues)].join(' · '));
+ txt('location',a.borough+'  /  '+a.code+(a.code==='QN0151'?' · Queens planning district, Bronx borough':''));
+ txt('title',a.name);txt('level',local?'City view':'Local view');
+ txt('sub',(local?'Local sample':'City view · Ring marks the local sample')+'  ·  '+a.center[1].toFixed(4)+'° N, '+Math.abs(a.center[0]).toFixed(4)+'° W · '+(100*a.share).toFixed(1)+'% of the tile inside this area.');
+ txt('note',a.note);
+ txt('counter',($('area').selectedIndex+1)+' of '+subset.length);
+ $('locator').querySelector('.sel')?.classList.remove('sel');
+ $('area'+a.code).classList.add('sel');ring('locator',a,83);ring('bounds',a,50);
+ $('metadata').replaceChildren(elem('p','Notes refer to the local sample across all four years. Each sample is about 460 m wide. Compare mosaics as leads only. Street alignment, shadows, scan seams and seasonal cover may differ.'));
+ for(let [y,r] of Object.entries(a.years)){
+  let p=elem('p','');p.append(anchor(y+' · OTI imagery',r.url),' · '+(100*r.opaque).toFixed(2)+'% coverage by opacity · '+r.sha256.slice(0,12));$('metadata').append(p)
+ }
+ let score=a.similarity[[$('left').value,$('right').value].sort().join('-')];
+ if(score!=null)$('metadata').append(elem('p','Local contrast correlation '+score+' (−1 to +1). A low score can reflect changes in lighting, image quality or alignment. It cannot date a change.'));
+ sw();
+}
+$('borough').onchange=()=>choose($('area').value);
+for(let id of ['area','left','right'])$(id).onchange=render;
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);
+function step(d){$('area').selectedIndex=($('area').selectedIndex+d+subset.length)%subset.length;render()}
+$('level').onclick=()=>{local=!local;render()};
+$('swap').onclick=()=>{let tmp=$('left').value;$('left').value=$('right').value;$('right').value=tmp;render()};
+$('swipe').oninput=sw;$('reset').onclick=()=>{$('swipe').value=50;sw()};
+drawMap();choose('QN0191');
+let filtered=items.slice(),at=items.findIndex(a=>a.id==='ph-ny46');
+function filter(){
+ const q=$('search').value.trim().toLowerCase().split(/\s+/);
+ filtered=items.filter(a=>{
+   if($('region').value&&a.borough!==$('region').value)return false;
+   if($('group').value&&a.group!==$('group').value)return false;
+   if($('era').value!==''&&bucket(a)!==Number($('era').value))return false;
+   if(q.length===1&&/^\d{6}$/.test(q[0]))return a.nara===q[0]||a.id==='fed-m'+q[0];
+   const text=[a.title,a.nara,a.date,a.author,a.id,a.work,a.observation,a.limit].join(' ').toLowerCase();
+   return q.every(t=>text.includes(t));
+ });
+ at=0;renderRecord()
+}
+function picture(item,alt){
+ const im=new Image();im.alt=alt;im.src=item.src;return im
+}
+function renderRecord(){
+ let r=filtered[at];
+ for(let id of ['picture','strip','credit','links','tag','work','limit','observation'])$(id).replaceChildren();
+ $('back').hidden=$('more').hidden=$('back').disabled=$('more').disabled=filtered.length<2;$('limitLabel').hidden=!r;
+ txt('pos',r?(at+1)+' of '+filtered.length:'0 results');
+ if(!r){txt('headline','No matches');txt('picture','Try another subject or clear the filters.');return}
+ txt('headline',r.title);
+ txt('tag',(boroughs[r.borough]||'Regional')+' · '+(r.group==='photos'?'Edition ':'')+r.date);
+ txt('work',r.work||groups[r.group]);
+ txt('observation',r.observation);txt('limit',r.limit);
+ $('picture').append(r.src?picture(r,r.title):elem('p','Preview withheld pending source and rights review. The catalog entry and limits remain available.'));
+ txt('credit',r.author+(r.group==='photos'?' (publication credit, camera unknown)':'')+' · '+r.rights+(r.src?' · Reduced WebP preview.':''));
+ $('links').append(anchor('Open source record',r.url));
+ if(r.license_url?.startsWith('https://'))$('links').append(' · ',anchor('License',r.license_url));
+ $('links').append(elem('p',r.id+(r.nara?' · NARA '+r.nara:'')+' · Source SHA-256 '+r.sha256.slice(0,12)+'…'));
+ let start=Math.max(0,Math.min(filtered.length-6,at-2));
+ filtered.slice(start,start+6).forEach((v,i)=>{
+  let label=(v.group==='photos'?'Edition ':'')+v.date;
+  let b=elem('button',label);b.title=v.title;b.setAttribute('aria-label',v.id+' · '+label+' · '+v.title);
+  if(v.src)b.prepend(picture(v,''));
+  b.setAttribute('aria-pressed',i+start===at);
+  b.onclick=()=>{at=i+start;renderRecord()};
+  $('strip').append(b)
+ });
+ $('strip').scrollLeft=Math.max(0,(at-start-1)*108);
+}
+$('goArchive').onclick=()=>{$('region').value=Object.keys(boroughs).find(k=>boroughs[k]===subset[$('area').selectedIndex].borough);$('group').value=$('era').value=$('search').value='';filter();tab('archive')};
+$('era').onchange=$('region').onchange=$('group').onchange=$('search').oninput=filter;
+$('clear').onclick=()=>{$('region').value=$('group').value=$('era').value=$('search').value='';filter()};
+$('back').onclick=()=>{at=(at+filtered.length-1)%filtered.length;renderRecord()};
+$('more').onclick=()=>{at=(at+1)%filtered.length;renderRecord()};
+txt('intro','The research grid covers 262 current planning areas, 10 periods and 12 lines of inquiry. All 31,440 questions remain open. The archive holds '+items.length+' individual readings, including edition dates that may differ from the time depicted. Dates use the first listed year, including editions or copied plans. Records without a leading year stay in All dates. A source assigned to a borough does not establish a neighborhood location.');
+const routes=[
+ 'Start with publicly authorized Lenape accounts and landscape research. Seek independent sediment and shoreline controls. Keep sensitive locations private. No contemporary photographs.',
+ 'Compare harbor plans, Indigenous histories and military surveys. Distinguish colonial claims and proposed fortifications from observed occupation.',
+ 'Check conveyances against tax lists and independent harbor surveys. Verify historical county names. Later illustrations need their own dates.',
+ 'Compare street plans with opening orders, deeds and early photography. A mapped street can remain unopened.',
+ 'Pair atlases with dated street views, directories and public works reports. Separate illustration dates from publication dates.',
+ 'Cross-check albums and bridge views with surveys and building permits. Resolve street renumbering across consolidation.',
+ 'Use 1924 aerial imagery with corrected atlases and address records. Check seams, handwritten marks and gaps before tracing.',
+ 'Compare 1951 mosaics with engineering plans, building files and dated street photographs. Record opaque and missing frames separately.',
+ 'Match dated street views to the 1996 mosaic only after checking redevelopment and intervening sources. Never assign blame from appearance.',
+ 'Compare the 2024 mosaic with dated site photographs, recent building and terrain surveys. The latest image can predate current conditions.'
+];
+eras.forEach((era,i)=>{
+ let a=elem('article','');a.append(elem('h2',era));
+ let year=[1924,1951,1996,2024][i-6];
+ let b=elem('span',year?areas.filter(r=>r.years[year].opaque===1).length+' complete local frames · '+year:'Archive research open');
+ b.className='badge';a.append(b,elem('p',routes[i]));
+ if(i===0){
+    let list=elem('details','');list.id='landscape';
+    list.append(elem('summary',data.landscape.length+' history and landscape sources'));
+    for(const r of data.landscape){
+      let p=elem('p','');
+      p.append(anchor(r.publisher+' · '+r.inspected_text,r.url),elem('br',''),r.area+' · '+r.time_scope+'. '+r.limit+'.');
+      list.append(p);
+    }
+    a.append(list)
+ }
+ if(year){let t=elem('button','Compare '+year);t.onclick=()=>{$('left').value=year;$('right').value=year===2024?1924:2024;local=true;render();tab('compare')};a.append(t)}
+ let count=items.filter(x=>bucket(x)===i).length;
+ if(count){
+    let open=elem('button',count+' dated records');
+    open.onclick=()=>{$('region').value=$('group').value=$('search').value='';$('era').value=i;filter();tab('archive')};
+    a.append(' ',open)
+ }
+ $('eraGrid').append(a);
+});
+tracks.forEach(t=>$('tracks').append(elem('li',t)));
+tab('compare');
+</script></body></html>
