@@ -111,11 +111,13 @@ def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument('html', type=Path)
     cli.add_argument('out', type=Path)
+    cli.add_argument('--survey', action='store_true')
     args = cli.parse_args()
-    report = read(REG / 'phase-views.json')
+    prefix = 'early' if args.survey else 'phase'
+    report = read(REG / (prefix + '-views.json'))
     if (report['passed'] is not True or report['draft'] is not False or report['errors']
-            or report['sources'] != digest((REG / 'phase-sources.json').read_bytes())):
-        raise ValueError('Require completed phase QA for the current sources')
+            or report['sources'] != digest((REG / (prefix + '-sources.json')).read_bytes())):
+        raise ValueError('Require completed reader QA for the current sources')
     export(args.html, args.out, report['html'])
 
 

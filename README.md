@@ -1,5 +1,7 @@
 # ChronoNYC 4D
 
+**[New York on the map](docs/program/CITY_SURVEY.md)** · 1891 and 1898 maps beside the 1924 aerial · 270 windows · [Independent challenges](docs/program/CITY_SURVEY_CHALLENGE.md) · [Open work](docs/program/CITYWIDE_HYPERPLAN.md)
+
 **[Fourteen surveys and six before-and-after studies](docs/program/CITY_PHASES.md)** · 270 windows · 16 expanded · private R1 review
 
 **[Private field reader](docs/program/CITY_FIELD.md)** · 1,890 comparisons · [The City College track](docs/program/CITY_OVAL.md) · [Recovery and QA](docs/program/CITY_FIELD_REPLAY.md)

@@ -67,6 +67,19 @@ body:has(dialog[open]){overflow:hidden}
 .phases button{font-size:clamp(10px,3.1vw,15px)}
 @media(max-width:900px){.tools #changes{order:4;flex:1 0 100%;width:100%;background:#e0ebe3}}
 @media(max-width:380px){.phases button{font-size:10px;padding-inline:0}}
+#survey{background:#b64a24;color:#fff;border-color:#a73d17}
+#survey[aria-pressed=true]{background:#163b37;border-color:#163b37}
+#surveyTools input{width:100%;accent-color:var(--rust);padding-inline:0;min-height:36px}
+#surveyTools .buttons{flex-wrap:nowrap;gap:5px}
+#surveyTools .buttons button{flex:auto;padding:4px;font-size:14px}
+#surveyTools{padding:5px 0 10px;border-bottom:1px solid #a4b6ad}
+#surveyCard{padding:14px 16px;background:#f3ead8;border-left:3px solid var(--rust);margin:12px 0 16px}
+#surveySources p{margin:4px 0}
+#surveyLabel{display:block;text-align:center}
+@media(max-width:900px){
+.tools.withSurvey #changes{flex:1 1 50%;width:0}
+#survey{order:5;flex:0 0 auto;min-width:116px}
+}
 </style></head><body>
 <header><div><div class="word" id="wordmark">ChronoNYC <span>4D</span></div><div id="fieldOpen" hidden><button data-tab="map">Map</button><button data-tab="archive">Archive</button></div></div></header>
 <dialog id="field" aria-label="Places and sources">
@@ -83,6 +96,7 @@ body:has(dialog[open]){overflow:hidden}
 <main>
 <div class="tools">
 <select id="changes" aria-label="Jump to a 14-date study" hidden><option value="" disabled selected>Explore 14-date studies</option></select>
+<button id="survey" hidden>Early map</button>
 <select id="group" aria-label="Choose borough or collection"></select>
 <select id="place" aria-label="Study window"></select>
 <input id="search" type="search" placeholder="Find a place" aria-label="Filter places in collection">
@@ -96,7 +110,12 @@ body:has(dialog[open]){overflow:hidden}
 <canvas id="webgl" aria-label="Interactive 3D building records" hidden></canvas>
 <div id="epoch"></div><div id="badge"></div><div id="message" role="status"></div>
 </div>
-<div class="time" id="years" aria-label="Aerial mosaic year"></div>
+<div id="surveyTools" hidden>
+<label for="split" id="surveyLabel" class="small"></label>
+<input type="range" min="0" max="100" value="50" id="split" aria-label="Survey map share">
+<div class="buttons"><button id="historic">Map</button><button id="divide">Split</button><button id="recent">Aerial</button><button id="context">Wider map</button></div>
+</div>
+<div class="time" id="years"  aria-label="Aerial mosaic year"></div>
 <div class="small" role="status" id="fallback"></div>
 <div hidden id="compareControls"><div class="buttons">
 <select id="against" aria-label="Comparison year"></select><button id="swap">Swap dates</button><button id="before">Before review</button>
@@ -108,7 +127,10 @@ body:has(dialog[open]){overflow:hidden}
 <aside>
 <div class="over" id="region"></div><h1 id="title">Opening the study…</h1>
 <div class="small" id="totals"></div>
-<div id="pick" aria-live="polite"></div>
+<section id="surveyCard" hidden><div class="over">Early map · compare with 1924</div>
+<p id="surveyNote"></p><div id="surveySources" class="small"></div>
+<div class="small" id="surveyLimit"></div></section>
+<div id="pick"  aria-live="polite"></div>
 <p class="small"><span class="key"></span>Current &nbsp; <span class="key old"></span>Retired &nbsp; <span class="key line"></span>Modern boundary</p>
 <div id="evidence"></div><div id="localSources"></div><a id="replay" class="small" hidden></a><div id="info"></div><div id="source"></div>
 <details><summary>Read the dates and building heights</summary>

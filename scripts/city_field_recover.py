@@ -1,4 +1,4 @@
-"""Restore the seven-date QA stage offline from a private Field or Phases reader."""
+"""Restore the seven-date QA stage offline from a private Field, Phases or Survey reader."""
 import argparse
 from base64 import b64decode
 import gzip
@@ -37,15 +37,38 @@ def separate_phases(data, manifest):
         raise ValueError('Phase photo bytes changed')
 
 
-def recover(reader, dest, phases=False):
+def verify_survey(data):
+    """Check the embedded map bytes, sheet metadata and notes before recovering Phases."""
+    from city_survey import compose, observations
+
+    qa = read(REG/'early-views.json')
+    pin = (REG/'early-sources.json').read_bytes()
+    cases = data['early']['cases']
+    if (qa['sources'] != digest(pin) or qa['draft'] is not False or qa['passed'] is not True
+            or qa['errors'] != [] or set(qa['captures']) != set(cases)
+            or set(cases) != {row['code'] for row in data['index']}):
+        raise ValueError('Check private survey receipts')
+    notes = observations()
+    maps = {code: case['src'] for code, case in cases.items()}
+    if (data['early'] != compose(json.loads(pin), maps, notes)
+            or any(qa['captures'][code]['note'] != note for code, note in notes.items())):
+        raise ValueError('Survey data mismatch')
+
+
+def recover(reader, dest, phases=False, survey=False):
+    if phases and survey:
+        raise ValueError('Select one reader type')
     base = REG/'frame-sources.json'
     manifest = base.read_bytes()
     receipt = json.loads(manifest)
-    data = pinned_reader(reader, 'phase-views.json' if phases else 'scene-ui.json', 'html')
+    views = 'early-views.json' if survey else 'phase-views.json' if phases else 'scene-ui.json'
+    data = pinned_reader(reader, views, 'html')
     if (data['field']['draft'] is not False or receipt['public_export'] is not False
             or receipt['historical_approval'] is not False or receipt['preview_only'] is not False):
         raise ValueError('Use the reviewed private build')
-    if phases:
+    if survey:
+        verify_survey(data)
+    if phases or survey:
         separate_phases(data, manifest)
     records = {}
     for row, source in zip(data['index'],receipt['windows'],strict=True):
@@ -78,5 +101,7 @@ if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('reader',type=Path)
     p.add_argument('dest',type=Path)
-    p.add_argument('--phases',action='store_true',help='Use the pinned Phases reader instead of Field')
+    mode=p.add_mutually_exclusive_group()
+    mode.add_argument('--phases',action='store_true',help='Use the pinned Phases reader instead of Field')
+    mode.add_argument('--survey',action='store_true',help='Use the pinned Survey reader instead of Field')
     recover(**vars(p.parse_args()))

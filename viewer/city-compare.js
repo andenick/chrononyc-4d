@@ -1,10 +1,11 @@
+import {earlyMap} from './city-early.js';
 import {installField} from './city-field.js';
 import * as T from 'three';
 import {OrbitControls} from 'three/examples/jsm/controls/OrbitControls.js';
 import {mergeGeometries} from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 
 const $=id=>document.getElementById(id), txt=(id,text)=>$(id).textContent=text;
-const {index,services,islands,studies,anomalies,reviews,field,phase}=JSON.parse($('payload').textContent);
+const {index,services,islands,studies,anomalies,reviews,field,phase,early}=JSON.parse($('payload').textContent);
 $('payload').remove();
 const updateField=installField(field,index,code=>{
   $('search').value='';
@@ -26,6 +27,10 @@ const ctx=$('map').getContext('2d');
 let set=[], a, rows=[], shown=[], image, year=2024, mode='plan', sel=null, seq=0;
 let scene,camera,controls,gl,solids,tex,offsets=[];
 const state=$('stage').dataset;
+let surveyImage;
+const historical=earlyMap(early,ctx,$,label,link,()=>{
+  mode='survey';year=1924;$('scope').value='dated';change()
+});
 const node=(name,s)=>{const n=document.createElement(name);n.textContent=s;return n};
 function link(label,url){
  const n=node('a',label);n.href=url;n.target='_blank';n.rel='noopener noreferrer';return n
@@ -68,7 +73,7 @@ function plan(){
  ctx.setTransform(1,0,0,1,0,0);
  ctx.clearRect(0,0,1024,1024);
  if(image)ctx.drawImage(image,0,0,1024,1024);
- if(mode==='photo')return;
+ if(mode==='photo'||mode==='survey')return;
  ctx.scale(.1024,.1024);
  if(mode==='plan'){
     for(const r of shown){
@@ -342,17 +347,17 @@ function paint(refit=false){
       if(flat)evidence.append(node('p','Reference outlines with height withheld · '+flat));
       if(missing)evidence.append(node('p','Outlines without heights · '+missing+' remain flat.'));
    }
-   if(scope!=='dated'||mode==='photo'){
+   if(scope!=='dated'||mode==='photo'||mode==='survey'){
       const compare=node('button','Show these date candidates');
-      compare.onclick=()=>{$('scope').value='dated';if(mode==='photo')mode='plan';paint();$('stage').scrollIntoView({block:'center'})};
+      compare.onclick=()=>{$('scope').value='dated';if(mode==='photo'||mode==='survey')mode='plan';paint();$('stage').scrollIntoView({block:'center'})};
       evidence.append(compare)
    }
    evidence.append(node('p',a.kind==='sample'?'Visual comparison only. Dates, heights and alignments remain open.':'C and R identify current and retired source rows. Each discrepancy remains open.'));
  }
  txt('warning',[$('orbit').disabled?'WebGL unavailable. Plan view is active.':'',
     a.share!=null&&a.share<.5?'Less than half this window lies inside the named planning area.':'',
-    mode!=='photo'&&scope==='raw'?'Reported dates only. May include disputed buildings.':
-    mode!=='photo'&&scope!=='dated'?'Overlay includes records from other dates.':''].filter(Boolean).join(' '));
+    mode!=='photo'&&mode!=='survey'&&scope==='raw'?'Reported dates only. May include disputed buildings.':
+    mode!=='photo'&&mode!=='survey'&&scope!=='dated'?'Overlay includes records from other dates.':''].filter(Boolean).join(' '));
  if(phase){
     const decision=review();
     $('compareControls').hidden=!decision;
@@ -363,7 +368,7 @@ function paint(refit=false){
        const last=Number(compare.value);
        compare.replaceChildren(...years.filter(y=>y!==year).map(y=>new Option(label(y),String(y))));
        compare.value=String(last && last!==year?last:year===2024?2008:2024);
-       $('before').hidden=!(decision.hide.length || decision.flat.length || decision.deck);
+       $('before').hidden=mode==='survey'||!(decision.hide.length || decision.flat.length || decision.deck);
        $('before').textContent=scope==='raw'?'After review':'Before review';
        $('decision').textContent=decision.note ? 'Dated view · '+decision.note : (phase.layers[year]?.when ?? 'Switch dates to compare at the same camera angle.');
        if(a.code==='QN0707' && year>=1996){
@@ -375,6 +380,7 @@ function paint(refit=false){
        }
     }
  }
+ historical?.show(mode,a,year,image,surveyImage);
  showSources();
  state.year=String(year);state.area=a.code;state.ready='yes';state.count=String(shown.length)
 }
@@ -385,7 +391,7 @@ async function change(){
  const fresh=r!==a;
  $('stage').style.visibility='hidden';
  if(!r){
-    a=null;rows=[];shown=[];image=null;clear3();
+    historical?.show(null,null);a=null;rows=[];shown=[];image=null;clear3();
     txt('title','No matches');txt('warning','Clear the search or switch collection.');
     for(const k of ['totals','region','info','source','pick','links','count','help','evidence','message','localSources'])txt(k,'');
     $('compareControls').hidden=true;$('changes').value='';$('replay').hidden=true;updateField(null);delete state.picked;state.area='';state.ready='empty';return
@@ -396,18 +402,19 @@ async function change(){
       year=2024
    }else txt('fallback','');
    const f=r.frames[year];
-   let img=null,newRows=rows;
+   let img=null,newRows=rows,oldMap=surveyImage;
    if(f.src&&f.white<.999){
       img=new Image();img.src='data:image/webp;base64,'+f.src;
       await img.decode()
    }
    if(fresh){
+      if(historical)oldMap=await historical.load(r.code);
       let packed=new Blob([Uint8Array.from(atob(r.vectors),ch=>ch.charCodeAt(0))]);
       newRows=await new Response(packed.stream().pipeThrough(new DecompressionStream('gzip'))).json();
       for(const v of newRows)v.path=path(v[3])
    }
    if(token!==seq)return;
-   a=r;rows=newRows;image=img;
+   a=r;rows=newRows;image=img;surveyImage=oldMap;
    txt('count',($('place').selectedIndex+1)+' / '+set.length);
    txt('title',a.name);txt('region',a.borough+' · '+(a.kind==='pilot'?'Pilot area':a.code)+(a.share!=null?' · '+(100*a.share).toFixed(1)+'% inside':''));
    txt('info',studies[a.code]||(a.note?'1924, 1951, 1996 and 2024 · '+a.note:''));
@@ -439,8 +446,8 @@ $('group').replaceChildren(...all.map(name=>new Option(name,name)));
 $('group').onchange=()=>{$('search').value='';choose()};
 $('search').oninput=choose;$('place').onchange=change;
 $('next').onclick=()=>step(1);$('prev').onclick=()=>step(-1);
-$('fit').onclick=()=>{if(mode==='orbit')home();else {selection(null);if(a)plan()}};
-$('scope').onchange=()=>{if(mode==='photo')mode='plan';if(state.ready==='yes')paint()};
+$('fit').onclick=()=>{if(mode==='orbit')home();else if(mode==='survey')$('divide').click();else {selection(null);if(a)plan()}};
+$('scope').onchange=()=>{if(mode==='photo'||mode==='survey')mode='plan';if(state.ready==='yes')paint()};
 for(let k of ['orbit','photo','plan'])$(k).onclick=()=>{mode=k;if(state.ready==='yes')paint(true)};
 for(let y of years){
  const b=node('button',label(y));b.id='y'+y;
@@ -453,7 +460,7 @@ function navigate(){
  const parts=location.hash.slice(1).split('/');
  const [code,date,target,scope]=parts;
  if(field && parts.length===4 && index.some(r=>r.code===code && r.frames[date]) && years.map(String).includes(date) &&
-       ['photo','plan','orbit'].includes(target) && (['old','dated','now'].includes(scope) || (phase && scope==='raw'))){
+       (['photo','plan','orbit'].includes(target) || (early && target==='survey')) && (['old','dated','now'].includes(scope) || (phase && scope==='raw'))){
     $('search').value='';
     $('group').selectedIndex=0;
     $('place').replaceChildren(new Option(code,code));
@@ -485,7 +492,7 @@ if(phase){
  $('before').onclick=()=>{
    if(state.ready!=='yes')return;
    $('scope').value=$('scope').value==='raw'?'dated':'raw';
-   if(mode==='photo')mode='plan';
+   if(mode==='photo'||mode==='survey')mode='plan';
    paint()
  }
 }

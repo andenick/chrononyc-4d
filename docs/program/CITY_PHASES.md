@@ -1,5 +1,7 @@
 # Fourteen surveys of New York
 
+For a byte-identical rebuild of this edition use revision `cf737fb3adaad661e7cbe9b4a0d4772f28b508a4`. The [later map comparison](CITY_SURVEY.md) adds six historical survey sheets.
+
 **Private R1 comparison study. Zero of six rounds accepted.** The new edition has 2,002 location and survey combinations. It retains the [Field reader](CITY_FIELD.md) and its 297 searchable archive records. Sixteen windows now have fourteen surveys. The other 254 keep seven. A missing image still occupies a slot. Each local sample covers only part of its modern planning area.
 
 ## Inspect the differences

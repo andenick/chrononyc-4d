@@ -12,13 +12,13 @@ from serve_phase_reader import serve
 from qa_phase_file import exercise
 
 
-def check(reader,out):
+def check(reader,out,survey=False):
     out=private_root(out)
     out.mkdir(exist_ok=True,parents=True)
     errors=[]
     report=dict(html=digest(reader.read_bytes()),width=390,height=844,touch=True,
                 protocol='http:',network_disabled_after_load=True,screens={},errors=errors,passed=False)
-    with serve(reader,REG/'phase-views.json') as http:
+    with serve(reader,REG/('early-views.json' if survey else 'phase-views.json')) as http:
         thread=Thread(target=http.serve_forever,daemon=True)
         thread.start()
         try:
@@ -59,4 +59,5 @@ if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('reader',type=Path)
     p.add_argument('out',type=Path)
+    p.add_argument('--survey',action='store_true')
     check(**vars(p.parse_args()))

@@ -11,7 +11,7 @@ def serve(reader,receipt):
     reviewed=json.loads(receipt.read_bytes())
     if (reviewed['html']!=sha256(body).hexdigest() or reviewed['draft']
             or not reviewed['passed'] or reviewed['errors']):
-        raise ValueError('Expected the verified Phases reader')
+        raise ValueError('Expected the verified private reader')
 
     class Reader(BaseHTTPRequestHandler):
         def do_GET(self):
@@ -42,10 +42,20 @@ def serve(reader,receipt):
 
 if __name__=='__main__':
     parser=ArgumentParser(description=__doc__)
-    parser.add_argument('reader',nargs='?',type=Path,default=Path('ChronoNYC-Phases.html'))
-    parser.add_argument('--receipt',type=Path,default=Path('research/citywide/phase-views.json'))
+    parser.add_argument('reader',nargs='?',type=Path)
+    edition=parser.add_mutually_exclusive_group()
+    edition.add_argument('--survey',action='store_true')
+    edition.add_argument('--pilots',action='store_true')
+    parser.add_argument('--receipt',type=Path)
     args=parser.parse_args()
-    with serve(args.reader,args.receipt) as http:
+    page,proof=('ChronoNYC-Phases.html','phase-views.json')
+    if args.survey:
+        page,proof=('ChronoNYC-Survey.html','early-views.json')
+    elif args.pilots:
+        page,proof=('Four-pilots.html','early-pilots.json')
+    reader=args.reader or Path(page)
+    receipt=args.receipt or Path('research/citywide')/proof
+    with serve(reader,receipt) as http:
         print('Open this address on this device. Press Ctrl+C to close the reader.',flush=True)
         print(f'http://127.0.0.1:{http.server_port}/',flush=True)
         try:

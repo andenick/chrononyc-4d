@@ -1,6 +1,6 @@
 # ChronoNYC 4D · Citywide investigation and build plan
 
-[Seven-date 3D study](CITY_MODEL.md) · [Field reader](CITY_FIELD.md) · [Fourteen surveys](CITY_PHASES.md) · [Next investigation](#next-investigation-after-the-fourteen-survey-comparison)
+[Seven-date 3D study](CITY_MODEL.md) · [Field reader](CITY_FIELD.md) · [Fourteen surveys](CITY_PHASES.md) · [Early map comparison](CITY_SURVEY.md) · [Next investigation](#after-the-early-map-comparison)
 
 **Active goal. R1 open. Zero of six rounds accepted.** Continue the [existing program](PROGRAM.md) across five boroughs. Keep the original four areas and their historical tests intact. An archive count, new feature or flawless browser test cannot close a round. Public Cloudflare Pages and R2 deployment remain held pending human and community review.
 
@@ -102,3 +102,18 @@ At each allocation, fill available slots first with independent investigation, t
 | Viewer and access | Retain replay fragments, new-year fallback and same-camera swap tests. Check a real mobile browser on an authorized private host, including low-memory behavior and loss of WebGL | Test an authenticated viewer session separately from unauthenticated routing. Compare rendered pixels against the recorded evidence |
 
 Use all available independent investigation and implementation slots, then rotate the people or agents who challenge the results. Keep an unaltered comparison for every correction. A second crop, zoom level, rendering or database derived from the first source is never a second witness. Log rejected and inconclusive cases before expanding coverage. Continue the existing R1 gates until each area and period has a reviewable decision. No release follows automatically.
+
+## After the early map comparison
+
+**R1 remains open.** Six USGS sheets now supply a map comparison across all 270 study windows. Preserve [the initial readings](CITY_SURVEY.md), [adversarial review](CITY_SURVEY_CHALLENGE.md), [coverage audit](CITY_SURVEY_GAPS.md) and [projection challenge](CITY_SURVEY_REGISTRATION.md). An apparent roof, a registry candidate and a specific historical building have separate evidence requirements. Keep the 31,440 research questions open. For every new claim save site, time range, source identifier, rights decision, location uncertainty, view parameters, rejected alternatives, reviewer and unresolved evidence.
+
+| Parallel work | Next evidence to reserve | Failure that blocks acceptance |
+|---|---|---|
+| Original four pilots | Seek an independently dated Union Square southeast frontage, Astoria tract plan, Charlotte Street roof and vacancy sequence, and Grand Army Plaza ground and shadow control. Check the two rail questions separately. | A modern inventory date, matching shape or map symbol without an independent witness |
+| Bronx and Manhattan | Pair earlier fire insurance or tax plans with period street names and unshared control points around Charlotte Street and the central park spaces. Include shoreline and rail corridors. | A feature chosen to fit the registration reused to test it |
+| Queens and Brooklyn | Test Brownsville, South Ozone Park, Auburndale and Flatlands using lot records, independently dated photos and the original 1924 scan edges. Prioritize QN8492 for the missing aerial. | A repeated construction year treated as individual permits, or a blank, caption or stripe treated as ground evidence |
+| Staten Island and harbor | Match fort plans and coastal surveys with water level, datum and exposure metadata. Challenge every edge-only sheet and keep rejected revised editions in the log. | A later shoreline used to assign the earlier land extent |
+| Earlier eras | Work by waterway and period name from precontact through 1864. Check community authority before locating sensitive material. Separate contemporary artifacts from later illustrations. | Present-day areas or an empty source field used as evidence of absence |
+| Recent eras and verification | Follow the seven- and fourteen-survey queues, expose coverage by period and source family, and seek larger-scale permitted views. Assign a new reviewer for controls. Repeat the compact and full browser checks. | The same imagery reused as corroboration, or emulation substituted for signed-in physical-device testing |
+
+Use every available parallel slot for distinct acquisition, implementation and independent challenge work. Rotate who reviews each borough and preserve rejected inputs. Stop an individual acquisition when access or rights are unresolved and move to another permitted record. Keep all ages of every location visible in the queue. No round advances from a more complete sample alone. After each build inspect the rendered comparison, document the gaps, replan, test the revisions and retain both states under [the six-round program](PROGRAM.md). Human and community review is still required.
