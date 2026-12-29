@@ -1,5 +1,7 @@
 # New York on the map
 
+For a byte-for-byte rebuild of the Survey edition use commit `6b3495a5d33d0d3eb86436a2b0c6213314cfea5b`. The shared reader has since changed for [Block history](CITY_BLOCKS.md).
+
 **Private R1 study. Zero of six rounds accepted.** The [survey reader](../../scripts/city_survey.py) adds six USGS sheets to the [fourteen-survey edition](CITY_PHASES.md). The 270 windows include all 262 modern planning areas, four pilot windows and four island details. Inclusion means one selected area of ground, often only a few hundred metres across. Gaps in source coverage, geography and date remain substantial.
 
 ## Read on a phone

@@ -80,6 +80,54 @@ body:has(dialog[open]){overflow:hidden}
 .tools.withSurvey #changes{flex:1 1 50%;width:0}
 #survey{order:5;flex:0 0 auto;min-width:116px}
 }
+body.blocks .time.phases{grid-template-columns:repeat(4,minmax(0,1fr))}
+body.blocks .time.phases button{font-size:15px}
+body.blocks .tools #changes{flex-basis:auto;max-width:190px}
+body.blocks .bar{margin-bottom:8px}
+body.blocks #blockControls{margin:8px 0;padding:9px 11px;background:#dfeae2;border-radius:7px}
+body.blocks #blockControls label{font-size:14px;font-weight:640;display:flex;align-items:center;justify-content:space-between}
+body.blocks #startYear{font-weight:bold;padding:3px 13px;min-width:93px}
+body.blocks #blockControls .buttons{margin:7px 0}
+body.blocks #blockControls button{flex:1;font-size:14px;padding:5px}
+body.blocks #startCount{font-size:14px}
+body.blocks #zoomTools{display:flex;justify-content:center;gap:6px;margin-top:8px}
+body.blocks #zoomTools button{padding:4px 11px;font-size:14px;min-width:55px}
+body.blocks #detailNote{border-left:3px solid var(--rust);margin:12px 0;background:#f1e7d3;padding:14px 15px 6px}
+body.blocks #detailHeading{margin-bottom:4px}
+body.blocks #survey[aria-pressed=true]{border-color:#c6d5cf}
+body.blocks #stage[data-magnification="2"] #map,body.blocks #stage[data-magnification="4"] #map{cursor:crosshair}
+body.blocks.compact #group,body.blocks.compact #search,body.blocks.compact #changes{display:none!important}
+body.blocks.compact #place{flex-basis:100%;width:100%}
+body.blocks #years{margin-top:8px}
+body.blocks #decision:empty{display:none}
+@media(max-width:900px){
+body.blocks .tools #changes{order:4;max-width:none;flex:1 1 40%}
+body.blocks .tools.withSurvey #place{order:1;flex:1 1 100%;width:100%;font-size:15px}
+body.blocks .tools #search{order:3;flex:1 1 30%}
+body.blocks .tools #group{order:2;flex:1 1 38%}
+body.blocks #survey{padding-inline:10px;font-size:14px;min-width:92px}
+body.blocks .tools.withSurvey #changes{display:none}
+body.blocks #zoomTools button{flex:1}
+body.blocks .tools{padding-bottom:5px}
+body.blocks main,body.blocks .grid{padding-top:8px}
+body.blocks #stage{width:min(100%,62vh)}
+}
+#blockSources{border:none;background:#f6f4ec;color:#163934;padding:16px;max-height:95dvh;width:min(94vw,1020px);overflow:auto;border-radius:10px;overscroll-behavior:contain}
+#blockSources::backdrop{background:#102825d9}
+#blockSources .buttons{margin:8px 0}
+#blockSources select{font-size:15px;flex:1;min-width:95px}
+#blockSources .bar{position:sticky;top:-16px;padding:7px 0;background:#f6f4ec;z-index:1}
+#blockSources .archivePair{display:grid;grid-template-columns:1.1fr 1fr;gap:18px}
+.archivePair img{display:block;max-width:100%;max-height:54vh;margin:6px auto;object-fit:contain}
+.archivePair .over{margin-top:12px}
+.archivePair p{margin:8px 0;font-size:15px}
+#openSources{background:#e7efdf;color:#183e34;padding:4px 9px;white-space:nowrap}
+#openSources:not([hidden]){display:block}
+.blocks #zoomTools #openSources{flex:1 1 86px}
+@media(max-width:710px){#blockSources .archivePair{grid-template-columns:1fr;gap:3px}
+#blockSources .buttons button{padding-inline:9px}
+body.blocks #zoomTools button{min-width:41px;padding-inline:6px;font-size:13px}
+body.blocks #zoomTools #openSources{min-width:77px}}
 </style></head><body>
 <header><div><div class="word" id="wordmark">ChronoNYC <span>4D</span></div><div id="fieldOpen" hidden><button data-tab="map">Map</button><button data-tab="archive">Archive</button></div></div></header>
 <dialog id="field" aria-label="Places and sources">
@@ -93,6 +141,15 @@ body:has(dialog[open]){overflow:hidden}
 <div id="mapBody"><svg role="group" id="boroughPlot" aria-label="Planning areas. Select by name in the list."></svg>
 <div id="placeList"></div></div><div id="library"></div>
 </dialog>
+<dialog id="blockSources" aria-label="Archive comparison">
+<div class="bar"><div class="over" id="scanCounter"></div><button id="closeSources">Close</button></div>
+<div class="buttons"><select aria-label="Source set" id="sourcePlace"><option value="BK0261">Wallabout Market</option><option value="charlotte_st">Charlotte Street</option></select>
+<select aria-label="Paired aerial" id="sourceDate"><option>1924</option><option>1951</option></select></div>
+<div class="buttons"><button id="olderRef" aria-label="Previous source">←</button><select aria-label="Archive item" id="sourceItem"></select><button id="newerRef" aria-label="Next source">→</button></div>
+<div class="archivePair"><section><div class="over" id="archiveCaption"></div><img id="archivePicture" alt="">
+<p id="archiveReading"></p><div id="archiveCredit" class="small"></div></section>
+<section><div class="over" id="archiveArea"></div><img id="pairedPhoto" alt=""><div class="small" id="archiveTiles"></div>
+<p id="archiveLimit"></p><button id="toBlock"></button></section></div></dialog>
 <main>
 <div class="tools">
 <select id="changes" aria-label="Jump to a 14-date study" hidden><option value="" disabled selected>Explore 14-date studies</option></select>
@@ -115,8 +172,14 @@ body:has(dialog[open]){overflow:hidden}
 <input type="range" min="0" max="100" value="50" id="split" aria-label="Survey map share">
 <div class="buttons"><button id="historic">Map</button><button id="divide">Split</button><button id="recent">Aerial</button><button id="context">Wider map</button></div>
 </div>
+<div id="zoomTools" hidden role="group" aria-label="North-up magnification">
+<button id="z1">1×</button><button id="z2">2×</button><button id="z4">4×</button><button id="focusBlock">Focus</button><button id="openSources" hidden>Sources</button></div>
 <div class="time" id="years"  aria-label="Aerial mosaic year"></div>
 <div class="small" role="status" id="fallback"></div>
+<div hidden id="blockControls">
+<label for="startYear">Reported start year<select id="startYear"></select></label>
+<div class="buttons"><button id="allStarts">All</button><button id="noStart">Hide year</button><button id="oneStart">Only year</button></div>
+<div id="startCount" role="status"></div></div>
 <div hidden id="compareControls"><div class="buttons">
 <select id="against" aria-label="Comparison year"></select><button id="swap">Swap dates</button><button id="before">Before review</button>
 </div><p id="decision" class="small"></p></div>
@@ -127,6 +190,7 @@ body:has(dialog[open]){overflow:hidden}
 <aside>
 <div class="over" id="region"></div><h1 id="title">Opening the study…</h1>
 <div class="small" id="totals"></div>
+<section id="detailNote" hidden><div class="over" id="detailHeading"></div><p id="blockText"></p></section>
 <section id="surveyCard" hidden><div class="over">Early map · compare with 1924</div>
 <p id="surveyNote"></p><div id="surveySources" class="small"></div>
 <div class="small" id="surveyLimit"></div></section>

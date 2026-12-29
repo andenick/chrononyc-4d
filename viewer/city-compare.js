@@ -1,3 +1,4 @@
+import {blockArchive,blockControls} from './city-block.js';
 import {earlyMap} from './city-early.js';
 import {installField} from './city-field.js';
 import * as T from 'three';
@@ -5,7 +6,7 @@ import {OrbitControls} from 'three/examples/jsm/controls/OrbitControls.js';
 import {mergeGeometries} from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 
 const $=id=>document.getElementById(id), txt=(id,text)=>$(id).textContent=text;
-const {index,services,islands,studies,anomalies,reviews,field,phase,early}=JSON.parse($('payload').textContent);
+const {index,services,islands,studies,anomalies,reviews,field,phase,early,block}=JSON.parse($('payload').textContent);
 $('payload').remove();
 const updateField=installField(field,index,code=>{
   $('search').value='';
@@ -17,20 +18,27 @@ const updateField=installField(field,index,code=>{
 },anomalies);
 const years=Object.keys(services).map(Number), label=y=>y===2001?'2001–02':String(y);
 const all=['All locations','Pilot areas','Islands','Manhattan','Bronx','Brooklyn','Queens','Staten Island'];
+const collection=block?'20 close-ups':'14-date studies';
 if(phase){
- all.push('14-date studies');
+ all.push(collection);
  $('scope').add(new Option('Reported dates · before review','raw'));
  $('scope').value='dated';
  $('years').classList.add('phases');
 }
 const ctx=$('map').getContext('2d');
-let set=[], a, rows=[], shown=[], image, year=2024, mode='plan', sel=null, seq=0;
+let set=[], a, rows=[], shown=[], image, year=block?1924:2024, mode='plan', sel=null, seq=0;
 let scene,camera,controls,gl,solids,tex,offsets=[];
 const state=$('stage').dataset;
 let surveyImage;
 const historical=earlyMap(early,ctx,$,label,link,()=>{
   mode='survey';year=1924;$('scope').value='dated';change()
 });
+blockArchive(block,index,$,link);
+const test=blockControls(block,$,()=>paint());
+if(test){
+ $('wordmark').after($('survey'));
+ $('group').setAttribute('aria-label','Filter by borough or select 20 close-ups');
+}
 const node=(name,s)=>{const n=document.createElement(name);n.textContent=s;return n};
 function link(label,url){
  const n=node('a',label);n.href=url;n.target='_blank';n.rel='noopener noreferrer';return n
@@ -38,7 +46,7 @@ function link(label,url){
 // Keep the raw register recoverable. See docs/program/CITY_OVAL.md.
 const campus=new Map([['1256116','1089111'],['1256117','1089110'],['1249848','1088609']]);
 function disputed(r){
- return field && a.code==='MN0902' && !r[7] && r[5]===1930 && campus.get(r[0])===r[1];
+ return (field||block) && a.code==='MN0902' && !r[7] && r[5]===1930 && campus.get(r[0])===r[1];
 }
 const review=()=>phase?.cases[a?.code]?.[year];
 const flattened=r=>$('scope').value==='dated' && review()?.flat.includes(r[0]);
@@ -72,8 +80,9 @@ function path(parts){
 function plan(){
  ctx.setTransform(1,0,0,1,0,0);
  ctx.clearRect(0,0,1024,1024);
+ test?.transform(ctx,mode);
  if(image)ctx.drawImage(image,0,0,1024,1024);
- if(mode==='photo'||mode==='survey')return;
+ if(mode==='photo'||mode==='survey'){ctx.setTransform(1,0,0,1,0,0);return}
  ctx.scale(.1024,.1024);
  if(mode==='plan'){
     for(const r of shown){
@@ -110,6 +119,7 @@ function selection(r){
  if(cut)text+=' · Clipped at frame edge';
  if(end && born>=end)text+=' · Date conflict. Check the source.';
  if(!isDated(r,year))text+=' · Outside the strict date filter.';
+ if(block)text+=' · DOITT '+id;
  if(!Number(id))text+=' · No usable record ID.';
  txt('pick',text);
  state.picked=(old?'past':'now')+'-'+row
@@ -130,7 +140,11 @@ function showSources(){
    return
  }
  p.append(link(label(year)+' · '+({1951:'NYC OTI · NYS DOS',1996:'NYC OTI · NYC',2001:'NYP DOS',2006:'New York State Orthoimagery Program',2008:'New York State Orthoimagery Program'}[year]||'NYC OTI'),root));
- for(let x=Math.floor(a.left/256);x*256<a.left+a.size;x++)for(let y=Math.floor(a.top/256);y*256<a.top+a.size;y++)
+ if(block && f.tiles){
+   const entry=block.catalog[year];
+   p.append(' · ',link('Catalog',entry.item),' · '+f.size+' px · z'+f.z);
+   for(const u of f.tiles)p.append(' · ',link(u.split('/').slice(-2).reverse().join('/'),u));
+ }else for(let x=Math.floor(a.left/256);x*256<a.left+a.size;x++)for(let y=Math.floor(a.top/256);y*256<a.top+a.size;y++)
    p.append(' · ',link(x+'/'+y,root+'/tile/'+a.z+'/'+y+'/'+x));
  area.append(p);
  area.append([2001,2006,2008].includes(year)?link('NYC terms','https://www.nyc.gov/home/terms-of-use.page'):
@@ -278,9 +292,12 @@ $('webgl').addEventListener('pointerup',e=>{
  color.needsUpdate=true;draw3()
 });
 $('map').onclick=e=>{
- if(mode!=='plan')return;
+ if(state.ready!=='yes')return;
  const b=$('map').getBoundingClientRect();
- const x=10000*(e.clientX-b.x)/b.width, y=10000*(e.clientY-b.y)/b.height;
+ const p=(e.clientX-b.x)/b.width,q=(e.clientY-b.y)/b.height;
+ if(mode==='photo'&&test){test.magnify(p,q);return}
+ if(mode!=='plan')return;
+ const [x,y]=(test?test.point(p,q):[p,q]).map(n=>n*10000);
  selection(shown.findLast(r=>ctx.isPointInPath(r.path,x,y,'evenodd')));
  plan()
 };
@@ -294,15 +311,17 @@ function paint(refit=false){
    $('y'+y).setAttribute('aria-pressed',y===year)
  }
  state.deck='off';
- shown=filtered();selection(null);plan();
+ shown=filtered();
+ if(test)shown=test.select(a,year,mode,$('scope').value,shown,rows);
+ selection(null);plan();
  $('stage').classList.toggle('scene',mode==='orbit');
  state.mode=mode;state.volumes='0';
  if(mode==='orbit'){model();if(refit)home()}else clear3();
  const scope=$('scope').value, f=a.frames[year];
- if(field){
+ if(field||block){
    const replay=$('replay');
    replay.hidden=false;
-   replay.href='#'+[a.code,year,mode,scope].join('/');
+   replay.href='#'+[a.code,year,mode,scope].join('/')+(test?.suffix()||'');
    replay.textContent='Reopen this view at the default camera';
  }
  txt('badge',mode==='photo'?'Aerial only':{now:'Modern · all dates',old:'Retired · all dates',dated:'Date candidates',raw:'Before review'}[scope]);
@@ -328,13 +347,13 @@ function paint(refit=false){
  if(reviews[a.code]){
    const heading=node('div',label(year)+' · Date candidate review');heading.className='over';
    evidence.append(heading,node('p',reviews[a.code][year]));
-   if(field && a.code==='MN0902'){
+   if((field||block) && a.code==='MN0902'){
       const note=node('p',phase?'The science centers are documented together by 2015. Their reported 1930 date is disputed. ':'Three present-day shapes carry a disputed 1930 date. The science centers are documented by 2015. Earlier dated views omit them. ');
       note.append(link('DOB filings','https://data.cityofnewyork.us/resource/ic3t-wcy2.json?bin__=1088609'),' · ',
           link('CUNY notice','https://asrc.gc.cuny.edu/headlines/2015/11/cuny-asrc-highlighted-in-architectural-record/'));
       evidence.append(note)
    }
-   if(field && scope==='dated' && mode!=='photo'){
+   if((field||block) && scope==='dated' && mode!=='photo'){
       const reasons=new Map();
       for(const r of rows)if(!isDated(r,year)){
          const reason=exclusion(r,year);
@@ -367,7 +386,7 @@ function paint(refit=false){
        const compare=$('against');
        const last=Number(compare.value);
        compare.replaceChildren(...years.filter(y=>y!==year).map(y=>new Option(label(y),String(y))));
-       compare.value=String(last && last!==year?last:year===2024?2008:2024);
+       compare.value=String(last && last!==year?last:year===2024?(block?1924:2008):2024);
        $('before').hidden=mode==='survey'||!(decision.hide.length || decision.flat.length || decision.deck);
        $('before').textContent=scope==='raw'?'After review':'Before review';
        $('decision').textContent=decision.note ? 'Dated view · '+decision.note : (phase.layers[year]?.when ?? 'Switch dates to compare at the same camera angle.');
@@ -381,6 +400,7 @@ function paint(refit=false){
     }
  }
  historical?.show(mode,a,year,image,surveyImage);
+ test?.finish(mode,f);
  showSources();
  state.year=String(year);state.area=a.code;state.ready='yes';state.count=String(shown.length)
 }
@@ -391,7 +411,7 @@ async function change(){
  const fresh=r!==a;
  $('stage').style.visibility='hidden';
  if(!r){
-    historical?.show(null,null);a=null;rows=[];shown=[];image=null;clear3();
+    historical?.show(null,null);test?.reset();a=null;rows=[];shown=[];image=null;clear3();
     txt('title','No matches');txt('warning','Clear the search or switch collection.');
     for(const k of ['totals','region','info','source','pick','links','count','help','evidence','message','localSources'])txt(k,'');
     $('compareControls').hidden=true;$('changes').value='';$('replay').hidden=true;updateField(null);delete state.picked;state.area='';state.ready='empty';return
@@ -430,7 +450,7 @@ function choose(){
  const current=$('place').value, group=$('group').value, q=$('search').value.trim().toLowerCase();
  set=index.filter(r=>{
    const match=group===all[0]||(group===all[1]&&r.kind==='pilot')||
-     (group===all[2]&&r.kind==='island')||r.borough===group||(group==='14-date studies' && phase?.cases[r.code]);
+     (group===all[2]&&r.kind==='island')||r.borough===group||(group===collection && phase?.order.includes(r.code));
    return match&&q.split(/\s+/).every(k=>(r.name+' '+r.code+' '+r.borough).toLowerCase().includes(k))
  });
  $('place').replaceChildren(...set.map(r=>new Option(phase && r.kind!=='pilot' ? r.code+' · '+r.name : r.name+' · '+(r.kind==='pilot'?r.borough:r.code),r.code)));
@@ -446,7 +466,7 @@ $('group').replaceChildren(...all.map(name=>new Option(name,name)));
 $('group').onchange=()=>{$('search').value='';choose()};
 $('search').oninput=choose;$('place').onchange=change;
 $('next').onclick=()=>step(1);$('prev').onclick=()=>step(-1);
-$('fit').onclick=()=>{if(mode==='orbit')home();else if(mode==='survey')$('divide').click();else {selection(null);if(a)plan()}};
+$('fit').onclick=()=>{if(mode==='orbit')home();else if(mode==='survey')$('divide').click();else if(test && a){test.fit();paint()}else {selection(null);if(a)plan()}};
 $('scope').onchange=()=>{if(mode==='photo'||mode==='survey')mode='plan';if(state.ready==='yes')paint()};
 for(let k of ['orbit','photo','plan'])$(k).onclick=()=>{mode=k;if(state.ready==='yes')paint(true)};
 for(let y of years){
@@ -459,13 +479,14 @@ for(let y of years){
 function navigate(){
  const parts=location.hash.slice(1).split('/');
  const [code,date,target,scope]=parts;
- if(field && parts.length===4 && index.some(r=>r.code===code && r.frames[date]) && years.map(String).includes(date) &&
+ if((field||block) && (parts.length===4 || (block&&parts.length===6&&['omit','only'].includes(parts[4])&&/^[0-9]{4}$/.test(parts[5]))) && index.some(r=>r.code===code && r.frames[date]) && years.map(String).includes(date) &&
        (['photo','plan','orbit'].includes(target) || (early && target==='survey')) && (['old','dated','now'].includes(scope) || (phase && scope==='raw'))){
     $('search').value='';
     $('group').selectedIndex=0;
     $('place').replaceChildren(new Option(code,code));
     $('scope').value=scope;
     year=Number(date);
+    test?.restore(parts);
     mode=target;
     if(mode==='orbit' && gl)home();
  }
@@ -480,7 +501,7 @@ if(phase){
  quick.onchange=()=>{
    if(!quick.value)return;
    const key=quick.value;
-   $('group').value='14-date studies';$('search').value='';
+   $('group').value=collection;$('search').value='';
    $('place').replaceChildren(new Option(key,key));choose()
  };
  $('swap').onclick=()=>{

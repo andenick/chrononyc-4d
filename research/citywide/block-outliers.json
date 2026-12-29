@@ -1,0 +1,353 @@
+{
+ "html": "ca339a233af0c35e8a5db9bd217293bec2ccc647099f0af3b2f3be1a241e509c",
+ "capture": "2328832dbdfbcdd8b1911953e0de62f63406c5808b221408b3f2ef8d4cfa3b02",
+ "source_file": "f12a72fae6151c940352eab6f63c56260d2ea9a145c454f1a3132fc516ba56e9",
+ "passed": true,
+ "errors": [],
+ "captures": {
+  "QN1303": [
+   {
+    "changed": 6818,
+    "year": "1924",
+    "focus": "1920",
+    "group": 668,
+    "lifted": 667,
+    "note": null,
+    "links": [
+     "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=the_geom%2Cdoitt_id%2Cbin%2Cmappluto_bbl%2Cconstruction_year%2Cheight_roof&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.745727539+40.71811938%2C-73.740234375+40.71811938%2C-73.740234375+40.722282673%2C-73.745727539+40.722282673%2C-73.745727539+40.71811938%29%29%27%29&%24limit=5000",
+     "https://data.cityofnewyork.us/resource/ipkp-snf6.json?%24select=the_geom%2Cdoitt_id%2Cbin%2Cmappluto_bbl%2Cconstruction_year%2Cheight_roof%2Cdemolition_year&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.745727539+40.71811938%2C-73.740234375+40.71811938%2C-73.740234375+40.722282673%2C-73.745727539+40.722282673%2C-73.745727539+40.71811938%29%29%27%29&%24limit=5000",
+     "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer",
+     "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/16/24638/19343",
+     "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "warning": "",
+    "replay": "#QN1303/1924/orbit/dated/omit/1920",
+    "calls": 2,
+    "plans": 671,
+    "volumes": 670,
+    "filename": "QN1303-1924.jpg",
+    "sha256": "5d841e93236a16ec1da991bde66d572409410a592c03765002a240794962ce0d",
+    "name": "Queens Village",
+    "bounds": [
+     -73.745727539,
+     40.71811938,
+     -73.740234375,
+     40.722282673
+    ],
+    "frame": {
+     "coverage": 1.0,
+     "white": 0.000397
+    },
+    "outline_remainder": 3,
+    "volume_remainder": 3,
+    "embedded_webp": "a115aa1c27eba945576c2776a22513a1317a84d2b27ac01bb4c31319f0187164",
+    "credit": "NYC OTI",
+    "aerial_tile": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/16/24638/19343",
+    "source_geometry": {
+     "current": "6f24b633306719ade8b5e918f69630bb0da21bb458dea87c1400e0f98d66f967",
+     "retired": "7dede115609d982d0e8d0c6655e02c7468943f39bf8dd948630b3fd477421855"
+    }
+   },
+   {
+    "changed": 6437,
+    "year": "1951",
+    "focus": "1920",
+    "group": 668,
+    "lifted": 667,
+    "note": null,
+    "links": [
+     "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=the_geom%2Cdoitt_id%2Cbin%2Cmappluto_bbl%2Cconstruction_year%2Cheight_roof&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.745727539+40.71811938%2C-73.740234375+40.71811938%2C-73.740234375+40.722282673%2C-73.745727539+40.722282673%2C-73.745727539+40.71811938%29%29%27%29&%24limit=5000",
+     "https://data.cityofnewyork.us/resource/ipkp-snf6.json?%24select=the_geom%2Cdoitt_id%2Cbin%2Cmappluto_bbl%2Cconstruction_year%2Cheight_roof%2Cdemolition_year&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.745727539+40.71811938%2C-73.740234375+40.71811938%2C-73.740234375+40.722282673%2C-73.745727539+40.722282673%2C-73.745727539+40.71811938%29%29%27%29&%24limit=5000",
+     "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer",
+     "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/16/24638/19343",
+     "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "warning": "",
+    "replay": "#QN1303/1951/orbit/dated/omit/1920",
+    "calls": 2,
+    "plans": 1023,
+    "volumes": 1022,
+    "filename": "QN1303-1951.jpg",
+    "sha256": "9d3fc09e5167569900a577c6cf5e468fd73b4b3d1416dd5394bdf2f8634a9d3c",
+    "name": "Queens Village",
+    "bounds": [
+     -73.745727539,
+     40.71811938,
+     -73.740234375,
+     40.722282673
+    ],
+    "frame": {
+     "coverage": 1.0,
+     "white": 0.0
+    },
+    "outline_remainder": 355,
+    "volume_remainder": 355,
+    "embedded_webp": "0a1a502859746bc871401d0f31b772dd73ce48463a0aa2eae9d589bf027b4592",
+    "credit": "NYS DOS",
+    "aerial_tile": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/16/24638/19343",
+    "source_geometry": {
+     "current": "6f24b633306719ade8b5e918f69630bb0da21bb458dea87c1400e0f98d66f967",
+     "retired": "7dede115609d982d0e8d0c6655e02c7468943f39bf8dd948630b3fd477421855"
+    }
+   }
+  ],
+  "BK1702": [
+   {
+    "changed": 5508,
+    "year": "1924",
+    "focus": "1920",
+    "group": 484,
+    "lifted": 484,
+    "note": null,
+    "links": [
+     "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=the_geom%2Cdoitt_id%2Cbin%2Cmappluto_bbl%2Cconstruction_year%2Cheight_roof&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.943481445+40.638967344%2C-73.937988281+40.638967344%2C-73.937988281+40.643135583%2C-73.943481445+40.643135583%2C-73.943481445+40.638967344%29%29%27%29&%24limit=5000",
+     "https://data.cityofnewyork.us/resource/ipkp-snf6.json?%24select=the_geom%2Cdoitt_id%2Cbin%2Cmappluto_bbl%2Cconstruction_year%2Cheight_roof%2Cdemolition_year&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.943481445+40.638967344%2C-73.937988281+40.638967344%2C-73.937988281+40.643135583%2C-73.943481445+40.643135583%2C-73.943481445+40.638967344%29%29%27%29&%24limit=5000",
+     "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer",
+     "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/16/24657/19307",
+     "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "warning": "",
+    "replay": "#BK1702/1924/orbit/dated/omit/1920",
+    "calls": 2,
+    "plans": 528,
+    "volumes": 528,
+    "filename": "BK1702-1924.jpg",
+    "sha256": "18d35111a0f4135155078383876c98dea19076e29881fdf4e7cfe7ecefaac412",
+    "name": "East Flatbush-Farragut",
+    "bounds": [
+     -73.943481445,
+     40.638967344,
+     -73.937988281,
+     40.643135583
+    ],
+    "frame": {
+     "coverage": 1.0,
+     "white": 0.0
+    },
+    "outline_remainder": 44,
+    "volume_remainder": 44,
+    "embedded_webp": "c534b863609ac0287ac1ca5c9fd9a781f347281dddc829b500ff89d5a513a28f",
+    "credit": "NYC OTI",
+    "aerial_tile": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/16/24657/19307",
+    "source_geometry": {
+     "current": "9a0b8343c5d6f6c0525572f5e6f905a0a42ab370c0b87e9138cbb070765649ba",
+     "retired": "cfca156166fcf7a262c1c386115940dac66c5a506ca6a8b7f1d9f56f19b1a062"
+    }
+   },
+   {
+    "changed": 5558,
+    "year": "1951",
+    "focus": "1920",
+    "group": 484,
+    "lifted": 484,
+    "note": null,
+    "links": [
+     "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=the_geom%2Cdoitt_id%2Cbin%2Cmappluto_bbl%2Cconstruction_year%2Cheight_roof&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.943481445+40.638967344%2C-73.937988281+40.638967344%2C-73.937988281+40.643135583%2C-73.943481445+40.643135583%2C-73.943481445+40.638967344%29%29%27%29&%24limit=5000",
+     "https://data.cityofnewyork.us/resource/ipkp-snf6.json?%24select=the_geom%2Cdoitt_id%2Cbin%2Cmappluto_bbl%2Cconstruction_year%2Cheight_roof%2Cdemolition_year&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.943481445+40.638967344%2C-73.937988281+40.638967344%2C-73.937988281+40.643135583%2C-73.943481445+40.643135583%2C-73.943481445+40.638967344%29%29%27%29&%24limit=5000",
+     "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer",
+     "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/16/24657/19307",
+     "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "warning": "",
+    "replay": "#BK1702/1951/orbit/dated/omit/1920",
+    "calls": 2,
+    "plans": 1040,
+    "volumes": 1040,
+    "filename": "BK1702-1951.jpg",
+    "sha256": "0f66cbad6540a217e384e6b4757e9a797f2fd740f9b00019d1638c4f9b27f689",
+    "name": "East Flatbush-Farragut",
+    "bounds": [
+     -73.943481445,
+     40.638967344,
+     -73.937988281,
+     40.643135583
+    ],
+    "frame": {
+     "coverage": 1.0,
+     "white": 0.0
+    },
+    "outline_remainder": 556,
+    "volume_remainder": 556,
+    "embedded_webp": "d9e780805d581e27416f26663baf883d285d84a108c0be71945db2bb2fa40e0d",
+    "credit": "NYS DOS",
+    "aerial_tile": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/16/24657/19307",
+    "source_geometry": {
+     "current": "9a0b8343c5d6f6c0525572f5e6f905a0a42ab370c0b87e9138cbb070765649ba",
+     "retired": "cfca156166fcf7a262c1c386115940dac66c5a506ca6a8b7f1d9f56f19b1a062"
+    }
+   }
+  ],
+  "BX0902": [
+   {
+    "changed": 2409,
+    "year": "1924",
+    "focus": "1920",
+    "group": 140,
+    "lifted": 140,
+    "note": null,
+    "links": [
+     "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=the_geom%2Cdoitt_id%2Cbin%2Cmappluto_bbl%2Cconstruction_year%2Cheight_roof&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.866577148+40.817966533%2C-73.861083984+40.817966533%2C-73.861083984+40.822123575%2C-73.866577148+40.822123575%2C-73.866577148+40.817966533%29%29%27%29&%24limit=5000",
+     "https://data.cityofnewyork.us/resource/ipkp-snf6.json?%24select=the_geom%2Cdoitt_id%2Cbin%2Cmappluto_bbl%2Cconstruction_year%2Cheight_roof%2Cdemolition_year&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.866577148+40.817966533%2C-73.861083984+40.817966533%2C-73.861083984+40.822123575%2C-73.866577148+40.822123575%2C-73.866577148+40.817966533%29%29%27%29&%24limit=5000",
+     "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer",
+     "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/16/24614/19321",
+     "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "warning": "Bright scan lines · verify source",
+    "replay": "#BX0902/1924/orbit/dated/omit/1920",
+    "calls": 2,
+    "plans": 146,
+    "volumes": 146,
+    "filename": "BX0902-1924.jpg",
+    "sha256": "d53a3613d22d40cf632ec9990633d7ea49271ff805dbc63c0833fc6e348d58a3",
+    "name": "Soundview-Clason Point",
+    "bounds": [
+     -73.866577148,
+     40.817966533,
+     -73.861083984,
+     40.822123575
+    ],
+    "frame": {
+     "coverage": 1.0,
+     "white": 0.020218
+    },
+    "outline_remainder": 6,
+    "volume_remainder": 6,
+    "embedded_webp": "118900f54280d09cab15604fd83ab2bfdeaedd6347a788276046c97c438286b8",
+    "credit": "NYC OTI",
+    "aerial_tile": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/16/24614/19321",
+    "source_geometry": {
+     "current": "b8dba413834c6e679e05cb4e99c3bf9ef2875e3f911507506f9594e3bb9c1e98",
+     "retired": "cbc66d3150cb2879af32a682282188d0caaae74b84f8287d14b6b1a2f8152232"
+    }
+   },
+   {
+    "changed": 2307,
+    "year": "1951",
+    "focus": "1920",
+    "group": 140,
+    "lifted": 140,
+    "note": null,
+    "links": [
+     "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=the_geom%2Cdoitt_id%2Cbin%2Cmappluto_bbl%2Cconstruction_year%2Cheight_roof&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.866577148+40.817966533%2C-73.861083984+40.817966533%2C-73.861083984+40.822123575%2C-73.866577148+40.822123575%2C-73.866577148+40.817966533%29%29%27%29&%24limit=5000",
+     "https://data.cityofnewyork.us/resource/ipkp-snf6.json?%24select=the_geom%2Cdoitt_id%2Cbin%2Cmappluto_bbl%2Cconstruction_year%2Cheight_roof%2Cdemolition_year&%24where=intersects%28the_geom%2C%27POLYGON%28%28-73.866577148+40.817966533%2C-73.861083984+40.817966533%2C-73.861083984+40.822123575%2C-73.866577148+40.822123575%2C-73.866577148+40.817966533%29%29%27%29&%24limit=5000",
+     "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer",
+     "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/16/24614/19321",
+     "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "warning": "",
+    "replay": "#BX0902/1951/orbit/dated/omit/1920",
+    "calls": 2,
+    "plans": 243,
+    "volumes": 243,
+    "filename": "BX0902-1951.jpg",
+    "sha256": "12be5b63334bca1b56d8ba15b1e0621cae99027d668a94feb547720f54cf9f0c",
+    "name": "Soundview-Clason Point",
+    "bounds": [
+     -73.866577148,
+     40.817966533,
+     -73.861083984,
+     40.822123575
+    ],
+    "frame": {
+     "coverage": 1.0,
+     "white": 0.0
+    },
+    "outline_remainder": 103,
+    "volume_remainder": 103,
+    "embedded_webp": "e0a30aff025bf87820dc58da7ef1415f0eb545d91aceda1b377661baee01fd04",
+    "credit": "NYS DOS",
+    "aerial_tile": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/16/24614/19321",
+    "source_geometry": {
+     "current": "b8dba413834c6e679e05cb4e99c3bf9ef2875e3f911507506f9594e3bb9c1e98",
+     "retired": "cbc66d3150cb2879af32a682282188d0caaae74b84f8287d14b6b1a2f8152232"
+    }
+   }
+  ]
+ },
+ "chromium": "156.0.8078.79",
+ "controls": {
+  "viewport": [
+   1360,
+   980
+  ],
+  "flags": [
+   "--disable-accelerated-2d-canvas",
+   "--use-angle=swiftshader",
+   "--enable-unsafe-swiftshader"
+  ],
+  "panels": [
+   "aerial",
+   "center_2x",
+   "dated_plan",
+   "dated_orbit",
+   "omit_1920_orbit"
+  ],
+  "side": 268,
+  "changed": "Pre-JPEG max absolute RGB channel difference >=32 between panels 4 and 5",
+  "jpeg_quality": 0.95
+ },
+ "method": "qa_city_blocks.CAPTURE with hidden close-up controls, center zoom, explicit 1920 selection and pre-compression RGB comparison",
+ "private_only": true,
+ "review": "open",
+ "membership": {
+  "BK1702": {
+   "retired": 5,
+   "edge": 16,
+   "count": 484,
+   "distinct_bins": 484,
+   "missing_height": [],
+   "same_both_dates": true,
+   "small_unclipped": 158
+  },
+  "BX0902": {
+   "retired": 2,
+   "edge": 12,
+   "count": 140,
+   "distinct_bins": 140,
+   "missing_height": [],
+   "same_both_dates": true,
+   "small_unclipped": 11,
+   "bright_columns_1924": {
+    "columns": [
+     25,
+     26,
+     27,
+     28,
+     29
+    ],
+    "coverage_by_doitt_id": {
+     "54965": 0.067193,
+     "65141": 0.007792,
+     "547032": 0.006187,
+     "932666": 0.57715,
+     "1232812": 0.587275,
+     "1244442": 0.995808,
+     "859909": 0.23776,
+     "38285": 0.047365,
+     "1158185": 1.0,
+     "1238682": 0.465986,
+     "1157511": 1.0,
+     "886498": 0.084007,
+     "570191": 0.177446,
+     "1153601": 0.769979,
+     "815313": 0.140589,
+     "940160": 0.877144,
+     "822717": 0.227376,
+     "795927": 0.279833,
+     "450346": 0.222794
+    }
+   }
+  },
+  "QN1303": {
+   "retired": 1,
+   "edge": 52,
+   "count": 668,
+   "distinct_bins": 668,
+   "missing_height": [
+    "920027"
+   ],
+   "same_both_dates": true,
+   "small_unclipped": 231
+  }
+ }
+}
