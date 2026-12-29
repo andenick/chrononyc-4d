@@ -1,5 +1,7 @@
 # Rebuild the private ChronoNYC Field reader
 
+For the original digest, use revision `0d9663089793359ef1a551a27983197f5b0e5c8f`. For the expanded reader follow [Fourteen surveys](CITY_PHASES.md).
+
 This offline recipe produces **ChronoNYC-Field.html** from two verified readers, 23 additional approved private image inputs and one USGS sheet. Use the original private files or rebuild either predecessor below. The Git history contains code, notes and digest records. It does not contain the private media. Preserve the source credits, missing frames, metadata-only records and release holds. Nothing here publishes or uploads files.
 
 ## 1. Prepare an isolated build

@@ -1,6 +1,6 @@
 # ChronoNYC 4D · Citywide investigation and build plan
 
-[Seven-date 3D study](CITY_MODEL.md) · [Field reader](CITY_FIELD.md) · [Next investigation](#next-investigation-after-the-field-reader)
+[Seven-date 3D study](CITY_MODEL.md) · [Field reader](CITY_FIELD.md) · [Fourteen surveys](CITY_PHASES.md) · [Next investigation](#next-investigation-after-the-fourteen-survey-comparison)
 
 **Active goal. R1 open. Zero of six rounds accepted.** Continue the [existing program](PROGRAM.md) across five boroughs. Keep the original four areas and their historical tests intact. An archive count, new feature or flawless browser test cannot close a round. Public Cloudflare Pages and R2 deployment remain held pending human and community review.
 
@@ -85,3 +85,20 @@ The first actionable failure was a present-day pair of science centers with a re
 | Earlier eras · research continuity | Regional stewardship, archival maps, harbor surveys, views and written sources | Assign each borough an alias list and an independent collection. Log searched dates and missing coverage, including periods without photography. Keep sensitive places out of public coordinates. |
 
 At each allocation, fill available slots first with independent investigation, then rotate reviewers onto another team's comparisons. For each proposed change preserve the raw record, its reported interval and the contradictory observation. Seek an independent date and a second camera position before editing an interval. Reject the change when the survey can also be explained by missing pixels, grade, overlap, a mistaken caption or a later addition. Run regression at every available date, compare the unchanged controls, publish a private failure ledger and choose the next failed test. The next decision is still inside round one. None of this waives the six acceptance gates.
+
+## Next investigation after the fourteen-survey comparison
+
+[Fourteen surveys](CITY_PHASES.md) revisits all four original areas, both airports, the campus, two decks, the ball fields, four islands and two additional park controls. The review found a second failure mode. A roof polygon over an apparent outdoor use may mark a real structure. Independently test elevation before removing it. Conversely a plausible footprint and a register year can obscure a visible earlier use. Keep the recorded, proposed and unresolved states separately inspectable.
+
+**Round one remains open across all five boroughs.** Preserve all 31,440 area, period and topic questions. The 2,002 comparisons are observations tied to specific image windows. A photography gap cannot resolve a land-use question. All six review rounds still require their original evidence, historical, device, community and visual gates.
+
+| Allocate concurrently | Obtain and test next | Hold back for challenge |
+|---|---|---|
+| Indigenous histories and early landscapes | Check named source communities, public permissions, jurisdiction changes, hydrology and landforms before suggesting any locations | Independent place-name review and community authority. Do not publish sensitive coordinates |
+| Pre-1924 cartography | Extend the [Brooklyn sheet](CITY_EARLY_MAP.md) north to separate sheets covering Astoria and Charlotte Street. Compare printed ticks, original survey dates and revision notes | A street atlas or survey from another source family, with withheld intersections outside the fitted set |
+| Five-borough photographs | In each borough sample a deindustrialized edge, a residential street and a park. Pair a dated view with its contact sheet, address history, camera direction and permitted derivative | An independent second view. Challenge duplicate prints, seasonal foliage, incorrect captions and changed addresses |
+| Building and transit chronology | Recheck the Astoria gap, west Harlem construction, the Bronx track, Flushing demolition phases, Doubleday Lane lots and airport arms. Keep Arch shadow control and Boston Road and Eastern Parkway rail alignment open | Plans, permits, surveyed vertical sections and a second image per interval. Require distinct supports for construction and use |
+| Infrastructure and storage | Recheck usage per edition before extending the added years to the other 254 windows. Partition private downloads by borough and source family, preserve stable cache keys and byte limits | Independent input and rights replay. Validate all gaps, blank scans and point intersections before accepting extensions |
+| Viewer and access | Retain replay fragments, new-year fallback and same-camera swap tests. Check a real mobile browser on an authorized private host, including low-memory behavior and loss of WebGL | Test an authenticated viewer session separately from unauthenticated routing. Compare rendered pixels against the recorded evidence |
+
+Use all available independent investigation and implementation slots, then rotate the people or agents who challenge the results. Keep an unaltered comparison for every correction. A second crop, zoom level, rendering or database derived from the first source is never a second witness. Log rejected and inconclusive cases before expanding coverage. Continue the existing R1 gates until each area and period has a reviewable decision. No release follows automatically.

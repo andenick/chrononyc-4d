@@ -55,8 +55,18 @@ body:has(dialog[open]){overflow:hidden}
 @media(max-width:650px){
 #field{padding:0 12px 12px}.tabs button{padding:6px 9px;font-size:14px}.tabs .buttons{gap:3px}
 #mapBody{display:block}#boroughPlot{max-height:36dvh}#placeList{max-height:42dvh}
-#needle{flex-basis:100%}#library article{padding-inline:1px}
+#needle,#subset{flex-basis:100%}#library article{padding-inline:1px}
 }
+#changes{flex:1.8}
+#compareControls{margin:9px 0 0}
+#compareControls .buttons>*{flex:1;padding-inline:5px}
+#compareControls #before{flex:1.35}
+#compareControls .small{margin:6px 0 0}
+#fallback{color:var(--rust)}
+.time.phases{display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}
+.phases button{font-size:clamp(10px,3.1vw,15px)}
+@media(max-width:900px){.tools #changes{order:4;flex:1 0 100%;width:100%;background:#e0ebe3}}
+@media(max-width:380px){.phases button{font-size:10px;padding-inline:0}}
 </style></head><body>
 <header><div><div class="word" id="wordmark">ChronoNYC <span>4D</span></div><div id="fieldOpen" hidden><button data-tab="map">Map</button><button data-tab="archive">Archive</button></div></div></header>
 <dialog id="field" aria-label="Places and sources">
@@ -72,6 +82,7 @@ body:has(dialog[open]){overflow:hidden}
 </dialog>
 <main>
 <div class="tools">
+<select id="changes" aria-label="Jump to a 14-date study" hidden><option value="" disabled selected>Explore 14-date studies</option></select>
 <select id="group" aria-label="Choose borough or collection"></select>
 <select id="place" aria-label="Study window"></select>
 <input id="search" type="search" placeholder="Find a place" aria-label="Filter places in collection">
@@ -86,6 +97,10 @@ body:has(dialog[open]){overflow:hidden}
 <div id="epoch"></div><div id="badge"></div><div id="message" role="status"></div>
 </div>
 <div class="time" id="years" aria-label="Aerial mosaic year"></div>
+<div class="small" role="status" id="fallback"></div>
+<div hidden id="compareControls"><div class="buttons">
+<select id="against" aria-label="Comparison year"></select><button id="swap">Swap dates</button><button id="before">Before review</button>
+</div><p id="decision" class="small"></p></div>
 <label class="small" for="scope">Building records shown over the selected aerial</label>
 <select id="scope"><option value="now">Current register · all dates</option><option value="old">Retired register · all dates</option><option value="dated">Date candidates · both registers</option></select>
 <div id="help" class="small"></div><div class="small" id="warning" role="status"></div>

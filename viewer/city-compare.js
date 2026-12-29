@@ -4,7 +4,7 @@ import {OrbitControls} from 'three/examples/jsm/controls/OrbitControls.js';
 import {mergeGeometries} from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 
 const $=id=>document.getElementById(id), txt=(id,text)=>$(id).textContent=text;
-const {index,services,islands,studies,anomalies,reviews,field}=JSON.parse($('payload').textContent);
+const {index,services,islands,studies,anomalies,reviews,field,phase}=JSON.parse($('payload').textContent);
 $('payload').remove();
 const updateField=installField(field,index,code=>{
   $('search').value='';
@@ -16,6 +16,12 @@ const updateField=installField(field,index,code=>{
 },anomalies);
 const years=Object.keys(services).map(Number), label=y=>y===2001?'2001–02':String(y);
 const all=['All locations','Pilot areas','Islands','Manhattan','Bronx','Brooklyn','Queens','Staten Island'];
+if(phase){
+ all.push('14-date studies');
+ $('scope').add(new Option('Reported dates · before review','raw'));
+ $('scope').value='dated';
+ $('years').classList.add('phases');
+}
 const ctx=$('map').getContext('2d');
 let set=[], a, rows=[], shown=[], image, year=2024, mode='plan', sel=null, seq=0;
 let scene,camera,controls,gl,solids,tex,offsets=[];
@@ -29,20 +35,26 @@ const campus=new Map([['1256116','1089111'],['1256117','1089110'],['1249848','10
 function disputed(r){
  return field && a.code==='MN0902' && !r[7] && r[5]===1930 && campus.get(r[0])===r[1];
 }
+const review=()=>phase?.cases[a?.code]?.[year];
+const flattened=r=>$('scope').value==='dated' && review()?.flat.includes(r[0]);
 function exclusion(r,y){
+ if(review()?.hide.includes(r[0]) && !disputed(r))return 'evidence holds';
  if(!r[5] || (r[7] && !r[6]))return 'missing dates';
  if((r[6] && r[5]>=r[6]) || (!r[7] && r[6]))return 'date conflicts';
  if(disputed(r) && y<2015)return 'campus date holds';
  return 'outside period';
 }
 function isDated(r,y){
- if(disputed(r) && y<2015)return false;
+ if(review() ? review().hide.includes(r[0]) : disputed(r) && y<2015)return false;
+ return registerDate(r,y)
+}
+function registerDate(r,y){
  const end=y===2001?2002:y;
  return r[5] && r[5]<y && (r[7]?r[6]>end:!r[6]);
 }
 function filtered(){
  const value=$('scope').value;
- return rows.filter(r=>value==='dated'?isDated(r,year):r[7]===(value==='old'))
+ return rows.filter(r=>value==='dated'?isDated(r,year):value==='raw'?registerDate(r,year):r[7]===(value==='old'))
 }
 function path(parts){
  const p=new Path2D();
@@ -87,6 +99,9 @@ function selection(r){
  let text=(old?'Retired':'Current')+' row '+row+' · BIN '+(bin||'unknown')+' · '+(h?h.toFixed(1)+' m':'height unknown');
  text+=' · Reported start '+(born||'unknown')+(old?' · Reported end '+(end||'unknown'):'');
  if(disputed(r))text+=' · 1930 conflicts with campus evidence. Completion date unresolved.';
+ if(flattened(r))text+=' · Height withheld for this survey.';
+ if(review()?.deck && id==='378582')text+=' · Roof parking documented. Height and extent uncertain.';
+ if(review()?.deck && id==='1290617')text+=' · Probable park deck. Surface elevation unverified.';
  if(cut)text+=' · Clipped at frame edge';
  if(end && born>=end)text+=' · Date conflict. Check the source.';
  if(!isDated(r,year))text+=' · Outside the strict date filter.';
@@ -102,6 +117,13 @@ function showSources(){
  }
  const root='https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/'+services[year]+'/MapServer';
  const p=node('p','');
+ const layer=phase?.layers[year];
+ if(layer){
+   p.append(link(label(year)+' · '+layer.credit,root),' · ',link('NYC catalog',layer.item),' · '+layer.when+' ');
+   for(const tile of f.tiles)p.append(' · ',link(tile.split('/').slice(-2).reverse().join('/'),tile));
+   area.append(p,link('NYC terms',layer.terms),' · Cropped and reduced. Catalog dates may describe multiple flights.');
+   return
+ }
  p.append(link(label(year)+' · '+({1951:'NYC OTI · NYS DOS',1996:'NYC OTI · NYC',2001:'NYP DOS',2006:'New York State Orthoimagery Program',2008:'New York State Orthoimagery Program'}[year]||'NYC OTI'),root));
  for(let x=Math.floor(a.left/256);x*256<a.left+a.size;x++)for(let y=Math.floor(a.top/256);y*256<a.top+a.size;y++)
    p.append(' · ',link(x+'/'+y,root+'/tile/'+a.z+'/'+y+'/'+x));
@@ -174,8 +196,10 @@ function model(){
  tex.needsUpdate=true;
  const geometries=[],point=([x,y])=>new T.Vector2(x/5000-1,1-y/5000);
  let end=0;
+ const deck=Boolean(image && review()?.deck && $('scope').value==='dated');
+ state.deck='off';
  for(const r of shown){
-    if(!r[2]||r[1]==='3347227')continue; // The arch opening is absent in the registry polygon.
+    if(!r[2]||r[1]==='3347227'||flattened(r))continue; // The arch opening is absent in the registry polygon.
     let parts=r[3].map(([outer,...holes])=>{
        const s=new T.Shape(outer.map(point));
        s.holes=holes.map(h=>new T.Path(h.map(point)));
@@ -190,11 +214,36 @@ function model(){
       colors.setXYZ(k,col.r,col.g,col.b)
     }
     g.setAttribute('color',colors);
+    if(deck){
+       const uv=new T.BufferAttribute(new Float32Array(n*2).fill(-1),2);
+       if((a.code==='BX0491' && r[0]==='1290617' && r[1]==='2130575') ||
+          (a.code==='QN0707' && r[0]==='378582' && r[1]==='4112479')){
+          const pos=g.attributes.position;
+          for(let k=0;k<n;k++)if(g.attributes.normal.getZ(k)>.9){
+             uv.setXY(k,(pos.getX(k)+1)*.5,(pos.getY(k)+1)*.5)
+          }
+          state.deck='aerial'
+       }
+       g.setAttribute('deckUV',uv)
+    }
     offsets.push({begin:end,end:end+n,row:r});
     end+=n;geometries.push(g)
  }
  if(geometries.length){
-   solids=new T.Mesh(mergeGeometries(geometries),new T.MeshLambertMaterial({vertexColors:true}));
+   const mat=new T.MeshLambertMaterial({vertexColors:true});
+   if(deck){
+      // Reuse the ground texture only on the positively identified top face.
+      mat.customProgramCacheKey=()=> 'park-deck';
+      mat.onBeforeCompile=shader=>{
+         shader.uniforms.aerial={value:tex};
+         shader.vertexShader='attribute vec2 deckUV; varying vec2 surface;\n'+shader.vertexShader
+             .replace('#include <begin_vertex>','#include <begin_vertex>\n surface=deckUV;');
+         shader.fragmentShader='uniform sampler2D aerial; varying vec2 surface;\n'+shader.fragmentShader
+             .replace('#include <opaque_fragment>',
+              'if(surface.x>=0.0){ outgoingLight=texture2D(aerial,surface).rgb; }\n#include <opaque_fragment>');
+      }
+   }
+   solids=new T.Mesh(mergeGeometries(geometries),mat);
    scene.add(solids);
    for(const item of geometries)item.dispose()
  }
@@ -235,7 +284,11 @@ function paint(refit=false){
  if(mode==='orbit'&&!init3())mode='plan';
  $('map').hidden=mode==='orbit';$('webgl').hidden=mode!=='orbit';
  for(const k of ['plan','orbit','photo'])$(k).setAttribute('aria-pressed',mode===k);
- for(let y of years)$('y'+y).setAttribute('aria-pressed',y===year);
+ for(let y of years){
+   $('y'+y).hidden=!a.frames[y];
+   $('y'+y).setAttribute('aria-pressed',y===year)
+ }
+ state.deck='off';
  shown=filtered();selection(null);plan();
  $('stage').classList.toggle('scene',mode==='orbit');
  state.mode=mode;state.volumes='0';
@@ -247,11 +300,15 @@ function paint(refit=false){
    replay.href='#'+[a.code,year,mode,scope].join('/');
    replay.textContent='Reopen this view at the default camera';
  }
- txt('badge',mode==='photo'?'Aerial only':{now:'Modern · all dates',old:'Retired · all dates',dated:'Date candidates'}[scope]);
+ txt('badge',mode==='photo'?'Aerial only':{now:'Modern · all dates',old:'Retired · all dates',dated:'Date candidates',raw:'Before review'}[scope]);
  const anomaly=anomalies.find(k=>k.code===a.code&&Number(k.year)===year);
  txt('message',!f.coverage?'No imagery · missing coverage':f.white>=.999?'Blank white source · hidden':
    f.coverage<1?'Partial coverage':f.white>.08?'White areas require review':
    anomaly&&(anomaly.white_rows||anomaly.white_columns)?'Bright scan lines · verify source':'');
+ if(phase && mode==='orbit' && state.volumes==='0'){
+   const notice=$('message');
+   notice.textContent=notice.textContent?notice.textContent+' · 0 volumes':'Flat aerial · 0 volumes';
+ }
  txt('epoch',label(year));
  const summary=shown.length+' footprints · '+shown.filter(r=>r[2]).length+' reported heights';
  txt('totals',summary+' · '+Math.round(a.width_m)+' m across'+
@@ -267,7 +324,7 @@ function paint(refit=false){
    const heading=node('div',label(year)+' · Date candidate review');heading.className='over';
    evidence.append(heading,node('p',reviews[a.code][year]));
    if(field && a.code==='MN0902'){
-      const note=node('p','Three present-day shapes carry a disputed 1930 date. The science centers are documented by 2015. Earlier dated views omit them. ');
+      const note=node('p',phase?'The science centers are documented together by 2015. Their reported 1930 date is disputed. ':'Three present-day shapes carry a disputed 1930 date. The science centers are documented by 2015. Earlier dated views omit them. ');
       note.append(link('DOB filings','https://data.cityofnewyork.us/resource/ic3t-wcy2.json?bin__=1088609'),' · ',
           link('CUNY notice','https://asrc.gc.cuny.edu/headlines/2015/11/cuny-asrc-highlighted-in-architectural-record/'));
       evidence.append(note)
@@ -281,6 +338,8 @@ function paint(refit=false){
       const missing=shown.filter(r=>!r[2]).length;
       const excluded=Array.from(reasons,([label,n])=>n+' '+label).join(' · ');
       if(excluded)evidence.append(node('p','Excluded from this date · '+excluded));
+      const flat=shown.filter(flattened).length;
+      if(flat)evidence.append(node('p','Reference outlines with height withheld · '+flat));
       if(missing)evidence.append(node('p','Outlines without heights · '+missing+' remain flat.'));
    }
    if(scope!=='dated'||mode==='photo'){
@@ -292,7 +351,30 @@ function paint(refit=false){
  }
  txt('warning',[$('orbit').disabled?'WebGL unavailable. Plan view is active.':'',
     a.share!=null&&a.share<.5?'Less than half this window lies inside the named planning area.':'',
+    mode!=='photo'&&scope==='raw'?'Reported dates only. May include disputed buildings.':
     mode!=='photo'&&scope!=='dated'?'Overlay includes records from other dates.':''].filter(Boolean).join(' '));
+ if(phase){
+    const decision=review();
+    $('compareControls').hidden=!decision;
+    $('changes').hidden=false;
+    $('changes').value='';
+    if(decision){
+       const compare=$('against');
+       const last=Number(compare.value);
+       compare.replaceChildren(...years.filter(y=>y!==year).map(y=>new Option(label(y),String(y))));
+       compare.value=String(last && last!==year?last:year===2024?2008:2024);
+       $('before').hidden=!(decision.hide.length || decision.flat.length || decision.deck);
+       $('before').textContent=scope==='raw'?'After review':'Before review';
+       $('decision').textContent=decision.note ? 'Dated view · '+decision.note : (phase.layers[year]?.when ?? 'Switch dates to compare at the same camera angle.');
+       if(a.code==='QN0707' && year>=1996){
+         evidence.append(link('DOB · roof parking','https://data.cityofnewyork.us/resource/ic3t-wcy2.json?bin__=4112479&job__=420953819&%24select=job__,pre__filing_date,job_description'),
+           ' · ',link('Phased removal','https://data.cityofnewyork.us/resource/ic3t-wcy2.json?bin__=4112479&job__=420649490&%24select=job__,pre__filing_date,job_description'))
+       }
+       if(a.code==='BX0491' && year>=2010){
+         evidence.append(link('NYC Parks · track and playing fields','https://data.cityofnewyork.us/resource/qnem-b8re.json?gispropnum=X030'))
+       }
+    }
+ }
  showSources();
  state.year=String(year);state.area=a.code;state.ready='yes';state.count=String(shown.length)
 }
@@ -306,9 +388,13 @@ async function change(){
     a=null;rows=[];shown=[];image=null;clear3();
     txt('title','No matches');txt('warning','Clear the search or switch collection.');
     for(const k of ['totals','region','info','source','pick','links','count','help','evidence','message','localSources'])txt(k,'');
-    $('replay').hidden=true;updateField(null);delete state.picked;state.area='';state.ready='empty';return
+    $('compareControls').hidden=true;$('changes').value='';$('replay').hidden=true;updateField(null);delete state.picked;state.area='';state.ready='empty';return
  }
  try{
+   if(!r.frames[year]){
+      txt('fallback',label(year)+' unavailable here. Showing 2024.');
+      year=2024
+   }else txt('fallback','');
    const f=r.frames[year];
    let img=null,newRows=rows;
    if(f.src&&f.white<.999){
@@ -337,10 +423,10 @@ function choose(){
  const current=$('place').value, group=$('group').value, q=$('search').value.trim().toLowerCase();
  set=index.filter(r=>{
    const match=group===all[0]||(group===all[1]&&r.kind==='pilot')||
-     (group===all[2]&&r.kind==='island')||r.borough===group;
+     (group===all[2]&&r.kind==='island')||r.borough===group||(group==='14-date studies' && phase?.cases[r.code]);
    return match&&q.split(/\s+/).every(k=>(r.name+' '+r.code+' '+r.borough).toLowerCase().includes(k))
  });
- $('place').replaceChildren(...set.map(r=>new Option(r.name+' · '+(r.kind==='pilot'?r.borough:r.code),r.code)));
+ $('place').replaceChildren(...set.map(r=>new Option(phase && r.kind!=='pilot' ? r.code+' · '+r.name : r.name+' · '+(r.kind==='pilot'?r.borough:r.code),r.code)));
  if(set.some(r=>r.code===current))$('place').value=current;
  $('prev').disabled=$('next').disabled=set.length<2;change()
 }
@@ -366,8 +452,8 @@ for(let y of years){
 function navigate(){
  const parts=location.hash.slice(1).split('/');
  const [code,date,target,scope]=parts;
- if(field && parts.length===4 && index.some(r=>r.code===code) && years.map(String).includes(date) &&
-       ['photo','plan','orbit'].includes(target) && ['old','dated','now'].includes(scope)){
+ if(field && parts.length===4 && index.some(r=>r.code===code && r.frames[date]) && years.map(String).includes(date) &&
+       ['photo','plan','orbit'].includes(target) && (['old','dated','now'].includes(scope) || (phase && scope==='raw'))){
     $('search').value='';
     $('group').selectedIndex=0;
     $('place').replaceChildren(new Option(code,code));
@@ -377,6 +463,31 @@ function navigate(){
     if(mode==='orbit' && gl)home();
  }
  choose()
+}
+if(phase){
+ const quick=$('changes');
+ for(const code of phase.order){
+   const r=index.find(t=>t.code===code);
+   quick.add(new Option(r.name,code))
+ }
+ quick.onchange=()=>{
+   if(!quick.value)return;
+   const key=quick.value;
+   $('group').value='14-date studies';$('search').value='';
+   $('place').replaceChildren(new Option(key,key));choose()
+ };
+ $('swap').onclick=()=>{
+   if(state.ready!=='yes')return;
+   const target=Number($('against').value);
+   $('against').append(new Option(label(year),String(year),true,true));
+   year=target;change()
+ };
+ $('before').onclick=()=>{
+   if(state.ready!=='yes')return;
+   $('scope').value=$('scope').value==='raw'?'dated':'raw';
+   if(mode==='photo')mode='plan';
+   paint()
+ }
 }
 window.addEventListener('hashchange',navigate);
 $('replay').onclick=e=>{
