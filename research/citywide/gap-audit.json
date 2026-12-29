@@ -1,0 +1,2507 @@
+{
+  "local_sha256": "a5a560468d8dfbe258792f2bf6a76c9bb87d3cfba86c6ebc5ba861a15151ff03",
+  "public_export": false,
+  "source": "NYC OTI tiled orthophotos, nominal mosaic years",
+  "unit": "eq = area of one original z16 pixel. HTTP 404 = unknown.",
+  "services": [
+    {
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer?f=pjson",
+      "status": 200,
+      "sha256": "e92ea238336a20c5e5ed11c3a75e339cf1d4a583aac8e77058f95918c18c4172",
+      "size": 3272,
+      "year": 1924,
+      "item": "afbb5db6b3fd494384357923e6c72622",
+      "credit": "NYC OTI"
+    },
+    {
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer?f=pjson",
+      "status": 200,
+      "sha256": "8d875037259bb076af9d27c78bad613b790d8655a3a7a27a2db669405db9c973",
+      "size": 3266,
+      "year": 1951,
+      "item": "bca6c3f866f844b490925cc9c26d2e40",
+      "credit": "NYS DOS"
+    },
+    {
+      "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer?f=pjson",
+      "status": 200,
+      "sha256": "123c8eb51a35372b5352b90ef93de20f1a11190b3fa90126f34a652d32066bf2",
+      "size": 3221,
+      "year": 1996,
+      "item": "bf7f000f52ad405bb49a55b578d7a2ee",
+      "credit": "NYC"
+    }
+  ],
+  "cases": [
+    {
+      "code": "BK1501",
+      "year": 1951,
+      "x": 19303,
+      "y": 24666,
+      "levels": {
+        "14": {
+          "side": 64,
+          "source_offset": [
+            192,
+            128
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/14/6166/4825",
+              "status": 200,
+              "sha256": "8ad8d545f38192a6a05eea9cd03467cb3ce44cf084c42000513c33917785b9d8",
+              "size": 59406
+            }
+          ],
+          "alpha_sha256": "f47a8ec3e9aff2318d896942282ad4fe37d6391c82914f54a5da8a37de1300c6",
+          "opaque": 4096,
+          "transparent": 0,
+          "unknown": 0,
+          "units_per_pixel": 1,
+          "coverage_eq": 65536.0,
+          "gap_overlap_eq": 87.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 87,
+          "gap_partial": 0
+        },
+        "15": {
+          "side": 128,
+          "source_offset": [
+            128,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/15/12333/9651",
+              "status": 200,
+              "sha256": "d629d70474966700a20f3d597c3912669c2bab04ef7f0c18a2c681aa2ce72c31",
+              "size": 62087
+            }
+          ],
+          "alpha_sha256": "0fbba07a833d4dcfc7024eaf313661a0ba8f80a05c6d29b8801c612e10e60dee",
+          "opaque": 16384,
+          "transparent": 0,
+          "unknown": 0,
+          "units_per_pixel": 1,
+          "coverage_eq": 65536.0,
+          "gap_overlap_eq": 87.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 87,
+          "gap_partial": 0
+        },
+        "16": {
+          "side": 256,
+          "source_offset": [
+            0,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/16/24666/19303",
+              "sha256": "4bc4ac918147f3cf196f0be4bf3d7acd2293a8090934856ad4adf9407fb8cb34",
+              "status": 200,
+              "size": 73294
+            }
+          ],
+          "alpha_sha256": "36229b2f2f19d8b12c1d4f5df2208656872e48ef1d720df716ccd13f6ea22826",
+          "opaque": 65449,
+          "transparent": 87,
+          "unknown": 0,
+          "units_per_pixel": 1,
+          "coverage_eq": 65449.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        },
+        "17": {
+          "side": 512,
+          "source_offset": [
+            0,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/17/49332/38606",
+              "status": 200,
+              "sha256": "c6f937ff10c8e47f00750133aa326452c6df2e3b7715f2d6a76f4d33898fb905",
+              "size": 63389
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/17/49332/38607",
+              "status": 200,
+              "sha256": "9aa64fd47e1a8380fb7720b921b8da1f06bf91aa8036b6503a5e5cb099520437",
+              "size": 62899
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/17/49333/38606",
+              "status": 200,
+              "sha256": "6a06c727bbf9693c1e9b676db561bc98b9248c6297f9ad1276db2d208fd29569",
+              "size": 62002
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/17/49333/38607",
+              "status": 200,
+              "sha256": "ef74a2cf9ded58402c3e7d88bddffa6cfe63fc443851302cc92ddc2b2eb147b0",
+              "size": 61844
+            }
+          ],
+          "alpha_sha256": "e036b93318fd3a0bf170f455648dab786a53dc9ac90aba9fb8f28944a7b778c5",
+          "opaque": 261538,
+          "transparent": 606,
+          "unknown": 0,
+          "units_per_pixel": 4,
+          "coverage_eq": 65384.5,
+          "gap_overlap_eq": 43.25,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 87
+        },
+        "18": {
+          "side": 1024,
+          "source_offset": [
+            0,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98664/77212",
+              "status": 200,
+              "sha256": "b1d8a7d1844f5ae91ab8b68e290803c458cbd93cb18319051b142b169bf05b07",
+              "size": 52588
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98664/77213",
+              "status": 200,
+              "sha256": "18ca561d28bf0ce63f38de4ea659fcc8f720c9305fe0c91a91a98048e6b3259c",
+              "size": 52742
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98664/77214",
+              "status": 200,
+              "sha256": "ff0c67f1ad1b83655eaac1a65dc1bff4127611398a6a0e348c84a25e4be1aff2",
+              "size": 51979
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98664/77215",
+              "status": 200,
+              "sha256": "4fee9a8533ca2d809451c671b278e7010d3fca6e5f33ec9ddc310f7a4d08aa6d",
+              "size": 52199
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98665/77212",
+              "status": 200,
+              "sha256": "7f9492c9ff21d96fa4aca402de3a1ad6e6dc0ea6ec4e7f08500dcf951a1ad98a",
+              "size": 59899
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98665/77213",
+              "status": 200,
+              "sha256": "2acb47bd646cb39b7971d59acecc12ca0b91b195759fb5b42d7ca921ba6227c9",
+              "size": 60794
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98665/77214",
+              "status": 200,
+              "sha256": "4536395b0b575a8ffdbf591325470e8ab1f9bfde0a66364c3b90919ff3b01533",
+              "size": 58861
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98665/77215",
+              "status": 200,
+              "sha256": "1799c5faa2df41ab8c6907a6e1c6ed3951618f45ba28252f8e5b06506de1aa7a",
+              "size": 60637
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98666/77212",
+              "status": 200,
+              "sha256": "436de25176c82db42a2627f9850af4b3cdf6af385f8b98889d8cf43a56e4d1d1",
+              "size": 58820
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98666/77213",
+              "status": 200,
+              "sha256": "eac15283204450076818d8904d3df1b34e765c2eb335d7843ff727e5e3d88f9f",
+              "size": 60430
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98666/77214",
+              "status": 200,
+              "sha256": "f0f05c9bbaaf5f4b3ab61fc9056653134713f8060acd0d2ac5f733bb4ec2fbbd",
+              "size": 59746
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98666/77215",
+              "status": 200,
+              "sha256": "b37a0da7799c16daea420132d9e5a4fc348fcc7f241f9cde92c678e8c959a4d4",
+              "size": 59863
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98667/77212",
+              "status": 200,
+              "sha256": "890d60fc76e5e1e42c1bb247fb4e43bd7f3493a3c0afbe4877b4a158a3d633e2",
+              "size": 59227
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98667/77213",
+              "status": 200,
+              "sha256": "dba5e777094a7332c6327ec862df908c528b487d930603f8844cbdebfd02620d",
+              "size": 60336
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98667/77214",
+              "status": 200,
+              "sha256": "715425d7afa7360e3ac3bb17086ce0641487c7be3d23676fd3f274a6f1fec751",
+              "size": 60449
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98667/77215",
+              "status": 200,
+              "sha256": "442eff1910d875c087dd6702fa9c777e6eae67f9d0753dffd731060197d40cc9",
+              "size": 60415
+            }
+          ],
+          "alpha_sha256": "f8260bf9b323d774d3fac281df44b932e23ad93735bbe6e06570f568ac70aa5a",
+          "opaque": 1046252,
+          "transparent": 2324,
+          "unknown": 0,
+          "units_per_pixel": 16,
+          "coverage_eq": 65390.75,
+          "gap_overlap_eq": 47.3125,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 87
+        }
+      },
+      "original_missing": 87
+    },
+    {
+      "code": "QN0302",
+      "year": 1951,
+      "x": 19320,
+      "y": 24628,
+      "levels": {
+        "14": {
+          "side": 64,
+          "source_offset": [
+            0,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/14/6157/4830",
+              "status": 200,
+              "sha256": "3d02c1453f164d7e18a8e16df82f728a40681b914adb145a7a6c5f065bd92c8f",
+              "size": 76737
+            }
+          ],
+          "alpha_sha256": "f47a8ec3e9aff2318d896942282ad4fe37d6391c82914f54a5da8a37de1300c6",
+          "opaque": 4096,
+          "transparent": 0,
+          "unknown": 0,
+          "units_per_pixel": 1,
+          "coverage_eq": 65536.0,
+          "gap_overlap_eq": 512.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 512,
+          "gap_partial": 0
+        },
+        "15": {
+          "side": 128,
+          "source_offset": [
+            0,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/15/12314/9660",
+              "status": 200,
+              "sha256": "efb798a5211febfdc0d893b882c745ecbb7e19fb475404d825fea204a0f649ab",
+              "size": 84571
+            }
+          ],
+          "alpha_sha256": "cb08ea5bc7abf9eaa8aedd63e9ca3bd74ed818382692979baac0a6569672c244",
+          "opaque": 16256,
+          "transparent": 128,
+          "unknown": 0,
+          "units_per_pixel": 1,
+          "coverage_eq": 65024.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        },
+        "16": {
+          "side": 256,
+          "source_offset": [
+            0,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/16/24628/19320",
+              "sha256": "92d76f6c2da50eb528be4fec330cc922b999e2d96ce5731934fdfd5a55db8641",
+              "status": 200,
+              "size": 73478
+            }
+          ],
+          "alpha_sha256": "78a67967570064b9ef279f6dfd72e91cda36b44c984b424cc834ad1b8ff2f6ed",
+          "opaque": 65024,
+          "transparent": 512,
+          "unknown": 0,
+          "units_per_pixel": 1,
+          "coverage_eq": 65024.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        },
+        "17": {
+          "side": 512,
+          "source_offset": [
+            0,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/17/49256/38640",
+              "status": 200,
+              "sha256": "c65f4ad6b05c6a03ce9e0f067897913f7863709d4f31f1758c85bd512c47b2ad",
+              "size": 60402
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/17/49256/38641",
+              "status": 200,
+              "sha256": "12850ff83c497b20ce79adc93f5112e606caf61daaa1e67ba592d43aa3045612",
+              "size": 64759
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/17/49257/38640",
+              "status": 200,
+              "sha256": "6803f223388b73a4f92ee9b94b92943d0fcab2db572f91e2fb79647b6f398912",
+              "size": 61459
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/17/49257/38641",
+              "status": 200,
+              "sha256": "08034372d5cf861ebdea95f1f1182e7475a70b1ff6f4e242838eb7d4a47e8efa",
+              "size": 62082
+            }
+          ],
+          "alpha_sha256": "893b47d9828c74aeea0a568bac552a26089bba2169dd5376f700e060cb474763",
+          "opaque": 258991,
+          "transparent": 3153,
+          "unknown": 0,
+          "units_per_pixel": 4,
+          "coverage_eq": 64747.75,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        },
+        "18": {
+          "side": 1024,
+          "source_offset": [
+            0,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98512/77280",
+              "status": 200,
+              "sha256": "d900c44bad9e5a83ce48c705a3e99dff3cc3032577f4ff79e17e97e165f70f18",
+              "size": 57266
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98512/77281",
+              "status": 200,
+              "sha256": "de6e87d5fa815ae5df2241041a2c8e53684ab2f325de6f0f517e7acac282d75b",
+              "size": 59898
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98512/77282",
+              "status": 200,
+              "sha256": "5518df1d91d5f01b8ab0ff4c5f3981dbb92d8b2b09ad40fda954098fb55bd690",
+              "size": 59199
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98512/77283",
+              "status": 200,
+              "sha256": "c2ee3e2c0c0d21b3b1022ec4833c6a2124abbe835db8f6f89cacd72b8a3c7b91",
+              "size": 54709
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98513/77280",
+              "status": 200,
+              "sha256": "d16774295a033d90262a7b6591757d4f64371c1d5dc795e6122112bfebc5e4af",
+              "size": 57018
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98513/77281",
+              "status": 200,
+              "sha256": "8195b25139ae17d981ae67dabb7abfa2d5a7c921cca2feb3bc87b6cb82fe2f1f",
+              "size": 60187
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98513/77282",
+              "status": 200,
+              "sha256": "918fe4699588240e9839971d069a93a8852b9151a6a367e03764d18e73c2f243",
+              "size": 60343
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98513/77283",
+              "status": 200,
+              "sha256": "544d328da766c266eb87e578a1913bf369610bcdbf38c17b0bd47ac47fae433f",
+              "size": 55153
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98514/77280",
+              "status": 200,
+              "sha256": "7170d6ddb3a347c260eef71727caf82eea949a9ec33d083143902fdf3c666f91",
+              "size": 59232
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98514/77281",
+              "status": 200,
+              "sha256": "56815a71e24f59182494158effebe6f3d985475db15040b1320d7c398b3e7ee4",
+              "size": 60242
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98514/77282",
+              "status": 200,
+              "sha256": "3ee342e5448e903e2916e347f3d4f08a04f56f88915d2434d700259200b064ed",
+              "size": 57660
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98514/77283",
+              "status": 200,
+              "sha256": "6788ac4d71589535a516217e23f400a6ec5f21021c81c685cc859be4b8431b37",
+              "size": 53501
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98515/77280",
+              "status": 200,
+              "sha256": "7656dca0ee5b2a9d7c62fafd81621e74ffc251c2c478234ebc65034020a77419",
+              "size": 59118
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98515/77281",
+              "status": 200,
+              "sha256": "e16d40e91d900dc379cbc055aa0082eeddbb9010b8ebd6ce85f69f8f87422629",
+              "size": 60020
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98515/77282",
+              "status": 200,
+              "sha256": "7690ce7f03ec590695e678c2fd09332a618b4c223c1901a21a7084ccef64e9b3",
+              "size": 59222
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98515/77283",
+              "status": 200,
+              "sha256": "19151546af82dfadd29e631ded9521e541358290a0f2f350adea4169719fa3a6",
+              "size": 53359
+            }
+          ],
+          "alpha_sha256": "c30b4294438c8d2b2aaf7dd9bc55f977bb08bc067f2343235ad93aa1f966bbb6",
+          "opaque": 1035607,
+          "transparent": 12969,
+          "unknown": 0,
+          "units_per_pixel": 16,
+          "coverage_eq": 64725.4375,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        }
+      },
+      "original_missing": 512
+    },
+    {
+      "code": "QN1402",
+      "year": 1951,
+      "x": 19333,
+      "y": 24669,
+      "levels": {
+        "14": {
+          "side": 64,
+          "source_offset": [
+            64,
+            64
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/14/6167/4833",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            }
+          ],
+          "alpha_sha256": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+          "opaque": 0,
+          "transparent": 4096,
+          "unknown": 0,
+          "units_per_pixel": 1,
+          "coverage_eq": 0.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        },
+        "15": {
+          "side": 128,
+          "source_offset": [
+            128,
+            128
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/15/12334/9666",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            }
+          ],
+          "alpha_sha256": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+          "opaque": 0,
+          "transparent": 16384,
+          "unknown": 0,
+          "units_per_pixel": 1,
+          "coverage_eq": 0.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        },
+        "16": {
+          "side": 256,
+          "source_offset": [
+            0,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/16/24669/19333",
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "status": 200,
+              "size": 192
+            }
+          ],
+          "alpha_sha256": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31",
+          "opaque": 0,
+          "transparent": 65536,
+          "unknown": 0,
+          "units_per_pixel": 1,
+          "coverage_eq": 0.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        },
+        "17": {
+          "side": 512,
+          "source_offset": [
+            0,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/17/49338/38666",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/17/49338/38667",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/17/49339/38666",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/17/49339/38667",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            }
+          ],
+          "alpha_sha256": null,
+          "opaque": 0,
+          "transparent": 0,
+          "unknown": 262144,
+          "units_per_pixel": 4,
+          "coverage_eq": 0.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 65536.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        },
+        "18": {
+          "side": 1024,
+          "source_offset": [
+            0,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98676/77332",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98676/77333",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98676/77334",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98676/77335",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98677/77332",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98677/77333",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98677/77334",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98677/77335",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98678/77332",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98678/77333",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98678/77334",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98678/77335",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98679/77332",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98679/77333",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98679/77334",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98679/77335",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            }
+          ],
+          "alpha_sha256": null,
+          "opaque": 0,
+          "transparent": 0,
+          "unknown": 1048576,
+          "units_per_pixel": 16,
+          "coverage_eq": 0.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 65536.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        }
+      },
+      "original_missing": 65536
+    },
+    {
+      "code": "QN1403",
+      "year": 1951,
+      "x": 19324,
+      "y": 24672,
+      "levels": {
+        "14": {
+          "side": 64,
+          "source_offset": [
+            0,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/14/6168/4831",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            }
+          ],
+          "alpha_sha256": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+          "opaque": 0,
+          "transparent": 4096,
+          "unknown": 0,
+          "units_per_pixel": 1,
+          "coverage_eq": 0.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        },
+        "15": {
+          "side": 128,
+          "source_offset": [
+            0,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/15/12336/9662",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            }
+          ],
+          "alpha_sha256": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+          "opaque": 0,
+          "transparent": 16384,
+          "unknown": 0,
+          "units_per_pixel": 1,
+          "coverage_eq": 0.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        },
+        "16": {
+          "side": 256,
+          "source_offset": [
+            0,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/16/24672/19324",
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "status": 200,
+              "size": 192
+            }
+          ],
+          "alpha_sha256": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31",
+          "opaque": 0,
+          "transparent": 65536,
+          "unknown": 0,
+          "units_per_pixel": 1,
+          "coverage_eq": 0.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        },
+        "17": {
+          "side": 512,
+          "source_offset": [
+            0,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/17/49344/38648",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/17/49344/38649",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/17/49345/38648",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/17/49345/38649",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            }
+          ],
+          "alpha_sha256": null,
+          "opaque": 0,
+          "transparent": 0,
+          "unknown": 262144,
+          "units_per_pixel": 4,
+          "coverage_eq": 0.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 65536.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        },
+        "18": {
+          "side": 1024,
+          "source_offset": [
+            0,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98688/77296",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98688/77297",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98688/77298",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98688/77299",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98689/77296",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98689/77297",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98689/77298",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98689/77299",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98690/77296",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98690/77297",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98690/77298",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98690/77299",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98691/77296",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98691/77297",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98691/77298",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98691/77299",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            }
+          ],
+          "alpha_sha256": null,
+          "opaque": 0,
+          "transparent": 0,
+          "unknown": 1048576,
+          "units_per_pixel": 16,
+          "coverage_eq": 0.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 65536.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        }
+      },
+      "original_missing": 65536
+    },
+    {
+      "code": "QN1491",
+      "year": 1951,
+      "x": 19336,
+      "y": 24666,
+      "levels": {
+        "14": {
+          "side": 64,
+          "source_offset": [
+            0,
+            128
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/14/6166/4834",
+              "status": 200,
+              "sha256": "fd4631db4d6ccf0bb5cac9321ff1f9f8214a8105a51a5a47f4afcbf61b581cff",
+              "size": 59187
+            }
+          ],
+          "alpha_sha256": "eefc3aaefc5b09ff7d22454d1d27a054542b3332cb099fab752c18f06b3a6cb0",
+          "opaque": 1776,
+          "transparent": 2320,
+          "unknown": 0,
+          "units_per_pixel": 1,
+          "coverage_eq": 28416.0,
+          "gap_overlap_eq": 104.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 104,
+          "gap_partial": 0
+        },
+        "15": {
+          "side": 128,
+          "source_offset": [
+            0,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/15/12333/9668",
+              "status": 200,
+              "sha256": "49820f5c019dad04e2c5ecc22d6408401b6349d159c9bd974b9e3608dfc181fd",
+              "size": 44042
+            }
+          ],
+          "alpha_sha256": "5d4722a491e40e5cc0a77aa0773ecb3e9a5daa1c37dc1119bc7693407a0a3e66",
+          "opaque": 7181,
+          "transparent": 9203,
+          "unknown": 0,
+          "units_per_pixel": 1,
+          "coverage_eq": 28724.0,
+          "gap_overlap_eq": 215.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 14.0,
+          "gap_full": 215,
+          "gap_partial": 0
+        },
+        "16": {
+          "side": 256,
+          "source_offset": [
+            0,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/16/24666/19336",
+              "sha256": "4930b2e2e0e7d7b55981bc1ca7085d76ff0ec4e9f6fdf342af66056c27e9bf6d",
+              "status": 200,
+              "size": 27119
+            }
+          ],
+          "alpha_sha256": "d0eac10a29e75eb7e4df471170a5d575c415281dc84a64d8fb3695f92cbc3d8a",
+          "opaque": 28509,
+          "transparent": 37027,
+          "unknown": 0,
+          "units_per_pixel": 1,
+          "coverage_eq": 28509.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        },
+        "17": {
+          "side": 512,
+          "source_offset": [
+            0,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/17/49332/38672",
+              "status": 200,
+              "sha256": "6001320e26abf125554ca80a8d4926e99a87ea266fcad256386e8c0c5104d179",
+              "size": 41507
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/17/49332/38673",
+              "status": 200,
+              "sha256": "c0cfb113c7139e0ef3224b3d6bb2fc3ea62047dab3858ff694d6279ac7ece579",
+              "size": 41158
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/17/49333/38672",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/17/49333/38673",
+              "status": 200,
+              "sha256": "49ae9b57bb8982361f716fdef2d102c09a8bdac41591c8cc4418fa6f121d3278",
+              "size": 14938
+            }
+          ],
+          "alpha_sha256": "76b377e9ce214b40b42fcf03675332e50118c66def7aa6ec8bb5e8c136f13f15",
+          "opaque": 113870,
+          "transparent": 148274,
+          "unknown": 0,
+          "units_per_pixel": 4,
+          "coverage_eq": 28467.5,
+          "gap_overlap_eq": 79.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 158
+        },
+        "18": {
+          "side": 1024,
+          "source_offset": [
+            0,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98664/77344",
+              "status": 200,
+              "sha256": "373dfe73d7b33041d70fd53e4719174d0690b5c8f616c9e6f0020ea6dccfeecc",
+              "size": 51873
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98664/77345",
+              "status": 200,
+              "sha256": "303c42f565a19676b189976a848d87ffe1307ed9548a91d1913b0a0d573460fe",
+              "size": 44963
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98664/77346",
+              "status": 200,
+              "sha256": "e87825c889c3e0cf3662ff5c79b0d50ea46b62a26d950f20c58d880279c0d13d",
+              "size": 41079
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98664/77347",
+              "status": 200,
+              "sha256": "74008008b428fa6da5d9a95b40f2d9f8e4c943af7689be055b5ae27217112f6a",
+              "size": 44503
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98665/77344",
+              "status": 200,
+              "sha256": "b069563a0c317ebf190f14e0d41784fee2f3c158a3eabc84cb8375e201ea2a64",
+              "size": 25210
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98665/77345",
+              "status": 200,
+              "sha256": "f1e9ad2bb37f63d0e9df38982e846f0423180c6677bf9fd6a679f3ca89a97480",
+              "size": 23604
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98665/77346",
+              "status": 200,
+              "sha256": "60fdae8c9a2831e109e4814448de114e5091af2f520f84fac4ed80274083e277",
+              "size": 24010
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98665/77347",
+              "status": 200,
+              "sha256": "1d6cd0ca35635829fba1d996ca7b6ef55c3518576db9f477891c8a04753eb547",
+              "size": 32631
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98666/77344",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98666/77345",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98666/77346",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98666/77347",
+              "status": 200,
+              "sha256": "3ae37b4afa690d6de292dc54ec03b03dd1f56dc3a79a1f1a5cdf1fd91b351ee3",
+              "size": 21754
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98667/77344",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98667/77345",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98667/77346",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98667/77347",
+              "status": 200,
+              "sha256": "5796512e6642aecc9b3cf113b91d9c3ef08c03a9220308d317a1a13725f49312",
+              "size": 22962
+            }
+          ],
+          "alpha_sha256": "adea24ca8579111b9813e15358871218a8ee1a7607eb6085cd38c001d7c948fc",
+          "opaque": 455284,
+          "transparent": 593292,
+          "unknown": 0,
+          "units_per_pixel": 16,
+          "coverage_eq": 28455.25,
+          "gap_overlap_eq": 66.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 214
+        }
+      },
+      "original_missing": 37027
+    },
+    {
+      "code": "QN8492",
+      "year": 1924,
+      "x": 19308,
+      "y": 24679,
+      "levels": {
+        "14": {
+          "side": 64,
+          "source_offset": [
+            0,
+            192
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/14/6169/4827",
+              "status": 200,
+              "sha256": "22883c1edcb8ba056c0213a0789701dc91177700c23a44364773b809cf7e7c36",
+              "size": 28497
+            }
+          ],
+          "alpha_sha256": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+          "opaque": 0,
+          "transparent": 4096,
+          "unknown": 0,
+          "units_per_pixel": 1,
+          "coverage_eq": 0.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        },
+        "15": {
+          "side": 128,
+          "source_offset": [
+            0,
+            128
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/15/12339/9654",
+              "status": 200,
+              "sha256": "407581555b7acd1acfdb3a2a7a78b5923a84d18f44f503f131dec00e038827be",
+              "size": 891
+            }
+          ],
+          "alpha_sha256": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+          "opaque": 0,
+          "transparent": 16384,
+          "unknown": 0,
+          "units_per_pixel": 1,
+          "coverage_eq": 0.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        },
+        "16": {
+          "side": 256,
+          "source_offset": [
+            0,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/16/24679/19308",
+              "sha256": "b99f0bc96fa510192de071665480c0160c4cc46301caf0434d51b543d5d32fed",
+              "status": 200,
+              "size": 876
+            }
+          ],
+          "alpha_sha256": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31",
+          "opaque": 0,
+          "transparent": 65536,
+          "unknown": 0,
+          "units_per_pixel": 1,
+          "coverage_eq": 0.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        },
+        "17": {
+          "side": 512,
+          "source_offset": [
+            0,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/17/49358/38616",
+              "status": 200,
+              "sha256": "b99f0bc96fa510192de071665480c0160c4cc46301caf0434d51b543d5d32fed",
+              "size": 876
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/17/49358/38617",
+              "status": 200,
+              "sha256": "b99f0bc96fa510192de071665480c0160c4cc46301caf0434d51b543d5d32fed",
+              "size": 876
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/17/49359/38616",
+              "status": 200,
+              "sha256": "b99f0bc96fa510192de071665480c0160c4cc46301caf0434d51b543d5d32fed",
+              "size": 876
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/17/49359/38617",
+              "status": 200,
+              "sha256": "b99f0bc96fa510192de071665480c0160c4cc46301caf0434d51b543d5d32fed",
+              "size": 876
+            }
+          ],
+          "alpha_sha256": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90",
+          "opaque": 0,
+          "transparent": 262144,
+          "unknown": 0,
+          "units_per_pixel": 4,
+          "coverage_eq": 0.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        },
+        "18": {
+          "side": 1024,
+          "source_offset": [
+            0,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98716/77232",
+              "status": 200,
+              "sha256": "b99f0bc96fa510192de071665480c0160c4cc46301caf0434d51b543d5d32fed",
+              "size": 876
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98716/77233",
+              "status": 200,
+              "sha256": "b99f0bc96fa510192de071665480c0160c4cc46301caf0434d51b543d5d32fed",
+              "size": 876
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98716/77234",
+              "status": 200,
+              "sha256": "b99f0bc96fa510192de071665480c0160c4cc46301caf0434d51b543d5d32fed",
+              "size": 876
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98716/77235",
+              "status": 200,
+              "sha256": "b99f0bc96fa510192de071665480c0160c4cc46301caf0434d51b543d5d32fed",
+              "size": 876
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98717/77232",
+              "status": 200,
+              "sha256": "b99f0bc96fa510192de071665480c0160c4cc46301caf0434d51b543d5d32fed",
+              "size": 876
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98717/77233",
+              "status": 200,
+              "sha256": "b99f0bc96fa510192de071665480c0160c4cc46301caf0434d51b543d5d32fed",
+              "size": 876
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98717/77234",
+              "status": 200,
+              "sha256": "b99f0bc96fa510192de071665480c0160c4cc46301caf0434d51b543d5d32fed",
+              "size": 876
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98717/77235",
+              "status": 200,
+              "sha256": "b99f0bc96fa510192de071665480c0160c4cc46301caf0434d51b543d5d32fed",
+              "size": 876
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98718/77232",
+              "status": 200,
+              "sha256": "b99f0bc96fa510192de071665480c0160c4cc46301caf0434d51b543d5d32fed",
+              "size": 876
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98718/77233",
+              "status": 200,
+              "sha256": "b99f0bc96fa510192de071665480c0160c4cc46301caf0434d51b543d5d32fed",
+              "size": 876
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98718/77234",
+              "status": 200,
+              "sha256": "b99f0bc96fa510192de071665480c0160c4cc46301caf0434d51b543d5d32fed",
+              "size": 876
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98718/77235",
+              "status": 200,
+              "sha256": "b99f0bc96fa510192de071665480c0160c4cc46301caf0434d51b543d5d32fed",
+              "size": 876
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98719/77232",
+              "status": 200,
+              "sha256": "b99f0bc96fa510192de071665480c0160c4cc46301caf0434d51b543d5d32fed",
+              "size": 876
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98719/77233",
+              "status": 200,
+              "sha256": "b99f0bc96fa510192de071665480c0160c4cc46301caf0434d51b543d5d32fed",
+              "size": 876
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98719/77234",
+              "status": 200,
+              "sha256": "b99f0bc96fa510192de071665480c0160c4cc46301caf0434d51b543d5d32fed",
+              "size": 876
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1924_Mosaic/MapServer/tile/18/98719/77235",
+              "status": 200,
+              "sha256": "b99f0bc96fa510192de071665480c0160c4cc46301caf0434d51b543d5d32fed",
+              "size": 876
+            }
+          ],
+          "alpha_sha256": "30e14955ebf1352266dc2ff8067e68104607e750abb9d3b36582b8af909fcb58",
+          "opaque": 0,
+          "transparent": 1048576,
+          "unknown": 0,
+          "units_per_pixel": 16,
+          "coverage_eq": 0.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        }
+      },
+      "original_missing": 65536
+    },
+    {
+      "code": "QN8492",
+      "year": 1951,
+      "x": 19308,
+      "y": 24679,
+      "levels": {
+        "14": {
+          "side": 64,
+          "source_offset": [
+            0,
+            192
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/14/6169/4827",
+              "status": 200,
+              "sha256": "783de8ff38f32a9adc76fd7fddaba24b4f6b1c1a96b2406fda9b9f7489e8c979",
+              "size": 12989
+            }
+          ],
+          "alpha_sha256": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+          "opaque": 0,
+          "transparent": 4096,
+          "unknown": 0,
+          "units_per_pixel": 1,
+          "coverage_eq": 0.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        },
+        "15": {
+          "side": 128,
+          "source_offset": [
+            0,
+            128
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/15/12339/9654",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            }
+          ],
+          "alpha_sha256": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+          "opaque": 0,
+          "transparent": 16384,
+          "unknown": 0,
+          "units_per_pixel": 1,
+          "coverage_eq": 0.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        },
+        "16": {
+          "side": 256,
+          "source_offset": [
+            0,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/16/24679/19308",
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "status": 200,
+              "size": 192
+            }
+          ],
+          "alpha_sha256": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31",
+          "opaque": 0,
+          "transparent": 65536,
+          "unknown": 0,
+          "units_per_pixel": 1,
+          "coverage_eq": 0.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        },
+        "17": {
+          "side": 512,
+          "source_offset": [
+            0,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/17/49358/38616",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/17/49358/38617",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/17/49359/38616",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/17/49359/38617",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            }
+          ],
+          "alpha_sha256": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90",
+          "opaque": 0,
+          "transparent": 262144,
+          "unknown": 0,
+          "units_per_pixel": 4,
+          "coverage_eq": 0.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        },
+        "18": {
+          "side": 1024,
+          "source_offset": [
+            0,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98716/77232",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98716/77233",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98716/77234",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98716/77235",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98717/77232",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98717/77233",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98717/77234",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98717/77235",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98718/77232",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98718/77233",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98718/77234",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98718/77235",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98719/77232",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98719/77233",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98719/77234",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98719/77235",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            }
+          ],
+          "alpha_sha256": null,
+          "opaque": 0,
+          "transparent": 0,
+          "unknown": 1048576,
+          "units_per_pixel": 16,
+          "coverage_eq": 0.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 65536.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        }
+      },
+      "original_missing": 65536
+    },
+    {
+      "code": "SI0301",
+      "year": 1951,
+      "x": 19275,
+      "y": 24677,
+      "levels": {
+        "14": {
+          "side": 64,
+          "source_offset": [
+            192,
+            64
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/14/6169/4818",
+              "status": 200,
+              "sha256": "9200e9babf0565d5b0a9b75ae31d0aeb55f6d5285d37cec512c4c966c3053b92",
+              "size": 25892
+            }
+          ],
+          "alpha_sha256": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+          "opaque": 0,
+          "transparent": 4096,
+          "unknown": 0,
+          "units_per_pixel": 1,
+          "coverage_eq": 0.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        },
+        "15": {
+          "side": 128,
+          "source_offset": [
+            128,
+            128
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/15/12338/9637",
+              "status": 200,
+              "sha256": "b128302653884c48fccebfbd526632365d5db5723e628cffd5c4713a13b60118",
+              "size": 38829
+            }
+          ],
+          "alpha_sha256": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+          "opaque": 0,
+          "transparent": 16384,
+          "unknown": 0,
+          "units_per_pixel": 1,
+          "coverage_eq": 0.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        },
+        "16": {
+          "side": 256,
+          "source_offset": [
+            0,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/16/24677/19275",
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "status": 200,
+              "size": 192
+            }
+          ],
+          "alpha_sha256": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31",
+          "opaque": 0,
+          "transparent": 65536,
+          "unknown": 0,
+          "units_per_pixel": 1,
+          "coverage_eq": 0.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        },
+        "17": {
+          "side": 512,
+          "source_offset": [
+            0,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/17/49354/38550",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/17/49354/38551",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/17/49355/38550",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/17/49355/38551",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            }
+          ],
+          "alpha_sha256": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90",
+          "opaque": 0,
+          "transparent": 262144,
+          "unknown": 0,
+          "units_per_pixel": 4,
+          "coverage_eq": 0.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        },
+        "18": {
+          "side": 1024,
+          "source_offset": [
+            0,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98708/77100",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98708/77101",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98708/77102",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98708/77103",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98709/77100",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98709/77101",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98709/77102",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98709/77103",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98710/77100",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98710/77101",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98710/77102",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98710/77103",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98711/77100",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98711/77101",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98711/77102",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98711/77103",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            }
+          ],
+          "alpha_sha256": "30e14955ebf1352266dc2ff8067e68104607e750abb9d3b36582b8af909fcb58",
+          "opaque": 0,
+          "transparent": 1048576,
+          "unknown": 0,
+          "units_per_pixel": 16,
+          "coverage_eq": 0.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        }
+      },
+      "original_missing": 65536
+    },
+    {
+      "code": "SI9591",
+      "year": 1996,
+      "x": 19286,
+      "y": 24672,
+      "levels": {
+        "14": {
+          "side": 64,
+          "source_offset": [
+            128,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/14/6168/4821",
+              "status": 200,
+              "sha256": "65a475d4f9d8c7c44e4f849eea8ce888e91aa5e756f8976f2c14d6779d6e04cd",
+              "size": 7374
+            }
+          ],
+          "alpha_sha256": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+          "opaque": 0,
+          "transparent": 4096,
+          "unknown": 0,
+          "units_per_pixel": 1,
+          "coverage_eq": 0.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        },
+        "15": {
+          "side": 128,
+          "source_offset": [
+            0,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/15/12336/9643",
+              "status": 200,
+              "sha256": "b99f0bc96fa510192de071665480c0160c4cc46301caf0434d51b543d5d32fed",
+              "size": 876
+            }
+          ],
+          "alpha_sha256": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+          "opaque": 0,
+          "transparent": 16384,
+          "unknown": 0,
+          "units_per_pixel": 1,
+          "coverage_eq": 0.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        },
+        "16": {
+          "side": 256,
+          "source_offset": [
+            0,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/16/24672/19286",
+              "sha256": "b99f0bc96fa510192de071665480c0160c4cc46301caf0434d51b543d5d32fed",
+              "status": 200,
+              "size": 876
+            }
+          ],
+          "alpha_sha256": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31",
+          "opaque": 0,
+          "transparent": 65536,
+          "unknown": 0,
+          "units_per_pixel": 1,
+          "coverage_eq": 0.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        },
+        "17": {
+          "side": 512,
+          "source_offset": [
+            0,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/17/49344/38572",
+              "status": 200,
+              "sha256": "b99f0bc96fa510192de071665480c0160c4cc46301caf0434d51b543d5d32fed",
+              "size": 876
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/17/49344/38573",
+              "status": 200,
+              "sha256": "b99f0bc96fa510192de071665480c0160c4cc46301caf0434d51b543d5d32fed",
+              "size": 876
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/17/49345/38572",
+              "status": 200,
+              "sha256": "b99f0bc96fa510192de071665480c0160c4cc46301caf0434d51b543d5d32fed",
+              "size": 876
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/17/49345/38573",
+              "status": 200,
+              "sha256": "b99f0bc96fa510192de071665480c0160c4cc46301caf0434d51b543d5d32fed",
+              "size": 876
+            }
+          ],
+          "alpha_sha256": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90",
+          "opaque": 0,
+          "transparent": 262144,
+          "unknown": 0,
+          "units_per_pixel": 4,
+          "coverage_eq": 0.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        },
+        "18": {
+          "side": 1024,
+          "source_offset": [
+            0,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98688/77144",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98688/77145",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98688/77146",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98688/77147",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98689/77144",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98689/77145",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98689/77146",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98689/77147",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98690/77144",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98690/77145",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98690/77146",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98690/77147",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98691/77144",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98691/77145",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98691/77146",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/Ortho_1996_Mosaic/MapServer/tile/18/98691/77147",
+              "status": 404,
+              "sha256": "e778f9cf6521ec8bf702957eefd7da61422ed5daaedf09df0725aba3c2682cc9",
+              "size": 7087
+            }
+          ],
+          "alpha_sha256": null,
+          "opaque": 0,
+          "transparent": 0,
+          "unknown": 1048576,
+          "units_per_pixel": 16,
+          "coverage_eq": 0.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 65536.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        }
+      },
+      "original_missing": 65536
+    },
+    {
+      "code": "SI9593",
+      "year": 1951,
+      "x": 19273,
+      "y": 24679,
+      "levels": {
+        "14": {
+          "side": 64,
+          "source_offset": [
+            64,
+            192
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/14/6169/4818",
+              "status": 200,
+              "sha256": "9200e9babf0565d5b0a9b75ae31d0aeb55f6d5285d37cec512c4c966c3053b92",
+              "size": 25892
+            }
+          ],
+          "alpha_sha256": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+          "opaque": 0,
+          "transparent": 4096,
+          "unknown": 0,
+          "units_per_pixel": 1,
+          "coverage_eq": 0.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        },
+        "15": {
+          "side": 128,
+          "source_offset": [
+            128,
+            128
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/15/12339/9636",
+              "status": 200,
+              "sha256": "94550d33df8a21f9605dfbef98fc350d489b1f5081c7e528ee8aa3ccf012d9a9",
+              "size": 11473
+            }
+          ],
+          "alpha_sha256": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+          "opaque": 0,
+          "transparent": 16384,
+          "unknown": 0,
+          "units_per_pixel": 1,
+          "coverage_eq": 0.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        },
+        "16": {
+          "side": 256,
+          "source_offset": [
+            0,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/16/24679/19273",
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "status": 200,
+              "size": 192
+            }
+          ],
+          "alpha_sha256": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31",
+          "opaque": 0,
+          "transparent": 65536,
+          "unknown": 0,
+          "units_per_pixel": 1,
+          "coverage_eq": 0.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        },
+        "17": {
+          "side": 512,
+          "source_offset": [
+            0,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/17/49358/38546",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/17/49358/38547",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/17/49359/38546",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/17/49359/38547",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            }
+          ],
+          "alpha_sha256": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90",
+          "opaque": 0,
+          "transparent": 262144,
+          "unknown": 0,
+          "units_per_pixel": 4,
+          "coverage_eq": 0.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        },
+        "18": {
+          "side": 1024,
+          "source_offset": [
+            0,
+            0
+          ],
+          "receipts": [
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98716/77092",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98716/77093",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98716/77094",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98716/77095",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98717/77092",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98717/77093",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98717/77094",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98717/77095",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98718/77092",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98718/77093",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98718/77094",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98718/77095",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98719/77092",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98719/77093",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98719/77094",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            },
+            {
+              "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_1951/MapServer/tile/18/98719/77095",
+              "status": 200,
+              "sha256": "bc1d2e212c82fbe97995a182e4263b6da57ad682783b1232a86f5a2260b76dbc",
+              "size": 192
+            }
+          ],
+          "alpha_sha256": "30e14955ebf1352266dc2ff8067e68104607e750abb9d3b36582b8af909fcb58",
+          "opaque": 0,
+          "transparent": 1048576,
+          "unknown": 0,
+          "units_per_pixel": 16,
+          "coverage_eq": 0.0,
+          "gap_overlap_eq": 0.0,
+          "gap_unknown_eq": 0.0,
+          "gap_interior_eq": 0.0,
+          "gap_full": 0,
+          "gap_partial": 0
+        }
+      },
+      "original_missing": 65536
+    }
+  ]
+}

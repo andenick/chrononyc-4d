@@ -1,5 +1,7 @@
 # ChronoNYC 4D
 
+**[Seven-date 3D study and visual findings](docs/program/CITY_MODEL.md)** · 270 samples · R1 open
+
 **[Five-borough evidence atlas and reproducible checks](docs/program/CITY_ATLAS.md)** · [Citywide hyperplan](docs/program/CITYWIDE_HYPERPLAN.md)
 
 **[Session closeout and next steps](docs/program/SESSION_CLOSEOUT.md)**

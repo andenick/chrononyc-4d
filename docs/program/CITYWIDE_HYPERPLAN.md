@@ -1,5 +1,7 @@
 # ChronoNYC 4D · Citywide investigation and build plan
 
+[Seven-date 3D study](CITY_MODEL.md) · [Remaining visual comparisons](#next-work-after-the-seven-date-study)
+
 **Active goal. R1 open. Zero of six rounds accepted.** Continue the [existing program](PROGRAM.md) across five boroughs. Keep the original four areas and their historical tests intact. An archive count, new feature or flawless browser test cannot close a round. Public Cloudflare Pages and R2 deployment remain held pending human and community review.
 
 ## Denominators and spatial scale
@@ -56,3 +58,12 @@ For each source record the exact query and failures, aliases, item link, file ha
 | 2000–capture date | Recent photos, orthos, LiDAR, footprints, terrain, transit, DOB and PLUTO | Match survey vintage, parcel version, view orientation and the actual date of each claim. |
 
 Next reserve a source that the builders have not seen in every borough. Retest the conflicting Queens labels and the two similarly titled Bronx frames from the [audit](CITY_INDEPENDENT.md). Add gap-specific targets for the Rockaways and Staten Island and secondary windows for small, multipart and coastal units. Keep all four original pilots in regression. The next technical increment should connect an evidence record to a dated 3D camera only after matching geometry, rights, dates, uncertainty and independent control. Do not automatically assign borough-tagged images to every NTA.
+
+## Next work after the seven-date study
+
+The [3D study](CITY_MODEL.md) added four island details and the four pilot windows, retained all 262 local samples and compared seven dates. The first table above remains the four-date baseline. The new sweep records ten unusable and seven partial frames among 1,890. Preserve the distinction between source readings, in-app comparisons and independent historical confirmation.
+
+* Split the 1,834 planning-area cases by borough and date. Capture matching plan, aerial and 3D states and require a visual reading in each case. Start with the 20 windows lacking heights, the sole retired-only window, boundary spillovers and the ten unusable aerials. Record discrepancies even where numeric counts agree. Assign different reviewers to the first reading and the challenge.
+* Seek unseen dated evidence for the Astoria tract, Charlotte Street roof rows, Union Square southeast corner and 1 Grand Army Plaza works. Check permit milestones, exposure dates and plan revisions. Use the two island pairs to stress-test shoreline offsets, ambiguous captions and small offshore structures. A gap stays open until a valid independent source resolves it.
+* Continue pre-1924 work in parallel. Retain the ten-period queue and work outward from period-specific place names and coastlines. Keep precontact research under the community authority and sensitive-location rules. Aerials from later years cannot discharge earlier historical questions.
+* Keep the first failing case, document a proposed correction and rerun the relevant captures, controls and all project gates after each build. Maintain the six-round acceptance rules. Neither the private reader nor its PDFs constitute acceptance or permission to deploy.

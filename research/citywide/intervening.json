@@ -1,0 +1,964 @@
+{
+  "checked_utc": "2026-12-29T01:15:25.080562+00:00",
+  "public_export": false,
+  "registration_accepted": false,
+  "scope": "Private 256 px z16 screening. Later mosaic dates cannot fill historical coverage gaps.",
+  "receipts": {
+    "metadata": {
+      "directory": {
+        "file": "list.json",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services?f=pjson",
+        "sha256": "ee19292ffb93c9aab56c22aee3a22a221c187c42f23bc95e477e567d2c8642af",
+        "bytes": 17443
+      },
+      "search": {
+        "file": "search.json",
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=orgid%3AyG5s3afENB5iO9fj+AND+%28title%3AOrthos+OR+title%3AOrthoimagery+OR+title%3AOrthophoto%29&num=100",
+        "sha256": "727d752ecd2d9ceca9d135040c76f85f134fe44f67d560af9579836414686f07",
+        "bytes": 71414
+      },
+      "terms": {
+        "file": "terms.html",
+        "url": "https://www.nyc.gov/home/terms-of-use.page",
+        "sha256": "77193390fdf52c1cf1506988ea29ce52ead2fd423c8371f2e340a64b41af6e27",
+        "bytes": 556536
+      },
+      "service_query": {
+        "file": "fullsearch.json",
+        "url": "https://www.arcgis.com/sharing/rest/search?f=json&q=orgid%3AyG5s3afENB5iO9fj+AND+%28aerial+OR+orthophoto+OR+orthos+OR+orthoimagery+OR+photomosaic%29+AND+%28type%3A%22Map+Service%22+OR+type%3A%22Image+Service%22%29&num=100",
+        "sha256": "bef8c6b77ece662f9205cb0a2b870eb07aa7df194456376dfae77376e69cbf3d",
+        "bytes": 29405
+      },
+      "service_hits": [
+        "NYC Orthos 2024",
+        "NYC Orthos 2004",
+        "NYC Orthos - 2022",
+        "NYC 2022 Orthos (Long Island State Plane)",
+        "NYC Orthos 2006",
+        "NYC Orthos 2008",
+        "NYC Orthos 2010",
+        "NYC Orthos 2012",
+        "NYC Orthos 2014",
+        "NYC Orthos 2001-2002",
+        "NYC Orthos 2020",
+        "NYC Orthos 2018",
+        "NYC Orthos 2016",
+        "NYC Orthos 1951",
+        "NYC Orthos 1924",
+        "NYC Orthos 1996",
+        "DO NOT USE! NYC 2022 Orthos (WMA no transform)"
+      ],
+      "directory_services": 46,
+      "search_items": 48,
+      "titles_1960_1995": []
+    },
+    "layers": [
+      {
+        "item": {
+          "file": "item2001.json",
+          "url": "https://www.arcgis.com/sharing/rest/content/items/e901064d06b747838ee082520dcae2ff?f=pjson",
+          "sha256": "050a397ef1a5e2b91658e5893a4db5c73cbee84dd33dd4e98af2da10378e62a1",
+          "bytes": 2344
+        },
+        "service": {
+          "file": "service2001.json",
+          "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2001_2/MapServer?f=pjson",
+          "sha256": "53fe9453ed307a42d613e9a6d3f79a58cebc95b40886036ba40a49a4429493ef",
+          "bytes": 3638
+        },
+        "title": "NYC Orthos 2001-2002",
+        "owner": "maps.nyc.data",
+        "access": "public",
+        "credit": "NYP DOS",
+        "capture_html": "<div>2001: Resolution: 6&quot;</div><div><br /></div><div>2001 Dates of capture: </div><div>April: 1&quot; = 800', entire city</div><div>June: 1&quot;=1000', Manhattan</div><div>April 14: 1”=800’ – used for plan/topo update in Manhattan and Staten Island</div><div>July 3, &amp; July 21: 1”=1000'– used for Manhattan orthos</div><div><br /></div><div>2002: Resolution: 6&quot;<br /></div><div><br /></div><div>2002 Dates of capture: </div><div>April 4: 1&quot;=800' – used for plan/topo update for Bronx/Brooklyn/Queens<br /></div>",
+        "terms_html": "<p><a href='https://www.nyc.gov/home/terms-of-use.page' target='_blank' rel='nofollow ugc noopener noreferrer'>NYC.gov Terms of Use</a></p>",
+        "extent_4326_item": [
+          [
+            -74.3307691576822,
+            40.47439956058875
+          ],
+          [
+            -73.62675668198979,
+            40.942675778656266
+          ]
+        ],
+        "extent_3857_service": {
+          "xmin": -8274463.372905547,
+          "ymin": 4935122.118983775,
+          "xmax": -8196093.062599356,
+          "ymax": 5003890.027614579,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "tile_export": false,
+        "sample_status": "private_review_only",
+        "public_export": false
+      },
+      {
+        "item": {
+          "file": "item2004.json",
+          "url": "https://www.arcgis.com/sharing/rest/content/items/4de7fd9b3a1d47179407350de8265279?f=pjson",
+          "sha256": "aeb739630c35efe7b8c08a16266cbbd1d3cc15995cf5753a4150e39772b075a8",
+          "bytes": 2332
+        },
+        "service": {
+          "file": "service2004.json",
+          "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Ortho_2004/MapServer?f=pjson",
+          "sha256": "94f7aeab6d3386a2b040602566d7be372013d01903322483088c84b470350e32",
+          "bytes": 3812
+        },
+        "title": "NYC Orthos 2004",
+        "owner": "maps.nyc.data",
+        "access": "public",
+        "credit": "NYC OTI (DoITT)",
+        "capture_html": "<p>Selective true orthoimagery. Manhattan full true\northoimagery; Bronx, Brooklyn, Queens, Staten Island true orthos for buildings\ngreater than six stories.</p><p>Resolution: 6&quot;</p><span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'>Dates of capture:</span><br />April 19-20: Staten Island<br />April 29: Manhattan (2/3)<span style='color:rgb(76, 76, 76);'> </span><br />April 30: Manhattan (1/3)<br />April 24: Bronx, Brooklyn, Queens (2/3)<br />April 25: Bronx, Brooklyn, Queens (2/3)<br />May 4: Bronx, Brooklyn, Queens – re-flight of rejected flight strips",
+        "terms_html": null,
+        "extent_4326_item": [
+          [
+            -74.26723734914651,
+            40.4888826685153
+          ],
+          [
+            -73.69938469948252,
+            40.92147851916531
+          ]
+        ],
+        "extent_3857_service": {
+          "xmin": -8267391.044330178,
+          "ymin": 4937241.790930099,
+          "xmax": -8204177.976523971,
+          "ymax": 5000766.653137721,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "tile_export": false,
+        "sample_status": "metadata_only_missing_terms",
+        "public_export": false
+      },
+      {
+        "item": {
+          "file": "item2006.json",
+          "url": "https://www.arcgis.com/sharing/rest/content/items/4469a5bba7fb42458f4b9c8064062965?f=pjson",
+          "sha256": "eadcdd0aa6c5bbdd29cae7b36c5099f14b397c39df930de27a7373b2884cc53e",
+          "bytes": 2141
+        },
+        "service": {
+          "file": "service2006.json",
+          "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2006/MapServer?f=pjson",
+          "sha256": "3c0f7b3beb4f09efb5a8be53a3aa6613888969ae3646feb51b073133d00ee8f9",
+          "bytes": 3509
+        },
+        "title": "NYC Orthos 2006",
+        "owner": "maps.nyc.data",
+        "access": "public",
+        "credit": "SOURCE: New York State Orthoimagery Program - 2006",
+        "capture_html": "<div>Selective true orthoimagery. Manhattan full true orthoimagery; Bronx, Brooklyn, Queens, Staten Island true orthos for buildings greater than six stories. <br /></div><div><br /></div><div>Resolution: 6&quot;. <br /></div><div><br /></div><div>Dates of capture:     <br /></div><div>April: Bronx, Brooklyn, Queens, Staten Island</div>June: Manhattan",
+        "terms_html": "<p><a href='https://www.nyc.gov/home/terms-of-use.page' target='_blank' rel='nofollow ugc noopener noreferrer'>NYC.gov Terms of Use</a></p>",
+        "extent_4326_item": [
+          [
+            -74.64355362075369,
+            40.3120597281924
+          ],
+          [
+            -73.47790430763067,
+            41.091628222324694
+          ]
+        ],
+        "extent_3857_service": {
+          "xmin": -8268383.195464104,
+          "ymin": 4937244.758090132,
+          "xmax": -8203187.2623165995,
+          "ymax": 5001778.212110857,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "tile_export": false,
+        "sample_status": "private_review_only",
+        "public_export": false
+      },
+      {
+        "item": {
+          "file": "item2008.json",
+          "url": "https://www.arcgis.com/sharing/rest/content/items/4a5eb2107c7c479f83ba56e427b75781?f=pjson",
+          "sha256": "6140371c9887be8d250aedc88af099eb8bc22718cca0cc735768d316e61014ec",
+          "bytes": 2144
+        },
+        "service": {
+          "file": "service2008.json",
+          "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2008/MapServer?f=pjson",
+          "sha256": "480f3414ad7a91e97a9d5e7ac0060012b3cc3c715cfb59f4591616a609926da0",
+          "bytes": 3520
+        },
+        "title": "NYC Orthos 2008",
+        "owner": "maps.nyc.data",
+        "access": "public",
+        "credit": "SOURCE: New York State Orthoimagery Program - 2008",
+        "capture_html": "<div>Selective true orthoimagery; Manhattan full true orthoimagery; Bronx, Brooklyn, Queens, Staten Island true orthos for buildings greater than six stories. </div><div><br /></div><div>Resolution: 6&quot;</div><div><br /></div><div><div>Dates of capture: </div><div>March 10 - May 14: Bronx, Brooklyn, Queens, Staten Island; June: Manhattan</div></div>",
+        "terms_html": "<p><a href='https://www.nyc.gov/home/terms-of-use.page' target='_blank' rel='nofollow ugc noopener noreferrer'>NYC.gov Terms of Use</a></p>",
+        "extent_4326_item": [
+          [
+            -74.27614999442413,
+            40.488902940075086
+          ],
+          [
+            -73.69048496233574,
+            40.928344363746135
+          ]
+        ],
+        "extent_3857_service": {
+          "xmin": -8268383.195464104,
+          "ymin": 4937244.758090132,
+          "xmax": -8203187.2623165995,
+          "ymax": 5001778.212110857,
+          "spatialReference": {
+            "wkid": 102100,
+            "latestWkid": 3857
+          }
+        },
+        "tile_export": false,
+        "sample_status": "private_review_only",
+        "public_export": false
+      }
+    ],
+    "tiles": [
+      {
+        "file": "2001-19303-24666.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2001_2/MapServer/tile/16/24666/19303",
+        "sha256": "45cd27ef72e7dc53ff0057ee685cc40e723f4e706e049bc72463ed45f559c5ad",
+        "bytes": 136081,
+        "item_id": "e901064d06b747838ee082520dcae2ff",
+        "title": "NYC Orthos 2001-2002",
+        "code": "BK1501",
+        "offset_east": 0,
+        "center_gaps": {
+          "1951": 0.99867
+        },
+        "format": "PNG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0,
+        "white_row_count": 0,
+        "public_export": false
+      },
+      {
+        "file": "2001-19317-24616.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2001_2/MapServer/tile/16/24616/19317",
+        "sha256": "970add488c69ff6215056ffc8b4b7db4b72cb64c8e1c356108d3016f10390437",
+        "bytes": 153086,
+        "item_id": "e901064d06b747838ee082520dcae2ff",
+        "title": "NYC Orthos 2001-2002",
+        "code": "BX0201",
+        "offset_east": 0,
+        "center_gaps": {},
+        "format": "PNG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0,
+        "white_row_count": 0,
+        "public_export": false
+      },
+      {
+        "file": "2001-19311-24603.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2001_2/MapServer/tile/16/24603/19311",
+        "sha256": "b596b693a34f8b9a11fa322842945f569b47280fd02a7c521bb7cca205291ec7",
+        "bytes": 47357,
+        "item_id": "e901064d06b747838ee082520dcae2ff",
+        "title": "NYC Orthos 2001-2002",
+        "code": "MN1203",
+        "offset_east": 0,
+        "center_gaps": {},
+        "format": "PNG",
+        "transparent_pixels": 0,
+        "quality": "clipping",
+        "clip": 0.6914,
+        "white_row_count": 177,
+        "public_export": false
+      },
+      {
+        "file": "2001-19320-24628.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2001_2/MapServer/tile/16/24628/19320",
+        "sha256": "db76b18f349a9d15e83ced98d85679feb71fdf601367ddf02722980a6c4685df",
+        "bytes": 136185,
+        "item_id": "e901064d06b747838ee082520dcae2ff",
+        "title": "NYC Orthos 2001-2002",
+        "code": "QN0302",
+        "offset_east": 0,
+        "center_gaps": {
+          "1951": 0.99219
+        },
+        "format": "PNG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0,
+        "white_row_count": 0,
+        "public_export": false
+      },
+      {
+        "file": "2001-19333-24669.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2001_2/MapServer/tile/16/24669/19333",
+        "sha256": "125248da68dfee1d1f2afe1c8ba67c345d21e5da0107971e0d4ebb58d4f966c1",
+        "bytes": 122002,
+        "item_id": "e901064d06b747838ee082520dcae2ff",
+        "title": "NYC Orthos 2001-2002",
+        "code": "QN1402",
+        "offset_east": 0,
+        "center_gaps": {
+          "1951": 0.0
+        },
+        "format": "PNG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0,
+        "white_row_count": 0,
+        "public_export": false
+      },
+      {
+        "file": "2001-19324-24672.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2001_2/MapServer/tile/16/24672/19324",
+        "sha256": "c029a3a6621cf3f8f45b6d0a6b55acb5f487b1a17c501ce50232d81317d81dbb",
+        "bytes": 147668,
+        "item_id": "e901064d06b747838ee082520dcae2ff",
+        "title": "NYC Orthos 2001-2002",
+        "code": "QN1403",
+        "offset_east": 0,
+        "center_gaps": {
+          "1951": 0.0
+        },
+        "format": "PNG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0,
+        "white_row_count": 0,
+        "public_export": false
+      },
+      {
+        "file": "2001-19336-24666.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2001_2/MapServer/tile/16/24666/19336",
+        "sha256": "e8c9cb4ec114d8156460ce7c0ddcd665f3f349395be0fae35720a904b3bffdda",
+        "bytes": 101513,
+        "item_id": "e901064d06b747838ee082520dcae2ff",
+        "title": "NYC Orthos 2001-2002",
+        "code": "QN1491",
+        "offset_east": 0,
+        "center_gaps": {
+          "1951": 0.43501
+        },
+        "format": "PNG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0,
+        "white_row_count": 0,
+        "public_export": false
+      },
+      {
+        "file": "2001-19337-24666.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2001_2/MapServer/tile/16/24666/19337",
+        "sha256": "43fe54097b741343db456c5599c3b2ace2b8846fa95096378df4498a229c9f2b",
+        "bytes": 87917,
+        "item_id": "e901064d06b747838ee082520dcae2ff",
+        "title": "NYC Orthos 2001-2002",
+        "code": "QN1491",
+        "offset_east": 1,
+        "center_gaps": {
+          "1951": 0.43501
+        },
+        "format": "PNG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0,
+        "white_row_count": 0,
+        "public_export": false
+      },
+      {
+        "file": "2001-19308-24679.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2001_2/MapServer/tile/16/24679/19308",
+        "sha256": "ad48871aa1d66d94d0f3af97809012ec3c25ea13d8bb0ed80860e1d2edd8f648",
+        "bytes": 112901,
+        "item_id": "e901064d06b747838ee082520dcae2ff",
+        "title": "NYC Orthos 2001-2002",
+        "code": "QN8492",
+        "offset_east": 0,
+        "center_gaps": {
+          "1924": 0.0,
+          "1951": 0.0
+        },
+        "format": "PNG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0,
+        "white_row_count": 0,
+        "public_export": false
+      },
+      {
+        "file": "2001-19275-24677.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2001_2/MapServer/tile/16/24677/19275",
+        "sha256": "a302e3cafab26efbfc615d0153dcdaa4956863665354def01f07c7a1cfeba908",
+        "bytes": 143332,
+        "item_id": "e901064d06b747838ee082520dcae2ff",
+        "title": "NYC Orthos 2001-2002",
+        "code": "SI0301",
+        "offset_east": 0,
+        "center_gaps": {
+          "1951": 0.0
+        },
+        "format": "PNG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0,
+        "white_row_count": 0,
+        "public_export": false
+      },
+      {
+        "file": "2001-19286-24672.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2001_2/MapServer/tile/16/24672/19286",
+        "sha256": "663e8b6ab43b9a8bdf443ff544e06c1cf93716d98711d567155075f8f624c001",
+        "bytes": 85748,
+        "item_id": "e901064d06b747838ee082520dcae2ff",
+        "title": "NYC Orthos 2001-2002",
+        "code": "SI9591",
+        "offset_east": 0,
+        "center_gaps": {
+          "1996": 0.0
+        },
+        "format": "PNG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0,
+        "white_row_count": 0,
+        "public_export": false
+      },
+      {
+        "file": "2001-19287-24672.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2001_2/MapServer/tile/16/24672/19287",
+        "sha256": "523db6d5cfbd066fb7f7fceb1c629c76ad56faf06365fd25c5891a74e3b429dd",
+        "bytes": 76945,
+        "item_id": "e901064d06b747838ee082520dcae2ff",
+        "title": "NYC Orthos 2001-2002",
+        "code": "SI9591",
+        "offset_east": 1,
+        "center_gaps": {
+          "1996": 0.0
+        },
+        "format": "PNG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0,
+        "white_row_count": 0,
+        "public_export": false
+      },
+      {
+        "file": "2001-19273-24679.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2001_2/MapServer/tile/16/24679/19273",
+        "sha256": "624a4dbfdf3148a03868bc5d92e525ff2bf594686eb9bc86c0ca191db517957f",
+        "bytes": 103277,
+        "item_id": "e901064d06b747838ee082520dcae2ff",
+        "title": "NYC Orthos 2001-2002",
+        "code": "SI9593",
+        "offset_east": 0,
+        "center_gaps": {
+          "1951": 0.0
+        },
+        "format": "PNG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0,
+        "white_row_count": 0,
+        "public_export": false
+      },
+      {
+        "file": "2006-19303-24666.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2006/MapServer/tile/16/24666/19303",
+        "sha256": "bc0f74d9434fdaeef8e41ca44b320c10208284dc7b24da56710821e1744df4de",
+        "bytes": 23374,
+        "item_id": "4469a5bba7fb42458f4b9c8064062965",
+        "title": "NYC Orthos 2006",
+        "code": "BK1501",
+        "offset_east": 0,
+        "center_gaps": {
+          "1951": 0.99867
+        },
+        "format": "JPEG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0004,
+        "white_row_count": 0,
+        "public_export": false
+      },
+      {
+        "file": "2006-19317-24616.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2006/MapServer/tile/16/24616/19317",
+        "sha256": "60ef7602566216da2585334720a7249cb396001fcd3949bc1e059adb381ab113",
+        "bytes": 21561,
+        "item_id": "4469a5bba7fb42458f4b9c8064062965",
+        "title": "NYC Orthos 2006",
+        "code": "BX0201",
+        "offset_east": 0,
+        "center_gaps": {},
+        "format": "JPEG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0013,
+        "white_row_count": 0,
+        "public_export": false
+      },
+      {
+        "file": "2006-19311-24603.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2006/MapServer/tile/16/24603/19311",
+        "sha256": "9f1711721a6a8e0f58f5c971695fdd6ed64c451e2a31360a6274a7bb6869a594",
+        "bytes": 19968,
+        "item_id": "4469a5bba7fb42458f4b9c8064062965",
+        "title": "NYC Orthos 2006",
+        "code": "MN1203",
+        "offset_east": 0,
+        "center_gaps": {},
+        "format": "JPEG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0,
+        "white_row_count": 0,
+        "public_export": false
+      },
+      {
+        "file": "2006-19320-24628.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2006/MapServer/tile/16/24628/19320",
+        "sha256": "386c6546d1fde811132f1aae25bc7dec236937cb19c5c01025e29247acafbc71",
+        "bytes": 22980,
+        "item_id": "4469a5bba7fb42458f4b9c8064062965",
+        "title": "NYC Orthos 2006",
+        "code": "QN0302",
+        "offset_east": 0,
+        "center_gaps": {
+          "1951": 0.99219
+        },
+        "format": "JPEG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0001,
+        "white_row_count": 0,
+        "public_export": false
+      },
+      {
+        "file": "2006-19333-24669.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2006/MapServer/tile/16/24669/19333",
+        "sha256": "6ce0b068c49b0867f54aa7288e5421f5d9a16cfd50ac21ceea47bc589bc57e7d",
+        "bytes": 17206,
+        "item_id": "4469a5bba7fb42458f4b9c8064062965",
+        "title": "NYC Orthos 2006",
+        "code": "QN1402",
+        "offset_east": 0,
+        "center_gaps": {
+          "1951": 0.0
+        },
+        "format": "JPEG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0,
+        "white_row_count": 0,
+        "public_export": false
+      },
+      {
+        "file": "2006-19324-24672.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2006/MapServer/tile/16/24672/19324",
+        "sha256": "b54547fa34fb463d6af59da415f3c1a10769f9b912d10da4e1db031fbe353172",
+        "bytes": 24381,
+        "item_id": "4469a5bba7fb42458f4b9c8064062965",
+        "title": "NYC Orthos 2006",
+        "code": "QN1403",
+        "offset_east": 0,
+        "center_gaps": {
+          "1951": 0.0
+        },
+        "format": "JPEG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0002,
+        "white_row_count": 0,
+        "public_export": false
+      },
+      {
+        "file": "2006-19336-24666.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2006/MapServer/tile/16/24666/19336",
+        "sha256": "d13da91ba616b5e825f8185c76f8e83483514222473f8c8c50a3165121cad781",
+        "bytes": 9515,
+        "item_id": "4469a5bba7fb42458f4b9c8064062965",
+        "title": "NYC Orthos 2006",
+        "code": "QN1491",
+        "offset_east": 0,
+        "center_gaps": {
+          "1951": 0.43501
+        },
+        "format": "JPEG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0,
+        "white_row_count": 0,
+        "public_export": false
+      },
+      {
+        "file": "2006-19337-24666.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2006/MapServer/tile/16/24666/19337",
+        "sha256": "7cb71f65fec652a6182eb0b897bf6b6ea40e726d30dcbb5129ca18f59109e654",
+        "bytes": 8213,
+        "item_id": "4469a5bba7fb42458f4b9c8064062965",
+        "title": "NYC Orthos 2006",
+        "code": "QN1491",
+        "offset_east": 1,
+        "center_gaps": {
+          "1951": 0.43501
+        },
+        "format": "JPEG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0,
+        "white_row_count": 0,
+        "public_export": false
+      },
+      {
+        "file": "2006-19308-24679.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2006/MapServer/tile/16/24679/19308",
+        "sha256": "0a8522512dc94a0dd0d947cbc76b1ad774a7932e2f6c7d2c8bc2b943b056e563",
+        "bytes": 12764,
+        "item_id": "4469a5bba7fb42458f4b9c8064062965",
+        "title": "NYC Orthos 2006",
+        "code": "QN8492",
+        "offset_east": 0,
+        "center_gaps": {
+          "1924": 0.0,
+          "1951": 0.0
+        },
+        "format": "JPEG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0,
+        "white_row_count": 0,
+        "public_export": false
+      },
+      {
+        "file": "2006-19275-24677.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2006/MapServer/tile/16/24677/19275",
+        "sha256": "1fdf9b9ed0c97dd88a881b64cbde0c0757ad9493928dd1f322e5a47ad2df22b9",
+        "bytes": 20236,
+        "item_id": "4469a5bba7fb42458f4b9c8064062965",
+        "title": "NYC Orthos 2006",
+        "code": "SI0301",
+        "offset_east": 0,
+        "center_gaps": {
+          "1951": 0.0
+        },
+        "format": "JPEG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0001,
+        "white_row_count": 0,
+        "public_export": false
+      },
+      {
+        "file": "2006-19286-24672.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2006/MapServer/tile/16/24672/19286",
+        "sha256": "42fe07cd593fc6f1a007ab8a71f07022bb4bebc4b4e20d1a5a2f74a761fb01c3",
+        "bytes": 4495,
+        "item_id": "4469a5bba7fb42458f4b9c8064062965",
+        "title": "NYC Orthos 2006",
+        "code": "SI9591",
+        "offset_east": 0,
+        "center_gaps": {
+          "1996": 0.0
+        },
+        "format": "JPEG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0,
+        "white_row_count": 0,
+        "public_export": false
+      },
+      {
+        "file": "2006-19287-24672.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2006/MapServer/tile/16/24672/19287",
+        "sha256": "72a222a5e378d638636b2ba7f06ba0fa20b3f7c33b1d644cfac13095eb8062a0",
+        "bytes": 3593,
+        "item_id": "4469a5bba7fb42458f4b9c8064062965",
+        "title": "NYC Orthos 2006",
+        "code": "SI9591",
+        "offset_east": 1,
+        "center_gaps": {
+          "1996": 0.0
+        },
+        "format": "JPEG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0,
+        "white_row_count": 0,
+        "public_export": false
+      },
+      {
+        "file": "2006-19273-24679.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2006/MapServer/tile/16/24679/19273",
+        "sha256": "d11794156e189f6df325b8541a2480e2c8889566612d0197c5c6e228398a80ff",
+        "bytes": 11610,
+        "item_id": "4469a5bba7fb42458f4b9c8064062965",
+        "title": "NYC Orthos 2006",
+        "code": "SI9593",
+        "offset_east": 0,
+        "center_gaps": {
+          "1951": 0.0
+        },
+        "format": "JPEG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0,
+        "white_row_count": 0,
+        "public_export": false
+      },
+      {
+        "file": "2008-19303-24666.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2008/MapServer/tile/16/24666/19303",
+        "sha256": "815af4881c84d797d990fa9f7f79bc3832f528ab38f1265a90c69d26dac4b490",
+        "bytes": 25194,
+        "item_id": "4a5eb2107c7c479f83ba56e427b75781",
+        "title": "NYC Orthos 2008",
+        "code": "BK1501",
+        "offset_east": 0,
+        "center_gaps": {
+          "1951": 0.99867
+        },
+        "format": "JPEG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0003,
+        "white_row_count": 0,
+        "public_export": false
+      },
+      {
+        "file": "2008-19317-24616.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2008/MapServer/tile/16/24616/19317",
+        "sha256": "74e3932ead4872fdc438f5acbdea696d6f1bfd0663a98bdfea572ce75723d22d",
+        "bytes": 24540,
+        "item_id": "4a5eb2107c7c479f83ba56e427b75781",
+        "title": "NYC Orthos 2008",
+        "code": "BX0201",
+        "offset_east": 0,
+        "center_gaps": {},
+        "format": "JPEG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0007,
+        "white_row_count": 0,
+        "public_export": false
+      },
+      {
+        "file": "2008-19311-24603.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2008/MapServer/tile/16/24603/19311",
+        "sha256": "0d8d1b0a61aa44067418c808ab64028f71f010ec01d442efc52175ddf8ab386a",
+        "bytes": 25782,
+        "item_id": "4a5eb2107c7c479f83ba56e427b75781",
+        "title": "NYC Orthos 2008",
+        "code": "MN1203",
+        "offset_east": 0,
+        "center_gaps": {},
+        "format": "JPEG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0022,
+        "white_row_count": 0,
+        "public_export": false
+      },
+      {
+        "file": "2008-19320-24628.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2008/MapServer/tile/16/24628/19320",
+        "sha256": "64184b145e1998133fb098316dd4d2ce44c56b707bcd83d8059061eba31700cb",
+        "bytes": 25706,
+        "item_id": "4a5eb2107c7c479f83ba56e427b75781",
+        "title": "NYC Orthos 2008",
+        "code": "QN0302",
+        "offset_east": 0,
+        "center_gaps": {
+          "1951": 0.99219
+        },
+        "format": "JPEG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0004,
+        "white_row_count": 0,
+        "public_export": false
+      },
+      {
+        "file": "2008-19333-24669.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2008/MapServer/tile/16/24669/19333",
+        "sha256": "4f7046e9258ba195edc98da9402b7fe9588d8d8bfe5417efa35939bac32693cd",
+        "bytes": 25359,
+        "item_id": "4a5eb2107c7c479f83ba56e427b75781",
+        "title": "NYC Orthos 2008",
+        "code": "QN1402",
+        "offset_east": 0,
+        "center_gaps": {
+          "1951": 0.0
+        },
+        "format": "JPEG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0005,
+        "white_row_count": 0,
+        "public_export": false
+      },
+      {
+        "file": "2008-19324-24672.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2008/MapServer/tile/16/24672/19324",
+        "sha256": "059dc739bd16a4be71220b77f4ff838961cff3eae719d2a4226b596cc3840db9",
+        "bytes": 31400,
+        "item_id": "4a5eb2107c7c479f83ba56e427b75781",
+        "title": "NYC Orthos 2008",
+        "code": "QN1403",
+        "offset_east": 0,
+        "center_gaps": {
+          "1951": 0.0
+        },
+        "format": "JPEG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0017,
+        "white_row_count": 0,
+        "public_export": false
+      },
+      {
+        "file": "2008-19336-24666.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2008/MapServer/tile/16/24666/19336",
+        "sha256": "39950330fa583179a250f54b6bc80c30c0df42e18094715f531f558c2756a9b7",
+        "bytes": 14357,
+        "item_id": "4a5eb2107c7c479f83ba56e427b75781",
+        "title": "NYC Orthos 2008",
+        "code": "QN1491",
+        "offset_east": 0,
+        "center_gaps": {
+          "1951": 0.43501
+        },
+        "format": "JPEG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0,
+        "white_row_count": 0,
+        "public_export": false
+      },
+      {
+        "file": "2008-19337-24666.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2008/MapServer/tile/16/24666/19337",
+        "sha256": "73ff6d1d59916cffbc2aae5cef17ed84e26570cd8b893abf3e255ad7c1efda37",
+        "bytes": 9226,
+        "item_id": "4a5eb2107c7c479f83ba56e427b75781",
+        "title": "NYC Orthos 2008",
+        "code": "QN1491",
+        "offset_east": 1,
+        "center_gaps": {
+          "1951": 0.43501
+        },
+        "format": "JPEG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0001,
+        "white_row_count": 0,
+        "public_export": false
+      },
+      {
+        "file": "2008-19308-24679.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2008/MapServer/tile/16/24679/19308",
+        "sha256": "f41b729df3a7e1a9944e14c2512144c816aae9d2b240e10c74e6e5ec69f355da",
+        "bytes": 17846,
+        "item_id": "4a5eb2107c7c479f83ba56e427b75781",
+        "title": "NYC Orthos 2008",
+        "code": "QN8492",
+        "offset_east": 0,
+        "center_gaps": {
+          "1924": 0.0,
+          "1951": 0.0
+        },
+        "format": "JPEG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0,
+        "white_row_count": 0,
+        "public_export": false
+      },
+      {
+        "file": "2008-19275-24677.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2008/MapServer/tile/16/24677/19275",
+        "sha256": "ca6187c565e995200bba93da97009db37d768f196a58397a198f9c7a4bb5f984",
+        "bytes": 26428,
+        "item_id": "4a5eb2107c7c479f83ba56e427b75781",
+        "title": "NYC Orthos 2008",
+        "code": "SI0301",
+        "offset_east": 0,
+        "center_gaps": {
+          "1951": 0.0
+        },
+        "format": "JPEG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0008,
+        "white_row_count": 0,
+        "public_export": false
+      },
+      {
+        "file": "2008-19286-24672.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2008/MapServer/tile/16/24672/19286",
+        "sha256": "61b7900ba1967b691deba8fd21d8af07087bc6af03f6161d0b505dbb4738edde",
+        "bytes": 7834,
+        "item_id": "4a5eb2107c7c479f83ba56e427b75781",
+        "title": "NYC Orthos 2008",
+        "code": "SI9591",
+        "offset_east": 0,
+        "center_gaps": {
+          "1996": 0.0
+        },
+        "format": "JPEG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0,
+        "white_row_count": 0,
+        "public_export": false
+      },
+      {
+        "file": "2008-19287-24672.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2008/MapServer/tile/16/24672/19287",
+        "sha256": "d67f181fd55d691af30de661b36b48c61b7d1abbecc4e343cf92c4fbbd2dcf82",
+        "bytes": 3403,
+        "item_id": "4a5eb2107c7c479f83ba56e427b75781",
+        "title": "NYC Orthos 2008",
+        "code": "SI9591",
+        "offset_east": 1,
+        "center_gaps": {
+          "1996": 0.0
+        },
+        "format": "JPEG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0,
+        "white_row_count": 0,
+        "public_export": false
+      },
+      {
+        "file": "2008-19273-24679.tile",
+        "url": "https://tiles.arcgis.com/tiles/yG5s3afENB5iO9fj/arcgis/rest/services/NYC_Orthos_2008/MapServer/tile/16/24679/19273",
+        "sha256": "a4ceb67254641e86673ba5af35e0b977faf1bc90091f5fbb0f1a9ea37549b6c7",
+        "bytes": 11539,
+        "item_id": "4a5eb2107c7c479f83ba56e427b75781",
+        "title": "NYC Orthos 2008",
+        "code": "SI9593",
+        "offset_east": 0,
+        "center_gaps": {
+          "1951": 0.0
+        },
+        "format": "JPEG",
+        "transparent_pixels": 0,
+        "quality": "unchecked",
+        "clip": 0.0,
+        "white_row_count": 0,
+        "public_export": false
+      }
+    ]
+  }
+}

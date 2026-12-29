@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';img-src data: blob:;base-uri 'none'">
+<title>ChronoNYC 4D · Building studies</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.45 system-ui,sans-serif;color:#153832;background:#f6f4ec;--ink:#103e38;--rust:#a6361d;--line:#c6cfc5}
+header{background:#103a35;color:#fff}header>div,main{max-width:1440px;margin:auto;padding:18px clamp(15px,4vw,54px)}
+header>div,.bar,.buttons,.time,.tools{display:flex;align-items:center;gap:9px;flex-wrap:wrap}header>div{justify-content:space-between}.word{font-size:23px;letter-spacing:-1px;font-weight:780}.word span{color:#94d6b9;font-weight:520}
+.over{color:var(--rust);font:700 12px/1.4 ui-monospace,monospace;letter-spacing:1px;text-transform:uppercase}
+header .over{color:#f5c597}button,select,input{background:transparent;color:inherit;border:1px solid #a4b6ad;min-height:44px;border-radius:6px;font:inherit;min-width:0;padding:7px 13px;max-width:100%}
+button,select,summary{cursor:pointer}button{font-size:15px;font-weight:570}button:hover,select:hover{background:#e3e9df}button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}button:disabled{opacity:.38}
+:focus-visible{outline:3px solid #ec7536;outline-offset:3px}#group{flex:1.2}#place{flex:2.6}#search{flex:1.5}
+.tools{padding-bottom:16px;border-bottom:1px solid var(--line)}.grid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(320px,1fr);gap:clamp(25px,3.4vw,58px);padding:17px 0}
+h1,h2,p{margin:0 0 10px}h1,h2{font:normal clamp(33px,3vw,48px)/1.05 Georgia,serif;letter-spacing:-.035em;margin:8px 0 12px}h2{font-size:26px}.bar{justify-content:space-between;margin-bottom:11px}
+#stage{position:relative;isolation:isolate;background:repeating-linear-gradient(135deg,#182d2d 0 7px,#223b39 7px 14px);aspect-ratio:1;width:min(100%,69vh);overflow:hidden;margin:0 auto;border-radius:8px}
+#stage.scene{background:#203835}canvas{display:block;position:absolute;inset:0;width:100%;height:100%;touch-action:manipulation;cursor:crosshair}#webgl{touch-action:none;cursor:grab}
+#badge,#epoch,#message{position:absolute;pointer-events:none;background:#0d2827ed;color:white;padding:5px 10px;font:600 14px/1.45 ui-monospace,monospace;border-radius:3px}#epoch{left:12px;top:12px;font-size:18px}#badge{right:12px;top:12px}#message{bottom:12px;left:12px;right:12px;text-align:center;color:#ffe5b9}#message:empty{display:none}
+.time{justify-content:space-between;gap:5px;margin-top:12px}.time button{flex:1;white-space:nowrap;padding:6px 3px}.time button[aria-pressed=true]{background:#a6361d;border-color:#a6361d}
+.small,footer,details{font-size:14px;color:#48635d}#help{padding-top:10px}.key{display:inline-block;border:2px solid var(--ink);background:#8ae9d6;height:12px;width:12px;margin-right:4px;border-radius:50%}
+.key.old{background:#ff9d59}.key.line{background:none;border-style:dotted}.buttons{gap:5px}#count{white-space:nowrap;font-variant-numeric:tabular-nums}
+label[for=scope]{display:block;margin-top:7px}#scope{width:100%;margin:4px 0}#info{border-left:3px solid var(--rust);padding:0 0 0 14px;margin:15px 0 19px}#pick{background:#e1ebe2;padding:14px;border-radius:6px;min-height:72px;margin:14px 0;font-size:15px}
+details,footer{border-top:1px solid var(--line);padding:12px 0}summary{font-weight:650;color:var(--ink);padding:3px 0 7px}
+#links,#source{overflow-wrap:anywhere}a{color:#086357;text-underline-offset:3px}aside,section{min-width:0}#warning{color:#8e351a;margin:7px 0;font-weight:580}#warning:empty{display:none}#source img{max-width:100%}#evidence{margin:14px 0}#evidence button{margin:4px 0 10px}
+[hidden]{display:none!important}
+@media(max-width:870px){.grid{grid-template-columns:1fr;padding:12px 0;gap:15px}header>div{padding-block:8px}main{padding-top:12px}.word{font-size:21px}.over{font-size:11px}.tools{gap:6px;padding-bottom:9px}#place{flex-basis:100%;order:3}#search{flex:1}#group{flex:1.2}#stage{width:min(100%,72vh)}.bar{gap:6px;margin-bottom:9px}.bar button{font-size:14px;padding:6px 9px}.time{gap:3px;margin-top:8px}.time button{font-size:clamp(11px,3.15vw,15px);padding:5px 2px}#count{display:none}#badge{font-size:12px}#help{padding-top:6px}.small{font-size:13px}h1{font-size:32px}.tools input,.tools select{padding-inline:8px}}
+@media(max-width:370px){.bar button{font-size:13px;padding:6px 7px}.bar{gap:4px}.over{letter-spacing:.5px}}
+</style></head><body>
+<header><div><div class="word">ChronoNYC <span>4D</span></div><div class="over">Five boroughs · Private study</div></div></header>
+<main>
+<div class="tools">
+<select id="group" aria-label="Choose borough or collection"></select>
+<select id="place" aria-label="Study window"></select>
+<input id="search" type="search" placeholder="Find a place" aria-label="Filter places in collection">
+</div>
+<div class="grid">
+<section>
+<div class="bar"><div class="buttons"><button id="photo">Aerial</button><button id="plan">Outlines</button><button id="orbit">3D</button></div>
+<div class="buttons"><button id="prev" aria-label="Previous place">←</button><span id="count" class="small"></span><button id="next" aria-label="Next place">→</button><button id="fit">Fit</button></div></div>
+<div id="stage" role="group" aria-label="Aerial and building comparison">
+<canvas id="map" width="1024" height="1024" aria-label="Plan view with selectable building footprints"></canvas>
+<canvas id="webgl" aria-label="Interactive 3D building records" hidden></canvas>
+<div id="epoch"></div><div id="badge"></div><div id="message" role="status"></div>
+</div>
+<div class="time" id="years" aria-label="Aerial mosaic year"></div>
+<label class="small" for="scope">Building records shown over the selected aerial</label>
+<select id="scope"><option value="now">Current register · all dates</option><option value="old">Retired register · all dates</option><option value="dated">Date candidates · both registers</option></select>
+<div id="help" class="small"></div><div class="small" id="warning" role="status"></div>
+</section>
+<aside>
+<div class="over" id="region"></div><h1 id="title">Opening the study…</h1>
+<div class="small" id="totals"></div>
+<div id="pick" aria-live="polite"></div>
+<p class="small"><span class="key"></span>Current &nbsp; <span class="key old"></span>Retired &nbsp; <span class="key line"></span>Modern boundary</p>
+<div id="info"></div><div id="evidence"></div><div id="source"></div>
+<details><summary>Read the dates and building heights</summary>
+<p>Survey dates describe the aerial only. Current and retired layers show records from all years. Date candidates require a reported construction year strictly before the mosaic and, for retired records, a demolition year strictly after it. Both 2001 and 2002 must fit the composite. Missing and conflicting dates are excluded.</p>
+<p>Open Data coverage is incomplete. A footprint or roof height can describe a later alteration. Record dates and aerials alone cannot verify a historical building. A blank map does not establish vacancy.</p>
+<p>Volumes show reported height above a flat base. Edges are clipped to the frame. Missing heights appear only in plan. No facade details or windows are inferred. A bright line may be a gap in the source scan. The dotted boundary follows modern NYC planning geometry.</p></details>
+<details><summary>Sources and image checks</summary><div id="links"></div></details>
+</aside>
+</div>
+<footer>Private R1 review · NYC Planning 2020 NTAs · NYC Open Data building footprints · OTI aerials. Sources are reduced for review. The study leaves historical placement and public release open. <a href="https://www.nyc.gov/home/terms-of-use.page">NYC terms</a>.</footer>
+</main>
+<script id="payload" type="application/json">/*MODEL*/</script><script>/*BUNDLE*/</script></body></html>

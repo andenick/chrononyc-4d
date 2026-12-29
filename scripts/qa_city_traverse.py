@@ -1,0 +1,118 @@
+"""Independently traverse every place in the private reader, recording unresolved coverage."""
+from pathlib import Path
+import argparse
+import json
+from hashlib import sha256
+import shutil
+from playwright.sync_api import sync_playwright
+from qa_city_compare import serve,REG
+
+TEST="""async expected=>{
+ const $=id=>document.getElementById(id), s=$('stage').dataset;
+ const check=(ok,msg)=>{if(!ok)throw Error(msg)};
+ const select=(id,value)=>{const el=$(id);el.value=value;el.dispatchEvent(new Event('change'))};
+ const wait=async()=>{
+   while(s.ready==='no')await new Promise(done=>setTimeout(done,2));
+   check(s.ready==='yes','load failed '+s.area)
+ };
+ const results={places:0,dates:0,currentVolumes:0,datedVolumes:0,modelWindows:0,
+  emptyWindows:[],retiredOnly:[],noAerial:[],opaqueBlank:[],partial:[],maxDraws:0};
+ const ctx=$('map').getContext('2d',{willReadFrequently:true});
+ check($('place').length===270,'place count');
+ for(const r of expected){
+   $('photo').click();
+   select('place',r.code);
+   await wait();
+   check(s.area===r.code && $('title').innerText===r.name && $('region').textContent.includes(r.borough),r.code+' name');
+   for(const [y,f] of Object.entries(r.frames)){
+     $('y'+y).click();await wait();
+     const label=r.code+'/'+y, msg=$('message').innerText;
+     check(s.year===y && s.mode==='photo' && $('y'+y).getAttribute('aria-pressed')==='true',label+' label');
+     const px=ctx.getImageData(0,0,1024,1024).data;
+     let visible=false;
+     for(let j=3;j<px.length;j+=124)if(px[j]){visible=true;break}
+     if(f.coverage===0){check(!visible && msg.includes('missing'),label+' gap');results.noAerial.push(label)}
+     else if(f.white>=.999){check(!visible && msg.includes('Blank white'),label+' opaque');results.opaqueBlank.push(label)}
+     else {
+       check(visible,label+' no pixels');
+       if(f.coverage<1){check(msg.includes('Partial'),label+' partial');results.partial.push(label)}
+     }
+     results.dates++
+   }
+   select('scope','now');
+   check(s.mode==='plan' && Number(s.count)===r.visible,r.code+' unfiltered');
+   $('orbit').click();
+   check(s.mode==='orbit' && Number(s.volumes)===r.current3 && Number(s.calls)<=2,r.code+' current 3D '+s.volumes);
+   if(!r.current3)check($('help').textContent.includes('0 volumes'),r.code+' no model explanation');
+   results.currentVolumes+=Number(s.volumes);results.maxDraws=Math.max(results.maxDraws,Number(s.calls));
+   if(r.current3)results.modelWindows++;
+   else if(r.old3)results.retiredOnly.push(r.code);
+   else results.emptyWindows.push(r.code);
+   $('plan').click();
+   select('scope','old');check(Number(s.count)===r.retired_visible,r.code+' retired');
+   select('scope','dated');
+   $('y1951').click();await wait();
+   check(Number(s.count)===r.dated,r.code+' dated '+s.count+' v '+r.dated);
+   $('orbit').click();
+   check(Number(s.volumes)===r.dated3,r.code+' dated volumes');
+   results.datedVolumes+=Number(s.volumes);
+   results.places++
+ }
+ return results
+}"""
+
+
+def expected(stage):
+    items=json.loads((stage/'payload.json').read_text())
+    baseline=json.loads((REG/'frame-sources.json').read_text())['windows']
+    def count(rows):
+        return sum(1 for r in rows if r[2] and r[1]!='3347227')
+    for x in baseline:
+        rows=items[x['code']]['roofs']
+        dated=[r for r in rows if r[5] and r[5]<1951 and
+               ((r[7] and r[6] and r[6]>1951) or (not r[7] and not r[6]))]
+        x.update(current3=count([r for r in rows if not r[7]]),
+                 old3=count([r for r in rows if r[7]]),dated=len(dated),dated3=count(dated))
+    return baseline
+
+
+def main():
+    cli=argparse.ArgumentParser()
+    cli.add_argument('html',type=Path)
+    cli.add_argument('stage',type=Path)
+    cli.add_argument('report',type=Path)
+    args=cli.parse_args()
+    raw=args.html.read_bytes()
+    source=expected(args.stage)
+    http=serve(raw)
+    url='http://127.0.0.1:'+str(http.server_port)+'/'
+    errors=[]
+    report=dict(html=sha256(raw).hexdigest(),passed=False,errors=errors)
+    try:
+        with sync_playwright() as pw:
+            browser=pw.chromium.launch(executable_path=shutil.which('chromium'),
+                args=['--use-angle=swiftshader','--enable-unsafe-swiftshader'])
+            page=browser.new_page(viewport={'width':1280,'height':920})
+            page.on('pageerror',lambda e:errors.append(str(e)[:250]))
+            page.on('console',lambda e:errors.append(e.text[:250]) if e.type=='error' else None)
+            page.on('request',lambda r:errors.append(r.url[:120]) if r.url.startswith('http') and not r.url.startswith(url) else None)
+            page.goto(url,timeout=60000)
+            page.wait_for_selector('#stage[data-ready=yes]')
+            totals={}
+            for start in range(0,len(source),15):
+                part=page.evaluate(TEST,source[start:start+15])
+                for k,v in part.items():
+                    totals[k]=max(totals.get(k,0),v) if k=='maxDraws' else totals.get(k,[] if isinstance(v,list) else 0)+v
+                print(totals['places'],totals['dates'],flush=True)
+            report.update(totals)
+            browser.close()
+        if errors or totals['dates']!=1890:
+            raise ValueError('Incomplete or browser errors')
+        report['passed']=True
+    finally:
+        http.shutdown()
+        args.report.write_text(json.dumps(report,indent=2)+'\n')
+
+
+if __name__=='__main__':
+    main()
